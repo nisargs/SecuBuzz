@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:48:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:50:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Kernel-RT Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-6f4840d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-6f4840d1</guid>
+      <description><![CDATA[Red Hat released a kernel-rt update for Red Enterprise Linux 8 to address multiple security issues. The update contains several bug fixes and enhancements, each with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the update immediately; the patch is available through standard RHEL repositories.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:39:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115621">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Freeradius Update Addresses Security Flaws on RHEL 9.6</title>
+      <link>https://secubuzz.com/news/freeradius-update-addresses-security-flaws-on-rhel-d9c6b1af</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/freeradius-update-addresses-security-flaws-on-rhel-d9c6b1af</guid>
+      <description><![CDATA[Red Hat released a security update for freeradius on RHEL 9.6 Extended Update Support, addressing multiple vulnerabilities identified in the product. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory’s links. Administrators should apply the RHSA-2026:115520 package immediately to mitigate the disclosed weaknesses.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:33:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115520">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Releases iPadOS 27.4 Beta</title>
+      <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</guid>
+      <description><![CDATA[Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261215e/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NemesIIS Worm Accelerates Exploitation of Microsoft .NET Flaw</title>
+      <link>https://secubuzz.com/news/nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4</guid>
+      <description><![CDATA[The self-spreading NemesIIS worm propagates across Windows servers, targeting machines vulnerable to a critical Microsoft .NET flaw already widely exploited. It automates lateral movement, accelerating exploit deployment and expanding the attack surface while shortening compromise time. Patch the .NET flaw, monitor for anomalous processes, and isolate infected hosts to contain the worm.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:46:26 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers">Dark Reading</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>NemesIIS CVE Enables Remote Code Execution on IIS</title>
       <link>https://secubuzz.com/news/nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e</link>
@@ -15,6 +51,15 @@
       <pubDate>Tue, 15 Dec 2026 17:34:24 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/technical-videos/how-aurora-endpoint-defense-discovers-defends-and-remediates-nemesiis/">Arctic Wolf</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Doppel Secures $150M Series D Funding</title>
+      <link>https://secubuzz.com/news/doppel-secures-150m-series-d-funding-ec94cb4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doppel-secures-150m-series-d-funding-ec94cb4e</guid>
+      <description><![CDATA[Doppel announced a $150 million Series D funding round, raising its valuation to $1.25 billion. The company’s platform defends organizations and individuals against AI-generated impersonation, deception, phishing, and fraud attacks. Investors include major venture firms, and the new capital will support product expansion and threat-intelligence research.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:26:33 GMT</pubDate>
+      <source url="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">SecurityWeek</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Releases Kernel Update for RHEL 10.2 EUS</title>
@@ -53,6 +98,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Bex Supply Chain Attack Exfiltrates Secrets via GitHub Logs</title>
+      <link>https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38</guid>
+      <description><![CDATA[A supply-chain intrusion on bex-co/bex inserted credential-harvesting hooks into four CI scripts, exfiltrating secrets via GitHub Actions logs. Attackers modified the repo’s log-redaction logic, bypassing GitHub sanitization and exposing sensitive data publicly. Teams should audit CI configuration, remove malicious commits, and enforce stricter log-redaction or use private runners to stop leaks.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:22:43 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
       <link>https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</link>
       <guid isPermaLink="true">https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</guid>
@@ -60,6 +114,24 @@
       <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RadNet Reports Three AI-Backed Breaches</title>
+      <link>https://secubuzz.com/news/radnet-reports-three-ai-backed-breaches-89d46730</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/radnet-reports-three-ai-backed-breaches-89d46730</guid>
+      <description><![CDATA[RadNet, a healthcare imaging provider, disclosed three AI-backed cyber intrusions across multiple imaging centers in October, November, and December. The incidents, reported to the SEC, likely exposed patient data, raising concerns over privacy and regulatory compliance. The company is investigating the breaches and will notify affected patients and regulators as required.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:11:00 GMT</pubDate>
+      <source url="https://therecord.media/radnet-radiology-company-reports-cyberattacks">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Flawed Signatures Expose 678 Bitcoin Keys</title>
+      <link>https://secubuzz.com/news/flawed-signatures-expose-678-bitcoin-keys-6aea8a61</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/flawed-signatures-expose-678-bitcoin-keys-6aea8a61</guid>
+      <description><![CDATA[Researchers recovered 678 Bitcoin Taproot private keys from signatures generated by unidentified signing software. The hidden pattern in the signatures allowed extraction of keys totaling about 102.83 BTC, exposing a critical cryptographic flaw. The researchers did not use the keys and are not publishing them; vendors should investigate and patch the signing implementation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:10:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>GitLab security advisory (AV26-1267)</title>
@@ -80,6 +152,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Important postgresql-odbc Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-postgresql-odbc-securit-9d7d71e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-postgresql-odbc-securit-9d7d71e3</guid>
+      <description><![CDATA[Red Hat issued security advisory RHSA-2026:115149 for postgresql-odbc, rated Important by Red Hat Product Security. The update addresses vulnerabilities in postgresql-odbc for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service, with CVSS base scores available via CVE references. Administrators should apply the available update through Red Hat channels promptly.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:01:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115149">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115027: Moderate: gcc security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115027-moderate-gcc-security-update-241da1ac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115027-moderate-gcc-security-update-241da1ac</guid>
+      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:01:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115027">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Trend Micro discloses data breach after NemesIIS attacks</title>
       <link>https://secubuzz.com/news/trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4</guid>
@@ -87,6 +177,15 @@
       <pubDate>Tue, 15 Dec 2026 16:00:30 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Oracle Releases VirtualBox 7.2.24 With Security Fixes</title>
+      <link>https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</guid>
+      <description><![CDATA[Oracle published VirtualBox 7.2.24 on December 15, 2026, marking a maintenance update that includes unspecified security-related fixes. The release notes do not disclose affected components or vulnerability details, leaving the specific risks uncharacterized. Users should download the new build and Extension Pack from Oracle’s archive and apply the update to mitigate potential weaknesses.]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:58:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/virtualbox-7-2-24-update/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:115174: Important: kernel-rt security update</title>
@@ -314,6 +413,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>Siemens WIBU CodeMeter Runtime Vulnerabilities Fixed</title>
+      <link>https://secubuzz.com/news/siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4</guid>
+      <description><![CDATA[Siemens WIBU CodeMeter Runtime in several Siemens industrial products has multiple vulnerabilities, including CVE-2026-81572 through CVE-2026-81576. These flaws affect SIMATIC PCS neo and WinCC OA versions, potentially allowing remote attackers to exploit the runtime, though no active exploitation has been reported. Siemens recommends updating to the latest runtime releases; the patches are available via the vendor’s support portal.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Siemens SENTRON Data Manager CVE-2026-98432 Exploit Risk</title>
+      <link>https://secubuzz.com/news/siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391</guid>
+      <description><![CDATA[Siemens SENTRON 7KT PAC1261 Data Manager is vulnerable to CVE-2026-98432, a use-after-free in the Linux kernel’s IPv4 TCP handling. The flaw, with a CVSS v3 score of 9.8, permits unauthenticated remote attackers to corrupt memory, cause denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends applying available mitigations for affected versions until patches are released.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Schneider Electric PLC Vulnerability CVE-2026-127148</title>
+      <link>https://secubuzz.com/news/schneider-electric-plc-vulnerability-cve-2026-1271-09776127</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/schneider-electric-plc-vulnerability-cve-2026-1271-09776127</guid>
+      <description><![CDATA[Schneider Electric products, including Modicon, PacDrive, and EcoStruxure Microgrid, are affected by CVE-2026-127148, a flaw in the CODESYS Control runtime. The vulnerability allows unauthenticated remote code execution, potentially disrupting operations and compromising system integrity, and is classified as critical by the vendor.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds</title>
       <link>https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</guid>
@@ -330,132 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 11:43:32 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html">Google Chrome Releases</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>OpenAI Launches Voice-Controlled Desktop Interface</title>
-      <link>https://secubuzz.com/news/openai-launches-voice-controlled-desktop-interface-bf314cce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openai-launches-voice-controlled-desktop-interface-bf314cce</guid>
-      <description><![CDATA[OpenAI launches Skydive, a voice-driven interface that converts spoken or typed commands into real-time desktop actions. The feature uses ChatGPT’s API to parse input and execute system calls, enabling hands-free control without extra hardware. Users activate Skydive via a desktop icon, Dock shortcut, or keyboard trigger, and can disable it by closing the app or revoking permissions.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:41:15 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Akira Ransomware Disrupted, Suspect Arrested</title>
-      <link>https://secubuzz.com/news/akira-ransomware-disrupted-suspect-arrested-41794d42</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/akira-ransomware-disrupted-suspect-arrested-41794d42</guid>
-      <description><![CDATA[Investigators disrupted Akira ransomware operations, arresting a suspect in Romania and seizing over 300 servers and domains. The disruption halted the botnet’s command-and-control infrastructure, preventing further distribution of the Akira ransomware payload and recovering more than $3.2 million in ransom proceeds.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:29:22 GMT</pubDate>
-      <source url="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">SecurityWeek</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Woolworths Suffers $180M Sales Loss from Cyberattack</title>
-      <link>https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</guid>
-      <description><![CDATA[Australian retailer Woolworths faced a cyberattack that shut down its online store, causing $180 million in sales loss. The outage lasted several days, disrupting e-commerce operations and customer service, though no data breach was confirmed. Woolworths has deployed incident response teams and is collaborating with law enforcement to investigate and restore services.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:14:19 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Moderate gawk Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-moderate-gawk-security-update-2adbddce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-gawk-security-update-2adbddce</guid>
-      <description><![CDATA[Red Hat issued a gawk update for Enterprise Linux 9.2 SAP solutions, addressing a moderate-severity vulnerability that could affect script parsing and execution. The flaw stems from improper handling of user-supplied input, potentially allowing attackers to execute arbitrary code within privileged contexts. Customers should apply the RHSA-2026:114430 update immediately to mitigate the risk of privilege escalation.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:09:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114430">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:114424: Critical: kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b</guid>
-      <description><![CDATA[An update for kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:06:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114424">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Moderate gawk Update for RHEL 9.6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326</guid>
-      <description><![CDATA[Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses one or more vulnerabilities with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Administrators should apply the RHSA-2026:115022 patch to mitigate the identified weaknesses and maintain system integrity.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:05:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115022">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Moderate gawk Update for RHEL 9.4 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66</guid>
-      <description><![CDATA[Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The patch addresses vulnerabilities with CVSS base scores listed in the CVE references, though no active exploitation has been reported. Administrators should apply the RHSA-2026:114416 update to mitigate the identified weaknesses and preserve system security.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:03:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114416">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Citizen Developers Need Credential Guardrails</title>
-      <link>https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</guid>
-      <description><![CDATA[Citizen developers using AI assistants copy keys into code, logs, and transcripts, raising credential exposure during rapid app builds. Lack of guardrails makes credential rotation slow and risky, while capturing credentials as typed can prevent costly cleanup after leaks. Teams should enforce real-time credential capture, strict access controls, and automated rotation to mitigate citizen-developer risks.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112666: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-a1af1440</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-a1af1440</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 10:54:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112666">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115025: Important: nodejs22 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115025-important-nodejs22-security-updat-7d623542</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115025-important-nodejs22-security-updat-7d623542</guid>
-      <description><![CDATA[An update for nodejs22 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 10:51:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115025">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Malware Found in Mailbird Windows Installers</title>
-      <link>https://secubuzz.com/news/malware-found-in-mailbird-windows-installers-bddbb5a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malware-found-in-mailbird-windows-installers-bddbb5a1</guid>
-      <description><![CDATA[Mailbird Next 4.38.2 Windows installers and in-app updates were found to contain malicious code enabling remote access. Modified binaries were distributed under the same version number, allowing attackers to bypass authentication and execute code. Users should verify installer integrity, avoid untrusted sources, and apply the official patch or reinstall from the vendor’s secure channel.]]></description>
-      <pubDate>Tue, 15 Dec 2026 10:38:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>EVE Online Data Leak Reveals Players’ Real Names</title>
-      <link>https://secubuzz.com/news/eve-online-data-leak-reveals-players-real-names-fde68114</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eve-online-data-leak-reveals-players-real-names-fde68114</guid>
-      <description><![CDATA[A breach of EVE Online’s player database exposed personal identifiers, linking characters to users’ emails, real names, and birth dates. The compromise stemmed from weak access controls and unencrypted personal data, enabling attackers to harvest sensitive information without authentication. Game operators should enforce stricter access policies, encrypt personal data at rest, and notify affected players per data-breach regulations.]]></description>
-      <pubDate>Tue, 15 Dec 2026 10:32:54 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Apple 27.3 Updates Expand Siri AI Personal Data Access</title>
-      <link>https://secubuzz.com/news/apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5</guid>
-      <description><![CDATA[Apple’s 27.3 update extends Siri’s ability to access personal data across apps like Calendar, Messages, Mail, Safari, Photos. It also adds device-security options and patches flaws that could let malicious apps bypass privacy restrictions to read sensitive data. Install the 27.3 update and audit app permissions to maintain privacy controls.]]></description>
-      <pubDate>Tue, 15 Dec 2026 10:06:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Alerts on TPM-Free PCs Performance Issues</title>
-      <link>https://secubuzz.com/news/microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322</guid>
-      <description><![CDATA[Microsoft warned that PCs lacking a Trusted Platform Module (TPM) 2.0 may experience freezes and performance degradation after installing the 2026 security updates. The issue stems from the updates’ reliance on TPM-based cryptographic functions, causing resource contention on systems without the hardware module. Microsoft recommends installing TPM 2.0 firmware or applying the forthcoming hotpatch to mitigate freezes and restore stability.]]></description>
-      <pubDate>Tue, 15 Dec 2026 09:54:27 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-rt-security-update-6f4840d1",
+    "title": "Red Hat Issues Kernel-RT Security Update",
+    "summary": "Red Hat released a kernel-rt update for Red Enterprise Linux 8 to address multiple security issues. The update contains several bug fixes and enhancements, each with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the update immediately; the patch is available through standard RHEL repositories.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115621",
+    "publishedAt": "2026-12-15T18:39:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-rt-security-update",
+      "article-6f4840d1",
+      "6f4840d1",
+      "red-hat-issues-kernel-rt-security-update-2ef0e1"
+    ]
+  },
+  {
+    "slug": "freeradius-update-addresses-security-flaws-on-rhel-d9c6b1af",
+    "title": "Freeradius Update Addresses Security Flaws on RHEL 9.6",
+    "summary": "Red Hat released a security update for freeradius on RHEL 9.6 Extended Update Support, addressing multiple vulnerabilities identified in the product. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory’s links. Administrators should apply the RHSA-2026:115520 package immediately to mitigate the disclosed weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115520",
+    "publishedAt": "2026-12-15T18:33:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "freeradius-update-addresses-security-flaws-on-rhel",
+      "article-d9c6b1af",
+      "d9c6b1af",
+      "freeradius-update-addresses-security-flaws-on-rhel-2ef0de",
+      "freeradius-update-addresses-security-flaws-on-rhel-9-6"
+    ]
+  },
+  {
+    "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
+    "title": "Apple Releases iPadOS 27.4 Beta",
+    "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215e/",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ipados-27-4-beta",
+      "article-dcfc7986",
+      "dcfc7986",
+      "apple-releases-ipados-27-4-beta-288a30"
+    ]
+  },
+  {
+    "slug": "nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4",
+    "title": "NemesIIS Worm Accelerates Exploitation of Microsoft .NET Flaw",
+    "summary": "The self-spreading NemesIIS worm propagates across Windows servers, targeting machines vulnerable to a critical Microsoft .NET flaw already widely exploited. It automates lateral movement, accelerating exploit deployment and expanding the attack surface while shortening compromise time. Patch the .NET flaw, monitor for anomalous processes, and isolate infected hosts to contain the worm.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+    "publishedAt": "2026-12-15T17:46:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-worm-accelerates-exploitation-of-microsof",
+      "article-e9e348b4",
+      "e9e348b4",
+      "nemesiis-worm-accelerates-exploitation-of-microsof-6703ee",
+      "nemesiis-worm-accelerates-exploitation-of-microsoft-net-flaw"
+    ]
+  },
+  {
     "slug": "nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e",
     "title": "NemesIIS CVE Enables Remote Code Execution on IIS",
     "summary": "NemesIIS (CVE-2026-142748) lets attackers run arbitrary code on IIS servers with a single unauthenticated request. The vulnerability stems from a missing authentication check in IIS’s request handler, enabling remote code execution without credentials. Microsoft has issued a patch; teams should apply it and deploy Aurora Endpoint Defense to detect exposed servers and block exploitation.",
@@ -28,6 +102,24 @@ export const news: NewsBrief[] = [
       "article-1b7e269e",
       "1b7e269e",
       "nemesiis-cve-enables-remote-code-execution-on-iis-7a17b5"
+    ]
+  },
+  {
+    "slug": "doppel-secures-150m-series-d-funding-ec94cb4e",
+    "title": "Doppel Secures $150M Series D Funding",
+    "summary": "Doppel announced a $150 million Series D funding round, raising its valuation to $1.25 billion. The company’s platform defends organizations and individuals against AI-generated impersonation, deception, phishing, and fraud attacks. Investors include major venture firms, and the new capital will support product expansion and threat-intelligence research.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+    "publishedAt": "2026-12-15T17:26:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doppel-secures-150m-series-d-funding",
+      "article-ec94cb4e",
+      "ec94cb4e",
+      "doppel-secures-150m-series-d-funding-314533"
     ]
   },
   {
@@ -105,6 +197,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38",
+    "title": "Bex Supply Chain Attack Exfiltrates Secrets via GitHub Logs",
+    "summary": "A supply-chain intrusion on bex-co/bex inserted credential-harvesting hooks into four CI scripts, exfiltrating secrets via GitHub Actions logs. Attackers modified the repo’s log-redaction logic, bypassing GitHub sanitization and exposing sensitive data publicly. Teams should audit CI configuration, remove malicious commits, and enforce stricter log-redaction or use private runners to stop leaks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "publishedAt": "2026-12-15T16:22:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bex-supply-chain-attack-exfiltrates-secrets-via-gi",
+      "article-94b20e38",
+      "94b20e38",
+      "bex-supply-chain-attack-exfiltrates-secrets-via-gi-223ae0",
+      "bex-supply-chain-attack-exfiltrates-secrets-via-github-logs"
+    ]
+  },
+  {
     "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626",
     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
     "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
@@ -121,6 +232,42 @@ export const news: NewsBrief[] = [
       "76464626",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-432632",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
+    ]
+  },
+  {
+    "slug": "radnet-reports-three-ai-backed-breaches-89d46730",
+    "title": "RadNet Reports Three AI-Backed Breaches",
+    "summary": "RadNet, a healthcare imaging provider, disclosed three AI-backed cyber intrusions across multiple imaging centers in October, November, and December. The incidents, reported to the SEC, likely exposed patient data, raising concerns over privacy and regulatory compliance. The company is investigating the breaches and will notify affected patients and regulators as required.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+    "publishedAt": "2026-12-15T16:11:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "radnet-reports-three-ai-backed-breaches",
+      "article-89d46730",
+      "89d46730",
+      "radnet-reports-three-ai-backed-breaches-ac2fd7"
+    ]
+  },
+  {
+    "slug": "flawed-signatures-expose-678-bitcoin-keys-6aea8a61",
+    "title": "Flawed Signatures Expose 678 Bitcoin Keys",
+    "summary": "Researchers recovered 678 Bitcoin Taproot private keys from signatures generated by unidentified signing software. The hidden pattern in the signatures allowed extraction of keys totaling about 102.83 BTC, exposing a critical cryptographic flaw. The researchers did not use the keys and are not publishing them; vendors should investigate and patch the signing implementation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "publishedAt": "2026-12-15T16:10:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "flawed-signatures-expose-678-bitcoin-keys",
+      "article-6aea8a61",
+      "6aea8a61",
+      "flawed-signatures-expose-678-bitcoin-keys-9a90b3"
     ]
   },
   {
@@ -160,6 +307,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-important-postgresql-odbc-securit-9d7d71e3",
+    "title": "Red Hat Releases Important postgresql-odbc Security Update",
+    "summary": "Red Hat issued security advisory RHSA-2026:115149 for postgresql-odbc, rated Important by Red Hat Product Security. The update addresses vulnerabilities in postgresql-odbc for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service, with CVSS base scores available via CVE references. Administrators should apply the available update through Red Hat channels promptly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115149",
+    "publishedAt": "2026-12-15T16:01:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-postgresql-odbc-securit",
+      "article-9d7d71e3",
+      "9d7d71e3",
+      "red-hat-releases-important-postgresql-odbc-securit-2ef0cf",
+      "red-hat-releases-important-postgresql-odbc-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115027-moderate-gcc-security-update-241da1ac",
+    "title": "RHSA-2026:115027: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115027",
+    "publishedAt": "2026-12-15T16:01:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115027-moderate-gcc-security-update",
+      "article-241da1ac",
+      "241da1ac",
+      "rhsa-2026-115027-moderate-gcc-security-update-2ef0cb"
+    ]
+  },
+  {
     "slug": "trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4",
     "title": "Trend Micro discloses data breach after NemesIIS attacks",
     "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The vulnerability is tracked as CVE-2026-142748.",
@@ -178,6 +362,25 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b",
+    "title": "Oracle Releases VirtualBox 7.2.24 With Security Fixes",
+    "summary": "Oracle published VirtualBox 7.2.24 on December 15, 2026, marking a maintenance update that includes unspecified security-related fixes. The release notes do not disclose affected components or vulnerability details, leaving the specific risks uncharacterized. Users should download the new build and Extension Pack from Oracle’s archive and apply the update to mitigate potential weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
+    "publishedAt": "2026-12-15T15:58:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oracle-releases-virtualbox-7-2-24-with-security-fi",
+      "article-9c15fc8b",
+      "9c15fc8b",
+      "oracle-releases-virtualbox-7-2-24-with-security-fi-522be6",
+      "oracle-releases-virtualbox-7-2-24-with-security-fixes"
     ]
   },
   {
@@ -656,6 +859,70 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4",
+    "title": "Siemens WIBU CodeMeter Runtime Vulnerabilities Fixed",
+    "summary": "Siemens WIBU CodeMeter Runtime in several Siemens industrial products has multiple vulnerabilities, including CVE-2026-81572 through CVE-2026-81576. These flaws affect SIMATIC PCS neo and WinCC OA versions, potentially allowing remote attackers to exploit the runtime, though no active exploitation has been reported. Siemens recommends updating to the latest runtime releases; the patches are available via the vendor’s support portal.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-81572",
+      "CVE-2026-81576"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-wibu-codemeter-runtime-vulnerabilities-fix",
+      "article-70a5a2d4",
+      "70a5a2d4",
+      "siemens-wibu-codemeter-runtime-vulnerabilities-fix-418f15",
+      "siemens-wibu-codemeter-runtime-vulnerabilities-fixed"
+    ]
+  },
+  {
+    "slug": "siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391",
+    "title": "Siemens SENTRON Data Manager CVE-2026-98432 Exploit Risk",
+    "summary": "Siemens SENTRON 7KT PAC1261 Data Manager is vulnerable to CVE-2026-98432, a use-after-free in the Linux kernel’s IPv4 TCP handling. The flaw, with a CVSS v3 score of 9.8, permits unauthenticated remote attackers to corrupt memory, cause denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends applying available mitigations for affected versions until patches are released.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-98432"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-sentron-data-manager-cve-2026-98432-exploi",
+      "article-bf905391",
+      "bf905391",
+      "siemens-sentron-data-manager-cve-2026-98432-exploi-418f15",
+      "siemens-sentron-data-manager-cve-2026-98432-exploit-risk"
+    ]
+  },
+  {
+    "slug": "schneider-electric-plc-vulnerability-cve-2026-1271-09776127",
+    "title": "Schneider Electric PLC Vulnerability CVE-2026-127148",
+    "summary": "Schneider Electric products, including Modicon, PacDrive, and EcoStruxure Microgrid, are affected by CVE-2026-127148, a flaw in the CODESYS Control runtime. The vulnerability allows unauthenticated remote code execution, potentially disrupting operations and compromising system integrity, and is classified as critical by the vendor.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-127148"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "schneider-electric-plc-vulnerability-cve-2026-1271",
+      "article-09776127",
+      "09776127",
+      "schneider-electric-plc-vulnerability-cve-2026-1271-418f15",
+      "schneider-electric-plc-vulnerability-cve-2026-127148"
     ]
   },
   {
@@ -9416,268 +9683,6 @@ export const news: NewsBrief[] = [
       "af99a972",
       "hashicorp-hcp-terraform-breach-disrupts-service-ex-61444f",
       "hashicorp-hcp-terraform-breach-disrupts-service-exposes-cust"
-    ]
-  },
-  {
-    "slug": "cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9",
-    "title": "Cisco Email Gateway Flaw Enables Root Access Without Login",
-    "summary": "Cisco confirmed attackers are exploiting CVE-2026-131530 in Cisco Secure Email Gateway, enabling unauthenticated root-level command execution without requiring a login. The flaw allows arbitrary code execution on the gateway’s underlying operating system, potentially compromising all inbound and outbound email traffic. Cisco recommends applying the Anti-Spam engine update immediately, verifying the patch, and monitoring for suspicious activity to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
-    "publishedAt": "2026-12-10T13:30:25.000Z",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-email-gateway-flaw-enables-root-access-witho",
-      "article-461d8ff9",
-      "461d8ff9",
-      "cisco-email-gateway-flaw-enables-root-access-witho-1b770d",
-      "cisco-email-gateway-flaw-enables-root-access-without-login"
-    ]
-  },
-  {
-    "slug": "international-operation-dismantles-chaos-ransomwar-e70fb095",
-    "title": "International Operation Dismantles Chaos Ransomware Infrastructure and Arrests Four",
-    "summary": "An international law enforcement operation targeted the Chaos ransomware network in a joint action. German police dismantled the group's operational infrastructure while Ukrainian cyber police arrested four suspected network members. The coordinated disruption successfully halted the gang's extortion activities, though security teams should continue monitoring for related indicators of compromise.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/germany-ransomware-blacksuit-chaos",
-    "publishedAt": "2026-12-10T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "international-operation-dismantles-chaos-ransomwar",
-      "article-e70fb095",
-      "e70fb095",
-      "international-operation-dismantles-chaos-ransomwar-35fa00",
-      "international-operation-dismantles-chaos-ransomware-infrastr"
-    ]
-  },
-  {
-    "slug": "gchq-recruitment-target-dropped-third-year-94b71790",
-    "title": "GCHQ Recruitment Target Dropped Third Year",
-    "summary": "British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/gchq-recruitment-problem-getting-worse",
-    "publishedAt": "2026-12-10T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gchq-recruitment-target-dropped-third-year",
-      "article-94b71790",
-      "94b71790",
-      "gchq-recruitment-target-dropped-third-year-20b4a8"
-    ]
-  },
-  {
-    "slug": "wiz-dev-companion-enhances-ai-coding-security-c1204cb1",
-    "title": "Wiz Dev Companion Enhances AI Coding Security",
-    "summary": "Wiz launched Dev Companion, a preview tool embedding security checks into AI coding agents like Claude Code, Cursor, Copilot, and Codex. The companion scans code as the agent writes it, flagging vulnerabilities before they reach the repository, cutting insecure code injection. Users enable the preview in agent settings and review flagged items in real time, with Wiz offering remediation guidance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
-    "publishedAt": "2026-12-10T13:29:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-dev-companion-enhances-ai-coding-security",
-      "article-c1204cb1",
-      "c1204cb1",
-      "wiz-dev-companion-enhances-ai-coding-security-f54dd0"
-    ]
-  },
-  {
-    "slug": "nestle-breach-exposes-employee-and-consumer-data-c669ad76",
-    "title": "Nestle Breach Exposes Employee and Consumer Data",
-    "summary": "Nestle announced that attackers accessed employee and consumer data, prompting notifications to affected individuals and authorities. The breach involved unauthorized exploitation of internal systems, though the specific vulnerability or vector remains undisclosed, potentially compromising personal information and corporate records. Nestle is conducting a full investigation, enhancing security controls, and advising affected parties to monitor for identity misuse.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-    "publishedAt": "2026-12-10T13:25:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestle-breach-exposes-employee-and-consumer-data",
-      "article-c669ad76",
-      "c669ad76",
-      "nestle-breach-exposes-employee-and-consumer-data-c19391"
-    ]
-  },
-  {
-    "slug": "lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c",
-    "title": "LawfulRAT Mac Malware Hijacks Accounts, Redirects Crypto",
-    "summary": "A new Mac malware, LawfulRAT, masquerades as a TradingView installer and targets macOS users by hijacking signed-in accounts. The RAT exploits legitimate application trust to gain persistent access, enabling attackers to redirect cryptocurrency payments without user awareness. Users should verify installer authenticity, update macOS to the latest security patches, and monitor for unauthorized wallet activity.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
-    "publishedAt": "2026-12-10T13:00:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lawfulrat-mac-malware-hijacks-accounts-redirects-c",
-      "article-02b7723c",
-      "02b7723c",
-      "lawfulrat-mac-malware-hijacks-accounts-redirects-c-182921",
-      "lawfulrat-mac-malware-hijacks-accounts-redirects-crypto"
-    ]
-  },
-  {
-    "slug": "ai-attacks-disrupt-17-state-unemployment-systems-f4492b14",
-    "title": "AI Attacks Disrupt 17 State Unemployment Systems",
-    "summary": "AI-driven attacks disrupted unemployment systems in at least 17 U.S. states and shut down seven state portals. The incidents used advanced AI tools to identify and exploit web application weaknesses, causing denial-of-service outages but no data exfiltration. State agencies should review security controls, apply vendor patches, and monitor traffic for anomalous AI-generated requests to prevent future disruptions.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-    "publishedAt": "2026-12-10T12:29:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-attacks-disrupt-17-state-unemployment-systems",
-      "article-f4492b14",
-      "f4492b14",
-      "ai-attacks-disrupt-17-state-unemployment-systems-16fd19"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-target-iis-steal-persistent-keys-9a257875",
-    "title": "NemesIIS Exploits Target IIS, Steal Persistent Keys",
-    "summary": "Attackers leveraged NemesIIS (CVE-2026-142748) to target internet-facing IIS servers, chaining three logic flaws for remote code execution. The exploit enables extraction of machine keys and other secrets that remain usable after patching, posing a long-term credential compromise risk. Microsoft has released ASP.NET fixes; administrators should apply the latest IIS updates and monitor for unauthorized key access.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-    "publishedAt": "2026-12-10T12:24:19.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploits-target-iis-steal-persistent-keys",
-      "article-9a257875",
-      "9a257875",
-      "nemesiis-exploits-target-iis-steal-persistent-keys-2e42e7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b",
-    "title": "RHSA-2026:112623: Important: .NET 11.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112623",
-    "publishedAt": "2026-12-10T12:20:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112623-important-net-11-0-security-bug-f",
-      "article-d071b17b",
-      "d071b17b",
-      "rhsa-2026-112623-important-net-11-0-security-bug-f-2eef84",
-      "rhsa-2026-112623-important-net-11-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "chatgpt-and-codex-web-outages-persist-8b825c61",
-    "title": "ChatGPT and Codex Web Outages Persist",
-    "summary": "OpenAI’s ChatGPT web interface and Codex Web are experiencing elevated errors, preventing users from loading conversations and accessing Projects, GPTs, and other features. The outages appear to result from unspecified backend issues rather than a disclosed vulnerability, causing service disruption for developers and general users. OpenAI is deploying a fix and monitoring the situation, advising users to wait for resolution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-    "publishedAt": "2026-12-10T12:15:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chatgpt-and-codex-web-outages-persist",
-      "article-8b825c61",
-      "8b825c61",
-      "chatgpt-and-codex-web-outages-persist-66e36a"
-    ]
-  },
-  {
-    "slug": "turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d",
-    "title": "Turntag Malware Hits Hundreds of PLCs Worldwide",
-    "summary": "The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-    "publishedAt": "2026-12-10T12:14:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turntag-malware-hits-hundreds-of-plcs-worldwide",
-      "article-8bd11d7d",
-      "8bd11d7d",
-      "turntag-malware-hits-hundreds-of-plcs-worldwide-264fc2"
-    ]
-  },
-  {
-    "slug": "character-ai-plans-to-sell-chat-transcripts-b4b13166",
-    "title": "Character.ai Plans to Sell Chat Transcripts",
-    "summary": "Character.ai, now in bankruptcy proceedings, intends to sell millions of chat transcripts, prompting a coalition of state attorneys general to file a lawsuit to block the sale. The proposed transaction raises privacy concerns over personal data, though no breach or vulnerability has been reported. Legal action is underway, and the sale remains contested pending court rulings.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-    "publishedAt": "2026-12-10T12:03:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "character-ai-plans-to-sell-chat-transcripts",
-      "article-b4b13166",
-      "b4b13166",
-      "character-ai-plans-to-sell-chat-transcripts-75705f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112638-important-json-glib-security-upda-a9b26d66",
-    "title": "RHSA-2026:112638: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112638",
-    "publishedAt": "2026-12-10T12:03:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112638-important-json-glib-security-upda",
-      "article-a9b26d66",
-      "a9b26d66",
-      "rhsa-2026-112638-important-json-glib-security-upda-2eef85",
-      "rhsa-2026-112638-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-eadc64cb",
-    "title": "RHSA-2026:112631: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112631",
-    "publishedAt": "2026-12-10T12:02:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f",
-      "article-eadc64cb",
-      "eadc64cb",
-      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   }
 ];

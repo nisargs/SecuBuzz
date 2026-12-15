@@ -2,6 +2,56 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-142119",
+    "slug": "cve-2026-142119",
+    "vendor": "ONLYOFFICE",
+    "product": "Workspace",
+    "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "severity": "High",
+    "cwe": "CWE-345, CWE-502",
+    "ransomware": false,
+    "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142119"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-123903",
+    "slug": "cve-2026-123903",
+    "vendor": "Broadcom",
+    "product": "VMware vCenter Server",
+    "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "severity": "High",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
     "cve": "GHSA-vp5h-xh25-44wf",
     "cveID": "GHSA-vp5h-xh25-44wf",
     "slug": "ghsa-vp5h-xh25-44wf",
@@ -12277,9 +12327,9 @@ export const advisories: Advisory[] = [
     "name": "CrushFTP Unprotected Alternate Channel Vulnerability",
     "dateAdded": "2025-07-22",
     "dueDate": "2025-08-12",
-    "severity": "High",
+    "severity": "Critical",
     "cwe": "CWE-420",
-    "ransomware": false,
+    "ransomware": true,
     "description": "CrushFTP contains an unprotected alternate channel vulnerability. When the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers to obtain admin access via HTTPS.",
     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
     "references": [
