@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "libreswan-update-for-rhel-9-2-sap-7084fb79",
+    "title": "Libreswan Update for RHEL 9.2 SAP",
+    "summary": "Red Hat released an important security update for libreswan on RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities that could affect VPN traffic handling. The flaws involve improper input validation in the IPsec implementation, potentially enabling attackers to disrupt connections or gain elevated privileges. The patch is available through the RHEL update channels; administrators should apply it promptly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116007",
+    "publishedAt": "2026-12-15T23:11:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libreswan-update-for-rhel-9-2-sap",
+      "article-7084fb79",
+      "7084fb79",
+      "libreswan-update-for-rhel-9-2-sap-2ef13f"
+    ]
+  },
+  {
+    "slug": "ghostscript-update-for-rhel-7-els-2262a44c",
+    "title": "Ghostscript Update for RHEL 7 ELS",
+    "summary": "Red Hat released an important security update for ghostscript on RHEL 7 Lifecycle Support, addressing multiple vulnerabilities that could affect PDF rendering and script execution. The flaws involve improper handling of certain document formats, potentially allowing attackers to execute arbitrary code or cause denial of service. The patch is available via the RHEL update channels; administrators should apply it promptly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115948",
+    "publishedAt": "2026-12-15T22:46:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghostscript-update-for-rhel-7-els",
+      "article-2262a44c",
+      "2262a44c",
+      "ghostscript-update-for-rhel-7-els-2ef0ed"
+    ]
+  },
+  {
     "slug": "the-apple-security-update-review-for-december-2026-ef099252",
     "title": "The Apple Security Update Review for December 2026",
     "summary": "It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.",
@@ -30,6 +66,24 @@ export const news: NewsBrief[] = [
       "article-ef099252",
       "ef099252",
       "the-apple-security-update-review-for-december-2026-3f3206"
+    ]
+  },
+  {
+    "slug": "kryptos-logic-linked-to-intellexa-spyware-be660520",
+    "title": "Kryptos Logic Linked to Intellexa Spyware",
+    "summary": "New research shows Kryptos Logic, the firm that helped curb WannaCry, developed several spyware exploits such as DarkSword, and has ties to Intellexa, expanding a covert spyware ecosystem. The exploits target Windows and Linux systems, leveraging zero-day vulnerabilities to install persistent monitoring tools. Security teams should monitor for DarkSword signatures and apply vendor patches for affected components.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "publishedAt": "2026-12-15T22:27:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kryptos-logic-linked-to-intellexa-spyware",
+      "article-be660520",
+      "be660520",
+      "kryptos-logic-linked-to-intellexa-spyware-177b37"
     ]
   },
   {
@@ -91,6 +145,35 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-extended-stable-update-addresses-critical-c-939a9225",
+    "title": "Chrome Extended Stable Update Addresses Critical CVE-2026-121035",
+    "summary": "Google Chrome’s Extended Stable channel released 156.0.8078.157 for Windows and Mac, fixing critical CVE-2026-121035 that could allow remote code execution via malformed rendering data. The update also patches eight high-severity bugs (CVE-2026-121052, CVE-2026-121083, CVE-2026-121118, CVE-2026-147884, CVE-2026-147895, CVE-2026-148009, CVE-2026-148081, CVE-2026-147986) involving memory corruption and privilege escalation. Users should install the update via the standard channel; no workarounds are needed.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
+    "publishedAt": "2026-12-15T21:49:57.637Z",
+    "cves": [
+      "CVE-2026-121035",
+      "CVE-2026-121052",
+      "CVE-2026-121083",
+      "CVE-2026-121118",
+      "CVE-2026-147884",
+      "CVE-2026-147895",
+      "CVE-2026-148009",
+      "CVE-2026-148081",
+      "CVE-2026-147986"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-extended-stable-update-addresses-critical-c",
+      "article-939a9225",
+      "939a9225",
+      "chrome-extended-stable-update-addresses-critical-c-6effb6",
+      "chrome-extended-stable-update-addresses-critical-cve-2026-12"
+    ]
+  },
+  {
     "slug": "cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d",
     "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
     "summary": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.",
@@ -133,6 +216,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "loom-for-aws-nine-authorization-and-ssrf-flaws-0aff1b03",
+    "title": "Loom for AWS: Nine Authorization and SSRF Flaws",
+    "summary": "Loom for AWS had nine authorization, authentication, and SSRF flaws that could let attackers bypass access controls and redirect internal requests. The flaws arise from inadequate input validation in request routing, enabling privilege escalation and potential data exfiltration; no public exploit exists. AWS advises upgrading to Loom 1.10.3 or later, which contains the fixes, and reviewing IAM policies for least-privilege.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
+    "publishedAt": "2026-12-15T21:25:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "loom-for-aws-nine-authorization-and-ssrf-flaws",
+      "article-0aff1b03",
+      "0aff1b03",
+      "loom-for-aws-nine-authorization-and-ssrf-flaws-13a160"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac",
     "title": "NemesIIS Exploitation Found on 6,000 IIS Servers",
     "summary": "Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.",
@@ -151,6 +252,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9810-1-gnu-patch-vulnerability-bdd3d0a7",
+    "title": "USN-9810-1: GNU patch vulnerability",
+    "summary": "It was discovered that GNU patch did not properly check file names when reverse-applying a patch that deletes a file. If a user or automated system were tricked into applying a specially crafted patch file, an attacker could possibly use this issue to create files outside of the intended working directory.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9810-1",
+    "publishedAt": "2026-12-15T19:58:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9810-1-gnu-patch-vulnerability",
+      "article-bdd3d0a7",
+      "bdd3d0a7",
+      "usn-9810-1-gnu-patch-vulnerability-7e188b"
+    ]
+  },
+  {
     "slug": "ubuntu-updates-certbot-default-key-to-p-384-ec132148",
     "title": "Ubuntu Updates Certbot Default Key to P-384",
     "summary": "Ubuntu issued USN-9809-1 updating Certbot, which previously generated P-256 keys by default for certificate issuance workflows. P-256 keys are no longer recommended and will be distrusted in the near future, creating compatibility and trust risks for deployments relying on the prior default. The update changes Certbot's default key generation from P-256 to P-384 for newly generated keys.",
@@ -166,6 +285,24 @@ export const news: NewsBrief[] = [
       "article-ec132148",
       "ec132148",
       "ubuntu-updates-certbot-default-key-to-p-384-7e18dd"
+    ]
+  },
+  {
+    "slug": "usn-9808-1-libbpf-vulnerability-14675cb3",
+    "title": "USN-9808-1: LibBPF vulnerability",
+    "summary": "It was discovered that LibBPF incorrectly handled certain malformed BPF object files. An attacker could possibly use this issue to cause LibBPF to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9808-1",
+    "publishedAt": "2026-12-15T19:32:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9808-1-libbpf-vulnerability",
+      "article-14675cb3",
+      "14675cb3",
+      "usn-9808-1-libbpf-vulnerability-7e18e1"
     ]
   },
   {
@@ -427,6 +564,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e",
+    "title": "19 Firefox Add-ons Steal Banco do Brasil Credentials",
+    "summary": "Nineteen malicious Firefox add-ons posed as Banco do Brasil support tools, targeting corporate banking customers to harvest login credentials. Listed on Mozilla’s official marketplace, the extensions captured passwords, session cookies, and one-time codes by abusing the browser’s privileged API. Users should uninstall the add-ons, enable two-factor authentication, and monitor accounts; Mozilla has removed the malicious extensions.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/firefox-add-ons/",
+    "publishedAt": "2026-12-15T18:21:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "19-firefox-add-ons-steal-banco-do-brasil-credentia",
+      "article-7b87ab8e",
+      "7b87ab8e",
+      "19-firefox-add-ons-steal-banco-do-brasil-credentia-4555b8",
+      "19-firefox-add-ons-steal-banco-do-brasil-credentials"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
     "title": "Apple Releases iPadOS 27.4 Beta",
     "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
@@ -611,6 +767,43 @@ export const news: NewsBrief[] = [
       "article-84d2202f",
       "84d2202f",
       "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115018-important-fontforge-security-upda-34930f27",
+    "title": "RHSA-2026:115018: Important: fontforge security update",
+    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115018",
+    "publishedAt": "2026-12-15T16:24:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115018-important-fontforge-security-upda",
+      "article-34930f27",
+      "34930f27",
+      "rhsa-2026-115018-important-fontforge-security-upda-2ef0cb",
+      "rhsa-2026-115018-important-fontforge-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115020-important-freerdp-security-update-f82cb078",
+    "title": "RHSA-2026:115020: Important: freerdp security update",
+    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115020",
+    "publishedAt": "2026-12-15T16:23:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115020-important-freerdp-security-update",
+      "article-f82cb078",
+      "f82cb078",
+      "rhsa-2026-115020-important-freerdp-security-update-2ef0cb"
     ]
   },
   {
@@ -2207,6 +2400,27 @@ export const news: NewsBrief[] = [
       "086cc781",
       "cybersecurity-workforce-study-links-staffing-cuts-1b70fc",
       "cybersecurity-workforce-study-links-staffing-cuts-to-breach-"
+    ]
+  },
+  {
+    "slug": "zdi-26-1268-oracle-database-xml-db-authorization-p-007579dc",
+    "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-127507.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-127507"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1268-oracle-database-xml-db-authorization-p",
+      "article-007579dc",
+      "007579dc",
+      "zdi-26-1268-oracle-database-xml-db-authorization-p-77f438",
+      "zdi-26-1268-oracle-database-xml-db-authorization-parsing-int"
     ]
   },
   {
@@ -9385,225 +9599,6 @@ export const news: NewsBrief[] = [
       "7c16f0aa",
       "exchange-server-remote-code-execution-cve-2026-132-1fcf9f",
       "exchange-server-remote-code-execution-cve-2026-132575"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-path-equivalence-rce-exploit-cve-202-763e8846",
-    "title": "Microsoft IIS Path Equivalence RCE Exploit CVE-2026-105519",
-    "summary": "Microsoft Internet Information Services contains a CVE-2026-105519 flaw that permits remote code execution via improper path equivalence resolution. The vulnerability allows attackers to craft URLs that bypass authentication checks, enabling arbitrary code execution on the server without credentials. Microsoft has released a patch; administrators should update IIS to the latest version and verify path handling settings to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis-path-equivalence-rce-exploit-cve-202",
-      "article-763e8846",
-      "763e8846",
-      "microsoft-iis-path-equivalence-rce-exploit-cve-202-1ff889",
-      "microsoft-iis-path-equivalence-rce-exploit-cve-2026-105519"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-rce-cve-2026-118158-exploit-06362c63",
-    "title": "Microsoft Exchange RCE CVE-2026-118158 Exploit",
-    "summary": "Microsoft Exchange Server is affected by CVE-2026-118158, a remote code execution vulnerability disclosed in the latest cumulative update. The flaw arises from improper handling of certain request headers, allowing attackers to execute arbitrary code on the server without authentication. Administrators should apply the cumulative update, review the FAQ, and ensure that only authenticated users can send privileged requests.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-118158"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-rce-cve-2026-118158-exploit",
-      "article-06362c63",
-      "06362c63",
-      "microsoft-exchange-rce-cve-2026-118158-exploit-1fe923"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-rce-cve-2026-132569-vulnerabili-3d0749ad",
-    "title": "Microsoft Exchange RCE CVE-2026-132569 Vulnerability",
-    "summary": "Microsoft Exchange Server is impacted by CVE-2026-132569, a remote code execution flaw disclosed in the latest cumulative update. The vulnerability stems from improper validation of XML request payloads, permitting unauthenticated attackers to run arbitrary code on the host. Apply the cumulative update, review the FAQ, and restrict XML processing to authenticated users to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132569"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-rce-cve-2026-132569-vulnerabili",
-      "article-3d0749ad",
-      "3d0749ad",
-      "microsoft-exchange-rce-cve-2026-132569-vulnerabili-1fcf9f",
-      "microsoft-exchange-rce-cve-2026-132569-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-image-builder-update-addresses-security-fl-f647af98",
-    "title": "Red Hat Image-Builder Update Addresses Security Flaws",
-    "summary": "Red Hat Enterprise Linux 9 image-builder contains security flaws that could allow attackers to compromise build environments. The vulnerabilities, detailed in the advisory, affect the image-builder component and could enable unauthorized code execution or privilege escalation, though no active exploitation has been reported. Red Hat released an Important update; administrators should apply the patch promptly to secure image creation processes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112760",
-    "publishedAt": "2026-12-10T15:55:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-image-builder-update-addresses-security-fl",
-      "article-f647af98",
-      "f647af98",
-      "red-hat-image-builder-update-addresses-security-fl-2eef89",
-      "red-hat-image-builder-update-addresses-security-flaws"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112781-moderate-rpm-security-update-fdacbdd6",
-    "title": "RHSA-2026:112781: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112781",
-    "publishedAt": "2026-12-10T15:41:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112781-moderate-rpm-security-update",
-      "article-fdacbdd6",
-      "fdacbdd6",
-      "rhsa-2026-112781-moderate-rpm-security-update-2eef89"
-    ]
-  },
-  {
-    "slug": "zero-trust-insufficient-for-interconnected-ai-agen-61372c90",
-    "title": "Zero Trust Insufficient for Interconnected AI Agents",
-    "summary": "Check Point Research finds zero trust architectures fail to secure interconnected AI agent systems where legitimate interactions propagate errors. Authenticated agents can still spread inaccurate information, lose critical instructions, and trigger unsafe behaviors across delegated tasks. Organizations must implement system-level guardrails, cross-agent monitoring, and behavioral analytics to mitigate emergent risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-    "publishedAt": "2026-12-10T15:38:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zero-trust-insufficient-for-interconnected-ai-agen",
-      "article-61372c90",
-      "61372c90",
-      "zero-trust-insufficient-for-interconnected-ai-agen-76db4d",
-      "zero-trust-insufficient-for-interconnected-ai-agents"
-    ]
-  },
-  {
-    "slug": "sentinellabs-forecasts-2027-agentic-intrusion-thre-bf55d509",
-    "title": "SentinelLABS Forecasts 2027 Agentic Intrusion Threats",
-    "summary": "SentinelLABS published predictions for cybersecurity in 2027 covering agentic intrusions, hijacked AI agents, contested attribution, and stalled recoveries. The forecast addresses trust and resilience challenges as autonomous agents expand attack surfaces and complicate incident response attribution processes. Security teams should review the SentinelLABS analysis to assess exposure from agentic threats and recovery planning gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/",
-    "publishedAt": "2026-12-10T15:37:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sentinellabs-forecasts-2027-agentic-intrusion-thre",
-      "article-bf55d509",
-      "bf55d509",
-      "sentinellabs-forecasts-2027-agentic-intrusion-thre-2d2f2d",
-      "sentinellabs-forecasts-2027-agentic-intrusion-threats"
-    ]
-  },
-  {
-    "slug": "atlassian-vulnerabilities-impact-multiple-products-bb9ef07a",
-    "title": "Atlassian Vulnerabilities Impact Multiple Products",
-    "summary": "Atlassian disclosed multiple vulnerabilities affecting Bamboo, Bitbucket, Confluence, Crowd, Fisheye/Crucible, Jira, and Jira Service Management across various versions. The flaws allow unauthenticated attackers to execute arbitrary code or elevate privileges, though no public exploit is confirmed; affected releases precede specified version thresholds. Administrators should upgrade to the latest patched releases or apply vendor-supplied workarounds as soon as available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
-    "publishedAt": "2026-12-10T15:35:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "atlassian-vulnerabilities-impact-multiple-products",
-      "article-bb9ef07a",
-      "bb9ef07a",
-      "atlassian-vulnerabilities-impact-multiple-products-6e486f"
-    ]
-  },
-  {
-    "slug": "nemesiis-worm-exploits-cve-2026-142748-compromisin-42f78ad8",
-    "title": "NemesIIS Worm Exploits CVE-2026-142748, Compromising Thousands of IIS Servers",
-    "summary": "A self-spreading NemesIIS worm exploited the Microsoft ASP.NET flaw CVE-2026-142748 to compromise over 2,200 IIS servers across 2,000 organizations. The vulnerability permits unauthenticated remote code execution via malformed HTTP requests, enabling attackers to execute arbitrary code, propagate, and exfiltrate data. Microsoft released an out-of-band patch; administrators must apply it immediately and monitor for anomalous traffic to mitigate spread.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-    "publishedAt": "2026-12-10T15:31:31.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-      }
-    ],
-    "aliases": [
-      "nemesiis-worm-exploits-cve-2026-142748-compromisin",
-      "article-42f78ad8",
-      "42f78ad8",
-      "nemesiis-worm-exploits-cve-2026-142748-compromisin-6ddd4c",
-      "nemesiis-worm-exploits-cve-2026-142748-compromising-thousand"
-    ]
-  },
-  {
-    "slug": "lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788",
-    "title": "Lattice Deploys Deno-Based RAT to Windows PCs",
-    "summary": "Lattice uses a Deno-compiled executable to deliver a remote access trojan to Windows PCs, granting attackers full control. The trojan embeds persistence routines and a backdoor listening on a non-standard port, exploiting the lightweight runtime’s cross-platform nature. Defenders should block traffic to the trojan’s command-and-control domain, apply Windows updates, and monitor for anomalous persistence processes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
-    "publishedAt": "2026-12-10T15:27:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lattice-deploys-deno-based-rat-to-windows-pcs",
-      "article-c78e2788",
-      "c78e2788",
-      "lattice-deploys-deno-based-rat-to-windows-pcs-284019"
-    ]
-  },
-  {
-    "slug": "ubuntu-jq-vulnerabilities-enable-code-execution-23d2a44a",
-    "title": "Ubuntu jq Vulnerabilities Enable Code Execution",
-    "summary": "Ubuntu 26.04 LTS's jq utility contains CVE-2026-40612, a flaw that lets attackers trigger denial-of-service or arbitrary code execution via malformed JSON. It results from inadequate recursion depth checks, while related CVEs exploit mishandling of long numerics, large strings, and NaN values. Ubuntu has issued security updates; administrators should install the latest jq package to mitigate these risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9782-1",
-    "publishedAt": "2026-12-10T15:18:19.000Z",
-    "cves": [
-      "CVE-2026-40612"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-jq-vulnerabilities-enable-code-execution",
-      "article-23d2a44a",
-      "23d2a44a",
-      "ubuntu-jq-vulnerabilities-enable-code-execution-7e236c"
     ]
   }
 ];

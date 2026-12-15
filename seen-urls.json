@@ -10093,5 +10093,17 @@
   "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
   "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
   "https://access.redhat.com/errata/RHSA-2026:113700",
-  "https://access.redhat.com/errata/RHSA-2026:113686"
+  "https://access.redhat.com/errata/RHSA-2026:113686",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
+  "https://access.redhat.com/errata/RHSA-2026:116007",
+  "https://access.redhat.com/errata/RHSA-2026:115948",
+  "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
+  "https://ubuntu.com/security/notices/USN-9810-1",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
+  "https://cybersecuritynews.com/firefox-add-ons/",
+  "https://access.redhat.com/errata/RHSA-2026:115020",
+  "https://access.redhat.com/errata/RHSA-2026:115018",
+  "https://ubuntu.com/security/notices/USN-9808-1"
 ]
