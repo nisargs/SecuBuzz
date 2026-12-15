@@ -304,6 +304,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-tvos-27-3-update-a9a0d15e",
+    "title": "Apple Releases tvOS 27.3 Update",
+    "summary": "Apple released tvOS 27.3, version 24K312, as part of routine maintenance. The update includes unspecified fixes and improvements, with no publicly disclosed vulnerabilities or security issues, and is available for all supported devices. Users should download and install the update via the Apple TV settings or the App Store to ensure current security posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214d/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-tvos-27-3-update",
+      "article-a9a0d15e",
+      "a9a0d15e",
+      "apple-releases-tvos-27-3-update-288a34"
+    ]
+  },
+  {
     "slug": "apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a",
     "title": "Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues",
     "summary": "Apple released iOS and iPadOS 27.3 (24C69) to fix security, privacy, and stability vulnerabilities on iPhone and iPad devices worldwide. The update patches multiple firmware bugs and performance regressions that could let attackers exploit device weaknesses or compromise user data. Users should install the patch via Settings or iTunes immediately to maintain security and prevent exploitation.",
@@ -1656,6 +1674,26 @@ export const news: NewsBrief[] = [
       "article-3426dbdb",
       "3426dbdb",
       "malwarebytes-weekly-security-overview-13b914"
+    ]
+  },
+  {
+    "slug": "falcon-blocks-cve-2026-142748-nemesiis-exploit-f615701f",
+    "title": "Falcon Blocks CVE-2026-142748 NemesIIS Exploit",
+    "summary": "Falcon Platform counters the CVE-2026-142748 vulnerability in NemesIIS by detecting malicious traffic patterns targeting the web server. The flaw allows unauthenticated remote code execution via crafted HTTP requests, and public PoC code has been released. CrowdStrike recommends applying the latest Falcon sensor update and enabling the NemesIIS signature set to block malicious requests.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+    "publishedAt": "2026-12-14T08:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "falcon-blocks-cve-2026-142748-nemesiis-exploit",
+      "article-f615701f",
+      "f615701f",
+      "falcon-blocks-cve-2026-142748-nemesiis-exploit-543b2e"
     ]
   },
   {
@@ -9760,47 +9798,6 @@ export const news: NewsBrief[] = [
       "article-4bd19fdf",
       "4bd19fdf",
       "idira-pam-digital-vault-pki-authorization-flaw-7ae305"
-    ]
-  },
-  {
-    "slug": "pan-os-improper-signature-validation-vulnerability-ebe14289",
-    "title": "PAN-OS Improper Signature Validation Vulnerability",
-    "summary": "CVE-2026-0342 reveals an improper signature validation flaw in Palo Alto Networks PAN-OS, enabling attackers to forge valid signatures and bypass authentication mechanisms. The vulnerability allows unauthorized configuration changes and potential remote code execution, with a CVSS score reflecting high severity. Palo Alto Networks has released a patch; administrators should apply the update promptly and validate signature verification settings.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0342",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0342"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pan-os-improper-signature-validation-vulnerability",
-      "article-ebe14289",
-      "ebe14289",
-      "pan-os-improper-signature-validation-vulnerability-7ae305"
-    ]
-  },
-  {
-    "slug": "idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe",
-    "title": "Idira PAM Vulnerability Exposes Improper Authorization",
-    "summary": "Idira PAM Self-Hosted Digital Vault suffers an improper authorization flaw (CVE-2026-0335) that allows authenticated users to access privileged functions beyond their intended scope. The vulnerability arises from insufficient role-based access checks during configuration changes, enabling privilege escalation within the vault management interface. Idira recommends applying the latest patch, enforcing least-privilege roles, and reviewing audit logs for unauthorized changes.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0335",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0335"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-pam-vulnerability-exposes-improper-authoriza",
-      "article-9fdf91fe",
-      "9fdf91fe",
-      "idira-pam-vulnerability-exposes-improper-authoriza-7ae305",
-      "idira-pam-vulnerability-exposes-improper-authorization"
     ]
   }
 ];
