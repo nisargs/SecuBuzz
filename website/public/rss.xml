@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:46:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:45:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming</title>
@@ -50,6 +50,15 @@
       <description><![CDATA[The study surveyed 17,332 professionals worldwide, finding that nearly a third expect budget cuts and hiring restrictions over the next year. 71% believe staffing cuts raise breach risk, while 75% say organizations should be held accountable if a breach follows cuts. Findings underscore the need to maintain adequate staffing to mitigate breach risk, with no technical fix cited.]]></description>
       <pubDate>Tue, 15 Dec 2026 06:00:29 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>GitHub Tools Embrace AI for Attack and Defense</title>
+      <link>https://secubuzz.com/news/github-tools-embrace-ai-for-attack-and-defense-ffe8e320</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-tools-embrace-ai-for-attack-and-defense-ffe8e320</guid>
+      <description><![CDATA[Hack The Box researchers reviewed 6,055 publications from 646 sources, finding supply chain compromise the most studied technique in 2026's ten months. Phishing followed, exploitation of public-facing apps grew fastest, reaching 22.8% of offensive research in October versus 8.8% earlier. Findings emphasize a shift toward AI-enabled tools that use or disrupt AI, highlighting the need for supply-chain and application security.]]></description>
+      <pubDate>Tue, 15 Dec 2026 05:30:40 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/">Help Net Security</source>
       <category>General</category>
     </item>
     <item>
@@ -447,15 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 15:33:19 GMT</pubDate>
       <source url="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents">Dark Reading</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Backups Become Core Security Control for MSPs</title>
-      <link>https://secubuzz.com/news/backups-become-core-security-control-for-msps-62d0b5d8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/backups-become-core-security-control-for-msps-62d0b5d8</guid>
-      <description><![CDATA[Ransomware actors increasingly target backup infrastructure to eliminate recovery options before encrypting systems, exposing MSPs to higher risk. The attack vector exploits the assumption that backups are passive, allowing adversaries to delete or corrupt backup data, thereby preventing post-breach restoration. Kaseya recommends MSPs treat backups as a core security control, integrating prevention, detection, and recovery to maintain client resilience.]]></description>
-      <pubDate>Mon, 14 Dec 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

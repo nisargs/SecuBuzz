@@ -9945,5 +9945,8 @@
   "https://developer.apple.com/news/releases/release-20261214a/",
   "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
   "https://www.cybernewsai.com/blog/cisa-kev-alert-panos-iis-teamcity-fortinet-dec10-exploits",
-  "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/"
+  "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
+  "https://www.cybernewsai.com/blog/cve-2026-140097-vite-dev-server-rce-havoc-c2-kev",
+  "https://www.cybernewsai.com/blog/cve-2026-105519-microsoft-oob-iis-path-desync-rce-kev",
+  "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/"
 ]

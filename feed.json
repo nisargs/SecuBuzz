@@ -81,6 +81,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+    "title": "GitHub Tools Embrace AI for Attack and Defense",
+    "headline": "GitHub Tools Embrace AI for Attack and Defense",
+    "summary": "Hack The Box researchers reviewed 6,055 publications from 646 sources, finding supply chain compromise the most studied technique in 2026's ten months. Phishing followed, exploitation of public-facing apps grew fastest, reaching 22.8% of offensive research in October versus 8.8% earlier. Findings emphasize a shift toward AI-enabled tools that use or disrupt AI, highlighting the need for supply-chain and application security.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-15T05:30:40.000Z",
+    "ingestedAt": "2026-12-15T08:43:06.039Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
     "title": "Current Cybersecurity Job Openings in Germany and India",
@@ -1704,11 +1720,11 @@
   {
     "id": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
     "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-    "title": "CVE-2026-140097: Remote Code Execution Exploited in Vite",
-    "headline": "CVE-2026-140097: Remote Code Execution Exploited in Vite",
-    "summary": "CVE-2026-140097, a remote code execution flaw in Vite, was exploited by attackers before the CVE was publicly disclosed. The vulnerability permits unauthenticated code execution, enabling attackers to deploy backdoors that harvest credentials and tokens. Vite maintainers have released a patch; users must update immediately and monitor for suspicious activity to mitigate risk.",
+    "title": "Vite CVE-2026-140097 Remote Code Execution Exploited, Emergency Patch Issued",
+    "headline": "Vite CVE-2026-140097 Remote Code Execution Exploited, Emergency Patch Issued",
+    "summary": "Vite's CVE-2026-140097, a remote code execution flaw, was exploited by attackers on exposed development servers, compromising AI and cloud key infrastructure. The vulnerability allows arbitrary code execution, enabling attackers to deploy C2 backdoors and steal sensitive keys and tokens. Vite has issued an emergency patch; security teams must upgrade immediately, verify hardening, and monitor for suspicious activity.",
     "category": "CVE",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "publishedAt": "2026-12-14T07:57:25.000Z",
     "ingestedAt": "2026-12-14T11:43:15.601Z",
@@ -1719,6 +1735,10 @@
       {
         "source": "SecurityWeek",
         "sourceUrl": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+      },
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-140097-vite-dev-server-rce-havoc-c2-kev"
       }
     ],
     "cves": [
@@ -3859,9 +3879,9 @@
   {
     "id": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-    "title": "Microsoft Issues Emergency Patch for Exploited IIS Vulnerability",
-    "headline": "Microsoft Issues Emergency Patch for Exploited IIS Vulnerability",
-    "summary": "Microsoft released an emergency patch for IIS after attackers exploited CVE-2026-105519, a path equivalence flaw that bypasses application access controls. The vulnerability, with a CVSS score of 8.1, allows unauthenticated attackers to send crafted requests and potentially access sensitive data. Administrators must apply the Microsoft update immediately and verify that application permissions are correctly enforced to prevent further exploitation.",
+    "title": "Microsoft Issues Emergency Patch for IIS CVE-2026-105519 Path-Desynchronization RCE Vulnerability",
+    "headline": "Microsoft Issues Emergency Patch for IIS CVE-2026-105519 Path-Desynchronization RCE Vulnerability",
+    "summary": "Microsoft released an emergency patch for the IIS path-desynchronization vulnerability CVE-2026-105519 that was actively exploited, affecting all unpatched Windows Server installations. The flaw allows unauthenticated attackers to execute arbitrary code and bypass application access controls, potentially compromising sensitive data. Administrators must apply the update immediately, reboot affected servers, and review logs for signs of compromise to mitigate the high-risk threat.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "Help Net Security",
@@ -3870,7 +3890,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-105519-microsoft-oob-iis-path-desync-rce-kev"
+      }
+    ],
+    "cves": [
+      "CVE-2026-105519"
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:113682",
@@ -8342,22 +8370,5 @@
     "isFutureSkew": false,
     "url": "https://socket.dev/blog/sorona-bug-bounty",
     "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9760-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9760-1",
-    "title": "USN-9760-1: AsyncSSH vulnerability",
-    "headline": "USN-9760-1: AsyncSSH vulnerability",
-    "summary": "If a user or automated system were tricked into downloading files from a malicious or compromised SFTP server, a remote attacker could possibly use this issue to perform a directory traversal attack and write or overwrite arbitrary files with the privileges of the user invoking the program.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-10T05:06:19.000Z",
-    "ingestedAt": "2026-12-10T10:44:26.709Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

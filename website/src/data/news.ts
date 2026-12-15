@@ -104,6 +104,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "github-tools-embrace-ai-for-attack-and-defense-ffe8e320",
+    "title": "GitHub Tools Embrace AI for Attack and Defense",
+    "summary": "Hack The Box researchers reviewed 6,055 publications from 646 sources, finding supply chain compromise the most studied technique in 2026's ten months. Phishing followed, exploitation of public-facing apps grew fastest, reaching 22.8% of offensive research in October versus 8.8% earlier. Findings emphasize a shift toward AI-enabled tools that use or disrupt AI, highlighting the need for supply-chain and application security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+    "publishedAt": "2026-12-15T05:30:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-tools-embrace-ai-for-attack-and-defense",
+      "article-ffe8e320",
+      "ffe8e320",
+      "github-tools-embrace-ai-for-attack-and-defense-74f620"
+    ]
+  },
+  {
     "slug": "current-cybersecurity-job-openings-in-germany-and-bc9143d9",
     "title": "Current Cybersecurity Job Openings in Germany and India",
     "summary": "The post lists current cybersecurity job openings in Germany and India, including roles for Cloud Security Engineer and Privileged Access Management Analyst. Positions require cloud architecture assessment, red/purple team exercises, incident response, forensic analysis, and maintaining threat detection monitoring and runbooks. Employers seek candidates with experience in threat detection, monitoring, runbook maintenance, and on-site deployment of security controls.",
@@ -1995,11 +2013,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cve-2026-140097-remote-code-execution-exploited-in-9201075e",
-    "title": "CVE-2026-140097: Remote Code Execution Exploited in Vite",
-    "summary": "CVE-2026-140097, a remote code execution flaw in Vite, was exploited by attackers before the CVE was publicly disclosed. The vulnerability permits unauthenticated code execution, enabling attackers to deploy backdoors that harvest credentials and tokens. Vite maintainers have released a patch; users must update immediately and monitor for suspicious activity to mitigate risk.",
+    "slug": "vite-cve-2026-140097-remote-code-execution-exploit-b04d4be0",
+    "title": "Vite CVE-2026-140097 Remote Code Execution Exploited, Emergency Patch Issued",
+    "summary": "Vite's CVE-2026-140097, a remote code execution flaw, was exploited by attackers on exposed development servers, compromising AI and cloud key infrastructure. The vulnerability allows arbitrary code execution, enabling attackers to deploy C2 backdoors and steal sensitive keys and tokens. Vite has issued an emergency patch; security teams must upgrade immediately, verify hardening, and monitor for suspicious activity.",
     "category": "CVE",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
     "publishedAt": "2026-12-14T07:57:25.000Z",
@@ -2010,14 +2028,18 @@ export const news: NewsBrief[] = [
       {
         "source": "SecurityWeek",
         "sourceUrl": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+      },
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-140097-vite-dev-server-rce-havoc-c2-kev"
       }
     ],
     "aliases": [
-      "cve-2026-140097-remote-code-execution-exploited-in",
-      "article-9201075e",
-      "9201075e",
-      "cve-2026-140097-remote-code-execution-exploited-in-2adc53",
-      "cve-2026-140097-remote-code-execution-exploited-in-vite"
+      "vite-cve-2026-140097-remote-code-execution-exploit",
+      "article-b04d4be0",
+      "b04d4be0",
+      "vite-cve-2026-140097-remote-code-execution-exploit-2adc53",
+      "vite-cve-2026-140097-remote-code-execution-exploited-emergen"
     ]
   },
   {
@@ -4480,9 +4502,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48",
-    "title": "Microsoft Issues Emergency Patch for Exploited IIS Vulnerability",
-    "summary": "Microsoft released an emergency patch for IIS after attackers exploited CVE-2026-105519, a path equivalence flaw that bypasses application access controls. The vulnerability, with a CVSS score of 8.1, allows unauthenticated attackers to send crafted requests and potentially access sensitive data. Administrators must apply the Microsoft update immediately and verify that application permissions are correctly enforced to prevent further exploitation.",
+    "slug": "microsoft-issues-emergency-patch-for-iis-cve-2026-847e0575",
+    "title": "Microsoft Issues Emergency Patch for IIS CVE-2026-105519 Path-Desynchronization RCE Vulnerability",
+    "summary": "Microsoft released an emergency patch for the IIS path-desynchronization vulnerability CVE-2026-105519 that was actively exploited, affecting all unpatched Windows Server installations. The flaw allows unauthenticated attackers to execute arbitrary code and bypass application access controls, potentially compromising sensitive data. Administrators must apply the update immediately, reboot affected servers, and review logs for signs of compromise to mitigate the high-risk threat.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "Help Net Security",
@@ -4491,13 +4513,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-105519"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-105519-microsoft-oob-iis-path-desync-rce-kev"
+      }
+    ],
     "aliases": [
-      "microsoft-issues-emergency-patch-for-exploited-iis",
-      "article-e1b02f48",
-      "e1b02f48",
-      "microsoft-issues-emergency-patch-for-exploited-iis-20c99f",
-      "microsoft-issues-emergency-patch-for-exploited-iis-vulnerabi"
+      "microsoft-issues-emergency-patch-for-iis-cve-2026",
+      "article-847e0575",
+      "847e0575",
+      "microsoft-issues-emergency-patch-for-iis-cve-2026-20c99f",
+      "microsoft-issues-emergency-patch-for-iis-cve-2026-105519-pat"
     ]
   },
   {
@@ -9752,24 +9779,6 @@ export const news: NewsBrief[] = [
       "article-dd34c441",
       "dd34c441",
       "openjs-eclipse-warn-against-sorona-bug-bounty-725c56"
-    ]
-  },
-  {
-    "slug": "usn-9760-1-asyncssh-vulnerability-872a2e2e",
-    "title": "USN-9760-1: AsyncSSH vulnerability",
-    "summary": "If a user or automated system were tricked into downloading files from a malicious or compromised SFTP server, a remote attacker could possibly use this issue to perform a directory traversal attack and write or overwrite arbitrary files with the privileges of the user invoking the program.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9760-1",
-    "publishedAt": "2026-12-10T05:06:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9760-1-asyncssh-vulnerability",
-      "article-872a2e2e",
-      "872a2e2e",
-      "usn-9760-1-asyncssh-vulnerability-7e245c"
     ]
   }
 ];
