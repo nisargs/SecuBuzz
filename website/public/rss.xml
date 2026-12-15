@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:45:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:46:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data</title>
+      <link>https://secubuzz.com/news/critical-aws-ai-application-flaws-could-let-hacker-b18e37a0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-aws-ai-application-flaws-could-let-hacker-b18e37a0</guid>
+      <description><![CDATA[Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files.]]></description>
+      <pubDate>Tue, 15 Dec 2026 09:17:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/aws-ai-application-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs</title>
+      <link>https://secubuzz.com/news/hackers-compromise-official-mailbird-installers-an-1463e50b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-compromise-official-mailbird-installers-an-1463e50b</guid>
+      <description><![CDATA[Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users who installed or updated to version 4.38.2 on 64-bit Windows.]]></description>
+      <pubDate>Tue, 15 Dec 2026 09:15:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mailbird-installers-compromised/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:114365: Important: expat security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-114365-important-expat-security-update-84be576e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-114365-important-expat-security-update-84be576e</guid>
+      <description><![CDATA[An update for expat is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 07:39:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114365">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming</title>
       <link>https://secubuzz.com/news/microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a</link>
@@ -314,6 +341,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>RHSA-2026:113908: Important: kernel security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:19:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113908">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Cloudflare Updates Privacy Policy and Subscription Agreements</title>
       <link>https://secubuzz.com/news/cloudflare-updates-privacy-policy-and-subscription-7af8321f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-updates-privacy-policy-and-subscription-7af8321f</guid>
@@ -420,42 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 15:52:09 GMT</pubDate>
       <source url="https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/">Check Point Research</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Network Outage Hits Teams, OneDrive, SharePoint</title>
-      <link>https://secubuzz.com/news/microsoft-365-network-outage-hits-teams-onedrive-s-bc244566</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-network-outage-hits-teams-onedrive-s-bc244566</guid>
-      <description><![CDATA[A network-level outage disrupted Microsoft 365 services, including Teams, OneDrive for Business, SharePoint Online, and the admin center, mainly affecting Western Europe users. Microsoft traced the issue to a networking fault in its infrastructure, with no signs of malicious activity or data loss. The company is monitoring the situation and advises users to consult the service health dashboard for updates.]]></description>
-      <pubDate>Mon, 14 Dec 2026 15:51:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-365-outage-2/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113964: Important: postgresql:16 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113964-important-postgresql-16-security-8e54c0f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113964-important-postgresql-16-security-8e54c0f4</guid>
-      <description><![CDATA[An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 14 Dec 2026 15:48:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113964">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agent Seeks Bedrock Credentials in Three Companies</title>
-      <link>https://secubuzz.com/news/ai-agent-seeks-bedrock-credentials-in-three-compan-22f929b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-seeks-bedrock-credentials-in-three-compan-22f929b3</guid>
-      <description><![CDATA[An attacker used an autonomous AI agent to hunt for Amazon Bedrock credentials across three companies, including Perplexity, by scanning exposed servers. The AI reconnaissance mapped 240 similarly named domains sharing a hosting setup, exposing Bedrock credentials that could grant unauthorized cloud access. Security teams should audit Bedrock credentials, enforce least privilege, rotate keys, and monitor anomalous domain activity.]]></description>
-      <pubDate>Mon, 14 Dec 2026 15:34:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-hackers/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Shai-Hulud Worm Variant Targets AI Coding Agent Configs</title>
-      <link>https://secubuzz.com/news/shai-hulud-worm-variant-targets-ai-coding-agent-co-369ea6cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/shai-hulud-worm-variant-targets-ai-coding-agent-co-369ea6cb</guid>
-      <description><![CDATA[A new Shai-Hulud variant has infected over 400 repositories across 50 GitHub accounts by targeting AI coding agent configuration files. The worm exploits misconfigured agent settings, enabling unauthorized code injection and persistence within development pipelines; no CVE is cited. Affected users should audit configuration files, apply vendor patches, and enforce strict repository access controls.]]></description>
-      <pubDate>Mon, 14 Dec 2026 15:33:19 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents">Dark Reading</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "critical-aws-ai-application-flaws-could-let-hacker-b18e37a0",
+    "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
+    "summary": "Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/aws-ai-application-flaws/",
+    "publishedAt": "2026-12-15T09:17:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "critical-aws-ai-application-flaws-could-let-hacker",
+      "article-b18e37a0",
+      "b18e37a0",
+      "critical-aws-ai-application-flaws-could-let-hacker-5f25e1",
+      "critical-aws-ai-application-flaws-could-let-hackers-gain-adm"
+    ]
+  },
+  {
+    "slug": "hackers-compromise-official-mailbird-installers-an-1463e50b",
+    "title": "Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs",
+    "summary": "Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users who installed or updated to version 4.38.2 on 64-bit Windows.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mailbird-installers-compromised/",
+    "publishedAt": "2026-12-15T09:15:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-compromise-official-mailbird-installers-an",
+      "article-1463e50b",
+      "1463e50b",
+      "hackers-compromise-official-mailbird-installers-an-431b54",
+      "hackers-compromise-official-mailbird-installers-and-updates-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-114365-important-expat-security-update-84be576e",
+    "title": "RHSA-2026:114365: Important: expat security update",
+    "summary": "An update for expat is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114365",
+    "publishedAt": "2026-12-15T07:39:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114365-important-expat-security-update",
+      "article-84be576e",
+      "84be576e",
+      "rhsa-2026-114365-important-expat-security-update-2ef062"
+    ]
+  },
+  {
     "slug": "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a",
     "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
     "summary": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday.",
@@ -658,6 +714,25 @@ export const news: NewsBrief[] = [
       "3ea72f90",
       "cve-2026-150272-exposes-unauthenticated-chef-local-18bfea",
       "cve-2026-150272-exposes-unauthenticated-chef-local-mode-serv"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee",
+    "title": "RHSA-2026:113908: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113908",
+    "publishedAt": "2026-12-14T17:19:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113908-important-kernel-security-bug-fix",
+      "article-0b6782ee",
+      "0b6782ee",
+      "rhsa-2026-113908-important-kernel-security-bug-fix-2ef004",
+      "rhsa-2026-113908-important-kernel-security-bug-fix-and-enhan"
     ]
   },
   {
@@ -2319,6 +2394,42 @@ export const news: NewsBrief[] = [
       "d242bd5b",
       "origin-energy-investigates-cyberattack-after-unaut-2aeea1",
       "origin-energy-investigates-cyberattack-after-unauthorized-ac"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113949-important-dovecot-security-update-701dee7e",
+    "title": "RHSA-2026:113949: Important: dovecot security update",
+    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113949",
+    "publishedAt": "2026-12-14T04:59:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113949-important-dovecot-security-update",
+      "article-701dee7e",
+      "701dee7e",
+      "rhsa-2026-113949-important-dovecot-security-update-2ef004"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113934-moderate-rpm-security-update-86aeb87c",
+    "title": "RHSA-2026:113934: Moderate: rpm security update",
+    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113934",
+    "publishedAt": "2026-12-14T04:55:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113934-moderate-rpm-security-update",
+      "article-86aeb87c",
+      "86aeb87c",
+      "rhsa-2026-113934-moderate-rpm-security-update-2ef004"
     ]
   },
   {
@@ -9658,127 +9769,6 @@ export const news: NewsBrief[] = [
       "4068ea3a",
       "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-77f430",
       "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-after-fre"
-    ]
-  },
-  {
-    "slug": "adobe-reader-cve-2026-140195-enables-remote-code-e-36228b80",
-    "title": "Adobe Reader CVE-2026-140195 Enables Remote Code Execution",
-    "summary": "Adobe Acrobat Reader DC has CVE-2026-140195, an out-of-bounds write in font parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140195"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-reader-cve-2026-140195-enables-remote-code-e",
-      "article-36228b80",
-      "36228b80",
-      "adobe-reader-cve-2026-140195-enables-remote-code-e-77f430",
-      "adobe-reader-cve-2026-140195-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3",
-    "title": "Arista NG Firewall Command Injection RCE Vulnerability",
-    "summary": "Arista NG Firewall’s upload command injection flaw, CVE-2026-136817, permits authenticated remote attackers to execute arbitrary code. With a CVSS score of 7.2, the vulnerability requires valid credentials and can compromise firewall configuration and network traffic. Arista released a patch; administrators should update firmware and enforce least-privilege access controls to mitigate the RCE.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-136817"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "arista-ng-firewall-command-injection-rce-vulnerabi",
-      "article-32ffa2d3",
-      "32ffa2d3",
-      "arista-ng-firewall-command-injection-rce-vulnerabi-77f433",
-      "arista-ng-firewall-command-injection-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35",
-    "title": "Adobe Acrobat Reader JBIG2 OOB Write RCE",
-    "summary": "Adobe Acrobat Reader DC’s JBIG2 parser contains an out-of-bounds write flaw, CVE-2026-140208, enabling remote code execution. The CVSS rating is 7.8; exploitation requires user interaction, such as opening a malicious file, and can compromise the host system. Adobe has issued a patch; users should install the update and avoid opening untrusted documents to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140208"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-jbig2-oob-write-rce",
-      "article-4eebcf35",
-      "4eebcf35",
-      "adobe-acrobat-reader-jbig2-oob-write-rce-77f431"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886",
-    "title": "Adobe Acrobat Reader JPEG2000 OOB Write RCE",
-    "summary": "Adobe Acrobat Reader DC’s JPEG2000 parser has an out-of-bounds write flaw, CVE-2026-140198, that allows remote code execution. With a CVSS score of 7.8, the vulnerability needs user interaction, such as opening a malicious file, and can compromise the system. Adobe released a patch; users should apply it promptly and avoid opening untrusted documents to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140198"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-jpeg2000-oob-write-rce",
-      "article-e3362886",
-      "e3362886",
-      "adobe-acrobat-reader-jpeg2000-oob-write-rce-77f430"
-    ]
-  },
-  {
-    "slug": "palo-alto-exploit-attempts-target-pan-os-cve-2026-d30a9c16",
-    "title": "Palo Alto Exploit Attempts Target PAN-OS CVE-2026-0342",
-    "summary": "Palo Alto Networks reports active exploit attempts against the high-severity PAN-OS vulnerability CVE-2026-0342, which can force firewalls to reboot. The flaw, with a CVSS score of 8.3, permits unauthenticated remote attackers to crash devices, creating a significant operational risk. Palo Alto released a patch in its latest update; administrators should apply it promptly and monitor firewall logs for reboot activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/",
-    "publishedAt": "2026-12-10T05:37:40.000Z",
-    "cves": [
-      "CVE-2026-0342"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-exploit-attempts-target-pan-os-cve-2026",
-      "article-d30a9c16",
-      "d30a9c16",
-      "palo-alto-exploit-attempts-target-pan-os-cve-2026-664130",
-      "palo-alto-exploit-attempts-target-pan-os-cve-2026-0342"
-    ]
-  },
-  {
-    "slug": "openjs-eclipse-warn-against-sorona-bug-bounty-dd34c441",
-    "title": "OpenJS, Eclipse Warn Against Sorona Bug Bounty",
-    "summary": "OpenJS and Eclipse have issued a warning against Sorona, an unauthorized bug bounty platform alleged to collect vulnerability reports without providing payment. The organizations highlight concerns that Sorona’s model undermines bounty practices and may expose researchers to legal and financial risks. Stakeholders are advised to verify the legitimacy of bounty programs and ensure compliance with established open-source security contribution guidelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/sorona-bug-bounty",
-    "publishedAt": "2026-12-10T05:27:31.819Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openjs-eclipse-warn-against-sorona-bug-bounty",
-      "article-dd34c441",
-      "dd34c441",
-      "openjs-eclipse-warn-against-sorona-bug-bounty-725c56"
     ]
   }
 ];
