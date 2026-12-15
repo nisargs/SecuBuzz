@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "openai-launches-voice-controlled-desktop-interface-bf314cce",
+    "title": "OpenAI Launches Voice-Controlled Desktop Interface",
+    "summary": "OpenAI launches Skydive, a voice-driven interface that converts spoken or typed commands into real-time desktop actions. The feature uses ChatGPT’s API to parse input and execute system calls, enabling hands-free control without extra hardware. Users activate Skydive via a desktop icon, Dock shortcut, or keyboard trigger, and can disable it by closing the app or revoking permissions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+    "publishedAt": "2026-12-15T11:41:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-launches-voice-controlled-desktop-interface",
+      "article-bf314cce",
+      "bf314cce",
+      "openai-launches-voice-controlled-desktop-interface-7318fe"
+    ]
+  },
+  {
+    "slug": "woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33",
+    "title": "Woolworths Suffers $180M Sales Loss from Cyberattack",
+    "summary": "Australian retailer Woolworths faced a cyberattack that shut down its online store, causing $180 million in sales loss. The outage lasted several days, disrupting e-commerce operations and customer service, though no data breach was confirmed. Woolworths has deployed incident response teams and is collaborating with law enforcement to investigate and restore services.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "publishedAt": "2026-12-15T11:14:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-suffers-180m-sales-loss-from-cyberattac",
+      "article-6b77ca33",
+      "6b77ca33",
+      "woolworths-suffers-180m-sales-loss-from-cyberattac-1d847a",
+      "woolworths-suffers-180m-sales-loss-from-cyberattack"
+    ]
+  },
+  {
     "slug": "apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5",
     "title": "Apple 27.3 Updates Expand Siri AI Personal Data Access",
     "summary": "Apple’s 27.3 update extends Siri’s ability to access personal data across apps like Calendar, Messages, Mail, Safari, Photos. It also adds device-security options and patches flaws that could let malicious apps bypass privacy restrictions to read sensitive data. Install the 27.3 update and audit app permissions to maintain privacy controls.",
@@ -27,6 +64,25 @@ export const news: NewsBrief[] = [
       "c71075b5",
       "apple-27-3-updates-expand-siri-ai-personal-data-ac-788d8b",
       "apple-27-3-updates-expand-siri-ai-personal-data-access"
+    ]
+  },
+  {
+    "slug": "microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322",
+    "title": "Microsoft Alerts on TPM-Free PCs Performance Issues",
+    "summary": "Microsoft warned that PCs lacking a Trusted Platform Module (TPM) 2.0 may experience freezes and performance degradation after installing the 2026 security updates. The issue stems from the updates’ reliance on TPM-based cryptographic functions, causing resource contention on systems without the hardware module. Microsoft recommends installing TPM 2.0 firmware or applying the forthcoming hotpatch to mitigate freezes and restore stability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "publishedAt": "2026-12-15T09:54:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-alerts-on-tpm-free-pcs-performance-issue",
+      "article-5d81f322",
+      "5d81f322",
+      "microsoft-alerts-on-tpm-free-pcs-performance-issue-1f875a",
+      "microsoft-alerts-on-tpm-free-pcs-performance-issues"
     ]
   },
   {
@@ -108,6 +164,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca",
+    "title": "Microsoft Releases Hotpatch for Windows Startup Failures",
+    "summary": "Microsoft issued an emergency hotpatch to fix Windows startup failures on devices that had installed KB5135659, KB5143587, or KB5143900 December 2026 updates. The issue was caused by a corrupted system registry entry that prevented the boot loader from loading critical services. Users should apply the hotpatch immediately or roll back the problematic updates to restore normal boot behavior.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "publishedAt": "2026-12-15T08:47:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-releases-hotpatch-for-windows-startup-fa",
+      "article-7ad3e0ca",
+      "7ad3e0ca",
+      "microsoft-releases-hotpatch-for-windows-startup-fa-4b0844",
+      "microsoft-releases-hotpatch-for-windows-startup-failures"
+    ]
+  },
+  {
+    "slug": "malicious-firefox-extensions-steal-corporate-banki-97041d89",
+    "title": "Malicious Firefox Extensions Steal Corporate Banking Credentials",
+    "summary": "A set of 19 malicious Firefox add-ons, posing as diagnostic tools, targets Banco do Brasil corporate banking customers. Once installed, the extensions harvest banking credentials, session cookies, and one-time codes, exploiting the add-on vector; no CVE is cited but the flaw enables credential theft. Security teams should block the add-ons via the official store and enforce extension whitelisting.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "publishedAt": "2026-12-15T08:46:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malicious-firefox-extensions-steal-corporate-banki",
+      "article-97041d89",
+      "97041d89",
+      "malicious-firefox-extensions-steal-corporate-banki-41bbef",
+      "malicious-firefox-extensions-steal-corporate-banking-credent"
+    ]
+  },
+  {
     "slug": "australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8",
     "title": "Australian Police, Legal Aid, TAFE Breach Exposes 1,600 Identities",
     "summary": "A cyberattack compromised NSW Police, Legal Aid NSW, and TAFE NSW, exposing email addresses and user IDs of about 1,600 students and staff. The breach involved unauthorized access to internal email systems, with no credential theft reported, underscoring weak perimeter controls and lack of MFA. Security teams should review access logs, enforce MFA, and apply timely patches to exposed services.",
@@ -127,6 +221,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "deutz-serdia-update-channel-hijacked-for-password-20cad198",
+    "title": "DEUTZ SerDia Update Channel Hijacked for Password Theft",
+    "summary": "Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool, to deliver password-stealing malware to over 1,000 Windows devices. The flaw replaced legitimate update binaries with malicious payloads, enabling credential theft without user interaction and silently propagating across enterprises. Security teams should verify update signatures, enforce integrity checks, and block the compromised server to stop further infections.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-hackers-hijack-software-updates/",
+    "publishedAt": "2026-12-15T08:21:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deutz-serdia-update-channel-hijacked-for-password",
+      "article-20cad198",
+      "20cad198",
+      "deutz-serdia-update-channel-hijacked-for-password-2a0c93",
+      "deutz-serdia-update-channel-hijacked-for-password-theft"
+    ]
+  },
+  {
     "slug": "israel-conscripts-young-hackers-into-idf-30dd8dd9",
     "title": "Israel Conscripts Young Hackers into IDF",
     "summary": "Israeli youths are conscripted into the IDF for 32 months, creating a pipeline of technically skilled individuals. Alon Noy served about 150 months, illustrating the program’s long-term commitment and depth of training. The IDF’s structured training fosters advanced hacking skills, raising concerns about potential export to adversarial actors and the proliferation of these capabilities.",
@@ -142,6 +255,43 @@ export const news: NewsBrief[] = [
       "article-30dd8dd9",
       "30dd8dd9",
       "israel-conscripts-young-hackers-into-idf-5ec6fa"
+    ]
+  },
+  {
+    "slug": "apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7",
+    "title": "Apple Releases iOS 27.3 Patch for 100+ Security Flaws",
+    "summary": "Apple released iOS 27.3 and iPadOS 27.3, fixing more than 100 security flaws that could allow apps to read sensitive data, record keystrokes, or gain root access. The update also addresses vulnerabilities that could crash apps or expose data, mitigating multiple potential exploitation paths. Users should install the latest OS version to ensure protection against these vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/",
+    "publishedAt": "2026-12-15T07:48:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ios-27-3-patch-for-100-security-fla",
+      "article-dd8d52c7",
+      "dd8d52c7",
+      "apple-releases-ios-27-3-patch-for-100-security-fla-496e62",
+      "apple-releases-ios-27-3-patch-for-100-security-flaws"
+    ]
+  },
+  {
+    "slug": "fig-promotes-secops-as-code-standard-591eac35",
+    "title": "Fig Promotes SecOps-as-Code Standard",
+    "summary": "Fig proposes treating security operations as code, arguing infrastructure reliability is the key metric for investment returns. The company outlines a framework that integrates detection platforms, data pipelines, and toolchains into version-controlled repositories, enabling automated testing and continuous validation. Security teams should adopt 'SecOps-as-Code' to reduce misconfigurations, accelerate incident response, and align operational practices with engineering best practices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/",
+    "publishedAt": "2026-12-15T07:42:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fig-promotes-secops-as-code-standard",
+      "article-591eac35",
+      "591eac35",
+      "fig-promotes-secops-as-code-standard-57126f"
     ]
   },
   {
@@ -363,6 +513,25 @@ export const news: NewsBrief[] = [
       "article-a750d57a",
       "a750d57a",
       "isc-stormcast-briefing-for-dec-15-2026-57dd85"
+    ]
+  },
+  {
+    "slug": "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8",
+    "title": "GitLab Recommends Immediate Upgrade to 19.6.4/19.5.11/19.4.13",
+    "summary": "GitLab released critical patch versions 19.6.4, 19.5.11, and 19.4.13 for its Community and Enterprise Editions, addressing multiple high-severity vulnerabilities. The update includes fixes for bugs that could lead to unauthorized access or code execution, with CVE references publicly disclosed in the issue tracker. Self-managed installations should upgrade immediately to mitigate exploitation risks, while GitLab.com and Dedicated customers are already protected.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "GitLab Security Releases",
+    "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5",
+      "article-686138c8",
+      "686138c8",
+      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-75b002",
+      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-11-19-4-1"
     ]
   },
   {
@@ -2507,6 +2676,42 @@ export const news: NewsBrief[] = [
       "39a2bc85",
       "trustd-mobile-offers-ios-device-and-network-securi-7123ec",
       "trustd-mobile-offers-ios-device-and-network-security"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-json-glib-security-update-ba8e6a12",
+    "title": "Red Hat Issues json-glib Security Update",
+    "summary": "Red Hat issued a json-glib security update for Red Enterprise Linux 7 Extended Lifecycle Support, marking the vulnerabilities as Important. The advisory lists CVE references for each flaw, though no specific CVE is highlighted in the title; the update addresses potential memory corruption and denial-of-service issues. Users should install the json-glib update to prevent exploitation of these vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113960",
+    "publishedAt": "2026-12-14T05:26:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-json-glib-security-update",
+      "article-ba8e6a12",
+      "ba8e6a12",
+      "red-hat-issues-json-glib-security-update-2ef004"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-podman-security-update-f6d4c0e7",
+    "title": "Red Hat Issues Podman Security Update",
+    "summary": "Red Hat released a podman security update for Red Enterprise Linux 9, addressing multiple vulnerabilities with an Important security impact rating. The advisory references CVE identifiers for each flaw, but no specific CVE is named in the title; the update mitigates potential privilege escalation and code execution risks. Administrators should apply the podman update immediately to secure container environments.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113952",
+    "publishedAt": "2026-12-14T05:26:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-podman-security-update",
+      "article-f6d4c0e7",
+      "f6d4c0e7",
+      "red-hat-issues-podman-security-update-2ef004"
     ]
   },
   {
@@ -9528,226 +9733,6 @@ export const news: NewsBrief[] = [
       "b8a48f6e",
       "fortinet-exploits-cve-2026-147577-in-fortimanager-4fc3d5",
       "fortinet-exploits-cve-2026-147577-in-fortimanager-analyzer"
-    ]
-  },
-  {
-    "slug": "ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550",
-    "title": "AI-Generated CUDA Kernels Still Unsafe After Tests",
-    "summary": "Eight AI models produced CUDA kernels for NVIDIA GPUs, and 5.9% of 2,876 accepted kernels violated memory safety by reading beyond buffer bounds, accessing unwritten memory, or allowing thread data races. These unsafe kernels could cause memory corruption or unpredictable execution in GPU workloads.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
-    "publishedAt": "2026-12-10T06:30:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-generated-cuda-kernels-still-unsafe-after-tests",
-      "article-63dd5550",
-      "63dd5550",
-      "ai-generated-cuda-kernels-still-unsafe-after-tests-2479a3"
-    ]
-  },
-  {
-    "slug": "f5-warns-of-two-actively-exploited-flaws-including-f0860398",
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-    "publishedAt": "2026-12-10T06:25:53.000Z",
-    "cves": [
-      "CVE-2026-144435"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "f5-warns-of-two-actively-exploited-flaws-including",
-      "article-f0860398",
-      "f0860398",
-      "f5-warns-of-two-actively-exploited-flaws-including-3b9f23",
-      "f5-warns-of-two-actively-exploited-flaws-including-critical-"
-    ]
-  },
-  {
-    "slug": "adaptive-vendor-reviews-address-evolving-third-par-8a05f94b",
-    "title": "Adaptive Vendor Reviews Address Evolving Third-Party Security Risks",
-    "summary": "Static point-in-time third-party risk management programs fail to protect organizations as vendor deployment scopes and security posture change over time. Initial procurement approvals quickly drift out of date, creating unmonitored operational exposures whenever vendor permissions or integration architectures expand. Security teams must adopt a four-step continuous risk assessment strategy to update vendor profiles dynamically as usage environments evolve.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
-    "publishedAt": "2026-12-10T06:00:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adaptive-vendor-reviews-address-evolving-third-par",
-      "article-8a05f94b",
-      "8a05f94b",
-      "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
-      "adaptive-vendor-reviews-address-evolving-third-party-securit"
-    ]
-  },
-  {
-    "slug": "vapor-panda-s-artex-campaign-continues-globally-99d2d1d5",
-    "title": "VAPOR PANDA’s ARTEX Campaign Continues Globally",
-    "summary": "VAPOR PANDA’s ARTEX campaign remains active worldwide, with new intelligence revealing additional tactics and targets. The campaign’s methods evolve, but no public exploit or vulnerability has been disclosed in the latest findings. Defenders should update threat intelligence feeds, monitor for ARTEX indicators, enforce standard phishing defenses, and maintain multi-factor authentication.",
-    "category": "Nation State",
-    "severity": "MEDIUM",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vapor-panda-s-artex-campaign-continues-globally",
-      "article-99d2d1d5",
-      "99d2d1d5",
-      "vapor-panda-s-artex-campaign-continues-globally-5338ed"
-    ]
-  },
-  {
-    "slug": "openclaw-reveals-limits-of-llm-self-security-e5b2d948",
-    "title": "OpenClaw Reveals Limits of LLM Self-Security",
-    "summary": "CrowdStrike’s OpenClaw research demonstrates that large language models cannot fully enforce security policies on their own. The study shows that LLMs can misinterpret policy constraints, generate unsafe code, and fail to detect malicious inputs, exposing gaps in automated defense mechanisms. Security teams should supplement LLM-based controls with human oversight, rigorous testing, and complementary rule-based systems to mitigate these limitations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openclaw-reveals-limits-of-llm-self-security",
-      "article-e5b2d948",
-      "e5b2d948",
-      "openclaw-reveals-limits-of-llm-self-security-5805d8"
-    ]
-  },
-  {
-    "slug": "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de-6e33b390",
-    "title": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149722.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149722"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de",
-      "article-6e33b390",
-      "6e33b390",
-      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de-77f434",
-      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-dereference-"
-    ]
-  },
-  {
-    "slug": "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc-43dbb136",
-    "title": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149720.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149720"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc",
-      "article-43dbb136",
-      "43dbb136",
-      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc-77f434",
-      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-accessory-pro"
-    ]
-  },
-  {
-    "slug": "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc-190db2e8",
-    "title": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149719.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149719"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc",
-      "article-190db2e8",
-      "190db2e8",
-      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc-77f433",
-      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-accessory-pro"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-28ed5497",
-    "title": "Philips Hue Bridge Pro RCE Stack Overflow CVE-2026-149724",
-    "summary": "A stack-based buffer overflow in Philips Hue Bridge Pro allows network-adjacent attackers to execute arbitrary code. The flaw, identified as CVE-2026-149724, requires authentication but can be bypassed, granting attackers full control with a CVSS score of 8.0; no public exploit reported. A patch is available; administrators should update firmware and enforce strong authentication to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149724"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026",
-      "article-28ed5497",
-      "28ed5497",
-      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-77f434",
-      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-149724"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-homekit-auth-bypass-cve-2026-14-2411208a",
-    "title": "Philips Hue Bridge HomeKit Auth Bypass CVE-2026-149721",
-    "summary": "An authentication bypass in Philips Hue Bridge HomeKit permits attackers to access the device without credentials. The vulnerability, CVE-2026-149721, has a CVSS score of 8.1 and allows network-adjacent attackers to control the bridge, potentially exposing connected smart home devices. A firmware update is available; users should apply the patch and disable HomeKit access if not needed.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149721"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-homekit-auth-bypass-cve-2026-14",
-      "article-2411208a",
-      "2411208a",
-      "philips-hue-bridge-homekit-auth-bypass-cve-2026-14-77f434",
-      "philips-hue-bridge-homekit-auth-bypass-cve-2026-149721"
-    ]
-  },
-  {
-    "slug": "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope-b4746009",
-    "title": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The following CVEs are assigned: CVE-2026-149733.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149733"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope",
-      "article-b4746009",
-      "b4746009",
-      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope-77f437",
-      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-improper-handling"
     ]
   }
 ];

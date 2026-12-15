@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:21:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:46:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI Launches Voice-Controlled Desktop Interface</title>
+      <link>https://secubuzz.com/news/openai-launches-voice-controlled-desktop-interface-bf314cce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openai-launches-voice-controlled-desktop-interface-bf314cce</guid>
+      <description><![CDATA[OpenAI launches Skydive, a voice-driven interface that converts spoken or typed commands into real-time desktop actions. The feature uses ChatGPT’s API to parse input and execute system calls, enabling hands-free control without extra hardware. Users activate Skydive via a desktop icon, Dock shortcut, or keyboard trigger, and can disable it by closing the app or revoking permissions.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:41:15 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Woolworths Suffers $180M Sales Loss from Cyberattack</title>
+      <link>https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</guid>
+      <description><![CDATA[Australian retailer Woolworths faced a cyberattack that shut down its online store, causing $180 million in sales loss. The outage lasted several days, disrupting e-commerce operations and customer service, though no data breach was confirmed. Woolworths has deployed incident response teams and is collaborating with law enforcement to investigate and restore services.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:14:19 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Apple 27.3 Updates Expand Siri AI Personal Data Access</title>
       <link>https://secubuzz.com/news/apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5</link>
@@ -14,6 +32,15 @@
       <description><![CDATA[Apple’s 27.3 update extends Siri’s ability to access personal data across apps like Calendar, Messages, Mail, Safari, Photos. It also adds device-security options and patches flaws that could let malicious apps bypass privacy restrictions to read sensitive data. Install the 27.3 update and audit app permissions to maintain privacy controls.]]></description>
       <pubDate>Tue, 15 Dec 2026 10:06:47 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Alerts on TPM-Free PCs Performance Issues</title>
+      <link>https://secubuzz.com/news/microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322</guid>
+      <description><![CDATA[Microsoft warned that PCs lacking a Trusted Platform Module (TPM) 2.0 may experience freezes and performance degradation after installing the 2026 security updates. The issue stems from the updates’ reliance on TPM-based cryptographic functions, causing resource contention on systems without the hardware module. Microsoft recommends installing TPM 2.0 firmware or applying the forthcoming hotpatch to mitigate freezes and restore stability.]]></description>
+      <pubDate>Tue, 15 Dec 2026 09:54:27 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/">BleepingComputer</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -53,6 +80,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Microsoft Releases Hotpatch for Windows Startup Failures</title>
+      <link>https://secubuzz.com/news/microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca</guid>
+      <description><![CDATA[Microsoft issued an emergency hotpatch to fix Windows startup failures on devices that had installed KB5135659, KB5143587, or KB5143900 December 2026 updates. The issue was caused by a corrupted system registry entry that prevented the boot loader from loading critical services. Users should apply the hotpatch immediately or roll back the problematic updates to restore normal boot behavior.]]></description>
+      <pubDate>Tue, 15 Dec 2026 08:47:51 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Malicious Firefox Extensions Steal Corporate Banking Credentials</title>
+      <link>https://secubuzz.com/news/malicious-firefox-extensions-steal-corporate-banki-97041d89</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malicious-firefox-extensions-steal-corporate-banki-97041d89</guid>
+      <description><![CDATA[A set of 19 malicious Firefox add-ons, posing as diagnostic tools, targets Banco do Brasil corporate banking customers. Once installed, the extensions harvest banking credentials, session cookies, and one-time codes, exploiting the add-on vector; no CVE is cited but the flaw enables credential theft. Security teams should block the add-ons via the official store and enforce extension whitelisting.]]></description>
+      <pubDate>Tue, 15 Dec 2026 08:46:42 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Australian Police, Legal Aid, TAFE Breach Exposes 1,600 Identities</title>
       <link>https://secubuzz.com/news/australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8</guid>
@@ -62,12 +107,39 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>DEUTZ SerDia Update Channel Hijacked for Password Theft</title>
+      <link>https://secubuzz.com/news/deutz-serdia-update-channel-hijacked-for-password-20cad198</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deutz-serdia-update-channel-hijacked-for-password-20cad198</guid>
+      <description><![CDATA[Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool, to deliver password-stealing malware to over 1,000 Windows devices. The flaw replaced legitimate update binaries with malicious payloads, enabling credential theft without user interaction and silently propagating across enterprises. Security teams should verify update signatures, enforce integrity checks, and block the compromised server to stop further infections.]]></description>
+      <pubDate>Tue, 15 Dec 2026 08:21:50 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-hackers-hijack-software-updates/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Israel Conscripts Young Hackers into IDF</title>
       <link>https://secubuzz.com/news/israel-conscripts-young-hackers-into-idf-30dd8dd9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/israel-conscripts-young-hackers-into-idf-30dd8dd9</guid>
       <description><![CDATA[Israeli youths are conscripted into the IDF for 32 months, creating a pipeline of technically skilled individuals. Alon Noy served about 150 months, illustrating the program’s long-term commitment and depth of training. The IDF’s structured training fosters advanced hacking skills, raising concerns about potential export to adversarial actors and the proliferation of these capabilities.]]></description>
       <pubDate>Tue, 15 Dec 2026 07:56:38 GMT</pubDate>
       <source url="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases iOS 27.3 Patch for 100+ Security Flaws</title>
+      <link>https://secubuzz.com/news/apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7</guid>
+      <description><![CDATA[Apple released iOS 27.3 and iPadOS 27.3, fixing more than 100 security flaws that could allow apps to read sensitive data, record keystrokes, or gain root access. The update also addresses vulnerabilities that could crash apps or expose data, mitigating multiple potential exploitation paths. Users should install the latest OS version to ensure protection against these vulnerabilities.]]></description>
+      <pubDate>Tue, 15 Dec 2026 07:48:26 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Fig Promotes SecOps-as-Code Standard</title>
+      <link>https://secubuzz.com/news/fig-promotes-secops-as-code-standard-591eac35</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fig-promotes-secops-as-code-standard-591eac35</guid>
+      <description><![CDATA[Fig proposes treating security operations as code, arguing infrastructure reliability is the key metric for investment returns. The company outlines a framework that integrates detection platforms, data pipelines, and toolchains into version-controlled repositories, enabling automated testing and continuous validation. Security teams should adopt 'SecOps-as-Code' to reduce misconfigurations, accelerate incident response, and align operational practices with engineering best practices.]]></description>
+      <pubDate>Tue, 15 Dec 2026 07:42:35 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/">Help Net Security</source>
       <category>General</category>
     </item>
     <item>
@@ -177,6 +249,15 @@
       <pubDate>Tue, 15 Dec 2026 02:00:03 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33624">SANS Internet Storm Center</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>GitLab Recommends Immediate Upgrade to 19.6.4/19.5.11/19.4.13</title>
+      <link>https://secubuzz.com/news/gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8</guid>
+      <description><![CDATA[GitLab released critical patch versions 19.6.4, 19.5.11, and 19.4.13 for its Community and Enterprise Editions, addressing multiple high-severity vulnerabilities. The update includes fixes for bugs that could lead to unauthorized access or code execution, with CVE references publicly disclosed in the issue tracker. Self-managed installations should upgrade immediately to mitigate exploitation risks, while GitLab.com and Dedicated customers are already protected.]]></description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/">GitLab Security Releases</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>New Booba Extortion Group Targets Healthcare</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <source url="https://developer.apple.com/news/releases/release-20261214b/">Apple Security Updates</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Apple Issues Routine visionOS 27.3 Update</title>
-      <link>https://secubuzz.com/news/apple-issues-routine-visionos-27-3-update-8a808a54</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-issues-routine-visionos-27-3-update-8a808a54</guid>
-      <description><![CDATA[Apple released visionOS 27.3, a routine update for its mixed-reality platform. The update includes minor bug fixes, performance improvements, and kernel module updates, with no publicly disclosed security flaws or CVEs, and refines the rendering pipeline to reduce latency and improve frame consistency. Users should install the update via the system settings to maintain compatibility and stability.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214c/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases tvOS 27.3 Update</title>
-      <link>https://secubuzz.com/news/apple-releases-tvos-27-3-update-a9a0d15e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-tvos-27-3-update-a9a0d15e</guid>
-      <description><![CDATA[Apple released tvOS 27.3, version 24K312, as part of routine maintenance. The update includes unspecified fixes and improvements, with no publicly disclosed vulnerabilities or security issues, and is available for all supported devices. Users should download and install the update via the Apple TV settings or the App Store to ensure current security posture.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214d/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues</title>
-      <link>https://secubuzz.com/news/apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a</guid>
-      <description><![CDATA[Apple released iOS and iPadOS 27.3 (24C69) to fix security, privacy, and stability vulnerabilities on iPhone and iPad devices worldwide. The update patches multiple firmware bugs and performance regressions that could let attackers exploit device weaknesses or compromise user data. Users should install the patch via Settings or iTunes immediately to maintain security and prevent exploitation.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214g/">Apple Security Updates</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fake Ukrainian Dating App Steals Android Photos, Hijacks PCs</title>
-      <link>https://secubuzz.com/news/fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c</guid>
-      <description><![CDATA[A counterfeit Ukrainian dating app, 'Ukrainian Queens', distributed a malicious Android app and a Windows executable. The Android payload, CamelSpy, exfiltrates photos, contacts, and call logs after user consent; the Windows backdoor allows remote command execution. Users should uninstall the app, delete the Windows file, run anti-malware scans, and security teams must block the domain.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:57:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-ukrainian-dating-app/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server</title>
-      <link>https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</guid>
-      <description><![CDATA[CVE-2026-150272 shows that the AWS-ApplyChefRecipes document can start a Chef local mode server without authentication during a run. The unauthenticated server allows a local user on Linux or Windows instances to execute code as root, affecting Chef Client 11 and 12 pre-2026-11-03. Apply the latest Chef Client updates and review Systems Manager document settings to block unauthorized code execution.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:54:16 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113908: Important: kernel security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:19:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113908">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cloudflare Updates Privacy Policy and Subscription Agreements</title>
-      <link>https://secubuzz.com/news/cloudflare-updates-privacy-policy-and-subscription-7af8321f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-updates-privacy-policy-and-subscription-7af8321f</guid>
-      <description><![CDATA[Cloudflare has revised its privacy policy and subscription agreements to clarify how real-time defenses are powered amid AI-driven attacks that move in minutes. The updates maintain customer privacy commitments while detailing the mechanisms behind Cloudflare’s automated threat mitigation. Security teams should review the new agreements and adjust compliance processes accordingly to align with the updated privacy framework.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:16:25 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/terms-and-privacy-policy-update/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Schneier Announces Upcoming Speaking Engagements</title>
-      <link>https://secubuzz.com/news/schneier-announces-upcoming-speaking-engagements-dd79d7c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/schneier-announces-upcoming-speaking-engagements-dd79d7c4</guid>
-      <description><![CDATA[Bruce Schneier will speak at Capricon 47 in Chicago on January 29, 2027, addressing security professionals. The event is part of a broader conference series, featuring sessions that cover emerging threats, defensive strategies, and policy implications. Attendees can view the full schedule and session details on the official Capricon website, ensuring up-to-date information.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:09:37 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Law Enforcement Disrupts Akira Ransomware Gang</title>
-      <link>https://secubuzz.com/news/law-enforcement-disrupts-akira-ransomware-gang-34f1fe1e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/law-enforcement-disrupts-akira-ransomware-gang-34f1fe1e</guid>
-      <description><![CDATA[International law enforcement operation disrupted Akira ransomware gang, a prominent cybercrime group active since 2023. The gang had leveraged compromised infrastructure and data exfiltration tactics, but the coordinated operation severed their command and control servers, halting extortion campaigns. Authorities seized servers and assets; law enforcement recommends monitoring for residual infrastructure and updating incident response playbooks.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:09:00 GMT</pubDate>
-      <source url="https://therecord.media/akira-ransomware-takedown">The Record</source>
-      <category>Ransomware</category>
     </item>
   </channel>
 </rss>
