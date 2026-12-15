@@ -304,6 +304,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-issues-routine-visionos-27-3-update-8a808a54",
+    "title": "Apple Issues Routine visionOS 27.3 Update",
+    "summary": "Apple released visionOS 27.3, a routine update for its mixed-reality platform. The update includes minor bug fixes, performance improvements, and kernel module updates, with no publicly disclosed security flaws or CVEs, and refines the rendering pipeline to reduce latency and improve frame consistency. Users should install the update via the system settings to maintain compatibility and stability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214c/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-issues-routine-visionos-27-3-update",
+      "article-8a808a54",
+      "8a808a54",
+      "apple-issues-routine-visionos-27-3-update-288a34"
+    ]
+  },
+  {
     "slug": "apple-releases-tvos-27-3-update-a9a0d15e",
     "title": "Apple Releases tvOS 27.3 Update",
     "summary": "Apple released tvOS 27.3, version 24K312, as part of routine maintenance. The update includes unspecified fixes and improvements, with no publicly disclosed vulnerabilities or security issues, and is available for all supported devices. Users should download and install the update via the Apple TV settings or the App Store to ensure current security posture.",
@@ -9778,26 +9796,6 @@ export const news: NewsBrief[] = [
       "dc3b557f",
       "palo-alto-discloses-idira-pam-authorization-flaw-c-7ae305",
       "palo-alto-discloses-idira-pam-authorization-flaw-cve-2026-03"
-    ]
-  },
-  {
-    "slug": "idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf",
-    "title": "Idira PAM Digital Vault PKI Authorization Flaw",
-    "summary": "CVE-2026-0334 exposes an improper authorization flaw in Idira PAM Self-Hosted Digital Vault’s PKI implementation, allowing attackers to bypass authentication controls. The vulnerability permits unauthorized elevation of privileges and potential data exfiltration, with a CVSS score indicating medium severity. Idira has issued a patch; security teams should apply the update immediately and verify PKI configuration integrity.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0334",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0334"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-pam-digital-vault-pki-authorization-flaw",
-      "article-4bd19fdf",
-      "4bd19fdf",
-      "idira-pam-digital-vault-pki-authorization-flaw-7ae305"
     ]
   }
 ];
