@@ -11,6 +11,198 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276",
+    "title": "Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)",
+    "summary": "Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/",
+    "publishedAt": "2026-12-15T15:30:38.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-nemesiis-vulnerability-cve-2026",
+      "article-c40d6276",
+      "c40d6276",
+      "microsoft-patches-nemesiis-vulnerability-cve-2026-770114",
+      "microsoft-patches-nemesiis-vulnerability-cve-2026-142748"
+    ]
+  },
+  {
+    "slug": "new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b",
+    "title": "New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild",
+    "summary": "A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to exploit them, and reports successful infections. ESET disclosed the worm on December 14, six days after Microsoft released a fix.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/",
+    "publishedAt": "2026-12-15T14:36:25.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "new-self-spreading-worm-exploiting-nemesiis-vulner",
+      "article-5898ac7b",
+      "5898ac7b",
+      "new-self-spreading-worm-exploiting-nemesiis-vulner-1e40f1",
+      "new-self-spreading-worm-exploiting-nemesiis-vulnerability-in"
+    ]
+  },
+  {
+    "slug": "kaspersky-deploys-ml-to-spot-lateral-movement-c487f321",
+    "title": "Kaspersky Deploys ML to Spot Lateral Movement",
+    "summary": "Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-helps-detect-hackers/",
+    "publishedAt": "2026-12-15T14:25:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kaspersky-deploys-ml-to-spot-lateral-movement",
+      "article-c487f321",
+      "c487f321",
+      "kaspersky-deploys-ml-to-spot-lateral-movement-58252d"
+    ]
+  },
+  {
+    "slug": "pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa",
+    "title": "PKWARE Provides Free Quantum-Safe Data Exposure Map",
+    "summary": "PKWARE announced a free data exposure map that identifies the most sensitive information and applies post-quantum algorithms to protect it across endpoints, file servers, SharePoint, and mainframes. The tool automates policy enforcement, moving encryption keys to secure locations while safeguarding the data itself wherever it travels. Organizations can adopt PKWARE’s solution to accelerate quantum-readiness without manual key management.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+    "publishedAt": "2026-12-15T14:10:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pkware-provides-free-quantum-safe-data-exposure-ma",
+      "article-c00e09aa",
+      "c00e09aa",
+      "pkware-provides-free-quantum-safe-data-exposure-ma-44f506",
+      "pkware-provides-free-quantum-safe-data-exposure-map"
+    ]
+  },
+  {
+    "slug": "aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f",
+    "title": "Aviatrix Enables Post-Quantum Encryption by Default",
+    "summary": "Aviatrix released Cloud Native Security Fabric 10.2, which automatically applies hybrid post-quantum key exchange to all cloud, inter-cloud, and edge connections. The fabric enforces workload boundaries, encrypts every traffic path, and centralizes crypto agility, allowing customers to switch algorithms from a single console. Organizations should upgrade to 10.2 to ensure quantum-safe communications across their environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
+    "publishedAt": "2026-12-15T14:03:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aviatrix-enables-post-quantum-encryption-by-defaul",
+      "article-1f6c1d8f",
+      "1f6c1d8f",
+      "aviatrix-enables-post-quantum-encryption-by-defaul-55afd9",
+      "aviatrix-enables-post-quantum-encryption-by-default"
+    ]
+  },
+  {
+    "slug": "act-security-finds-bidirectional-upload-flaw-in-s3-743f3022",
+    "title": "Act Security Finds Bidirectional Upload Flaw in S3 Storage",
+    "summary": "Act Security identified the PickBucket vulnerability affecting over 30 S3-compatible storage systems. The flaw permits users to retrieve data through upload links, reversing intended one-way access and enabling unauthorized data exfiltration. Affected vendors should apply the published patches or restrict upload link permissions; security teams must audit critical access controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+    "publishedAt": "2026-12-15T14:00:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "act-security-finds-bidirectional-upload-flaw-in-s3",
+      "article-743f3022",
+      "743f3022",
+      "act-security-finds-bidirectional-upload-flaw-in-s3-454ab5",
+      "act-security-finds-bidirectional-upload-flaw-in-s3-storage"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-emergency-patch-for-boot-failure-0fae5930",
+    "title": "Microsoft Issues Emergency Patch for Boot Failure Hotpatch",
+    "summary": "Microsoft identified a boot failure triggered by its December 14, 2026 hotpatch, causing error 0xC0000428 on some enterprise PCs. The flaw prevented system startup but was limited to a few internal devices, with no external exploitation reports. Microsoft released an emergency hotpatch to restore boot functionality and advised all users to apply the update immediately.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-windows-updates/",
+    "publishedAt": "2026-12-15T13:59:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-emergency-patch-for-boot-failure",
+      "article-0fae5930",
+      "0fae5930",
+      "microsoft-issues-emergency-patch-for-boot-failure-2851e3",
+      "microsoft-issues-emergency-patch-for-boot-failure-hotpatch"
+    ]
+  },
+  {
+    "slug": "apple-releases-december-2026-os-patch-update-fb4774d8",
+    "title": "Apple Releases December 2026 OS Patch Update",
+    "summary": "Apple issued a December 2026 operating-system update addressing 331 vulnerabilities across its ecosystem. The patch does not contain any vulnerabilities reported as actively exploited, and no zero-day exploits were disclosed at release. Users should install the update immediately for all users to mitigate the identified weaknesses and maintain system security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33626",
+    "publishedAt": "2026-12-15T13:33:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-december-2026-os-patch-update",
+      "article-fb4774d8",
+      "fb4774d8",
+      "apple-releases-december-2026-os-patch-update-57dd85"
+    ]
+  },
+  {
+    "slug": "insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6",
+    "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+    "summary": "MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/metlife-data-breach/",
+    "publishedAt": "2026-12-15T13:27:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "insurance-gaint-metlife-confirms-data-breach-expos",
+      "article-31b56cc6",
+      "31b56cc6",
+      "insurance-gaint-metlife-confirms-data-breach-expos-3302bc",
+      "insurance-gaint-metlife-confirms-data-breach-exposing-inform"
+    ]
+  },
+  {
+    "slug": "woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6",
+    "title": "Woolworths Breach Halts Online Shopping, Empty Shelves",
+    "summary": "A cyberattack on Woolworths disrupted online shopping services and caused physical store shelves to be emptied across Australia. The breach exploited vulnerabilities in the retailer’s e-commerce platform, leading to denial of service and potential data compromise, though no customer data leaks were confirmed. Woolworths is investigating the incident, has restored services, and is tightening security controls on its online infrastructure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+    "publishedAt": "2026-12-15T13:24:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-breach-halts-online-shopping-empty-shel",
+      "article-cbe24ef6",
+      "cbe24ef6",
+      "woolworths-breach-halts-online-shopping-empty-shel-235a27",
+      "woolworths-breach-halts-online-shopping-empty-shelves"
+    ]
+  },
+  {
     "slug": "eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790",
     "title": "EU Sanctions Iranian Hackers for Refrigerator Attacks",
     "summary": "The EU sanctioned three individuals and an IRGC cyber unit for supermarket refrigerator attacks on EU territory. The attacks targeted refrigeration systems to disrupt supply chains, with no reported data exfiltration or system compromise. Sanctions aim to deter future state-sponsored supply-chain attacks; affected entities should monitor threat activity and enforce supply-chain security controls.",
@@ -888,6 +1080,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9804-1-sudo-vulnerabilities-36ca46af",
+    "title": "USN-9804-1: Sudo vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2015-8239) It was discovered that the Sudo log server (sudo_logsrvd) did not properly handle restarted I/O log sessions when exit logging was enabled. A remote attacker could possibly use this issue to cause the Sudo log server to crash, resulting in a denial of service, or prevent command exit events from being logged.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9804-1",
+    "publishedAt": "2026-12-15T00:38:03.000Z",
+    "cves": [
+      "CVE-2015-8239",
+      "CVE-2026-149763",
+      "CVE-2026-150135"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9804-1-sudo-vulnerabilities",
+      "article-36ca46af",
+      "36ca46af",
+      "usn-9804-1-sudo-vulnerabilities-7e18f0"
+    ]
+  },
+  {
     "slug": "cisco-fmc-exploited-by-cyclops-blink-backdoor-837026a1",
     "title": "Cisco FMC Exploited by Cyclops Blink Backdoor",
     "summary": "Cisco FMC devices were compromised by the Cyclops Blink backdoor, granting attackers privileged access for internal reconnaissance. The flaw stems from missing authentication in the FMC interface, enabling remote code execution and credential theft, and has been actively exploited. Cisco issued an out-of-band patch; operators should update FMC firmware, disable unused services, and monitor traffic for anomalies.",
@@ -1078,6 +1292,24 @@ export const news: NewsBrief[] = [
       "c33b067f",
       "python-fastcore-library-vulnerability-unpatched-af-1035c1",
       "python-fastcore-library-vulnerability-unpatched-after-disclo"
+    ]
+  },
+  {
+    "slug": "usn-9801-1-openrefine-vulnerability-cd4bf367",
+    "title": "USN-9801-1: OpenRefine vulnerability",
+    "summary": "It was discovered that OpenRefine did not properly restrict the URL protocols allowed when creating a project from a URL. An attacker could possibly use this issue to perform server-side request forgery attacks and obtain sensitive information.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9801-1",
+    "publishedAt": "2026-12-14T19:27:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9801-1-openrefine-vulnerability",
+      "article-cd4bf367",
+      "cd4bf367",
+      "usn-9801-1-openrefine-vulnerability-7e18fb"
     ]
   },
   {
@@ -1441,6 +1673,43 @@ export const news: NewsBrief[] = [
       "3ea72f90",
       "cve-2026-150272-exposes-unauthenticated-chef-local-18bfea",
       "cve-2026-150272-exposes-unauthenticated-chef-local-mode-serv"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-114108-important-libfontenc-security-upd-854eaf00",
+    "title": "RHSA-2026:114108: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114108",
+    "publishedAt": "2026-12-14T17:32:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114108-important-libfontenc-security-upd",
+      "article-854eaf00",
+      "854eaf00",
+      "rhsa-2026-114108-important-libfontenc-security-upd-2ef05a",
+      "rhsa-2026-114108-important-libfontenc-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-libfontenc-security-update-fb7d92eb",
+    "title": "Red Hat Releases libfontenc Security Update",
+    "summary": "Red Hat released a security update for libfontenc on RHEL 9.8 EUS, fixing vulnerabilities that could enable local privilege escalation. The update is rated Important, with CVSS base scores available via CVE links, indicating moderate to high severity. Red Hat recommends applying the patch immediately; no work-arounds exist, so administrators should update libfontenc to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114055",
+    "publishedAt": "2026-12-14T17:30:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-libfontenc-security-update",
+      "article-fb7d92eb",
+      "fb7d92eb",
+      "red-hat-releases-libfontenc-security-update-2ef057"
     ]
   },
   {
@@ -3052,6 +3321,43 @@ export const news: NewsBrief[] = [
       "c842bc31",
       "job-seekers-avoid-questions-that-shield-them-from-6f3ec6",
       "job-seekers-avoid-questions-that-shield-them-from-scams"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113940-important-xorg-x11-server-securit-c7f626d4",
+    "title": "RHSA-2026:113940: Important: xorg-x11-server security update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113940",
+    "publishedAt": "2026-12-14T05:56:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113940-important-xorg-x11-server-securit",
+      "article-c7f626d4",
+      "c7f626d4",
+      "rhsa-2026-113940-important-xorg-x11-server-securit-2ef004",
+      "rhsa-2026-113940-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113971-important-openssh-security-update-d8be0342",
+    "title": "RHSA-2026:113971: Important: openssh security update",
+    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113971",
+    "publishedAt": "2026-12-14T05:55:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113971-important-openssh-security-update",
+      "article-d8be0342",
+      "d8be0342",
+      "rhsa-2026-113971-important-openssh-security-update-2ef005"
     ]
   },
   {
@@ -9400,307 +9706,6 @@ export const news: NewsBrief[] = [
       "56844245",
       "chinese-diabetes-monitors-vulnerable-to-fatal-over-319e39",
       "chinese-diabetes-monitors-vulnerable-to-fatal-overdoses"
-    ]
-  },
-  {
-    "slug": "agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f",
-    "title": "Agentic AI Risk Concerns Drive Shift Toward Human Control",
-    "summary": "Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-    "publishedAt": "2026-12-10T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agentic-ai-risk-concerns-drive-shift-toward-human",
-      "article-9df62a2f",
-      "9df62a2f",
-      "agentic-ai-risk-concerns-drive-shift-toward-human-68ac2d",
-      "agentic-ai-risk-concerns-drive-shift-toward-human-control"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-windows-update-printing-issue-73547032",
-    "title": "Microsoft Fixes Windows Update Printing Issue",
-    "summary": "Microsoft resolved an operational printing issue affecting Windows systems following the installation of the November 2026 security updates. The software flaw specifically corrupted output for documents containing complex formatting, impacting standard enterprise printing workflows. System administrators should apply the newly released Microsoft fix to restore normal document rendering and print processing capabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-    "publishedAt": "2026-12-10T10:52:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-windows-update-printing-issue",
-      "article-73547032",
-      "73547032",
-      "microsoft-fixes-windows-update-printing-issue-548d4b"
-    ]
-  },
-  {
-    "slug": "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-ef562ddf",
-    "title": "F5 BIG-IP APM Vulnerability Enables RCE and SSRF",
-    "summary": "F5 BIG-IP APM and AI Security components contain a flaw (CVE-2026-144435) that permits remote code execution or server-side request forgery on affected appliances. The vulnerability arises from improper input validation in the APM configuration interface, enabling attackers to execute arbitrary code or trigger internal requests.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-    "publishedAt": "2026-12-10T10:47:11.000Z",
-    "cves": [
-      "CVE-2026-144435"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf",
-      "article-ef562ddf",
-      "ef562ddf",
-      "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-6961b9"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf",
-    "title": "RHSA-2026:112634: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112634",
-    "publishedAt": "2026-12-10T10:46:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f",
-      "article-c90ec1cf",
-      "c90ec1cf",
-      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72",
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "publishedAt": "2026-12-10T10:45:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-turn-opencode-ai-coding-agent-into-an-atta",
-      "article-3fddbb72",
-      "3fddbb72",
-      "hackers-turn-opencode-ai-coding-agent-into-an-atta-12630c",
-      "hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-us"
-    ]
-  },
-  {
-    "slug": "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8-2246c814",
-    "title": "Red Hat Fixes Important json-glib Flaw in RHEL 8.8",
-    "summary": "Red Hat issued a security update addressing a flaw in the json-glib library for Red Hat Enterprise Linux 8.8 systems. The vulnerability carries an Important rating from Red Hat Product Security and affects specialized SAP Solutions and Telecommunications Update Service deployments. System administrators should deploy the RHSA-2026:112640 security patch to secure vulnerable enterprise Linux environments against potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112640",
-    "publishedAt": "2026-12-10T10:38:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8",
-      "article-2246c814",
-      "2246c814",
-      "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8-2eef85"
-    ]
-  },
-  {
-    "slug": "apache-http-server-2-4-72-fixes-14-rce-flaws-5582f6c8",
-    "title": "Apache HTTP Server 2.4.72 Fixes 14 RCE Flaws",
-    "summary": "Apache HTTP Server 2.4.72 addresses 14 vulnerabilities, including one critical flaw that permits remote code execution and authentication bypass on affected installations. The defects stem from improper input handling in core modules, allowing attackers to execute arbitrary code, reveal client IPs via reverse DNS, or crash the server. Users should upgrade to 2.4.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
-    "publishedAt": "2026-12-10T10:34:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apache-http-server-2-4-72-fixes-14-rce-flaws",
-      "article-5582f6c8",
-      "5582f6c8",
-      "apache-http-server-2-4-72-fixes-14-rce-flaws-48b147"
-    ]
-  },
-  {
-    "slug": "cisco-secure-email-gateway-root-access-exploit-91ae60c4",
-    "title": "Cisco Secure Email Gateway Root Access Exploit",
-    "summary": "Attackers exploit CVE-2026-131530 in Cisco Secure Email Gateway, sending crafted emails that trigger root-level command execution via the Anti-Spam engine. The flaw stems from insufficient safeguards in the email header parsing logic, enabling attackers to bypass authentication and gain full control of the appliance. Cisco advises applying the firmware update or patch and enforcing authentication to mitigate the root-access vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-    "publishedAt": "2026-12-10T10:33:53.000Z",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-secure-email-gateway-root-access-exploit",
-      "article-91ae60c4",
-      "91ae60c4",
-      "cisco-secure-email-gateway-root-access-exploit-54c87f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112624-important-fence-agents-security-u-674b0080",
-    "title": "RHSA-2026:112624: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112624",
-    "publishedAt": "2026-12-10T10:31:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112624-important-fence-agents-security-u",
-      "article-674b0080",
-      "674b0080",
-      "rhsa-2026-112624-important-fence-agents-security-u-2eef84",
-      "rhsa-2026-112624-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112650-important-python-botocore-update-303d7453",
-    "title": "RHSA-2026:112650: Important: python-botocore update",
-    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112650",
-    "publishedAt": "2026-12-10T10:30:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112650-important-python-botocore-update",
-      "article-303d7453",
-      "303d7453",
-      "rhsa-2026-112650-important-python-botocore-update-2eef85"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-98aa71d7",
-    "title": "RHSA-2026:112636: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112636",
-    "publishedAt": "2026-12-10T10:29:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f",
-      "article-98aa71d7",
-      "98aa71d7",
-      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-6ed5a1f7",
-    "title": "RHSA-2026:112632: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112632",
-    "publishedAt": "2026-12-10T10:29:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f",
-      "article-6ed5a1f7",
-      "6ed5a1f7",
-      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112648-important-python-botocore-update-d2a92939",
-    "title": "RHSA-2026:112648: Important: python-botocore update",
-    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112648",
-    "publishedAt": "2026-12-10T10:28:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112648-important-python-botocore-update",
-      "article-d2a92939",
-      "d2a92939",
-      "rhsa-2026-112648-important-python-botocore-update-2eef85"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-important-json-glib-flaw-in-rhel-1-fe8579c2",
-    "title": "Red Hat Patches Important json-glib Flaw in RHEL 10",
-    "summary": "Red Hat has released a security update for the json-glib package impacting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security rated the flaw severity as Important, though specific exploitability details and CVSS scores depend on referenced advisories. Administrators running affected enterprise Linux systems should apply the provided vendor patches to mitigate potential security risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112641",
-    "publishedAt": "2026-12-10T10:27:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-important-json-glib-flaw-in-rhel-1",
-      "article-fe8579c2",
-      "fe8579c2",
-      "red-hat-patches-important-json-glib-flaw-in-rhel-1-2eef85",
-      "red-hat-patches-important-json-glib-flaw-in-rhel-10"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12",
-    "title": "RHSA-2026:112619: Important: .NET 10.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112619",
-    "publishedAt": "2026-12-10T10:15:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112619-important-net-10-0-security-bug-f",
-      "article-0b0a1c12",
-      "0b0a1c12",
-      "rhsa-2026-112619-important-net-10-0-security-bug-f-2eef84",
-      "rhsa-2026-112619-important-net-10-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb",
-    "title": "RHSA-2026:112633: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112633",
-    "publishedAt": "2026-12-10T10:13:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f",
-      "article-234366cb",
-      "234366cb",
-      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   }
 ];

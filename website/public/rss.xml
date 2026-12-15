@@ -5,8 +5,98 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:09:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:52:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)</title>
+      <link>https://secubuzz.com/news/microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276</guid>
+      <description><![CDATA[Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:30:38 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/">Arctic Wolf</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild</title>
+      <link>https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</guid>
+      <description><![CDATA[A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to exploit them, and reports successful infections. ESET disclosed the worm on December 14, six days after Microsoft released a fix.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:36:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Kaspersky Deploys ML to Spot Lateral Movement</title>
+      <link>https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</guid>
+      <description><![CDATA[Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:25:07 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-helps-detect-hackers/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>PKWARE Provides Free Quantum-Safe Data Exposure Map</title>
+      <link>https://secubuzz.com/news/pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa</guid>
+      <description><![CDATA[PKWARE announced a free data exposure map that identifies the most sensitive information and applies post-quantum algorithms to protect it across endpoints, file servers, SharePoint, and mainframes. The tool automates policy enforcement, moving encryption keys to secure locations while safeguarding the data itself wherever it travels. Organizations can adopt PKWARE’s solution to accelerate quantum-readiness without manual key management.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:10:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Aviatrix Enables Post-Quantum Encryption by Default</title>
+      <link>https://secubuzz.com/news/aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f</guid>
+      <description><![CDATA[Aviatrix released Cloud Native Security Fabric 10.2, which automatically applies hybrid post-quantum key exchange to all cloud, inter-cloud, and edge connections. The fabric enforces workload boundaries, encrypts every traffic path, and centralizes crypto agility, allowing customers to switch algorithms from a single console. Organizations should upgrade to 10.2 to ensure quantum-safe communications across their environments.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:03:46 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Act Security Finds Bidirectional Upload Flaw in S3 Storage</title>
+      <link>https://secubuzz.com/news/act-security-finds-bidirectional-upload-flaw-in-s3-743f3022</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/act-security-finds-bidirectional-upload-flaw-in-s3-743f3022</guid>
+      <description><![CDATA[Act Security identified the PickBucket vulnerability affecting over 30 S3-compatible storage systems. The flaw permits users to retrieve data through upload links, reversing intended one-way access and enabling unauthorized data exfiltration. Affected vendors should apply the published patches or restrict upload link permissions; security teams must audit critical access controls.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:00:18 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Issues Emergency Patch for Boot Failure Hotpatch</title>
+      <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-boot-failure-0fae5930</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-boot-failure-0fae5930</guid>
+      <description><![CDATA[Microsoft identified a boot failure triggered by its December 14, 2026 hotpatch, causing error 0xC0000428 on some enterprise PCs. The flaw prevented system startup but was limited to a few internal devices, with no external exploitation reports. Microsoft released an emergency hotpatch to restore boot functionality and advised all users to apply the update immediately.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:59:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-warns-windows-updates/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Releases December 2026 OS Patch Update</title>
+      <link>https://secubuzz.com/news/apple-releases-december-2026-os-patch-update-fb4774d8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-december-2026-os-patch-update-fb4774d8</guid>
+      <description><![CDATA[Apple issued a December 2026 operating-system update addressing 331 vulnerabilities across its ecosystem. The patch does not contain any vulnerabilities reported as actively exploited, and no zero-day exploits were disclosed at release. Users should install the update immediately for all users to mitigate the identified weaknesses and maintain system security.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:33:19 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33626">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals</title>
+      <link>https://secubuzz.com/news/insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6</guid>
+      <description><![CDATA[MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:27:56 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/metlife-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Woolworths Breach Halts Online Shopping, Empty Shelves</title>
+      <link>https://secubuzz.com/news/woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6</guid>
+      <description><![CDATA[A cyberattack on Woolworths disrupted online shopping services and caused physical store shelves to be emptied across Australia. The breach exploited vulnerabilities in the retailer’s e-commerce platform, leading to denial of service and potential data compromise, though no customer data leaks were confirmed. Woolworths is investigating the incident, has restored services, and is tightening security controls on its online infrastructure.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:24:51 GMT</pubDate>
+      <source url="https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>EU Sanctions Iranian Hackers for Refrigerator Attacks</title>
       <link>https://secubuzz.com/news/eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790</link>
@@ -366,96 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 07:01:26 GMT</pubDate>
       <source url="https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Open-Source Security Requires Rapid Updates</title>
-      <link>https://secubuzz.com/news/open-source-security-requires-rapid-updates-96f3f3eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/open-source-security-requires-rapid-updates-96f3f3eb</guid>
-      <description><![CDATA[Nearly 85% of enterprise software is open source, placing most risk outside an organization’s direct control. Recent advances in AI enable rapid scanning of open-source projects, uncovering multiple vulnerabilities, including chained impacts, in a fraction of the time compared to traditional methods. Security teams must integrate AI-driven vulnerability discovery into their supply-chain processes and apply patches promptly to mitigate exposure.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:00:42 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CERT-EU Releases Vigilo AI Pentest Tool</title>
-      <link>https://secubuzz.com/news/cert-eu-releases-vigilo-ai-pentest-tool-44daef22</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cert-eu-releases-vigilo-ai-pentest-tool-44daef22</guid>
-      <description><![CDATA[CERT-EU unveiled Vigilo, an open-source AI agent framework that performs automated penetration testing on applications. In white-box mode, the agents analyze source code, confirm bugs against a running instance, and generate fix suggestions, while black-box mode relies on runtime interaction. Users receive a comprehensive report detailing each proven vulnerability, enabling teams to prioritize remediation and improve application security posture.]]></description>
-      <pubDate>Tue, 15 Dec 2026 06:30:23 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cybersecurity Workforce Study Links Staffing Cuts to Breach Risk</title>
-      <link>https://secubuzz.com/news/cybersecurity-workforce-study-links-staffing-cuts-086cc781</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-workforce-study-links-staffing-cuts-086cc781</guid>
-      <description><![CDATA[The study surveyed 17,332 professionals worldwide, finding that nearly a third expect budget cuts and hiring restrictions over the next year. 71% believe staffing cuts raise breach risk, while 75% say organizations should be held accountable if a breach follows cuts. Findings underscore the need to maintain adequate staffing to mitigate breach risk, with no technical fix cited.]]></description>
-      <pubDate>Tue, 15 Dec 2026 06:00:29 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GitHub Tools Embrace AI for Attack and Defense</title>
-      <link>https://secubuzz.com/news/github-tools-embrace-ai-for-attack-and-defense-ffe8e320</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-tools-embrace-ai-for-attack-and-defense-ffe8e320</guid>
-      <description><![CDATA[Hack The Box researchers reviewed 6,055 publications from 646 sources, finding supply chain compromise the most studied technique in 2026's ten months. Phishing followed, exploitation of public-facing apps grew fastest, reaching 22.8% of offensive research in October versus 8.8% earlier. Findings emphasize a shift toward AI-enabled tools that use or disrupt AI, highlighting the need for supply-chain and application security.]]></description>
-      <pubDate>Tue, 15 Dec 2026 05:30:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Current Cybersecurity Job Openings in Germany and India</title>
-      <link>https://secubuzz.com/news/current-cybersecurity-job-openings-in-germany-and-bc9143d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/current-cybersecurity-job-openings-in-germany-and-bc9143d9</guid>
-      <description><![CDATA[The post lists current cybersecurity job openings in Germany and India, including roles for Cloud Security Engineer and Privileged Access Management Analyst. Positions require cloud architecture assessment, red/purple team exercises, incident response, forensic analysis, and maintaining threat detection monitoring and runbooks. Employers seek candidates with experience in threat detection, monitoring, runbook maintenance, and on-site deployment of security controls.]]></description>
-      <pubDate>Tue, 15 Dec 2026 05:00:54 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Windows 11 Update Failure Error 0x800f081f Reported</title>
-      <link>https://secubuzz.com/news/windows-11-update-failure-error-0x800f081f-reporte-fbdf8616</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-update-failure-error-0x800f081f-reporte-fbdf8616</guid>
-      <description><![CDATA[Microsoft warned that some Windows 11 PCs fail to finish the December 2026 security update, stopping at 99% with error 0x800f081f. The fault, noted in KB5135566, blocks final update installation, leaving systems potentially exposed to unpatched vulnerabilities currently. Microsoft is investigating; users should retry installations and await the forthcoming fix.]]></description>
-      <pubDate>Tue, 15 Dec 2026 03:08:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Briefing for Dec 15, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-briefing-for-dec-15-2026-a750d57a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-briefing-for-dec-15-2026-a750d57a</guid>
-      <description><![CDATA[The SANS Internet Storm Center released its daily Stormcast briefing for Tuesday, December 15, 2026, summarizing recent cyber threat activity. The briefing covers emerging malware campaigns, phishing trends, and notable infrastructure attacks observed over the past 24 hours. Subscribers can access the full report via the ISC website and incorporate insights into threat intelligence workflows.]]></description>
-      <pubDate>Tue, 15 Dec 2026 02:00:03 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33624">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cisco FMC Exploited by Cyclops Blink Backdoor</title>
-      <link>https://secubuzz.com/news/cisco-fmc-exploited-by-cyclops-blink-backdoor-837026a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-fmc-exploited-by-cyclops-blink-backdoor-837026a1</guid>
-      <description><![CDATA[Cisco FMC devices were compromised by the Cyclops Blink backdoor, granting attackers privileged access for internal reconnaissance. The flaw stems from missing authentication in the FMC interface, enabling remote code execution and credential theft, and has been actively exploited. Cisco issued an out-of-band patch; operators should update FMC firmware, disable unused services, and monitor traffic for anomalies.]]></description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink">Sophos Threat Research</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitLab Recommends Immediate Upgrade to 19.6.4/19.5.11/19.4.13</title>
-      <link>https://secubuzz.com/news/gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8</guid>
-      <description><![CDATA[GitLab released critical patch versions 19.6.4, 19.5.11, and 19.4.13 for its Community and Enterprise Editions, addressing multiple high-severity vulnerabilities. The update includes fixes for bugs that could lead to unauthorized access or code execution, with CVE references publicly disclosed in the issue tracker. Self-managed installations should upgrade immediately to mitigate exploitation risks, while GitLab.com and Dedicated customers are already protected.]]></description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/">GitLab Security Releases</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>New Booba Extortion Group Targets Healthcare</title>
-      <link>https://secubuzz.com/news/new-booba-extortion-group-targets-healthcare-87636856</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-booba-extortion-group-targets-healthcare-87636856</guid>
-      <description><![CDATA[Unit 42 reports the Booba Project, a new extortion group targeting medical organizations through ransomware tactics. The group leverages credential theft and encrypted data exfiltration, causing operational downtime and patient data exposure, though no public exploit details are disclosed. Security teams should enforce multi-factor authentication, isolate critical systems, and maintain up-to-date backups to mitigate potential attacks.]]></description>
-      <pubDate>Mon, 14 Dec 2026 23:00:26 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/booba-project-extortion/">Unit 42</source>
-      <category>Ransomware</category>
     </item>
   </channel>
 </rss>
