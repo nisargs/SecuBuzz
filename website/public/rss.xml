@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:47:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Chinese National Charged for Supporting Myanmar Scam Operations</title>
@@ -62,6 +62,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:115469: Moderate: patch security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115469-moderate-patch-security-update-35538349</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115469-moderate-patch-security-update-35538349</guid>
+      <description><![CDATA[An update for patch is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:32:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115469">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>MetLife Reports Employee Benefits Portal Data Breach</title>
       <link>https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</link>
       <guid isPermaLink="true">https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</guid>
@@ -69,6 +78,15 @@
       <pubDate>Tue, 15 Dec 2026 18:26:00 GMT</pubDate>
       <source url="https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115637: Critical: Red Hat Single Sign-On 7.6.15 security update on RHEL 9</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018</guid>
+      <description><![CDATA[New Red Hat Single Sign-On 7.6.15 packages are now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of none. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:25:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115637">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Apple Releases iPadOS 27.4 Beta</title>
@@ -87,6 +105,15 @@
       <pubDate>Tue, 15 Dec 2026 17:46:26 GMT</pubDate>
       <source url="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers">Dark Reading</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>171 Fake GitHub Repos Spread ClickFix Password Stealer</title>
+      <link>https://secubuzz.com/news/171-fake-github-repos-spread-clickfix-password-ste-486fb0b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/171-fake-github-repos-spread-clickfix-password-ste-486fb0b7</guid>
+      <description><![CDATA[Hackers created 171 fake GitHub repositories advertising cheats and cracked software to lure users into downloading a password stealer. The repositories contained no promised software; download links redirected to compromised sites that hosted ClickFix, a trick that captures credentials via a malicious installer.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:44:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/171-fake-github-repositories/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>NemesIIS CVE Enables Remote Code Execution on IIS</title>
@@ -114,6 +141,15 @@
       <pubDate>Tue, 15 Dec 2026 17:04:49 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115014">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Trezor Confirms Shipping Partner Data Breach Exposes 114k Customers</title>
+      <link>https://secubuzz.com/news/trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a</guid>
+      <description><![CDATA[Trezor confirmed a data breach at shipping partner Skladon exposed personal information of 114,133 customers, including names, phone numbers, addresses, emails, and order details. The breach involved two datasets disclosed in December, but Trezor’s systems, wallet backups, PINs, and passphrases were not compromised. Trezor advises customers to monitor activity, change addresses, and security measures while the partner addresses the incident.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:02:46 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/trezor-shipping-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 8</title>
@@ -159,6 +195,24 @@
       <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115235: Moderate: gcc security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115235-moderate-gcc-security-update-6421feca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115235-moderate-gcc-security-update-6421feca</guid>
+      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:16:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115235">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115170: Important: mod_security security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115170-important-mod-security-security-b-ada979d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115170-important-mod-security-security-b-ada979d4</guid>
+      <description><![CDATA[An update for mod_security is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:15:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115170">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RadNet Reports Three AI-Backed Breaches</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 13:10:28 GMT</pubDate>
       <source url="https://socket.dev/blog/bex-compromise">Socket.dev</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Engine Manufacturer Supply Chain Attack Hits Hundreds of Customers</title>
-      <link>https://secubuzz.com/news/engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e</guid>
-      <description><![CDATA[A threat actor compromised the hosting service for SerDia updates, enabling a supply chain attack that impacted hundreds of engine manufacturer customers. The attackers injected malicious code into the update pipeline, potentially delivering unauthorized binaries to downstream users without authentication. The manufacturer released a security advisory urging customers to verify update signatures and apply the latest patches.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:54:33 GMT</pubDate>
-      <source url="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
-      <link>https://secubuzz.com/news/2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f</guid>
-      <description><![CDATA[By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:40:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Exploits CVE-2026-141110 on Citrix NetScaler</title>
-      <link>https://secubuzz.com/news/ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b</guid>
-      <description><![CDATA[An agentic threat actor exploited the CVE-2026-141110 flaw in Citrix NetScaler Service Virtual Machine, bypassing authentication to access restricted resources. The vulnerability, scored 9.4 on CVSS, permits unauthenticated remote code execution and configuration theft, and was actively exploited within a six-hour window. Citrix released a patch in an out-of-band update; administrators should apply the fix immediately and verify appliance integrity.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:35:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Cloudflare Secures $8.6B AI Compute Deal</title>
-      <link>https://secubuzz.com/news/cloudflare-secures-8-6b-ai-compute-deal-62cf1faa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-secures-8-6b-ai-compute-deal-62cf1faa</guid>
-      <description><![CDATA[Cloudflare announced a seven-year, $8.6 billion agreement with a leading U.S. AI company to provide CPU compute infrastructure. The contract includes a $7.9 billion CPU compute component and a $750 million cloud services pool-of-funds agreement, reflecting rising CPU demand from AI agents. Cloudflare will expand its infrastructure capacity to support the AI workloads, with no immediate security implications reported.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:33:13 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Authenticates Phishing for 100 Brands</title>
-      <link>https://secubuzz.com/news/microsoft-365-authenticates-phishing-for-100-brand-4508abef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-authenticates-phishing-for-100-brand-4508abef</guid>
-      <description><![CDATA[Attackers used Microsoft 365 authentication to send phishing emails spoofing over 100 brands, bypassing SPF, DKIM, and DMARC. The SoftSeal technique exploited properly configured brand mailboxes, enabling attackers to deliver convincing messages that likely increased credential-stealing success. Security teams should enforce stricter domain authentication, monitor anomalous outbound mail, and apply Microsoft’s hardening guidelines to mitigate SoftSeal.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:31:29 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Fixes 347 Vulnerabilities, Including Chrome Exploit</title>
-      <link>https://secubuzz.com/news/apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581</guid>
-      <description><![CDATA[Apple patched 347 macOS vulnerabilities, including a flaw exploited in Chrome that could allow remote code execution, root privilege escalation, and Gatekeeper bypass. The flaw stems from improper input validation in the browser engine, enabling attackers to execute arbitrary code and elevate privileges. Apple released the update via macOS 14.5; users should install it immediately to mitigate the exploitation vector.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:28:46 GMT</pubDate>
-      <source url="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/">SecurityWeek</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

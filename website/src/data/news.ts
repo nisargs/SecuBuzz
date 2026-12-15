@@ -121,6 +121,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115469-moderate-patch-security-update-35538349",
+    "title": "RHSA-2026:115469: Moderate: patch security update",
+    "summary": "An update for patch is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115469",
+    "publishedAt": "2026-12-15T18:32:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115469-moderate-patch-security-update",
+      "article-35538349",
+      "35538349",
+      "rhsa-2026-115469-moderate-patch-security-update-2ef0db"
+    ]
+  },
+  {
     "slug": "metlife-reports-employee-benefits-portal-data-brea-4e669f00",
     "title": "MetLife Reports Employee Benefits Portal Data Breach",
     "summary": "MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.",
@@ -137,6 +155,25 @@ export const news: NewsBrief[] = [
       "4e669f00",
       "metlife-reports-employee-benefits-portal-data-brea-775f2d",
       "metlife-reports-employee-benefits-portal-data-breach"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018",
+    "title": "RHSA-2026:115637: Critical: Red Hat Single Sign-On 7.6.15 security update on RHEL 9",
+    "summary": "New Red Hat Single Sign-On 7.6.15 packages are now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of none. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115637",
+    "publishedAt": "2026-12-15T18:25:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115637-critical-red-hat-single-sign-on-7",
+      "article-75275018",
+      "75275018",
+      "rhsa-2026-115637-critical-red-hat-single-sign-on-7-2ef0e2",
+      "rhsa-2026-115637-critical-red-hat-single-sign-on-7-6-15-secu"
     ]
   },
   {
@@ -174,6 +211,25 @@ export const news: NewsBrief[] = [
       "e9e348b4",
       "nemesiis-worm-accelerates-exploitation-of-microsof-6703ee",
       "nemesiis-worm-accelerates-exploitation-of-microsoft-net-flaw"
+    ]
+  },
+  {
+    "slug": "171-fake-github-repos-spread-clickfix-password-ste-486fb0b7",
+    "title": "171 Fake GitHub Repos Spread ClickFix Password Stealer",
+    "summary": "Hackers created 171 fake GitHub repositories advertising cheats and cracked software to lure users into downloading a password stealer. The repositories contained no promised software; download links redirected to compromised sites that hosted ClickFix, a trick that captures credentials via a malicious installer.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/171-fake-github-repositories/",
+    "publishedAt": "2026-12-15T17:44:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "171-fake-github-repos-spread-clickfix-password-ste",
+      "article-486fb0b7",
+      "486fb0b7",
+      "171-fake-github-repos-spread-clickfix-password-ste-3e5ca9",
+      "171-fake-github-repos-spread-clickfix-password-stealer"
     ]
   },
   {
@@ -230,6 +286,25 @@ export const news: NewsBrief[] = [
       "article-ac655bda",
       "ac655bda",
       "red-hat-releases-kernel-update-for-rhel-10-2-eus-2ef0cb"
+    ]
+  },
+  {
+    "slug": "trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a",
+    "title": "Trezor Confirms Shipping Partner Data Breach Exposes 114k Customers",
+    "summary": "Trezor confirmed a data breach at shipping partner Skladon exposed personal information of 114,133 customers, including names, phone numbers, addresses, emails, and order details. The breach involved two datasets disclosed in December, but Trezor’s systems, wallet backups, PINs, and passphrases were not compromised. Trezor advises customers to monitor activity, change addresses, and security measures while the partner addresses the incident.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
+    "publishedAt": "2026-12-15T17:02:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trezor-confirms-shipping-partner-data-breach-expos",
+      "article-f02a2c9a",
+      "f02a2c9a",
+      "trezor-confirms-shipping-partner-data-breach-expos-5fc893",
+      "trezor-confirms-shipping-partner-data-breach-exposes-114k-cu"
     ]
   },
   {
@@ -324,6 +399,43 @@ export const news: NewsBrief[] = [
       "76464626",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-432632",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115235-moderate-gcc-security-update-6421feca",
+    "title": "RHSA-2026:115235: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115235",
+    "publishedAt": "2026-12-15T16:16:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115235-moderate-gcc-security-update",
+      "article-6421feca",
+      "6421feca",
+      "rhsa-2026-115235-moderate-gcc-security-update-2ef0d3"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115170-important-mod-security-security-b-ada979d4",
+    "title": "RHSA-2026:115170: Important: mod_security security, bug fix, and enhancement update",
+    "summary": "An update for mod_security is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115170",
+    "publishedAt": "2026-12-15T16:15:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115170-important-mod-security-security-b",
+      "article-ada979d4",
+      "ada979d4",
+      "rhsa-2026-115170-important-mod-security-security-b-2ef0cf",
+      "rhsa-2026-115170-important-mod-security-security-bug-fix-and"
     ]
   },
   {
@@ -989,6 +1101,28 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-d99df4a6",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
+      "article-d99df4a6",
+      "d99df4a6",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c-4bcad6",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
     ]
   },
   {
@@ -9526,144 +9660,6 @@ export const news: NewsBrief[] = [
       "article-194fc24c",
       "194fc24c",
       "cloudflare-artifacts-ga-supports-40-million-repos-61d4f7"
-    ]
-  },
-  {
-    "slug": "mass-exploitation-of-nemesiis-vulnerability-threat-a2d1543c",
-    "title": "Mass Exploitation of NemesIIS Vulnerability Threatens ASP.NET Servers",
-    "summary": "Mass exploitation of the NemesIIS flaw (CVE-2026-142748) has compromised over 2,200 ASP.NET servers worldwide. The flaw permits remote code execution and credential theft, enabling attackers to maintain footholds even after official patches. Microsoft urges immediate patching, monitoring for suspicious activity, and verification of configuration settings to ensure all updates are applied.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-    "publishedAt": "2026-12-10T14:00:57.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-      }
-    ],
-    "aliases": [
-      "mass-exploitation-of-nemesiis-vulnerability-threat",
-      "article-a2d1543c",
-      "a2d1543c",
-      "mass-exploitation-of-nemesiis-vulnerability-threat-36382d",
-      "mass-exploitation-of-nemesiis-vulnerability-threatens-asp-ne"
-    ]
-  },
-  {
-    "slug": "malwarebytes-wins-pcmag-honors-and-perfect-av-test-73367dc7",
-    "title": "Malwarebytes Wins PCMag Honors and Perfect AV-TEST Score",
-    "summary": "Malwarebytes earned PCMag Editors' Choice recognition and five Readers' Choice wins in the latest PCMag reviews and tests. PCMag readers selected Malwarebytes as their favorite PC security suite for the second consecutive year, according to the announcement. Malwarebytes also achieved a perfect AV-TEST score, with the company directing readers to additional details from the latest reviews and tests.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-wins-pcmag-honors-and-perfect-av-test",
-      "article-73367dc7",
-      "73367dc7",
-      "malwarebytes-wins-pcmag-honors-and-perfect-av-test-344f4a",
-      "malwarebytes-wins-pcmag-honors-and-perfect-av-test-score"
-    ]
-  },
-  {
-    "slug": "cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b",
-    "title": "Cloudflare Blocks Risky Cloud API Calls Pre-Deployment",
-    "summary": "Cloudflare introduced Cloud Workload Security to block risky AWS, Google Cloud, and Cloudflare API calls before cloud changes take effect. Most existing tools detect misconfigurations only after deployment, leaving live configurations exposed to policy violations and operational security risks during provisioning. Teams should integrate the pre-deployment policy check into cloud workflows to prevent misconfigurations before activation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-blocks-risky-cloud-api-calls-pre-deploy",
-      "article-a6707d0b",
-      "a6707d0b",
-      "cloudflare-blocks-risky-cloud-api-calls-pre-deploy-37ec84",
-      "cloudflare-blocks-risky-cloud-api-calls-pre-deployment"
-    ]
-  },
-  {
-    "slug": "huntress-launches-deepfake-awareness-training-gene-7632d9b3",
-    "title": "Huntress Launches Deepfake Awareness Training Generator",
-    "summary": "Huntress introduced deepfake awareness training through its Managed SAT Deepfake Episode Generator for employee impersonation recognition practice. The capability lets employees safely practice spotting deepfake impersonation attempts in a controlled training environment without exposure to live attacker campaigns. Organizations should deploy the generator within Managed SAT programs to build employee detection skills against synthetic impersonation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-launches-deepfake-awareness-training-gene",
-      "article-7632d9b3",
-      "7632d9b3",
-      "huntress-launches-deepfake-awareness-training-gene-a324d9",
-      "huntress-launches-deepfake-awareness-training-generator"
-    ]
-  },
-  {
-    "slug": "gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845",
-    "title": "GTA VI Launch Fuels Surge of Fake PC Malware",
-    "summary": "GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/gta-vi-malware",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gta-vi-launch-fuels-surge-of-fake-pc-malware",
-      "article-90d6a845",
-      "90d6a845",
-      "gta-vi-launch-fuels-surge-of-fake-pc-malware-174459"
-    ]
-  },
-  {
-    "slug": "bitgo-launches-managed-security-for-digital-asset-135dd4ab",
-    "title": "BitGo Launches Managed Security for Digital Asset Code Reviews",
-    "summary": "BitGo launched Managed Security, providing code reviews and penetration testing for digital asset platforms to uncover and prioritize vulnerabilities. The service addresses AI-driven vulnerability discovery and quantum computing concerns, positioning BitGo as a proactive security partner. Clients can use Managed Security to assess codebases, infrastructure, and receive remediation guidance tailored to their digital asset operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
-    "publishedAt": "2026-12-10T13:56:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bitgo-launches-managed-security-for-digital-asset",
-      "article-135dd4ab",
-      "135dd4ab",
-      "bitgo-launches-managed-security-for-digital-asset-711f7f",
-      "bitgo-launches-managed-security-for-digital-asset-code-revie"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32",
-    "title": "RHSA-2026:112727: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112727",
-    "publishedAt": "2026-12-10T13:43:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112727-moderate-rpm-security-update",
-      "article-fc8dfa32",
-      "fc8dfa32",
-      "rhsa-2026-112727-moderate-rpm-security-update-2eef88"
     ]
   }
 ];
