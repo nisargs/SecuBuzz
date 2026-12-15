@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a",
+    "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
+    "summary": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/",
+    "publishedAt": "2026-12-15T07:30:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year",
+      "article-4472b03a",
+      "4472b03a",
+      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-13ff9c",
+      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-s-vulnera"
+    ]
+  },
+  {
+    "slug": "barnes-noble-exposes-customer-data-after-provider-4d4143f6",
+    "title": "Barnes & Noble Exposes Customer Data After Provider Breach",
+    "summary": "Barnes & Noble customers were exposed when hackers breached a third-party service provider linked to the retailer. The breach involved unauthorized access to the provider's systems, leading to exposure of customer names, addresses, and payment details. Barnes & Noble advised affected customers to monitor accounts, change passwords, and offered credit-monitoring services; the provider is implementing additional security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "publishedAt": "2026-12-15T07:29:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "barnes-noble-exposes-customer-data-after-provider",
+      "article-4d4143f6",
+      "4d4143f6",
+      "barnes-noble-exposes-customer-data-after-provider-24b72c",
+      "barnes-noble-exposes-customer-data-after-provider-breach"
+    ]
+  },
+  {
+    "slug": "open-source-security-requires-rapid-updates-96f3f3eb",
+    "title": "Open-Source Security Requires Rapid Updates",
+    "summary": "Nearly 85% of enterprise software is open source, placing most risk outside an organization’s direct control. Recent advances in AI enable rapid scanning of open-source projects, uncovering multiple vulnerabilities, including chained impacts, in a fraction of the time compared to traditional methods. Security teams must integrate AI-driven vulnerability discovery into their supply-chain processes and apply patches promptly to mitigate exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
+    "publishedAt": "2026-12-15T07:00:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "open-source-security-requires-rapid-updates",
+      "article-96f3f3eb",
+      "96f3f3eb",
+      "open-source-security-requires-rapid-updates-42109a"
+    ]
+  },
+  {
     "slug": "cert-eu-releases-vigilo-ai-pentest-tool-44daef22",
     "title": "CERT-EU Releases Vigilo AI Pentest Tool",
     "summary": "CERT-EU unveiled Vigilo, an open-source AI agent framework that performs automated penetration testing on applications. In white-box mode, the agents analyze source code, confirm bugs against a running instance, and generate fix suggestions, while black-box mode relies on runtime interaction. Users receive a comprehensive report detailing each proven vulnerability, enabling teams to prioritize remediation and improve application security posture.",
@@ -397,6 +453,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-macos-27-3-security-update-84878df3",
+    "title": "Apple Releases macOS 27.3 Security Update",
+    "summary": "Apple released macOS 27.3 (26C62) to address multiple security issues affecting the operating system. The update patches several memory-corruption and privilege-escalation bugs, including a kernel-level buffer overflow that could allow local attackers to gain root privileges. Users should download and install the macOS 27.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214e/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-macos-27-3-security-update",
+      "article-84878df3",
+      "84878df3",
+      "apple-releases-macos-27-3-security-update-288a34"
+    ]
+  },
+  {
+    "slug": "apple-releases-ipados-26-7-4-security-update-0585916c",
+    "title": "Apple Releases iPadOS 26.7.4 Security Update",
+    "summary": "Apple issued iPadOS 26.7.4 (23H226) to fix several security vulnerabilities in the mobile operating system. The patch fixes a privilege-escalation flaw in the media framework and a memory-corruption bug in networking that could allow local attackers to execute code. iPad users should update via Settings or iTunes and enable App Sandbox and Gatekeeper.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214a/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ipados-26-7-4-security-update",
+      "article-0585916c",
+      "0585916c",
+      "apple-releases-ipados-26-7-4-security-update-288a34"
+    ]
+  },
+  {
     "slug": "apple-releases-app-store-connect-update-b479e9b3",
     "title": "Apple Releases App Store Connect Update",
     "summary": "Apple released an update to App Store Connect, the web-based portal for managing iOS app distribution. The update includes unspecified changes to the interface and backend services, as indicated by the release notes, potentially affecting app submission and metadata management. Users should review the release notes for details and ensure compatibility with existing workflows.",
@@ -652,6 +744,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "mac-endpoint-security-functionality-and-gaps-7b10e2f9",
+    "title": "Mac Endpoint Security: Functionality and Gaps",
+    "summary": "Apple’s Mac Endpoint Security framework, including Gatekeeper, XProtect, and the Endpoint Security API, protects enterprise devices. However, built-in defenses have limitations, leaving gaps that can be exploited by advanced threats, and businesses must supplement with additional controls. Security teams should deploy third-party endpoint solutions, enforce strict application whitelisting, and monitor API events to close these gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mac-endpoint-security-functionality-and-gaps",
+      "article-7b10e2f9",
+      "7b10e2f9",
+      "mac-endpoint-security-functionality-and-gaps-54ff20"
+    ]
+  },
+  {
     "slug": "authorities-seize-300-akira-ransomware-servers-8774b53f",
     "title": "Authorities Seize 300+ Akira Ransomware Servers",
     "summary": "Authorities disrupted more than 300 servers and domains used by the Akira ransomware group during a coordinated operation on December 9, 2026. The action targeted the group's hosting infrastructure, severing command-and-control channels and preventing further ransomware distribution. The seizure was announced by Europol and Eurojust, and the disrupted assets are now offline pending further investigation.",
@@ -857,6 +967,24 @@ export const news: NewsBrief[] = [
       "article-62d0b5d8",
       "62d0b5d8",
       "backups-become-core-security-control-for-msps-566dce"
+    ]
+  },
+  {
+    "slug": "aurora-ransomware-exploits-vpn-to-encrypt-shares-c223dbc3",
+    "title": "Aurora Ransomware Exploits VPN to Encrypt Shares",
+    "summary": "Aurora ransomware leveraged compromised VPN credentials to access network shares and encrypt data. The malware used stolen VPN tokens to bypass authentication, enabling remote execution of encryption scripts across multiple file systems, causing widespread data loss. Defenders should enforce MFA on VPN, isolate privileged accounts, apply the latest patch for the VPN software, and restore from backups.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/aurora-ransomware",
+    "publishedAt": "2026-12-14T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aurora-ransomware-exploits-vpn-to-encrypt-shares",
+      "article-c223dbc3",
+      "c223dbc3",
+      "aurora-ransomware-exploits-vpn-to-encrypt-shares-76fc88"
     ]
   },
   {
@@ -2285,6 +2413,29 @@ export const news: NewsBrief[] = [
       "ffbbf089",
       "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-2b2fa2",
       "uk-blames-russia-s-fsb-for-cyberattack-on-energy-sector-sanc"
+    ]
+  },
+  {
+    "slug": "cisa-adds-four-exploited-flaws-to-kev-5d405436",
+    "title": "CISA Adds Four Exploited Flaws to KEV",
+    "summary": "CISA listed four actively exploited vulnerabilities-PAN-OS CVE-2026-0342, IIS CVE-2026-105519, TeamCity CVE-2026-136858, and Fortinet CVE-2026-147577-on its KEV database. These flaws expose remote code execution or privilege escalation paths, and attackers have leveraged them in the wild, underscoring the need for immediate patching. Security teams should apply vendor patches, update firmware, and monitor for exploitation indicators to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-panos-iis-teamcity-fortinet-dec10-exploits",
+    "publishedAt": "2026-12-13T23:45:10.000Z",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-105519",
+      "CVE-2026-136858",
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-four-exploited-flaws-to-kev",
+      "article-5d405436",
+      "5d405436",
+      "cisa-adds-four-exploited-flaws-to-kev-1479c4"
     ]
   },
   {
@@ -9619,179 +9770,6 @@ export const news: NewsBrief[] = [
       "article-872a2e2e",
       "872a2e2e",
       "usn-9760-1-asyncssh-vulnerability-7e245c"
-    ]
-  },
-  {
-    "slug": "nginx-discloses-six-security-flaws-that-could-let-d9a104fb",
-    "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
-    "summary": "NGINX released version 1.30.9 on December 9, 2026, to fix six security vulnerabilities that can disrupt web traffic or expose server memory under certain configurations. The official release notes detail issues in request handling, TLS 1.3, HTTP/3, and MP4 processing. All six fixes are also available in NGINX Open Source 1.31.11, the mainline release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/",
-    "publishedAt": "2026-12-10T04:49:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nginx-discloses-six-security-flaws-that-could-let",
-      "article-d9a104fb",
-      "d9a104fb",
-      "nginx-discloses-six-security-flaws-that-could-let-3228dd",
-      "nginx-discloses-six-security-flaws-that-could-let-hackers-cr"
-    ]
-  },
-  {
-    "slug": "msi-investigating-possible-security-breach-followi-12dd52f9",
-    "title": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
-    "summary": "MSI is investigating a possible security breach after detecting suspected unauthorized access to its membership service system. In a December 7, 2026 security statement, the PC hardware maker said some member data may be involved.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/msi-security-breach/",
-    "publishedAt": "2026-12-10T03:46:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "msi-investigating-possible-security-breach-followi",
-      "article-12dd52f9",
-      "12dd52f9",
-      "msi-investigating-possible-security-breach-followi-1981b9",
-      "msi-investigating-possible-security-breach-following-suspect"
-    ]
-  },
-  {
-    "slug": "cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9",
-    "title": "cloud-init Config Drive Data Leak Vulnerability",
-    "summary": "A flaw in cloud-init’s OpenStack config drive data source allows local attackers to read instance administrator passwords. The vulnerability stems from missing access controls, enabling privilege escalation; no public exploit yet, but potential for local code execution. Ubuntu has released patch USN-9759-1; administrators should update cloud-init to the latest version or apply the provided workaround.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9759-1",
-    "publishedAt": "2026-12-10T03:46:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloud-init-config-drive-data-leak-vulnerability",
-      "article-ae4dc4c9",
-      "ae4dc4c9",
-      "cloud-init-config-drive-data-leak-vulnerability-7e24af"
-    ]
-  },
-  {
-    "slug": "hashicorp-hcp-terraform-breach-services-suspended-19dc2b44",
-    "title": "HashiCorp HCP Terraform Breach, Services Suspended",
-    "summary": "HashiCorp confirmed attackers accessed its HCP Terraform platform, the hosted infrastructure management service formerly known as Terraform Cloud. The breach involved unauthorized intrusion; HashiCorp suspended services to contain the incident, but no restoration date or evidence of data exfiltration was disclosed. Security teams should monitor for credential compromise, review access logs, and apply any vendor guidance from HCSEC-2026-64.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
-    "publishedAt": "2026-12-10T03:43:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hashicorp-hcp-terraform-breach-services-suspended",
-      "article-19dc2b44",
-      "19dc2b44",
-      "hashicorp-hcp-terraform-breach-services-suspended-750ac7"
-    ]
-  },
-  {
-    "slug": "nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8",
-    "title": "NemesIIS Vulnerability Exploited Across 1,500 IIS Servers",
-    "summary": "Microsoft’s NemesIIS .NET Framework flaw, CVE-2026-142748, was exploited after the vendor released a patch. The flaw permits remote code execution via crafted requests, enabling full system compromise; Huntress recorded attacks on 1,579 IIS servers across 1,437 organizations. Administrators must apply the Microsoft security update immediately, verify patch deployment, and monitor for anomalous activity to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nemesiis-flaw-under-attack/",
-    "publishedAt": "2026-12-10T02:30:45.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-vulnerability-exploited-across-1-500-iis",
-      "article-f7e3e3b8",
-      "f7e3e3b8",
-      "nemesiis-vulnerability-exploited-across-1-500-iis-30948c",
-      "nemesiis-vulnerability-exploited-across-1-500-iis-servers"
-    ]
-  },
-  {
-    "slug": "github-reports-five-incidents-degrading-service-pe-5b3a2cfc",
-    "title": "GitHub Reports Five Incidents Degrading Service Performance",
-    "summary": "GitHub experienced five incidents in November that degraded performance across its services. The incidents caused intermittent slowdowns and timeouts for users accessing repositories, issues, and the API, but no data loss or breach was reported. GitHub has applied internal diagnostics and is monitoring service health, with no public patch required.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "publishedAt": "2026-12-10T01:36:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-reports-five-incidents-degrading-service-pe",
-      "article-5b3a2cfc",
-      "5b3a2cfc",
-      "github-reports-five-incidents-degrading-service-pe-1ad0f5",
-      "github-reports-five-incidents-degrading-service-performance"
-    ]
-  },
-  {
-    "slug": "usn-9757-1-dcmtk-vulnerabilities-a88e43a5",
-    "title": "USN-9757-1: DCMTK vulnerabilities",
-    "summary": "The fix for this issue was originally released for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS in USN-5882-1, but it was incomplete. (CVE-2022-2120) Zahra Mirzamomen and Marcel Böhme discovered that the dcmqrscp tool in DCMTK incorrectly handled malformed configuration files. A local attacker could possibly use this issue to cause DCMTK to crash, resulting in a denial of service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9757-1",
-    "publishedAt": "2026-12-10T00:16:33.000Z",
-    "cves": [
-      "CVE-2022-2120",
-      "CVE-2022-4981",
-      "CVE-2022-43272",
-      "CVE-2024-28130",
-      "CVE-2024-34508",
-      "CVE-2024-34509",
-      "CVE-2024-47796",
-      "CVE-2024-52333",
-      "CVE-2025-2357",
-      "CVE-2025-9732",
-      "CVE-2025-14607",
-      "CVE-2025-14841",
-      "CVE-2025-25474",
-      "CVE-2025-25475"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9757-1-dcmtk-vulnerabilities",
-      "article-a88e43a5",
-      "a88e43a5",
-      "usn-9757-1-dcmtk-vulnerabilities-7e24b7"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-nemesiis-vulnerability-cve-2026-1427-a02205c4",
-    "title": "Microsoft IIS NemesIIS Vulnerability (CVE-2026-142748) Enables Unauthenticated Remote Code Execution",
-    "summary": "Microsoft IIS servers worldwide were compromised by the NemesIIS vulnerability (CVE-2026-142748), allowing attackers to execute arbitrary code without authentication. The flaw permits crafted HTTP requests to inject malicious code into ASP.NET applications, enabling remote code execution, credential harvesting, and system enumeration. Microsoft released an out-of-band patch and urged administrators to apply it immediately, disable ASP.NET endpoints, and enable SentinelOne protection.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
-    "publishedAt": "2026-12-09T23:29:40.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "SentinelOne",
-        "sourceUrl": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/"
-      }
-    ],
-    "aliases": [
-      "microsoft-iis-nemesiis-vulnerability-cve-2026-1427",
-      "article-a02205c4",
-      "a02205c4",
-      "microsoft-iis-nemesiis-vulnerability-cve-2026-1427-4be322",
-      "microsoft-iis-nemesiis-vulnerability-cve-2026-142748-enables"
     ]
   }
 ];
