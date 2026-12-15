@@ -52,6 +52,33 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-56810",
+    "cveID": "CVE-2026-56810",
+    "slug": "cve-2026-56810",
+    "vendor": "Erlang",
+    "product": "mint",
+    "name": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Mint (Mint.HTTP1) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a chunked response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk length has arrived.",
+    "requiredAction": "Upgrade mint to version 1.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56810"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-vp5h-xh25-44wf",
     "cveID": "GHSA-vp5h-xh25-44wf",
     "slug": "ghsa-vp5h-xh25-44wf",
@@ -1287,33 +1314,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85710"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85998",
-    "cveID": "CVE-2026-85998",
-    "slug": "cve-2026-85998",
-    "vendor": "Go",
-    "product": "sdns · semihalev",
-    "name": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "A validating sdns instance (dnssec = \"on\") does not isolate the DNSSEC validation state of cached data across the CD (Checking Disabled) bit. A single query with CD=1 for a Bogus (validation-failing) name causes sdns to cache the unvalidated answer and then serve it as NOERROR to subsequent CD=0 queries — which, per DNSSEC, must receive SERVFAIL.",
-    "requiredAction": "Upgrade sdns · semihalev to version 1.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85998"
       }
     ],
     "source": "GITHUB"

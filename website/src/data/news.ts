@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chinese-national-charged-for-supporting-myanmar-sc-5ede5e69",
+    "title": "Chinese National Charged for Supporting Myanmar Scam Operations",
+    "summary": "U.S. prosecutors charged Chinese national Wu Huagang for operating Laos Mobile, a firm that supplied internet access and proxy services to scam centers in Myanmar. The service enabled scam operators to conceal their traffic and facilitate fraudulent activities across the region. The indictment underscores U.S. enforcement efforts against cross-border cybercrime infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+    "publishedAt": "2026-12-15T19:31:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-national-charged-for-supporting-myanmar-sc",
+      "article-5ede5e69",
+      "5ede5e69",
+      "chinese-national-charged-for-supporting-myanmar-sc-3a5c27",
+      "chinese-national-charged-for-supporting-myanmar-scam-operati"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-10-95453c76",
+    "title": "Red Hat Issues Kernel Update for RHEL 10",
+    "summary": "Red Hat released a kernel update for RHEL 10 that addresses multiple security bugs and includes enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified kernel flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115622",
+    "publishedAt": "2026-12-15T19:28:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-10",
+      "article-95453c76",
+      "95453c76",
+      "red-hat-issues-kernel-update-for-rhel-10-2ef0e1"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-freeradius-update-for-rhel-9-4-63bfc4bc",
+    "title": "Red Hat Issues Freeradius Update for RHEL 9.4",
+    "summary": "Red Hat released a security update for freeradius on RHEL 9.4, addressing multiple vulnerabilities in the authentication server. The advisory rates the update as Important, with CVSS base scores linked to each CVE in the references. Administrators should apply the patch promptly to prevent exploitation of the identified freeradius flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115521",
+    "publishedAt": "2026-12-15T18:58:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-freeradius-update-for-rhel-9-4",
+      "article-63bfc4bc",
+      "63bfc4bc",
+      "red-hat-issues-freeradius-update-for-rhel-9-4-2ef0de"
+    ]
+  },
+  {
+    "slug": "mozilla-fixes-firefox-vulnerability-pre-162-0-1-4efeb439",
+    "title": "Mozilla Fixes Firefox Vulnerability Pre-162.0.1",
+    "summary": "Mozilla disclosed a vulnerability affecting Firefox versions before 162.0.1, which could allow attackers to compromise browser security. The flaw is addressed in Firefox 162.0.1, and users are urged to upgrade to the patched release. Security teams should verify the update and monitor for any exploitation attempts related to the advisory.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
+    "publishedAt": "2026-12-15T18:47:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mozilla-fixes-firefox-vulnerability-pre-162-0-1",
+      "article-4efeb439",
+      "4efeb439",
+      "mozilla-fixes-firefox-vulnerability-pre-162-0-1-5a38b9"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-rt-security-update-6f4840d1",
     "title": "Red Hat Issues Kernel-RT Security Update",
     "summary": "Red Hat released a kernel-rt update for Red Enterprise Linux 8 to address multiple security issues. The update contains several bug fixes and enhancements, each with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the update immediately; the patch is available through standard RHEL repositories.",
@@ -45,6 +118,25 @@ export const news: NewsBrief[] = [
       "d9c6b1af",
       "freeradius-update-addresses-security-flaws-on-rhel-2ef0de",
       "freeradius-update-addresses-security-flaws-on-rhel-9-6"
+    ]
+  },
+  {
+    "slug": "metlife-reports-employee-benefits-portal-data-brea-4e669f00",
+    "title": "MetLife Reports Employee Benefits Portal Data Breach",
+    "summary": "MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+    "publishedAt": "2026-12-15T18:26:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "metlife-reports-employee-benefits-portal-data-brea",
+      "article-4e669f00",
+      "4e669f00",
+      "metlife-reports-employee-benefits-portal-data-brea-775f2d",
+      "metlife-reports-employee-benefits-portal-data-breach"
     ]
   },
   {
@@ -289,6 +381,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115081-important-python-dns-security-upd-bcf4f64a",
+    "title": "RHSA-2026:115081: Important: python-dns security update",
+    "summary": "An update for python-dns is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115081",
+    "publishedAt": "2026-12-15T16:06:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115081-important-python-dns-security-upd",
+      "article-bcf4f64a",
+      "bcf4f64a",
+      "rhsa-2026-115081-important-python-dns-security-upd-2ef0cc",
+      "rhsa-2026-115081-important-python-dns-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-7-els-f9adf112",
     "title": "Red Hat Issues Kernel Update for RHEL 7 ELS",
     "summary": "Red Hat released a kernel security update for Red Enterprise Linux 7 ELS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.",
@@ -304,6 +415,25 @@ export const news: NewsBrief[] = [
       "article-f9adf112",
       "f9adf112",
       "red-hat-issues-kernel-update-for-rhel-7-els-2ef0cf"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-f4c6b44b",
+    "title": "RHSA-2026:115172: Critical: kpatch-patch-6_12_0-264_20_1 security update",
+    "summary": "An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115172",
+    "publishedAt": "2026-12-15T16:06:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264",
+      "article-f4c6b44b",
+      "f4c6b44b",
+      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-2ef0cf",
+      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-20-1-secur"
     ]
   },
   {
@@ -859,6 +989,27 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-d871951c",
+    "title": "Mitsubishi GX Works3 Auth Bypass Vulnerability CVE-2026-128787",
+    "summary": "A local authentication bypass flaw in Mitsubishi Electric GX Works3’s Block Password function lets attackers open protected project files. CVE-2026-128787 carries a CVSS 8.8 score, enabling tampering, deletion, or destruction of control program data. All GX Works3 releases are affected; users should apply the vendor patch or disable Block Password to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-128787"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve",
+      "article-d871951c",
+      "d871951c",
+      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-418f15",
+      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-2026-1287"
     ]
   },
   {
@@ -1649,6 +1800,30 @@ export const news: NewsBrief[] = [
       "article-a750d57a",
       "a750d57a",
       "isc-stormcast-briefing-for-dec-15-2026-57dd85"
+    ]
+  },
+  {
+    "slug": "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-6e0cc9a9",
+    "title": "Ubuntu UnRAR Vulnerabilities Allow Arbitrary Code Execution",
+    "summary": "Ubuntu 16.04 LTS users face UnRAR flaws that mishandle symbolic links and memory during extraction. The CVE-2017-12938, CVE-2017-12940, CVE-2017-12941, and CVE-2017-12942 flaws enable attackers to bypass directory traversal, cause denial of service, or possibly execute arbitrary code via crafted RAR archives. Canonical released updates for Ubuntu 16.04 LTS; apply patches or upgrade to newer releases to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9805-1",
+    "publishedAt": "2026-12-15T00:43:04.000Z",
+    "cves": [
+      "CVE-2017-12938",
+      "CVE-2017-12940",
+      "CVE-2017-12941",
+      "CVE-2017-12942"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code",
+      "article-6e0cc9a9",
+      "6e0cc9a9",
+      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-7e18ec",
+      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-execution"
     ]
   },
   {
@@ -9489,200 +9664,6 @@ export const news: NewsBrief[] = [
       "article-fc8dfa32",
       "fc8dfa32",
       "rhsa-2026-112727-moderate-rpm-security-update-2eef88"
-    ]
-  },
-  {
-    "slug": "how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda",
-    "title": "How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender",
-    "summary": "A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/",
-    "publishedAt": "2026-12-10T13:39:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "how-soc-teams-can-go-from-phishing-alert-to-verdic",
-      "article-51062cda",
-      "51062cda",
-      "how-soc-teams-can-go-from-phishing-alert-to-verdic-15ebc7",
-      "how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-i"
-    ]
-  },
-  {
-    "slug": "itrs-adds-conversational-investigation-to-agentic-d9e496ab",
-    "title": "ITRS Adds Conversational Investigation to Agentic SRE",
-    "summary": "ITRS expanded Agentic SRE with Insights, enabling teams to question live telemetry in plain language through conversational incident investigation. ITRS also released an MCP server integrating Agentic SRE into AI tools, building on Root Cause Analysis and Product Support introduced in March 2026. Both Insights and the MCP server are available in beta for evaluation by operations teams.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
-    "publishedAt": "2026-12-10T13:39:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "itrs-adds-conversational-investigation-to-agentic",
-      "article-d9e496ab",
-      "d9e496ab",
-      "itrs-adds-conversational-investigation-to-agentic-4029df",
-      "itrs-adds-conversational-investigation-to-agentic-sre"
-    ]
-  },
-  {
-    "slug": "cloudflare-withdraws-1-1-1-1-dns-service-from-belg-2f2f7e62",
-    "title": "Cloudflare Withdraws 1.1.1.1 DNS Service from Belgium Amid Court Order",
-    "summary": "Cloudflare has withdrawn its 1.1.1.1 public DNS resolver from Belgium, ending service for all Belgium-geolocated IP addresses. The move follows a court order and regulatory compliance requirements that mandate blocking DNS queries for copyright-infringing domains. Affected users and businesses must migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
-    "publishedAt": "2026-12-10T13:36:29.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
-      }
-    ],
-    "aliases": [
-      "cloudflare-withdraws-1-1-1-1-dns-service-from-belg",
-      "article-2f2f7e62",
-      "2f2f7e62",
-      "cloudflare-withdraws-1-1-1-1-dns-service-from-belg-1eef17",
-      "cloudflare-withdraws-1-1-1-1-dns-service-from-belgium-amid-c"
-    ]
-  },
-  {
-    "slug": "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc",
-    "title": "NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1",
-    "summary": "The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9776-1",
-    "publishedAt": "2026-12-10T13:34:25.000Z",
-    "cves": [
-      "CVE-2025-38734",
-      "CVE-2026-99312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9",
-      "article-d268ddfc",
-      "d268ddfc",
-      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-7e23d2",
-      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9776-1"
-    ]
-  },
-  {
-    "slug": "kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532",
-    "title": "Kernel Update Fixes NVIDIA-Related Vulnerabilities",
-    "summary": "Ubuntu Security Notices reports four kernel CVEs-CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-99312-impacting x86 architecture, InfiniBand drivers, PTP clock, and SMC sockets. These flaws could allow attackers to gain elevated privileges or disrupt kernel operations, yet no confirmed exploitation has been observed. Users should install the updated kernel promptly and monitor for any anomalous kernel behavior to mitigate risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9774-1",
-    "publishedAt": "2026-12-10T13:33:59.000Z",
-    "cves": [
-      "CVE-2024-53224",
-      "CVE-2025-38734",
-      "CVE-2025-39859",
-      "CVE-2026-99312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-fixes-nvidia-related-vulnerabilities",
-      "article-9c59a532",
-      "9c59a532",
-      "kernel-update-fixes-nvidia-related-vulnerabilities-7e23d9"
-    ]
-  },
-  {
-    "slug": "nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2",
-    "title": "NVIDIA Tegra IGX Kernel Vulnerability Addressed",
-    "summary": "A security flaw in the Linux kernel for NVIDIA Tegra IGX devices could enable attackers to compromise the system. The vulnerability affects the x86 architecture subsystem, potentially allowing privilege escalation through improper memory handling. Ubuntu Security Notices advises installing the latest kernel patch to correct the flaw and prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9775-1",
-    "publishedAt": "2026-12-10T13:33:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-tegra-igx-kernel-vulnerability-addressed",
-      "article-c013eec2",
-      "c013eec2",
-      "nvidia-tegra-igx-kernel-vulnerability-addressed-7e23d5"
-    ]
-  },
-  {
-    "slug": "linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9",
-    "title": "Linux kernel vulnerabilities in Azure CVM patched",
-    "summary": "Ubuntu Security Notices released a patch for Linux kernel vulnerabilities affecting Azure Cloud Virtual Machines. The flaws involve x86, InfiniBand, network, NVME, PTP, IPv4/IPv6, and SMC socket subsystems, with CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-53009, CVE-2026-64320, CVE-2026-99288, and CVE-2026-99312, potentially enabling remote compromise. Ubuntu recommends applying the kernel update immediately; users should install the latest kernel package to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9773-1",
-    "publishedAt": "2026-12-10T13:33:59.000Z",
-    "cves": [
-      "CVE-2024-53224",
-      "CVE-2025-38734",
-      "CVE-2025-39859",
-      "CVE-2026-53009",
-      "CVE-2026-64320",
-      "CVE-2026-99288",
-      "CVE-2026-99312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-vulnerabilities-in-azure-cvm-patched",
-      "article-7cabfdc9",
-      "7cabfdc9",
-      "linux-kernel-vulnerabilities-in-azure-cvm-patched-7e23dd"
-    ]
-  },
-  {
-    "slug": "ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0",
-    "title": "Ubuntu Addresses Multiple Linux Kernel Vulnerabilities",
-    "summary": "Canonical issued Ubuntu Security Notice USN-9765-1 addressing security vulnerabilities in the Linux kernel across multiple subsystems and hardware architectures. Flaws in memory management, overlay file systems, cryptographic APIs, and device drivers could allow attackers to compromise affected systems. Administrators running affected Ubuntu installations must apply the updated kernel packages to resolve these security issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9765-1",
-    "publishedAt": "2026-12-10T13:33:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-addresses-multiple-linux-kernel-vulnerabili",
-      "article-7c2a2dc0",
-      "7c2a2dc0",
-      "ubuntu-addresses-multiple-linux-kernel-vulnerabili-7e244a",
-      "ubuntu-addresses-multiple-linux-kernel-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "hashicorp-hcp-terraform-breach-disrupts-service-ex-af99a972",
-    "title": "HashiCorp HCP Terraform Breach Disrupts Service, Exposes Customer Data",
-    "summary": "HashiCorp’s HCP Terraform SaaS platform suffered an unauthorized intrusion that exposed customer data and disrupted service availability. The attack leveraged a privileged access flaw, allowing attackers to tamper with build pipelines and potentially exfiltrate credentials. HashiCorp has suspended the service, issued incident alerts, and is conducting forensic analysis while urging customers to rotate credentials and monitor updates.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-    "publishedAt": "2026-12-10T13:32:38.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-      }
-    ],
-    "aliases": [
-      "hashicorp-hcp-terraform-breach-disrupts-service-ex",
-      "article-af99a972",
-      "af99a972",
-      "hashicorp-hcp-terraform-breach-disrupts-service-ex-61444f",
-      "hashicorp-hcp-terraform-breach-disrupts-service-exposes-cust"
     ]
   }
 ];

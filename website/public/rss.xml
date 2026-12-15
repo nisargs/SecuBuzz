@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:46:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chinese National Charged for Supporting Myanmar Scam Operations</title>
+      <link>https://secubuzz.com/news/chinese-national-charged-for-supporting-myanmar-sc-5ede5e69</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-national-charged-for-supporting-myanmar-sc-5ede5e69</guid>
+      <description><![CDATA[U.S. prosecutors charged Chinese national Wu Huagang for operating Laos Mobile, a firm that supplied internet access and proxy services to scam centers in Myanmar. The service enabled scam operators to conceal their traffic and facilitate fraudulent activities across the region. The indictment underscores U.S. enforcement efforts against cross-border cybercrime infrastructure.]]></description>
+      <pubDate>Tue, 15 Dec 2026 19:31:00 GMT</pubDate>
+      <source url="https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-10-95453c76</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-10-95453c76</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 10 that addresses multiple security bugs and includes enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified kernel flaws.]]></description>
+      <pubDate>Tue, 15 Dec 2026 19:28:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115622">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Freeradius Update for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-freeradius-update-for-rhel-9-4-63bfc4bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-freeradius-update-for-rhel-9-4-63bfc4bc</guid>
+      <description><![CDATA[Red Hat released a security update for freeradius on RHEL 9.4, addressing multiple vulnerabilities in the authentication server. The advisory rates the update as Important, with CVSS base scores linked to each CVE in the references. Administrators should apply the patch promptly to prevent exploitation of the identified freeradius flaws.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:58:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115521">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mozilla Fixes Firefox Vulnerability Pre-162.0.1</title>
+      <link>https://secubuzz.com/news/mozilla-fixes-firefox-vulnerability-pre-162-0-1-4efeb439</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mozilla-fixes-firefox-vulnerability-pre-162-0-1-4efeb439</guid>
+      <description><![CDATA[Mozilla disclosed a vulnerability affecting Firefox versions before 162.0.1, which could allow attackers to compromise browser security. The flaw is addressed in Firefox 162.0.1, and users are urged to upgrade to the patched release. Security teams should verify the update and monitor for any exploitation attempts related to the advisory.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:47:12 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Kernel-RT Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-6f4840d1</link>
@@ -24,6 +60,15 @@
       <pubDate>Tue, 15 Dec 2026 18:33:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115520">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MetLife Reports Employee Benefits Portal Data Breach</title>
+      <link>https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</guid>
+      <description><![CDATA[MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:26:00 GMT</pubDate>
+      <source url="https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Apple Releases iPadOS 27.4 Beta</title>
@@ -143,12 +188,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:115081: Important: python-dns security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115081-important-python-dns-security-upd-bcf4f64a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115081-important-python-dns-security-upd-bcf4f64a</guid>
+      <description><![CDATA[An update for python-dns is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:06:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115081">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Kernel Update for RHEL 7 ELS</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-7-els-f9adf112</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-7-els-f9adf112</guid>
       <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 7 ELS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.]]></description>
       <pubDate>Tue, 15 Dec 2026 16:06:09 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115173">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115172: Critical: kpatch-patch-6_12_0-264_20_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-f4c6b44b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-f4c6b44b</guid>
+      <description><![CDATA[An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:06:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115172">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 12:28:46 GMT</pubDate>
       <source url="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/">SecurityWeek</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Fixes Password-Capture Flaw in iPhone Update</title>
-      <link>https://secubuzz.com/news/apple-fixes-password-capture-flaw-in-iphone-update-9b10c998</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-password-capture-flaw-in-iphone-update-9b10c998</guid>
-      <description><![CDATA[Apple’s latest iPhone update addresses more than 100 flaws, including a vulnerability that could allow an application to capture passwords typed into other apps. The flaw arises from insufficient isolation between input fields, enabling malicious apps to intercept keystrokes and exfiltrate credentials. Users should install the iOS 17.5 update immediately to eliminate the credential-capture risk.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:21:42 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Recovers Typing from Audio</title>
-      <link>https://secubuzz.com/news/ai-recovers-typing-from-audio-7005e1e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-recovers-typing-from-audio-7005e1e5</guid>
-      <description><![CDATA[Researchers showed GPT Astra 6.3 can reconstruct keystrokes from a video, proving typing patterns are recoverable from audio cues. The method exploits subtle acoustic signatures of key presses, allowing passive eavesdroppers to capture sensitive input without device access. No vendor patch is available; organizations should enforce secure audio handling, restrict recording permissions, and monitor for anomalous audio capture.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:03:49 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Siemens WIBU CodeMeter Runtime Vulnerabilities Fixed</title>
-      <link>https://secubuzz.com/news/siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4</guid>
-      <description><![CDATA[Siemens WIBU CodeMeter Runtime in several Siemens industrial products has multiple vulnerabilities, including CVE-2026-81572 through CVE-2026-81576. These flaws affect SIMATIC PCS neo and WinCC OA versions, potentially allowing remote attackers to exploit the runtime, though no active exploitation has been reported. Siemens recommends updating to the latest runtime releases; the patches are available via the vendor’s support portal.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Siemens SENTRON Data Manager CVE-2026-98432 Exploit Risk</title>
-      <link>https://secubuzz.com/news/siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391</guid>
-      <description><![CDATA[Siemens SENTRON 7KT PAC1261 Data Manager is vulnerable to CVE-2026-98432, a use-after-free in the Linux kernel’s IPv4 TCP handling. The flaw, with a CVSS v3 score of 9.8, permits unauthenticated remote attackers to corrupt memory, cause denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends applying available mitigations for affected versions until patches are released.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Schneider Electric PLC Vulnerability CVE-2026-127148</title>
-      <link>https://secubuzz.com/news/schneider-electric-plc-vulnerability-cve-2026-1271-09776127</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/schneider-electric-plc-vulnerability-cve-2026-1271-09776127</guid>
-      <description><![CDATA[Schneider Electric products, including Modicon, PacDrive, and EcoStruxure Microgrid, are affected by CVE-2026-127148, a flaw in the CODESYS Control runtime. The vulnerability allows unauthenticated remote code execution, potentially disrupting operations and compromising system integrity, and is classified as critical by the vendor.]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds</title>
-      <link>https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</guid>
-      <description><![CDATA[Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishing email.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:44:04 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hostile-harbor-phishing-kit/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Dev 161 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-dev-161-released-for-android-7dbe795a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-161-released-for-android-7dbe795a</guid>
-      <description><![CDATA[Google released Chrome Dev 161 for Android, adding new features and bug fixes. The update incorporates multiple platform enhancements and bug fixes, with no security impact reported, and references new Chromium blog posts. Users should install the update via Google Play to benefit from the improvements; no additional action required.]]></description>
-      <pubDate>Tue, 15 Dec 2026 11:43:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html">Google Chrome Releases</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
