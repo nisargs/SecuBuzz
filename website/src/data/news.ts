@@ -304,6 +304,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-issues-watchos-27-3-security-update-41702ac2",
+    "title": "Apple Issues watchOS 27.3 Security Update",
+    "summary": "Apple released watchOS 27.3 (24S310) update, which is part of the company's regular security patch cycle. The update is available through the Apple Watch app and includes a set of unspecified fixes aimed at enhancing device stability and security posture. Users are advised to install the update promptly to maintain optimal device performance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214b/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-issues-watchos-27-3-security-update",
+      "article-41702ac2",
+      "41702ac2",
+      "apple-issues-watchos-27-3-security-update-288a34"
+    ]
+  },
+  {
     "slug": "apple-issues-routine-visionos-27-3-update-8a808a54",
     "title": "Apple Issues Routine visionOS 27.3 Update",
     "summary": "Apple released visionOS 27.3, a routine update for its mixed-reality platform. The update includes minor bug fixes, performance improvements, and kernel module updates, with no publicly disclosed security flaws or CVEs, and refines the rendering pipeline to reduce latency and improve frame consistency. Users should install the update via the system settings to maintain compatibility and stability.",
@@ -9775,27 +9793,6 @@ export const news: NewsBrief[] = [
       "7642ade8",
       "idira-secrets-manager-vulnerable-to-man-in-the-mid-7ae305",
       "idira-secrets-manager-vulnerable-to-man-in-the-middle-code-e"
-    ]
-  },
-  {
-    "slug": "palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f",
-    "title": "Palo Alto Discloses Idira PAM Authorization Flaw CVE-2026-0339",
-    "summary": "Palo Alto Networks PSIRT disclosed CVE-2026-0339 affecting Idira PAM Self-Hosted Digital Vault. The vulnerability is an improper authorization flaw rated MEDIUM severity, indicating inadequate access control enforcement within the Digital Vault component. Administrators operating Idira PAM Self-Hosted should review the Palo Alto Networks PSIRT advisory for CVE-2026-0339 and apply vendor-provided remediation guidance to affected deployments.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0339",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0339"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-discloses-idira-pam-authorization-flaw-c",
-      "article-dc3b557f",
-      "dc3b557f",
-      "palo-alto-discloses-idira-pam-authorization-flaw-c-7ae305",
-      "palo-alto-discloses-idira-pam-authorization-flaw-cve-2026-03"
     ]
   }
 ];
