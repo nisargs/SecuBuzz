@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790",
+    "title": "EU Sanctions Iranian Hackers for Refrigerator Attacks",
+    "summary": "The EU sanctioned three individuals and an IRGC cyber unit for supermarket refrigerator attacks on EU territory. The attacks targeted refrigeration systems to disrupt supply chains, with no reported data exfiltration or system compromise. Sanctions aim to deter future state-sponsored supply-chain attacks; affected entities should monitor threat activity and enforce supply-chain security controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+    "publishedAt": "2026-12-15T13:19:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eu-sanctions-iranian-hackers-for-refrigerator-atta",
+      "article-5b4fe790",
+      "5b4fe790",
+      "eu-sanctions-iranian-hackers-for-refrigerator-atta-2f6871",
+      "eu-sanctions-iranian-hackers-for-refrigerator-attacks"
+    ]
+  },
+  {
+    "slug": "2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "publishedAt": "2026-12-15T12:40:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-cyber-threat-trends-no-soc-can-afford-to-igno",
+      "article-50840e1f",
+      "50840e1f",
+      "2026-cyber-threat-trends-no-soc-can-afford-to-igno-76184e",
+      "2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027"
+    ]
+  },
+  {
+    "slug": "ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b",
+    "title": "AI Agent Exploits CVE-2026-141110 on Citrix NetScaler",
+    "summary": "An agentic threat actor exploited the CVE-2026-141110 flaw in Citrix NetScaler Service Virtual Machine, bypassing authentication to access restricted resources. The vulnerability, scored 9.4 on CVSS, permits unauthenticated remote code execution and configuration theft, and was actively exploited within a six-hour window. Citrix released a patch in an out-of-band update; administrators should apply the fix immediately and verify appliance integrity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "publishedAt": "2026-12-15T12:35:00.000Z",
+    "cves": [
+      "CVE-2026-141110"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-exploits-cve-2026-141110-on-citrix-netsca",
+      "article-0f26f50b",
+      "0f26f50b",
+      "ai-agent-exploits-cve-2026-141110-on-citrix-netsca-785004",
+      "ai-agent-exploits-cve-2026-141110-on-citrix-netscaler"
+    ]
+  },
+  {
+    "slug": "cloudflare-secures-8-6b-ai-compute-deal-62cf1faa",
+    "title": "Cloudflare Secures $8.6B AI Compute Deal",
+    "summary": "Cloudflare announced a seven-year, $8.6 billion agreement with a leading U.S. AI company to provide CPU compute infrastructure. The contract includes a $7.9 billion CPU compute component and a $750 million cloud services pool-of-funds agreement, reflecting rising CPU demand from AI agents. Cloudflare will expand its infrastructure capacity to support the AI workloads, with no immediate security implications reported.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+    "publishedAt": "2026-12-15T12:33:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-secures-8-6b-ai-compute-deal",
+      "article-62cf1faa",
+      "62cf1faa",
+      "cloudflare-secures-8-6b-ai-compute-deal-568f38"
+    ]
+  },
+  {
     "slug": "microsoft-365-authenticates-phishing-for-100-brand-4508abef",
     "title": "Microsoft 365 Authenticates Phishing for 100 Brands",
     "summary": "Attackers used Microsoft 365 authentication to send phishing emails spoofing over 100 brands, bypassing SPF, DKIM, and DMARC. The SoftSeal technique exploited properly configured brand mailboxes, enabling attackers to deliver convincing messages that likely increased credential-stealing success. Security teams should enforce stricter domain authentication, monitor anomalous outbound mail, and apply Microsoft’s hardening guidelines to mitigate SoftSeal.",
@@ -82,6 +159,43 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42",
+    "title": "Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds",
+    "summary": "Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishing email.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hostile-harbor-phishing-kit/",
+    "publishedAt": "2026-12-15T11:44:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hostile-harbor-phishing-kit-takes-over-microsoft-3",
+      "article-994e0c42",
+      "994e0c42",
+      "hostile-harbor-phishing-kit-takes-over-microsoft-3-421b13",
+      "hostile-harbor-phishing-kit-takes-over-microsoft-365-account"
+    ]
+  },
+  {
+    "slug": "chrome-dev-161-released-for-android-7dbe795a",
+    "title": "Chrome Dev 161 Released for Android",
+    "summary": "Google released Chrome Dev 161 for Android, adding new features and bug fixes. The update incorporates multiple platform enhancements and bug fixes, with no security impact reported, and references new Chromium blog posts. Users should install the update via Google Play to benefit from the improvements; no additional action required.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html",
+    "publishedAt": "2026-12-15T11:43:32.411Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-161-released-for-android",
+      "article-7dbe795a",
+      "7dbe795a",
+      "chrome-dev-161-released-for-android-2ff069"
     ]
   },
   {
@@ -177,6 +291,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326",
+    "title": "Red Hat Issues Moderate gawk Update for RHEL 9.6",
+    "summary": "Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses one or more vulnerabilities with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Administrators should apply the RHSA-2026:115022 patch to mitigate the identified weaknesses and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115022",
+    "publishedAt": "2026-12-15T11:05:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-gawk-update-for-rhel-9-6",
+      "article-2c0b5326",
+      "2c0b5326",
+      "red-hat-issues-moderate-gawk-update-for-rhel-9-6-2ef0cb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66",
+    "title": "Red Hat Issues Moderate gawk Update for RHEL 9.4 SAP",
+    "summary": "Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The patch addresses vulnerabilities with CVSS base scores listed in the CVE references, though no active exploitation has been reported. Administrators should apply the RHSA-2026:114416 update to mitigate the identified weaknesses and preserve system security.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114416",
+    "publishedAt": "2026-12-15T11:03:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s",
+      "article-96d7fd66",
+      "96d7fd66",
+      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-2ef066",
+      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-sap"
+    ]
+  },
+  {
     "slug": "citizen-developers-need-credential-guardrails-8ff0e0eb",
     "title": "Citizen Developers Need Credential Guardrails",
     "summary": "Citizen developers using AI assistants copy keys into code, logs, and transcripts, raising credential exposure during rapid app builds. Lack of guardrails makes credential rotation slow and risky, while capturing credentials as typed can prevent costly cleanup after leaks. Teams should enforce real-time credential capture, strict access controls, and automated rotation to mitigate citizen-developer risks.",
@@ -192,6 +343,24 @@ export const news: NewsBrief[] = [
       "article-8ff0e0eb",
       "8ff0e0eb",
       "citizen-developers-need-credential-guardrails-56ad45"
+    ]
+  },
+  {
+    "slug": "malware-found-in-mailbird-windows-installers-bddbb5a1",
+    "title": "Malware Found in Mailbird Windows Installers",
+    "summary": "Mailbird Next 4.38.2 Windows installers and in-app updates were found to contain malicious code enabling remote access. Modified binaries were distributed under the same version number, allowing attackers to bypass authentication and execute code. Users should verify installer integrity, avoid untrusted sources, and apply the official patch or reinstall from the vendor’s secure channel.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+    "publishedAt": "2026-12-15T10:38:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malware-found-in-mailbird-windows-installers",
+      "article-bddbb5a1",
+      "bddbb5a1",
+      "malware-found-in-mailbird-windows-installers-3e28cd"
     ]
   },
   {
@@ -2812,6 +2981,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "python-dns-security-update-for-rhel-9-79835003",
+    "title": "Python-dns Security Update for RHEL 9",
+    "summary": "Red Hat released a python-dns security update for RHEL 9. The update fixes several vulnerabilities rated Important, potentially preventing denial of service and other exploitation vectors, and mitigate potential denial-of-service attacks on DNS resolvers. System administrators should install the update via the RHEL package manager to maintain DNS service integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113961",
+    "publishedAt": "2026-12-14T05:47:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "python-dns-security-update-for-rhel-9",
+      "article-79835003",
+      "79835003",
+      "python-dns-security-update-for-rhel-9-2ef004"
+    ]
+  },
+  {
+    "slug": "podman-security-update-for-rhel-10-2-31fec5a0",
+    "title": "Podman Security Update for RHEL 10.2",
+    "summary": "Red Hat released a podman security update for RHEL 10.2 Extended Update Support. The update addresses multiple vulnerabilities rated Important, though specific CVE identifiers are not listed; the fix mitigates potential privilege escalation and remote code execution risks. Administrators should apply the update immediately via the standard RHEL package manager to secure podman instances.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113953",
+    "publishedAt": "2026-12-14T05:35:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "podman-security-update-for-rhel-10-2",
+      "article-31fec5a0",
+      "31fec5a0",
+      "podman-security-update-for-rhel-10-2-2ef004"
+    ]
+  },
+  {
     "slug": "red-hat-releases-xorg-x11-server-update-for-rhel-9-af910aac",
     "title": "Red Hat Releases xorg-x11-server Update for RHEL 9.4",
     "summary": "Red Hat released a security update for the xorg-x11-server package on RHEL 9.4 SAP Solutions, addressing an important vulnerability. The CVSS base score for the flaw is provided via CVE references, indicating a high-severity risk that could enable local privilege escalation. Users should promptly apply the update, installing the latest xorg-x11-server package to close the vulnerability.",
@@ -4926,24 +5131,6 @@ export const news: NewsBrief[] = [
       "3e492038",
       "grafana-labs-debuts-ai-models-for-infrastructure-o-56ce71",
       "grafana-labs-debuts-ai-models-for-infrastructure-observabili"
-    ]
-  },
-  {
-    "slug": "chrome-dev-161-released-for-android-685182f6",
-    "title": "Chrome Dev 161 Released for Android",
-    "summary": "Chrome Dev 161 for Android has been released, adding new features and bug fixes. The update includes performance improvements, security patches, updates to the Chromium engine, and new debugging tools. Users can download the build from Google Play and report issues via the Chrome Release Team bug tracker for enterprise users.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01544846799.html",
-    "publishedAt": "2026-12-11T12:28:32.162Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-161-released-for-android",
-      "article-685182f6",
-      "685182f6",
-      "chrome-dev-161-released-for-android-2da02e"
     ]
   },
   {
@@ -9518,220 +9705,6 @@ export const news: NewsBrief[] = [
       "6daf623f",
       "cloudflare-to-suspend-1-1-1-1-public-dns-service-i-2f3cfb",
       "cloudflare-to-suspend-1-1-1-1-public-dns-service-in-belgium"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112625-important-fence-agents-security-u-2700052c",
-    "title": "RHSA-2026:112625: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112625",
-    "publishedAt": "2026-12-10T09:57:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112625-important-fence-agents-security-u",
-      "article-2700052c",
-      "2700052c",
-      "rhsa-2026-112625-important-fence-agents-security-u-2eef84",
-      "rhsa-2026-112625-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c",
-    "title": "Cisco Issues Patch for Exploited Secure Email Gateway Zero-Day",
-    "summary": "Cisco warned customers of an actively exploited AsyncOS zero-day flaw in Secure Email Gateways that permits root-level command execution. The vulnerability, identified as CVE-2026-131530, allows unauthenticated attackers to execute arbitrary code, potentially compromising email traffic and internal networks. Cisco has released an out-of-band patch; administrators should apply the update immediately and disable legacy AsyncOS features as a temporary mitigation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-    "publishedAt": "2026-12-10T09:44:22.000Z",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-issues-patch-for-exploited-secure-email-gate",
-      "article-d1bd6d6c",
-      "d1bd6d6c",
-      "cisco-issues-patch-for-exploited-secure-email-gate-7855a8",
-      "cisco-issues-patch-for-exploited-secure-email-gateway-zero-d"
-    ]
-  },
-  {
-    "slug": "hackers-breach-bunnings-exposing-personal-data-of-15202080",
-    "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
-    "summary": "Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/bunnings-data-breach/",
-    "publishedAt": "2026-12-10T09:30:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-breach-bunnings-exposing-personal-data-of",
-      "article-15202080",
-      "15202080",
-      "hackers-breach-bunnings-exposing-personal-data-of-575c57",
-      "hackers-breach-bunnings-exposing-personal-data-of-70-000-cus"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e",
-    "title": "Microsoft Exchange Zero-Day Exposed 35,000 Servers",
-    "summary": "Shadowserver Foundation identified 34,836 internet-facing Microsoft Exchange Server instances exposed to an actively exploited zero-day flaw. The vulnerability, CVE-2026-145693, permits unauthenticated remote code execution, threatening email confidentiality and integrity across affected organizations. Microsoft has issued emergency protection; administrators should apply the patch immediately and verify that all Exchange servers are updated.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/",
-    "publishedAt": "2026-12-10T09:12:08.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-zero-day-exposed-35-000-servers",
-      "article-b40fdc6e",
-      "b40fdc6e",
-      "microsoft-exchange-zero-day-exposed-35-000-servers-264804"
-    ]
-  },
-  {
-    "slug": "hp-expands-wolf-security-portfolio-with-ai-protect-69f76b02",
-    "title": "HP Expands Wolf Security Portfolio with AI Protection Features",
-    "summary": "HP announced HP Wolf for AI to isolate rogue AI agents and detect shadow AI risks on endpoint devices. The updated security suite introduces endpoint visibility into PC AI behavior alongside printer threat detection via Wolf Fleet Threat Assessment. Organizations can deploy these capabilities to contain unmanaged AI risks and secure peripheral hardware devices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/",
-    "publishedAt": "2026-12-10T08:43:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hp-expands-wolf-security-portfolio-with-ai-protect",
-      "article-69f76b02",
-      "69f76b02",
-      "hp-expands-wolf-security-portfolio-with-ai-protect-244fd1",
-      "hp-expands-wolf-security-portfolio-with-ai-protection-featur"
-    ]
-  },
-  {
-    "slug": "microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3",
-    "title": "Microsoft Discovers Bluetooth Bug in December Windows 11 Patch",
-    "summary": "Microsoft acknowledged an operational peripheral flaw in Windows 11 environments caused by the December KB5135566 security update. The technical issue disrupts Bluetooth device driver communication, preventing users from making calls with paired hands-free hardware. System administrators must evaluate impact across enterprise endpoints while awaiting an official resolution or software patch from Microsoft.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-    "publishedAt": "2026-12-10T08:40:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-discovers-bluetooth-bug-in-december-wind",
-      "article-c856fdc3",
-      "c856fdc3",
-      "microsoft-discovers-bluetooth-bug-in-december-wind-2ac4a8",
-      "microsoft-discovers-bluetooth-bug-in-december-windows-11-pat"
-    ]
-  },
-  {
-    "slug": "hirundo-releases-activationguard-to-secure-open-ai-60ca1578",
-    "title": "Hirundo Releases ActivationGuard to Secure Open AI Models",
-    "summary": "Open AI models deployed in banking applications, AI agents, and coding tools face prompt injection attacks and cyber misuse risks. These threats rely on hidden instructions that alter internal model activity to hijack AI execution or enable automated hacking activities. To defend these systems, Hirundo launched ActivationGuard and released nine open guards designed to monitor internal model behavior.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/",
-    "publishedAt": "2026-12-10T08:33:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hirundo-releases-activationguard-to-secure-open-ai",
-      "article-60ca1578",
-      "60ca1578",
-      "hirundo-releases-activationguard-to-secure-open-ai-792fd7",
-      "hirundo-releases-activationguard-to-secure-open-ai-models"
-    ]
-  },
-  {
-    "slug": "texas-and-maryland-state-unemployment-systems-expe-4519e52f",
-    "title": "Texas and Maryland State Unemployment Systems Experience Cyber Disruptions",
-    "summary": "The Texas Workforce Commission and Maryland state agencies confirmed cyber incidents affecting unemployment portals following unauthorized claimant account hijackings. The ongoing cyber attacks disrupted system availability across at least 17 states, leading to widespread portal outages and compromised user accounts. The U.S. Labor Department launched a formal criminal investigation to address systemic portal security failures and mitigate state infrastructure risks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-    "publishedAt": "2026-12-10T08:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "texas-and-maryland-state-unemployment-systems-expe",
-      "article-4519e52f",
-      "4519e52f",
-      "texas-and-maryland-state-unemployment-systems-expe-3a04a9",
-      "texas-and-maryland-state-unemployment-systems-experience-cyb"
-    ]
-  },
-  {
-    "slug": "project-zero-audits-zlib-binary-formats-5580de3f",
-    "title": "Project Zero Audits zlib Binary Formats",
-    "summary": "Project Zero researchers examined zlib compression library parsing to identify hidden attack surfaces. They found that complex low-level binary parsers are difficult to audit manually, and that large language models struggle to verify vulnerability hypotheses in deep code paths. The team built synthesizer tools to generate syntactically valid but semantically challenging inputs, improving testability for future security assessments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Project Zero",
-    "sourceUrl": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-    "publishedAt": "2026-12-10T08:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "project-zero-audits-zlib-binary-formats",
-      "article-5580de3f",
-      "5580de3f",
-      "project-zero-audits-zlib-binary-formats-3f3980"
-    ]
-  },
-  {
-    "slug": "cisco-exploited-secure-email-gateway-vulnerability-e69d3abe",
-    "title": "Cisco Exploited Secure Email Gateway Vulnerability",
-    "summary": "Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-    "publishedAt": "2026-12-10T07:40:54.000Z",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-exploited-secure-email-gateway-vulnerability",
-      "article-e69d3abe",
-      "e69d3abe",
-      "cisco-exploited-secure-email-gateway-vulnerability-335b5e"
-    ]
-  },
-  {
-    "slug": "microsoft-asp-net-nemesiis-vulnerability-widely-ex-ab5bf63b",
-    "title": "Microsoft ASP.NET NemesIIS Vulnerability Widely Exploited",
-    "summary": "Microsoft’s ASP.NET vulnerability, dubbed NemesIIS and identified as CVE-2026-142748, is now actively exploited in widespread attacks. The flaw permits unauthenticated remote code execution on unpatched web servers, enabling attackers to gain full system control without user interaction. Microsoft released security patches on Tuesday; administrators must apply the updates immediately and verify that ASP.NET services are hardened.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-    "publishedAt": "2026-12-10T07:35:31.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-asp-net-nemesiis-vulnerability-widely-ex",
-      "article-ab5bf63b",
-      "ab5bf63b",
-      "microsoft-asp-net-nemesiis-vulnerability-widely-ex-34c751",
-      "microsoft-asp-net-nemesiis-vulnerability-widely-exploited"
     ]
   }
 ];

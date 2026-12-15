@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:50:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EU Sanctions Iranian Hackers for Refrigerator Attacks</title>
+      <link>https://secubuzz.com/news/eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790</guid>
+      <description><![CDATA[The EU sanctioned three individuals and an IRGC cyber unit for supermarket refrigerator attacks on EU territory. The attacks targeted refrigeration systems to disrupt supply chains, with no reported data exfiltration or system compromise. Sanctions aim to deter future state-sponsored supply-chain attacks; affected entities should monitor threat activity and enforce supply-chain security controls.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:19:29 GMT</pubDate>
+      <source url="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
+      <link>https://secubuzz.com/news/2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f</guid>
+      <description><![CDATA[By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:40:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Agent Exploits CVE-2026-141110 on Citrix NetScaler</title>
+      <link>https://secubuzz.com/news/ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b</guid>
+      <description><![CDATA[An agentic threat actor exploited the CVE-2026-141110 flaw in Citrix NetScaler Service Virtual Machine, bypassing authentication to access restricted resources. The vulnerability, scored 9.4 on CVSS, permits unauthenticated remote code execution and configuration theft, and was actively exploited within a six-hour window. Citrix released a patch in an out-of-band update; administrators should apply the fix immediately and verify appliance integrity.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:35:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cloudflare Secures $8.6B AI Compute Deal</title>
+      <link>https://secubuzz.com/news/cloudflare-secures-8-6b-ai-compute-deal-62cf1faa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-secures-8-6b-ai-compute-deal-62cf1faa</guid>
+      <description><![CDATA[Cloudflare announced a seven-year, $8.6 billion agreement with a leading U.S. AI company to provide CPU compute infrastructure. The contract includes a $7.9 billion CPU compute component and a $750 million cloud services pool-of-funds agreement, reflecting rising CPU demand from AI agents. Cloudflare will expand its infrastructure capacity to support the AI workloads, with no immediate security implications reported.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:33:13 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Microsoft 365 Authenticates Phishing for 100 Brands</title>
       <link>https://secubuzz.com/news/microsoft-365-authenticates-phishing-for-100-brand-4508abef</link>
@@ -41,6 +77,24 @@
       <description><![CDATA[Researchers showed GPT Astra 6.3 can reconstruct keystrokes from a video, proving typing patterns are recoverable from audio cues. The method exploits subtle acoustic signatures of key presses, allowing passive eavesdroppers to capture sensitive input without device access. No vendor patch is available; organizations should enforce secure audio handling, restrict recording permissions, and monitor for anomalous audio capture.]]></description>
       <pubDate>Tue, 15 Dec 2026 12:03:49 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds</title>
+      <link>https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42</guid>
+      <description><![CDATA[Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishing email.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:44:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hostile-harbor-phishing-kit/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Dev 161 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-dev-161-released-for-android-7dbe795a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-161-released-for-android-7dbe795a</guid>
+      <description><![CDATA[Google released Chrome Dev 161 for Android, adding new features and bug fixes. The update incorporates multiple platform enhancements and bug fixes, with no security impact reported, and references new Chromium blog posts. Users should install the update via Google Play to benefit from the improvements; no additional action required.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:43:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html">Google Chrome Releases</source>
       <category>General</category>
     </item>
     <item>
@@ -89,6 +143,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Moderate gawk Update for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326</guid>
+      <description><![CDATA[Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses one or more vulnerabilities with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Administrators should apply the RHSA-2026:115022 patch to mitigate the identified weaknesses and maintain system integrity.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:05:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115022">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Moderate gawk Update for RHEL 9.4 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66</guid>
+      <description><![CDATA[Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The patch addresses vulnerabilities with CVSS base scores listed in the CVE references, though no active exploitation has been reported. Administrators should apply the RHSA-2026:114416 update to mitigate the identified weaknesses and preserve system security.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:03:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114416">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Citizen Developers Need Credential Guardrails</title>
       <link>https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</guid>
@@ -96,6 +168,15 @@
       <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Malware Found in Mailbird Windows Installers</title>
+      <link>https://secubuzz.com/news/malware-found-in-mailbird-windows-installers-bddbb5a1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malware-found-in-mailbird-windows-installers-bddbb5a1</guid>
+      <description><![CDATA[Mailbird Next 4.38.2 Windows installers and in-app updates were found to contain malicious code enabling remote access. Modified binaries were distributed under the same version number, allowing attackers to bypass authentication and execute code. Users should verify installer integrity, avoid untrusted sources, and apply the official patch or reinstall from the vendor’s secure channel.]]></description>
+      <pubDate>Tue, 15 Dec 2026 10:38:47 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/">Help Net Security</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Apple 27.3 Updates Expand Siri AI Personal Data Access</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
       <source url="https://therecord.media/ransomware-kazu-morocco-arrest">The Record</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL</title>
-      <link>https://secubuzz.com/news/ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98</guid>
-      <description><![CDATA[A flaw in uutils coreutils’ id utility on Ubuntu 24.04 LTS misreported group and user IDs when real and effective IDs differed. CVE-2026-35370 and CVE-2026-35371 enable local attackers to alter access control decisions in scripts parsing id output, risking privilege escalation. Ubuntu has issued a patch; administrators should update uutils-coreutils to the latest version to mitigate the vulnerability.]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:42:05 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9800-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>UK Releases National Cyber Action Plan</title>
-      <link>https://secubuzz.com/news/uk-releases-national-cyber-action-plan-d73d6488</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-releases-national-cyber-action-plan-d73d6488</guid>
-      <description><![CDATA[The UK government released its National Cyber Action Plan on December 9, outlining a strategy for cyber resilience. Developed with intelligence agencies, law enforcement, and over 500 businesses, the plan assigns responsibility to every individual, organisation, and business in the U.K. Implementation will involve policy updates, workforce development, and enhanced threat intelligence sharing to strengthen the national cyber posture.]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:37:56 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog-uk/what-the-national-cyber-action-plan-means-for-uk-organisations/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Python fastcore Library Vulnerability Unpatched After Disclosure</title>
-      <link>https://secubuzz.com/news/python-fastcore-library-vulnerability-unpatched-af-c33b067f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/python-fastcore-library-vulnerability-unpatched-af-c33b067f</guid>
-      <description><![CDATA[A critical flaw in the Python fastcore library remains unpatched five months after responsible disclosure. A released proof-of-concept exploit demonstrates that the vulnerability could allow arbitrary code execution or privilege escalation in affected Python environments. Maintainers have not yet issued a fix; users should monitor the project’s issue tracker and apply any available patches when released.]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:32:22 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>StormBamboo Compromises Nepal Email, Spreads Malware</title>
-      <link>https://secubuzz.com/news/stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f</guid>
-      <description><![CDATA[StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after recent floods. The spoofed messages contained links that downloaded malware, exploiting the trust of recipients; the attack leveraged compromised credentials to bypass authentication, but no data exfiltration was reported. Security teams should verify email authenticity, enforce multi-factor authentication, and monitor for similar phishing campaigns.]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:19:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nepal-government-email/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ubuntu OpenCV CVE-2026-135290,137083 Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419</guid>
-      <description><![CDATA[Ubuntu 18.04-26.04 LTS has CVE-2026-135290 and CVE-2026-137083 flaws that let attackers supply MJPEG frames, causing infinite loops or out-of-bounds reads. The defects trigger service and expose sensitive data, but no exploitation has been reported and CVSS scores are unknown. Affected Ubuntu releases remain vulnerable until patched, so users should monitor security advisories for updates.]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:18:02 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9799-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
-      <link>https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa</guid>
-      <description><![CDATA[On Tuesday, December 8, 2026, attackers began mass-exploiting NemesIIS (CVE-2026-142748), a critical vulnerability in Microsoft IIS servers running classic ASP.NET. Within hours, servers around the world were being probed, compromised, and stripped of credentials. Our SOC began responding to early detections on December 9, and we’ve continued to monitor, respond to exploitation attempts, and update .]]></description>
-      <pubDate>Mon, 14 Dec 2026 19:05:38 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/matching-machine-speed-the-arctic-wolf-agentic-soc-response-to-nemesiis/">Arctic Wolf</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>19 Malicious Firefox Add-ons Steal Banco do Brasil Credentials</title>
-      <link>https://secubuzz.com/news/19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3</guid>
-      <description><![CDATA[Nineteen malicious Firefox add-ons masquerading as bank support tools target Banco do Brasil corporate customers, harvesting passwords, session cookies, and one-time codes. The add-ons exploit user trust and lack of extension vetting, enabling credential theft without requiring additional user interaction beyond normal browsing. Security teams should revoke affected add-ons, enforce strict extension whitelisting, and educate users on verifying add-on authenticity.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:54:50 GMT</pubDate>
-      <source url="https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil">Socket.dev</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Driven Supply Chain Attack Compromises Hundreds of Credentials</title>
-      <link>https://secubuzz.com/news/ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7</guid>
-      <description><![CDATA[Stealer, a credential stealer, was delivered through a trusted diagnostic software updater, compromising hundreds of accounts via an AI-agent framework. The attackers embedded malicious code using agentic naming patterns, harvesting credentials without user interaction, and no additional vulnerabilities were exploited. Microsoft Defender offers detection, containment, and recovery guidance; organizations should update software and monitor for anomalous credential activity.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:45:07 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Microsoft Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues GCC Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gcc-security-update-fb0c7463</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gcc-security-update-fb0c7463</guid>
-      <description><![CDATA[Red Hat released a moderate-impact security update for the GCC compiler on Enterprise Linux 9.4 for SAP Solutions, addressing multiple vulnerabilities. The update mitigates potential code-execution and privilege-escalation flaws, though no public exploit has been reported. Administrators should apply the patch immediately and verify compiler integrity to prevent exploitation of the identified weaknesses.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:24:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114362">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
