@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "current-cybersecurity-job-openings-in-germany-and-bc9143d9",
+    "title": "Current Cybersecurity Job Openings in Germany and India",
+    "summary": "The post lists current cybersecurity job openings in Germany and India, including roles for Cloud Security Engineer and Privileged Access Management Analyst. Positions require cloud architecture assessment, red/purple team exercises, incident response, forensic analysis, and maintaining threat detection monitoring and runbooks. Employers seek candidates with experience in threat detection, monitoring, runbook maintenance, and on-site deployment of security controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
+    "publishedAt": "2026-12-15T05:00:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "current-cybersecurity-job-openings-in-germany-and",
+      "article-bc9143d9",
+      "bc9143d9",
+      "current-cybersecurity-job-openings-in-germany-and-3d2f38",
+      "current-cybersecurity-job-openings-in-germany-and-india"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-briefing-for-dec-15-2026-a750d57a",
+    "title": "ISC Stormcast Briefing for Dec 15, 2026",
+    "summary": "The SANS Internet Storm Center released its daily Stormcast briefing for Tuesday, December 15, 2026, summarizing recent cyber threat activity. The briefing covers emerging malware campaigns, phishing trends, and notable infrastructure attacks observed over the past 24 hours. Subscribers can access the full report via the ISC website and incorporate insights into threat intelligence workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33624",
+    "publishedAt": "2026-12-15T02:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-briefing-for-dec-15-2026",
+      "article-a750d57a",
+      "a750d57a",
+      "isc-stormcast-briefing-for-dec-15-2026-57dd85"
+    ]
+  },
+  {
     "slug": "new-booba-extortion-group-targets-healthcare-87636856",
     "title": "New Booba Extortion Group Targets Healthcare",
     "summary": "Unit 42 reports the Booba Project, a new extortion group targeting medical organizations through ransomware tactics. The group leverages credential theft and encrypted data exfiltration, causing operational downtime and patient data exposure, though no public exploit details are disclosed. Security teams should enforce multi-factor authentication, isolate critical systems, and maintain up-to-date backups to mitigate potential attacks.",
@@ -301,6 +338,42 @@ export const news: NewsBrief[] = [
       "article-17c2b066",
       "17c2b066",
       "zeroday-cloud-awards-810k-for-12-zero-days-4ce544"
+    ]
+  },
+  {
+    "slug": "apple-releases-app-store-connect-update-b479e9b3",
+    "title": "Apple Releases App Store Connect Update",
+    "summary": "Apple released an update to App Store Connect, the web-based portal for managing iOS app distribution. The update includes unspecified changes to the interface and backend services, as indicated by the release notes, potentially affecting app submission and metadata management. Users should review the release notes for details and ensure compatibility with existing workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214i/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-app-store-connect-update",
+      "article-b479e9b3",
+      "b479e9b3",
+      "apple-releases-app-store-connect-update-288a33"
+    ]
+  },
+  {
+    "slug": "apple-unveils-xcode-27-3-build-27c47-c469f588",
+    "title": "Apple Unveils Xcode 27.3 Build 27C47",
+    "summary": "Apple released Xcode 27.3 (build 27C47), the integrated development environment for macOS and iOS development. The release notes indicate updates to the compiler, debugger, and simulator, along with bug fixes, performance improvements, and support for new Swift language features. Developers should download the new version and verify compatibility with existing projects and toolchains.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214h/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-unveils-xcode-27-3-build-27c47",
+      "article-c469f588",
+      "c469f588",
+      "apple-unveils-xcode-27-3-build-27c47-288a33"
     ]
   },
   {
@@ -9711,88 +9784,6 @@ export const news: NewsBrief[] = [
       "article-b8145ad4",
       "b8145ad4",
       "chromium-vulnerabilities-updated-for-december-2026-101918"
-    ]
-  },
-  {
-    "slug": "idira-secrets-manager-vulnerability-cve-2026-0341-cd9569ee",
-    "title": "Idira Secrets Manager Vulnerability CVE-2026-0341",
-    "summary": "CVE-2026-0341 allows privileged users to bypass access controls in Idira Secrets Manager by exploiting an improper check for unusual conditions. The flaw stems from a missing validation step in permission logic, enabling unauthorized secret retrieval with a CVSS score of 7.2. Idira released a patch enforcing proper checks; administrators should apply it immediately to stop data exposure.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0341",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0341"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-secrets-manager-vulnerability-cve-2026-0341",
-      "article-cd9569ee",
-      "cd9569ee",
-      "idira-secrets-manager-vulnerability-cve-2026-0341-7ae305"
-    ]
-  },
-  {
-    "slug": "idira-pam-self-hosted-session-fixation-via-saml-8d9bca8f",
-    "title": "Idira PAM Self-Hosted Session Fixation via SAML",
-    "summary": "Idira PAM Self-Hosted is vulnerable to session fixation through its SAML login flow, as identified by CVE-2026-0332. The flaw allows an attacker to set a valid session identifier before authentication, enabling hijacked sessions after user login. Administrators should apply the vendor-issued patch, enforce strict session token regeneration post-login, and monitor for anomalous session usage.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0332",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0332"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-pam-self-hosted-session-fixation-via-saml",
-      "article-8d9bca8f",
-      "8d9bca8f",
-      "idira-pam-self-hosted-session-fixation-via-saml-7ae305"
-    ]
-  },
-  {
-    "slug": "palo-alto-networks-patches-idira-pam-log-disclosur-fe6bbe6d",
-    "title": "Palo Alto Networks Patches Idira PAM Log Disclosure Flaw",
-    "summary": "Palo Alto Networks issued a security advisory for CVE-2026-0337 affecting Idira PAM Self-Hosted Privileged Session Manager instances. The medium-severity flaw stems from sensitive information disclosure mechanisms that expose confidential system details within local deployment logs. Administrators must apply the latest software updates and restrict access to deployment logging files to mitigate exposure risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0337",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0337"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-networks-patches-idira-pam-log-disclosur",
-      "article-fe6bbe6d",
-      "fe6bbe6d",
-      "palo-alto-networks-patches-idira-pam-log-disclosur-7ae305",
-      "palo-alto-networks-patches-idira-pam-log-disclosure-flaw"
-    ]
-  },
-  {
-    "slug": "idira-secrets-manager-vulnerable-to-man-in-the-mid-7642ade8",
-    "title": "Idira Secrets Manager Vulnerable to Man-in-the-Middle Code Execution",
-    "summary": "Palo Alto Networks disclosed a security vulnerability in Idira Secrets Manager affecting Windows operating system deployments. Designated as CVE-2026-0333 with a medium severity rating, the flaw permits man-in-the-middle attackers to execute arbitrary code during communications. Security teams should implement official patches from the vendor and enforce encrypted communication channels to mitigate execution risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0333",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0333"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-secrets-manager-vulnerable-to-man-in-the-mid",
-      "article-7642ade8",
-      "7642ade8",
-      "idira-secrets-manager-vulnerable-to-man-in-the-mid-7ae305",
-      "idira-secrets-manager-vulnerable-to-man-in-the-middle-code-e"
     ]
   }
 ];

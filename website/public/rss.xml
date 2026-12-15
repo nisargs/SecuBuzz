@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:43:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:46:08 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Current Cybersecurity Job Openings in Germany and India</title>
+      <link>https://secubuzz.com/news/current-cybersecurity-job-openings-in-germany-and-bc9143d9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/current-cybersecurity-job-openings-in-germany-and-bc9143d9</guid>
+      <description><![CDATA[The post lists current cybersecurity job openings in Germany and India, including roles for Cloud Security Engineer and Privileged Access Management Analyst. Positions require cloud architecture assessment, red/purple team exercises, incident response, forensic analysis, and maintaining threat detection monitoring and runbooks. Employers seek candidates with experience in threat detection, monitoring, runbook maintenance, and on-site deployment of security controls.]]></description>
+      <pubDate>Tue, 15 Dec 2026 05:00:54 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ISC Stormcast Briefing for Dec 15, 2026</title>
+      <link>https://secubuzz.com/news/isc-stormcast-briefing-for-dec-15-2026-a750d57a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-briefing-for-dec-15-2026-a750d57a</guid>
+      <description><![CDATA[The SANS Internet Storm Center released its daily Stormcast briefing for Tuesday, December 15, 2026, summarizing recent cyber threat activity. The briefing covers emerging malware campaigns, phishing trends, and notable infrastructure attacks observed over the past 24 hours. Subscribers can access the full report via the ISC website and incorporate insights into threat intelligence workflows.]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:00:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33624">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
     <item>
       <title>New Booba Extortion Group Targets Healthcare</title>
       <link>https://secubuzz.com/news/new-booba-extortion-group-targets-healthcare-87636856</link>
@@ -140,6 +158,24 @@
       <description><![CDATA[Wiz Research hosted the ZeroDay.Cloud 2026 competition at Black Hat Europe, awarding $810,000 across twelve confirmed zero-day exploits. Participants targeted open-source components that support cloud and AI infrastructure, demonstrating the continued prevalence of critical vulnerabilities in widely used platforms. The event highlights the need for robust security practices and proactive vulnerability management in open-source ecosystems.]]></description>
       <pubDate>Mon, 14 Dec 2026 18:17:37 GMT</pubDate>
       <source url="https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases App Store Connect Update</title>
+      <link>https://secubuzz.com/news/apple-releases-app-store-connect-update-b479e9b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-app-store-connect-update-b479e9b3</guid>
+      <description><![CDATA[Apple released an update to App Store Connect, the web-based portal for managing iOS app distribution. The update includes unspecified changes to the interface and backend services, as indicated by the release notes, potentially affecting app submission and metadata management. Users should review the release notes for details and ensure compatibility with existing workflows.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261214i/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Unveils Xcode 27.3 Build 27C47</title>
+      <link>https://secubuzz.com/news/apple-unveils-xcode-27-3-build-27c47-c469f588</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-unveils-xcode-27-3-build-27c47-c469f588</guid>
+      <description><![CDATA[Apple released Xcode 27.3 (build 27C47), the integrated development environment for macOS and iOS development. The release notes indicate updates to the compiler, debugger, and simulator, along with bug fixes, performance improvements, and support for new Swift language features. Developers should download the new version and verify compatibility with existing projects and toolchains.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261214h/">Apple Security Updates</source>
       <category>General</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in use when processing certain subrequests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-141132) It was discovered that nginx incorrectly handled file paths built from variables in certain configurations.]]></description>
       <pubDate>Mon, 14 Dec 2026 14:24:27 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9796-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SSA Disconnects State Unemployment Systems to Contain Cyberattacks</title>
-      <link>https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</guid>
-      <description><![CDATA[In early 2024, the Social Security Administration severed connections to state unemployment systems to stop ongoing cyberattacks. The action isolated compromised networks exploited by attackers, reducing cross-domain risk and protecting claimant data. SSA will restore secure links after verifying integrity, coordinating with federal teams, and monitoring traffic for full recovery.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:24:00 GMT</pubDate>
-      <source url="https://therecord.media/social-security-cuts-links-to-state-systems-unemployment">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Puppet Vulnerabilities Expose Credentials and Enable RCE</title>
-      <link>https://secubuzz.com/news/puppet-vulnerabilities-expose-credentials-and-enab-3f1a4697</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/puppet-vulnerabilities-expose-credentials-and-enab-3f1a4697</guid>
-      <description><![CDATA[Puppet software has two critical flaws that expose HTTP credentials and enable arbitrary code execution on the Puppet Server. CVE-2021-27023 forwards credentials during redirects to external hosts, while CVE-2026-115731 lets trusted agent certificates trigger code execution, affecting Ubuntu 18.04-22.04 LTS. Ubuntu patches are available; administrators should upgrade Puppet to the latest version and verify redirect handling to mitigate credential leakage.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:23:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9797-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GNU binutils gprofng creates insecure temp directories</title>
-      <link>https://secubuzz.com/news/gnu-binutils-gprofng-creates-insecure-temp-directo-d31ef894</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gnu-binutils-gprofng-creates-insecure-temp-directo-d31ef894</guid>
-      <description><![CDATA[The gprofng profiler in GNU binutils creates temporary directories insecurely, allowing local attackers to overwrite files owned by other users. The flaw allows privilege escalation by modifying files the profiler can alter, potentially compromising build environments. Patches are in newer binutils releases; update or apply the temporary directory fix to mitigate.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:23:42 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9794-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Mbed TLS Exposes DoS, Impersonation, Revocation Flaws</title>
-      <link>https://secubuzz.com/news/mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db</guid>
-      <description><![CDATA[Mbed TLS has three flaws enabling denial of service, impersonation, or revocation bypass. CVE-2026-50582 permits excessive CPU use parsing encrypted private keys; CVE-2026-90470 mismatches wildcard DNS names, enabling spoofing; CVE-2026-90475 drops revocation data on memory exhaustion, letting revoked certificates be accepted. Ubuntu released patches for all affected Mbed TLS versions; administrators should upgrade immediately to mitigate denial-of-service and impersonation risks.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:22:53 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9795-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
   </channel>
