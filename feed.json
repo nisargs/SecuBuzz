@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+    "title": "CERT-EU Releases Vigilo AI Pentest Tool",
+    "headline": "CERT-EU Releases Vigilo AI Pentest Tool",
+    "summary": "CERT-EU unveiled Vigilo, an open-source AI agent framework that performs automated penetration testing on applications. In white-box mode, the agents analyze source code, confirm bugs against a running instance, and generate fix suggestions, while black-box mode relies on runtime interaction. Users receive a comprehensive report detailing each proven vulnerability, enabling teams to prioritize remediation and improve application security posture.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-15T06:30:23.000Z",
+    "ingestedAt": "2026-12-15T06:43:26.260Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+    "title": "Cybersecurity Workforce Study Links Staffing Cuts to Breach Risk",
+    "headline": "Cybersecurity Workforce Study Links Staffing Cuts to Breach Risk",
+    "summary": "The study surveyed 17,332 professionals worldwide, finding that nearly a third expect budget cuts and hiring restrictions over the next year. 71% believe staffing cuts raise breach risk, while 75% say organizations should be held accountable if a breach follows cuts. Findings underscore the need to maintain adequate staffing to mitigate breach risk, with no technical fix cited.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-15T06:00:29.000Z",
+    "ingestedAt": "2026-12-15T06:43:22.834Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
     "title": "Current Cybersecurity Job Openings in Germany and India",
@@ -13,6 +45,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/",
+    "sourceUrl": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/",
+    "title": "Windows 11 Update Failure Error 0x800f081f Reported",
+    "headline": "Windows 11 Update Failure Error 0x800f081f Reported",
+    "summary": "Microsoft warned that some Windows 11 PCs fail to finish the December 2026 security update, stopping at 99% with error 0x800f081f. The fault, noted in KB5135566, blocks final update installation, leaving systems potentially exposed to unpatched vulnerabilities currently. Microsoft is investigating; users should retry installations and await the forthcoming fix.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-15T03:08:45.000Z",
+    "ingestedAt": "2026-12-15T06:43:22.835Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/",
     "additionalSources": []
   },
   {
@@ -479,11 +527,11 @@
   {
     "id": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
     "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "title": "Microsoft 365 flaw enables spoofing of 100+ brands",
-    "headline": "Microsoft 365 flaw enables spoofing of 100+ brands",
-    "summary": "Microsoft 365 users are at risk as a flaw allows attackers to spoof over 100 trusted brands, including GitHub and Cisco, by bypassing SPF, DKIM, and DMARC checks. The vulnerability lets forged sender addresses evade authentication, enabling mass phishing emails to reach users' inboxes. Microsoft has released a patch; organizations must apply it immediately and strengthen email authentication controls.",
+    "title": "Microsoft 365 SoftSeal Flaw Enables Spoofing of 100+ Trusted Brands",
+    "headline": "Microsoft 365 SoftSeal Flaw Enables Spoofing of 100+ Trusted Brands",
+    "summary": "Microsoft 365's SoftSeal flaw exposed in October 2026 allowed attackers to spoof over 100 trusted brands, including GitHub and Cisco, tricking users into phishing emails. The vulnerability bypassed SPF, DKIM, and DMARC checks, forging sender addresses that appeared legitimate and bypassed email authentication. Microsoft released a patch; organizations must apply it and strengthen email authentication controls to mitigate the threat.",
     "category": "VULNERABILITY",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "publishedAt": "2026-12-14T17:01:55.000Z",
     "ingestedAt": "2026-12-14T17:39:15.691Z",
@@ -494,6 +542,10 @@
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/microsoft-365-softseal-flaw/"
       }
     ]
   },
@@ -1871,6 +1923,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.cybernewsai.com/blog/holiday-router-security-netgear-cve-2024-12847-wrthug-checklist",
+    "sourceUrl": "https://www.cybernewsai.com/blog/holiday-router-security-netgear-cve-2024-12847-wrthug-checklist",
+    "title": "Netgear CVE-2024-12847 Continues to Exploit Honeypots",
+    "headline": "Netgear CVE-2024-12847 Continues to Exploit Honeypots",
+    "summary": "Netgear routers remain vulnerable to CVE-2024-12847, a CVSS 9.8 flaw that attackers exploit via exposed management interfaces for remote code execution. The flaw still hits honeypots through December 2026, while Operation WrtHug targets ASUS routers, highlighting legacy SOHO threats. SANS ISC advises hardening or decommissioning end-of-life routers, applying vendor patches where available, and segmenting networks to mitigate risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-14T01:15:30.000Z",
+    "ingestedAt": "2026-12-15T06:43:13.120Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/holiday-router-security-netgear-cve-2024-12847-wrthug-checklist",
+    "additionalSources": []
+  },
+  {
     "id": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
     "sourceUrl": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
     "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
@@ -1886,6 +1954,22 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://www.cybernewsai.com/blog/plume-castle-sharepoint-cve-2026-56164-flashhill-coldstart",
+    "sourceUrl": "https://www.cybernewsai.com/blog/plume-castle-sharepoint-cve-2026-56164-flashhill-coldstart",
+    "title": "PLUME CASTLE Exploits SharePoint Zero-Day CVE-2026-56164",
+    "headline": "PLUME CASTLE Exploits SharePoint Zero-Day CVE-2026-56164",
+    "summary": "Mandiant exposed a PRC-nexus PLUME CASTLE operation exploiting a zero-day SharePoint flaw (CVE-2026-56164) via a NetScaler bootkit (FLASHHILL/SMOKEHILL) and a fileless .NET payload (COLDSTART). The flaw permits unauthenticated remote code execution with CVSS 9.8, granting attackers full control of SharePoint servers. Microsoft issued an out-of-band patch for CVE-2026-56164; admins should update NetScaler firmware and disable legacy .NET features.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-13T18:10:15.000Z",
+    "ingestedAt": "2026-12-15T06:43:26.260Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/plume-castle-sharepoint-cve-2026-56164-flashhill-coldstart",
+    "additionalSources": []
   },
   {
     "id": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
@@ -8300,85 +8384,5 @@
     "cves": [
       "CVE-2026-142748"
     ]
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "title": "HashiCorp Suspends Terraform Services After Breach",
-    "headline": "HashiCorp Suspends Terraform Services After Breach",
-    "summary": "HashiCorp discovered attackers gained unauthorized access to its HCP Terraform cloud environment, prompting service suspension. The breach exposed internal Terraform configurations and potentially sensitive IaC artifacts, though no exfiltration evidence has surfaced. HashiCorp is conducting a forensic investigation, halted Terraform operations, and will issue remediation guidance once root causes are identified.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-09T23:05:10.000Z",
-    "ingestedAt": "2026-12-10T02:43:09.985Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-    "sourceUrl": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-    "title": "Bias in Cybersecurity Undermines Risk Prioritization",
-    "headline": "Bias in Cybersecurity Undermines Risk Prioritization",
-    "summary": "The article examines how incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from actual risks. Bias in data collection and analysis leads to misaligned threat assessments and suboptimal allocation of security budgets. The author recommends objective metrics, continuous monitoring, and bias mitigation practices to align security efforts with real risk exposure.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-09T23:00:00.000Z",
-    "ingestedAt": "2026-12-10T03:36:36.013Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111465",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111465",
-    "title": "Red Hat Releases Luksmeta Update for Moderate Vulnerability",
-    "headline": "Red Hat Releases Luksmeta Update for Moderate Vulnerability",
-    "summary": "Red Hat issued a security update for the luksmeta component in RHEL 9.8 Extended Update Support, addressing a moderate-impact vulnerability. The flaw allows local users to gain elevated privileges through improper handling of metadata files, potentially enabling unauthorized system modifications. Red Hat recommends applying the patch immediately and reviewing system logs for anomalous activity; no workarounds are currently available.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T22:35:23.000Z",
-    "ingestedAt": "2026-12-10T02:43:09.986Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111465",
-    "additionalSources": []
-  },
-  {
-    "id": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-    "title": "Unit 42 Details Active Exploitation of NemesIIS Vulnerability",
-    "headline": "Unit 42 Details Active Exploitation of NemesIIS Vulnerability",
-    "summary": "Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Unit 42",
-    "publishedAt": "2026-12-09T22:30:29.000Z",
-    "ingestedAt": "2026-12-10T01:43:08.445Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-    "title": "Chromium Vulnerabilities Updated for December 2026",
-    "headline": "Chromium Vulnerabilities Updated for December 2026",
-    "summary": "The update lists Chromium vulnerabilities found in December 2026, affecting the rendering engine and plugin architecture. Root causes include improper input validation and memory safety violations, enabling remote code execution or privilege escalation with CVSS up to 8.5. Palo Alto Networks recommends applying the latest Chromium patch set or upgrading to the next stable release to mitigate all flaws.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Palo Alto Networks PSIRT",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "ingestedAt": "2026-12-10T07:43:19.149Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-    "additionalSources": []
   }
 ]

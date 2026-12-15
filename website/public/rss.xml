@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:46:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:44:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CERT-EU Releases Vigilo AI Pentest Tool</title>
+      <link>https://secubuzz.com/news/cert-eu-releases-vigilo-ai-pentest-tool-44daef22</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cert-eu-releases-vigilo-ai-pentest-tool-44daef22</guid>
+      <description><![CDATA[CERT-EU unveiled Vigilo, an open-source AI agent framework that performs automated penetration testing on applications. In white-box mode, the agents analyze source code, confirm bugs against a running instance, and generate fix suggestions, while black-box mode relies on runtime interaction. Users receive a comprehensive report detailing each proven vulnerability, enabling teams to prioritize remediation and improve application security posture.]]></description>
+      <pubDate>Tue, 15 Dec 2026 06:30:23 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cybersecurity Workforce Study Links Staffing Cuts to Breach Risk</title>
+      <link>https://secubuzz.com/news/cybersecurity-workforce-study-links-staffing-cuts-086cc781</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-workforce-study-links-staffing-cuts-086cc781</guid>
+      <description><![CDATA[The study surveyed 17,332 professionals worldwide, finding that nearly a third expect budget cuts and hiring restrictions over the next year. 71% believe staffing cuts raise breach risk, while 75% say organizations should be held accountable if a breach follows cuts. Findings underscore the need to maintain adequate staffing to mitigate breach risk, with no technical fix cited.]]></description>
+      <pubDate>Tue, 15 Dec 2026 06:00:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Current Cybersecurity Job Openings in Germany and India</title>
       <link>https://secubuzz.com/news/current-cybersecurity-job-openings-in-germany-and-bc9143d9</link>
@@ -15,6 +33,15 @@
       <pubDate>Tue, 15 Dec 2026 05:00:54 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Windows 11 Update Failure Error 0x800f081f Reported</title>
+      <link>https://secubuzz.com/news/windows-11-update-failure-error-0x800f081f-reporte-fbdf8616</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-update-failure-error-0x800f081f-reporte-fbdf8616</guid>
+      <description><![CDATA[Microsoft warned that some Windows 11 PCs fail to finish the December 2026 security update, stopping at 99% with error 0x800f081f. The fault, noted in KB5135566, blocks final update installation, leaving systems potentially exposed to unpatched vulnerabilities currently. Microsoft is investigating; users should retry installations and await the forthcoming fix.]]></description>
+      <pubDate>Tue, 15 Dec 2026 03:08:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>ISC Stormcast Briefing for Dec 15, 2026</title>
@@ -269,10 +296,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Microsoft 365 flaw enables spoofing of 100+ brands</title>
-      <link>https://secubuzz.com/news/microsoft-365-flaw-enables-spoofing-of-100-brands-ab45af69</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-flaw-enables-spoofing-of-100-brands-ab45af69</guid>
-      <description><![CDATA[Microsoft 365 users are at risk as a flaw allows attackers to spoof over 100 trusted brands, including GitHub and Cisco, by bypassing SPF, DKIM, and DMARC checks. The vulnerability lets forged sender addresses evade authentication, enabling mass phishing emails to reach users' inboxes. Microsoft has released a patch; organizations must apply it immediately and strengthen email authentication controls.]]></description>
+      <title>Microsoft 365 SoftSeal Flaw Enables Spoofing of 100+ Trusted Brands</title>
+      <link>https://secubuzz.com/news/microsoft-365-softseal-flaw-enables-spoofing-of-10-f848b122</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-softseal-flaw-enables-spoofing-of-10-f848b122</guid>
+      <description><![CDATA[Microsoft 365's SoftSeal flaw exposed in October 2026 allowed attackers to spoof over 100 trusted brands, including GitHub and Cisco, tricking users into phishing emails. The vulnerability bypassed SPF, DKIM, and DMARC checks, forging sender addresses that appeared legitimate and bypassed email authentication. Microsoft released a patch; organizations must apply it and strengthen email authentication controls to mitigate the threat.]]></description>
       <pubDate>Mon, 14 Dec 2026 17:01:55 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html">The Hacker News</source>
       <category>Vulnerability</category>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 14:30:00 GMT</pubDate>
       <source url="https://therecord.media/iran-cyberattacks-france-eu">The Record</source>
       <category>Nation State</category>
-    </item>
-    <item>
-      <title>Moroccan Arrest Targets Kazu Ransomware Operator</title>
-      <link>https://secubuzz.com/news/moroccan-arrest-targets-kazu-ransomware-operator-26c0982d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/moroccan-arrest-targets-kazu-ransomware-operator-26c0982d</guid>
-      <description><![CDATA[Authorities arrested a suspected operator of the Kazu ransomware group in Morocco, a gang active since mid-2025 that has targeted at least 42 organizations across healthcare, government, and other sectors. The arrest follows coordinated international efforts to disrupt the group’s infrastructure and mitigate its ransomware campaigns.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:27:10 GMT</pubDate>
-      <source url="https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9798-1: WavPack vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9798-1-wavpack-vulnerabilities-ffc36e65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9798-1-wavpack-vulnerabilities-ffc36e65</guid>
-      <description><![CDATA[If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:24:43 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9798-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9796-1: nginx vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9796-1-nginx-vulnerabilities-a934832c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9796-1-nginx-vulnerabilities-a934832c</guid>
-      <description><![CDATA[This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in use when processing certain subrequests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-141132) It was discovered that nginx incorrectly handled file paths built from variables in certain configurations.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:24:27 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9796-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
