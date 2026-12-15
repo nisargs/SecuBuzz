@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:44:44 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>New Booba Extortion Group Targets Healthcare</title>
@@ -24,6 +24,33 @@
       <pubDate>Mon, 14 Dec 2026 22:00:47 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Popup Maker Feed Poisoning Backdoors WordPress Sites</title>
+      <link>https://secubuzz.com/news/popup-maker-feed-poisoning-backdoors-wordpress-sit-c64732c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/popup-maker-feed-poisoning-backdoors-wordpress-sit-c64732c5</guid>
+      <description><![CDATA[Hackers poisoned the official notification feed of the Popup Maker WordPress plugin, enabling a supply-chain attack that injects malicious JavaScript into sites. The flaw lets attackers embed scripts that run in the site context, potentially compromising credentials and enabling further payloads. Administrators should update Popup Maker, disable or remove it if unused, and monitor traffic for unexpected script injections.]]></description>
+      <pubDate>Mon, 14 Dec 2026 21:56:54 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>StormBamboo Spear-Phishes Tibetans Using Nepal Floods</title>
+      <link>https://secubuzz.com/news/stormbamboo-spear-phishes-tibetans-using-nepal-flo-b5e116b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/stormbamboo-spear-phishes-tibetans-using-nepal-flo-b5e116b9</guid>
+      <description><![CDATA[StormBamboo, a China-linked threat actor, leveraged the Nepal-Tibet floods to spear-phish Tibetan organizations, embedding malicious attachments that initiate a malware chain. The chain delivers the Sliver C2 implant, enabling remote command and control, data exfiltration, and potential lateral movement within compromised networks. Defenders should block known Sliver domains, update email filters, and conduct user awareness training on disaster-related phishing.]]></description>
+      <pubDate>Mon, 14 Dec 2026 20:49:59 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans">Dark Reading</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Kazu Ransomware Operator Arrested in Morocco</title>
+      <link>https://secubuzz.com/news/kazu-ransomware-operator-arrested-in-morocco-e97f18d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kazu-ransomware-operator-arrested-in-morocco-e97f18d3</guid>
+      <description><![CDATA[An alleged key operator of the Kazu ransomware gang was arrested in Morocco following a coordinated effort by U.S. and New Zealand law-enforcement agencies to dismantle the group’s infrastructure. The operation targeted command-and-control servers, payment channels, and distribution networks, disrupting the gang’s ability to deliver ransomware payloads. Law-enforcement agencies recommend monitoring for residual infrastructure and ensuring ransomware defenses remain current.]]></description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://therecord.media/ransomware-kazu-morocco-arrest">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL</title>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 14:12:04 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/">Help Net Security</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>GCC Integer Overflow Vulnerability in libstdc++</title>
-      <link>https://secubuzz.com/news/gcc-integer-overflow-vulnerability-in-libstdc-fa201161</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gcc-integer-overflow-vulnerability-in-libstdc-fa201161</guid>
-      <description><![CDATA[A GCC integer overflow flaw in libstdc++'s aligned operator new implementation could allow attackers to crash the compiler. The overflow can trigger a denial of service or potentially enable arbitrary code execution during compilation. A patch is available; users should update GCC to the latest release or apply the vendor's advisory to mitigate the risk.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:03:06 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9793-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hostile Harbor Phishing Kit Enables Rapid Account Takeover</title>
-      <link>https://secubuzz.com/news/hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e</guid>
-      <description><![CDATA[Huntress tracks an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. The kit exploits MFA enrollment flows, enabling attackers to bypass two-factor verification and gain rapid account takeover. Defenders should disable auto-enrollment, monitor MFA traffic, and apply multi-layer authentication controls to mitigate the threat immediately.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/hostile-harbor-phishing-kit">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare Launches Programmable Flow Protection GA</title>
-      <link>https://secubuzz.com/news/cloudflare-launches-programmable-flow-protection-g-9289161f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-programmable-flow-protection-g-9289161f</guid>
-      <description><![CDATA[Cloudflare released Programmable Flow Protection for Magic Transit, allowing users to filter custom UDP traffic with C programs verified by pfp-verifier. Developers can test logic locally, replay PCAPs, and deploy rules for gaming, media, QUIC, and VPN traffic, mitigating packet-level threats. No infrastructure changes are required, but users should review API docs and validate rule performance before production use.]]></description>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/programmable-flow-protection-ga/">Cloudflare Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

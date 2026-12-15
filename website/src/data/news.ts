@@ -52,6 +52,62 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "popup-maker-feed-poisoning-backdoors-wordpress-sit-c64732c5",
+    "title": "Popup Maker Feed Poisoning Backdoors WordPress Sites",
+    "summary": "Hackers poisoned the official notification feed of the Popup Maker WordPress plugin, enabling a supply-chain attack that injects malicious JavaScript into sites. The flaw lets attackers embed scripts that run in the site context, potentially compromising credentials and enabling further payloads. Administrators should update Popup Maker, disable or remove it if unused, and monitor traffic for unexpected script injections.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "publishedAt": "2026-12-14T21:56:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "popup-maker-feed-poisoning-backdoors-wordpress-sit",
+      "article-c64732c5",
+      "c64732c5",
+      "popup-maker-feed-poisoning-backdoors-wordpress-sit-1d2d88",
+      "popup-maker-feed-poisoning-backdoors-wordpress-sites"
+    ]
+  },
+  {
+    "slug": "stormbamboo-spear-phishes-tibetans-using-nepal-flo-b5e116b9",
+    "title": "StormBamboo Spear-Phishes Tibetans Using Nepal Floods",
+    "summary": "StormBamboo, a China-linked threat actor, leveraged the Nepal-Tibet floods to spear-phish Tibetan organizations, embedding malicious attachments that initiate a malware chain. The chain delivers the Sliver C2 implant, enabling remote command and control, data exfiltration, and potential lateral movement within compromised networks. Defenders should block known Sliver domains, update email filters, and conduct user awareness training on disaster-related phishing.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+    "publishedAt": "2026-12-14T20:49:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stormbamboo-spear-phishes-tibetans-using-nepal-flo",
+      "article-b5e116b9",
+      "b5e116b9",
+      "stormbamboo-spear-phishes-tibetans-using-nepal-flo-4ca1dd",
+      "stormbamboo-spear-phishes-tibetans-using-nepal-floods"
+    ]
+  },
+  {
+    "slug": "kazu-ransomware-operator-arrested-in-morocco-e97f18d3",
+    "title": "Kazu Ransomware Operator Arrested in Morocco",
+    "summary": "An alleged key operator of the Kazu ransomware gang was arrested in Morocco following a coordinated effort by U.S. and New Zealand law-enforcement agencies to dismantle the group’s infrastructure. The operation targeted command-and-control servers, payment channels, and distribution networks, disrupting the gang’s ability to deliver ransomware payloads. Law-enforcement agencies recommend monitoring for residual infrastructure and ensuring ransomware defenses remain current.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ransomware-kazu-morocco-arrest",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kazu-ransomware-operator-arrested-in-morocco",
+      "article-e97f18d3",
+      "e97f18d3",
+      "kazu-ransomware-operator-arrested-in-morocco-2e09d3"
+    ]
+  },
+  {
     "slug": "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98",
     "title": "Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL",
     "summary": "A flaw in uutils coreutils’ id utility on Ubuntu 24.04 LTS misreported group and user IDs when real and effective IDs differed. CVE-2026-35370 and CVE-2026-35371 enable local attackers to alter access control decisions in scripts parsing id output, risking privilege escalation. Ubuntu has issued a patch; administrators should update uutils-coreutils to the latest version to mitigate the vulnerability.",
@@ -9745,68 +9801,6 @@ export const news: NewsBrief[] = [
       "9fdf91fe",
       "idira-pam-vulnerability-exposes-improper-authoriza-7ae305",
       "idira-pam-vulnerability-exposes-improper-authorization"
-    ]
-  },
-  {
-    "slug": "idira-pam-exposes-sensitive-data-in-logs-f3d037f7",
-    "title": "Idira PAM Exposes Sensitive Data in Logs",
-    "summary": "Idira PAM Self-Hosted Digital Vault contains a medium-severity flaw (CVE-2026-0336) that leaks sensitive information through deployment logs. The issue stems from unfiltered logging of authentication tokens and configuration parameters during deployment, exposing credentials to anyone with log access. Idira advises updating to the latest release, disabling verbose logging, and rotating credentials to mitigate exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0336",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0336"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-pam-exposes-sensitive-data-in-logs",
-      "article-f3d037f7",
-      "f3d037f7",
-      "idira-pam-exposes-sensitive-data-in-logs-7ae305"
-    ]
-  },
-  {
-    "slug": "cve-2026-0340-idira-pam-self-hosted-enables-authen-d1b450a6",
-    "title": "CVE-2026-0340 Idira PAM Self-Hosted Enables Authenticated RCE",
-    "summary": "CVE-2026-0340 is an authenticated remote code execution flaw in Idira PAM Self-Hosted that attackers exploit by authenticating as privileged users. The vulnerability allows attackers to run arbitrary code on the PAM server, with a CVSS score of 7.5 and a PoC. Palo Alto recommends applying the vendor-issued patch or upgrading to the latest Idira PAM version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0340",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0340"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-0340-idira-pam-self-hosted-enables-authen",
-      "article-d1b450a6",
-      "d1b450a6",
-      "cve-2026-0340-idira-pam-self-hosted-enables-authen-7ae305",
-      "cve-2026-0340-idira-pam-self-hosted-enables-authenticated-rc"
-    ]
-  },
-  {
-    "slug": "pan-os-vulnerability-cve-2026-0343-enables-authent-ee5e703c",
-    "title": "PAN-OS Vulnerability CVE-2026-0343 Enables Authenticated RCE",
-    "summary": "CVE-2026-0343 is an authenticated remote code execution flaw in Palo Alto Networks PAN-OS that attackers exploit by logging in with privileged credentials. The flaw permits arbitrary code execution on the firewall, with a CVSS score of 7.8 and a publicly available PoC. Palo Alto recommends applying the vendor patch or upgrading to the latest PAN-OS release to close the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0343",
-    "publishedAt": "2026-12-09T22:20:00.000Z",
-    "cves": [
-      "CVE-2026-0343"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pan-os-vulnerability-cve-2026-0343-enables-authent",
-      "article-ee5e703c",
-      "ee5e703c",
-      "pan-os-vulnerability-cve-2026-0343-enables-authent-7ae305",
-      "pan-os-vulnerability-cve-2026-0343-enables-authenticated-rce"
     ]
   }
 ];
