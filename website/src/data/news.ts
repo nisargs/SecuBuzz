@@ -11,6 +11,128 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "the-apple-security-update-review-for-december-2026-ef099252",
+    "title": "The Apple Security Update Review for December 2026",
+    "summary": "It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Zero Day Initiative",
+    "sourceUrl": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026-7z6hl-5zg7j-p2fc4-p8982-j7mgb",
+    "publishedAt": "2026-12-15T22:38:34.000Z",
+    "cves": [
+      "CVE-2026-132473",
+      "CVE-2026-145393",
+      "CVE-2026-132436"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "the-apple-security-update-review-for-december-2026",
+      "article-ef099252",
+      "ef099252",
+      "the-apple-security-update-review-for-december-2026-3f3206"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd",
+    "title": "RHSA-2026:115963: Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update",
+    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.7 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115963",
+    "publishedAt": "2026-12-15T22:12:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115963-important-red-hat-ansible-automat",
+      "article-6ab2d1bd",
+      "6ab2d1bd",
+      "rhsa-2026-115963-important-red-hat-ansible-automat-2ef0ed",
+      "rhsa-2026-115963-important-red-hat-ansible-automation-platfo"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115933-important-kernel-security-update-335f9d73",
+    "title": "RHSA-2026:115933: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115933",
+    "publishedAt": "2026-12-15T22:06:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115933-important-kernel-security-update",
+      "article-335f9d73",
+      "335f9d73",
+      "rhsa-2026-115933-important-kernel-security-update-2ef0ed"
+    ]
+  },
+  {
+    "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24",
+    "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
+    "summary": "On Tuesday, 8 December 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/",
+    "publishedAt": "2026-12-15T21:56:41.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "matching-machine-speed-the-arctic-wolf-agentic-soc",
+      "article-3a2a6c24",
+      "3a2a6c24",
+      "matching-machine-speed-the-arctic-wolf-agentic-soc-36f59e",
+      "matching-machine-speed-the-arctic-wolf-agentic-soc-response-"
+    ]
+  },
+  {
+    "slug": "cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d",
+    "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
+    "summary": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
+    "publishedAt": "2026-12-15T21:25:43.000Z",
+    "cves": [
+      "CVE-2026-151629"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-151629-uncontrolled-search-path-element-i",
+      "article-6a45cc3d",
+      "6a45cc3d",
+      "cve-2026-151629-uncontrolled-search-path-element-i-139e15",
+      "cve-2026-151629-uncontrolled-search-path-element-in-the-upda"
+    ]
+  },
+  {
+    "slug": "cve-2026-151630-improper-preservation-of-per-user-312150b9",
+    "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+    "summary": "Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
+    "publishedAt": "2026-12-15T21:25:30.000Z",
+    "cves": [
+      "CVE-2026-151630"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-151630-improper-preservation-of-per-user",
+      "article-312150b9",
+      "312150b9",
+      "cve-2026-151630-improper-preservation-of-per-user-11ec88",
+      "cve-2026-151630-improper-preservation-of-per-user-storage-pe"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac",
     "title": "NemesIIS Exploitation Found on 6,000 IIS Servers",
     "summary": "Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.",
@@ -508,6 +630,44 @@ export const news: NewsBrief[] = [
       "94b20e38",
       "bex-supply-chain-attack-exfiltrates-secrets-via-gi-223ae0",
       "bex-supply-chain-attack-exfiltrates-secrets-via-github-logs"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113686-critical-openshift-container-plat-c579e44e",
+    "title": "RHSA-2026:113686: Critical: OpenShift Container Platform 4.20.50 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.20.50 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113686",
+    "publishedAt": "2026-12-15T16:21:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113686-critical-openshift-container-plat",
+      "article-c579e44e",
+      "c579e44e",
+      "rhsa-2026-113686-critical-openshift-container-plat-2eeff9",
+      "rhsa-2026-113686-critical-openshift-container-platform-4-20-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113700-critical-openshift-container-plat-649fc4fa",
+    "title": "RHSA-2026:113700: Critical: OpenShift Container Platform 4.19.59 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.19.59 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113700",
+    "publishedAt": "2026-12-15T16:21:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113700-critical-openshift-container-plat",
+      "article-649fc4fa",
+      "649fc4fa",
+      "rhsa-2026-113700-critical-openshift-container-plat-2eeffc",
+      "rhsa-2026-113700-critical-openshift-container-platform-4-19-"
     ]
   },
   {
@@ -2457,27 +2617,6 @@ export const news: NewsBrief[] = [
       "93f71419",
       "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-7e22de",
       "ubuntu-opencv-cve-2026-135290-137083-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa",
-    "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
-    "summary": "On Tuesday, December 8, 2026, attackers began mass-exploiting NemesIIS (CVE-2026-142748), a critical vulnerability in Microsoft IIS servers running classic ASP.NET. Within hours, servers around the world were being probed, compromised, and stripped of credentials. Our SOC began responding to early detections on December 9, and we’ve continued to monitor, respond to exploitation attempts, and update .",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/matching-machine-speed-the-arctic-wolf-agentic-soc-response-to-nemesiis/",
-    "publishedAt": "2026-12-14T19:05:38.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "matching-machine-speed-the-arctic-wolf-agentic-soc",
-      "article-9d1025fa",
-      "9d1025fa",
-      "matching-machine-speed-the-arctic-wolf-agentic-soc-3a645c",
-      "matching-machine-speed-the-arctic-wolf-agentic-soc-response-"
     ]
   },
   {
@@ -9465,192 +9604,6 @@ export const news: NewsBrief[] = [
       "article-23d2a44a",
       "23d2a44a",
       "ubuntu-jq-vulnerabilities-enable-code-execution-7e236c"
-    ]
-  },
-  {
-    "slug": "citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4",
-    "title": "Citrix Exposes NetScaler Console via CVE-2026-141122/123",
-    "summary": "Citrix issued a security advisory for NetScaler Console, ADC, and Gateway, citing CVE-2026-141122 and CVE-2026-141123 affecting versions before 14.1-73.64 and 13.1-64.43. The flaws allow unauthenticated remote code execution through crafted configuration files, giving attackers full system control. Citrix advises applying the latest patches or upgrading to supported releases and reviewing the bulletins for mitigations.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
-    "publishedAt": "2026-12-10T15:16:55.000Z",
-    "cves": [
-      "CVE-2026-141122",
-      "CVE-2026-141123"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-exposes-netscaler-console-via-cve-2026-1411",
-      "article-ba62abd4",
-      "ba62abd4",
-      "citrix-exposes-netscaler-console-via-cve-2026-1411-32a704",
-      "citrix-exposes-netscaler-console-via-cve-2026-141122-123"
-    ]
-  },
-  {
-    "slug": "mopmonk-ai-releases-offensive-security-llm-55f74eae",
-    "title": "MopMonk AI Releases Offensive Security LLM",
-    "summary": "MopMonk AI released MopMonk-DS-1.0-Preview, a large language model built on DeepSeek-V4.1-Flash for offensive security. The model targets binary and web vulnerabilities, achieving a 24.3% pass rate on ExploitGym by solving 211 of 869 exploits, boosting capabilities by nearly 60%. Teams can use the preview to benchmark automated exploitation and integrate it into red-team operations, though no vulnerability patch is involved.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
-    "publishedAt": "2026-12-10T15:16:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mopmonk-ai-releases-offensive-security-llm",
-      "article-55f74eae",
-      "55f74eae",
-      "mopmonk-ai-releases-offensive-security-llm-7b80a4"
-    ]
-  },
-  {
-    "slug": "fortinet-issues-patches-for-multiple-product-vulne-238041b6",
-    "title": "Fortinet Issues Patches for Multiple Product Vulnerabilities",
-    "summary": "Fortinet disclosed vulnerabilities in FortiAnalyzer, FortiAuthenticator, FortiManager, FortiOS, FortiSIEM, and FortiWeb up to version 8.0.3, potentially enabling unauthorized access or service disruption. Root-cause details are not disclosed, but the flaws could be triggered through remote configuration interfaces or internal management traffic. Fortinet has released patches for all affected releases; administrators should apply updates immediately and verify configuration integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-    "publishedAt": "2026-12-10T14:57:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-issues-patches-for-multiple-product-vulne",
-      "article-238041b6",
-      "238041b6",
-      "fortinet-issues-patches-for-multiple-product-vulne-737605",
-      "fortinet-issues-patches-for-multiple-product-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "nestl-reports-employee-and-partner-data-breach-fb6e8758",
-    "title": "Nestlé Reports Employee and Partner Data Breach",
-    "summary": "Nestlé confirmed that unauthorized third parties accessed employee, consumer, and partner records. The breach exposed personal data, including employee identities and business partner details, with no financial data reported, raising concerns over privacy compliance. The company contained the incident, engaged external cybersecurity specialists, and is investigating the scope and potential impact.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nestle-data-breach/",
-    "publishedAt": "2026-12-10T14:51:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-reports-employee-and-partner-data-breach",
-      "article-fb6e8758",
-      "fb6e8758",
-      "nestl-reports-employee-and-partner-data-breach-7862f7"
-    ]
-  },
-  {
-    "slug": "fortinet-fortimanager-authentication-bypass-exploi-bac9607f",
-    "title": "Fortinet FortiManager Authentication Bypass Exploited (CVE-2026-147577)",
-    "summary": "Fortinet’s FortiManager and FortiAnalyzer devices were targeted by attackers exploiting a critical authentication bypass flaw (CVE-2026-147577). The vulnerability allows unauthenticated remote users to bypass login controls, granting full administrative access and enabling arbitrary code execution across the network. Fortinet released an urgent patch and urged administrators to update firmware immediately, enforce network segmentation, and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
-    "publishedAt": "2026-12-10T14:50:46.000Z",
-    "cves": [
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-      }
-    ],
-    "aliases": [
-      "fortinet-fortimanager-authentication-bypass-exploi",
-      "article-bac9607f",
-      "bac9607f",
-      "fortinet-fortimanager-authentication-bypass-exploi-192eea",
-      "fortinet-fortimanager-authentication-bypass-exploited-cve-20"
-    ]
-  },
-  {
-    "slug": "apache-releases-patch-for-critical-mod-http2-rce-d82384ec",
-    "title": "Apache Releases Patch for Critical mod_http2 RCE",
-    "summary": "Apache disclosed CVE-2026-137827, a critical mod_http2 flaw that permits remote code execution via host name lookups on HTTP Server versions up to 2.4.72. The flaw stems from improper host header validation, letting attackers inject code via crafted requests without authentication. Apache has issued a patch for all affected releases; administrators should apply the update immediately to eliminate the RCE risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
-    "publishedAt": "2026-12-10T14:45:39.000Z",
-    "cves": [
-      "CVE-2026-137827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-releases-patch-for-critical-mod-http2-rce",
-      "article-d82384ec",
-      "d82384ec",
-      "apache-releases-patch-for-critical-mod-http2-rce-5d2c7c"
-    ]
-  },
-  {
-    "slug": "linux-kernel-file-system-vulnerability-fixed-5bb5d669",
-    "title": "Linux Kernel File System Vulnerability Fixed",
-    "summary": "A Linux kernel vulnerability affecting the file systems infrastructure subsystem was identified, potentially allowing attackers to compromise affected systems. The advisory does not disclose a specific root-cause mechanism or CVE identifier, but the flaw could be triggered via malformed file system operations. Kernel maintainers have released a patch; administrators should apply the update promptly to mitigate the potential compromise.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9781-1",
-    "publishedAt": "2026-12-10T14:43:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-file-system-vulnerability-fixed",
-      "article-5bb5d669",
-      "5bb5d669",
-      "linux-kernel-file-system-vulnerability-fixed-7e2370"
-    ]
-  },
-  {
-    "slug": "linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e",
-    "title": "Linux Kernel Vulnerabilities Fixed Across Multiple Subsystems",
-    "summary": "Linux kernel vulnerabilities, including CVE-2022-49385, CVE-2023-53285, CVE-2023-53331, CVE-2026-80844, and CVE-2026-99288, were found in drivers core, Ext4, Pstore, IPv4, and IPv6 subsystems, potentially allowing system compromise. Root-cause details are not disclosed, but the flaws could be triggered via malformed network packets or file system operations. Kernel maintainers released patches for all affected releases; administrators should apply updates promptly to mitigate risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9780-1",
-    "publishedAt": "2026-12-10T14:43:43.000Z",
-    "cves": [
-      "CVE-2022-49385",
-      "CVE-2023-53285",
-      "CVE-2023-53331",
-      "CVE-2026-80844",
-      "CVE-2026-99288"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-vulnerabilities-fixed-across-multiple",
-      "article-772bb86e",
-      "772bb86e",
-      "linux-kernel-vulnerabilities-fixed-across-multiple-7e2374",
-      "linux-kernel-vulnerabilities-fixed-across-multiple-subsystem"
-    ]
-  },
-  {
-    "slug": "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6",
-    "title": "Ubuntu Kernel Vulnerabilities Fixed in USN-9779-1",
-    "summary": "Ubuntu Linux kernel vulnerabilities were discovered, affecting Bluetooth, network, VHOST, Xen, filesystem, IPv4/IPv6, SCTP subsystems. The flaws, including CVE-2026-64564, allow attackers to potentially compromise the system via privilege escalation or denial of service, though no active exploitation has been reported. Ubuntu released USN-9779-1 patching all affected subsystems; administrators should apply the update promptly to mitigate potential exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9779-1",
-    "publishedAt": "2026-12-10T14:43:37.000Z",
-    "cves": [
-      "CVE-2026-64564"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1",
-      "article-fe3406a6",
-      "fe3406a6",
-      "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-7e23c6"
     ]
   }
 ];

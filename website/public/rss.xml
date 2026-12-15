@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:48:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:46:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Apple Security Update Review for December 2026</title>
+      <link>https://secubuzz.com/news/the-apple-security-update-review-for-december-2026-ef099252</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/the-apple-security-update-review-for-december-2026-ef099252</guid>
+      <description><![CDATA[It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:38:34 GMT</pubDate>
+      <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026-7z6hl-5zg7j-p2fc4-p8982-j7mgb">Zero Day Initiative</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115963: Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd</guid>
+      <description><![CDATA[An update is now available for Red Hat Ansible Automation Platform 2.7 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:12:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115963">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115933: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115933-important-kernel-security-update-335f9d73</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115933-important-kernel-security-update-335f9d73</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:06:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115933">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
+      <link>https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24</guid>
+      <description><![CDATA[On Tuesday, 8 December 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:56:41 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/">Arctic Wolf</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows</title>
+      <link>https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</guid>
+      <description><![CDATA[Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:25:43 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI</title>
+      <link>https://secubuzz.com/news/cve-2026-151630-improper-preservation-of-per-user-312150b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151630-improper-preservation-of-per-user-312150b9</guid>
+      <description><![CDATA[Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:25:30 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>NemesIIS Exploitation Found on 6,000 IIS Servers</title>
       <link>https://secubuzz.com/news/nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac</link>
@@ -251,6 +305,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:113686: Critical: OpenShift Container Platform 4.20.50 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113686-critical-openshift-container-plat-c579e44e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113686-critical-openshift-container-plat-c579e44e</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.20.50 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:21:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113686">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113700: Critical: OpenShift Container Platform 4.19.59 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113700-critical-openshift-container-plat-649fc4fa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113700-critical-openshift-container-plat-649fc4fa</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.19.59 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:21:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113700">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:113695: Critical: OpenShift Container Platform 4.21.46 bug fix and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</guid>
@@ -384,78 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Oracle Releases VirtualBox 7.2.24 With Security Fixes</title>
-      <link>https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</guid>
-      <description><![CDATA[Oracle published VirtualBox 7.2.24 on December 15, 2026, marking a maintenance update that includes unspecified security-related fixes. The release notes do not disclose affected components or vulnerability details, leaving the specific risks uncharacterized. Users should download the new build and Extension Pack from Oracle’s archive and apply the update to mitigate potential weaknesses.]]></description>
-      <pubDate>Tue, 15 Dec 2026 15:58:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/virtualbox-7-2-24-update/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115174: Important: kernel-rt security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed</guid>
-      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 15:53:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115174">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Trend Micro Reports Data Breach from NemesIIS Attack</title>
-      <link>https://secubuzz.com/news/trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33</guid>
-      <description><![CDATA[A NemesIIS exploitation of Microsoft IIS ASP.NET servers exposed partner portal data. The vulnerability, identified as CVE-2026-142748, allowed attackers to retrieve names, company names, email addresses, usernames, and portal login passwords from a single affected server. Trend Micro urged customers to apply IIS security updates, monitor logs for anomalous activity, and enforce credential policies to mitigate further exposure.]]></description>
-      <pubDate>Tue, 15 Dec 2026 15:38:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/trend-micro-data-breach/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)</title>
-      <link>https://secubuzz.com/news/microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276</guid>
-      <description><![CDATA[Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.]]></description>
-      <pubDate>Tue, 15 Dec 2026 15:30:38 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/">Arctic Wolf</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Citrix SVM Vulnerability Exploited via AI Agent</title>
-      <link>https://secubuzz.com/news/citrix-svm-vulnerability-exploited-via-ai-agent-321af994</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-svm-vulnerability-exploited-via-ai-agent-321af994</guid>
-      <description><![CDATA[Citrix disclosed active exploitation of CVE-2026-141110, a critical vulnerability in NetScaler SVM that lets attackers bypass login checks. The incident involved six hours of activity from three IP addresses, and the firm suspects an AI agent orchestrated the attacks. Affected organizations should monitor logs for suspicious SVM activity and apply interim mitigations until a vendor patch is released.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:57:56 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild</title>
-      <link>https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</guid>
-      <description><![CDATA[A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to exploit them, and reports successful infections. ESET disclosed the worm on December 14, six days after Microsoft released a fix.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:36:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>iOS 27.3 Reintroduces iCloud Private Relay IP Leak</title>
-      <link>https://secubuzz.com/news/ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4</guid>
-      <description><![CDATA[Apple’s iOS 27.3 reintroduces the iCloud Private Relay IP leak, exposing users’ real IPs when the relay is active. The flaw stems from improper relay header handling, allowing attackers to bypass the privacy layer; no exploitation yet, but the issue could enable tracking or phishing. Apple has issued the 27.3 update; users should install it promptly to eliminate the leak.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:27:17 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kaspersky Deploys ML to Spot Lateral Movement</title>
-      <link>https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</guid>
-      <description><![CDATA[Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:25:07 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-helps-detect-hackers/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

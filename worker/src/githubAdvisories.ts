@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-6jjj-57g2-ph6c",
+    "cveID": "GHSA-6jjj-57g2-ph6c",
+    "slug": "ghsa-6jjj-57g2-ph6c",
+    "vendor": "Go",
+    "product": "go.qbee.io/transport",
+    "name": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "go.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-2026-55828. While the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by utilizing an intermediate symlink path component during directory and file extraction.",
+    "requiredAction": "Upgrade go.qbee.io/transport to version 1.26.27 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-137201",
     "cveID": "CVE-2026-137201",
     "slug": "cve-2026-137201",
@@ -1218,29 +1241,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85280"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-rxmq-gmrf-5fpx",
-    "cveID": "GHSA-rxmq-gmrf-5fpx",
-    "slug": "ghsa-rxmq-gmrf-5fpx",
-    "vendor": "npm",
-    "product": "parse-nested-form-data",
-    "name": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "This advisory has been withdrawn because it is a duplicate of GHSA-27g4-8gfp-mm2j. This link is maintained to preserve external references. parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop.",
-    "requiredAction": "Upgrade parse-nested-form-data to version 1.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"
       }
     ],
     "source": "GITHUB"
