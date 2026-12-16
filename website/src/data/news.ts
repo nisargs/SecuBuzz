@@ -11,6 +11,85 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a",
+    "title": "FortiWeb Authentication Bypass Enables Rogue Admin Creation",
+    "summary": "Fortinet FortiWeb authentication bypass allows attackers to create rogue administrator accounts and access internal applications. The flaw, identified as CVE-2026-142383, permits credential theft and configuration extraction without user interaction. Fortinet released a patch in version 7.0.1; administrators should update immediately and disable unused management interfaces and verify configuration integrity and monitor for anomalous account activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "publishedAt": "2026-12-16T20:42:34.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortiweb-authentication-bypass-enables-rogue-admin",
+      "article-1bf82c5a",
+      "1bf82c5a",
+      "fortiweb-authentication-bypass-enables-rogue-admin-356dc2",
+      "fortiweb-authentication-bypass-enables-rogue-admin-creation"
+    ]
+  },
+  {
+    "slug": "msps-face-rising-ai-driven-attacks-in-2026-908d065b",
+    "title": "MSPs Face Rising AI-Driven Attacks in 2026",
+    "summary": "The 2026 security landscape saw a surge in AI-driven attacks, increased vulnerability exposure, and heightened scrutiny of MSP tools. Managed service providers, operating at the nexus of multiple networks, faced amplified defensive workloads and the need for rapid patch management. Key lessons emphasize automated monitoring, prioritized vulnerability remediation, and continuous security training to sustain resilience across client environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/",
+    "publishedAt": "2026-12-16T20:25:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "msps-face-rising-ai-driven-attacks-in-2026",
+      "article-908d065b",
+      "908d065b",
+      "msps-face-rising-ai-driven-attacks-in-2026-29f36b"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117267-important-mod-security-security-u-f74821f1",
+    "title": "RHSA-2026:117267: Important: mod_security security update",
+    "summary": "An update for mod_security is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117267",
+    "publishedAt": "2026-12-16T19:52:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117267-important-mod-security-security-u",
+      "article-f74821f1",
+      "f74821f1",
+      "rhsa-2026-117267-important-mod-security-security-u-2ef1bc",
+      "rhsa-2026-117267-important-mod-security-security-update"
+    ]
+  },
+  {
+    "slug": "cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2",
+    "title": "Cisco ASA Vulnerability CVE-2026-131524 Exploited in Wild",
+    "summary": "Cisco Secure Firewall ASA and FTD software versions before 9.16.4.103 and 7.0.10 contain a vulnerability that attackers exploit to gain unauthorized access. The flaw, CVE-2026-131524, is actively exploited in the wild and has been listed in CISA’s Known Exploited Vulnerabilities catalog. Cisco released patches for affected versions; administrators should apply updates immediately and verify firewall rule integrity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+    "publishedAt": "2026-12-16T19:44:26.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-asa-vulnerability-cve-2026-131524-exploited",
+      "article-8d2043c2",
+      "8d2043c2",
+      "cisco-asa-vulnerability-cve-2026-131524-exploited-1b599e",
+      "cisco-asa-vulnerability-cve-2026-131524-exploited-in-wild"
+    ]
+  },
+  {
     "slug": "red-hat-cockpit-update-addresses-critical-security-113e3df6",
     "title": "Red Hat Cockpit Update Addresses Critical Security Flaw",
     "summary": "Red Hat released a cockpit security update for Enterprise Linux 9.4, addressing a flaw that could allow unauthorized web interface access. The vulnerability, rated Important by Red Hat Product Security, permits potential privilege escalation within cockpit, though no CVE ID is disclosed. Administrators should apply the RHSA-2026:117179 update immediately and review cockpit configuration to ensure secure operation.",
@@ -48,6 +127,27 @@ export const news: NewsBrief[] = [
       "92e2ec99",
       "new-linux-dirty-wrap-exploit-lets-unprivileged-use-4545ac",
       "new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-ro"
+    ]
+  },
+  {
+    "slug": "cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9",
+    "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
+    "summary": "Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
+    "publishedAt": "2026-12-16T19:17:15.000Z",
+    "cves": [
+      "CVE-2026-152905"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-152905-incomplete-list-of-approval-requir",
+      "article-9f02d4e9",
+      "9f02d4e9",
+      "cve-2026-152905-incomplete-list-of-approval-requir-1552ee",
+      "cve-2026-152905-incomplete-list-of-approval-required-options"
     ]
   },
   {
@@ -129,6 +229,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9854-1-rrdtool-vulnerability-871d1bd8",
+    "title": "USN-9854-1: RRDtool vulnerability",
+    "summary": "It was discovered that RRDtool's rrdcached daemon did not properly validate the size of CREATE requests. A local attacker with access to a rrdcached socket could possibly use this issue to cause rrdcached to crash, resulting in a denial of service, or execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9854-1",
+    "publishedAt": "2026-12-16T18:33:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9854-1-rrdtool-vulnerability",
+      "article-871d1bd8",
+      "871d1bd8",
+      "usn-9854-1-rrdtool-vulnerability-7e16aa"
+    ]
+  },
+  {
     "slug": "oracle-database-pre-auth-rce-exposes-system-privil-264a3d58",
     "title": "Oracle Database Pre-Auth RCE Exposes System Privileges",
     "summary": "A 24-year-old Oracle Database flaw, dubbed Oracle24Shell, permits remote attackers to execute arbitrary commands without authentication. The vulnerability resides in the default configuration, enabling system-level code execution and representing a critical pre-auth RCE that could be leveraged for full compromise. Oracle has issued a patch; administrators should apply the update immediately and verify default settings to mitigate the risk.",
@@ -163,6 +281,24 @@ export const news: NewsBrief[] = [
       "article-32bc56d0",
       "32bc56d0",
       "red-hat-recommends-libreswan-update-for-rhel-8-2ef1b8"
+    ]
+  },
+  {
+    "slug": "chrome-161-promoted-to-beta-channel-56808e71",
+    "title": "Chrome 161 Promoted to Beta Channel",
+    "summary": "Google Chrome promoted version 161.0.8219.4 to the Beta channel for Windows, macOS, and Linux, offering early access to new features. The update delivers performance and stability tweaks and introduces several new capabilities, with no security vulnerabilities reported. Users may switch to Beta via Chrome settings, file bugs on Chromium's tracker, or seek help on the community forum.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_01783658602.html",
+    "publishedAt": "2026-12-16T17:58:32.892Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-161-promoted-to-beta-channel",
+      "article-56808e71",
+      "56808e71",
+      "chrome-161-promoted-to-beta-channel-3207e0"
     ]
   },
   {
@@ -203,6 +339,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "omaha-offices-shut-after-cyberattack-847a56f1",
+    "title": "Omaha Offices Shut After Cyberattack",
+    "summary": "A cyberattack forced the City of Omaha and Douglas County to close their Health Department, General Assistance, and Veterans Service offices. The incident disrupted essential public services, but no data breach or credential theft was reported by officials. Investigators are assessing the attack vector, and the agencies recommend monitoring for potential service interruptions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+    "publishedAt": "2026-12-16T17:24:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "omaha-offices-shut-after-cyberattack",
+      "article-847a56f1",
+      "847a56f1",
+      "omaha-offices-shut-after-cyberattack-6509da"
+    ]
+  },
+  {
     "slug": "germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f",
     "title": "Germany Issues Alerts via Keenadu Backdoor on Android",
     "summary": "Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.",
@@ -240,6 +394,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "randreaper-wiper-masquerades-as-chkdsk-da696214",
+    "title": "RandReaper Wiper Masquerades as CHKDSK",
+    "summary": "RandReaper, a Rust-based UEFI wiper, targeted an Israeli company, erasing drives while masquerading as Windows CHKDSK. The malware runs at firmware level, bypassing OS security and leaving no visible process, complicating detection. Teams should update UEFI firmware, enable secure boot, and conduct comprehensive disk activity monitoring to mitigate similar attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "publishedAt": "2026-12-16T16:46:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "randreaper-wiper-masquerades-as-chkdsk",
+      "article-da696214",
+      "da696214",
+      "randreaper-wiper-masquerades-as-chkdsk-db117b"
+    ]
+  },
+  {
     "slug": "fortiweb-authentication-bypass-enables-internal-ap-b4dc6774",
     "title": "FortiWeb Authentication Bypass Enables Internal App Compromise",
     "summary": "Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.",
@@ -258,6 +430,24 @@ export const news: NewsBrief[] = [
       "b4dc6774",
       "fortiweb-authentication-bypass-enables-internal-ap-15f1fd",
       "fortiweb-authentication-bypass-enables-internal-app-compromi"
+    ]
+  },
+  {
+    "slug": "wiz-partners-with-deepmind-on-gemini-titanium-7634b4fc",
+    "title": "Wiz Partners with DeepMind on Gemini Titanium",
+    "summary": "Wiz Research collaborated with Google DeepMind to train Gemini Titanium, an advanced AI model aimed at enhancing cybersecurity testing and defense. The partnership leverages DeepMind's generative capabilities to simulate attack scenarios, enabling automated pentesting and threat detection. Security practitioners can expect improved AI-driven tools for vulnerability discovery and incident response, though deployment details remain forthcoming.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+    "publishedAt": "2026-12-16T16:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-partners-with-deepmind-on-gemini-titanium",
+      "article-7634b4fc",
+      "7634b4fc",
+      "wiz-partners-with-deepmind-on-gemini-titanium-8ca507"
     ]
   },
   {
@@ -9398,224 +9588,6 @@ export const news: NewsBrief[] = [
       "article-3cff0a81",
       "3cff0a81",
       "usn-9787-1-gcc-vulnerability-7e2359"
-    ]
-  },
-  {
-    "slug": "unpatched-critical-orjson-python-library-flaws-all-2bcd6331",
-    "title": "Unpatched critical orjson Python library flaws allow code execution",
-    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "publishedAt": "2026-12-11T17:48:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "unpatched-critical-orjson-python-library-flaws-all",
-      "article-2bcd6331",
-      "2bcd6331",
-      "unpatched-critical-orjson-python-library-flaws-all-1013fb",
-      "unpatched-critical-orjson-python-library-flaws-allow-code-ex"
-    ]
-  },
-  {
-    "slug": "fl-studio-issues-rce-fix-for-all-versions-db126d81",
-    "title": "FL Studio Issues RCE Fix for All Versions",
-    "summary": "Image-Line discovered a code execution flaw in FL Studio 2.7-2026.1, where opening a crafted .flp file can run arbitrary code. The company issued an important security update, noting it had not seen malicious project files until late 2026, but the flaw remains exploitable. Users should apply the update immediately to prevent remote code execution via malicious project files.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-    "publishedAt": "2026-12-11T17:30:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fl-studio-issues-rce-fix-for-all-versions",
-      "article-db126d81",
-      "db126d81",
-      "fl-studio-issues-rce-fix-for-all-versions-43db76"
-    ]
-  },
-  {
-    "slug": "police-seize-chaos-ransomware-sites-linked-to-blac-6b763016",
-    "title": "Police Seize Chaos Ransomware Sites Linked to BlackSuit",
-    "summary": "German authorities seized the Chaos ransomware infrastructure and confirmed its operational link to the BlackSuit gang following a July 2025 takedown. The seizure involved domain registrations, hosting accounts, and command-and-control servers, illustrating the gang’s distributed architecture. Law enforcement recommends organizations monitor for related domain activity and apply standard ransomware defenses to mitigate potential threats.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-    "publishedAt": "2026-12-11T17:09:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "police-seize-chaos-ransomware-sites-linked-to-blac",
-      "article-6b763016",
-      "6b763016",
-      "police-seize-chaos-ransomware-sites-linked-to-blac-791593",
-      "police-seize-chaos-ransomware-sites-linked-to-blacksuit"
-    ]
-  },
-  {
-    "slug": "secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099",
-    "title": "Secret Blizzard Deploys Custom .NET Espionage Frameworks",
-    "summary": "Russian state actor Secret Blizzard has deployed custom .NET-based espionage frameworks, including ShadowWraith and FrostyMorph, to maintain long-term persistence on target systems. The modular architecture layers communications and employs custom obfuscation, complicating analysis and detection while enabling stealthy data exfiltration. Security teams should monitor for anomalous .NET process activity, apply updated detection rules, and consider hardening .NET runtime configurations.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-    "publishedAt": "2026-12-11T17:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "secret-blizzard-deploys-custom-net-espionage-frame",
-      "article-fd2e9099",
-      "fd2e9099",
-      "secret-blizzard-deploys-custom-net-espionage-frame-31868d",
-      "secret-blizzard-deploys-custom-net-espionage-frameworks"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de",
-    "title": "RHSA-2026:113742: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113742",
-    "publishedAt": "2026-12-11T16:42:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113742-important-kernel-security-bug-fix",
-      "article-ba6f89de",
-      "ba6f89de",
-      "rhsa-2026-113742-important-kernel-security-bug-fix-2eeffd",
-      "rhsa-2026-113742-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2",
-    "title": "Vite CVE-2026-140097 Enables Havoc C2 Deployment",
-    "summary": "Attackers exploited CVE-2026-140097, an improper escaping flaw in Vite, to inject Rust shellcode that installs the Havoc C2 framework on compromised hosts. Rated CVSS 9.1, the flaw permits unauthenticated remote code execution via crafted build files, enabling arbitrary code without user interaction. Vite maintainers released an out-of-band patch; teams should apply it immediately and disable untrusted build scripts until remediation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "publishedAt": "2026-12-11T16:41:37.000Z",
-    "cves": [
-      "CVE-2026-140097"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vite-cve-2026-140097-enables-havoc-c2-deployment",
-      "article-926e6ed2",
-      "926e6ed2",
-      "vite-cve-2026-140097-enables-havoc-c2-deployment-5294cb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-security-update-for-quarkus-3-40-1-56fb0bd0",
-    "title": "Red Hat Issues Security Update for Quarkus 3.40.1.SP1",
-    "summary": "A critical flaw was discovered in the Red Hat build of Quarkus 3.40.1.SP1, exposing the application framework to exploitation. The vulnerability, rated Important by Red Hat Product Security, lacks a CVE identifier but carries a CVSS base score indicating high risk. Red Hat has issued an update; administrators should apply the Quarkus 3.40.1.SP1 patch immediately to mitigate the flaw.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112897",
-    "publishedAt": "2026-12-11T16:32:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-security-update-for-quarkus-3-40-1",
-      "article-56fb0bd0",
-      "56fb0bd0",
-      "red-hat-issues-security-update-for-quarkus-3-40-1-2eef8d",
-      "red-hat-issues-security-update-for-quarkus-3-40-1-sp1"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c",
-    "title": "Red Hat Patches Important Vulnerability in Quarkus",
-    "summary": "Red Hat released a security update for the Red Hat build of Quarkus version 3.33.4.SP4 to resolve a security vulnerability. Red Hat Product Security rated the flaw as Important based on its Common Vulnerability Scoring System base score. Administrators using affected Quarkus deployments should apply the 3.33.4.SP4 update to mitigate security risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112792",
-    "publishedAt": "2026-12-11T16:29:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-important-vulnerability-in-quarkus",
-      "article-4b1a0c5c",
-      "4b1a0c5c",
-      "red-hat-patches-important-vulnerability-in-quarkus-2eef89"
-    ]
-  },
-  {
-    "slug": "six-nations-passport-systems-breached-exposing-cel-9c4b0410",
-    "title": "Six Nations Passport Systems Breached, Exposing Celebrity Data",
-    "summary": "Researcher Eaton Zveare exploited vulnerabilities in the passport systems of six countries, gaining broad access to stored passport data. The breach exposed personal information, including redacted images of celebrities and politicians, indicating insufficient authentication and input validation controls. Affected governments should conduct comprehensive security reviews, enforce multi-factor authentication, and apply timely patches to mitigate future exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-    "publishedAt": "2026-12-11T16:28:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "six-nations-passport-systems-breached-exposing-cel",
-      "article-9c4b0410",
-      "9c4b0410",
-      "six-nations-passport-systems-breached-exposing-cel-1eb987",
-      "six-nations-passport-systems-breached-exposing-celebrity-dat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113750-important-kernel-security-update-5abdf11d",
-    "title": "RHSA-2026:113750: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113750",
-    "publishedAt": "2026-12-11T16:25:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113750-important-kernel-security-update",
-      "article-5abdf11d",
-      "5abdf11d",
-      "rhsa-2026-113750-important-kernel-security-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-vulnerability-cve-2026-142748-exploi-af2c934b",
-    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited on Thousands of Servers; Emergency Patch Issued",
-    "summary": "Microsoft IIS servers worldwide were compromised by CVE-2026-142748, affecting 3,395 servers across 3,066 organizations. The flaw permits unauthenticated remote code execution via malformed HTTP requests, enabling attackers to deploy ransomware, exfiltrate data, and gain full control of web infrastructures. Microsoft released an emergency patch and urged administrators to apply it immediately, disable unused IIS features, and monitor for anomalous activity.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
-    "publishedAt": "2026-12-11T16:13:38.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/microsoft-iis-flaw/"
-      }
-    ],
-    "aliases": [
-      "microsoft-iis-vulnerability-cve-2026-142748-exploi",
-      "article-af2c934b",
-      "af2c934b",
-      "microsoft-iis-vulnerability-cve-2026-142748-exploi-24e45f",
-      "microsoft-iis-vulnerability-cve-2026-142748-exploited-on-tho"
     ]
   }
 ];

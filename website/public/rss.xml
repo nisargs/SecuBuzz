@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:46:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:44:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FortiWeb Authentication Bypass Enables Rogue Admin Creation</title>
+      <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a</guid>
+      <description><![CDATA[Fortinet FortiWeb authentication bypass allows attackers to create rogue administrator accounts and access internal applications. The flaw, identified as CVE-2026-142383, permits credential theft and configuration extraction without user interaction. Fortinet released a patch in version 7.0.1; administrators should update immediately and disable unused management interfaces and verify configuration integrity and monitor for anomalous account activity.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:42:34 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>MSPs Face Rising AI-Driven Attacks in 2026</title>
+      <link>https://secubuzz.com/news/msps-face-rising-ai-driven-attacks-in-2026-908d065b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/msps-face-rising-ai-driven-attacks-in-2026-908d065b</guid>
+      <description><![CDATA[The 2026 security landscape saw a surge in AI-driven attacks, increased vulnerability exposure, and heightened scrutiny of MSP tools. Managed service providers, operating at the nexus of multiple networks, faced amplified defensive workloads and the need for rapid patch management. Key lessons emphasize automated monitoring, prioritized vulnerability remediation, and continuous security training to sustain resilience across client environments.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:25:31 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:117267: Important: mod_security security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-117267-important-mod-security-security-u-f74821f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117267-important-mod-security-security-u-f74821f1</guid>
+      <description><![CDATA[An update for mod_security is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:52:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117267">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cisco ASA Vulnerability CVE-2026-131524 Exploited in Wild</title>
+      <link>https://secubuzz.com/news/cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2</guid>
+      <description><![CDATA[Cisco Secure Firewall ASA and FTD software versions before 9.16.4.103 and 7.0.10 contain a vulnerability that attackers exploit to gain unauthorized access. The flaw, CVE-2026-131524, is actively exploited in the wild and has been listed in CISA’s Known Exploited Vulnerabilities catalog. Cisco released patches for affected versions; administrators should apply updates immediately and verify firewall rule integrity.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:44:26 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Cockpit Update Addresses Critical Security Flaw</title>
       <link>https://secubuzz.com/news/red-hat-cockpit-update-addresses-critical-security-113e3df6</link>
@@ -23,6 +59,15 @@
       <description><![CDATA[A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs.]]></description>
       <pubDate>Wed, 16 Dec 2026 19:26:51 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI</title>
+      <link>https://secubuzz.com/news/cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9</guid>
+      <description><![CDATA[Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Impacted versions: Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:17:15 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
     </item>
     <item>
@@ -62,6 +107,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>USN-9854-1: RRDtool vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9854-1-rrdtool-vulnerability-871d1bd8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9854-1-rrdtool-vulnerability-871d1bd8</guid>
+      <description><![CDATA[It was discovered that RRDtool's rrdcached daemon did not properly validate the size of CREATE requests. A local attacker with access to a rrdcached socket could possibly use this issue to cause rrdcached to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:33:35 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9854-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Oracle Database Pre-Auth RCE Exposes System Privileges</title>
       <link>https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</link>
       <guid isPermaLink="true">https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</guid>
@@ -78,6 +132,15 @@
       <pubDate>Wed, 16 Dec 2026 18:13:43 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117143">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome 161 Promoted to Beta Channel</title>
+      <link>https://secubuzz.com/news/chrome-161-promoted-to-beta-channel-56808e71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-161-promoted-to-beta-channel-56808e71</guid>
+      <description><![CDATA[Google Chrome promoted version 161.0.8219.4 to the Beta channel for Windows, macOS, and Linux, offering early access to new features. The update delivers performance and stability tweaks and introduces several new capabilities, with no security vulnerabilities reported. Users may switch to Beta via Chrome settings, file bugs on Chromium's tracker, or seek help on the community forum.]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:58:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_01783658602.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>Apple December 2026 Security Update Overview</title>
@@ -98,6 +161,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Omaha Offices Shut After Cyberattack</title>
+      <link>https://secubuzz.com/news/omaha-offices-shut-after-cyberattack-847a56f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/omaha-offices-shut-after-cyberattack-847a56f1</guid>
+      <description><![CDATA[A cyberattack forced the City of Omaha and Douglas County to close their Health Department, General Assistance, and Veterans Service offices. The incident disrupted essential public services, but no data breach or credential theft was reported by officials. Investigators are assessing the attack vector, and the agencies recommend monitoring for potential service interruptions.]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:24:00 GMT</pubDate>
+      <source url="https://therecord.media/omaha-and-county-offices-closed-cyberattack">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Germany Issues Alerts via Keenadu Backdoor on Android</title>
       <link>https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</guid>
@@ -116,6 +188,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>RandReaper Wiper Masquerades as CHKDSK</title>
+      <link>https://secubuzz.com/news/randreaper-wiper-masquerades-as-chkdsk-da696214</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/randreaper-wiper-masquerades-as-chkdsk-da696214</guid>
+      <description><![CDATA[RandReaper, a Rust-based UEFI wiper, targeted an Israeli company, erasing drives while masquerading as Windows CHKDSK. The malware runs at firmware level, bypassing OS security and leaving no visible process, complicating detection. Teams should update UEFI firmware, enable secure boot, and conduct comprehensive disk activity monitoring to mitigate similar attacks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:46:07 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>FortiWeb Authentication Bypass Enables Internal App Compromise</title>
       <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</guid>
@@ -123,6 +204,15 @@
       <pubDate>Wed, 16 Dec 2026 16:36:21 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/">Help Net Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Wiz Partners with DeepMind on Gemini Titanium</title>
+      <link>https://secubuzz.com/news/wiz-partners-with-deepmind-on-gemini-titanium-7634b4fc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-partners-with-deepmind-on-gemini-titanium-7634b4fc</guid>
+      <description><![CDATA[Wiz Research collaborated with Google DeepMind to train Gemini Titanium, an advanced AI model aimed at enhancing cybersecurity testing and defense. The partnership leverages DeepMind's generative capabilities to simulate attack scenarios, enabling automated pentesting and threat detection. Security practitioners can expect improved AI-driven tools for vulnerability discovery and incident response, though deployment details remain forthcoming.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:00:03 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz">Wiz Research</source>
+      <category>General</category>
     </item>
     <item>
       <title>Cisco VPN Web Server Buffer Overflow Enables Remote Code</title>
@@ -366,96 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
       <source url="https://therecord.media/nhs-cyberattack-scotland-ransomware">The Record</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important SQLite Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel-d44a8d31</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel-d44a8d31</guid>
-      <description><![CDATA[Red Hat released an important security update for sqlite on RHEL 10.2 Extended Update Support, fixing a flaw that could allow unauthorized access. The advisory notes that the vulnerability permits local privilege escalation via improper input validation, with a CVSS score indicating high risk. Red Hat advises applying the update immediately or using the documented workaround to mitigate the issue.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:28:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116703">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important SQLite Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-sqlite-update-for-rhel-9-772129bf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-sqlite-update-for-rhel-9-772129bf</guid>
-      <description><![CDATA[Red Hat issued an important security update for sqlite on RHEL 9.8 Extended Update Support, correcting a flaw that could enable unauthorized access. The advisory states the vulnerability allows local privilege escalation through improper input validation, with a CVSS score indicating high risk. Red Hat recommends applying the update immediately or following the documented workaround to mitigate the issue.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:21:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116701">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for python-dns</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-python-dns-7f2ee90e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-python-dns-7f2ee90e</guid>
-      <description><![CDATA[Red Hat released an important security update for python-dns on RHEL 10, addressing a critical vulnerability. The flaw permits remote code execution via malformed DNS queries, potentially allowing attackers to gain system privileges. Administrators should apply the RHSA-2026:116704 patch immediately and verify that python-dns is updated to the latest version.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:19:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116704">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Oracle Issues 797 Patches, Including 24-Year-Old Oracle24Shell</title>
-      <link>https://secubuzz.com/news/oracle-issues-797-patches-including-24-year-old-or-d8af8a81</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oracle-issues-797-patches-including-24-year-old-or-d8af8a81</guid>
-      <description><![CDATA[Oracle released a December 2026 CSPU containing 797 patches, addressing vulnerabilities across its products. The update includes a fix for Oracle24Shell, a 24-year-old critical database flaw that could allow unauthenticated code execution. Apply the CSPU promptly, verify deployment, review database configurations, and monitor logs for anomalous activity to mitigate residual risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:05:45 GMT</pubDate>
-      <source url="https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Two Redis Engineers&apos; GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
-      <link>https://secubuzz.com/news/two-redis-engineers-github-accounts-hijacked-in-at-a85ef8f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/two-redis-engineers-github-accounts-hijacked-in-at-a85ef8f4</guid>
-      <description><![CDATA[An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:54:08 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116654: Important: postgresql18 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116654-important-postgresql18-security-u-744453c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116654-important-postgresql18-security-u-744453c3</guid>
-      <description><![CDATA[An update for postgresql18 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:51:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116654">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>HPLIP Regression Fix Addresses CVE-2026-91097/91098</title>
-      <link>https://secubuzz.com/news/hplip-regression-fix-addresses-cve-2026-91097-9109-69b596c9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hplip-regression-fix-addresses-cve-2026-91097-9109-69b596c9</guid>
-      <description><![CDATA[Incident & Target: A regression in HPLIP caused by the USN-9037-3 update exposed vulnerabilities in the driver. Technical Flaw & Impact: The flaws included out-of-bounds writes and heap-based buffer overflows (CVE-2026-91097, CVE-2026-91098) that could lead to denial of service, data exposure, or arbitrary code execution. Action & Remediation: Apply the USN-9037-3 patch to resolve the regression and secure HPLIP.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:48:39 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9037-3">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RandReaper Wiper Targets Israeli Defense-Linked Firm</title>
-      <link>https://secubuzz.com/news/randreaper-wiper-targets-israeli-defense-linked-fi-e4667cbd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/randreaper-wiper-targets-israeli-defense-linked-fi-e4667cbd</guid>
-      <description><![CDATA[Hackers deployed RandReaper, a Rust-written UEFI wiper, against an Israeli construction and device manufacturer linked to defense. The malware overwrites storage before Windows boots, rendering affected systems inoperable and causing irreversible data loss. Security teams should isolate infected machines, restore from backups, and update UEFI firmware to prevent future execution of similar wipers.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:36:14 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/randreaper-uefi-wiper/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apache Tomcat WebDAV Flaws Enable Bypass and Crashes</title>
-      <link>https://secubuzz.com/news/apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba</guid>
-      <description><![CDATA[Apache disclosed vulnerabilities in Tomcat 9.0, 10.1, and 11.0 that let attackers bypass WebDAV controls, expose files, and crash Java applications. The flaws stem from improper WebDAV request validation and error handling, enabling unauthorized disclosure and denial-of-service. Apache recommends applying security updates, disabling WebDAV if unused, and monitoring for abnormal activity.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:26:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues mod_security Update for RHEL9</title>
-      <link>https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</guid>
-      <description><![CDATA[Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:15:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116583">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
