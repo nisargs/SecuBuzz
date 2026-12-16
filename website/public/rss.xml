@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:47:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:05:22 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple December 2026 Security Update Overview</title>
+      <link>https://secubuzz.com/news/apple-december-2026-security-update-overview-62af21b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-december-2026-security-update-overview-62af21b3</guid>
+      <description><![CDATA[Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:43:38 GMT</pubDate>
+      <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026">Zero Day Initiative</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Germany Issues Alerts via Keenadu Backdoor on Android</title>
       <link>https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</link>
@@ -50,6 +59,24 @@
       <description><![CDATA[Multiple vulnerabilities in Cisco Secure Firewall Adaptive Security Appliance and Threat Defense software allow unauthenticated attackers to bypass SSL VPN authentication and obtain a session. The flaws arise from improper session state handling during SSL handshake, letting attackers forge authentication tokens without credentials. Cisco released patches; administrators should apply them and enforce strict VPN access controls.]]></description>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1">Cisco PSIRT</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>pip Vulnerabilities Affect Ubuntu LTS Releases</title>
+      <link>https://secubuzz.com/news/pip-vulnerabilities-affect-ubuntu-lts-releases-6f0b53ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pip-vulnerabilities-affect-ubuntu-lts-releases-6f0b53ec</guid>
+      <description><![CDATA[Ubuntu identified multiple pip vulnerabilities that allow attackers to write files outside the intended download directory on LTS releases. CVE-2019-20916 and CVE-2025-8869 enable arbitrary file creation via unsanitized filenames, symbolic links, and wheel archives, potentially compromising system integrity. Ubuntu recommends applying the latest pip updates or installing the security patches released in USN-9852-1 to prevent exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:54:47 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9852-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>idna Oversized Input Denial-of-Service Fix</title>
+      <link>https://secubuzz.com/news/idna-oversized-input-denial-of-service-fix-d27790bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idna-oversized-input-denial-of-service-fix-d27790bd</guid>
+      <description><![CDATA[Ubuntu patched an idna flaw that failed to reject oversized inputs, allowing attackers to trigger resource exhaustion and denial-of-service conditions on DNS resolution services. The vulnerability could cause significant CPU and memory consumption, impacting service availability on affected systems. Users should apply the USN-8549-2 update to mitigate the denial-of-service risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:53:44 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8549-2">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -122,6 +149,15 @@
       <description><![CDATA[A researcher disclosed the Hotd0g flaw, allowing malicious iPhone and iPad apps to read private data from other applications. The vulnerability exploits a privilege escalation in the iOS sandbox, bypassing inter-app isolation and exposing sensitive user information. Apple has not yet released a patch; users should avoid installing untrusted apps and monitor for future updates.]]></description>
       <pubDate>Wed, 16 Dec 2026 15:20:08 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>iOS Exploit Kits Delivered via Hijacked Optimizely on Pages</title>
+      <link>https://secubuzz.com/news/ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1</guid>
+      <description><![CDATA[ADEX uncovered that two brand advertising landing pages were serving iOS exploit code through a compromised Optimizely A/B testing script. The injected code targets known iOS vulnerabilities, enabling remote code execution without user interaction when a visitor opens the page. Security teams should block the malicious Optimizely script, update iOS devices, and monitor for anomalous network activity to mitigate exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:16:53 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -350,6 +386,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Frontier Access Faces Accelerating Vulnerability Surge</title>
+      <link>https://secubuzz.com/news/frontier-access-faces-accelerating-vulnerability-s-18153077</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/frontier-access-faces-accelerating-vulnerability-s-18153077</guid>
+      <description><![CDATA[The author reflects on a year of accelerating vulnerability discovery in frontier-access environments, noting a mismatch between discovery rates and upstream remediation capacity. The commentary highlights that many organizations face a growing wall of severe flaws that exceed current patching workflows. The piece calls for improved coordination and faster upstream fixes to mitigate the escalating risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:46:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/rebuild-planet.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks</title>
       <link>https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</link>
       <guid isPermaLink="true">https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</guid>
@@ -365,6 +410,15 @@
       <description><![CDATA[GitLab patched a critical flaw in Image::ExifTool that could let attackers execute arbitrary Perl code via crafted image files. CVE-2026-151084 arises from unsafe EXIF metadata handling and may enable remote code execution in GitLab Community and Enterprise Editions. Apply the released patch for CE and EE versions 13.20-13.67 immediately to eliminate the vulnerability.]]></description>
       <pubDate>Wed, 16 Dec 2026 11:24:34 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>SAP NetWeaver Vulnerability Allows Unauthenticated Compromise</title>
+      <link>https://secubuzz.com/news/sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa</guid>
+      <description><![CDATA[A missing authentication flaw in SAP NetWeaver, CVE-2026-120017, permits unauthenticated attackers to fully compromise affected systems. The flaw, rated max severity, has been actively exploited, allowing attackers to bypass authentication and seize full control. SAP released a patch; security teams should apply it immediately and verify authentication controls to block exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:18:31 GMT</pubDate>
+      <source url="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">SecurityWeek</source>
       <category>CVE</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 11:04:57 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116550: Important: libreswan security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116550-important-libreswan-security-upda-a6b4a2d0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116550-important-libreswan-security-upda-a6b4a2d0</guid>
-      <description><![CDATA[An update for libreswan is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:04:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116550">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PR Manager Explores Cybersecurity Research Partnerships</title>
-      <link>https://secubuzz.com/news/pr-manager-explores-cybersecurity-research-partner-3955d6d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pr-manager-explores-cybersecurity-research-partner-3955d6d2</guid>
-      <description><![CDATA[Blake Thompson Heuer, Cisco Talos PR manager, discusses the growing partnership between cybersecurity researchers and public-relations professionals. The dialogue emphasizes translating technical findings into accessible narratives to broaden public understanding of security threats. By aligning research outputs with media outreach, the initiative aims to improve incident awareness and foster proactive defense adoption.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/">Cisco Talos</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Fixes Windows Hello Sign-In Issues</title>
-      <link>https://secubuzz.com/news/microsoft-fixes-windows-hello-sign-in-issues-c53311e1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-windows-hello-sign-in-issues-c53311e1</guid>
-      <description><![CDATA[Microsoft resolved Windows Hello sign-in issues triggered by December 2026 security updates. The flaw caused authentication failures due to incorrect credential validation logic, affecting users attempting biometric logins. Microsoft released a patch in the subsequent update cycle; users should immediately install the latest cumulative update to restore Windows Hello functionality.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:54:04 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Openssh Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openssh-security-update-5e9c93f8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openssh-security-update-5e9c93f8</guid>
-      <description><![CDATA[Red Hat released a security update for OpenSSH on RHEL 10.2 EUS, addressing multiple vulnerabilities identified by CVE references. The flaws involve authentication bypass and privilege escalation, with CVSS scores indicating high severity, and include a buffer overflow in SSH protocol handling. Red Hat recommends applying the update immediately to mitigate potential exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:35:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116535">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
-      <link>https://secubuzz.com/news/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460</guid>
-      <description><![CDATA[Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:24:02 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Xorg-x11-Server Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-xorg-x11-server-security-update-e4e1d199</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xorg-x11-server-security-update-e4e1d199</guid>
-      <description><![CDATA[Red Hat released a security update for the Xorg X11 server on RHEL 8.8 SAP and Telecommunications Update Services, addressing multiple vulnerabilities identified by CVE references. The flaws involve privilege escalation and denial of service, with CVSS scores indicating high severity, and a buffer overflow. Red Hat recommends applying the update immediately to mitigate exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:23:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116537">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

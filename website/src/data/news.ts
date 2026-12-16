@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apple-december-2026-security-update-overview-62af21b3",
+    "title": "Apple December 2026 Security Update Overview",
+    "summary": "Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Zero Day Initiative",
+    "sourceUrl": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
+    "publishedAt": "2026-12-16T17:43:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-december-2026-security-update-overview",
+      "article-62af21b3",
+      "62af21b3",
+      "apple-december-2026-security-update-overview-4736c5"
+    ]
+  },
+  {
     "slug": "germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f",
     "title": "Germany Issues Alerts via Keenadu Backdoor on Android",
     "summary": "Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.",
@@ -103,6 +121,45 @@ export const news: NewsBrief[] = [
       "article-d20e908d",
       "d20e908d",
       "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-1ef76a"
+    ]
+  },
+  {
+    "slug": "pip-vulnerabilities-affect-ubuntu-lts-releases-6f0b53ec",
+    "title": "pip Vulnerabilities Affect Ubuntu LTS Releases",
+    "summary": "Ubuntu identified multiple pip vulnerabilities that allow attackers to write files outside the intended download directory on LTS releases. CVE-2019-20916 and CVE-2025-8869 enable arbitrary file creation via unsanitized filenames, symbolic links, and wheel archives, potentially compromising system integrity. Ubuntu recommends applying the latest pip updates or installing the security patches released in USN-9852-1 to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9852-1",
+    "publishedAt": "2026-12-16T15:54:47.000Z",
+    "cves": [
+      "CVE-2019-20916",
+      "CVE-2025-8869"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "pip-vulnerabilities-affect-ubuntu-lts-releases",
+      "article-6f0b53ec",
+      "6f0b53ec",
+      "pip-vulnerabilities-affect-ubuntu-lts-releases-7e16b2"
+    ]
+  },
+  {
+    "slug": "idna-oversized-input-denial-of-service-fix-d27790bd",
+    "title": "idna Oversized Input Denial-of-Service Fix",
+    "summary": "Ubuntu patched an idna flaw that failed to reject oversized inputs, allowing attackers to trigger resource exhaustion and denial-of-service conditions on DNS resolution services. The vulnerability could cause significant CPU and memory consumption, impacting service availability on affected systems. Users should apply the USN-8549-2 update to mitigate the denial-of-service risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8549-2",
+    "publishedAt": "2026-12-16T15:53:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "idna-oversized-input-denial-of-service-fix",
+      "article-d27790bd",
+      "d27790bd",
+      "idna-oversized-input-denial-of-service-fix-7ff62b"
     ]
   },
   {
@@ -265,6 +322,25 @@ export const news: NewsBrief[] = [
       "article-8dc7d7a2",
       "8dc7d7a2",
       "iphone-hotd0g-flaw-enables-app-data-leakage-451c06"
+    ]
+  },
+  {
+    "slug": "ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1",
+    "title": "iOS Exploit Kits Delivered via Hijacked Optimizely on Pages",
+    "summary": "ADEX uncovered that two brand advertising landing pages were serving iOS exploit code through a compromised Optimizely A/B testing script. The injected code targets known iOS vulnerabilities, enabling remote code execution without user interaction when a visitor opens the page. Security teams should block the malicious Optimizely script, update iOS devices, and monitor for anomalous network activity to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
+    "publishedAt": "2026-12-16T15:16:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-exploit-kits-delivered-via-hijacked-optimizely",
+      "article-01b972f1",
+      "01b972f1",
+      "ios-exploit-kits-delivered-via-hijacked-optimizely-1a4ffd",
+      "ios-exploit-kits-delivered-via-hijacked-optimizely-on-pages"
     ]
   },
   {
@@ -780,6 +856,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "frontier-access-faces-accelerating-vulnerability-s-18153077",
+    "title": "Frontier Access Faces Accelerating Vulnerability Surge",
+    "summary": "The author reflects on a year of accelerating vulnerability discovery in frontier-access environments, noting a mismatch between discovery rates and upstream remediation capacity. The commentary highlights that many organizations face a growing wall of severe flaws that exceed current patching workflows. The piece calls for improved coordination and faster upstream fixes to mitigate the escalating risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "publishedAt": "2026-12-16T11:46:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "frontier-access-faces-accelerating-vulnerability-s",
+      "article-18153077",
+      "18153077",
+      "frontier-access-faces-accelerating-vulnerability-s-446d30",
+      "frontier-access-faces-accelerating-vulnerability-surge"
+    ]
+  },
+  {
     "slug": "two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad",
     "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
     "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites.",
@@ -816,6 +911,27 @@ export const news: NewsBrief[] = [
       "article-3ed27afe",
       "3ed27afe",
       "gitlab-fixes-exiftool-code-execution-flaw-7dd5ac"
+    ]
+  },
+  {
+    "slug": "sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa",
+    "title": "SAP NetWeaver Vulnerability Allows Unauthenticated Compromise",
+    "summary": "A missing authentication flaw in SAP NetWeaver, CVE-2026-120017, permits unauthenticated attackers to fully compromise affected systems. The flaw, rated max severity, has been actively exploited, allowing attackers to bypass authentication and seize full control. SAP released a patch; security teams should apply it immediately and verify authentication controls to block exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+    "publishedAt": "2026-12-16T11:18:31.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sap-netweaver-vulnerability-allows-unauthenticated",
+      "article-5a0149aa",
+      "5a0149aa",
+      "sap-netweaver-vulnerability-allows-unauthenticated-11eb3e",
+      "sap-netweaver-vulnerability-allows-unauthenticated-compromis"
     ]
   },
   {
@@ -1296,6 +1412,24 @@ export const news: NewsBrief[] = [
       "5941e5f3",
       "rhsa-2026-116481-important-mod-md-security-bug-fix-2ef14f",
       "rhsa-2026-116481-important-mod-md-security-bug-fix-and-enhan"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-webkitgtk4-security-update-2f2126a1",
+    "title": "Red Hat Releases WebKitGTK4 Security Update",
+    "summary": "Red Hat issued an important security update for the webkitgtk4 component on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses vulnerabilities, each with a CVSS base score listed in the referenced CVE links, and is rated as having an important security impact.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116482",
+    "publishedAt": "2026-12-16T08:06:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-webkitgtk4-security-update",
+      "article-2f2126a1",
+      "2f2126a1",
+      "red-hat-releases-webkitgtk4-security-update-2ef14f"
     ]
   },
   {
@@ -3659,6 +3793,27 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "chromium-type-confusion-vulnerability-cve-2026-148-8e4f6fad",
+    "title": "Chromium Type Confusion Vulnerability CVE-2026-148060",
+    "summary": "A type-confusion flaw in the V8 engine, identified as CVE-2026-148060, was discovered in Chromium and can affect Google Chrome. Microsoft Edge, built on Chromium, incorporates the same V8 code and mitigates the flaw via the same update path. Users should install the latest Chrome or Edge releases, as noted in Google Chrome release notes, to apply the fix.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-148060"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-type-confusion-vulnerability-cve-2026-148",
+      "article-8e4f6fad",
+      "8e4f6fad",
+      "chromium-type-confusion-vulnerability-cve-2026-148-1fbee0",
+      "chromium-type-confusion-vulnerability-cve-2026-148060"
     ]
   },
   {
@@ -9461,155 +9616,6 @@ export const news: NewsBrief[] = [
       "ade5333a",
       "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
       "paragon-spyware-targets-thai-opposition-leader-s-iphone"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-security-update-for-amq-broker-d19789ae",
-    "title": "Red Hat Issues Security Update for AMQ Broker",
-    "summary": "Red Hat released a security update for AMQ Broker 7.13.7 to address vulnerabilities within the messaging software. Red Hat Product Security assigned an Important severity rating to the update and provided detailed CVSS base scores for individual flaws. System administrators can download and install the updated AMQ Broker 7.13.7 release directly from the Red Hat Customer Portal.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113748",
-    "publishedAt": "2026-12-11T15:42:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-security-update-for-amq-broker",
-      "article-d19789ae",
-      "d19789ae",
-      "red-hat-issues-security-update-for-amq-broker-2eeffd"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-8-sap-e4c652b9",
-    "title": "Red Hat Issues Kernel Update for RHEL 8.8 SAP",
-    "summary": "Red Hat issued a kernel update for RHEL 8.8 targeting SAP Solutions and Telecommunications services. The update is rated Important, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate the identified kernel vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113741",
-    "publishedAt": "2026-12-11T15:41:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8-8-sap",
-      "article-e4c652b9",
-      "e4c652b9",
-      "red-hat-issues-kernel-update-for-rhel-8-8-sap-2eeffd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113740-important-kernel-security-update-72e318cb",
-    "title": "RHSA-2026:113740: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113740",
-    "publishedAt": "2026-12-11T15:37:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113740-important-kernel-security-update",
-      "article-72e318cb",
-      "72e318cb",
-      "rhsa-2026-113740-important-kernel-security-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "cyber-command-hack-celebrity-passports-chinese-car-2b12b65e",
-    "title": "Cyber Command Hack, Celebrity Passports, Chinese Car Ban",
-    "summary": "A Christian dating site hack exposed 3.8 million users, a Changi Airport intrusion impacted 1.7 million travelers, and a LawfulRAT Mac malware campaign was found. The dating site breach involved credential theft, the airport intrusion accessed passenger data, and the Mac malware used a legitimate installer for persistence.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-    "publishedAt": "2026-12-11T15:25:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyber-command-hack-celebrity-passports-chinese-car",
-      "article-2b12b65e",
-      "2b12b65e",
-      "cyber-command-hack-celebrity-passports-chinese-car-20179d",
-      "cyber-command-hack-celebrity-passports-chinese-car-ban"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-5e00392a",
-    "title": "RHSA-2026:109527: Critical: AMQ Broker 7.13.7.OPR.1.GA Container Images release and security update",
-    "summary": "This is the multiarch release of the AMQ Broker 7.13.7 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109527",
-    "publishedAt": "2026-12-11T15:23:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1",
-      "article-5e00392a",
-      "5e00392a",
-      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-2ee498",
-      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-ga-contain"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-78ca869f",
-    "title": "Red Hat Patches Kernel-RT Vulnerabilities in RHEL 8",
-    "summary": "Red Hat issued a security update for the kernel-rt package affecting Red Hat Enterprise Linux 8 systems. The underlying flaws impact kernel functionality and present security risks rated as Important severity by Red Hat Product Security. Security teams should deploy the updated kernel-rt packages immediately through standard system updates to mitigate potential exposure.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113744",
-    "publishedAt": "2026-12-11T15:22:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel",
-      "article-78ca869f",
-      "78ca869f",
-      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-2eeffd",
-      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-8"
-    ]
-  },
-  {
-    "slug": "key-cyber-nominees-clear-senate-panel-but-face-hur-b6ae4475",
-    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-    "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-    "publishedAt": "2026-12-11T15:19:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "key-cyber-nominees-clear-senate-panel-but-face-hur",
-      "article-b6ae4475",
-      "b6ae4475",
-      "key-cyber-nominees-clear-senate-panel-but-face-hur-58988b",
-      "key-cyber-nominees-clear-senate-panel-but-face-hurdles-to-co"
-    ]
-  },
-  {
-    "slug": "mobile-networks-remain-enterprise-security-blind-s-2e04689c",
-    "title": "Mobile Networks Remain Enterprise Security Blind Spot",
-    "summary": "Enterprise security programs focus on endpoints, cloud, and identity, leaving mobile network infrastructure as a critical blind spot. The lack of carrier-level visibility exposes organizations to routing hijacks, IMSI catchers, and network-based credential theft, undermining overall threat posture. Security teams should adopt carrier-grade monitoring, enforce network segmentation, and collaborate with telecom operators to implement secure transport and authentication controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-    "publishedAt": "2026-12-11T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mobile-networks-remain-enterprise-security-blind-s",
-      "article-2e04689c",
-      "2e04689c",
-      "mobile-networks-remain-enterprise-security-blind-s-4d3ced",
-      "mobile-networks-remain-enterprise-security-blind-spot"
     ]
   }
 ];
