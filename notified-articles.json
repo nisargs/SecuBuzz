@@ -9277,5 +9277,11 @@
   "https://access.redhat.com/errata/RHSA-2026:115443",
   "https://access.redhat.com/errata/RHSA-2026:115442",
   "https://access.redhat.com/errata/RHSA-2026:115016",
-  "https://access.redhat.com/errata/RHSA-2026:115024"
+  "https://access.redhat.com/errata/RHSA-2026:115024",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
+  "https://access.redhat.com/errata/RHSA-2026:115437",
+  "https://access.redhat.com/errata/RHSA-2026:115009",
+  "https://access.redhat.com/errata/RHSA-2026:113694",
+  "https://access.redhat.com/errata/RHSA-2026:113674"
 ]

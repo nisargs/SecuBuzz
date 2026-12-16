@@ -1015,6 +1015,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-node-js-22-security-patch-7109a18c",
+    "title": "Red Hat Issues Node.js 22 Security Patch",
+    "summary": "Red Hat issued a security update for nodejs:22 on RHEL 9.6 EUS, fixing several critical bugs that could enable remote code execution. The advisory references CVE IDs and CVSS scores, all rated high, yet no active exploitation has been reported. Apply the nodejs:22 update promptly and confirm application compatibility, as the patch changes core runtime behavior.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115437",
+    "publishedAt": "2026-12-15T17:42:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-node-js-22-security-patch",
+      "article-7109a18c",
+      "7109a18c",
+      "red-hat-issues-node-js-22-security-patch-2ef0da"
+    ]
+  },
+  {
     "slug": "nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e",
     "title": "NemesIIS CVE Enables Remote Code Execution on IIS",
     "summary": "NemesIIS (CVE-2026-142748) lets attackers run arbitrary code on IIS servers with a single unauthenticated request. The vulnerability stems from a missing authentication check in IIS’s request handler, enabling remote code execution without credentials. Microsoft has issued a patch; teams should apply it and deploy Aurora Endpoint Defense to detect exposed servers and block exploitation.",
@@ -1050,6 +1068,24 @@ export const news: NewsBrief[] = [
       "article-ec94cb4e",
       "ec94cb4e",
       "doppel-secures-150m-series-d-funding-314533"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-fontforge-security-update-b740f101",
+    "title": "Red Hat Releases FontForge Security Update",
+    "summary": "Red Hat released a security update for the fontforge package on RHEL 9, addressing multiple vulnerabilities that could lead to privilege escalation. The advisory cites CVE identifiers and CVSS scores, all rated high, but no exploitation evidence has been disclosed. Install the latest fontforge update immediately and verify that dependent graphics tools remain functional, as the patch modifies rendering logic.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115009",
+    "publishedAt": "2026-12-15T17:26:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-fontforge-security-update",
+      "article-b740f101",
+      "b740f101",
+      "red-hat-releases-fontforge-security-update-2ef0cb"
     ]
   },
   {
@@ -1125,6 +1161,44 @@ export const news: NewsBrief[] = [
       "article-646e64be",
       "646e64be",
       "ios-27-3-exposes-real-ips-via-private-relay-flaw-710ea7"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113674-important-openshift-container-pla-1b8249f1",
+    "title": "RHSA-2026:113674: Important: OpenShift Container Platform 5.0.5 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113674",
+    "publishedAt": "2026-12-15T16:43:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113674-important-openshift-container-pla",
+      "article-1b8249f1",
+      "1b8249f1",
+      "rhsa-2026-113674-important-openshift-container-pla-2eeff9",
+      "rhsa-2026-113674-important-openshift-container-platform-5-0-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113694-important-openshift-container-pla-a0838fdd",
+    "title": "RHSA-2026:113694: Important: OpenShift Container Platform 4.21.46 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113694",
+    "publishedAt": "2026-12-15T16:35:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113694-important-openshift-container-pla",
+      "article-a0838fdd",
+      "a0838fdd",
+      "rhsa-2026-113694-important-openshift-container-pla-2eeffa",
+      "rhsa-2026-113694-important-openshift-container-platform-4-21"
     ]
   },
   {
@@ -9498,79 +9572,6 @@ export const news: NewsBrief[] = [
       "article-3bad0421",
       "3bad0421",
       "palo-alto-pan-os-saml-flaw-exploited-in-wild-139468"
-    ]
-  },
-  {
-    "slug": "nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32",
-    "title": "NVIDIA Zero-Click RCE, Linux Backdoor, Antivirus Driver Exploits",
-    "summary": "ThreatsDay highlighted a zero-click RCE in NVIDIA software, a resurfacing Linux backdoor, and an antivirus driver weaponized to deliver malware. These flaws enable privilege escalation and driver injection without user interaction, allowing attackers to run arbitrary code on vulnerable systems. Administrators should apply vendor patches, update drivers, and enforce signed-driver policies to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-    "publishedAt": "2026-12-10T18:07:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-zero-click-rce-linux-backdoor-antivirus-dri",
-      "article-c2ac1f32",
-      "c2ac1f32",
-      "nvidia-zero-click-rce-linux-backdoor-antivirus-dri-77aa3d",
-      "nvidia-zero-click-rce-linux-backdoor-antivirus-driver-exploi"
-    ]
-  },
-  {
-    "slug": "vulnerability-management-74b55910",
-    "title": "Vulnerability Management",
-    "summary": "What Is Vulnerability Management? Vulnerability management is the continuous process of finding, assessing, prioritizing, and fixing security weaknesses in an organization’s software, systems, and configurations. Security and IT teams use it to shrink the window attackers have to exploit known flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/glossary/vulnerability-management/",
-    "publishedAt": "2026-12-10T18:04:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vulnerability-management",
-      "article-74b55910",
-      "74b55910",
-      "vulnerability-management-7fc92a"
-    ]
-  },
-  {
-    "slug": "nassri-discusses-ai-driven-software-security-e0cc5aca",
-    "title": "Nassri Discusses AI-Driven Software Security",
-    "summary": "Socket CTO Ahmad Nassri appears on The Changelog podcast to discuss AI-driven development practices. He highlights emerging threats to package registries and the evolving tactics of software supply chain attacks, emphasizing the need for rigorous verification. Listeners gain insights into defensive strategies for securing codebases in an AI-augmented development environment, including automated scanning and supply-chain monitoring.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/changelog-ai-agents",
-    "publishedAt": "2026-12-10T18:02:04.441Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nassri-discusses-ai-driven-software-security",
-      "article-e0cc5aca",
-      "e0cc5aca",
-      "nassri-discusses-ai-driven-software-security-16a314"
-    ]
-  },
-  {
-    "slug": "apple-releases-homeview-27-3-update-d865d281",
-    "title": "Apple Releases HomeView 27.3 Update",
-    "summary": "Apple released HomeView Software 27.3 (24V669) update, which is part of the company's routine security patch cycle. The update is available for download through official channels, and users can install it to keep their HomeView applications current today. No vulnerability or security issue is reported in the release notes now.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261210a/",
-    "publishedAt": "2026-12-10T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-homeview-27-3-update",
-      "article-d865d281",
-      "d865d281",
-      "apple-releases-homeview-27-3-update-288a43"
     ]
   }
 ];
