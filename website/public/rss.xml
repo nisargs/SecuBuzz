@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:46:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:50:25 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Libreswan Update for RHEL 9.2 SAP</title>
@@ -80,6 +80,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Chrome Stable Channel Updated with 236 Security Fixes</title>
+      <link>https://secubuzz.com/news/chrome-stable-channel-updated-with-236-security-fi-14c2cea0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-channel-updated-with-236-security-fi-14c2cea0</guid>
+      <description><![CDATA[Google Chrome released a 159.0.8154.107/108 update for Windows, Mac, and Linux, adding 236 security fixes. The update patches critical use-after-free flaws in the Tint rendering engine, CVE-2026-153134 and CVE-2026-153207, which could enable memory corruption and remote code execution. Users should install the new release immediately; no additional workarounds are required.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:49:52 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html">Google Chrome Releases</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows</title>
       <link>https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</guid>
@@ -104,6 +113,24 @@
       <description><![CDATA[Loom for AWS had nine authorization, authentication, and SSRF flaws that could let attackers bypass access controls and redirect internal requests. The flaws arise from inadequate input validation in request routing, enabling privilege escalation and potential data exfiltration; no public exploit exists. AWS advises upgrading to Loom 1.10.3 or later, which contains the fixes, and reviewing IAM policies for least-privilege.]]></description>
       <pubDate>Tue, 15 Dec 2026 21:25:13 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/">AWS Security Bulletins</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AWS Media Resource Manager Auth Bypass Vulnerabilities Exposed</title>
+      <link>https://secubuzz.com/news/aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8</guid>
+      <description><![CDATA[AWS flagged privilege-escalation flaws in Media Resource Manager pre-1.0.4. CVE-2026-151562 lets authenticated users change profile attributes to gain admin rights, CVE-2026-152803 allows unauthenticated actors to forge Cognito tokens for admin access, and CVE-2026-152804 reveals missing checks in API handlers that could expose workstations. Upgrade to Media Resource Manager 1.0.4 or later and apply patches; no workarounds are documented.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:24:53 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-8685-2: bzip2 vulnerability</title>
+      <link>https://secubuzz.com/news/usn-8685-2-bzip2-vulnerability-5b2ea6f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-8685-2-bzip2-vulnerability-5b2ea6f5</guid>
+      <description><![CDATA[USN-8685-1 fixed a vulnerability in bzip2. This update provides the corresponding fix for Ubuntu 26.10. An attacker could possibly use this issue to cause a crash, resulting in a denial of service.]]></description>
+      <pubDate>Tue, 15 Dec 2026 20:20:47 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8685-2">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -269,6 +296,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:115517: Important: postgresql:12 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115517-important-postgresql-12-security-999e2914</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115517-important-postgresql-12-security-999e2914</guid>
+      <description><![CDATA[An update for the postgresql:12 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:22:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115517">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>19 Firefox Add-ons Steal Banco do Brasil Credentials</title>
       <link>https://secubuzz.com/news/19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e</guid>
@@ -276,6 +312,15 @@
       <pubDate>Tue, 15 Dec 2026 18:21:08 GMT</pubDate>
       <source url="https://cybersecuritynews.com/firefox-add-ons/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115522: Important: freeradius security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e</guid>
+      <description><![CDATA[An update for freeradius is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:17:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115522">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Apple Releases iPadOS 27.4 Beta</title>
@@ -368,6 +413,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:112665: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:25:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112665">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115062: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:24:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115062">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:115018: Important: fontforge security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-115018-important-fontforge-security-upda-34930f27</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115018-important-fontforge-security-upda-34930f27</guid>
@@ -392,69 +455,6 @@
       <description><![CDATA[A supply-chain intrusion on bex-co/bex inserted credential-harvesting hooks into four CI scripts, exfiltrating secrets via GitHub Actions logs. Attackers modified the repo’s log-redaction logic, bypassing GitHub sanitization and exposing sensitive data publicly. Teams should audit CI configuration, remove malicious commits, and enforce stricter log-redaction or use private runners to stop leaks.]]></description>
       <pubDate>Tue, 15 Dec 2026 16:22:43 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113686: Critical: OpenShift Container Platform 4.20.50 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113686-critical-openshift-container-plat-c579e44e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113686-critical-openshift-container-plat-c579e44e</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.20.50 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:21:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113686">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113700: Critical: OpenShift Container Platform 4.19.59 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113700-critical-openshift-container-plat-649fc4fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113700-critical-openshift-container-plat-649fc4fa</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.19.59 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:21:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113700">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113695: Critical: OpenShift Container Platform 4.21.46 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:19:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113695">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
-      <link>https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</guid>
-      <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113675: Critical: OpenShift Container Platform 5.0.5 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:16:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113675">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115235: Moderate: gcc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115235-moderate-gcc-security-update-6421feca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115235-moderate-gcc-security-update-6421feca</guid>
-      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:16:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115235">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115170: Important: mod_security security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115170-important-mod-security-security-b-ada979d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115170-important-mod-security-security-b-ada979d4</guid>
-      <description><![CDATA[An update for mod_security is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:15:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115170">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

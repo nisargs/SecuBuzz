@@ -174,6 +174,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-stable-channel-updated-with-236-security-fi-14c2cea0",
+    "title": "Chrome Stable Channel Updated with 236 Security Fixes",
+    "summary": "Google Chrome released a 159.0.8154.107/108 update for Windows, Mac, and Linux, adding 236 security fixes. The update patches critical use-after-free flaws in the Tint rendering engine, CVE-2026-153134 and CVE-2026-153207, which could enable memory corruption and remote code execution. Users should install the new release immediately; no additional workarounds are required.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+    "publishedAt": "2026-12-15T21:49:52.454Z",
+    "cves": [
+      "CVE-2026-153134",
+      "CVE-2026-153207"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-stable-channel-updated-with-236-security-fi",
+      "article-14c2cea0",
+      "14c2cea0",
+      "chrome-stable-channel-updated-with-236-security-fi-2ef1ac",
+      "chrome-stable-channel-updated-with-236-security-fixes"
+    ]
+  },
+  {
     "slug": "cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d",
     "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
     "summary": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.",
@@ -231,6 +253,47 @@ export const news: NewsBrief[] = [
       "article-0aff1b03",
       "0aff1b03",
       "loom-for-aws-nine-authorization-and-ssrf-flaws-13a160"
+    ]
+  },
+  {
+    "slug": "aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8",
+    "title": "AWS Media Resource Manager Auth Bypass Vulnerabilities Exposed",
+    "summary": "AWS flagged privilege-escalation flaws in Media Resource Manager pre-1.0.4. CVE-2026-151562 lets authenticated users change profile attributes to gain admin rights, CVE-2026-152803 allows unauthenticated actors to forge Cognito tokens for admin access, and CVE-2026-152804 reveals missing checks in API handlers that could expose workstations. Upgrade to Media Resource Manager 1.0.4 or later and apply patches; no workarounds are documented.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
+    "publishedAt": "2026-12-15T21:24:53.000Z",
+    "cves": [
+      "CVE-2026-151562",
+      "CVE-2026-152803",
+      "CVE-2026-152804"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-media-resource-manager-auth-bypass-vulnerabili",
+      "article-c8cc61b8",
+      "c8cc61b8",
+      "aws-media-resource-manager-auth-bypass-vulnerabili-155639",
+      "aws-media-resource-manager-auth-bypass-vulnerabilities-expos"
+    ]
+  },
+  {
+    "slug": "usn-8685-2-bzip2-vulnerability-5b2ea6f5",
+    "title": "USN-8685-2: bzip2 vulnerability",
+    "summary": "USN-8685-1 fixed a vulnerability in bzip2. This update provides the corresponding fix for Ubuntu 26.10. An attacker could possibly use this issue to cause a crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8685-2",
+    "publishedAt": "2026-12-15T20:20:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-8685-2-bzip2-vulnerability",
+      "article-5b2ea6f5",
+      "5b2ea6f5",
+      "usn-8685-2-bzip2-vulnerability-7fe651"
     ]
   },
   {
@@ -564,6 +627,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115517-important-postgresql-12-security-999e2914",
+    "title": "RHSA-2026:115517: Important: postgresql:12 security update",
+    "summary": "An update for the postgresql:12 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115517",
+    "publishedAt": "2026-12-15T18:22:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115517-important-postgresql-12-security",
+      "article-999e2914",
+      "999e2914",
+      "rhsa-2026-115517-important-postgresql-12-security-2ef0de",
+      "rhsa-2026-115517-important-postgresql-12-security-update"
+    ]
+  },
+  {
     "slug": "19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e",
     "title": "19 Firefox Add-ons Steal Banco do Brasil Credentials",
     "summary": "Nineteen malicious Firefox add-ons posed as Banco do Brasil support tools, targeting corporate banking customers to harvest login credentials. Listed on Mozilla’s official marketplace, the extensions captured passwords, session cookies, and one-time codes by abusing the browser’s privileged API. Users should uninstall the add-ons, enable two-factor authentication, and monitor accounts; Mozilla has removed the malicious extensions.",
@@ -580,6 +662,25 @@ export const news: NewsBrief[] = [
       "7b87ab8e",
       "19-firefox-add-ons-steal-banco-do-brasil-credentia-4555b8",
       "19-firefox-add-ons-steal-banco-do-brasil-credentials"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e",
+    "title": "RHSA-2026:115522: Important: freeradius security update",
+    "summary": "An update for freeradius is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115522",
+    "publishedAt": "2026-12-15T18:17:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115522-important-freeradius-security-upd",
+      "article-4cf54e4e",
+      "4cf54e4e",
+      "rhsa-2026-115522-important-freeradius-security-upd-2ef0de",
+      "rhsa-2026-115522-important-freeradius-security-update"
     ]
   },
   {
@@ -767,6 +868,44 @@ export const news: NewsBrief[] = [
       "article-84d2202f",
       "84d2202f",
       "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d",
+    "title": "RHSA-2026:112665: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112665",
+    "publishedAt": "2026-12-15T16:25:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427",
+      "article-b99b5c7d",
+      "b99b5c7d",
+      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-2eef85",
+      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-100-1-kpat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38",
+    "title": "RHSA-2026:115062: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115062",
+    "publishedAt": "2026-12-15T16:24:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284",
+      "article-0f0dce38",
+      "0f0dce38",
+      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-2ef0cb",
+      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-148-1-kpat"
     ]
   },
   {
@@ -1227,6 +1366,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloud-trust-risks-outweigh-credential-rotation-b615824b",
+    "title": "Cloud Trust Risks Outweigh Credential Rotation",
+    "summary": "The HCP Terraform security incident exposes risks in cloud environments that trust external CI/CD platforms to issue credentials. Credential rotation alone fails to address compromised federated trust relationships, allowing persistent unauthorized access despite key revocation. Organizations must investigate, restrict, and revoke federated trust relationships to mitigate supply chain credential abuse.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "publishedAt": "2026-12-15T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloud-trust-risks-outweigh-credential-rotation",
+      "article-b615824b",
+      "b615824b",
+      "cloud-trust-risks-outweigh-credential-rotation-2384da"
+    ]
+  },
+  {
     "slug": "citrix-svm-vulnerability-exploited-via-ai-agent-321af994",
     "title": "Citrix SVM Vulnerability Exploited via AI Agent",
     "summary": "Citrix disclosed active exploitation of CVE-2026-141110, a critical vulnerability in NetScaler SVM that lets attackers bypass login checks. The incident involved six hours of activity from three IP addresses, and the firm suspects an AI agent orchestrated the attacks. Affected organizations should monitor logs for suspicious SVM activity and apply interim mitigations until a vendor patch is released.",
@@ -1342,6 +1499,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ukraine-dismantles-deepfake-scam-call-centers-629ae3ca",
+    "title": "Ukraine Dismantles Deepfake Scam Call Centers",
+    "summary": "Ukrainian law enforcement detained dozens of operators across two fraudulent call center networks employing deepfakes and dating scams for financial theft. The operation also uncovered corruption allegations against public officials facilitating the scam infrastructure. Authorities continue investigating the broader criminal ecosystem to disrupt further social engineering and identity fraud campaigns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+    "publishedAt": "2026-12-15T14:05:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ukraine-dismantles-deepfake-scam-call-centers",
+      "article-629ae3ca",
+      "629ae3ca",
+      "ukraine-dismantles-deepfake-scam-call-centers-7d575a"
+    ]
+  },
+  {
     "slug": "aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f",
     "title": "Aviatrix Enables Post-Quantum Encryption by Default",
     "summary": "Aviatrix released Cloud Native Security Fabric 10.2, which automatically applies hybrid post-quantum key exchange to all cloud, inter-cloud, and edge connections. The fabric enforces workload boundaries, encrypts every traffic path, and centralizes crypto agility, allowing customers to switch algorithms from a single console. Organizations should upgrade to 10.2 to ensure quantum-safe communications across their environments.",
@@ -1380,6 +1555,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fake-cloudflare-check-enables-system-compromise-0330a30d",
+    "title": "Fake Cloudflare Check Enables SYSTEM Compromise",
+    "summary": "A phishing lure mimicking a Cloudflare verification triggered a signed binary sideload, granting attackers SYSTEM privileges within two hours. The intrusion exfiltrated registry hives, demonstrating rapid post-exploitation credential harvesting via trusted binary abuse. Huntress SOC contained the breach, emphasizing the need for application allowlisting and behavioral monitoring to detect sideloading anomalies.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+    "publishedAt": "2026-12-15T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-cloudflare-check-enables-system-compromise",
+      "article-0330a30d",
+      "0330a30d",
+      "fake-cloudflare-check-enables-system-compromise-39c8c4"
+    ]
+  },
+  {
     "slug": "microsoft-issues-emergency-patch-for-boot-failure-0fae5930",
     "title": "Microsoft Issues Emergency Patch for Boot Failure Hotpatch",
     "summary": "Microsoft identified a boot failure triggered by its December 14, 2026 hotpatch, causing error 0xC0000428 on some enterprise PCs. The flaw prevented system startup but was limited to a few internal devices, with no external exploitation reports. Microsoft released an emergency hotpatch to restore boot functionality and advised all users to apply the update immediately.",
@@ -1396,6 +1589,25 @@ export const news: NewsBrief[] = [
       "0fae5930",
       "microsoft-issues-emergency-patch-for-boot-failure-2851e3",
       "microsoft-issues-emergency-patch-for-boot-failure-hotpatch"
+    ]
+  },
+  {
+    "slug": "malwarebytes-tool-reveals-scammer-data-exploitatio-8c3d0337",
+    "title": "Malwarebytes Tool Reveals Scammer Data Exploitation",
+    "summary": "Malwarebytes released the Out There tool demonstrating how scammers leverage exposed personal data to craft convincing social engineering messages. The service simulates personalized scam scenarios using publicly available information to illustrate credential theft and fraud risks. Users can assess their digital footprint exposure and implement data minimization practices to reduce targeting effectiveness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
+    "publishedAt": "2026-12-15T13:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-tool-reveals-scammer-data-exploitatio",
+      "article-8c3d0337",
+      "8c3d0337",
+      "malwarebytes-tool-reveals-scammer-data-exploitatio-4af3e3",
+      "malwarebytes-tool-reveals-scammer-data-exploitation"
     ]
   },
   {
@@ -9371,234 +9583,6 @@ export const news: NewsBrief[] = [
       "ef02f5e7",
       "microsoft-exchange-information-disclosure-vulnerab-1fcf9f",
       "microsoft-exchange-information-disclosure-vulnerability-cve-"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-exchange-spoofing-vulnerability-5c7d00cf",
-    "title": "Microsoft Fixes Exchange Spoofing Vulnerability",
-    "summary": "Microsoft disclosed a spoofing vulnerability in Exchange Server, identified as CVE-2026-132573, that could allow attackers to forge authentication credentials. The flaw arises from improper validation of sender addresses during mailbox authentication, enabling credential spoofing without user interaction; no exploit reported. Microsoft recommends installing Exchange Subscription Edition Cumulative Update 1, which contains the fix, and reviewing the FAQ for deployment guidance.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132573"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-exchange-spoofing-vulnerability",
-      "article-5c7d00cf",
-      "5c7d00cf",
-      "microsoft-fixes-exchange-spoofing-vulnerability-1fcf9f"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-addresses-exchange-privilege-escal-e92864be",
-    "title": "Microsoft Patch Addresses Exchange Privilege Escalation",
-    "summary": "Microsoft disclosed an elevation-of-privilege flaw in Exchange Server, CVE-2026-132576, that could let attackers gain higher privileges on the host. The vulnerability stems from insufficient access checks on privileged mailbox operations, allowing privilege escalation without authentication; no exploitation has been observed. Microsoft recommends applying Exchange Subscription Edition Cumulative Update 1, which contains the fix, and reviewing the FAQ for deployment guidance.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132576"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-addresses-exchange-privilege-escal",
-      "article-e92864be",
-      "e92864be",
-      "microsoft-patch-addresses-exchange-privilege-escal-1fcf9f",
-      "microsoft-patch-addresses-exchange-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "windows-admin-center-path-traversal-privilege-esca-ad58ba49",
-    "title": "Windows Admin Center Path Traversal Privilege Escalation",
-    "summary": "A relative path traversal flaw in Windows Admin Center permits an authenticated attacker to elevate privileges over a network. The vulnerability, identified as CVE-2026-145711, allows path manipulation to bypass access controls, potentially granting administrative rights without additional credentials. Microsoft has released an emergency patch; administrators should apply the update immediately to prevent privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145711"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-admin-center-path-traversal-privilege-esca",
-      "article-ad58ba49",
-      "ad58ba49",
-      "windows-admin-center-path-traversal-privilege-esca-1fc023",
-      "windows-admin-center-path-traversal-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "microsoft-teams-sdk-signature-verification-spoofin-1c33392d",
-    "title": "Microsoft Teams SDK Signature Verification Spoofing",
-    "summary": "An improper cryptographic signature verification in the Microsoft Teams SDK enables an unauthorized attacker to spoof messages over a network. The flaw, catalogued as CVE-2026-139933, permits attackers to forge SDK communications, potentially deceiving users into accepting malicious content. Microsoft has issued a patch; users should update the Teams SDK to mitigate spoofing risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139933"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-teams-sdk-signature-verification-spoofin",
-      "article-1c33392d",
-      "1c33392d",
-      "microsoft-teams-sdk-signature-verification-spoofin-1fcc62",
-      "microsoft-teams-sdk-signature-verification-spoofing"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-server-spoofing-flaw-cve-2026-1-8b795cfa",
-    "title": "Microsoft Exchange Server Spoofing Flaw CVE-2026-145693 Disclosed",
-    "summary": "Microsoft disclosed CVE-2026-145693, a spoofing vulnerability affecting Microsoft Exchange Server. The advisory provides no additional technical mechanism, severity score, or exploitation status beyond the spoofing classification for CVE-2026-145693. Microsoft added an FAQ explaining special circumstances for installing Exchange Subscription Edition Cumulative Update 1 and directed Exchange Server customers to the Exchange Blog Post.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-server-spoofing-flaw-cve-2026-1",
-      "article-8b795cfa",
-      "8b795cfa",
-      "microsoft-exchange-server-spoofing-flaw-cve-2026-1-1fc026",
-      "microsoft-exchange-server-spoofing-flaw-cve-2026-145693-disc"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-server-cve-2026-118155-enables-6d058a8d",
-    "title": "Microsoft Exchange Server CVE-2026-118155 Enables Privilege Elevation",
-    "summary": "Microsoft disclosed CVE-2026-118155, an Elevation of Privilege vulnerability in Microsoft Exchange Server. The advisory provides no severity score, exploitability status, or root-cause mechanism beyond the privilege elevation classification for affected Exchange Server installations. Microsoft added an FAQ on special circumstances for Exchange Subscription Edition Cumulative Update 1 installation and directs customers to the Exchange Blog Post.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-118155"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-server-cve-2026-118155-enables",
-      "article-6d058a8d",
-      "6d058a8d",
-      "microsoft-exchange-server-cve-2026-118155-enables-1fe923",
-      "microsoft-exchange-server-cve-2026-118155-enables-privilege-"
-    ]
-  },
-  {
-    "slug": "adv260002-microsoft-guidance-on-email-spoofing-thr-90473de3",
-    "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
-    "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Microsoft has also taken action against the tenants used in this activity and continues to monitor for variations of the technique.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adv260002-microsoft-guidance-on-email-spoofing-thr",
-      "article-90473de3",
-      "90473de3",
-      "adv260002-microsoft-guidance-on-email-spoofing-thr-4140b5",
-      "adv260002-microsoft-guidance-on-email-spoofing-through-excha"
-    ]
-  },
-  {
-    "slug": "microsoft-mau-path-traversal-exploits-local-privil-7071b3af",
-    "title": "Microsoft MAU Path Traversal Exploits Local Privilege Escalation",
-    "summary": "Microsoft AutoUpdate (MAU) (CVE-2026-145713) contains a relative path traversal flaw that lets an authorized user elevate local privileges. The flaw occurs when MAU processes unvalidated file paths during updates, allowing attackers to overwrite system files and gain admin rights. Microsoft issued a patch that sanitizes file paths; administrators should apply the latest MAU update to block privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145713"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-mau-path-traversal-exploits-local-privil",
-      "article-7071b3af",
-      "7071b3af",
-      "microsoft-mau-path-traversal-exploits-local-privil-1fc023",
-      "microsoft-mau-path-traversal-exploits-local-privilege-escala"
-    ]
-  },
-  {
-    "slug": "windows-dfs-elevation-vulnerability-cve-2026-14571-3bf19af2",
-    "title": "Windows DFS Elevation Vulnerability CVE-2026-145712",
-    "summary": "A Windows Distributed File System (DFS) out-of-bounds read flaw (CVE-2026-145712) lets an authorized local user elevate privileges. The flaw stems from improper bounds checking during DFS metadata handling, enabling local privilege escalation without authentication; no public exploit exists. Microsoft issued an out-of-band update; administrators should apply the DFS patch or upgrade to the latest Windows release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145712"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-dfs-elevation-vulnerability-cve-2026-14571",
-      "article-3bf19af2",
-      "3bf19af2",
-      "windows-dfs-elevation-vulnerability-cve-2026-14571-1fc023",
-      "windows-dfs-elevation-vulnerability-cve-2026-145712"
-    ]
-  },
-  {
-    "slug": "exchange-server-remote-code-execution-cve-2026-132-7716e8cb",
-    "title": "Exchange Server Remote Code Execution CVE-2026-132572",
-    "summary": "Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132572, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132572"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "exchange-server-remote-code-execution-cve-2026-132",
-      "article-7716e8cb",
-      "7716e8cb",
-      "exchange-server-remote-code-execution-cve-2026-132-1fcf9f",
-      "exchange-server-remote-code-execution-cve-2026-132572"
-    ]
-  },
-  {
-    "slug": "exchange-server-remote-code-execution-cve-2026-132-7c16f0aa",
-    "title": "Exchange Server Remote Code Execution CVE-2026-132575",
-    "summary": "Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132575, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132575"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "exchange-server-remote-code-execution-cve-2026-132",
-      "article-7c16f0aa",
-      "7c16f0aa",
-      "exchange-server-remote-code-execution-cve-2026-132-1fcf9f",
-      "exchange-server-remote-code-execution-cve-2026-132575"
     ]
   }
 ];
