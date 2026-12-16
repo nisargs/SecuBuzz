@@ -11,6 +11,199 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sans-retires-dean-johannes-ullrich-44ee9101",
+    "title": "SANS Retires Dean Johannes Ullrich",
+    "summary": "SANS Internet Storm Center announced the retirement of Dean Johannes Ullrich, marking the end of his 25-year leadership tenure within the organization. The announcement followed a brief handler-duty return by a former ISC handler, underscoring the community’s gratitude for his contributions. No security patches, vulnerabilities, or operational impacts are associated with this event; it is purely a ceremonial farewell.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33632",
+    "publishedAt": "2026-12-16T15:38:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sans-retires-dean-johannes-ullrich",
+      "article-44ee9101",
+      "44ee9101",
+      "sans-retires-dean-johannes-ullrich-57dd85"
+    ]
+  },
+  {
+    "slug": "jetbrains-advises-patching-bazel-hub-vulnerabiliti-7010bcf7",
+    "title": "JetBrains Advises Patching Bazel, Hub Vulnerabilities",
+    "summary": "JetBrains disclosed weaknesses in its Bazel plugin before 2026.3.2 and Hub before 1.6.2, exposing users to potential code execution. The flaws arise from inadequate input validation in plugin configuration, allowing malicious build scripts to compromise build environments. JetBrains recommends installing the latest 2026.3.2 and 1.6.2 releases or applying patches, and administrators should review advisory links for remediation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
+    "publishedAt": "2026-12-16T15:31:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jetbrains-advises-patching-bazel-hub-vulnerabiliti",
+      "article-7010bcf7",
+      "7010bcf7",
+      "jetbrains-advises-patching-bazel-hub-vulnerabiliti-531897",
+      "jetbrains-advises-patching-bazel-hub-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "linux-kernel-patch-addresses-multiple-cves-76ac17d2",
+    "title": "Linux Kernel Patch Addresses Multiple CVEs",
+    "summary": "Linux kernel vulnerabilities in IPv4, IPv6, Ethernet bridge, Netfilter, and XFRM subsystems were discovered, potentially allowing attackers to compromise affected systems. The flaws, identified as CVE-2026-80844 and CVE-2026-99999, lack confirmed exploitation but could enable remote code execution if leveraged. Ubuntu released USN-9850-1 to patch the affected subsystems; administrators should apply the update immediately to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9850-1",
+    "publishedAt": "2026-12-16T15:30:51.000Z",
+    "cves": [
+      "CVE-2026-80844",
+      "CVE-2026-99999"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-patch-addresses-multiple-cves",
+      "article-76ac17d2",
+      "76ac17d2",
+      "linux-kernel-patch-addresses-multiple-cves-7e16b9"
+    ]
+  },
+  {
+    "slug": "linux-kernel-patch-fixes-network-driver-and-hfs-cv-56d60d28",
+    "title": "Linux Kernel Patch Fixes Network Driver and HFS+ CVEs",
+    "summary": "Linux kernel vulnerabilities affecting network drivers and the HFS+ file system were identified, potentially enabling attackers to compromise affected systems. The issues, catalogued as CVE-2022-49519 and CVE-2025-38714, have not been confirmed exploited but could allow remote code execution if exploited. Ubuntu's USN-9849-1 patch addresses the affected subsystems; users should install the update promptly to close the security gaps.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9849-1",
+    "publishedAt": "2026-12-16T15:30:26.000Z",
+    "cves": [
+      "CVE-2022-49519",
+      "CVE-2025-38714"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-patch-fixes-network-driver-and-hfs-cv",
+      "article-56d60d28",
+      "56d60d28",
+      "linux-kernel-patch-fixes-network-driver-and-hfs-cv-7e170c",
+      "linux-kernel-patch-fixes-network-driver-and-hfs-cves"
+    ]
+  },
+  {
+    "slug": "cisa-alerts-vmware-vcenter-server-exploitation-885ff0f7",
+    "title": "CISA Alerts VMware vCenter Server Exploitation",
+    "summary": "CISA reports attackers exploiting a critical CVE-2026-123903 vulnerability in VMware vCenter Server, enabling unauthenticated remote code execution. The flaw allows attackers to run arbitrary commands on the vCenter host, potentially compromising virtual infrastructure and data. VMware has issued an emergency patch; administrators must apply the update immediately and verify the fix via the advisory.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "publishedAt": "2026-12-16T15:28:51.000Z",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-alerts-vmware-vcenter-server-exploitation",
+      "article-885ff0f7",
+      "885ff0f7",
+      "cisa-alerts-vmware-vcenter-server-exploitation-70e4b3"
+    ]
+  },
+  {
+    "slug": "iphone-hotd0g-flaw-enables-app-data-leakage-8dc7d7a2",
+    "title": "iPhone Hotd0g Flaw Enables App Data Leakage",
+    "summary": "A researcher disclosed the Hotd0g flaw, allowing malicious iPhone and iPad apps to read private data from other applications. The vulnerability exploits a privilege escalation in the iOS sandbox, bypassing inter-app isolation and exposing sensitive user information. Apple has not yet released a patch; users should avoid installing untrusted apps and monitor for future updates.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
+    "publishedAt": "2026-12-16T15:20:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iphone-hotd0g-flaw-enables-app-data-leakage",
+      "article-8dc7d7a2",
+      "8dc7d7a2",
+      "iphone-hotd0g-flaw-enables-app-data-leakage-451c06"
+    ]
+  },
+  {
+    "slug": "google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca",
+    "title": "Google Advises Patching Chrome Desktop Vulnerabilities",
+    "summary": "Google flagged weaknesses in Chrome Stable Channel Desktop before 159.0.8154.107/.108 on Windows/Mac and before 159.0.8154.107 on Linux, which could allow arbitrary code execution. The issues arise from improper sandbox process handling, enabling privilege escalation within the browser. Users should install the latest Chrome update or apply the patch, and administrators must review the advisory for remediation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
+    "publishedAt": "2026-12-16T15:14:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-advises-patching-chrome-desktop-vulnerabili",
+      "article-a7cd2aca",
+      "a7cd2aca",
+      "google-advises-patching-chrome-desktop-vulnerabili-170ca7",
+      "google-advises-patching-chrome-desktop-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "assessing-exposure-amid-growing-cisa-vulnerability-bad657e1",
+    "title": "Assessing Exposure Amid Growing CISA Vulnerability Catalog",
+    "summary": "Security teams confront a growing CISA Known Exploited Vulnerabilities catalog, increasing pressure to assess actual exposure today. RapidFort outlines that runtime visibility, continuous vulnerability intelligence, and container hardening enable prioritization of remediation efforts. Adopting these practices helps organizations identify which vulnerabilities affect their environments and proactively focus patching resources accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "publishedAt": "2026-12-16T15:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "assessing-exposure-amid-growing-cisa-vulnerability",
+      "article-bad657e1",
+      "bad657e1",
+      "assessing-exposure-amid-growing-cisa-vulnerability-4d40ac",
+      "assessing-exposure-amid-growing-cisa-vulnerability-catalog"
+    ]
+  },
+  {
+    "slug": "nist-updates-privacy-framework-amid-ai-adoption-df5110d8",
+    "title": "NIST Updates Privacy Framework Amid AI Adoption",
+    "summary": "NIST has revised its privacy framework to address risks introduced by rapid AI adoption. The update expands guidance on data handling, model transparency, and user consent to mitigate emerging privacy threats. Organizations should review the new framework and align internal policies to comply with the updated standards, ensuring audit readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+    "publishedAt": "2026-12-16T14:46:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nist-updates-privacy-framework-amid-ai-adoption",
+      "article-df5110d8",
+      "df5110d8",
+      "nist-updates-privacy-framework-amid-ai-adoption-790f87"
+    ]
+  },
+  {
+    "slug": "czech-pm-blames-security-failures-for-ministry-bre-2e87d906",
+    "title": "Czech PM Blames Security Failures for Ministry Breach",
+    "summary": "The Czech Prime Minister attributed a recent cyberattack on the Interior Ministry to systemic security failures that had persisted for years. The attack, which occurred last week, potentially exposed sensitive internal data, disrupted governmental operations, and highlighted critical infrastructure vulnerabilities. Investigations are underway to assess the breach scope, identify exploited weaknesses, and implement remedial security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/czech-republic-cyberattack-babis",
+    "publishedAt": "2026-12-16T14:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "czech-pm-blames-security-failures-for-ministry-bre",
+      "article-2e87d906",
+      "2e87d906",
+      "czech-pm-blames-security-failures-for-ministry-bre-3cf986",
+      "czech-pm-blames-security-failures-for-ministry-breach"
+    ]
+  },
+  {
     "slug": "broadcom-enhances-truesource-with-risk-based-vulne-c05dec31",
     "title": "Broadcom Enhances TrueSource with Risk-Based Vulnerability Management",
     "summary": "Broadcom announced new continuous security capabilities for TrueSource Data Services, covering Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ. The enhancements provide real-time risk scoring, automated patch prioritization, and 24×7 engineer support to reduce exposure to open-source vulnerabilities. Security teams should integrate TrueSource’s risk engine into their CI/CD pipelines and monitor alerts for critical open-source components.",
@@ -48,6 +241,77 @@ export const news: NewsBrief[] = [
       "e71b525a",
       "fortiweb-admin-compromise-via-cve-2026-142383-expl-32fafe",
       "fortiweb-admin-compromise-via-cve-2026-142383-exploit"
+    ]
+  },
+  {
+    "slug": "chrome-beta-161-released-for-ios-3ab2df39",
+    "title": "Chrome Beta 161 Released for iOS",
+    "summary": "Google Chrome released Beta 161 (161.0.8219.5) for iOS, expanding the beta channel for mobile users. The update includes a partial list of changes available in the Git log, with bug reporting encouraged through the filing system. Users should install the new beta via the App Store when it becomes available and report any issues to maintain stability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html",
+    "publishedAt": "2026-12-16T14:13:32.478Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-161-released-for-ios",
+      "article-3ab2df39",
+      "3ab2df39",
+      "chrome-beta-161-released-for-ios-564bf6"
+    ]
+  },
+  {
+    "slug": "usn-9222-2-rsync-regression-eedb3752",
+    "title": "USN-9222-2: rsync regression",
+    "summary": "USN-9222-1 fixed vulnerabilities in rsync. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9222-2",
+    "publishedAt": "2026-12-16T13:55:47.000Z",
+    "cves": [
+      "CVE-2026-53783",
+      "CVE-2026-53789",
+      "CVE-2026-53784",
+      "CVE-2026-53785",
+      "CVE-2026-53786",
+      "CVE-2026-53788",
+      "CVE-2026-53790",
+      "CVE-2026-53791",
+      "CVE-2026-53792",
+      "CVE-2026-53793",
+      "CVE-2026-53794",
+      "CVE-2026-53795",
+      "CVE-2026-53796",
+      "CVE-2026-53797",
+      "CVE-2026-53798",
+      "CVE-2026-53799",
+      "CVE-2026-53800",
+      "CVE-2026-53801",
+      "CVE-2026-53802",
+      "CVE-2026-53803",
+      "CVE-2026-70452",
+      "CVE-2026-70453",
+      "CVE-2026-70454",
+      "CVE-2026-70455",
+      "CVE-2026-70456",
+      "CVE-2026-70457",
+      "CVE-2026-70458",
+      "CVE-2026-70459",
+      "CVE-2026-70460",
+      "CVE-2026-70461",
+      "CVE-2026-70462",
+      "CVE-2026-70463",
+      "CVE-2026-70464",
+      "CVE-2026-119741"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9222-2-rsync-regression",
+      "article-eedb3752",
+      "eedb3752",
+      "usn-9222-2-rsync-regression-7e6c9c"
     ]
   },
   {
@@ -145,6 +409,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "oracle-issues-797-patches-including-24-year-old-or-d8af8a81",
+    "title": "Oracle Issues 797 Patches, Including 24-Year-Old Oracle24Shell",
+    "summary": "Oracle released a December 2026 CSPU containing 797 patches, addressing vulnerabilities across its products. The update includes a fix for Oracle24Shell, a 24-year-old critical database flaw that could allow unauthenticated code execution. Apply the CSPU promptly, verify deployment, review database configurations, and monitor logs for anomalous activity to mitigate residual risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+    "publishedAt": "2026-12-16T13:05:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oracle-issues-797-patches-including-24-year-old-or",
+      "article-d8af8a81",
+      "d8af8a81",
+      "oracle-issues-797-patches-including-24-year-old-or-39502f",
+      "oracle-issues-797-patches-including-24-year-old-oracle24shel"
+    ]
+  },
+  {
     "slug": "two-redis-engineers-github-accounts-hijacked-in-at-a85ef8f4",
     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
     "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.",
@@ -202,6 +485,25 @@ export const news: NewsBrief[] = [
       "69b596c9",
       "hplip-regression-fix-addresses-cve-2026-91097-9109-7e8844",
       "hplip-regression-fix-addresses-cve-2026-91097-91098"
+    ]
+  },
+  {
+    "slug": "randreaper-wiper-targets-israeli-defense-linked-fi-e4667cbd",
+    "title": "RandReaper Wiper Targets Israeli Defense-Linked Firm",
+    "summary": "Hackers deployed RandReaper, a Rust-written UEFI wiper, against an Israeli construction and device manufacturer linked to defense. The malware overwrites storage before Windows boots, rendering affected systems inoperable and causing irreversible data loss. Security teams should isolate infected machines, restore from backups, and update UEFI firmware to prevent future execution of similar wipers.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
+    "publishedAt": "2026-12-16T12:36:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "randreaper-wiper-targets-israeli-defense-linked-fi",
+      "article-e4667cbd",
+      "e4667cbd",
+      "randreaper-wiper-targets-israeli-defense-linked-fi-731b0a",
+      "randreaper-wiper-targets-israeli-defense-linked-firm"
     ]
   },
   {
@@ -366,6 +668,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116550-important-libreswan-security-upda-a6b4a2d0",
+    "title": "RHSA-2026:116550: Important: libreswan security update",
+    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116550",
+    "publishedAt": "2026-12-16T11:04:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116550-important-libreswan-security-upda",
+      "article-a6b4a2d0",
+      "a6b4a2d0",
+      "rhsa-2026-116550-important-libreswan-security-upda-2ef152",
+      "rhsa-2026-116550-important-libreswan-security-update"
+    ]
+  },
+  {
     "slug": "pr-manager-explores-cybersecurity-research-partner-3955d6d2",
     "title": "PR Manager Explores Cybersecurity Research Partnerships",
     "summary": "Blake Thompson Heuer, Cisco Talos PR manager, discusses the growing partnership between cybersecurity researchers and public-relations professionals. The dialogue emphasizes translating technical findings into accessible narratives to broaden public understanding of security threats. By aligning research outputs with media outreach, the initiative aims to improve incident awareness and foster proactive defense adoption.",
@@ -457,6 +778,24 @@ export const news: NewsBrief[] = [
       "article-e4e1d199",
       "e4e1d199",
       "red-hat-issues-xorg-x11-server-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116534-moderate-openssh-security-update-090cb6b5",
+    "title": "RHSA-2026:116534: Moderate: openssh security update",
+    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116534",
+    "publishedAt": "2026-12-16T10:20:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116534-moderate-openssh-security-update",
+      "article-090cb6b5",
+      "090cb6b5",
+      "rhsa-2026-116534-moderate-openssh-security-update-2ef152"
     ]
   },
   {
@@ -9261,293 +9600,6 @@ export const news: NewsBrief[] = [
       "daae4cda",
       "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do-72eb64",
       "cryptomus-rebrands-as-enigmoss-adds-botnet-like-domain-switc"
-    ]
-  },
-  {
-    "slug": "pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe",
-    "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
-    "summary": "The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/pgadmin-4/",
-    "publishedAt": "2026-12-11T12:49:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pgadmin-4-discloses-14-security-flaws-including-cr",
-      "article-0fd04dfe",
-      "0fd04dfe",
-      "pgadmin-4-discloses-14-security-flaws-including-cr-1dddfa",
-      "pgadmin-4-discloses-14-security-flaws-including-critical-log"
-    ]
-  },
-  {
-    "slug": "citrix-netscaler-console-vulnerabilities-enable-re-8bc9afe8",
-    "title": "Citrix NetScaler Console Vulnerabilities Enable Remote Code Execution",
-    "summary": "Citrix disclosed two critical vulnerabilities in NetScaler Console and its Console Agent that enable remote code execution and potential root access. CVE-2026-141122 and CVE-2026-141123 carry a CVSS 9.4 score and affect Console 14.1 builds before 14.1-74.36, exposing attackers to full system compromise. Citrix issued a patch in its Dec. 10 bulletin; admins should upgrade to 14.1-74.36 or later immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
-    "publishedAt": "2026-12-11T12:42:06.000Z",
-    "cves": [
-      "CVE-2026-141122",
-      "CVE-2026-141123"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-netscaler-console-vulnerabilities-enable-re",
-      "article-8bc9afe8",
-      "8bc9afe8",
-      "citrix-netscaler-console-vulnerabilities-enable-re-5da088",
-      "citrix-netscaler-console-vulnerabilities-enable-remote-code-"
-    ]
-  },
-  {
-    "slug": "ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694",
-    "title": "AI Agent Exposes Price Manipulation Flaw in Retail Checkout",
-    "summary": "Pentera’s AI testing agent discovered that a retail checkout accepted a customer-supplied price of 1 cent, bypassing the displayed $599.99. The flaw stems from insufficient input validation and lack of server-side price enforcement, enabling unauthorized price manipulation and potential revenue loss. Developers should implement strict server-side price checks, sanitize user inputs, and enforce business logic to prevent such exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "publishedAt": "2026-12-11T12:40:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-exposes-price-manipulation-flaw-in-retail",
-      "article-fa416694",
-      "fa416694",
-      "ai-agent-exposes-price-manipulation-flaw-in-retail-50d998",
-      "ai-agent-exposes-price-manipulation-flaw-in-retail-checkout"
-    ]
-  },
-  {
-    "slug": "grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038",
-    "title": "Grafana Labs Debuts AI Models for Infrastructure Observability",
-    "summary": "Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-    "publishedAt": "2026-12-11T12:38:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "grafana-labs-debuts-ai-models-for-infrastructure-o",
-      "article-3e492038",
-      "3e492038",
-      "grafana-labs-debuts-ai-models-for-infrastructure-o-56ce71",
-      "grafana-labs-debuts-ai-models-for-infrastructure-observabili"
-    ]
-  },
-  {
-    "slug": "sembi-launches-aspm-credential-scanner-d62fb821",
-    "title": "Sembi Launches ASPM Credential Scanner",
-    "summary": "Sembi announced ASPM, a platform that scans code and config files for exposed credentials. The tool extends Kiuwan's SAST and SCA by adding secrets scanning, enabling teams to detect hard-coded credentials that may be discovered only during audits. Developers can integrate ASPM into CI pipelines to prioritize remediation of exposed secrets and reduce credential leakage risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
-    "publishedAt": "2026-12-11T12:22:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sembi-launches-aspm-credential-scanner",
-      "article-d62fb821",
-      "d62fb821",
-      "sembi-launches-aspm-credential-scanner-4d0701"
-    ]
-  },
-  {
-    "slug": "authorities-seize-chaos-ransomware-infrastructure-f0fd4735",
-    "title": "Authorities Seize Chaos Ransomware Infrastructure",
-    "summary": "Investigators dismantled the Chaos ransomware group’s infrastructure by seizing its Tor-based domains and arresting four suspected members in Ukraine. The operation disrupted the group’s command-and-control channels, halting its ability to distribute ransomware payloads to victims. Security teams should monitor for residual domain registrations and update threat intelligence feeds to detect any re-emergence of Chaos infrastructure.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-    "publishedAt": "2026-12-11T12:15:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "authorities-seize-chaos-ransomware-infrastructure",
-      "article-f0fd4735",
-      "f0fd4735",
-      "authorities-seize-chaos-ransomware-infrastructure-9dc60f"
-    ]
-  },
-  {
-    "slug": "tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5",
-    "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
-    "summary": "The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
-    "publishedAt": "2026-12-11T12:13:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tuxcare-pulse-flags-new-vulnerabilities-in-softwar",
-      "article-0f1157f5",
-      "0f1157f5",
-      "tuxcare-pulse-flags-new-vulnerabilities-in-softwar-cacd0b",
-      "tuxcare-pulse-flags-new-vulnerabilities-in-software-teams-ha"
-    ]
-  },
-  {
-    "slug": "crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85",
-    "title": "Crypto Scam Uses Look-Alike Addresses to Steal Funds",
-    "summary": "Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-    "publishedAt": "2026-12-11T12:04:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crypto-scam-uses-look-alike-addresses-to-steal-fun",
-      "article-f07c0f85",
-      "f07c0f85",
-      "crypto-scam-uses-look-alike-addresses-to-steal-fun-5e23b8",
-      "crypto-scam-uses-look-alike-addresses-to-steal-funds"
-    ]
-  },
-  {
-    "slug": "thanking-dr-johannes-ullrich-on-retirement-d3b2b042",
-    "title": "Thanking Dr. Johannes Ullrich on Retirement",
-    "summary": "The ISC Handler writes a thank-you note to Dr. Johannes Ullrich, who will retire as Director of the Internet Storm Center on December 31, 2026. The note reflects on Ullrich's influence on the ISC community and the diary format, acknowledging his role in shaping the craft. No security vulnerabilities or incidents are discussed; the entry serves as a farewell tribute.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33608",
-    "publishedAt": "2026-12-11T12:00:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thanking-dr-johannes-ullrich-on-retirement",
-      "article-d3b2b042",
-      "d3b2b042",
-      "thanking-dr-johannes-ullrich-on-retirement-57dd85"
-    ]
-  },
-  {
-    "slug": "github-exposes-4-300-enterprise-repositories-a3fea5cf",
-    "title": "GitHub Exposes 4,300 Enterprise Repositories",
-    "summary": "GitHub confirmed a supply-chain breach that exposed about 4,300 internal repositories of its enterprise customers. The May attack leaked customer-supplied code and configuration data, and the affected repository count rose by roughly 500. Customers were notified, and GitHub completed a review to assess scope and mitigate further exposure in time.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "publishedAt": "2026-12-11T12:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-exposes-4-300-enterprise-repositories",
-      "article-a3fea5cf",
-      "a3fea5cf",
-      "github-exposes-4-300-enterprise-repositories-73626f"
-    ]
-  },
-  {
-    "slug": "cisa-flags-exploited-vite-rce-cve-2026-140097-b28c45a9",
-    "title": "CISA Flags Exploited Vite RCE CVE-2026-140097",
-    "summary": "On Dec 11, CISA added CVE-2026-140097, a critical remote code execution flaw in Vite, to its Known Exploited Vulnerabilities catalog. The flaw allows unauthenticated attackers to inject malicious code via improper encoding, enabling full control over exposed web applications. Federal agencies must patch or mitigate by Dec 14 to prevent takeover.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "publishedAt": "2026-12-11T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-140097"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/vite-improper-encoding-rce-vulnerability/"
-      }
-    ],
-    "aliases": [
-      "cisa-flags-exploited-vite-rce-cve-2026-140097",
-      "article-b28c45a9",
-      "b28c45a9",
-      "cisa-flags-exploited-vite-rce-cve-2026-140097-4c8d33"
-    ]
-  },
-  {
-    "slug": "avant-breach-affects-nearly-11-million-individuals-18d7e78c",
-    "title": "Avant Breach Affects Nearly 11 Million Individuals",
-    "summary": "A data breach at Avant exposed personal data of nearly 11 million individuals. The breach, disclosed in 2026, is among the largest in the year, indicating significant exposure of customer records, though the specific vulnerability or attack vector is not detailed. Affected users should monitor accounts and change credentials; Avant has issued a notification and is investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-    "publishedAt": "2026-12-11T11:54:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "avant-breach-affects-nearly-11-million-individuals",
-      "article-18d7e78c",
-      "18d7e78c",
-      "avant-breach-affects-nearly-11-million-individuals-b217a5"
-    ]
-  },
-  {
-    "slug": "border-control-flaws-expose-millions-of-passports-986aed94",
-    "title": "Border Control Flaws Expose Millions of Passports",
-    "summary": "Critical flaws in visa, immigration systems across six countries exposed millions of application records and gave a researcher access to border tools. In Ethiopia and Ghana, the researcher found unauthorized users could change visa decisions; in Nigeria, the breach extended to passenger records and watchlists. Must apply patches, enforce role-based access controls, and conduct security reviews to stop further exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-border-control-flaws/",
-    "publishedAt": "2026-12-11T11:25:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "border-control-flaws-expose-millions-of-passports",
-      "article-986aed94",
-      "986aed94",
-      "border-control-flaws-expose-millions-of-passports-31b670"
-    ]
-  },
-  {
-    "slug": "github-breach-of-4-300-internal-repositories-3f79474c",
-    "title": "GitHub Breach of 4,300 Internal Repositories",
-    "summary": "In May 2026, attackers accessed approximately 4,300 internal GitHub repositories, exposing code and potentially sensitive data. The breach leveraged undisclosed credential compromise or privileged account misuse, with no public exploit or CVE reported, limiting impact to internal source code. GitHub issued a security advisory, recommended rotating compromised credentials, and urged teams to audit repository access controls and review audit logs.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-    "publishedAt": "2026-12-11T10:58:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-breach-of-4-300-internal-repositories",
-      "article-3f79474c",
-      "3f79474c",
-      "github-breach-of-4-300-internal-repositories-1c7287"
-    ]
-  },
-  {
-    "slug": "gitlab-embeds-hidden-instructions-for-ai-coding-ag-f2e4c294",
-    "title": "GitLab Embeds Hidden Instructions for AI Coding Agents",
-    "summary": "GitLab embedded hidden instructions for AI coding agents in issue and task pages beginning with its 19.2 release in July 2026. The instructions do not appear when a developer opens an issue in a browser, but an agent reading the underlying HTML can retrieve them. Original wording instructed agents to read the repository, according to the report.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
-    "publishedAt": "2026-12-11T10:57:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-embeds-hidden-instructions-for-ai-coding-ag",
-      "article-f2e4c294",
-      "f2e4c294",
-      "gitlab-embeds-hidden-instructions-for-ai-coding-ag-79c716",
-      "gitlab-embeds-hidden-instructions-for-ai-coding-agents"
     ]
   }
 ];
