@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "sourceUrl": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "title": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
+    "headline": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
+    "summary": "Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.",
+    "category": "RANSOMWARE",
+    "severity": "HIGH",
+    "source": "The Record",
+    "publishedAt": "2026-12-16T20:52:00.000Z",
+    "ingestedAt": "2026-12-16T21:23:03.879Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "title": "FortiWeb Authentication Bypass Enables Rogue Admin Creation",
@@ -13,6 +29,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "title": "Iran-aligned Rusty Boots Deploys Destructive RandReaper Wiper",
+    "headline": "Iran-aligned Rusty Boots Deploys Destructive RandReaper Wiper",
+    "summary": "An Iran-aligned group Rusty Boots released the RandReaper UEFI wiper targeting the Israeli security ecosystem. The malware overwrites firmware, rendering systems inoperable, but a botched deployment indicates limited sophistication and incomplete coverage across devices. Defenders should update UEFI firmware, enable secure boot, and monitor for unauthorized firmware changes to mitigate the wiper.",
+    "category": "NATION_STATE",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-16T20:38:20.000Z",
+    "ingestedAt": "2026-12-16T21:23:03.880Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
     "additionalSources": []
   },
   {
@@ -8286,38 +8318,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:113768",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
-    "sourceUrl": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
-    "title": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
-    "headline": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
-    "summary": "Panorays found a few large providers have patched PHP2Shell, while directly contracted vendors lag. The vulnerability exploits unvalidated PHP input and insecure file handling, allowing attackers to execute arbitrary code on affected servers. Apply vendor patches promptly, enforce strict input validation, and monitor logs for anomalies until all hosts update PHP.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-11T18:11:57.000Z",
-    "ingestedAt": "2026-12-13T19:43:08.371Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9787-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9787-1",
-    "title": "USN-9787-1: GCC vulnerability",
-    "headline": "USN-9787-1: GCC vulnerability",
-    "summary": "It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-11T17:54:02.000Z",
-    "ingestedAt": "2026-12-11T18:43:50.224Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

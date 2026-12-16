@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a",
+    "title": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
+    "summary": "Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "publishedAt": "2026-12-16T20:52:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ransomware-gangs-exploit-nemesiis-bug-rapidly",
+      "article-69b4f65a",
+      "69b4f65a",
+      "ransomware-gangs-exploit-nemesiis-bug-rapidly-366ce4"
+    ]
+  },
+  {
     "slug": "fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a",
     "title": "FortiWeb Authentication Bypass Enables Rogue Admin Creation",
     "summary": "Fortinet FortiWeb authentication bypass allows attackers to create rogue administrator accounts and access internal applications. The flaw, identified as CVE-2026-142383, permits credential theft and configuration extraction without user interaction. Fortinet released a patch in version 7.0.1; administrators should update immediately and disable unused management interfaces and verify configuration integrity and monitor for anomalous account activity.",
@@ -29,6 +47,25 @@ export const news: NewsBrief[] = [
       "1bf82c5a",
       "fortiweb-authentication-bypass-enables-rogue-admin-356dc2",
       "fortiweb-authentication-bypass-enables-rogue-admin-creation"
+    ]
+  },
+  {
+    "slug": "iran-aligned-rusty-boots-deploys-destructive-randr-c017a165",
+    "title": "Iran-aligned Rusty Boots Deploys Destructive RandReaper Wiper",
+    "summary": "An Iran-aligned group Rusty Boots released the RandReaper UEFI wiper targeting the Israeli security ecosystem. The malware overwrites firmware, rendering systems inoperable, but a botched deployment indicates limited sophistication and incomplete coverage across devices. Defenders should update UEFI firmware, enable secure boot, and monitor for unauthorized firmware changes to mitigate the wiper.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "publishedAt": "2026-12-16T20:38:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iran-aligned-rusty-boots-deploys-destructive-randr",
+      "article-c017a165",
+      "c017a165",
+      "iran-aligned-rusty-boots-deploys-destructive-randr-13adef",
+      "iran-aligned-rusty-boots-deploys-destructive-randreaper-wipe"
     ]
   },
   {
@@ -9552,42 +9589,6 @@ export const news: NewsBrief[] = [
       "article-24762074",
       "24762074",
       "red-hat-issues-critical-httpd-2-4-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "large-providers-patch-php2shell-direct-vendors-lag-7dbf9394",
-    "title": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
-    "summary": "Panorays found a few large providers have patched PHP2Shell, while directly contracted vendors lag. The vulnerability exploits unvalidated PHP input and insecure file handling, allowing attackers to execute arbitrary code on affected servers. Apply vendor patches promptly, enforce strict input validation, and monitor logs for anomalies until all hosts update PHP.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
-    "publishedAt": "2026-12-11T18:11:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "large-providers-patch-php2shell-direct-vendors-lag",
-      "article-7dbf9394",
-      "7dbf9394",
-      "large-providers-patch-php2shell-direct-vendors-lag-7d483b"
-    ]
-  },
-  {
-    "slug": "usn-9787-1-gcc-vulnerability-3cff0a81",
-    "title": "USN-9787-1: GCC vulnerability",
-    "summary": "It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9787-1",
-    "publishedAt": "2026-12-11T17:54:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9787-1-gcc-vulnerability",
-      "article-3cff0a81",
-      "3cff0a81",
-      "usn-9787-1-gcc-vulnerability-7e2359"
     ]
   }
 ];

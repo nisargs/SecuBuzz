@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:44:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:24:23 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ransomware Gangs Exploit NemesIIS Bug Rapidly</title>
+      <link>https://secubuzz.com/news/ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a</guid>
+      <description><![CDATA[Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:52:00 GMT</pubDate>
+      <source url="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS">The Record</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>FortiWeb Authentication Bypass Enables Rogue Admin Creation</title>
       <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a</link>
@@ -15,6 +24,15 @@
       <pubDate>Wed, 16 Dec 2026 20:42:34 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Iran-aligned Rusty Boots Deploys Destructive RandReaper Wiper</title>
+      <link>https://secubuzz.com/news/iran-aligned-rusty-boots-deploys-destructive-randr-c017a165</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iran-aligned-rusty-boots-deploys-destructive-randr-c017a165</guid>
+      <description><![CDATA[An Iran-aligned group Rusty Boots released the RandReaper UEFI wiper targeting the Israeli security ecosystem. The malware overwrites firmware, rendering systems inoperable, but a botched deployment indicates limited sophistication and incomplete coverage across devices. Defenders should update UEFI firmware, enable secure boot, and monitor for unauthorized firmware changes to mitigate the wiper.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:38:20 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem">Dark Reading</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>MSPs Face Rising AI-Driven Attacks in 2026</title>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 13:55:47 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9222-2">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Telemancon Targets Russian Defense with Android Spyware</title>
-      <link>https://secubuzz.com/news/telemancon-targets-russian-defense-with-android-sp-d4bb33b7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/telemancon-targets-russian-defense-with-android-sp-d4bb33b7</guid>
-      <description><![CDATA[Telemancon deployed a Windows backdoor against Russian defense suppliers while distributing Android spyware and a fake aid-hub website to soldiers. The campaign used procurement records as bait, profiled visitor devices, and extracted GPS data to surveil personnel. Defenders should block the malicious domains, update endpoint protection, and monitor for unusual outbound GPS telemetry from Android devices.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:45:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-target-russian-arms-makers/">Cyber Security News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Scottish Health Board Breach Exposes Two Decades of Data</title>
-      <link>https://secubuzz.com/news/scottish-health-board-breach-exposes-two-decades-o-ab1f3105</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/scottish-health-board-breach-exposes-two-decades-o-ab1f3105</guid>
-      <description><![CDATA[A ransomware attack on a Scottish health board in 2024 exposed hundreds of thousands of personal records, including children’s mental health data. Repeated warnings from the UK regulator highlighted the board’s inadequate security controls, enabling mass data exfiltration. The regulator fined the board and demanded stronger encryption, access controls, and incident response to prevent future breaches.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
-      <source url="https://therecord.media/nhs-cyberattack-scotland-ransomware">The Record</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
