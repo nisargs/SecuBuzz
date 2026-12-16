@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5",
+    "title": "OMEGA Exposes Customer Data via Third-Party Vulnerability",
+    "summary": "Watchmaker OMEGA disclosed a data breach where attackers exploited a vulnerability in a third-party component to access customers' personal data. The flaw enabled unauthenticated read of stored personal information, including names, addresses, and purchase histories, without credential compromise. OMEGA issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.",
+    "category": "Breach",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "publishedAt": "2026-12-16T22:32:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "omega-exposes-customer-data-via-third-party-vulner",
+      "article-7f6ee6c5",
+      "7f6ee6c5",
+      "omega-exposes-customer-data-via-third-party-vulner-31929f",
+      "omega-exposes-customer-data-via-third-party-vulnerability"
+    ]
+  },
+  {
+    "slug": "insurers-targeted-by-ai-enabled-attackers-6ac54b7f",
+    "title": "Insurers Targeted by AI-Enabled Attackers",
+    "summary": "Allstate, MetLife, and other insurers face increased attacks as AI-enabled adversaries target their sensitive data and complex business interconnections. These attackers leverage machine learning to automate credential stuffing, phishing, and exploit discovery, amplifying the scale and sophistication of breaches. Security teams should adopt AI-driven threat detection, enforce multi-factor authentication, and conduct regular penetration testing to mitigate evolving risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+    "publishedAt": "2026-12-16T22:23:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "insurers-targeted-by-ai-enabled-attackers",
+      "article-6ac54b7f",
+      "6ac54b7f",
+      "insurers-targeted-by-ai-enabled-attackers-602aea"
+    ]
+  },
+  {
+    "slug": "hostelworld-breach-exposes-guest-booking-data-617d34b3",
+    "title": "Hostelworld Breach Exposes Guest Booking Data",
+    "summary": "Hostelworld notified customers of a data breach where attackers exploited a vulnerability in its IT systems to access guest booking information. The flaw allowed unauthenticated read of personal details, including names, contact numbers, and itineraries, without user credentials. Hostelworld issued a security advisory, urged guests to monitor accounts, and is investigating the incident.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "publishedAt": "2026-12-16T21:37:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hostelworld-breach-exposes-guest-booking-data",
+      "article-617d34b3",
+      "617d34b3",
+      "hostelworld-breach-exposes-guest-booking-data-32acec"
+    ]
+  },
+  {
     "slug": "ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a",
     "title": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
     "summary": "Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.",
@@ -26,6 +81,25 @@ export const news: NewsBrief[] = [
       "article-69b4f65a",
       "69b4f65a",
       "ransomware-gangs-exploit-nemesiis-bug-rapidly-366ce4"
+    ]
+  },
+  {
+    "slug": "australia-faces-dozens-of-cyberattacks-pm-blames-a-9cd33c9e",
+    "title": "Australia Faces Dozens of Cyberattacks, PM Blames AI",
+    "summary": "Australia reports dozens of cyber incidents, prompting a cabinet meeting to discuss AI's role. The Prime Minister attributes the surge to artificial intelligence, though specific attack vectors or affected systems are not disclosed. No vendor patches or mitigations are mentioned; the government plans to review AI security measures in Australia.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+    "publishedAt": "2026-12-16T20:43:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-faces-dozens-of-cyberattacks-pm-blames-a",
+      "article-9cd33c9e",
+      "9cd33c9e",
+      "australia-faces-dozens-of-cyberattacks-pm-blames-a-44f03e",
+      "australia-faces-dozens-of-cyberattacks-pm-blames-ai"
     ]
   },
   {
@@ -84,6 +158,29 @@ export const news: NewsBrief[] = [
       "article-908d065b",
       "908d065b",
       "msps-face-rising-ai-driven-attacks-in-2026-29f36b"
+    ]
+  },
+  {
+    "slug": "nokia-issues-advisory-for-zts-and-policy-controlle-57efb8d1",
+    "title": "Nokia Issues Advisory for ZTS and Policy Controller CVEs",
+    "summary": "Nokia disclosed vulnerabilities in its Policy Controller and ZTS, including CVE-2025-33021, CVE-2025-52932, and CVE-2026-5421, in affected versions. The flaws enable improper input validation, path traversal, and SSRF, potentially exposing files or forcing outbound requests to mitigate risk. Apply Nokia patches or workarounds promptly after reviewing advisory links to secure systems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
+    "publishedAt": "2026-12-16T20:04:09.000Z",
+    "cves": [
+      "CVE-2025-33021",
+      "CVE-2025-52932",
+      "CVE-2026-5421"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nokia-issues-advisory-for-zts-and-policy-controlle",
+      "article-57efb8d1",
+      "57efb8d1",
+      "nokia-issues-advisory-for-zts-and-policy-controlle-678bc6",
+      "nokia-issues-advisory-for-zts-and-policy-controller-cves"
     ]
   },
   {
@@ -245,6 +342,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-early-stable-update-released-for-desktop-ab729059",
+    "title": "Chrome Early Stable Update Released for Desktop",
+    "summary": "Google Chrome released an early stable update, version 160.0.8195.44/.45, for Windows and Mac desktop users in globally. The update contains routine changes and does not address any known security for vulnerability. Chrome users may switch release channels or report issues via the bug tracker; no immediate action required now today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html",
+    "publishedAt": "2026-12-16T18:51:41.946Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-early-stable-update-released-for-desktop",
+      "article-ab729059",
+      "ab729059",
+      "chrome-early-stable-update-released-for-desktop-4f14fd"
+    ]
+  },
+  {
     "slug": "cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb",
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
@@ -281,6 +396,24 @@ export const news: NewsBrief[] = [
       "article-871d1bd8",
       "871d1bd8",
       "usn-9854-1-rrdtool-vulnerability-7e16aa"
+    ]
+  },
+  {
+    "slug": "socket-names-rhys-arkins-as-product-head-54b3cc85",
+    "title": "Socket Names Rhys Arkins as Product Head",
+    "summary": "Socket announced the hiring of Rhys Arkins, creator of Renovate, as its new Head of Product. The move signals a focus on autonomous remediation and AI-driven dependency management, though no specific vulnerability is addressed. No security patches or mitigations are required; the announcement reflects a strategic shift in product development.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/rhys-arkins-joins-socket",
+    "publishedAt": "2026-12-16T18:18:14.970Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-names-rhys-arkins-as-product-head",
+      "article-54b3cc85",
+      "54b3cc85",
+      "socket-names-rhys-arkins-as-product-head-372caf"
     ]
   },
   {
@@ -449,6 +582,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-advises-on-neat-vnc-authentication-and-dos-f7c0b6d0",
+    "title": "Ubuntu Advises on Neat VNC Authentication and DoS Flaws",
+    "summary": "Released USN-9853-1, addressing Neat VNC vulnerabilities affecting 22.04, 24.04, and 26.04 LTS. CVE-2024-42458 permits authentication bypass via improper security type validation, while CVE-2026-42859 allows oversized RSA-AES keys to trigger crashes or potential arbitrary code execution, though only a denial-of-service PoC exists. Users should install the Ubuntu 22.04, 24.04, and 26.04 updates or apply the provided workarounds to mitigate the risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9853-1",
+    "publishedAt": "2026-12-16T16:36:35.000Z",
+    "cves": [
+      "CVE-2024-42458",
+      "CVE-2026-42859"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-advises-on-neat-vnc-authentication-and-dos",
+      "article-f7c0b6d0",
+      "f7c0b6d0",
+      "ubuntu-advises-on-neat-vnc-authentication-and-dos-7e16ae",
+      "ubuntu-advises-on-neat-vnc-authentication-and-dos-flaws"
+    ]
+  },
+  {
     "slug": "fortiweb-authentication-bypass-enables-internal-ap-b4dc6774",
     "title": "FortiWeb Authentication Bypass Enables Internal App Compromise",
     "summary": "Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.",
@@ -485,6 +640,48 @@ export const news: NewsBrief[] = [
       "article-7634b4fc",
       "7634b4fc",
       "wiz-partners-with-deepmind-on-gemini-titanium-8ca507"
+    ]
+  },
+  {
+    "slug": "microsoft-edge-addresses-chromium-cve-2026-134401-f5bde6f0",
+    "title": "Microsoft Edge Addresses Chromium CVE-2026-134401 Input Validation",
+    "summary": "Microsoft Edge incorporated a patch for Chromium CVE-2026-134401, an improper input validation flaw. The flaw could allow attackers to supply malformed input that bypasses validation, potentially leading to unexpected behavior or denial of service, though no active exploitation has been reported. Users should update to the latest Microsoft Edge release or apply the corresponding Chromium patch to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134401"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-edge-addresses-chromium-cve-2026-134401",
+      "article-f5bde6f0",
+      "f5bde6f0",
+      "microsoft-edge-addresses-chromium-cve-2026-134401-1fcebb",
+      "microsoft-edge-addresses-chromium-cve-2026-134401-input-vali"
+    ]
+  },
+  {
+    "slug": "microsoft-edge-fixes-chromium-cve-2026-126882-info-43fd11a2",
+    "title": "Microsoft Edge Fixes Chromium CVE-2026-126882 Information Leak",
+    "summary": "Microsoft Edge incorporated a fix for Chromium CVE-2026-126882, an information-leak vulnerability. The flaw could expose sensitive data through improper handling of internal state, potentially revealing user information, though no active exploitation has been observed. Users should update to the latest Microsoft Edge version or apply the Chromium patch to eliminate the data exposure risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-126882"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-edge-fixes-chromium-cve-2026-126882-info",
+      "article-43fd11a2",
+      "43fd11a2",
+      "microsoft-edge-fixes-chromium-cve-2026-126882-info-1fdbd9",
+      "microsoft-edge-fixes-chromium-cve-2026-126882-information-le"
     ]
   },
   {
@@ -561,6 +758,25 @@ export const news: NewsBrief[] = [
       "article-d27790bd",
       "d27790bd",
       "idna-oversized-input-denial-of-service-fix-7ff62b"
+    ]
+  },
+  {
+    "slug": "operation-fake-badge-phishes-israelis-with-fake-po-fa93c8f7",
+    "title": "Operation Fake Badge Phishes Israelis with Fake Police Lures",
+    "summary": "The \"Operation Fake Badge\" phishing campaign targets Israeli users, employing fake police lures and a legitimate Remote Management Tool as payload. The attack blends with typical enterprise operations, using social engineering to deliver the RMM tool and potentially enable remote system takeover. Security teams should verify RMM tool authenticity, enforce least privilege, and monitor for suspicious remote sessions.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+    "publishedAt": "2026-12-16T15:48:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "operation-fake-badge-phishes-israelis-with-fake-po",
+      "article-fa93c8f7",
+      "fa93c8f7",
+      "operation-fake-badge-phishes-israelis-with-fake-po-7a4565",
+      "operation-fake-badge-phishes-israelis-with-fake-police-lures"
     ]
   },
   {
@@ -1254,6 +1470,29 @@ export const news: NewsBrief[] = [
       "article-2f1d4f0a",
       "2f1d4f0a",
       "ai-finds-tax-loopholes-in-202-countries-1ad06b"
+    ]
+  },
+  {
+    "slug": "cisa-expands-known-exploited-vulnerabilities-catal-c646a911",
+    "title": "CISA Expands Known Exploited Vulnerabilities Catalog",
+    "summary": "CISA added 22 new vulnerabilities to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation across multiple vendors. The catalog lists CVE-2024-3157 in Google Chromium, CVE-2024-25608 in Liferay Portal, and CVE-2024-38474 in Argo CD, highlighting authentication, out-of-bounds writes, and encoding flaws. Security teams should review vendor advisories, apply available patches, and monitor for exploitation indicators to mitigate potential compromise.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "cves": [
+      "CVE-2024-3157",
+      "CVE-2024-25608",
+      "CVE-2024-38474"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-expands-known-exploited-vulnerabilities-catal",
+      "article-c646a911",
+      "c646a911",
+      "cisa-expands-known-exploited-vulnerabilities-catal-489730",
+      "cisa-expands-known-exploited-vulnerabilities-catalog"
     ]
   },
   {
@@ -9357,238 +9596,6 @@ export const news: NewsBrief[] = [
       "107b6e83",
       "nemesiis-exploits-using-cmd-x-headers-for-command-57dd85",
       "nemesiis-exploits-using-cmd-x-headers-for-command-execution-"
-    ]
-  },
-  {
-    "slug": "labor-department-coordinates-state-response-to-une-cb806a78",
-    "title": "Labor Department Coordinates State Response to Unemployment Outages",
-    "summary": "Multiple state unemployment systems experienced operational outages following a series of disruptive cyberattacks reported on Thursday. The United States Department of Labor is actively coordinating with affected state agencies to manage response and recovery efforts. Officials have not disclosed specific threat actor attribution, root cause mechanisms, or estimated restoration schedules.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-    "publishedAt": "2026-12-11T18:55:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "labor-department-coordinates-state-response-to-une",
-      "article-cb806a78",
-      "cb806a78",
-      "labor-department-coordinates-state-response-to-une-58f3c5",
-      "labor-department-coordinates-state-response-to-unemployment-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113785-critical-httpd-2-4-security-updat-b6e3961a",
-    "title": "RHSA-2026:113785: Critical: httpd:2.4 security update",
-    "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113785",
-    "publishedAt": "2026-12-11T18:54:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113785-critical-httpd-2-4-security-updat",
-      "article-b6e3961a",
-      "b6e3961a",
-      "rhsa-2026-113785-critical-httpd-2-4-security-updat-2eeffd",
-      "rhsa-2026-113785-critical-httpd-2-4-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113783-critical-httpd-2-4-security-updat-251d05de",
-    "title": "RHSA-2026:113783: Critical: httpd:2.4 security update",
-    "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113783",
-    "publishedAt": "2026-12-11T18:48:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113783-critical-httpd-2-4-security-updat",
-      "article-251d05de",
-      "251d05de",
-      "rhsa-2026-113783-critical-httpd-2-4-security-updat-2eeffd",
-      "rhsa-2026-113783-critical-httpd-2-4-security-update"
-    ]
-  },
-  {
-    "slug": "chrome-dev-channel-updated-to-161-0-8212-0-f4d81345",
-    "title": "Chrome Dev Channel Updated to 161.0.8212.0",
-    "summary": "Google released Chrome Dev channel 161.0.8212.0 for Windows, macOS, and Linux, adding new features and bug fixes. The update lists changes in the Git log, with no disclosed security vulnerabilities or critical patches. Users can switch release channels via Chrome settings, file bugs through the tracking system, or consult the community help forum.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_01721421230.html",
-    "publishedAt": "2026-12-11T18:43:32.829Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-channel-updated-to-161-0-8212-0",
-      "article-f4d81345",
-      "f4d81345",
-      "chrome-dev-channel-updated-to-161-0-8212-0-dd192d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-httpd-and-mod-http2-update-b4060ade",
-    "title": "Red Hat Issues Critical httpd and mod_http2 Update",
-    "summary": "Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 9.6 EUS, addressing multiple vulnerabilities. The update mitigates potential remote code execution or denial-of-service conditions, with CVSS scores available via referenced CVE links, though no active exploitation has been reported. Users should apply the RHSA-2026:113766 update immediately to secure their web servers.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113766",
-    "publishedAt": "2026-12-11T18:39:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-httpd-and-mod-http2-update",
-      "article-b4060ade",
-      "b4060ade",
-      "red-hat-issues-critical-httpd-and-mod-http2-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-d3b7b14c",
-    "title": "RHSA-2026:109372: Critical: AMQ Broker 7.14.2.OPR.1.GA Container Images release and security update",
-    "summary": "This is the multiarch release of the AMQ Broker 7.14.2 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109372",
-    "publishedAt": "2026-12-11T18:30:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1",
-      "article-d3b7b14c",
-      "d3b7b14c",
-      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-2ee491",
-      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-ga-contain"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-target-microsoft-iis-via-critica-206a562f",
-    "title": "NemesIIS Exploits Target Microsoft IIS via Critical CVE-2026-142748 Flaw",
-    "summary": "Threat actors are actively exploiting thousands of Microsoft Internet Information Services servers, including US government agencies, via AI-driven NemesIIS attacks. Tracked as CVE-2026-142748, the critical unauthenticated remote code execution vulnerability allows adversaries to hunt for ASP.NET keys across vulnerable systems. Administrators must immediately deploy Microsoft's out-of-band security update and inspect networks for anomalous traffic or compromised credentials.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-    "publishedAt": "2026-12-11T18:26:41.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "Dark Reading",
-        "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-      }
-    ],
-    "aliases": [
-      "nemesiis-exploits-target-microsoft-iis-via-critica",
-      "article-206a562f",
-      "206a562f",
-      "nemesiis-exploits-target-microsoft-iis-via-critica-24b649",
-      "nemesiis-exploits-target-microsoft-iis-via-critical-cve-2026"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f",
-    "title": "RHSA-2026:113779: Important: kernel-rt security, bug fix, and enhancement update",
-    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113779",
-    "publishedAt": "2026-12-11T18:25:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113779-important-kernel-rt-security-bug",
-      "article-083eda1f",
-      "083eda1f",
-      "rhsa-2026-113779-important-kernel-rt-security-bug-2eeffd",
-      "rhsa-2026-113779-important-kernel-rt-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "github-patches-public-workflow-security-flaw-amid-6d27619b",
-    "title": "GitHub Patches Public Workflow Security Flaw Amid Risks",
-    "summary": "GitHub implemented security modifications to mitigate an abused development workflow vulnerability affecting public software repositories. Security researchers warn that related workflow exposure risks persist across the platform despite this remediation. Development teams must review automated repository actions and implement defensive permission hardening across all continuous integration continuous deployment pipelines.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-    "publishedAt": "2026-12-11T18:24:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-patches-public-workflow-security-flaw-amid",
-      "article-6d27619b",
-      "6d27619b",
-      "github-patches-public-workflow-security-flaw-amid-6d69d2",
-      "github-patches-public-workflow-security-flaw-amid-risks"
-    ]
-  },
-  {
-    "slug": "week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7",
-    "title": "Week 50 Cybersecurity Review Highlights NemesIIS Exploit",
-    "summary": "The week’s cybersecurity roundup notes EU sanctions support and police action disrupting Chaos and LeakBase operations. Additionally, the Labour Party shut down member systems, while attackers leveraged the NemesIIS flaw to compromise IIS servers. These incidents underscore the ongoing need for robust patch management and monitoring of emerging supply-chain and critical web-server vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/",
-    "publishedAt": "2026-12-11T18:21:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "week-50-cybersecurity-review-highlights-nemesiis-e",
-      "article-d076b6f7",
-      "d076b6f7",
-      "week-50-cybersecurity-review-highlights-nemesiis-e-72050b",
-      "week-50-cybersecurity-review-highlights-nemesiis-exploit"
-    ]
-  },
-  {
-    "slug": "czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b",
-    "title": "Czech Ministry Shuts IT Systems Amid Serious Cyberattack",
-    "summary": "The Czech Interior Ministry took its IT systems offline after a cyberattack described as 'very serious and powerful'. The incident prompted a precautionary shutdown to prevent further compromise, though no specific vulnerabilities or data exfiltration were reported. Authorities are investigating the attack's source and impact, while users are advised to monitor for potential service disruptions.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "publishedAt": "2026-12-11T18:20:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "czech-ministry-shuts-it-systems-amid-serious-cyber",
-      "article-318e554b",
-      "318e554b",
-      "czech-ministry-shuts-it-systems-amid-serious-cyber-599b2d",
-      "czech-ministry-shuts-it-systems-amid-serious-cyberattack"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-httpd-2-4-update-24762074",
-    "title": "Red Hat Issues Critical httpd:2.4 Update",
-    "summary": "Red Hat released a critical httpd:2.4 update for RHEL 8.8 SAP and Telecommunications Update Services. The advisory cites multiple CVE entries with CVSS base scores indicating remote code execution risk, though no specific CVE ID is disclosed. Red Hat recommends applying the httpd:2.4 update immediately; administrators should verify module versions and monitor for anomalous behavior post-patch.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113768",
-    "publishedAt": "2026-12-11T18:17:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-httpd-2-4-update",
-      "article-24762074",
-      "24762074",
-      "red-hat-issues-critical-httpd-2-4-update-2eeffd"
     ]
   }
 ];

@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:24:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:45:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OMEGA Exposes Customer Data via Third-Party Vulnerability</title>
+      <link>https://secubuzz.com/news/omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5</guid>
+      <description><![CDATA[Watchmaker OMEGA disclosed a data breach where attackers exploited a vulnerability in a third-party component to access customers' personal data. The flaw enabled unauthenticated read of stored personal information, including names, addresses, and purchase histories, without credential compromise. OMEGA issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.]]></description>
+      <pubDate>Wed, 16 Dec 2026 22:32:21 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Insurers Targeted by AI-Enabled Attackers</title>
+      <link>https://secubuzz.com/news/insurers-targeted-by-ai-enabled-attackers-6ac54b7f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/insurers-targeted-by-ai-enabled-attackers-6ac54b7f</guid>
+      <description><![CDATA[Allstate, MetLife, and other insurers face increased attacks as AI-enabled adversaries target their sensitive data and complex business interconnections. These attackers leverage machine learning to automate credential stuffing, phishing, and exploit discovery, amplifying the scale and sophistication of breaches. Security teams should adopt AI-driven threat detection, enforce multi-factor authentication, and conduct regular penetration testing to mitigate evolving risks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 22:23:17 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hostelworld Breach Exposes Guest Booking Data</title>
+      <link>https://secubuzz.com/news/hostelworld-breach-exposes-guest-booking-data-617d34b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hostelworld-breach-exposes-guest-booking-data-617d34b3</guid>
+      <description><![CDATA[Hostelworld notified customers of a data breach where attackers exploited a vulnerability in its IT systems to access guest booking information. The flaw allowed unauthenticated read of personal details, including names, contact numbers, and itineraries, without user credentials. Hostelworld issued a security advisory, urged guests to monitor accounts, and is investigating the incident.]]></description>
+      <pubDate>Wed, 16 Dec 2026 21:37:40 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Ransomware Gangs Exploit NemesIIS Bug Rapidly</title>
       <link>https://secubuzz.com/news/ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a</link>
@@ -15,6 +42,15 @@
       <pubDate>Wed, 16 Dec 2026 20:52:00 GMT</pubDate>
       <source url="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS">The Record</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Australia Faces Dozens of Cyberattacks, PM Blames AI</title>
+      <link>https://secubuzz.com/news/australia-faces-dozens-of-cyberattacks-pm-blames-a-9cd33c9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australia-faces-dozens-of-cyberattacks-pm-blames-a-9cd33c9e</guid>
+      <description><![CDATA[Australia reports dozens of cyber incidents, prompting a cabinet meeting to discuss AI's role. The Prime Minister attributes the surge to artificial intelligence, though specific attack vectors or affected systems are not disclosed. No vendor patches or mitigations are mentioned; the government plans to review AI security measures in Australia.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:43:00 GMT</pubDate>
+      <source url="https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>FortiWeb Authentication Bypass Enables Rogue Admin Creation</title>
@@ -42,6 +78,15 @@
       <pubDate>Wed, 16 Dec 2026 20:25:31 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Nokia Issues Advisory for ZTS and Policy Controller CVEs</title>
+      <link>https://secubuzz.com/news/nokia-issues-advisory-for-zts-and-policy-controlle-57efb8d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nokia-issues-advisory-for-zts-and-policy-controlle-57efb8d1</guid>
+      <description><![CDATA[Nokia disclosed vulnerabilities in its Policy Controller and ZTS, including CVE-2025-33021, CVE-2025-52932, and CVE-2026-5421, in affected versions. The flaws enable improper input validation, path traversal, and SSRF, potentially exposing files or forcing outbound requests to mitigate risk. Apply Nokia patches or workarounds promptly after reviewing advisory links to secure systems.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:04:09 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>RHSA-2026:117267: Important: mod_security security update</title>
@@ -116,6 +161,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Chrome Early Stable Update Released for Desktop</title>
+      <link>https://secubuzz.com/news/chrome-early-stable-update-released-for-desktop-ab729059</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-early-stable-update-released-for-desktop-ab729059</guid>
+      <description><![CDATA[Google Chrome released an early stable update, version 160.0.8195.44/.45, for Windows and Mac desktop users in globally. The update contains routine changes and does not address any known security for vulnerability. Chrome users may switch release channels or report issues via the bug tracker; no immediate action required now today.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:51:41 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
       <link>https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</guid>
@@ -132,6 +186,15 @@
       <pubDate>Wed, 16 Dec 2026 18:33:35 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9854-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Socket Names Rhys Arkins as Product Head</title>
+      <link>https://secubuzz.com/news/socket-names-rhys-arkins-as-product-head-54b3cc85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-names-rhys-arkins-as-product-head-54b3cc85</guid>
+      <description><![CDATA[Socket announced the hiring of Rhys Arkins, creator of Renovate, as its new Head of Product. The move signals a focus on autonomous remediation and AI-driven dependency management, though no specific vulnerability is addressed. No security patches or mitigations are required; the announcement reflects a strategic shift in product development.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:18:14 GMT</pubDate>
+      <source url="https://socket.dev/blog/rhys-arkins-joins-socket">Socket.dev</source>
+      <category>General</category>
     </item>
     <item>
       <title>Oracle Database Pre-Auth RCE Exposes System Privileges</title>
@@ -215,6 +278,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Ubuntu Advises on Neat VNC Authentication and DoS Flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-advises-on-neat-vnc-authentication-and-dos-f7c0b6d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-advises-on-neat-vnc-authentication-and-dos-f7c0b6d0</guid>
+      <description><![CDATA[Released USN-9853-1, addressing Neat VNC vulnerabilities affecting 22.04, 24.04, and 26.04 LTS. CVE-2024-42458 permits authentication bypass via improper security type validation, while CVE-2026-42859 allows oversized RSA-AES keys to trigger crashes or potential arbitrary code execution, though only a denial-of-service PoC exists. Users should install the Ubuntu 22.04, 24.04, and 26.04 updates or apply the provided workarounds to mitigate the risks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:36:35 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9853-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>FortiWeb Authentication Bypass Enables Internal App Compromise</title>
       <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</guid>
@@ -231,6 +303,24 @@
       <pubDate>Wed, 16 Dec 2026 16:00:03 GMT</pubDate>
       <source url="https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz">Wiz Research</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Edge Addresses Chromium CVE-2026-134401 Input Validation</title>
+      <link>https://secubuzz.com/news/microsoft-edge-addresses-chromium-cve-2026-134401-f5bde6f0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-edge-addresses-chromium-cve-2026-134401-f5bde6f0</guid>
+      <description><![CDATA[Microsoft Edge incorporated a patch for Chromium CVE-2026-134401, an improper input validation flaw. The flaw could allow attackers to supply malformed input that bypasses validation, potentially leading to unexpected behavior or denial of service, though no active exploitation has been reported. Users should update to the latest Microsoft Edge release or apply the corresponding Chromium patch to mitigate the vulnerability.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Edge Fixes Chromium CVE-2026-126882 Information Leak</title>
+      <link>https://secubuzz.com/news/microsoft-edge-fixes-chromium-cve-2026-126882-info-43fd11a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-edge-fixes-chromium-cve-2026-126882-info-43fd11a2</guid>
+      <description><![CDATA[Microsoft Edge incorporated a fix for Chromium CVE-2026-126882, an information-leak vulnerability. The flaw could expose sensitive data through improper handling of internal state, potentially revealing user information, though no active exploitation has been observed. Users should update to the latest Microsoft Edge version or apply the Chromium patch to eliminate the data exposure risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Cisco VPN Web Server Buffer Overflow Enables Remote Code</title>
@@ -267,6 +357,15 @@
       <pubDate>Wed, 16 Dec 2026 15:53:44 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-8549-2">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Operation Fake Badge Phishes Israelis with Fake Police Lures</title>
+      <link>https://secubuzz.com/news/operation-fake-badge-phishes-israelis-with-fake-po-fa93c8f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/operation-fake-badge-phishes-israelis-with-fake-po-fa93c8f7</guid>
+      <description><![CDATA[The "Operation Fake Badge" phishing campaign targets Israeli users, employing fake police lures and a legitimate Remote Management Tool as payload. The attack blends with typical enterprise operations, using social engineering to deliver the RMM tool and potentially enable remote system takeover. Security teams should verify RMM tool authenticity, enforce least privilege, and monitor for suspicious remote sessions.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:48:55 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover">Dark Reading</source>
+      <category>General</category>
     </item>
     <item>
       <title>SANS Retires Dean Johannes Ullrich</title>
@@ -357,105 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 15:16:11 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html">The Hacker News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Google Advises Patching Chrome Desktop Vulnerabilities</title>
-      <link>https://secubuzz.com/news/google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca</guid>
-      <description><![CDATA[Google flagged weaknesses in Chrome Stable Channel Desktop before 159.0.8154.107/.108 on Windows/Mac and before 159.0.8154.107 on Linux, which could allow arbitrary code execution. The issues arise from improper sandbox process handling, enabling privilege escalation within the browser. Users should install the latest Chrome update or apply the patch, and administrators must review the advisory for remediation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:14:30 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Oracle Issues Vulnerability Advisory for Multiple Products</title>
-      <link>https://secubuzz.com/news/oracle-issues-vulnerability-advisory-for-multiple-408ce8a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oracle-issues-vulnerability-advisory-for-multiple-408ce8a6</guid>
-      <description><![CDATA[Oracle disclosed vulnerabilities in Helidon, JD Edwards EnterpriseOne, Oracle AI Database, and other products, exposing potential exploitation across its cloud and on-premises offerings. The flaws lack a CVE ID but appear to arise from insufficient input validation and privilege escalation paths, potentially enabling unauthorized code execution. Oracle advises applying the latest patches and following vendor guidance to mitigate the risks.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:07:39 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SAP NetWeaver SAML Bypass Grants Superuser Access</title>
-      <link>https://secubuzz.com/news/sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3</guid>
-      <description><![CDATA[The CVE-2026-120017 SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP allows remote unauthenticated attackers to forge authentication responses. Exploitation enables attackers to assume any user identity, including SAP system super user and DDIC super user, granting full platform control. SAP has not yet released a patch; administrators should disable SAML authentication or apply vendor updates as soon as available.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:05:35 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Assessing Exposure Amid Growing CISA Vulnerability Catalog</title>
-      <link>https://secubuzz.com/news/assessing-exposure-amid-growing-cisa-vulnerability-bad657e1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/assessing-exposure-amid-growing-cisa-vulnerability-bad657e1</guid>
-      <description><![CDATA[Security teams confront a growing CISA Known Exploited Vulnerabilities catalog, increasing pressure to assess actual exposure today. RapidFort outlines that runtime visibility, continuous vulnerability intelligence, and container hardening enable prioritization of remediation efforts. Adopting these practices helps organizations identify which vulnerabilities affect their environments and proactively focus patching resources accordingly.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:00:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SolarWinds Observability CVE-2026-127241 Information Disclosure</title>
-      <link>https://secubuzz.com/news/solarwinds-observability-cve-2026-127241-informati-26290abe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/solarwinds-observability-cve-2026-127241-informati-26290abe</guid>
-      <description><![CDATA[SolarWinds disclosed an information-disclosure flaw in Observability Kubernetes Collector versions up to 5.3.0, identified as CVE-2026-127241, allowing attackers to retrieve sensitive data. The vulnerability stems from inadequate authentication checks on the collector’s API endpoints, enabling unauthenticated read access to configuration and telemetry information. SolarWinds recommends applying the patch, disabling the exposed endpoints, and following vendor guidance to secure the environment.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:55:15 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>NIST Updates Privacy Framework Amid AI Adoption</title>
-      <link>https://secubuzz.com/news/nist-updates-privacy-framework-amid-ai-adoption-df5110d8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nist-updates-privacy-framework-amid-ai-adoption-df5110d8</guid>
-      <description><![CDATA[NIST has revised its privacy framework to address risks introduced by rapid AI adoption. The update expands guidance on data handling, model transparency, and user consent to mitigate emerging privacy threats. Organizations should review the new framework and align internal policies to comply with the updated standards, ensuring audit readiness.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:46:24 GMT</pubDate>
-      <source url="https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Czech PM Blames Security Failures for Ministry Breach</title>
-      <link>https://secubuzz.com/news/czech-pm-blames-security-failures-for-ministry-bre-2e87d906</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/czech-pm-blames-security-failures-for-ministry-bre-2e87d906</guid>
-      <description><![CDATA[The Czech Prime Minister attributed a recent cyberattack on the Interior Ministry to systemic security failures that had persisted for years. The attack, which occurred last week, potentially exposed sensitive internal data, disrupted governmental operations, and highlighted critical infrastructure vulnerabilities. Investigations are underway to assess the breach scope, identify exploited weaknesses, and implement remedial security controls.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:45:00 GMT</pubDate>
-      <source url="https://therecord.media/czech-republic-cyberattack-babis">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Broadcom Enhances TrueSource with Risk-Based Vulnerability Management</title>
-      <link>https://secubuzz.com/news/broadcom-enhances-truesource-with-risk-based-vulne-c05dec31</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-enhances-truesource-with-risk-based-vulne-c05dec31</guid>
-      <description><![CDATA[Broadcom announced new continuous security capabilities for TrueSource Data Services, covering Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ. The enhancements provide real-time risk scoring, automated patch prioritization, and 24×7 engineer support to reduce exposure to open-source vulnerabilities. Security teams should integrate TrueSource’s risk engine into their CI/CD pipelines and monitor alerts for critical open-source components.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:33:20 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>FortiWeb Admin Compromise via CVE-2026-142383 Exploit</title>
-      <link>https://secubuzz.com/news/fortiweb-admin-compromise-via-cve-2026-142383-expl-e71b525a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-admin-compromise-via-cve-2026-142383-expl-e71b525a</guid>
-      <description><![CDATA[Hackers exploit CVE-2026-142383 in FortiWeb to plant admin accounts, steal TLS keys, and pivot internally. The flaw allows authenticated remote code execution via malformed configuration files, enabling privilege escalation and credential theft. Fortinet released a patch in the same update; administrators should apply the latest firmware and enforce least-privilege access controls.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:22:28 GMT</pubDate>
-      <source url="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Beta 161 Released for iOS</title>
-      <link>https://secubuzz.com/news/chrome-beta-161-released-for-ios-3ab2df39</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-beta-161-released-for-ios-3ab2df39</guid>
-      <description><![CDATA[Google Chrome released Beta 161 (161.0.8219.5) for iOS, expanding the beta channel for mobile users. The update includes a partial list of changes available in the Git log, with bug reporting encouraged through the filing system. Users should install the new beta via the App Store when it becomes available and report any issues to maintain stability.]]></description>
-      <pubDate>Wed, 16 Dec 2026 14:13:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9222-2: rsync regression</title>
-      <link>https://secubuzz.com/news/usn-9222-2-rsync-regression-eedb3752</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9222-2-rsync-regression-eedb3752</guid>
-      <description><![CDATA[USN-9222-1 fixed vulnerabilities in rsync. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.]]></description>
-      <pubDate>Wed, 16 Dec 2026 13:55:47 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9222-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

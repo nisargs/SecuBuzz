@@ -1819,33 +1819,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-97383",
-    "cveID": "CVE-2026-97383",
-    "slug": "cve-2026-97383",
-    "vendor": "Pip",
-    "product": "AbstractIntegratedModule",
-    "name": "AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-532",
-    "ransomware": false,
-    "description": "- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: - Vulnerability — auth token logged in plaintext in specific edge Cases during production (line 5929) CONFIRMED: print(f'|| Authenticating agent: {agent_id} with token: {token}') logger.info(f\"[==] Authenticating agent: {agent_id} with token: {token}\") Both stdout AND log file...",
-    "requiredAction": "Upgrade AbstractIntegratedModule to version 0.8.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fph3-ppxq-vg3g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97383"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-136858",
     "slug": "cve-2026-136858",
     "vendor": "JetBrains",
