@@ -11,6 +11,69 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee",
+    "title": "RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update",
+    "summary": "An update for 389-ds-base is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116552",
+    "publishedAt": "2026-12-16T11:08:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116552-critical-389-ds-base-security-bug",
+      "article-931a7eee",
+      "931a7eee",
+      "rhsa-2026-116552-critical-389-ds-base-security-bug-2ef152",
+      "rhsa-2026-116552-critical-389-ds-base-security-bug-fix-and-e"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-update-for-389-ds-base-d2d551bb",
+    "title": "Red Hat Issues Critical Update for 389-ds-base",
+    "summary": "Red Hat released a critical update for 389-ds-base on RHEL 10.2 EUS, fixing multiple security flaws. The patch addresses high-severity CVEs with CVSS scores up to 9.0, preventing remote code execution and privilege escalation. Red Hat advises installing RHSA-2026:116551 immediately via standard update channels to mitigate risk; no workarounds are available.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116551",
+    "publishedAt": "2026-12-16T11:08:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-update-for-389-ds-base",
+      "article-d2d551bb",
+      "d2d551bb",
+      "red-hat-issues-critical-update-for-389-ds-base-2ef152"
+    ]
+  },
+  {
+    "slug": "trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7",
+    "title": "Trend Micro Breach via NemesIIS Vulnerability Exposes Partner Credentials",
+    "summary": "Trend Micro’s partner portal was compromised when attackers exploited the NemesIIS vulnerability (CVE-2026-142748), gaining access to usernames, passwords, and personal data. The exfiltration exposed partners’ first and last names, company affiliations, email addresses, and login credentials, with storage encryption status unknown. Trend Micro urges immediate application of IIS patches and continuous monitoring for anomalous activity, offering no specific workaround.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+    "publishedAt": "2026-12-16T11:04:57.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [
+      {
+        "source": "The Record",
+        "sourceUrl": "https://therecord.media/trend-micro-nemesiis-breach"
+      }
+    ],
+    "aliases": [
+      "trend-micro-breach-via-nemesiis-vulnerability-expo",
+      "article-25a1e7b7",
+      "25a1e7b7",
+      "trend-micro-breach-via-nemesiis-vulnerability-expo-5b6440",
+      "trend-micro-breach-via-nemesiis-vulnerability-exposes-partne"
+    ]
+  },
+  {
     "slug": "red-hat-releases-openssh-security-update-5e9c93f8",
     "title": "Red Hat Releases Openssh Security Update",
     "summary": "Red Hat released a security update for OpenSSH on RHEL 10.2 EUS, addressing multiple vulnerabilities identified by CVE references. The flaws involve authentication bypass and privilege escalation, with CVSS scores indicating high severity, and include a buffer overflow in SSH protocol handling. Red Hat recommends applying the update immediately to mitigate potential exploitation.",
@@ -26,6 +89,27 @@ export const news: NewsBrief[] = [
       "article-5e9c93f8",
       "5e9c93f8",
       "red-hat-releases-openssh-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460",
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "publishedAt": "2026-12-16T10:24:02.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta",
+      "article-71b34460",
+      "71b34460",
+      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-6b61b0",
+      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privi"
     ]
   },
   {
@@ -680,6 +764,27 @@ export const news: NewsBrief[] = [
       "2bf6edd8",
       "mitel-releases-hardening-script-against-active-awv-4ce904",
       "mitel-releases-hardening-script-against-active-awv-exploits"
+    ]
+  },
+  {
+    "slug": "microsoft-confirms-worm-exploits-nemesiis-vulnerab-cf278036",
+    "title": "Microsoft Confirms Worm Exploits NemesIIS Vulnerability",
+    "summary": "Microsoft confirmed that a self-spreading worm exploits the NemesIIS flaw (CVE-2026-142748) to propagate across vulnerable IIS servers. The worm leverages the critical vulnerability to achieve automated lateral movement, potentially compromising multiple web servers in a single infection. Microsoft urges administrators to apply the latest security updates for IIS and monitor for abnormal traffic; no workaround is available.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/nemesiis-autohunt",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-confirms-worm-exploits-nemesiis-vulnerab",
+      "article-cf278036",
+      "cf278036",
+      "microsoft-confirms-worm-exploits-nemesiis-vulnerab-68c762",
+      "microsoft-confirms-worm-exploits-nemesiis-vulnerability"
     ]
   },
   {
@@ -9423,98 +9528,6 @@ export const news: NewsBrief[] = [
       "article-12e5a178",
       "12e5a178",
       "small-businesses-adopt-low-code-soar-platforms-651537"
-    ]
-  },
-  {
-    "slug": "top-soar-tools-for-small-businesses-2027-3a5c9f87",
-    "title": "Top SOAR Tools for Small Businesses 2027",
-    "summary": "The article reviews ten no-code and low-code SOAR platforms that have become accessible to small businesses in 2027. These solutions automate repetitive response tasks, enrich alerts, and quarantine threats without requiring dedicated security engineers or extensive playbook development. Organizations should evaluate pricing, integration capabilities, and vendor support before adopting a platform to ensure alignment with existing security workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-small-businesses-2027/",
-    "publishedAt": "2026-12-11T07:37:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-soar-tools-for-small-businesses-2027",
-      "article-3a5c9f87",
-      "3a5c9f87",
-      "top-soar-tools-for-small-businesses-2027-3461b7"
-    ]
-  },
-  {
-    "slug": "top-siem-solutions-address-indian-security-and-reg-ebaa385b",
-    "title": "Top SIEM Solutions Address Indian Security and Regulatory Requirements",
-    "summary": "Regulatory mandates including CERT-In six-hour incident reporting and the Digital Personal Data Protection Act drive SIEM adoption across Indian organizations. Security Information and Event Management systems aggregate logs from enterprise and government bodies to monitor a rapidly digitizing economy. Security teams utilize top SIEM tools to fulfill log-retention expectations and respond efficiently to targeted threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-indian-businesses-in-2027/",
-    "publishedAt": "2026-12-11T07:34:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-siem-solutions-address-indian-security-and-reg",
-      "article-ebaa385b",
-      "ebaa385b",
-      "top-siem-solutions-address-indian-security-and-reg-47d45c",
-      "top-siem-solutions-address-indian-security-and-regulatory-re"
-    ]
-  },
-  {
-    "slug": "verimorph-shortens-credential-lifespan-to-minutes-77ae302b",
-    "title": "VERIMORPH Shortens Credential Lifespan to Minutes",
-    "summary": "VERIMORPH proposes an AI-driven framework that shortens stolen passwords and API keys to minutes during attacks in real-time. By dynamically reducing secret lifetimes as threat levels rise, it limits attackers’ exploitation window and mitigates credential reuse. The research paper by Dr. Isuru Senarath outlines integration into existing identity management systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
-    "publishedAt": "2026-12-11T07:30:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "verimorph-shortens-credential-lifespan-to-minutes",
-      "article-77ae302b",
-      "77ae302b",
-      "verimorph-shortens-credential-lifespan-to-minutes-2eeacb"
-    ]
-  },
-  {
-    "slug": "siem-tool-pricing-comparison-2027-af62d3b6",
-    "title": "SIEM Tool Pricing Comparison 2027",
-    "summary": "The comparison examines ten SIEM platforms, highlighting how data ingestion volume, retention, and compute pricing models drive total cost of ownership. Tiered feature sets, premium support, and integrated SOAR modules can cause significant bill variations even for similar headline rates. Decision makers should model realistic log volumes and evaluate support options to avoid unexpected cost spikes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/siem-tools-pricing-comparison-2027/",
-    "publishedAt": "2026-12-11T07:29:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "siem-tool-pricing-comparison-2027",
-      "article-af62d3b6",
-      "af62d3b6",
-      "siem-tool-pricing-comparison-2027-2853e9"
-    ]
-  },
-  {
-    "slug": "thai-leader-s-iphone-targeted-by-persistent-spywar-35140999",
-    "title": "Thai Leader’s iPhone Targeted by Persistent Spyware",
-    "summary": "iPhone of Thai opposition leader Natthaphong Ruengpanyawut was compromised by Paragon spyware. The spyware, designed to survive reboots and iOS updates, enabled message theft and persisted across multiple attacks between February and June, indicating advanced persistence capabilities.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-    "publishedAt": "2026-12-11T07:19:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thai-leader-s-iphone-targeted-by-persistent-spywar",
-      "article-35140999",
-      "35140999",
-      "thai-leader-s-iphone-targeted-by-persistent-spywar-5cb449",
-      "thai-leader-s-iphone-targeted-by-persistent-spyware"
     ]
   }
 ];

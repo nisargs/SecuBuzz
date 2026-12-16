@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:48:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:47:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee</guid>
+      <description><![CDATA[An update for 389-ds-base is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:08:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116552">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Update for 389-ds-base</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-389-ds-base-d2d551bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-389-ds-base-d2d551bb</guid>
+      <description><![CDATA[Red Hat released a critical update for 389-ds-base on RHEL 10.2 EUS, fixing multiple security flaws. The patch addresses high-severity CVEs with CVSS scores up to 9.0, preventing remote code execution and privilege escalation. Red Hat advises installing RHSA-2026:116551 immediately via standard update channels to mitigate risk; no workarounds are available.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:08:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116551">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Trend Micro Breach via NemesIIS Vulnerability Exposes Partner Credentials</title>
+      <link>https://secubuzz.com/news/trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7</guid>
+      <description><![CDATA[Trend Micro’s partner portal was compromised when attackers exploited the NemesIIS vulnerability (CVE-2026-142748), gaining access to usernames, passwords, and personal data. The exfiltration exposed partners’ first and last names, company affiliations, email addresses, and login credentials, with storage encryption status unknown. Trend Micro urges immediate application of IIS patches and continuous monitoring for anomalous activity, offering no specific workaround.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:04:57 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Red Hat Releases Openssh Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-openssh-security-update-5e9c93f8</link>
@@ -15,6 +42,15 @@
       <pubDate>Wed, 16 Dec 2026 10:35:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:116535">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
+      <link>https://secubuzz.com/news/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460</guid>
+      <description><![CDATA[Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:24:02 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Issues Xorg-x11-Server Security Update</title>
@@ -323,6 +359,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Microsoft Confirms Worm Exploits NemesIIS Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-confirms-worm-exploits-nemesiis-vulnerab-cf278036</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-confirms-worm-exploits-nemesiis-vulnerab-cf278036</guid>
+      <description><![CDATA[Microsoft confirmed that a self-spreading worm exploits the NemesIIS flaw (CVE-2026-142748) to propagate across vulnerable IIS servers. The worm leverages the critical vulnerability to achieve automated lateral movement, potentially compromising multiple web servers in a single infection. Microsoft urges administrators to apply the latest security updates for IIS and monitor for abnormal traffic; no workaround is available.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/nemesiis-autohunt">The Record</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Libreswan Update for RHEL 9.2 SAP</title>
       <link>https://secubuzz.com/news/libreswan-update-for-rhel-9-2-sap-7084fb79</link>
       <guid isPermaLink="true">https://secubuzz.com/news/libreswan-update-for-rhel-9-2-sap-7084fb79</guid>
@@ -410,51 +455,6 @@
       <description><![CDATA[Google Chrome’s Extended Stable channel released 156.0.8078.157 for Windows and Mac, fixing critical CVE-2026-121035 that could allow remote code execution via malformed rendering data. The update also patches eight high-severity bugs (CVE-2026-121052, CVE-2026-121083, CVE-2026-121118, CVE-2026-147884, CVE-2026-147895, CVE-2026-148009, CVE-2026-148081, CVE-2026-147986) involving memory corruption and privilege escalation. Users should install the update via the standard channel; no workarounds are needed.]]></description>
       <pubDate>Tue, 15 Dec 2026 21:49:57 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Stable Channel Updated with 236 Security Fixes</title>
-      <link>https://secubuzz.com/news/chrome-stable-channel-updated-with-236-security-fi-14c2cea0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-channel-updated-with-236-security-fi-14c2cea0</guid>
-      <description><![CDATA[Google Chrome released a 159.0.8154.107/108 update for Windows, Mac, and Linux, adding 236 security fixes. The update patches critical use-after-free flaws in the Tint rendering engine, CVE-2026-153134 and CVE-2026-153207, which could enable memory corruption and remote code execution. Users should install the new release immediately; no additional workarounds are required.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:49:52 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows</title>
-      <link>https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d</guid>
-      <description><![CDATA[Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:25:43 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI</title>
-      <link>https://secubuzz.com/news/cve-2026-151630-improper-preservation-of-per-user-312150b9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151630-improper-preservation-of-per-user-312150b9</guid>
-      <description><![CDATA[Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:25:30 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Loom for AWS: Nine Authorization and SSRF Flaws</title>
-      <link>https://secubuzz.com/news/loom-for-aws-nine-authorization-and-ssrf-flaws-0aff1b03</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/loom-for-aws-nine-authorization-and-ssrf-flaws-0aff1b03</guid>
-      <description><![CDATA[Loom for AWS had nine authorization, authentication, and SSRF flaws that could let attackers bypass access controls and redirect internal requests. The flaws arise from inadequate input validation in request routing, enabling privilege escalation and potential data exfiltration; no public exploit exists. AWS advises upgrading to Loom 1.10.3 or later, which contains the fixes, and reviewing IAM policies for least-privilege.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:25:13 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/">AWS Security Bulletins</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AWS Media Resource Manager Auth Bypass Vulnerabilities Exposed</title>
-      <link>https://secubuzz.com/news/aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8</guid>
-      <description><![CDATA[AWS flagged privilege-escalation flaws in Media Resource Manager pre-1.0.4. CVE-2026-151562 lets authenticated users change profile attributes to gain admin rights, CVE-2026-152803 allows unauthenticated actors to forge Cognito tokens for admin access, and CVE-2026-152804 reveals missing checks in API handlers that could expose workstations. Upgrade to Media Resource Manager 1.0.4 or later and apply patches; no workarounds are documented.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:24:53 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
     </item>
   </channel>
