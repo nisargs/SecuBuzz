@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:50:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:48:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ubuntu Fixes Multiple Wget Credential and Resource Abuse Bugs</title>
+      <link>https://secubuzz.com/news/ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9</guid>
+      <description><![CDATA[Ubuntu patched three Wget bugs that leaked credentials, allowed arbitrary host connections, and enabled FTP OPIE denial-of-service. CVE-2021-31879, CVE-2024-10524, and CVE-2026-16599 permit attackers to reuse Authorization headers across origins, exploit user-credential URLs, and exhaust FTP server resources, potentially exposing data or disrupting services. Security updates are available for all Ubuntu LTS releases; users should install them promptly.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:24:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9811-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Libreswan Update for RHEL 9.2 SAP</title>
       <link>https://secubuzz.com/news/libreswan-update-for-rhel-9-2-sap-7084fb79</link>
@@ -123,6 +132,15 @@
       <pubDate>Tue, 15 Dec 2026 21:24:53 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365</title>
+      <link>https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</guid>
+      <description><![CDATA[A flaw in Microsoft 365, dubbed SoftSeal, lets attackers chain four native features to forge emails from over 100 brands. The flaw allows creation of legitimate-looking messages that bypass authentication checks, potentially delivering phishing or malware to millions. Microsoft has issued a patch and recommends users enable multi-factor authentication and monitor outbound mail flows for anomalous activity.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:06:58 GMT</pubDate>
+      <source url="https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365">Dark Reading</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>USN-8685-2: bzip2 vulnerability</title>
@@ -323,6 +341,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat SSO 7.6 Update Addresses Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40</guid>
+      <description><![CDATA[Red Hat released a security update for Single Sign-On 7.6, addressing multiple vulnerabilities that could impact authentication services. The update is rated Important, but no CVE identifiers are disclosed, and no exploitation evidence is reported. Red Hat recommends applying the patch via the Customer Portal to mitigate potential authentication risks.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:17:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115640">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>PostgreSQL 15 Update Fixes Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f</guid>
+      <description><![CDATA[Red Enterprise Linux 9.8 Extended Update Support now offers a PostgreSQL 15 patch that fixes multiple security issues. The update is rated Important, with no CVE identifiers listed, and no active exploitation has been reported. Users should apply the update through the standard package manager to maintain database integrity regularly.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:15:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115030">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Apple Releases iPadOS 27.4 Beta</title>
       <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</guid>
@@ -413,49 +449,13 @@
       <category>General</category>
     </item>
     <item>
-      <title>RHSA-2026:112665: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:25:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112665">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115062: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:24:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115062">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115018: Important: fontforge security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115018-important-fontforge-security-upda-34930f27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115018-important-fontforge-security-upda-34930f27</guid>
-      <description><![CDATA[An update for fontforge is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:24:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115018">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115020: Important: freerdp security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115020-important-freerdp-security-update-f82cb078</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115020-important-freerdp-security-update-f82cb078</guid>
-      <description><![CDATA[An update for freerdp is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:23:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115020">Red Hat Security Advisories</source>
+      <title>RHSA-2026:113670: Critical: OpenShift Container Platform 4.22.26 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113670-critical-openshift-container-plat-1445d62e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113670-critical-openshift-container-plat-1445d62e</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.22.26 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:25:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113670">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Bex Supply Chain Attack Exfiltrates Secrets via GitHub Logs</title>
-      <link>https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38</guid>
-      <description><![CDATA[A supply-chain intrusion on bex-co/bex inserted credential-harvesting hooks into four CI scripts, exfiltrating secrets via GitHub Actions logs. Attackers modified the repo’s log-redaction logic, bypassing GitHub sanitization and exposing sensitive data publicly. Teams should audit CI configuration, remove malicious commits, and enforce stricter log-redaction or use private runners to stop leaks.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:22:43 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

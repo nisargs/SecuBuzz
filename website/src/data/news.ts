@@ -11,6 +11,29 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9",
+    "title": "Ubuntu Fixes Multiple Wget Credential and Resource Abuse Bugs",
+    "summary": "Ubuntu patched three Wget bugs that leaked credentials, allowed arbitrary host connections, and enabled FTP OPIE denial-of-service. CVE-2021-31879, CVE-2024-10524, and CVE-2026-16599 permit attackers to reuse Authorization headers across origins, exploit user-credential URLs, and exhaust FTP server resources, potentially exposing data or disrupting services. Security updates are available for all Ubuntu LTS releases; users should install them promptly.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9811-1",
+    "publishedAt": "2026-12-16T00:24:40.000Z",
+    "cves": [
+      "CVE-2021-31879",
+      "CVE-2024-10524",
+      "CVE-2026-16599"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-fixes-multiple-wget-credential-and-resource",
+      "article-6e8acfd9",
+      "6e8acfd9",
+      "ubuntu-fixes-multiple-wget-credential-and-resource-7e1887",
+      "ubuntu-fixes-multiple-wget-credential-and-resource-abuse-bug"
+    ]
+  },
+  {
     "slug": "libreswan-update-for-rhel-9-2-sap-7084fb79",
     "title": "Libreswan Update for RHEL 9.2 SAP",
     "summary": "Red Hat released an important security update for libreswan on RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities that could affect VPN traffic handling. The flaws involve improper input validation in the IPsec implementation, potentially enabling attackers to disrupt connections or gain elevated privileges. The patch is available through the RHEL update channels; administrators should apply it promptly.",
@@ -276,6 +299,25 @@ export const news: NewsBrief[] = [
       "c8cc61b8",
       "aws-media-resource-manager-auth-bypass-vulnerabili-155639",
       "aws-media-resource-manager-auth-bypass-vulnerabilities-expos"
+    ]
+  },
+  {
+    "slug": "softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955",
+    "title": "SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365",
+    "summary": "A flaw in Microsoft 365, dubbed SoftSeal, lets attackers chain four native features to forge emails from over 100 brands. The flaw allows creation of legitimate-looking messages that bypass authentication checks, potentially delivering phishing or malware to millions. Microsoft has issued a patch and recommends users enable multi-factor authentication and monitor outbound mail flows for anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+    "publishedAt": "2026-12-15T21:06:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "softseal-exploit-enables-mass-email-spoofing-via-m",
+      "article-24bc9955",
+      "24bc9955",
+      "softseal-exploit-enables-mass-email-spoofing-via-m-204e6d",
+      "softseal-exploit-enables-mass-email-spoofing-via-microsoft-3"
     ]
   },
   {
@@ -684,6 +726,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40",
+    "title": "Red Hat SSO 7.6 Update Addresses Multiple Vulnerabilities",
+    "summary": "Red Hat released a security update for Single Sign-On 7.6, addressing multiple vulnerabilities that could impact authentication services. The update is rated Important, but no CVE identifiers are disclosed, and no exploitation evidence is reported. Red Hat recommends applying the patch via the Customer Portal to mitigate potential authentication risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115640",
+    "publishedAt": "2026-12-15T18:17:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-sso-7-6-update-addresses-multiple-vulnerab",
+      "article-c6d7ca40",
+      "c6d7ca40",
+      "red-hat-sso-7-6-update-addresses-multiple-vulnerab-2ef0e2",
+      "red-hat-sso-7-6-update-addresses-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f",
+    "title": "PostgreSQL 15 Update Fixes Multiple Vulnerabilities",
+    "summary": "Red Enterprise Linux 9.8 Extended Update Support now offers a PostgreSQL 15 patch that fixes multiple security issues. The update is rated Important, with no CVE identifiers listed, and no active exploitation has been reported. Users should apply the update through the standard package manager to maintain database integrity regularly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115030",
+    "publishedAt": "2026-12-15T18:15:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "postgresql-15-update-fixes-multiple-vulnerabilitie",
+      "article-49fc214f",
+      "49fc214f",
+      "postgresql-15-update-fixes-multiple-vulnerabilitie-2ef0cb",
+      "postgresql-15-update-fixes-multiple-vulnerabilities"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
     "title": "Apple Releases iPadOS 27.4 Beta",
     "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
@@ -868,6 +948,44 @@ export const news: NewsBrief[] = [
       "article-84d2202f",
       "84d2202f",
       "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113670-critical-openshift-container-plat-1445d62e",
+    "title": "RHSA-2026:113670: Critical: OpenShift Container Platform 4.22.26 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.22.26 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113670",
+    "publishedAt": "2026-12-15T16:25:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113670-critical-openshift-container-plat",
+      "article-1445d62e",
+      "1445d62e",
+      "rhsa-2026-113670-critical-openshift-container-plat-2eeff9",
+      "rhsa-2026-113670-critical-openshift-container-platform-4-22-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115057-important-webkit2gtk3-security-up-b44b63a9",
+    "title": "RHSA-2026:115057: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115057",
+    "publishedAt": "2026-12-15T16:25:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115057-important-webkit2gtk3-security-up",
+      "article-b44b63a9",
+      "b44b63a9",
+      "rhsa-2026-115057-important-webkit2gtk3-security-up-2ef0cb",
+      "rhsa-2026-115057-important-webkit2gtk3-security-update"
     ]
   },
   {
@@ -1305,6 +1423,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-issues-security-advisory-for-multiple-os-ver-0163c9ab",
+    "title": "Apple Issues Security Advisory for Multiple OS Versions",
+    "summary": "Apple released advisory AV26-1266, noting vulnerabilities in iOS, iPadOS, MacOS (Golden Gate, Tahoe, Sequoia), Safari, tvOS, visionOS, watchOS, and XcodeOS. The advisory does not provide CVE identifiers or exploitation details, but recommends applying updates as they become available. Administrators should monitor Apple Support for patch releases and update affected devices promptly to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
+    "publishedAt": "2026-12-15T15:55:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-issues-security-advisory-for-multiple-os-ver",
+      "article-0163c9ab",
+      "0163c9ab",
+      "apple-issues-security-advisory-for-multiple-os-ver-337e94",
+      "apple-issues-security-advisory-for-multiple-os-versions"
+    ]
+  },
+  {
     "slug": "rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed",
     "title": "RHSA-2026:115174: Important: kernel-rt security update",
     "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1366,6 +1503,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "north-korea-hackers-spread-ottercandy-via-maliciou-21c41cda",
+    "title": "North Korea Hackers Spread OtterCandy via Malicious Git Projects",
+    "summary": "North Korea-linked actors are distributing OtterCandy, a credential-stealing tool, through fake coding assignments and deceptive website prompts. Infected developers need only run 'git status' on a downloaded project to trigger the malware, which grants attackers remote access. Security teams should block malicious repositories, enforce code-review policies, and monitor for unauthorized remote connections to mitigate the threat.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/malicious-git-projects/",
+    "publishedAt": "2026-12-15T15:29:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "north-korea-hackers-spread-ottercandy-via-maliciou",
+      "article-21c41cda",
+      "21c41cda",
+      "north-korea-hackers-spread-ottercandy-via-maliciou-533ff7",
+      "north-korea-hackers-spread-ottercandy-via-malicious-git-proj"
+    ]
+  },
+  {
     "slug": "cloud-trust-risks-outweigh-credential-rotation-b615824b",
     "title": "Cloud Trust Risks Outweigh Credential Rotation",
     "summary": "The HCP Terraform security incident exposes risks in cloud environments that trust external CI/CD platforms to issue credentials. Credential rotation alone fails to address compromised federated trust relationships, allowing persistent unauthorized access despite key revocation. Organizations must investigate, restrict, and revoke federated trust relationships to mitigate supply chain credential abuse.",
@@ -1381,6 +1537,24 @@ export const news: NewsBrief[] = [
       "article-b615824b",
       "b615824b",
       "cloud-trust-risks-outweigh-credential-rotation-2384da"
+    ]
+  },
+  {
+    "slug": "malicious-vsx-extensions-use-ethereum-for-c2-58f5fb83",
+    "title": "Malicious VSX Extensions Use Ethereum for C2",
+    "summary": "Malicious Open VSX Solidity extensions used Ethereum smart contracts as command-and-control channels, targeting developers who install them. The extensions embed JPEG-based Trojans that load directly into memory, exploiting VSX’s lack of sandboxing to achieve code execution without user interaction. Security teams should audit VSX extension sources, block Solidity packages, and apply the latest VSX platform updates enforcing stricter binary validation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "publishedAt": "2026-12-15T15:00:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malicious-vsx-extensions-use-ethereum-for-c2",
+      "article-58f5fb83",
+      "58f5fb83",
+      "malicious-vsx-extensions-use-ethereum-for-c2-261044"
     ]
   },
   {
@@ -9400,189 +9574,6 @@ export const news: NewsBrief[] = [
       "4cbbf263",
       "imagemagick-vulnerabilities-allow-file-deletion-do-7e2455",
       "imagemagick-vulnerabilities-allow-file-deletion-dos-auth-byp"
-    ]
-  },
-  {
-    "slug": "linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee",
-    "title": "Linux TCP/IP Bugs Enable Local Privilege Escalation",
-    "summary": "Two Linux kernel TCP/IP flaws allow local users to gain root on unpatched systems without requiring a user namespace. The bugs arise from improper handling of network packet processing, enabling privilege escalation without a user namespace; exploits are publicly available. Kernel maintainers have merged fixes into mainline; administrators should update to the latest kernel to mitigate.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-    "publishedAt": "2026-12-10T16:23:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-tcp-ip-bugs-enable-local-privilege-escalatio",
-      "article-98b277ee",
-      "98b277ee",
-      "linux-tcp-ip-bugs-enable-local-privilege-escalatio-14c169",
-      "linux-tcp-ip-bugs-enable-local-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "apache-http-2-flaw-enables-unauthenticated-code-ex-17f31e3b",
-    "title": "Apache HTTP/2 Flaw Enables Unauthenticated Code Execution",
-    "summary": "Apache HTTP Server versions 2.4.17 through 2.4.71 contain a flaw that permits unauthenticated code execution via HTTP/2. CVE-2026-137827 exploits a missing authentication check during HTTP/2 hostname resolution, enabling remote attackers to run arbitrary code without credentials. Apache released version 2.4.72 on December 9, 2026; administrators should upgrade immediately to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/",
-    "publishedAt": "2026-12-10T16:09:47.000Z",
-    "cves": [
-      "CVE-2026-137827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-http-2-flaw-enables-unauthenticated-code-ex",
-      "article-17f31e3b",
-      "17f31e3b",
-      "apache-http-2-flaw-enables-unauthenticated-code-ex-6c320e",
-      "apache-http-2-flaw-enables-unauthenticated-code-execution"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112863-important-gdm-security-update-44ffe16e",
-    "title": "RHSA-2026:112863: Important: gdm security update",
-    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112863",
-    "publishedAt": "2026-12-10T16:00:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112863-important-gdm-security-update",
-      "article-44ffe16e",
-      "44ffe16e",
-      "rhsa-2026-112863-important-gdm-security-update-2eef8c"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-exchange-denial-of-service-cve-02fdde8a",
-    "title": "Microsoft Addresses Exchange Denial-of-Service CVE",
-    "summary": "Microsoft released a cumulative update for Exchange Subscription Edition that mitigates CVE-2026-132577, a denial-of-service flaw affecting server availability. The vulnerability permits attackers to trigger a crash via malformed requests, resulting in a temporary service outage without code execution. Microsoft advises installing the cumulative update and monitoring for abnormal traffic patterns to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-exchange-denial-of-service-cve",
-      "article-02fdde8a",
-      "02fdde8a",
-      "microsoft-addresses-exchange-denial-of-service-cve-1fcf9f"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-spoofing-vulnerability-cve-2026-44b79336",
-    "title": "Microsoft Exchange Spoofing Vulnerability CVE-2026-132578",
-    "summary": "CVE-2026-132578 is a spoofing flaw in Microsoft Exchange Server that lets attackers forge email headers to impersonate legitimate senders. The flaw stems from inadequate validation of the 'From' field during routing, enabling phishing or spoofed delivery without authentication. Microsoft released a cumulative update; admins should apply Exchange Subscription Edition Cumulative Update 1 and consult the FAQ for deployment guidance.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132578"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-spoofing-vulnerability-cve-2026",
-      "article-44b79336",
-      "44b79336",
-      "microsoft-exchange-spoofing-vulnerability-cve-2026-1fcf9f",
-      "microsoft-exchange-spoofing-vulnerability-cve-2026-132578"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-server-elevation-of-privilege-f-5493e83c",
-    "title": "Microsoft Exchange Server Elevation of Privilege Flaw CVE-2026-139917",
-    "summary": "Microsoft disclosed CVE-2026-139917, an Elevation of Privilege vulnerability affecting Microsoft Exchange Server deployments. The advisory provides no additional technical root cause, severity score, or exploitation status beyond the privilege escalation classification in the title. Microsoft added an FAQ on special circumstances for installing Exchange Subscription Edition Cumulative Update 1 and directs Exchange Server customers to the related Exchange Blog Post.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139917"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-server-elevation-of-privilege-f",
-      "article-5493e83c",
-      "5493e83c",
-      "microsoft-exchange-server-elevation-of-privilege-f-1fcc62",
-      "microsoft-exchange-server-elevation-of-privilege-flaw-cve-20"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-server-elevation-vulnerability-467c38f3",
-    "title": "Microsoft Exchange Server Elevation Vulnerability CVE-2026-139921",
-    "summary": "A CVE-2026-139921 elevation of privilege flaw exists in Microsoft Exchange Server. The flaw allows privileged escalation under specific conditions during installation of Exchange Subscription Edition Cumulative Update 1, potentially enabling attackers to gain higher access. Microsoft recommends applying the cumulative update and reviewing the FAQ for mitigation steps.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139921"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-server-elevation-vulnerability",
-      "article-467c38f3",
-      "467c38f3",
-      "microsoft-exchange-server-elevation-vulnerability-1fcc62",
-      "microsoft-exchange-server-elevation-vulnerability-cve-2026-1"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-elevation-of-privilege-vulnerab-5856efff",
-    "title": "Microsoft Exchange Elevation of Privilege Vulnerability CVE-2026-132570",
-    "summary": "Microsoft Exchange Server contains an elevation of privilege flaw that allows authenticated users to gain higher privileges on the server. The vulnerability, identified as CVE-2026-132570, exploits a flaw in the Exchange mailbox database access control logic. Microsoft recommends applying the latest cumulative update for Exchange Server; no work-arounds are available, and administrators should verify mailbox permissions.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132570"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-elevation-of-privilege-vulnerab",
-      "article-5856efff",
-      "5856efff",
-      "microsoft-exchange-elevation-of-privilege-vulnerab-1fcf9f",
-      "microsoft-exchange-elevation-of-privilege-vulnerability-cve-"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-information-disclosure-vulnerab-ef02f5e7",
-    "title": "Microsoft Exchange Information Disclosure Vulnerability CVE-2026-132571",
-    "summary": "Microsoft Exchange Server has an information disclosure flaw that permits authenticated users to read sensitive mailbox data. The flaw, CVE-2026-132571, arises from improper validation of mailbox access requests, exposing private messages. Microsoft advises applying the latest cumulative update; administrators should audit mailbox permissions, enforce least-privilege access, and monitor for anomalous access patterns.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
-    "publishedAt": "2026-12-10T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-132571"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-information-disclosure-vulnerab",
-      "article-ef02f5e7",
-      "ef02f5e7",
-      "microsoft-exchange-information-disclosure-vulnerab-1fcf9f",
-      "microsoft-exchange-information-disclosure-vulnerability-cve-"
     ]
   }
 ];
