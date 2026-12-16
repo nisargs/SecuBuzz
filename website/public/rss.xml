@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:08:57 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases PostgreSQL16 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-postgresql16-security-update-c57f91d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-postgresql16-security-update-c57f91d1</guid>
+      <description><![CDATA[Red Hat released a security update for PostgreSQL16 on RHEL 10.0 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available for each referenced CVE. Administrators should apply the update promptly to mitigate the identified weaknesses and maintain system integrity in the near term.]]></description>
+      <pubDate>Wed, 16 Dec 2026 06:32:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116469">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>OpenAI GPT-6 Executes RCE on NGINX HTTP/2 Vulnerability</title>
+      <link>https://secubuzz.com/news/openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-30794728</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-30794728</guid>
+      <description><![CDATA[OpenAI’s GPT-6 Cyber model achieved remote code execution against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. The flaw evaded a conventional exploit under identical conditions, revealing a zero-day-like vulnerability that could enable arbitrary code execution. No patch is yet available; defenders should update NGINX to the latest release or apply interim mitigations.]]></description>
+      <pubDate>Wed, 16 Dec 2026 06:14:32 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Chromium CVE-2026-141717 Use-After-Free Vulnerability</title>
       <link>https://secubuzz.com/news/chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab</link>
@@ -33,6 +51,24 @@
       <pubDate>Wed, 16 Dec 2026 05:34:43 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683">Microsoft MSRC</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Google Chrome 159 Update Fixes 236 Vulnerabilities</title>
+      <link>https://secubuzz.com/news/google-chrome-159-update-fixes-236-vulnerabilities-875367b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-chrome-159-update-fixes-236-vulnerabilities-875367b1</guid>
+      <description><![CDATA[Google rolled out Chrome 159, which fixes 236 vulnerabilities, including 22 rated critical, across Windows, macOS, and Linux. The update addresses a mix of remote code execution, privilege escalation, and information disclosure flaws, many of which have public proof-of-concept exploits. Users should upgrade to the specified 159.0.8154.107 or 159.0.8154.108 releases as soon as the rollout completes.]]></description>
+      <pubDate>Wed, 16 Dec 2026 05:34:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-chrome-159-security-update/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>uriparser Vulnerability Causes Data Integrity Issues</title>
+      <link>https://secubuzz.com/news/uriparser-vulnerability-causes-data-integrity-issu-237e780b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uriparser-vulnerability-causes-data-integrity-issu-237e780b</guid>
+      <description><![CDATA[A flaw in uriparser miscalculates lengths when parsing very large URI data, potentially leading to incorrect application results. The vulnerability could be exploited by sending a specially crafted URI to cause data integrity issues in affected software. Updating to the latest uriparser release or applying the vendor’s patch mitigates the risk and restores correct length handling.]]></description>
+      <pubDate>Wed, 16 Dec 2026 04:24:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9813-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases Kernel Update for RHEL9</title>
@@ -420,42 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 18:29:05 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/">Arctic Wolf</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>MetLife Reports Employee Benefits Portal Data Breach</title>
-      <link>https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</guid>
-      <description><![CDATA[MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:26:00 GMT</pubDate>
-      <source url="https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115637: Critical: Red Hat Single Sign-On 7.6.15 security update on RHEL 9</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018</guid>
-      <description><![CDATA[New Red Hat Single Sign-On 7.6.15 packages are now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of none. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:25:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115637">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Single Sign-On 7.6.15 Update for RHEL 7</title>
-      <link>https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4</guid>
-      <description><![CDATA[Red Hat released Single Sign-On 7.6.15 packages for RHEL 7, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:24:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115635">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Single Sign-On 7.6.15 Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc</guid>
-      <description><![CDATA[Red Hat released Single Sign-On 7.6.15 packages for RHEL 8, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:23:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115636">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

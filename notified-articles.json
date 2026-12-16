@@ -9301,5 +9301,12 @@
   "https://access.redhat.com/errata/RHSA-2026:115441",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
   "https://access.redhat.com/errata/RHSA-2026:114974",
-  "https://access.redhat.com/errata/RHSA-2026:112667"
+  "https://access.redhat.com/errata/RHSA-2026:112667",
+  "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/",
+  "https://access.redhat.com/errata/RHSA-2026:116469",
+  "https://cybersecuritynews.com/google-chrome-159-security-update/",
+  "https://ubuntu.com/security/notices/USN-9813-1",
+  "https://access.redhat.com/errata/RHSA-2026:115236",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918"
 ]

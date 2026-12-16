@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-postgresql16-security-update-c57f91d1",
+    "title": "Red Hat Releases PostgreSQL16 Security Update",
+    "summary": "Red Hat released a security update for PostgreSQL16 on RHEL 10.0 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available for each referenced CVE. Administrators should apply the update promptly to mitigate the identified weaknesses and maintain system integrity in the near term.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116469",
+    "publishedAt": "2026-12-16T06:32:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-postgresql16-security-update",
+      "article-c57f91d1",
+      "c57f91d1",
+      "red-hat-releases-postgresql16-security-update-2ef14f"
+    ]
+  },
+  {
+    "slug": "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-30794728",
+    "title": "OpenAI GPT-6 Executes RCE on NGINX HTTP/2 Vulnerability",
+    "summary": "OpenAI’s GPT-6 Cyber model achieved remote code execution against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. The flaw evaded a conventional exploit under identical conditions, revealing a zero-day-like vulnerability that could enable arbitrary code execution. No patch is yet available; defenders should update NGINX to the latest release or apply interim mitigations.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/",
+    "publishedAt": "2026-12-16T06:14:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab",
+      "article-30794728",
+      "30794728",
+      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-4fc881",
+      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerability"
+    ]
+  },
+  {
     "slug": "chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab",
     "title": "Chromium CVE-2026-141717 Use-After-Free Vulnerability",
     "summary": "Chromium's rendering engine contains a use-after-free flaw, identified as CVE-2026-141717, that could allow attackers to execute arbitrary code. The vulnerability arises when memory is freed before all references are cleared, potentially leading to memory corruption. Microsoft has not released a patch yet; users should monitor Chromium updates and apply any future security releases promptly.",
@@ -70,6 +107,43 @@ export const news: NewsBrief[] = [
       "article-85715470",
       "85715470",
       "chromium-use-after-free-cve-2026-141683-1fc1f8"
+    ]
+  },
+  {
+    "slug": "google-chrome-159-update-fixes-236-vulnerabilities-875367b1",
+    "title": "Google Chrome 159 Update Fixes 236 Vulnerabilities",
+    "summary": "Google rolled out Chrome 159, which fixes 236 vulnerabilities, including 22 rated critical, across Windows, macOS, and Linux. The update addresses a mix of remote code execution, privilege escalation, and information disclosure flaws, many of which have public proof-of-concept exploits. Users should upgrade to the specified 159.0.8154.107 or 159.0.8154.108 releases as soon as the rollout completes.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-chrome-159-security-update/",
+    "publishedAt": "2026-12-16T05:34:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-chrome-159-update-fixes-236-vulnerabilities",
+      "article-875367b1",
+      "875367b1",
+      "google-chrome-159-update-fixes-236-vulnerabilities-224ea0"
+    ]
+  },
+  {
+    "slug": "uriparser-vulnerability-causes-data-integrity-issu-237e780b",
+    "title": "uriparser Vulnerability Causes Data Integrity Issues",
+    "summary": "A flaw in uriparser miscalculates lengths when parsing very large URI data, potentially leading to incorrect application results. The vulnerability could be exploited by sending a specially crafted URI to cause data integrity issues in affected software. Updating to the latest uriparser release or applying the vendor’s patch mitigates the risk and restores correct length handling.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9813-1",
+    "publishedAt": "2026-12-16T04:24:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uriparser-vulnerability-causes-data-integrity-issu",
+      "article-237e780b",
+      "237e780b",
+      "uriparser-vulnerability-causes-data-integrity-issu-7e1880",
+      "uriparser-vulnerability-causes-data-integrity-issues"
     ]
   },
   {
@@ -1321,6 +1395,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-bd673dfb",
+    "title": "RHSA-2026:115236: Moderate: gcc security, bug fix, and enhancement update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115236",
+    "publishedAt": "2026-12-15T17:09:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and",
+      "article-bd673dfb",
+      "bd673dfb",
+      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-2ef0d3",
+      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-enhanceme"
+    ]
+  },
+  {
     "slug": "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-74ac18a5",
     "title": "RHSA-2026:112667: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
     "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -2028,6 +2121,48 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "microsoft-edge-resolves-upstream-chromium-flaw-cve-d03977c7",
+    "title": "Microsoft Edge Resolves Upstream Chromium Flaw CVE-2026-147988",
+    "summary": "Microsoft Edge and Google Chrome are affected by a security flaw in the Desktop component identified as CVE-2026-147988. Assigned originally by Chrome, the vulnerability compromises the desktop browser interface, though specific root cause details remain unarticulated in initial advisories. Security teams should update Chromium-based browsers including Microsoft Edge to the latest build to apply upstream fixes.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147988"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-edge-resolves-upstream-chromium-flaw-cve",
+      "article-d03977c7",
+      "d03977c7",
+      "microsoft-edge-resolves-upstream-chromium-flaw-cve-1fbf32",
+      "microsoft-edge-resolves-upstream-chromium-flaw-cve-2026-1479"
+    ]
+  },
+  {
+    "slug": "microsoft-edge-fixes-chromium-ui-misrepresentation-eb33355e",
+    "title": "Microsoft Edge Fixes Chromium UI Misrepresentation Bug CVE-2026-147918",
+    "summary": "Microsoft Edge and Google Chrome contain a UI misrepresentation vulnerability tracked as CVE-2026-147918 within the browser component. The security flaw originates in upstream Chromium code, creating potential opportunities for visual spoofing attacks against desktop end users. Defensive teams must deploy updated Microsoft Edge builds that ingest the underlying Google Chrome patch to resolve the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147918"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-edge-fixes-chromium-ui-misrepresentation",
+      "article-eb33355e",
+      "eb33355e",
+      "microsoft-edge-fixes-chromium-ui-misrepresentation-1fbf33",
+      "microsoft-edge-fixes-chromium-ui-misrepresentation-bug-cve-2"
     ]
   },
   {
@@ -9393,137 +9528,6 @@ export const news: NewsBrief[] = [
       "article-df23c5d2",
       "df23c5d2",
       "rhsa-2026-113216-important-gdm-security-update-2eefea"
-    ]
-  },
-  {
-    "slug": "ai-will-transform-cybersecurity-economics-by-2027-dcd776ac",
-    "title": "AI Will Transform Cybersecurity Economics by 2027",
-    "summary": "The article predicts that by 2027 AI will alter cyber attack economics, enabling attackers to sustain operations over extended periods. Traditional defensive models that rely on making attacks costly will become ineffective as autonomous systems adapt and persist without fatigue. Security teams must adopt real-time monitoring, automated threat response, and continuous strategy adaptation to counter AI-driven adversaries.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog-ja/the-era-of-machine-speed-8-predictions-for-ai-and-cybersecurity-in-2027/",
-    "publishedAt": "2026-12-10T21:30:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-will-transform-cybersecurity-economics-by-2027",
-      "article-dcd776ac",
-      "dcd776ac",
-      "ai-will-transform-cybersecurity-economics-by-2027-1a2482"
-    ]
-  },
-  {
-    "slug": "microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639",
-    "title": "Microsoft Advises Patch for Windows 10/11 Vulnerability",
-    "summary": "Microsoft issued advisory AV26-1260 for a vulnerability affecting Windows 10, 11, and Server 2016/2019/2022/2025 across multiple builds. The flaw, present before specific build numbers, could enable attackers to exploit unspecified weaknesses in the operating system. Microsoft recommends applying the latest cumulative updates or the specific patches listed to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
-    "publishedAt": "2026-12-10T20:44:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-advises-patch-for-windows-10-11-vulnerab",
-      "article-0ac7a639",
-      "0ac7a639",
-      "microsoft-advises-patch-for-windows-10-11-vulnerab-71afcd",
-      "microsoft-advises-patch-for-windows-10-11-vulnerability"
-    ]
-  },
-  {
-    "slug": "dna-blocks-replace-drives-for-ai-data-growth-63b22f1a",
-    "title": "DNA Blocks Replace Drives for AI Data Growth",
-    "summary": "Researchers propose using DNA blocks to replace traditional hard drives and magnetic tapes, addressing the storage demands of AI-driven data growth. DNA’s high density and durability offer enhanced security, as data encoded in synthetic strands resists tampering and environmental degradation. Implementation requires specialized synthesis, sequencing equipment, and robust error-correction protocols, but could dramatically reduce physical storage footprints.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-    "publishedAt": "2026-12-10T20:38:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dna-blocks-replace-drives-for-ai-data-growth",
-      "article-63b22f1a",
-      "63b22f1a",
-      "dna-blocks-replace-drives-for-ai-data-growth-6ca83d"
-    ]
-  },
-  {
-    "slug": "microsoft-outlines-perception-operationalization-i-bd3dde7b",
-    "title": "Microsoft Outlines Perception Operationalization in Five Steps",
-    "summary": "Microsoft published guidance on operationalizing Microsoft Perception from first alert to verified outcome for security operations centers. The guidance presents five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. Microsoft Security Blog describes this sequence as the method for deploying Perception and assessing operational results.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-    "publishedAt": "2026-12-10T20:37:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-outlines-perception-operationalization-i",
-      "article-bd3dde7b",
-      "bd3dde7b",
-      "microsoft-outlines-perception-operationalization-i-238ccb",
-      "microsoft-outlines-perception-operationalization-in-five-ste"
-    ]
-  },
-  {
-    "slug": "red-hat-openstack-python-webob-vulnerability-updat-72ae2924",
-    "title": "Red Hat OpenStack Python-Webob Vulnerability Update",
-    "summary": "Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113212",
-    "publishedAt": "2026-12-10T20:25:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-openstack-python-webob-vulnerability-updat",
-      "article-72ae2924",
-      "72ae2924",
-      "red-hat-openstack-python-webob-vulnerability-updat-2eefea",
-      "red-hat-openstack-python-webob-vulnerability-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113211-important-red-hat-openstack-platf-12442693",
-    "title": "RHSA-2026:113211: Important: Red Hat OpenStack Platform 16.2 (python-pyasn1) security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat OpenStack Platform 16.2 (Train). Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113211",
-    "publishedAt": "2026-12-10T20:24:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113211-important-red-hat-openstack-platf",
-      "article-12442693",
-      "12442693",
-      "rhsa-2026-113211-important-red-hat-openstack-platf-2eefea",
-      "rhsa-2026-113211-important-red-hat-openstack-platform-16-2-p"
-    ]
-  },
-  {
-    "slug": "microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5",
-    "title": "Microsoft Patches Exploited IIS Zero-Day Vulnerability",
-    "summary": "Microsoft issued an emergency out-of-band patch for a newly discovered critical IIS vulnerability that attackers exploited via a zero-day attack. The flaw permits unauthenticated remote code execution through the IIS web server by manipulating HTTP requests. Administrators should apply the update immediately or upgrade to the latest IIS release to eliminate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "publishedAt": "2026-12-10T20:18:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patches-exploited-iis-zero-day-vulnerabi",
-      "article-f78ac7e5",
-      "f78ac7e5",
-      "microsoft-patches-exploited-iis-zero-day-vulnerabi-163319",
-      "microsoft-patches-exploited-iis-zero-day-vulnerability"
     ]
   }
 ];
