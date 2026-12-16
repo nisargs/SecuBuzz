@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:44:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FortiWeb Authentication Bypass Enables Internal App Compromise</title>
+      <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</guid>
+      <description><![CDATA[Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:36:21 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>SANS Retires Dean Johannes Ullrich</title>
       <link>https://secubuzz.com/news/sans-retires-dean-johannes-ullrich-44ee9101</link>
@@ -62,12 +71,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
+      <link>https://secubuzz.com/news/new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6</guid>
+      <description><![CDATA[Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:16:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Google Advises Patching Chrome Desktop Vulnerabilities</title>
       <link>https://secubuzz.com/news/google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca</link>
       <guid isPermaLink="true">https://secubuzz.com/news/google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca</guid>
       <description><![CDATA[Google flagged weaknesses in Chrome Stable Channel Desktop before 159.0.8154.107/.108 on Windows/Mac and before 159.0.8154.107 on Linux, which could allow arbitrary code execution. The issues arise from improper sandbox process handling, enabling privilege escalation within the browser. Users should install the latest Chrome update or apply the patch, and administrators must review the advisory for remediation.]]></description>
       <pubDate>Wed, 16 Dec 2026 15:14:30 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Oracle Issues Vulnerability Advisory for Multiple Products</title>
+      <link>https://secubuzz.com/news/oracle-issues-vulnerability-advisory-for-multiple-408ce8a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/oracle-issues-vulnerability-advisory-for-multiple-408ce8a6</guid>
+      <description><![CDATA[Oracle disclosed vulnerabilities in Helidon, JD Edwards EnterpriseOne, Oracle AI Database, and other products, exposing potential exploitation across its cloud and on-premises offerings. The flaws lack a CVE ID but appear to arise from insufficient input validation and privilege escalation paths, potentially enabling unauthorized code execution. Oracle advises applying the latest patches and following vendor guidance to mitigate the risks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:07:39 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -78,6 +105,15 @@
       <pubDate>Wed, 16 Dec 2026 15:00:10 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>SolarWinds Observability CVE-2026-127241 Information Disclosure</title>
+      <link>https://secubuzz.com/news/solarwinds-observability-cve-2026-127241-informati-26290abe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/solarwinds-observability-cve-2026-127241-informati-26290abe</guid>
+      <description><![CDATA[SolarWinds disclosed an information-disclosure flaw in Observability Kubernetes Collector versions up to 5.3.0, identified as CVE-2026-127241, allowing attackers to retrieve sensitive data. The vulnerability stems from inadequate authentication checks on the collector’s API endpoints, enabling unauthenticated read access to configuration and telemetry information. SolarWinds recommends applying the patch, disabling the exposed endpoints, and following vendor guidance to secure the environment.]]></description>
+      <pubDate>Wed, 16 Dec 2026 14:55:15 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>NIST Updates Privacy Framework Amid AI Adoption</title>
@@ -224,6 +260,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Apache Tomcat WebDAV Flaws Enable Bypass and Crashes</title>
+      <link>https://secubuzz.com/news/apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba</guid>
+      <description><![CDATA[Apache disclosed vulnerabilities in Tomcat 9.0, 10.1, and 11.0 that let attackers bypass WebDAV controls, expose files, and crash Java applications. The flaws stem from improper WebDAV request validation and error handling, enabling unauthorized disclosure and denial-of-service. Apache recommends applying security updates, disabling WebDAV if unused, and monitoring for abnormal activity.]]></description>
+      <pubDate>Wed, 16 Dec 2026 12:26:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues mod_security Update for RHEL9</title>
       <link>https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</guid>
@@ -359,6 +404,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:116536: Important: xorg-x11-server security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-116536-important-xorg-x11-server-securit-71170408</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116536-important-xorg-x11-server-securit-71170408</guid>
+      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:15:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116536">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>QR Code Christmas Invites Spread Malware</title>
       <link>https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</link>
       <guid isPermaLink="true">https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</guid>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 09:25:54 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:116496">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Hackers Achieve Cloud Access in 3 Hours</title>
-      <link>https://secubuzz.com/news/ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d</guid>
-      <description><![CDATA[Microsoft reported that AI-powered attackers achieved privileged cloud access within three hours in multiple incidents targeting hundreds of organizations. The attacks leveraged automated reconnaissance and credential exploitation, enabling rapid elevation of privileges and bypassing standard security controls, with observed cases indicating active exploitation. Microsoft recommends enforcing MFA, monitoring privileged activity, and applying security hardening to mitigate such rapid compromise.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:51:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cloud-access-in-under-3-hours/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9815-1: dpkg vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9815-1-dpkg-vulnerability-c256cbc6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9815-1-dpkg-vulnerability-c256cbc6</guid>
-      <description><![CDATA[Thai Duong discovered that dpkg incorrectly handled the unpacking of 3.0 (quilt) source packages in certain circumstances. A malicious source package could exploit this issue to modify or remove arbitrary files through symlink traversal, leading to arbitrary file modification or removal.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:42:05 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9815-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Warns Ransomware Actors Exploit VMware Authentication Flaw</title>
-      <link>https://secubuzz.com/news/cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c</guid>
-      <description><![CDATA[Ransomware gangs are actively targeting an authentication bypass vulnerability within VMware Tools to compromise affected systems. The flaw enables threat actors to circumvent authentication mechanisms and establish unauthorized access during active attacks. CISA advises administrators to investigate networks for potential exploitation and implement recommended vendor mitigations immediately.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:29:14 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/">BleepingComputer</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>GitLab Patches Critical Image Processing Remote Code Execution</title>
-      <link>https://secubuzz.com/news/gitlab-patches-critical-image-processing-remote-co-24febe4c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-patches-critical-image-processing-remote-co-24febe4c</guid>
-      <description><![CDATA[GitLab issued emergency updates addressing a critical remote code execution flaw in its Exiftool integration. Tracked as CVE-2026-151084, the vulnerability enables attackers to execute arbitrary code on vulnerable servers by submitting specially crafted malicious images. Administrators of self-managed Community Edition and Enterprise Edition installations should upgrade immediately to remediate the vulnerability.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:20:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gitlab-exiftool-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>VMware vCenter Flaw Exploited by AI-Assisted Actors</title>
-      <link>https://secubuzz.com/news/vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33</guid>
-      <description><![CDATA[A threat actor cloned a public PoC and exploited a VMware vCenter flaw on November 29, five days after disclosure. The flaw permits remote code execution via type-confusion in the vCenter web interface, with a public PoC indicating active exploitation. VMware issued an urgent patch on December 1; admins should apply it immediately and disable exposed vCenter services.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:18:44 GMT</pubDate>
-      <source url="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online</title>
-      <link>https://secubuzz.com/news/critical-fortiweb-flaw-lets-hackers-bypass-login-a-e2354238</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-fortiweb-flaw-lets-hackers-bypass-login-a-e2354238</guid>
-      <description><![CDATA[A critical flaw in Fortinet’s FortiWeb web application firewall can let remote attackers bypass the login screen and run requests as an administrator without credentials. Fortinet disclosed CVE-2026-142383 on December 9, 2026, and gave it a severity score of 9.8 out of 10.]]></description>
-      <pubDate>Wed, 16 Dec 2026 08:04:18 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fortiweb-flaw-bypass-login/">Cyber Security News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

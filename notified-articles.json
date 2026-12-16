@@ -9381,5 +9381,12 @@
   "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
   "https://therecord.media/czech-republic-cyberattack-babis",
   "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html",
-  "https://ubuntu.com/security/notices/USN-9222-2"
+  "https://ubuntu.com/security/notices/USN-9222-2",
+  "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
+  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+  "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+  "https://access.redhat.com/errata/RHSA-2026:116536",
+  "https://access.redhat.com/errata/RHSA-2026:116485"
 ]

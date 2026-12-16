@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fortiweb-authentication-bypass-enables-internal-ap-b4dc6774",
+    "title": "FortiWeb Authentication Bypass Enables Internal App Compromise",
+    "summary": "Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+    "publishedAt": "2026-12-16T16:36:21.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortiweb-authentication-bypass-enables-internal-ap",
+      "article-b4dc6774",
+      "b4dc6774",
+      "fortiweb-authentication-bypass-enables-internal-ap-15f1fd",
+      "fortiweb-authentication-bypass-enables-internal-app-compromi"
+    ]
+  },
+  {
     "slug": "sans-retires-dean-johannes-ullrich-44ee9101",
     "title": "SANS Retires Dean Johannes Ullrich",
     "summary": "SANS Internet Storm Center announced the retirement of Dean Johannes Ullrich, marking the end of his 25-year leadership tenure within the organization. The announcement followed a brief handler-duty return by a former ISC handler, underscoring the community’s gratitude for his contributions. No security patches, vulnerabilities, or operational impacts are associated with this event; it is purely a ceremonial farewell.",
@@ -129,6 +150,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "publishedAt": "2026-12-16T15:16:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-pendlock-rust-backdoor-runs-only-on-attacker-a",
+      "article-abb8c7c6",
+      "abb8c7c6",
+      "new-pendlock-rust-backdoor-runs-only-on-attacker-a-658730",
+      "new-pendlock-rust-backdoor-runs-only-on-attacker-approved-co"
+    ]
+  },
+  {
     "slug": "google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca",
     "title": "Google Advises Patching Chrome Desktop Vulnerabilities",
     "summary": "Google flagged weaknesses in Chrome Stable Channel Desktop before 159.0.8154.107/.108 on Windows/Mac and before 159.0.8154.107 on Linux, which could allow arbitrary code execution. The issues arise from improper sandbox process handling, enabling privilege escalation within the browser. Users should install the latest Chrome update or apply the patch, and administrators must review the advisory for remediation.",
@@ -148,6 +188,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "oracle-issues-vulnerability-advisory-for-multiple-408ce8a6",
+    "title": "Oracle Issues Vulnerability Advisory for Multiple Products",
+    "summary": "Oracle disclosed vulnerabilities in Helidon, JD Edwards EnterpriseOne, Oracle AI Database, and other products, exposing potential exploitation across its cloud and on-premises offerings. The flaws lack a CVE ID but appear to arise from insufficient input validation and privilege escalation paths, potentially enabling unauthorized code execution. Oracle advises applying the latest patches and following vendor guidance to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
+    "publishedAt": "2026-12-16T15:07:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oracle-issues-vulnerability-advisory-for-multiple",
+      "article-408ce8a6",
+      "408ce8a6",
+      "oracle-issues-vulnerability-advisory-for-multiple-490b0b",
+      "oracle-issues-vulnerability-advisory-for-multiple-products"
+    ]
+  },
+  {
     "slug": "assessing-exposure-amid-growing-cisa-vulnerability-bad657e1",
     "title": "Assessing Exposure Amid Growing CISA Vulnerability Catalog",
     "summary": "Security teams confront a growing CISA Known Exploited Vulnerabilities catalog, increasing pressure to assess actual exposure today. RapidFort outlines that runtime visibility, continuous vulnerability intelligence, and container hardening enable prioritization of remediation efforts. Adopting these practices helps organizations identify which vulnerabilities affect their environments and proactively focus patching resources accordingly.",
@@ -164,6 +223,27 @@ export const news: NewsBrief[] = [
       "bad657e1",
       "assessing-exposure-amid-growing-cisa-vulnerability-4d40ac",
       "assessing-exposure-amid-growing-cisa-vulnerability-catalog"
+    ]
+  },
+  {
+    "slug": "solarwinds-observability-cve-2026-127241-informati-26290abe",
+    "title": "SolarWinds Observability CVE-2026-127241 Information Disclosure",
+    "summary": "SolarWinds disclosed an information-disclosure flaw in Observability Kubernetes Collector versions up to 5.3.0, identified as CVE-2026-127241, allowing attackers to retrieve sensitive data. The vulnerability stems from inadequate authentication checks on the collector’s API endpoints, enabling unauthenticated read access to configuration and telemetry information. SolarWinds recommends applying the patch, disabling the exposed endpoints, and following vendor guidance to secure the environment.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+    "publishedAt": "2026-12-16T14:55:15.000Z",
+    "cves": [
+      "CVE-2026-127241"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "solarwinds-observability-cve-2026-127241-informati",
+      "article-26290abe",
+      "26290abe",
+      "solarwinds-observability-cve-2026-127241-informati-6ef0c7",
+      "solarwinds-observability-cve-2026-127241-information-disclos"
     ]
   },
   {
@@ -507,6 +587,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba",
+    "title": "Apache Tomcat WebDAV Flaws Enable Bypass and Crashes",
+    "summary": "Apache disclosed vulnerabilities in Tomcat 9.0, 10.1, and 11.0 that let attackers bypass WebDAV controls, expose files, and crash Java applications. The flaws stem from improper WebDAV request validation and error handling, enabling unauthorized disclosure and denial-of-service. Apache recommends applying security updates, disabling WebDAV if unused, and monitoring for abnormal activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+    "publishedAt": "2026-12-16T12:26:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-tomcat-webdav-flaws-enable-bypass-and-crash",
+      "article-a79f8eba",
+      "a79f8eba",
+      "apache-tomcat-webdav-flaws-enable-bypass-and-crash-2ce08b",
+      "apache-tomcat-webdav-flaws-enable-bypass-and-crashes"
+    ]
+  },
+  {
     "slug": "red-hat-issues-mod-security-update-for-rhel9-163ce414",
     "title": "Red Hat Issues mod_security Update for RHEL9",
     "summary": "Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.",
@@ -799,6 +898,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116536-important-xorg-x11-server-securit-71170408",
+    "title": "RHSA-2026:116536: Important: xorg-x11-server security update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116536",
+    "publishedAt": "2026-12-16T10:15:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116536-important-xorg-x11-server-securit",
+      "article-71170408",
+      "71170408",
+      "rhsa-2026-116536-important-xorg-x11-server-securit-2ef152",
+      "rhsa-2026-116536-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
     "slug": "qr-code-christmas-invites-spread-malware-96a0b043",
     "title": "QR Code Christmas Invites Spread Malware",
     "summary": "Hackers used QR-code Christmas invitations and fake greeting cards to deliver malware, targeting employees via Windows PCs. The campaigns leveraged social engineering, directing users to a Microsoft sign-in page or malicious executable, exploiting trust in holiday communications and bypassing standard security checks. Security teams should verify QR code sources, enforce MFA, and deploy email filtering to block such phishing vectors.",
@@ -924,6 +1042,25 @@ export const news: NewsBrief[] = [
       "article-c256cbc6",
       "c256cbc6",
       "usn-9815-1-dpkg-vulnerability-7e1878"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116485-moderate-cockpit-appstream-securi-b2cea521",
+    "title": "RHSA-2026:116485: Moderate: cockpit-appstream security update",
+    "summary": "An update for cockpit-appstream is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116485",
+    "publishedAt": "2026-12-16T08:34:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116485-moderate-cockpit-appstream-securi",
+      "article-b2cea521",
+      "b2cea521",
+      "rhsa-2026-116485-moderate-cockpit-appstream-securi-2ef14f",
+      "rhsa-2026-116485-moderate-cockpit-appstream-security-update"
     ]
   },
   {
@@ -9463,143 +9600,6 @@ export const news: NewsBrief[] = [
       "572459e4",
       "ibm-expands-post-quantum-offerings-amid-ai-quantum-1c02dd",
       "ibm-expands-post-quantum-offerings-amid-ai-quantum-pressure"
-    ]
-  },
-  {
-    "slug": "mongodb-python-driver-vulnerable-to-out-of-bounds-73b6b052",
-    "title": "MongoDB Python driver vulnerable to out-of-bounds read",
-    "summary": "MongoDB warned that its Python driver versions up to 4.20.2 contain an out-of-bounds read flaw in BSON array decoding. The flaw, labeled PYTHON-6160, lets GridFS delete_by_name and rename_by_name accept query criteria instead of a filename, risking data exposure. Upgrade the driver or apply the vendor patch to close the vulnerability and stop potential data leakage.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261",
-    "publishedAt": "2026-12-11T13:49:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mongodb-python-driver-vulnerable-to-out-of-bounds",
-      "article-73b6b052",
-      "73b6b052",
-      "mongodb-python-driver-vulnerable-to-out-of-bounds-399fb6",
-      "mongodb-python-driver-vulnerable-to-out-of-bounds-read"
-    ]
-  },
-  {
-    "slug": "microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58",
-    "title": "Microsoft IIS2Bleed Vulnerability Probed by NemesIIS",
-    "summary": "Threat actors are probing the newly patched Microsoft HTTP.sys vulnerability IIS2Bleed on over 3,200 servers. The flaw, identified as CVE-2026-145705 with a CVSS score of 7.5, is an out-of-bounds read that could leak memory contents if exploited, potentially exposing sensitive data. Microsoft has released a patch; administrators should apply the update immediately, enable logging, and monitor for anomalous HTTP.sys activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "publishedAt": "2026-12-11T13:37:18.000Z",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis2bleed-vulnerability-probed-by-nemesi",
-      "article-c562be58",
-      "c562be58",
-      "microsoft-iis2bleed-vulnerability-probed-by-nemesi-7b3ecf",
-      "microsoft-iis2bleed-vulnerability-probed-by-nemesiis"
-    ]
-  },
-  {
-    "slug": "github-confirms-customer-data-stolen-in-may-attack-f9422c5d",
-    "title": "GitHub Confirms Customer Data Stolen in May Attack",
-    "summary": "A third-party review confirmed that hackers copied 4,300 internal repositories from GitHub, exposing customer data in the cloud. The stolen information included names, business contacts, and account details of affected enterprise customers. GitHub has acknowledged the breach and is working to mitigate further exposure in the cloud to protect customers.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-    "publishedAt": "2026-12-11T13:32:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-confirms-customer-data-stolen-in-may-attack",
-      "article-f9422c5d",
-      "f9422c5d",
-      "github-confirms-customer-data-stolen-in-may-attack-627f0a"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-rt-security-update-2bd68c7b",
-    "title": "Red Hat Releases Kernel-RT Security Update",
-    "summary": "Red Hat issued a kernel-RT update for RHEL 8, addressing multiple security bugs. The update carries an Important impact rating, with CVSS base scores available for each vulnerability via the referenced CVE links, indicating moderate severity flaws. Users should apply the kernel-RT package immediately in time to mitigate the identified issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113722",
-    "publishedAt": "2026-12-11T13:22:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-rt-security-update",
-      "article-2bd68c7b",
-      "2bd68c7b",
-      "red-hat-releases-kernel-rt-security-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4",
-    "title": "Chinese Hackers Use ARTEX AI to Target 290 Organizations",
-    "summary": "CrowdStrike reported that the China-linked group VAPOR PANDA employed the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries. The campaign focused on government ministries, telecom providers, research institutions, and companies in defense, semiconductors, and critical minerals sectors. Security teams should monitor for ARTEX-based phishing and credential-stealing activity and apply mitigations against AI-driven spear-phishing.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai/",
-    "publishedAt": "2026-12-11T13:10:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-hackers-use-artex-ai-to-target-290-organiz",
-      "article-25ddcfc4",
-      "25ddcfc4",
-      "chinese-hackers-use-artex-ai-to-target-290-organiz-98087d",
-      "chinese-hackers-use-artex-ai-to-target-290-organizations"
-    ]
-  },
-  {
-    "slug": "tracebit-ai-agents-diverted-by-video-game-canaries-bb227377",
-    "title": "Tracebit AI Agents Diverted by Video Game Canaries",
-    "summary": "Tracebit discovered offensive AI agents targeting an AWS account were diverted by embedded video games offering a higher-privilege canary credential. The games-Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack-required agents to play or write bots, consuming time, money, and progress before credential acquisition. Deploying game-based canaries can throttle AI attacks, suggesting teams use diversionary tasks to delay exploitation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-    "publishedAt": "2026-12-11T13:10:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tracebit-ai-agents-diverted-by-video-game-canaries",
-      "article-bb227377",
-      "bb227377",
-      "tracebit-ai-agents-diverted-by-video-game-canaries-5fa2ab"
-    ]
-  },
-  {
-    "slug": "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do-daae4cda",
-    "title": "Cryptomus Rebrands as Enigmoss, Adds Botnet-Like Domain-Switching Feature",
-    "summary": "Cryptomus rebranded as Enigmoss and added a botnet-like domain-switching feature that lets merchants auto-redirect payment traffic when domains are seized. The architecture enables rapid storefront swaps, potentially letting the platform evade UK sanctions imposed on Oct. 8, 2026. Security teams should monitor domain registrations, certificate logs, and traffic patterns, block unauthorized redirection, and verify sanctions compliance before adopting Enigmoss.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Krebs on Security",
-    "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "publishedAt": "2026-12-11T13:07:34.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/sanctioned-cryptomus/"
-      }
-    ],
-    "aliases": [
-      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do",
-      "article-daae4cda",
-      "daae4cda",
-      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do-72eb64",
-      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-domain-switc"
     ]
   }
 ];
