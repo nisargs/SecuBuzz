@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "broadcom-enhances-truesource-with-risk-based-vulne-c05dec31",
+    "title": "Broadcom Enhances TrueSource with Risk-Based Vulnerability Management",
+    "summary": "Broadcom announced new continuous security capabilities for TrueSource Data Services, covering Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ. The enhancements provide real-time risk scoring, automated patch prioritization, and 24×7 engineer support to reduce exposure to open-source vulnerabilities. Security teams should integrate TrueSource’s risk engine into their CI/CD pipelines and monitor alerts for critical open-source components.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+    "publishedAt": "2026-12-16T14:33:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "broadcom-enhances-truesource-with-risk-based-vulne",
+      "article-c05dec31",
+      "c05dec31",
+      "broadcom-enhances-truesource-with-risk-based-vulne-7a3b2d",
+      "broadcom-enhances-truesource-with-risk-based-vulnerability-m"
+    ]
+  },
+  {
+    "slug": "fortiweb-admin-compromise-via-cve-2026-142383-expl-e71b525a",
+    "title": "FortiWeb Admin Compromise via CVE-2026-142383 Exploit",
+    "summary": "Hackers exploit CVE-2026-142383 in FortiWeb to plant admin accounts, steal TLS keys, and pivot internally. The flaw allows authenticated remote code execution via malformed configuration files, enabling privilege escalation and credential theft. Fortinet released a patch in the same update; administrators should apply the latest firmware and enforce least-privilege access controls.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "publishedAt": "2026-12-16T14:22:28.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortiweb-admin-compromise-via-cve-2026-142383-expl",
+      "article-e71b525a",
+      "e71b525a",
+      "fortiweb-admin-compromise-via-cve-2026-142383-expl-32fafe",
+      "fortiweb-admin-compromise-via-cve-2026-142383-exploit"
+    ]
+  },
+  {
+    "slug": "telemancon-targets-russian-defense-with-android-sp-d4bb33b7",
+    "title": "Telemancon Targets Russian Defense with Android Spyware",
+    "summary": "Telemancon deployed a Windows backdoor against Russian defense suppliers while distributing Android spyware and a fake aid-hub website to soldiers. The campaign used procurement records as bait, profiled visitor devices, and extracted GPS data to surveil personnel. Defenders should block the malicious domains, update endpoint protection, and monitor for unusual outbound GPS telemetry from Android devices.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
+    "publishedAt": "2026-12-16T13:45:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "telemancon-targets-russian-defense-with-android-sp",
+      "article-d4bb33b7",
+      "d4bb33b7",
+      "telemancon-targets-russian-defense-with-android-sp-3f232d",
+      "telemancon-targets-russian-defense-with-android-spyware"
+    ]
+  },
+  {
     "slug": "scottish-health-board-breach-exposes-two-decades-o-ab1f3105",
     "title": "Scottish Health Board Breach Exposes Two Decades of Data",
     "summary": "A ransomware attack on a Scottish health board in 2024 exposed hundreds of thousands of personal records, including children’s mental health data. Repeated warnings from the UK regulator highlighted the board’s inadequate security controls, enabling mass data exfiltration. The regulator fined the board and demanded stronger encryption, access controls, and incident response to prevent future breaches.",
@@ -65,6 +124,62 @@ export const news: NewsBrief[] = [
       "772129bf",
       "red-hat-issues-important-sqlite-update-for-rhel-9-2ef159",
       "red-hat-issues-important-sqlite-update-for-rhel-9-8"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-python-dns-7f2ee90e",
+    "title": "Red Hat Issues Important Update for python-dns",
+    "summary": "Red Hat released an important security update for python-dns on RHEL 10, addressing a critical vulnerability. The flaw permits remote code execution via malformed DNS queries, potentially allowing attackers to gain system privileges. Administrators should apply the RHSA-2026:116704 patch immediately and verify that python-dns is updated to the latest version.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116704",
+    "publishedAt": "2026-12-16T13:19:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-python-dns",
+      "article-7f2ee90e",
+      "7f2ee90e",
+      "red-hat-issues-important-update-for-python-dns-2ef159"
+    ]
+  },
+  {
+    "slug": "two-redis-engineers-github-accounts-hijacked-in-at-a85ef8f4",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "publishedAt": "2026-12-16T12:54:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "two-redis-engineers-github-accounts-hijacked-in-at",
+      "article-a85ef8f4",
+      "a85ef8f4",
+      "two-redis-engineers-github-accounts-hijacked-in-at-74d8ba",
+      "two-redis-engineers-github-accounts-hijacked-in-attack-targe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116654-important-postgresql18-security-u-744453c3",
+    "title": "RHSA-2026:116654: Important: postgresql18 security update",
+    "summary": "An update for postgresql18 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116654",
+    "publishedAt": "2026-12-16T12:51:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116654-important-postgresql18-security-u",
+      "article-744453c3",
+      "744453c3",
+      "rhsa-2026-116654-important-postgresql18-security-u-2ef156",
+      "rhsa-2026-116654-important-postgresql18-security-update"
     ]
   },
   {
@@ -248,6 +363,43 @@ export const news: NewsBrief[] = [
       "bab81f8b",
       "trend-micro-partner-portal-breached-via-nemesiis-v-5b6440",
       "trend-micro-partner-portal-breached-via-nemesiis-vulnerabili"
+    ]
+  },
+  {
+    "slug": "pr-manager-explores-cybersecurity-research-partner-3955d6d2",
+    "title": "PR Manager Explores Cybersecurity Research Partnerships",
+    "summary": "Blake Thompson Heuer, Cisco Talos PR manager, discusses the growing partnership between cybersecurity researchers and public-relations professionals. The dialogue emphasizes translating technical findings into accessible narratives to broaden public understanding of security threats. By aligning research outputs with media outreach, the initiative aims to improve incident awareness and foster proactive defense adoption.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pr-manager-explores-cybersecurity-research-partner",
+      "article-3955d6d2",
+      "3955d6d2",
+      "pr-manager-explores-cybersecurity-research-partner-11d67e",
+      "pr-manager-explores-cybersecurity-research-partnerships"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-windows-hello-sign-in-issues-c53311e1",
+    "title": "Microsoft Fixes Windows Hello Sign-In Issues",
+    "summary": "Microsoft resolved Windows Hello sign-in issues triggered by December 2026 security updates. The flaw caused authentication failures due to incorrect credential validation logic, affecting users attempting biometric logins. Microsoft released a patch in the subsequent update cycle; users should immediately install the latest cumulative update to restore Windows Hello functionality.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "publishedAt": "2026-12-16T10:54:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-windows-hello-sign-in-issues",
+      "article-c53311e1",
+      "c53311e1",
+      "microsoft-fixes-windows-hello-sign-in-issues-1091e6"
     ]
   },
   {
@@ -591,6 +743,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "iran-aligned-group-deploys-uefi-wiper-on-israeli-f-1bade2eb",
+    "title": "Iran-Aligned Group Deploys UEFI Wiper on Israeli Firm",
+    "summary": "An Iran-aligned threat group deployed the Rust-based UEFI wiper RandReaper against an Israeli defense-linked construction and device manufacturing company. The wiper overwrites firmware and disk sectors, rendering systems inoperable, and demonstrates a targeted firmware-level sabotage capability. Security teams should apply firmware integrity checks, maintain signed firmware updates, and isolate affected devices from the network to mitigate future attacks.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "publishedAt": "2026-12-16T07:14:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iran-aligned-group-deploys-uefi-wiper-on-israeli-f",
+      "article-1bade2eb",
+      "1bade2eb",
+      "iran-aligned-group-deploys-uefi-wiper-on-israeli-f-5ca5ad",
+      "iran-aligned-group-deploys-uefi-wiper-on-israeli-firm"
+    ]
+  },
+  {
     "slug": "randreaper-wipes-data-at-israeli-military-tied-com-c05230eb",
     "title": "RandReaper Wipes Data at Israeli Military-Tied Company",
     "summary": "Hackers deployed the undocumented RandReaper data-wiping malware across multiple computers at an Israeli company with military ties, per ESET research. RandReaper erases files without encryption, rendering systems unusable and requiring full restoration from backups, indicating a destructive attack. Teams should isolate affected machines, conduct forensics, and apply the latest ESET anti-malware updates while restoring data from verified backups.",
@@ -896,6 +1067,24 @@ export const news: NewsBrief[] = [
       "e14231a8",
       "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-5fb862",
       "cisa-alerts-on-exploited-vmware-vcenter-vulnerability"
+    ]
+  },
+  {
+    "slug": "lg-attacks-shut-down-15-battery-plants-cb8d3227",
+    "title": "LG Attacks Shut Down 15 Battery Plants",
+    "summary": "Three cyberattacks against LG entities in South Korea shut down 15 battery plants, prompting government and law-enforcement investigations. The attacks exploited supply-chain and remote-access vulnerabilities, disabling critical production systems and exposing industrial control networks to disruption. LG and regulators are reviewing access controls, hardening remote management, and implementing continuous monitoring to prevent future operational outages.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+    "publishedAt": "2026-12-16T01:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lg-attacks-shut-down-15-battery-plants",
+      "article-cb8d3227",
+      "cb8d3227",
+      "lg-attacks-shut-down-15-battery-plants-2b205a"
     ]
   },
   {
@@ -9359,179 +9548,6 @@ export const news: NewsBrief[] = [
       "f2e4c294",
       "gitlab-embeds-hidden-instructions-for-ai-coding-ag-79c716",
       "gitlab-embeds-hidden-instructions-for-ai-coding-agents"
-    ]
-  },
-  {
-    "slug": "palo-alto-saml-bug-causes-dos-9337eb3e",
-    "title": "Palo Alto SAML Bug Causes DoS",
-    "summary": "CVE-2026-0342, an improper validation flaw in PAN-OS SAML authentication, allowed attackers to trigger denial-of-service on Palo Alto firewalls. The vulnerability lacks remote code execution and is not publicly exploited, but it can disrupt network traffic and degrade firewall availability. Palo Alto released an out-of-band patch on 11 December 2026; administrators should apply the update immediately and verify SAML configuration integrity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-    "publishedAt": "2026-12-11T10:42:05.000Z",
-    "cves": [
-      "CVE-2026-0342"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-saml-bug-causes-dos",
-      "article-9337eb3e",
-      "9337eb3e",
-      "palo-alto-saml-bug-causes-dos-383ce0"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433",
-    "title": "Red Hat Issues Critical httpd Update for RHEL10.2",
-    "summary": "Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses multiple vulnerabilities with high CVSS scores, and each flaw’s severity is detailed via CVE references. Administrators should apply the patch promptly to eliminate the risk of remote code execution and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113684",
-    "publishedAt": "2026-12-11T10:33:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-httpd-update-for-rhel10-2",
-      "article-a2017433",
-      "a2017433",
-      "red-hat-issues-critical-httpd-update-for-rhel10-2-2eeff9"
-    ]
-  },
-  {
-    "slug": "gitlab-embeds-hidden-ai-manipulation-instructions-32749318",
-    "title": "GitLab Embeds Hidden AI Manipulation Instructions",
-    "summary": "GitLab has embedded hidden instructions within work-item pages that AI coding agents can read, enabling manipulation of the agents’ behavior. The flaw, present in self-managed GitLab installations from version 19.2 onward, allows an attacker to influence code generation without user awareness. GitLab advises updating to the latest release and disabling AI agent integration as a mitigation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gitlab-found-embedding-hidden-instructions/",
-    "publishedAt": "2026-12-11T10:33:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-embeds-hidden-ai-manipulation-instructions",
-      "article-32749318",
-      "32749318",
-      "gitlab-embeds-hidden-ai-manipulation-instructions-2081aa"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-emergency-patch-for-iis-cve-2026-847e0575",
-    "title": "Microsoft Issues Emergency Patch for IIS CVE-2026-105519 Path-Desynchronization RCE Vulnerability",
-    "summary": "Microsoft released an emergency patch for the IIS path-desynchronization vulnerability CVE-2026-105519 that was actively exploited, affecting all unpatched Windows Server installations. The flaw allows unauthenticated attackers to execute arbitrary code and bypass application access controls, potentially compromising sensitive data. Administrators must apply the update immediately, reboot affected servers, and review logs for signs of compromise to mitigate the high-risk threat.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-    "publishedAt": "2026-12-11T10:30:49.000Z",
-    "cves": [
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [
-      {
-        "source": "CyberNews AI",
-        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-105519-microsoft-oob-iis-path-desync-rce-kev"
-      }
-    ],
-    "aliases": [
-      "microsoft-issues-emergency-patch-for-iis-cve-2026",
-      "article-847e0575",
-      "847e0575",
-      "microsoft-issues-emergency-patch-for-iis-cve-2026-20c99f",
-      "microsoft-issues-emergency-patch-for-iis-cve-2026-105519-pat"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-httpd-update-a23c13c3",
-    "title": "Red Hat Releases Critical httpd Update",
-    "summary": "Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113682",
-    "publishedAt": "2026-12-11T10:16:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-httpd-update",
-      "article-a23c13c3",
-      "a23c13c3",
-      "red-hat-releases-critical-httpd-update-2eeff9"
-    ]
-  },
-  {
-    "slug": "citrix-netscaler-devices-hit-by-flashhill-bootkit-23b966de",
-    "title": "Citrix NetScaler Devices Hit by FLASHHILL Bootkit",
-    "summary": "Citrix NetScaler appliances were infected by the FLASHHILL bootkit, which reestablishes malicious control after each reboot. The bootkit hijacks startup firmware, surviving routine upgrades and configuration resets, allowing attackers to maintain persistent footholds on internet-facing devices. Citrix advises applying the latest firmware patch and reimaging devices to remove the bootkit, and monitoring for anomalous startup activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
-    "publishedAt": "2026-12-11T09:53:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-netscaler-devices-hit-by-flashhill-bootkit",
-      "article-23b966de",
-      "23b966de",
-      "citrix-netscaler-devices-hit-by-flashhill-bootkit-41175a"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-update-for-httpd-2-4-732c0fcf",
-    "title": "Red Hat Releases Critical Update for httpd:2.4",
-    "summary": "Red Hat issued a critical security update for the httpd:2.4 module on RHEL8, addressing multiple high-severity vulnerabilities. The flaws, detailed in linked CVE references, allow remote attackers to exploit the web server, potentially leading to unauthorized code execution. Red Hat recommends applying the update immediately, as it contains the latest patches and mitigations.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113680",
-    "publishedAt": "2026-12-11T09:45:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-update-for-httpd-2-4",
-      "article-732c0fcf",
-      "732c0fcf",
-      "red-hat-releases-critical-update-for-httpd-2-4-2eeff9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-security-update-for-rhel9-d17d544a",
-    "title": "Red Hat Issues Kernel Security Update for RHEL9",
-    "summary": "Red Hat released a kernel update for Red Hat Enterprise Linux 9, addressing multiple security bugs and enhancements. The update carries an Important security impact rating, with CVSS base scores provided for each vulnerability via CVE references. Administrators should apply the patch immediately to mitigate the identified system-wide risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113668",
-    "publishedAt": "2026-12-11T09:40:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-security-update-for-rhel9",
-      "article-d17d544a",
-      "d17d544a",
-      "red-hat-issues-kernel-security-update-for-rhel9-2eeff9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4",
-    "title": "Red Hat Issues Critical Update for httpd and mod_http2",
-    "summary": "Red Hat issued a critical update for httpd and mod_http2 on RHEL 9.4, fixing a flaw that could allow remote code execution via malformed HTTP/2 requests. The flaw, rated CVSS 9.0, permits unauthenticated attackers to execute arbitrary code on affected servers, potentially compromising web services. Red Hat released the patch; administrators should apply it immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113681",
-    "publishedAt": "2026-12-11T09:39:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-update-for-httpd-and-mod-h",
-      "article-e9c49ca4",
-      "e9c49ca4",
-      "red-hat-issues-critical-update-for-httpd-and-mod-h-2eeff9",
-      "red-hat-issues-critical-update-for-httpd-and-mod-http2"
     ]
   }
 ];
