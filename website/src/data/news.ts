@@ -11,6 +11,48 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-149930-command-injection-through-alias-ar-840fdc2c",
+    "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+    "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+    "publishedAt": "2026-12-16T23:39:14.000Z",
+    "cves": [
+      "CVE-2026-149930"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-149930-command-injection-through-alias-ar",
+      "article-840fdc2c",
+      "840fdc2c",
+      "cve-2026-149930-command-injection-through-alias-ar-1a7177",
+      "cve-2026-149930-command-injection-through-alias-arguments-in"
+    ]
+  },
+  {
+    "slug": "cve-2026-151802-field-level-security-bypass-via-te-b14d243d",
+    "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+    "summary": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+    "publishedAt": "2026-12-16T23:36:10.000Z",
+    "cves": [
+      "CVE-2026-151802"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-151802-field-level-security-bypass-via-te",
+      "article-b14d243d",
+      "b14d243d",
+      "cve-2026-151802-field-level-security-bypass-via-te-1707c6",
+      "cve-2026-151802-field-level-security-bypass-via-terms-lookup"
+    ]
+  },
+  {
     "slug": "omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5",
     "title": "OMEGA Exposes Customer Data via Third-Party Vulnerability",
     "summary": "Watchmaker OMEGA disclosed a data breach where attackers exploited a vulnerability in a third-party component to access customers' personal data. The flaw enabled unauthenticated read of stored personal information, including names, addresses, and purchase histories, without credential compromise. OMEGA issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.",
@@ -921,6 +963,33 @@ export const news: NewsBrief[] = [
       "article-885ff0f7",
       "885ff0f7",
       "cisa-alerts-vmware-vcenter-server-exploitation-70e4b3"
+    ]
+  },
+  {
+    "slug": "usn-8101-2-vim-regression-c256145b",
+    "title": "USN-8101-2: Vim regression",
+    "summary": "USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417 introduced a regression in netrw that caused it to reject valid hostnames when reading or writing files on remote hosts. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-25749) It was discovered that Vim did not correctly handle processing certain specialKey commands.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8101-2",
+    "publishedAt": "2026-12-16T15:26:57.000Z",
+    "cves": [
+      "CVE-2026-28417",
+      "CVE-2026-25749",
+      "CVE-2026-26269",
+      "CVE-2026-28418",
+      "CVE-2026-28419",
+      "CVE-2026-28420",
+      "CVE-2026-28421",
+      "CVE-2026-28422"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-8101-2-vim-regression",
+      "article-c256145b",
+      "c256145b",
+      "usn-8101-2-vim-regression-7fcf86"
     ]
   },
   {
@@ -9537,65 +9606,6 @@ export const news: NewsBrief[] = [
       "article-f9ec2cd4",
       "f9ec2cd4",
       "nasem-rejects-new-cyber-force-proposal-96f438"
-    ]
-  },
-  {
-    "slug": "logitech-harmony-cloud-outage-disrupts-universal-r-419f3506",
-    "title": "Logitech Harmony Cloud Outage Disrupts Universal Remote Control",
-    "summary": "Logitech Harmony smart remotes suffered a multi-day disruption following a widespread cloud service outage beginning December 9. The failure prevents users from remotely managing connected televisions, home theater systems, and related hardware peripherals. Logitech has not detailed the underlying architectural cause or provided an expected timeline for full cloud service restoration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "publishedAt": "2026-12-11T19:28:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "logitech-harmony-cloud-outage-disrupts-universal-r",
-      "article-419f3506",
-      "419f3506",
-      "logitech-harmony-cloud-outage-disrupts-universal-r-464bed",
-      "logitech-harmony-cloud-outage-disrupts-universal-remote-cont"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-reports-surging-machine-speed-cyber-in-088af185",
-    "title": "Arctic Wolf Reports Surging Machine-Speed Cyber Incident Response Demands",
-    "summary": "According to an operational report by Arctic Wolf, incident response case volumes reached record levels during October amid automated attacks. The vendor logged a 78 percent surge in engagements from organizations lacking proactive incident response coverage. Security teams are advised to establish formal incident response retainers to mitigate rapidly executing machine-speed intrusions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/",
-    "publishedAt": "2026-12-11T19:01:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-reports-surging-machine-speed-cyber-in",
-      "article-088af185",
-      "088af185",
-      "arctic-wolf-reports-surging-machine-speed-cyber-in-79d02b",
-      "arctic-wolf-reports-surging-machine-speed-cyber-incident-res"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83",
-    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-    "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. The vulnerability is tracked as CVE-2026-145705.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33616",
-    "publishedAt": "2026-12-11T18:57:58.000Z",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploits-using-cmd-x-headers-for-command",
-      "article-107b6e83",
-      "107b6e83",
-      "nemesiis-exploits-using-cmd-x-headers-for-command-57dd85",
-      "nemesiis-exploits-using-cmd-x-headers-for-command-execution-"
     ]
   }
 ];

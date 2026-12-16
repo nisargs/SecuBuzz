@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:45:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:44:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows</title>
+      <link>https://secubuzz.com/news/cve-2026-149930-command-injection-through-alias-ar-840fdc2c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-149930-command-injection-through-alias-ar-840fdc2c</guid>
+      <description><![CDATA[Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Wed, 16 Dec 2026 23:39:14 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin</title>
+      <link>https://secubuzz.com/news/cve-2026-151802-field-level-security-bypass-via-te-b14d243d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151802-field-level-security-bypass-via-te-b14d243d</guid>
+      <description><![CDATA[Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Wed, 16 Dec 2026 23:36:10 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>OMEGA Exposes Customer Data via Third-Party Vulnerability</title>
       <link>https://secubuzz.com/news/omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5</link>
@@ -431,31 +449,13 @@
       <category>CVE</category>
     </item>
     <item>
-      <title>iPhone Hotd0g Flaw Enables App Data Leakage</title>
-      <link>https://secubuzz.com/news/iphone-hotd0g-flaw-enables-app-data-leakage-8dc7d7a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iphone-hotd0g-flaw-enables-app-data-leakage-8dc7d7a2</guid>
-      <description><![CDATA[A researcher disclosed the Hotd0g flaw, allowing malicious iPhone and iPad apps to read private data from other applications. The vulnerability exploits a privilege escalation in the iOS sandbox, bypassing inter-app isolation and exposing sensitive user information. Apple has not yet released a patch; users should avoid installing untrusted apps and monitor for future updates.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:20:08 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>iOS Exploit Kits Delivered via Hijacked Optimizely on Pages</title>
-      <link>https://secubuzz.com/news/ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1</guid>
-      <description><![CDATA[ADEX uncovered that two brand advertising landing pages were serving iOS exploit code through a compromised Optimizely A/B testing script. The injected code targets known iOS vulnerabilities, enabling remote code execution without user interaction when a visitor opens the page. Security teams should block the malicious Optimizely script, update iOS devices, and monitor for anomalous network activity to mitigate exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:16:53 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
-      <link>https://secubuzz.com/news/new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6</guid>
-      <description><![CDATA[Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:16:11 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html">The Hacker News</source>
-      <category>General</category>
+      <title>USN-8101-2: Vim regression</title>
+      <link>https://secubuzz.com/news/usn-8101-2-vim-regression-c256145b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-8101-2-vim-regression-c256145b</guid>
+      <description><![CDATA[USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417 introduced a regression in netrw that caused it to reject valid hostnames when reading or writing files on remote hosts. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-25749) It was discovered that Vim did not correctly handle processing certain specialKey commands.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:26:57 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8101-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
   </channel>
 </rss>
