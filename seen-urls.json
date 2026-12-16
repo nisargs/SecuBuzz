@@ -10216,5 +10216,11 @@
   "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
   "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
   "https://access.redhat.com/errata/RHSA-2026:116558",
-  "https://ubuntu.com/security/notices/USN-9815-1"
+  "https://ubuntu.com/security/notices/USN-9815-1",
+  "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+  "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+  "https://access.redhat.com/errata/RHSA-2026:116703",
+  "https://access.redhat.com/errata/RHSA-2026:116701",
+  "https://ubuntu.com/security/notices/USN-9037-3",
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
 ]

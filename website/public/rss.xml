@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:48:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:45:43 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scottish Health Board Breach Exposes Two Decades of Data</title>
+      <link>https://secubuzz.com/news/scottish-health-board-breach-exposes-two-decades-o-ab1f3105</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scottish-health-board-breach-exposes-two-decades-o-ab1f3105</guid>
+      <description><![CDATA[A ransomware attack on a Scottish health board in 2024 exposed hundreds of thousands of personal records, including children’s mental health data. Repeated warnings from the UK regulator highlighted the board’s inadequate security controls, enabling mass data exfiltration. The regulator fined the board and demanded stronger encryption, access controls, and incident response to prevent future breaches.]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
+      <source url="https://therecord.media/nhs-cyberattack-scotland-ransomware">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important SQLite Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel-d44a8d31</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel-d44a8d31</guid>
+      <description><![CDATA[Red Hat released an important security update for sqlite on RHEL 10.2 Extended Update Support, fixing a flaw that could allow unauthorized access. The advisory notes that the vulnerability permits local privilege escalation via improper input validation, with a CVSS score indicating high risk. Red Hat advises applying the update immediately or using the documented workaround to mitigate the issue.]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:28:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116703">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important SQLite Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-sqlite-update-for-rhel-9-772129bf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-sqlite-update-for-rhel-9-772129bf</guid>
+      <description><![CDATA[Red Hat issued an important security update for sqlite on RHEL 9.8 Extended Update Support, correcting a flaw that could enable unauthorized access. The advisory states the vulnerability allows local privilege escalation through improper input validation, with a CVSS score indicating high risk. Red Hat recommends applying the update immediately or following the documented workaround to mitigate the issue.]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:21:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116701">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HPLIP Regression Fix Addresses CVE-2026-91097/91098</title>
+      <link>https://secubuzz.com/news/hplip-regression-fix-addresses-cve-2026-91097-9109-69b596c9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hplip-regression-fix-addresses-cve-2026-91097-9109-69b596c9</guid>
+      <description><![CDATA[Incident & Target: A regression in HPLIP caused by the USN-9037-3 update exposed vulnerabilities in the driver. Technical Flaw & Impact: The flaws included out-of-bounds writes and heap-based buffer overflows (CVE-2026-91097, CVE-2026-91098) that could lead to denial of service, data exposure, or arbitrary code execution. Action & Remediation: Apply the USN-9037-3 patch to resolve the regression and secure HPLIP.]]></description>
+      <pubDate>Wed, 16 Dec 2026 12:48:39 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9037-3">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Issues mod_security Update for RHEL9</title>
       <link>https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</link>
@@ -33,6 +69,15 @@
       <pubDate>Wed, 16 Dec 2026 11:40:32 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/">Help Net Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitLab Fixes ExifTool Code Execution Flaw</title>
+      <link>https://secubuzz.com/news/gitlab-fixes-exiftool-code-execution-flaw-3ed27afe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-fixes-exiftool-code-execution-flaw-3ed27afe</guid>
+      <description><![CDATA[GitLab patched a critical flaw in Image::ExifTool that could let attackers execute arbitrary Perl code via crafted image files. CVE-2026-151084 arises from unsafe EXIF metadata handling and may enable remote code execution in GitLab Community and Enterprise Editions. Apply the released patch for CE and EE versions 13.20-13.67 immediately to eliminate the vulnerability.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:24:34 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update</title>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://therecord.media/nemesiis-autohunt">The Record</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Libreswan Update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/libreswan-update-for-rhel-9-2-sap-7084fb79</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libreswan-update-for-rhel-9-2-sap-7084fb79</guid>
-      <description><![CDATA[Red Hat released an important security update for libreswan on RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities that could affect VPN traffic handling. The flaws involve improper input validation in the IPsec implementation, potentially enabling attackers to disrupt connections or gain elevated privileges. The patch is available through the RHEL update channels; administrators should apply it promptly.]]></description>
-      <pubDate>Tue, 15 Dec 2026 23:11:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116007">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ghostscript Update for RHEL 7 ELS</title>
-      <link>https://secubuzz.com/news/ghostscript-update-for-rhel-7-els-2262a44c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ghostscript-update-for-rhel-7-els-2262a44c</guid>
-      <description><![CDATA[Red Hat released an important security update for ghostscript on RHEL 7 Lifecycle Support, addressing multiple vulnerabilities that could affect PDF rendering and script execution. The flaws involve improper handling of certain document formats, potentially allowing attackers to execute arbitrary code or cause denial of service. The patch is available via the RHEL update channels; administrators should apply it promptly.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:46:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115948">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Catalogs VMware vCenter and ONLYOFFICE Exploits</title>
-      <link>https://secubuzz.com/news/cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6</guid>
-      <description><![CDATA[CISA added two exploited flaws to its KEV catalog: CVE-2026-123903 in VMware vCenter and CVE-2026-142119 in ONLYOFFICE Workspace, exposing infrastructure and document tools. Both vulnerabilities enable remote code execution through malformed configuration files, carry CVSS scores above 9.0, and have public proof-of-concept exploits. Security teams should apply vendor patches as soon as released and validate configuration integrity to prevent exploitation.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:45:40 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-vcenter-onlyoffice-dec15-exploits">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>The Apple Security Update Review for December 2026</title>
-      <link>https://secubuzz.com/news/the-apple-security-update-review-for-december-2026-ef099252</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/the-apple-security-update-review-for-december-2026-ef099252</guid>
-      <description><![CDATA[It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:38:34 GMT</pubDate>
-      <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026-7z6hl-5zg7j-p2fc4-p8982-j7mgb">Zero Day Initiative</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kryptos Logic Linked to Intellexa Spyware</title>
-      <link>https://secubuzz.com/news/kryptos-logic-linked-to-intellexa-spyware-be660520</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kryptos-logic-linked-to-intellexa-spyware-be660520</guid>
-      <description><![CDATA[New research shows Kryptos Logic, the firm that helped curb WannaCry, developed several spyware exploits such as DarkSword, and has ties to Intellexa, expanding a covert spyware ecosystem. The exploits target Windows and Linux systems, leveraging zero-day vulnerabilities to install persistent monitoring tools. Security teams should monitor for DarkSword signatures and apply vendor patches for affected components.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:27:20 GMT</pubDate>
-      <source url="https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem">Dark Reading</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
