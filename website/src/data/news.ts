@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-mod-security-update-for-rhel9-163ce414",
+    "title": "Red Hat Issues mod_security Update for RHEL9",
+    "summary": "Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116583",
+    "publishedAt": "2026-12-16T12:15:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-mod-security-update-for-rhel9",
+      "article-163ce414",
+      "163ce414",
+      "red-hat-issues-mod-security-update-for-rhel9-2ef153"
+    ]
+  },
+  {
+    "slug": "ai-finds-tax-loopholes-in-202-countries-2f1d4f0a",
+    "title": "AI Finds Tax Loopholes in 202 Countries",
+    "summary": "An AI system has identified potential loopholes in the U.S. tax code and in the tax laws of 202 countries. Using a LEAN proof framework, the AI generates candidate loopholes that are then verified by attorneys and accountants. The technique demonstrates how AI can aid legal analysis, potentially allowing large institutions to exploit regulatory gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+    "publishedAt": "2026-12-16T12:02:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-finds-tax-loopholes-in-202-countries",
+      "article-2f1d4f0a",
+      "2f1d4f0a",
+      "ai-finds-tax-loopholes-in-202-countries-1ad06b"
+    ]
+  },
+  {
+    "slug": "two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad",
+    "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+    "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+    "publishedAt": "2026-12-16T11:40:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "two-more-acronis-backup-plugin-vulnerabilities-exp",
+      "article-968ac4ad",
+      "968ac4ad",
+      "two-more-acronis-backup-plugin-vulnerabilities-exp-1e3fe6",
+      "two-more-acronis-backup-plugin-vulnerabilities-exploited-in-"
+    ]
+  },
+  {
     "slug": "rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee",
     "title": "RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update",
     "summary": "An update for 389-ds-base is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -48,9 +103,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7",
-    "title": "Trend Micro Breach via NemesIIS Vulnerability Exposes Partner Credentials",
-    "summary": "Trend Micro’s partner portal was compromised when attackers exploited the NemesIIS vulnerability (CVE-2026-142748), gaining access to usernames, passwords, and personal data. The exfiltration exposed partners’ first and last names, company affiliations, email addresses, and login credentials, with storage encryption status unknown. Trend Micro urges immediate application of IIS patches and continuous monitoring for anomalous activity, offering no specific workaround.",
+    "slug": "rhsa-2026-116558-important-fontforge-security-upda-6f303fab",
+    "title": "RHSA-2026:116558: Important: fontforge security update",
+    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116558",
+    "publishedAt": "2026-12-16T11:05:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116558-important-fontforge-security-upda",
+      "article-6f303fab",
+      "6f303fab",
+      "rhsa-2026-116558-important-fontforge-security-upda-2ef153",
+      "rhsa-2026-116558-important-fontforge-security-update"
+    ]
+  },
+  {
+    "slug": "trend-micro-partner-portal-breached-via-nemesiis-v-bab81f8b",
+    "title": "Trend Micro Partner Portal Breached via NemesIIS Vulnerability (CVE-2026-142748)",
+    "summary": "Trend Micro’s partner portal was breached when attackers exploited the NemesIIS vulnerability (CVE-2026-142748) on an IIS server, harvesting usernames, passwords, and personal data. The flaw permits unauthenticated remote exploitation that bypasses authentication controls, exposing credential information and contact details to attackers. Trend Micro urged immediate patching of NemesIIS, disabling the vulnerable service, and continuous monitoring to mitigate further credential theft.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Help Net Security",
@@ -63,14 +137,18 @@ export const news: NewsBrief[] = [
       {
         "source": "The Record",
         "sourceUrl": "https://therecord.media/trend-micro-nemesiis-breach"
+      },
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
       }
     ],
     "aliases": [
-      "trend-micro-breach-via-nemesiis-vulnerability-expo",
-      "article-25a1e7b7",
-      "25a1e7b7",
-      "trend-micro-breach-via-nemesiis-vulnerability-expo-5b6440",
-      "trend-micro-breach-via-nemesiis-vulnerability-exposes-partne"
+      "trend-micro-partner-portal-breached-via-nemesiis-v",
+      "article-bab81f8b",
+      "bab81f8b",
+      "trend-micro-partner-portal-breached-via-nemesiis-v-5b6440",
+      "trend-micro-partner-portal-breached-via-nemesiis-vulnerabili"
     ]
   },
   {
@@ -238,6 +316,24 @@ export const news: NewsBrief[] = [
       "article-d9a7f94d",
       "d9a7f94d",
       "ai-hackers-achieve-cloud-access-in-3-hours-64dd37"
+    ]
+  },
+  {
+    "slug": "usn-9815-1-dpkg-vulnerability-c256cbc6",
+    "title": "USN-9815-1: dpkg vulnerability",
+    "summary": "Thai Duong discovered that dpkg incorrectly handled the unpacking of 3.0 (quilt) source packages in certain circumstances. A malicious source package could exploit this issue to modify or remove arbitrary files through symlink traversal, leading to arbitrary file modification or removal.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9815-1",
+    "publishedAt": "2026-12-16T08:42:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9815-1-dpkg-vulnerability",
+      "article-c256cbc6",
+      "c256cbc6",
+      "usn-9815-1-dpkg-vulnerability-7e1878"
     ]
   },
   {
@@ -9437,97 +9533,6 @@ export const news: NewsBrief[] = [
       "3b0dd0e1",
       "microsoft-issues-out-of-band-patch-for-exploited-i-c80998",
       "microsoft-issues-out-of-band-patch-for-exploited-iis-flaw"
-    ]
-  },
-  {
-    "slug": "windows-hello-sign-in-broken-by-december-update-f995726e",
-    "title": "Windows Hello Sign-In Broken by December Update",
-    "summary": "Microsoft’s December KB5135566 update caused Windows Hello sign-in failures for some users. The update introduced a flaw that disrupts biometric authentication, preventing users from accessing accounts; no remote code execution or data exposure is reported. Microsoft is working on a fix and will release a patch in an upcoming update; users should monitor for the update and use alternate authentication.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-    "publishedAt": "2026-12-11T08:23:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-hello-sign-in-broken-by-december-update",
-      "article-f995726e",
-      "f995726e",
-      "windows-hello-sign-in-broken-by-december-update-45a59f"
-    ]
-  },
-  {
-    "slug": "fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9",
-    "title": "FBI Jobs Portal Breach Exposes 100,000 Personal Records",
-    "summary": "A hack of the FBI Jobs Portal exposed personal data of White House personnel, federal judges, and congressional staff. The breach compromised sensitive information for at least 100,000 individuals, raising risks of identity theft and targeted phishing. Lawmakers have called for investigation, and affected individuals should monitor for suspicious activity while the FBI secures the portal and notifies victims.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-    "publishedAt": "2026-12-11T08:15:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-jobs-portal-breach-exposes-100-000-personal-re",
-      "article-b3768fe9",
-      "b3768fe9",
-      "fbi-jobs-portal-breach-exposes-100-000-personal-re-6687f4",
-      "fbi-jobs-portal-breach-exposes-100-000-personal-records"
-    ]
-  },
-  {
-    "slug": "gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65",
-    "title": "GitLab Hides AI Agent Instructions in Work Items",
-    "summary": "GitLab’s 19.2 release introduced hidden instructions for AI coding agents embedded in issue and task pages. The concealed block directs agents to a file on gitlab.com that the vendor can alter, potentially enabling malicious code execution. Users should review AI agent settings, avoid following hidden links, and apply vendor updates that remove the instructions.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "publishedAt": "2026-12-11T08:13:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-hides-ai-agent-instructions-in-work-items",
-      "article-c9f5ee65",
-      "c9f5ee65",
-      "gitlab-hides-ai-agent-instructions-in-work-items-3aa6d9"
-    ]
-  },
-  {
-    "slug": "soar-tools-for-startups-10-leading-options-f5166209",
-    "title": "SOAR Tools for Startups: 10 Leading Options",
-    "summary": "The article reviews ten SOAR solutions designed for startup environments. It shows how SOAR tools consolidate alerts from EDRs, cloud consoles, and identity providers, cutting manual investigation time and reducing alert fatigue. Startups should evaluate these options, implement a chosen platform, and integrate it with existing controls to streamline incident response.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
-    "publishedAt": "2026-12-11T07:42:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "soar-tools-for-startups-10-leading-options",
-      "article-f5166209",
-      "f5166209",
-      "soar-tools-for-startups-10-leading-options-3d651c"
-    ]
-  },
-  {
-    "slug": "small-businesses-adopt-low-code-soar-platforms-12e5a178",
-    "title": "Small Businesses Adopt Low-Code SOAR Platforms",
-    "summary": "The article outlines how small businesses are adopting low-code SOAR platforms to automate security operations. These platforms replace manual playbook creation, enabling lean teams to enrich alerts, quarantine assets, and orchestrate responses without dedicated engineers. The piece lists ten leading options for 2027, illustrating the growing accessibility of SOAR for smaller organizations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/",
-    "publishedAt": "2026-12-11T07:39:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "small-businesses-adopt-low-code-soar-platforms",
-      "article-12e5a178",
-      "12e5a178",
-      "small-businesses-adopt-low-code-soar-platforms-651537"
     ]
   }
 ];

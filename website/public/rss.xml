@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:47:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:48:44 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues mod_security Update for RHEL9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-mod-security-update-for-rhel9-163ce414</guid>
+      <description><![CDATA[Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.]]></description>
+      <pubDate>Wed, 16 Dec 2026 12:15:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116583">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Finds Tax Loopholes in 202 Countries</title>
+      <link>https://secubuzz.com/news/ai-finds-tax-loopholes-in-202-countries-2f1d4f0a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-finds-tax-loopholes-in-202-countries-2f1d4f0a</guid>
+      <description><![CDATA[An AI system has identified potential loopholes in the U.S. tax code and in the tax laws of 202 countries. Using a LEAN proof framework, the AI generates candidate loopholes that are then verified by attorneys and accountants. The technique demonstrates how AI can aid legal analysis, potentially allowing large institutions to exploit regulatory gaps.]]></description>
+      <pubDate>Wed, 16 Dec 2026 12:02:57 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks</title>
+      <link>https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</guid>
+      <description><![CDATA[Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:40:32 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update</title>
       <link>https://secubuzz.com/news/rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee</link>
@@ -26,10 +53,19 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Trend Micro Breach via NemesIIS Vulnerability Exposes Partner Credentials</title>
-      <link>https://secubuzz.com/news/trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-breach-via-nemesiis-vulnerability-expo-25a1e7b7</guid>
-      <description><![CDATA[Trend Micro’s partner portal was compromised when attackers exploited the NemesIIS vulnerability (CVE-2026-142748), gaining access to usernames, passwords, and personal data. The exfiltration exposed partners’ first and last names, company affiliations, email addresses, and login credentials, with storage encryption status unknown. Trend Micro urges immediate application of IIS patches and continuous monitoring for anomalous activity, offering no specific workaround.]]></description>
+      <title>RHSA-2026:116558: Important: fontforge security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-116558-important-fontforge-security-upda-6f303fab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116558-important-fontforge-security-upda-6f303fab</guid>
+      <description><![CDATA[An update for fontforge is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:05:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116558">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Trend Micro Partner Portal Breached via NemesIIS Vulnerability (CVE-2026-142748)</title>
+      <link>https://secubuzz.com/news/trend-micro-partner-portal-breached-via-nemesiis-v-bab81f8b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-partner-portal-breached-via-nemesiis-v-bab81f8b</guid>
+      <description><![CDATA[Trend Micro’s partner portal was breached when attackers exploited the NemesIIS vulnerability (CVE-2026-142748) on an IIS server, harvesting usernames, passwords, and personal data. The flaw permits unauthenticated remote exploitation that bypasses authentication controls, exposing credential information and contact details to attackers. Trend Micro urged immediate patching of NemesIIS, disabling the vulnerable service, and continuous monitoring to mitigate further credential theft.]]></description>
       <pubDate>Wed, 16 Dec 2026 11:04:57 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</source>
       <category>Breach</category>
@@ -114,6 +150,15 @@
       <pubDate>Wed, 16 Dec 2026 08:51:16 GMT</pubDate>
       <source url="https://cybersecuritynews.com/cloud-access-in-under-3-hours/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>USN-9815-1: dpkg vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9815-1-dpkg-vulnerability-c256cbc6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9815-1-dpkg-vulnerability-c256cbc6</guid>
+      <description><![CDATA[Thai Duong discovered that dpkg incorrectly handled the unpacking of 3.0 (quilt) source packages in certain circumstances. A malicious source package could exploit this issue to modify or remove arbitrary files through symlink traversal, leading to arbitrary file modification or removal.]]></description>
+      <pubDate>Wed, 16 Dec 2026 08:42:05 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9815-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>CISA Warns Ransomware Actors Exploit VMware Authentication Flaw</title>
@@ -411,51 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 22:27:20 GMT</pubDate>
       <source url="https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem">Dark Reading</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115963: Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd</guid>
-      <description><![CDATA[An update is now available for Red Hat Ansible Automation Platform 2.7 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:12:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115963">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Artex-Like Framework Drives Rapid Credential Theft</title>
-      <link>https://secubuzz.com/news/artex-like-framework-drives-rapid-credential-theft-aea18a2e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-like-framework-drives-rapid-credential-theft-aea18a2e</guid>
-      <description><![CDATA[Attackers leveraged an Artex-like offensive framework to rapidly inject credential-stealing malware into German engine diagnostics supply chains. The malware was revised and redistributed seven times in under two hours, compromising credentials across hundreds of organizations. Immediate patching of affected diagnostics software and credential rotation are required to mitigate further compromise.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:06:45 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain">Dark Reading</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115933: Important: kernel security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115933-important-kernel-security-update-335f9d73</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115933-important-kernel-security-update-335f9d73</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 22:06:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115933">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
-      <link>https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24</guid>
-      <description><![CDATA[On Tuesday, 8 December 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:56:41 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/">Arctic Wolf</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Extended Stable Update Addresses Critical CVE-2026-121035</title>
-      <link>https://secubuzz.com/news/chrome-extended-stable-update-addresses-critical-c-939a9225</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extended-stable-update-addresses-critical-c-939a9225</guid>
-      <description><![CDATA[Google Chrome’s Extended Stable channel released 156.0.8078.157 for Windows and Mac, fixing critical CVE-2026-121035 that could allow remote code execution via malformed rendering data. The update also patches eight high-severity bugs (CVE-2026-121052, CVE-2026-121083, CVE-2026-121118, CVE-2026-147884, CVE-2026-147895, CVE-2026-148009, CVE-2026-148081, CVE-2026-147986) involving memory corruption and privilege escalation. Users should install the update via the standard channel; no workarounds are needed.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:49:57 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html">Google Chrome Releases</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
