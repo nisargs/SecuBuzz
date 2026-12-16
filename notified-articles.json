@@ -9308,5 +9308,12 @@
   "https://ubuntu.com/security/notices/USN-9813-1",
   "https://access.redhat.com/errata/RHSA-2026:115236",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
+  "https://cybersecuritynews.com/new-rust-backdoor/",
+  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
+  "https://ubuntu.com/security/notices/USN-9807-1",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/"
 ]

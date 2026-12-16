@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:08:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:47:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs</title>
+      <link>https://secubuzz.com/news/new-rust-backdoor-hides-from-security-scans-while-ef65397e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-rust-backdoor-hides-from-security-scans-while-ef65397e</guid>
+      <description><![CDATA[A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host.]]></description>
+      <pubDate>Wed, 16 Dec 2026 07:15:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-rust-backdoor/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Releases PostgreSQL16 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-postgresql16-security-update-c57f91d1</link>
@@ -14,6 +23,15 @@
       <description><![CDATA[Red Hat released a security update for PostgreSQL16 on RHEL 10.0 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available for each referenced CVE. Administrators should apply the update promptly to mitigate the identified weaknesses and maintain system integrity in the near term.]]></description>
       <pubDate>Wed, 16 Dec 2026 06:32:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:116469">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</title>
+      <link>https://secubuzz.com/news/24-year-old-oracle24shell-database-flaw-lets-attac-046fec69</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/24-year-old-oracle24shell-database-flaw-lets-attac-046fec69</guid>
+      <description><![CDATA[A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".]]></description>
+      <pubDate>Wed, 16 Dec 2026 06:26:32 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -60,6 +78,15 @@
       <pubDate>Wed, 16 Dec 2026 05:34:25 GMT</pubDate>
       <source url="https://cybersecuritynews.com/google-chrome-159-security-update/">Cyber Security News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cyberattack Attribution Faces Consistency Issues Across Vendors</title>
+      <link>https://secubuzz.com/news/cyberattack-attribution-faces-consistency-issues-a-eeb61f2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyberattack-attribution-faces-consistency-issues-a-eeb61f2d</guid>
+      <description><![CDATA[According to a joint report by the Cyber Threat Alliance and the Stimson Center, companies investigating cyberattack attribution have converged on similar rules for weighing evidence. Their labels, scoring methods, and frameworks still differ enough to make one vendor's attribution hard to align with another's, limiting cross-vendor comparability. The CTA shares threat information among its member companies.]]></description>
+      <pubDate>Wed, 16 Dec 2026 05:30:47 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>uriparser Vulnerability Causes Data Integrity Issues</title>
@@ -429,33 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 18:33:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115520">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115469: Moderate: patch security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115469-moderate-patch-security-update-35538349</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115469-moderate-patch-security-update-35538349</guid>
-      <description><![CDATA[An update for patch is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:32:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115469">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>122GB ARTEX Backup Exposes AI Hacking Campaign</title>
-      <link>https://secubuzz.com/news/122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4</guid>
-      <description><![CDATA[Investigators found a 122GB backup of a customized ARTEX installation, exposing an AI hacking campaign that stole gift card codes and accessed paid AI models. The archive also contained task histories and a database mapping the operator’s objectives. Teams must secure exposed storage, investigate compromised credentials, and monitor for unauthorized AI model usage to prevent further exploitation.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:31:53 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/exposed-122gb-artex-backup/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Use Threat-Informed Exposure Strategy to Anticipate Adversaries</title>
-      <link>https://secubuzz.com/news/use-threat-informed-exposure-strategy-to-anticipat-01f4396e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/use-threat-informed-exposure-strategy-to-anticipat-01f4396e</guid>
-      <description><![CDATA[The risk landscape, dubbed a vulnerability apocalypse, includes rogue AI and widespread misconfigurations that can trigger cascading disruptions. Attack surface tools surface thousands of findings, exposing hidden weaknesses attackers could exploit if unaddressed. Teams should adopt a threat-informed exposure strategy, using these tools to prioritize remediation and shrink the attack surface.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:29:05 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/">Arctic Wolf</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

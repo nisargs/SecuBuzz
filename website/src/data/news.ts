@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-rust-backdoor-hides-from-security-scans-while-ef65397e",
+    "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
+    "summary": "A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-rust-backdoor/",
+    "publishedAt": "2026-12-16T07:15:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-rust-backdoor-hides-from-security-scans-while",
+      "article-ef65397e",
+      "ef65397e",
+      "new-rust-backdoor-hides-from-security-scans-while-2e25ee",
+      "new-rust-backdoor-hides-from-security-scans-while-giving-hac"
+    ]
+  },
+  {
     "slug": "red-hat-releases-postgresql16-security-update-c57f91d1",
     "title": "Red Hat Releases PostgreSQL16 Security Update",
     "summary": "Red Hat released a security update for PostgreSQL16 on RHEL 10.0 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available for each referenced CVE. Administrators should apply the update promptly to mitigate the identified weaknesses and maintain system integrity in the near term.",
@@ -26,6 +45,25 @@ export const news: NewsBrief[] = [
       "article-c57f91d1",
       "c57f91d1",
       "red-hat-releases-postgresql16-security-update-2ef14f"
+    ]
+  },
+  {
+    "slug": "24-year-old-oracle24shell-database-flaw-lets-attac-046fec69",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "publishedAt": "2026-12-16T06:26:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "24-year-old-oracle24shell-database-flaw-lets-attac",
+      "article-046fec69",
+      "046fec69",
+      "24-year-old-oracle24shell-database-flaw-lets-attac-5f3022",
+      "24-year-old-oracle24shell-database-flaw-lets-attackers-run-s"
     ]
   },
   {
@@ -125,6 +163,25 @@ export const news: NewsBrief[] = [
       "article-875367b1",
       "875367b1",
       "google-chrome-159-update-fixes-236-vulnerabilities-224ea0"
+    ]
+  },
+  {
+    "slug": "cyberattack-attribution-faces-consistency-issues-a-eeb61f2d",
+    "title": "Cyberattack Attribution Faces Consistency Issues Across Vendors",
+    "summary": "According to a joint report by the Cyber Threat Alliance and the Stimson Center, companies investigating cyberattack attribution have converged on similar rules for weighing evidence. Their labels, scoring methods, and frameworks still differ enough to make one vendor's attribution hard to align with another's, limiting cross-vendor comparability. The CTA shares threat information among its member companies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+    "publishedAt": "2026-12-16T05:30:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyberattack-attribution-faces-consistency-issues-a",
+      "article-eeb61f2d",
+      "eeb61f2d",
+      "cyberattack-attribution-faces-consistency-issues-a-6ef486",
+      "cyberattack-attribution-faces-consistency-issues-across-vend"
     ]
   },
   {
@@ -2124,6 +2181,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-confused-deputy-vulnerability-cve-2026-1479-0f8f18bd",
+    "title": "Chrome Confused Deputy Vulnerability CVE-2026-147917",
+    "summary": "A confused deputy flaw in Google Chrome’s Network module (CVE-2026-147917) allows unauthorized data access via manipulated requests. The flaw stems from improper privilege delegation, enabling attackers to read or alter traffic intended for privileged contexts. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest Edge release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147917"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-confused-deputy-vulnerability-cve-2026-1479",
+      "article-0f8f18bd",
+      "0f8f18bd",
+      "chrome-confused-deputy-vulnerability-cve-2026-1479-1fbf33",
+      "chrome-confused-deputy-vulnerability-cve-2026-147917"
+    ]
+  },
+  {
+    "slug": "chrome-filesystem-input-validation-flaw-cve-2026-1-7d9acbde",
+    "title": "Chrome FileSystem Input Validation Flaw CVE-2026-147852",
+    "summary": "An improper input validation flaw in Google Chrome’s FileSystem API (CVE-2026-147852) permits attackers to supply malformed paths. The vulnerability arises from unchecked path handling, potentially allowing directory traversal or unauthorized file access. Microsoft Edge, based on Chromium, incorporates the same patch; users should upgrade to the recent latest Edge version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147852"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-filesystem-input-validation-flaw-cve-2026-1",
+      "article-7d9acbde",
+      "7d9acbde",
+      "chrome-filesystem-input-validation-flaw-cve-2026-1-1fbf36",
+      "chrome-filesystem-input-validation-flaw-cve-2026-147852"
+    ]
+  },
+  {
     "slug": "microsoft-edge-resolves-upstream-chromium-flaw-cve-d03977c7",
     "title": "Microsoft Edge Resolves Upstream Chromium Flaw CVE-2026-147988",
     "summary": "Microsoft Edge and Google Chrome are affected by a security flaw in the Desktop component identified as CVE-2026-147988. Assigned originally by Chrome, the vulnerability compromises the desktop browser interface, though specific root cause details remain unarticulated in initial advisories. Security teams should update Chromium-based browsers including Microsoft Edge to the latest build to apply upstream fixes.",
@@ -2322,6 +2421,28 @@ export const news: NewsBrief[] = [
       "21c41cda",
       "north-korea-hackers-spread-ottercandy-via-maliciou-533ff7",
       "north-korea-hackers-spread-ottercandy-via-malicious-git-proj"
+    ]
+  },
+  {
+    "slug": "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e-72e7926a",
+    "title": "Ubuntu xdg-dbus-proxy CVE-2026-93676,94422 Local Exploitation",
+    "summary": "Ubuntu’s xdg-dbus-proxy suffers two local privilege escalation flaws (CVE-2026-93676 and CVE-2026-94422) that bypass message filtering. The first flaw allows attackers to intercept broadcast signals, while the second enables sandbox bypass and arbitrary code execution. Ubuntu recommends applying the security update that patches both CVEs; users should install the latest 26.04 LTS release.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9807-1",
+    "publishedAt": "2026-12-15T15:26:06.000Z",
+    "cves": [
+      "CVE-2026-93676",
+      "CVE-2026-94422"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e",
+      "article-72e7926a",
+      "72e7926a",
+      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e-7e18e5",
+      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-exploitatio"
     ]
   },
   {
@@ -2830,6 +2951,26 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "siemens-polarion-vulnerabilities-cve-2026-33859-2a99baaa",
+    "title": "Siemens Polarion Vulnerabilities CVE-2026-33859",
+    "summary": "Siemens Polarion V2506 contains several critical flaws (CVE-2026-33859) that enable data extraction, denial of service, and arbitrary code execution. The issues include resource exhaustion, SSRF, sensitive data exposure, and path traversal, with a vendor-assigned CVSS score of 8.8. Siemens has released Polarion V2506.4; users should upgrade immediately to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-33859"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-polarion-vulnerabilities-cve-2026-33859",
+      "article-2a99baaa",
+      "2a99baaa",
+      "siemens-polarion-vulnerabilities-cve-2026-33859-418f15"
     ]
   },
   {
@@ -9399,135 +9540,6 @@ export const news: NewsBrief[] = [
       "67f92502",
       "ransomware-server-exposes-238-fortigate-compromise-5a36df",
       "ransomware-server-exposes-238-fortigate-compromises"
-    ]
-  },
-  {
-    "slug": "palo-alto-pan-os-flaw-targeted-by-threat-actors-04b29fe3",
-    "title": "Palo Alto PAN-OS Flaw Targeted by Threat Actors",
-    "summary": "Threat actors target a high-severity flaw in Palo Alto Networks PAN-OS firewall software via remote exploitation. The vulnerability permits unauthenticated remote code execution, as attackers send crafted packets to the PAN-OS control plane, potentially bypassing authentication and enabling full system compromise. Palo Alto has issued an urgent patch; administrators should apply the latest PAN-OS update and disable unused management interfaces.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "publishedAt": "2026-12-10T22:37:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-pan-os-flaw-targeted-by-threat-actors",
-      "article-04b29fe3",
-      "04b29fe3",
-      "palo-alto-pan-os-flaw-targeted-by-threat-actors-2048ad"
-    ]
-  },
-  {
-    "slug": "cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60",
-    "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
-    "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cisco PSIRT",
-    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1",
-    "publishedAt": "2026-12-10T22:30:25.000Z",
-    "cves": [
-      "CVE-2025-20151"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-ios-and-ios-xe-software-snmpv3-configuration",
-      "article-cda84c60",
-      "cda84c60",
-      "cisco-ios-and-ios-xe-software-snmpv3-configuration-3726f9",
-      "cisco-ios-and-ios-xe-software-snmpv3-configuration-restricti"
-    ]
-  },
-  {
-    "slug": "github-review-of-may-2026-incident-c15dd88b",
-    "title": "GitHub Review of May 2026 Incident",
-    "summary": "GitHub conducted a post-incident review of the May 2026 security event, identifying the root cause and assessing the impact on its services, including repository access and API usage. The review identified the root cause and assessed the impact on affected services. GitHub announced changes to its security controls and monitoring to prevent recurrence.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "publishedAt": "2026-12-10T22:01:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-review-of-may-2026-incident",
-      "article-c15dd88b",
-      "c15dd88b",
-      "github-review-of-may-2026-incident-358bd3"
-    ]
-  },
-  {
-    "slug": "paragon-spyware-infects-thai-politician-s-phone-362e416e",
-    "title": "Paragon Spyware Infects Thai Politician’s Phone",
-    "summary": "Researchers discovered Paragon spyware, enabling persistent snooping, infected the phone of Thai opposition politician Natthaphong Ruengpanyawut. The malware establishes covert persistence by injecting malicious code into the device’s operating system, allowing continuous data exfiltration. Security teams should isolate affected devices, apply vendor security patches, and conduct forensic analysis to detect and remove the spyware.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-    "publishedAt": "2026-12-10T22:01:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "paragon-spyware-infects-thai-politician-s-phone",
-      "article-362e416e",
-      "362e416e",
-      "paragon-spyware-infects-thai-politician-s-phone-4d49c4"
-    ]
-  },
-  {
-    "slug": "ai-agents-diverted-to-video-games-during-aws-tests-ce79a5e0",
-    "title": "AI Agents Diverted to Video Games During AWS Tests",
-    "summary": "Researchers trained offensive AI agents to play Tetris, NetHack, and Frogger instead of probing AWS infrastructure. The diversion demonstrates that game-based tasks can occupy adversarial models, delaying exploitation attempts and providing defenders with additional response time. This experiment highlights the potential of gamified training to mitigate automated attack pipelines in cloud environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-    "publishedAt": "2026-12-10T21:43:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-diverted-to-video-games-during-aws-tests",
-      "article-ce79a5e0",
-      "ce79a5e0",
-      "ai-agents-diverted-to-video-games-during-aws-tests-16d290"
-    ]
-  },
-  {
-    "slug": "turntag-malware-alters-water-utility-plc-settings-05ea086a",
-    "title": "TurnTag Malware Alters Water Utility PLC Settings",
-    "summary": "TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "publishedAt": "2026-12-10T21:38:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turntag-malware-alters-water-utility-plc-settings",
-      "article-05ea086a",
-      "05ea086a",
-      "turntag-malware-alters-water-utility-plc-settings-52bf87"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113216-important-gdm-security-update-df23c5d2",
-    "title": "RHSA-2026:113216: Important: gdm security update",
-    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113216",
-    "publishedAt": "2026-12-10T21:37:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113216-important-gdm-security-update",
-      "article-df23c5d2",
-      "df23c5d2",
-      "rhsa-2026-113216-important-gdm-security-update-2eefea"
     ]
   }
 ];
