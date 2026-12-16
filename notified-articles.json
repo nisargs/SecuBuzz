@@ -9295,5 +9295,11 @@
   "https://ubuntu.com/security/notices/USN-9812-1",
   "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
   "https://access.redhat.com/errata/RHSA-2026:115078",
-  "https://access.redhat.com/errata/RHSA-2026:114996"
+  "https://access.redhat.com/errata/RHSA-2026:114996",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
+  "https://access.redhat.com/errata/RHSA-2026:115439",
+  "https://access.redhat.com/errata/RHSA-2026:115441",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
+  "https://access.redhat.com/errata/RHSA-2026:114974",
+  "https://access.redhat.com/errata/RHSA-2026:112667"
 ]

@@ -53,6 +53,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-use-after-free-cve-2026-141683-85715470",
+    "title": "Chromium Use-After-Free CVE-2026-141683",
+    "summary": "A use-after-free flaw in Chromium enables memory corruption during rendering of malicious content. The vulnerability, identified as CVE-2026-141683, could lead to arbitrary code execution if exploited, though no public proof-of-concept has been released. Microsoft Edge and Google Chrome have issued patches; users should update to the latest release or apply the vendor's advisory.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
+    "publishedAt": "2026-12-16T05:34:43.000Z",
+    "cves": [
+      "CVE-2026-141683"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-cve-2026-141683",
+      "article-85715470",
+      "85715470",
+      "chromium-use-after-free-cve-2026-141683-1fc1f8"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-update-for-rhel9-874ed56e",
     "title": "Red Hat Releases Kernel Update for RHEL9",
     "summary": "Red Hat issued a kernel update for Red Enterprise Linux 9, addressing multiple security issues. The update is rated Important by Product Security, and each vulnerability’s CVSS base score is listed in the advisory references. No active exploitation is reported; organizations should apply the patch to maintain kernel integrity today.",
@@ -1098,6 +1118,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-postgresql-security-update-released-0f420a5f",
+    "title": "Red Hat PostgreSQL Security Update Released",
+    "summary": "Red Hat released a security update for PostgreSQL on Enterprise Linux 8.4 and 9.8 to address multiple vulnerabilities. The advisory lists several CVEs with CVSS scores indicating important impact, but no exploitation evidence has been reported. Red Hat recommends applying the update immediately; users can download the packages from the official repositories or use the RHSA-2026-115439 advisory for guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115439",
+    "publishedAt": "2026-12-15T18:09:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-postgresql-security-update-released",
+      "article-0f420a5f",
+      "0f420a5f",
+      "red-hat-postgresql-security-update-released-2ef0da"
+    ]
+  },
+  {
     "slug": "rhsa-2026-115443-important-libreswan-security-upda-0e29717c",
     "title": "RHSA-2026:115443: Important: libreswan security update",
     "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1262,6 +1300,61 @@ export const news: NewsBrief[] = [
       "article-b740f101",
       "b740f101",
       "red-hat-releases-fontforge-security-update-2ef0cb"
+    ]
+  },
+  {
+    "slug": "red-hat-postgresql-12-update-issued-4c8bb573",
+    "title": "Red Hat PostgreSQL 12 Update Issued",
+    "summary": "Red Hat issued a security update for the PostgreSQL 12 module on Enterprise Linux 8.4 to remediate several critical flaws. The advisory references multiple CVEs with CVSS scores in the important range, yet no active exploitation has been documented. Users should apply the update from the official Red Hat repositories or follow the RHSA-2026-115441 guidance to ensure protection.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115441",
+    "publishedAt": "2026-12-15T17:25:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-postgresql-12-update-issued",
+      "article-4c8bb573",
+      "4c8bb573",
+      "red-hat-postgresql-12-update-issued-2ef0da"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-74ac18a5",
+    "title": "RHSA-2026:112667: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112667",
+    "publishedAt": "2026-12-15T17:07:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687",
+      "article-74ac18a5",
+      "74ac18a5",
+      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-2eef85",
+      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-10-1-kpatc"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-114974-important-buildah-security-update-6836b895",
+    "title": "RHSA-2026:114974: Important: buildah security update",
+    "summary": "An update for buildah is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114974",
+    "publishedAt": "2026-12-15T17:05:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114974-important-buildah-security-update",
+      "article-6836b895",
+      "6836b895",
+      "rhsa-2026-114974-important-buildah-security-update-2ef079"
     ]
   },
   {
@@ -1935,6 +2028,26 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "chromium-out-of-bounds-write-cve-2026-147965-de914a27",
+    "title": "Chromium Out-of-Bounds Write CVE-2026-147965",
+    "summary": "An out-of-bounds write flaw in Chromium's Tint component on Windows allows memory corruption during image processing. Identified as CVE-2026-147965, the vulnerability could enable arbitrary code execution if an attacker supplies crafted image data, though no public exploit has been disclosed.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147965"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-out-of-bounds-write-cve-2026-147965",
+      "article-de914a27",
+      "de914a27",
+      "chromium-out-of-bounds-write-cve-2026-147965-1fbf33"
     ]
   },
   {
@@ -9411,138 +9524,6 @@ export const news: NewsBrief[] = [
       "f78ac7e5",
       "microsoft-patches-exploited-iis-zero-day-vulnerabi-163319",
       "microsoft-patches-exploited-iis-zero-day-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1",
-    "title": "Red Hat Issues Patch for OpenStack python-pyasn1 Flaw",
-    "summary": "Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-pyasn1 that could let attackers compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113208",
-    "publishedAt": "2026-12-10T20:17:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-patch-for-openstack-python-pyasn1-f",
-      "article-65dd5bc1",
-      "65dd5bc1",
-      "red-hat-issues-patch-for-openstack-python-pyasn1-f-2eefea",
-      "red-hat-issues-patch-for-openstack-python-pyasn1-flaw"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13",
-    "title": "Red Hat Issues Patch for OpenStack python-webob Flaw",
-    "summary": "Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-webob that could allow attackers to compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113209",
-    "publishedAt": "2026-12-10T20:15:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-patch-for-openstack-python-webob-fl",
-      "article-e6ed1c13",
-      "e6ed1c13",
-      "red-hat-issues-patch-for-openstack-python-webob-fl-2eefea",
-      "red-hat-issues-patch-for-openstack-python-webob-flaw"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5",
-    "title": "Red Hat Updates Python-urllib3 for OpenStack Platform",
-    "summary": "Red Hat released a security update for python-urllib3 in OpenStack Platform 17.1 (Wallaby) to address authentication and data integrity issues. The patch mitigates multiple vulnerabilities referenced by CVE links, with CVSS scores indicating moderate severity, though no specific CVE IDs are named. Apply the update promptly, verify compatibility, and monitor authentication logs to ensure platform integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113207",
-    "publishedAt": "2026-12-10T20:15:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-python-urllib3-for-openstack-platf",
-      "article-5ac618e5",
-      "5ac618e5",
-      "red-hat-updates-python-urllib3-for-openstack-platf-2eefea",
-      "red-hat-updates-python-urllib3-for-openstack-platform"
-    ]
-  },
-  {
-    "slug": "shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25",
-    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-    "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-    "publishedAt": "2026-12-10T19:39:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shinyhunters-fbi-breach-exposed-sensitive-data-of",
-      "article-ca4aba25",
-      "ca4aba25",
-      "shinyhunters-fbi-breach-exposed-sensitive-data-of-6f4ca3",
-      "shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-1"
-    ]
-  },
-  {
-    "slug": "supply-chain-risks-amplify-industry-cyberattack-im-88394fd7",
-    "title": "Supply Chain Risks Amplify Industry Cyberattack Impact",
-    "summary": "Industries increasingly depend on shared operational technology and software supply chains, raising the economic impact of cyberattacks. Experts warn that a single compromised system can cascade through interconnected networks, causing widespread operational disruptions. Organizations should diversify supply chains, implement rigorous vendor risk assessments, and enforce zero-trust principles to mitigate cascading failures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-    "publishedAt": "2026-12-10T19:38:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "supply-chain-risks-amplify-industry-cyberattack-im",
-      "article-88394fd7",
-      "88394fd7",
-      "supply-chain-risks-amplify-industry-cyberattack-im-1fe0e4",
-      "supply-chain-risks-amplify-industry-cyberattack-impact"
-    ]
-  },
-  {
-    "slug": "usn-9753-2-cups-regression-c35983a2",
-    "title": "USN-9753-2: CUPS regression",
-    "summary": "USN-9753-1 fixed vulnerabilities in CUPS. This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9753-2",
-    "publishedAt": "2026-12-10T19:37:44.000Z",
-    "cves": [
-      "CVE-2026-34980",
-      "CVE-2026-107655",
-      "CVE-2026-27447",
-      "CVE-2026-34978",
-      "CVE-2026-34979",
-      "CVE-2026-39314",
-      "CVE-2026-39316",
-      "CVE-2026-41079",
-      "CVE-2026-55453",
-      "CVE-2026-55480",
-      "CVE-2026-61702",
-      "CVE-2026-87875",
-      "CVE-2026-105326",
-      "CVE-2026-107885",
-      "CVE-2026-107886",
-      "CVE-2026-107888",
-      "CVE-2026-107890",
-      "CVE-2026-118978"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9753-2-cups-regression",
-      "article-c35983a2",
-      "c35983a2",
-      "usn-9753-2-cups-regression-7e24c6"
     ]
   }
 ];
