@@ -10181,5 +10181,11 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
   "https://ubuntu.com/security/notices/USN-9807-1",
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-  "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/"
+  "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+  "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "https://cybersecuritynews.com/gitlab-exiftool-flaw/",
+  "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/",
+  "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+  "https://cybersecuritynews.com/fake-captcha-tricks-windows/",
+  "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/"
 ]

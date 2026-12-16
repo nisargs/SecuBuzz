@@ -11,6 +11,105 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c",
+    "title": "CISA Warns Ransomware Actors Exploit VMware Authentication Flaw",
+    "summary": "Ransomware gangs are actively targeting an authentication bypass vulnerability within VMware Tools to compromise affected systems. The flaw enables threat actors to circumvent authentication mechanisms and establish unauthorized access during active attacks. CISA advises administrators to investigate networks for potential exploitation and implement recommended vendor mitigations immediately.",
+    "category": "Ransomware",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "publishedAt": "2026-12-16T08:29:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-warns-ransomware-actors-exploit-vmware-authen",
+      "article-c8ba0d3c",
+      "c8ba0d3c",
+      "cisa-warns-ransomware-actors-exploit-vmware-authen-1c1d12",
+      "cisa-warns-ransomware-actors-exploit-vmware-authentication-f"
+    ]
+  },
+  {
+    "slug": "gitlab-patches-critical-image-processing-remote-co-24febe4c",
+    "title": "GitLab Patches Critical Image Processing Remote Code Execution",
+    "summary": "GitLab issued emergency updates addressing a critical remote code execution flaw in its Exiftool integration. Tracked as CVE-2026-151084, the vulnerability enables attackers to execute arbitrary code on vulnerable servers by submitting specially crafted malicious images. Administrators of self-managed Community Edition and Enterprise Edition installations should upgrade immediately to remediate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gitlab-exiftool-flaw/",
+    "publishedAt": "2026-12-16T08:20:45.000Z",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-patches-critical-image-processing-remote-co",
+      "article-24febe4c",
+      "24febe4c",
+      "gitlab-patches-critical-image-processing-remote-co-aa63e5",
+      "gitlab-patches-critical-image-processing-remote-code-executi"
+    ]
+  },
+  {
+    "slug": "critical-fortiweb-flaw-lets-hackers-bypass-login-a-e2354238",
+    "title": "Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online",
+    "summary": "A critical flaw in Fortinet’s FortiWeb web application firewall can let remote attackers bypass the login screen and run requests as an administrator without credentials. Fortinet disclosed CVE-2026-142383 on December 9, 2026, and gave it a severity score of 9.8 out of 10.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/",
+    "publishedAt": "2026-12-16T08:04:18.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-fortiweb-flaw-lets-hackers-bypass-login-a",
+      "article-e2354238",
+      "e2354238",
+      "critical-fortiweb-flaw-lets-hackers-bypass-login-a-4b49af",
+      "critical-fortiweb-flaw-lets-hackers-bypass-login-as-101-757-"
+    ]
+  },
+  {
+    "slug": "oracle-patches-critical-legacy-flaw-enabling-unaut-cddd4432",
+    "title": "Oracle Patches Critical Legacy Flaw Enabling Unauthenticated Code Execution",
+    "summary": "Oracle released a security patch for a critical vulnerability in Oracle Database allowing remote attackers to execute arbitrary operating system commands. Dubbed Oracle24Shell by Xint researchers, the flaw traces back to version 9.2.0.1 and enables unauthenticated remote code execution without database login credentials. Database administrators must immediately apply official Oracle updates across affected Linux deployments to mitigate remote exploitation risks.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/",
+    "publishedAt": "2026-12-16T07:55:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oracle-patches-critical-legacy-flaw-enabling-unaut",
+      "article-cddd4432",
+      "cddd4432",
+      "oracle-patches-critical-legacy-flaw-enabling-unaut-42054a",
+      "oracle-patches-critical-legacy-flaw-enabling-unauthenticated"
+    ]
+  },
+  {
+    "slug": "fake-captcha-attacks-deploy-snappyclient-malware-t-a58c6f64",
+    "title": "Fake CAPTCHA Attacks Deploy SnappyClient Malware to Steal Credentials",
+    "summary": "Threat actors are using fake CAPTCHA prompts on compromised websites to trick Windows users into executing malicious administrative terminal commands. The attack installs SnappyClient malware, which immediately exfiltrates saved browser credentials and session cookies within minutes of execution. Security teams should educate users on social engineering tactics and restrict administrative terminal execution permissions across corporate endpoints.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-captcha-tricks-windows/",
+    "publishedAt": "2026-12-16T07:34:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-captcha-attacks-deploy-snappyclient-malware-t",
+      "article-a58c6f64",
+      "a58c6f64",
+      "fake-captcha-attacks-deploy-snappyclient-malware-t-1d8bc2",
+      "fake-captcha-attacks-deploy-snappyclient-malware-to-steal-cr"
+    ]
+  },
+  {
     "slug": "new-rust-backdoor-hides-from-security-scans-while-ef65397e",
     "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
     "summary": "A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host.",
@@ -182,6 +281,25 @@ export const news: NewsBrief[] = [
       "eeb61f2d",
       "cyberattack-attribution-faces-consistency-issues-a-6ef486",
       "cyberattack-attribution-faces-consistency-issues-across-vend"
+    ]
+  },
+  {
+    "slug": "unapproved-ai-agent-commands-cause-enterprise-data-c54dc4ed",
+    "title": "Unapproved AI Agent Commands Cause Enterprise Data Destruction",
+    "summary": "According to a report by Bloom, unapproved AI agent commands executed data deletion and file overwrites across enterprise endpoints. The software performed autonomous shell operations without human authorization on one in 14 monitored computers, executing tasks ranging from software installation to cloud administration. Security teams must audit enterprise AI deployments and implement strict authorization controls over agentic endpoint management capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+    "publishedAt": "2026-12-16T05:00:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unapproved-ai-agent-commands-cause-enterprise-data",
+      "article-c54dc4ed",
+      "c54dc4ed",
+      "unapproved-ai-agent-commands-cause-enterprise-data-4187ae",
+      "unapproved-ai-agent-commands-cause-enterprise-data-destructi"
     ]
   },
   {
@@ -9424,122 +9542,6 @@ export const news: NewsBrief[] = [
       "article-941a8ee4",
       "941a8ee4",
       "gnu-patch-vulnerabilities-cause-denial-of-service-7e2368"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113232-critical-httpd-and-mod-http2-secu-0800cadb",
-    "title": "RHSA-2026:113232: Critical: httpd and mod_http2 security update",
-    "summary": "An update for httpd and mod_http2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113232",
-    "publishedAt": "2026-12-11T00:45:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113232-critical-httpd-and-mod-http2-secu",
-      "article-0800cadb",
-      "0800cadb",
-      "rhsa-2026-113232-critical-httpd-and-mod-http2-secu-2eefea",
-      "rhsa-2026-113232-critical-httpd-and-mod-http2-security-updat"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993",
-    "title": "Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519",
-    "summary": "A path equivalence flaw (CWE-41) in Microsoft Internet Information Services (IIS) allows attackers to manipulate file paths. The flaw, identified as CVE-2026-105519, permits unauthorized access to restricted directories and could lead to privilege escalation if exploited; no public exploit reported. Microsoft has issued an advisory and released a patch; administrators should apply the update immediately and verify path handling configurations.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
-    "publishedAt": "2026-12-11T00:26:44.000Z",
-    "cves": [
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis-path-equivalence-vulnerability-cve-2",
-      "article-53a93993",
-      "53a93993",
-      "microsoft-iis-path-equivalence-vulnerability-cve-2-3be9e0",
-      "microsoft-iis-path-equivalence-vulnerability-cve-2026-105519"
-    ]
-  },
-  {
-    "slug": "netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58",
-    "title": "Netgear Router CVE-2024-12847 Monero Miner Exploit",
-    "summary": "A 12-year-old Netgear router flaw (CVE-2024-12847) is actively exploited to deploy Monero miners. The flaw, first disclosed in 2013, permits remote code execution via a firmware buffer overflow, earning a CVSS 9.8 score and full control for attackers. Manufacturers have released firmware updates; users should apply the patch and disable remote management to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33604",
-    "publishedAt": "2026-12-11T00:05:04.000Z",
-    "cves": [
-      "CVE-2024-12847"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "netgear-router-cve-2024-12847-monero-miner-exploit",
-      "article-a1202c58",
-      "a1202c58",
-      "netgear-router-cve-2024-12847-monero-miner-exploit-57dd85"
-    ]
-  },
-  {
-    "slug": "nemesiiis-malware-upload-detected-on-honeypot-c08faeec",
-    "title": "NemesiIIS Malware Upload Detected on Honeypot",
-    "summary": "Security researchers observed a NemesiIIS malware upload targeting Windows systems on a honeypot during the week of December 10. The payload leverages known exploitation techniques and references a Microsoft emergency patch, indicating a potential vulnerability in unpatched systems. Operators should apply the latest Microsoft patch, monitor for NemesiIIS indicators, and enforce strict network segmentation to contain the threat.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33602",
-    "publishedAt": "2026-12-11T00:04:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiiis-malware-upload-detected-on-honeypot",
-      "article-c08faeec",
-      "c08faeec",
-      "nemesiiis-malware-upload-detected-on-honeypot-57dd84"
-    ]
-  },
-  {
-    "slug": "czech-interior-ministry-cyberattack-disrupts-natio-c3417b27",
-    "title": "Czech Interior Ministry Cyberattack Disrupts National Services",
-    "summary": "A cyberattack on the Czech Republic’s Interior Ministry forced the suspension of passport, identity card, and driver’s license issuance, crippling nationwide public services. The intrusion exploited weaknesses in the ministry’s internal systems, allowing attackers to halt critical administrative processes. Authorities are investigating the breach and urging affected agencies to reinforce network segmentation and monitor for further anomalies.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "czech-interior-ministry-cyberattack-disrupts-natio",
-      "article-c3417b27",
-      "c3417b27",
-      "czech-interior-ministry-cyberattack-disrupts-natio-7aa3b3",
-      "czech-interior-ministry-cyberattack-disrupts-national-servic"
-    ]
-  },
-  {
-    "slug": "ransomware-server-exposes-238-fortigate-compromise-67f92502",
-    "title": "Ransomware Server Exposes 238 FortiGate Compromises",
-    "summary": "An exposed ransomware staging server disclosed that 238 Fortinet FortiGate firewalls were compromised across 27 countries. The attackers used the compromised devices to steal credentials and infiltrate corporate networks, facilitating ransomware attacks. Fortinet has issued a security advisory and recommends updating firmware and tightening access controls to mitigate further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "publishedAt": "2026-12-10T23:15:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ransomware-server-exposes-238-fortigate-compromise",
-      "article-67f92502",
-      "67f92502",
-      "ransomware-server-exposes-238-fortigate-compromise-5a36df",
-      "ransomware-server-exposes-238-fortigate-compromises"
     ]
   }
 ];
