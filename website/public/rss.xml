@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:50:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:48:18 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Openssh Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-openssh-security-update-5e9c93f8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openssh-security-update-5e9c93f8</guid>
+      <description><![CDATA[Red Hat released a security update for OpenSSH on RHEL 10.2 EUS, addressing multiple vulnerabilities identified by CVE references. The flaws involve authentication bypass and privilege escalation, with CVSS scores indicating high severity, and include a buffer overflow in SSH protocol handling. Red Hat recommends applying the update immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:35:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116535">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Xorg-x11-Server Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-xorg-x11-server-security-update-e4e1d199</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xorg-x11-server-security-update-e4e1d199</guid>
+      <description><![CDATA[Red Hat released a security update for the Xorg X11 server on RHEL 8.8 SAP and Telecommunications Update Services, addressing multiple vulnerabilities identified by CVE references. The flaws involve privilege escalation and denial of service, with CVSS scores indicating high severity, and a buffer overflow. Red Hat recommends applying the update immediately to mitigate exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:23:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116537">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>QR Code Christmas Invites Spread Malware</title>
+      <link>https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</guid>
+      <description><![CDATA[Hackers used QR-code Christmas invitations and fake greeting cards to deliver malware, targeting employees via Windows PCs. The campaigns leveraged social engineering, directing users to a Microsoft sign-in page or malicious executable, exploiting trust in holiday communications and bypassing standard security checks. Security teams should verify QR code sources, enforce MFA, and deploy email filtering to block such phishing vectors.]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:34:37 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/qr-code-christmas-invitations/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Allstate Blames AI-Driven Attacks for Service Outages</title>
       <link>https://secubuzz.com/news/allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96</link>
@@ -44,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>AI Hackers Achieve Cloud Access in 3 Hours</title>
+      <link>https://secubuzz.com/news/ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d</guid>
+      <description><![CDATA[Microsoft reported that AI-powered attackers achieved privileged cloud access within three hours in multiple incidents targeting hundreds of organizations. The attacks leveraged automated reconnaissance and credential exploitation, enabling rapid elevation of privileges and bypassing standard security controls, with observed cases indicating active exploitation. Microsoft recommends enforcing MFA, monitoring privileged activity, and applying security hardening to mitigate such rapid compromise.]]></description>
+      <pubDate>Wed, 16 Dec 2026 08:51:16 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cloud-access-in-under-3-hours/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>CISA Warns Ransomware Actors Exploit VMware Authentication Flaw</title>
       <link>https://secubuzz.com/news/cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c</guid>
@@ -60,6 +96,15 @@
       <pubDate>Wed, 16 Dec 2026 08:20:45 GMT</pubDate>
       <source url="https://cybersecuritynews.com/gitlab-exiftool-flaw/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>VMware vCenter Flaw Exploited by AI-Assisted Actors</title>
+      <link>https://secubuzz.com/news/vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33</guid>
+      <description><![CDATA[A threat actor cloned a public PoC and exploited a VMware vCenter flaw on November 29, five days after disclosure. The flaw permits remote code execution via type-confusion in the vCenter web interface, with a public PoC indicating active exploitation. VMware issued an urgent patch on December 1; admins should apply it immediately and disable exposed vCenter services.]]></description>
+      <pubDate>Wed, 16 Dec 2026 08:18:44 GMT</pubDate>
+      <source url="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">SecurityWeek</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online</title>
@@ -105,6 +150,15 @@
       <pubDate>Wed, 16 Dec 2026 07:15:19 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-rust-backdoor/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RandReaper Wipes Data at Israeli Military-Tied Company</title>
+      <link>https://secubuzz.com/news/randreaper-wipes-data-at-israeli-military-tied-com-c05230eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/randreaper-wipes-data-at-israeli-military-tied-com-c05230eb</guid>
+      <description><![CDATA[Hackers deployed the undocumented RandReaper data-wiping malware across multiple computers at an Israeli company with military ties, per ESET research. RandReaper erases files without encryption, rendering systems unusable and requiring full restoration from backups, indicating a destructive attack. Teams should isolate affected machines, conduct forensics, and apply the latest ESET anti-malware updates while restoring data from verified backups.]]></description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <source url="https://therecord.media/hackers-target-israeli-company-with-military-ties-iran">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Releases PostgreSQL16 Security Update</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 21:24:53 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploits IIS CVE-2026-142748 for Worms</title>
-      <link>https://secubuzz.com/news/nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291</guid>
-      <description><![CDATA[NemesIIS Autohunt exploits IIS flaw CVE-2026-142748 to launch self-spreading worms and deliver ransomware to Mallox, Weaxor, and Sorry. The flaw allows remote code execution via malformed HTTP requests, enabling attackers to install backdoors and encrypt victim data without authentication. Microsoft advises applying the IIS patch and tightening firewall rules to block exploit traffic, while teams should monitor for outbound connections.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:15:30 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/nemesiis-autohunt-worm-cve-2026-142748-iis-ransomware">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365</title>
-      <link>https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</guid>
-      <description><![CDATA[A flaw in Microsoft 365, dubbed SoftSeal, lets attackers chain four native features to forge emails from over 100 brands. The flaw allows creation of legitimate-looking messages that bypass authentication checks, potentially delivering phishing or malware to millions. Microsoft has issued a patch and recommends users enable multi-factor authentication and monitor outbound mail flows for anomalous activity.]]></description>
-      <pubDate>Tue, 15 Dec 2026 21:06:58 GMT</pubDate>
-      <source url="https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Redsys Payment Gateway Breach Exposes 500,000 Cards</title>
-      <link>https://secubuzz.com/news/redsys-payment-gateway-breach-exposes-500-000-card-912fd036</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/redsys-payment-gateway-breach-exposes-500-000-card-912fd036</guid>
-      <description><![CDATA[Hackers breached a segment of Redsys's e-commerce payment gateway, exposing data for 500,000 credit cards. The attack leveraged a misconfigured API endpoint that allowed unauthorized retrieval of cardholder information, but no evidence of card number theft was reported. Redsys issued a security advisory and urged affected merchants to update credentials and monitor for suspicious activity.]]></description>
-      <pubDate>Tue, 15 Dec 2026 20:53:52 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-8685-2: bzip2 vulnerability</title>
-      <link>https://secubuzz.com/news/usn-8685-2-bzip2-vulnerability-5b2ea6f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-8685-2-bzip2-vulnerability-5b2ea6f5</guid>
-      <description><![CDATA[USN-8685-1 fixed a vulnerability in bzip2. This update provides the corresponding fix for Ubuntu 26.10. An attacker could possibly use this issue to cause a crash, resulting in a denial of service.]]></description>
-      <pubDate>Tue, 15 Dec 2026 20:20:47 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-8685-2">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploitation Found on 6,000 IIS Servers</title>
-      <link>https://secubuzz.com/news/nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac</guid>
-      <description><![CDATA[Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.]]></description>
-      <pubDate>Tue, 15 Dec 2026 20:19:30 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation">Wiz Research</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DEUTZ SerDia Update Supply Chain Attack Deploys Infostealer</title>
-      <link>https://secubuzz.com/news/deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2</guid>
-      <description><![CDATA[An AI-driven supply chain attack hijacked DEUTZ's SerDia update infrastructure, injecting infostealer malware into the diagnostic software. The hijacked update mechanism delivered malicious payloads to hundreds of organizations without user interaction, though no data exfiltration was reported. DEUTZ issued a security advisory, urging users to verify update signatures and apply the latest patch.]]></description>
-      <pubDate>Tue, 15 Dec 2026 20:00:03 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

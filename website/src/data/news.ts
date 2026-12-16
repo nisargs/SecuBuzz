@@ -11,6 +11,60 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-openssh-security-update-5e9c93f8",
+    "title": "Red Hat Releases Openssh Security Update",
+    "summary": "Red Hat released a security update for OpenSSH on RHEL 10.2 EUS, addressing multiple vulnerabilities identified by CVE references. The flaws involve authentication bypass and privilege escalation, with CVSS scores indicating high severity, and include a buffer overflow in SSH protocol handling. Red Hat recommends applying the update immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116535",
+    "publishedAt": "2026-12-16T10:35:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-openssh-security-update",
+      "article-5e9c93f8",
+      "5e9c93f8",
+      "red-hat-releases-openssh-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-xorg-x11-server-security-update-e4e1d199",
+    "title": "Red Hat Issues Xorg-x11-Server Security Update",
+    "summary": "Red Hat released a security update for the Xorg X11 server on RHEL 8.8 SAP and Telecommunications Update Services, addressing multiple vulnerabilities identified by CVE references. The flaws involve privilege escalation and denial of service, with CVSS scores indicating high severity, and a buffer overflow. Red Hat recommends applying the update immediately to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116537",
+    "publishedAt": "2026-12-16T10:23:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-xorg-x11-server-security-update",
+      "article-e4e1d199",
+      "e4e1d199",
+      "red-hat-issues-xorg-x11-server-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "qr-code-christmas-invites-spread-malware-96a0b043",
+    "title": "QR Code Christmas Invites Spread Malware",
+    "summary": "Hackers used QR-code Christmas invitations and fake greeting cards to deliver malware, targeting employees via Windows PCs. The campaigns leveraged social engineering, directing users to a Microsoft sign-in page or malicious executable, exploiting trust in holiday communications and bypassing standard security checks. Security teams should verify QR code sources, enforce MFA, and deploy email filtering to block such phishing vectors.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/qr-code-christmas-invitations/",
+    "publishedAt": "2026-12-16T09:34:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qr-code-christmas-invites-spread-malware",
+      "article-96a0b043",
+      "96a0b043",
+      "qr-code-christmas-invites-spread-malware-53ab7a"
+    ]
+  },
+  {
     "slug": "allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96",
     "title": "Allstate Blames AI-Driven Attacks for Service Outages",
     "summary": "Allstate Corporation blamed mid-November service disruptions in the United States on artificial intelligence-driven cyberattacks. The insurer reported that the attacks targeted its digital services, causing intermittent outages across its U.S. operations. Allstate has not confirmed any data compromise and is collaborating with security teams to mitigate the incidents across its network infrastructure.",
@@ -85,6 +139,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d",
+    "title": "AI Hackers Achieve Cloud Access in 3 Hours",
+    "summary": "Microsoft reported that AI-powered attackers achieved privileged cloud access within three hours in multiple incidents targeting hundreds of organizations. The attacks leveraged automated reconnaissance and credential exploitation, enabling rapid elevation of privileges and bypassing standard security controls, with observed cases indicating active exploitation. Microsoft recommends enforcing MFA, monitoring privileged activity, and applying security hardening to mitigate such rapid compromise.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cloud-access-in-under-3-hours/",
+    "publishedAt": "2026-12-16T08:51:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-hackers-achieve-cloud-access-in-3-hours",
+      "article-d9a7f94d",
+      "d9a7f94d",
+      "ai-hackers-achieve-cloud-access-in-3-hours-64dd37"
+    ]
+  },
+  {
     "slug": "cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c",
     "title": "CISA Warns Ransomware Actors Exploit VMware Authentication Flaw",
     "summary": "Ransomware gangs are actively targeting an authentication bypass vulnerability within VMware Tools to compromise affected systems. The flaw enables threat actors to circumvent authentication mechanisms and establish unauthorized access during active attacks. CISA advises administrators to investigate networks for potential exploitation and implement recommended vendor mitigations immediately.",
@@ -122,6 +194,25 @@ export const news: NewsBrief[] = [
       "24febe4c",
       "gitlab-patches-critical-image-processing-remote-co-aa63e5",
       "gitlab-patches-critical-image-processing-remote-code-executi"
+    ]
+  },
+  {
+    "slug": "vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33",
+    "title": "VMware vCenter Flaw Exploited by AI-Assisted Actors",
+    "summary": "A threat actor cloned a public PoC and exploited a VMware vCenter flaw on November 29, five days after disclosure. The flaw permits remote code execution via type-confusion in the vCenter web interface, with a public PoC indicating active exploitation. VMware issued an urgent patch on December 1; admins should apply it immediately and disable exposed vCenter services.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+    "publishedAt": "2026-12-16T08:18:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-vcenter-flaw-exploited-by-ai-assisted-actor",
+      "article-99edef33",
+      "99edef33",
+      "vmware-vcenter-flaw-exploited-by-ai-assisted-actor-6ae7fa",
+      "vmware-vcenter-flaw-exploited-by-ai-assisted-actors"
     ]
   },
   {
@@ -218,6 +309,25 @@ export const news: NewsBrief[] = [
       "ef65397e",
       "new-rust-backdoor-hides-from-security-scans-while-2e25ee",
       "new-rust-backdoor-hides-from-security-scans-while-giving-hac"
+    ]
+  },
+  {
+    "slug": "randreaper-wipes-data-at-israeli-military-tied-com-c05230eb",
+    "title": "RandReaper Wipes Data at Israeli Military-Tied Company",
+    "summary": "Hackers deployed the undocumented RandReaper data-wiping malware across multiple computers at an Israeli company with military ties, per ESET research. RandReaper erases files without encryption, rendering systems unusable and requiring full restoration from backups, indicating a destructive attack. Teams should isolate affected machines, conduct forensics, and apply the latest ESET anti-malware updates while restoring data from verified backups.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+    "publishedAt": "2026-12-16T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "randreaper-wipes-data-at-israeli-military-tied-com",
+      "article-c05230eb",
+      "c05230eb",
+      "randreaper-wipes-data-at-israeli-military-tied-com-5ee6b5",
+      "randreaper-wipes-data-at-israeli-military-tied-company"
     ]
   },
   {
@@ -9405,123 +9515,6 @@ export const news: NewsBrief[] = [
       "35140999",
       "thai-leader-s-iphone-targeted-by-persistent-spywar-5cb449",
       "thai-leader-s-iphone-targeted-by-persistent-spyware"
-    ]
-  },
-  {
-    "slug": "citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def",
-    "title": "Citrix Releases Patches for Six NetScaler RCE Flaws",
-    "summary": "Citrix released patches for six NetScaler ADC, Gateway, and Console flaws that could allow remote code execution and authentication bypass. The flaw stems from improper input validation in NetScaler’s configuration interface and is identified as CVE-2026-120868. Citrix advises applying the latest cumulative patch set immediately; no work-arounds exist, and customers should verify firmware versions and update.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "publishedAt": "2026-12-11T07:06:30.000Z",
-    "cves": [
-      "CVE-2026-120868"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-releases-patches-for-six-netscaler-rce-flaw",
-      "article-8b6b3def",
-      "8b6b3def",
-      "citrix-releases-patches-for-six-netscaler-rce-flaw-ea11a0",
-      "citrix-releases-patches-for-six-netscaler-rce-flaws"
-    ]
-  },
-  {
-    "slug": "us-cyber-command-breached-by-unknown-attackers-2cfb8d77",
-    "title": "US Cyber Command Breached by Unknown Attackers",
-    "summary": "Unknown attackers breached US Cyber Command, the U.S. military's cyberspace operations hub, targeting Pentagon networks. The intrusion exploited an undisclosed vulnerability in USCYBERCOM's perimeter defenses, allowing unauthorized access to classified command and control systems; no evidence of data exfiltration yet. USCYBERCOM has initiated containment procedures, applied security hardening patches, and is coordinating with DoD cyber units to investigate the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-    "publishedAt": "2026-12-11T07:04:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-cyber-command-breached-by-unknown-attackers",
-      "article-2cfb8d77",
-      "2cfb8d77",
-      "us-cyber-command-breached-by-unknown-attackers-4404b8"
-    ]
-  },
-  {
-    "slug": "ai-cyberattacks-reduce-cost-shift-security-spendin-685dec85",
-    "title": "AI Cyberattacks Reduce Cost, Shift Security Spending",
-    "summary": "The interview explains how AI tools lower cyberattack costs and speed, raising threat frequency. Automation enables attackers to generate malware, harvest credentials, and launch phishing campaigns with minimal expertise. Defenders should focus on behavioral detection, rank vulnerabilities by exploitability, reduce standing privileges, and align board risk discussions and prioritize security spending adjustments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
-    "publishedAt": "2026-12-11T06:30:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-cyberattacks-reduce-cost-shift-security-spendin",
-      "article-685dec85",
-      "685dec85",
-      "ai-cyberattacks-reduce-cost-shift-security-spendin-28117b",
-      "ai-cyberattacks-reduce-cost-shift-security-spending"
-    ]
-  },
-  {
-    "slug": "ai-agents-trigger-81-incident-rate-demand-kill-swi-6954fd5f",
-    "title": "AI Agents Trigger 81% Incident Rate, Demand Kill Switch",
-    "summary": "AI agents that write code and move data in production systems triggered 81% of organizations to report incidents, per Harness’ 2026 report. The study notes 41% of firms run over 1,000 agents and 59% experienced multiple incidents, underscoring the risk of uncontrolled autonomous actions exposing customer data or disrupting financial systems before detection. Implementing a human-controlled kill switch is advised.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
-    "publishedAt": "2026-12-11T06:00:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-trigger-81-incident-rate-demand-kill-swi",
-      "article-6954fd5f",
-      "6954fd5f",
-      "ai-agents-trigger-81-incident-rate-demand-kill-swi-62b8c6",
-      "ai-agents-trigger-81-incident-rate-demand-kill-switch"
-    ]
-  },
-  {
-    "slug": "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me-dec6dc0d",
-    "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-149744.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
-    "publishedAt": "2026-12-11T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149744"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me",
-      "article-dec6dc0d",
-      "dec6dc0d",
-      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me-77f438",
-      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-memory-remot"
-    ]
-  },
-  {
-    "slug": "libaec-vulnerability-can-trigger-dos-and-data-expo-f42f9035",
-    "title": "libaec Vulnerability Can Trigger DoS and Data Exposure",
-    "summary": "The libaec library fails to validate sequence lengths when decoding Second Extension blocks in CCSDS 121.0 compressed data, creating a vulnerability. An attacker could exploit this flaw to crash libaec, causing a denial of service, or expose sensitive data from the payload. A patch is available in the latest libaec release; users should update the library and monitor for crashes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9764-1",
-    "publishedAt": "2026-12-11T05:47:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libaec-vulnerability-can-trigger-dos-and-data-expo",
-      "article-f42f9035",
-      "f42f9035",
-      "libaec-vulnerability-can-trigger-dos-and-data-expo-7e244d",
-      "libaec-vulnerability-can-trigger-dos-and-data-exposure"
     ]
   }
 ];
