@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-e14231a8",
+    "title": "CISA Alerts on Exploited VMware vCenter Vulnerability",
+    "summary": "CISA warned that attackers exploit CVE-2026-123903, a critical flaw in VMware vCenter Server that bypasses authentication. The vulnerability permits unauthenticated remote code execution, enabling attackers to gain full administrative control over affected virtual environments. VMware released an urgent patch; federal agencies must apply it by December 18 and enforce strict access controls.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+    "publishedAt": "2026-12-16T02:26:49.000Z",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil",
+      "article-e14231a8",
+      "e14231a8",
+      "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-5fb862",
+      "cisa-alerts-on-exploited-vmware-vcenter-vulnerability"
+    ]
+  },
+  {
     "slug": "ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9",
     "title": "Ubuntu Fixes Multiple Wget Credential and Resource Abuse Bugs",
     "summary": "Ubuntu patched three Wget bugs that leaked credentials, allowed arbitrary host connections, and enabled FTP OPIE denial-of-service. CVE-2021-31879, CVE-2024-10524, and CVE-2026-16599 permit attackers to reuse Authorization headers across origins, exploit user-credential URLs, and exhaust FTP server resources, potentially exposing data or disrupting services. Security updates are available for all Ubuntu LTS releases; users should install them promptly.",
@@ -510,6 +531,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "kryptos-logic-supplied-zero-days-to-intellexa-pred-917f8045",
+    "title": "Kryptos Logic Supplied Zero-Days to Intellexa Predator Spyware",
+    "summary": "Amnesty International and Lighthouse Reports reveal that US security firm Kryptos Logic supplied iOS and Android zero-days that Intellexa Predator spyware exploited. The zero-days bypassed operating-system sandboxing, enabling remote code execution and persistent data exfiltration on compromised devices, with no authentication required. Affected vendors should release OS patches, and security teams must enforce device hardening and monitor for anomalous telemetry.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/kryptos-logic-intellexa-predator-spyware-zero-days",
+    "publishedAt": "2026-12-15T19:30:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kryptos-logic-supplied-zero-days-to-intellexa-pred",
+      "article-917f8045",
+      "917f8045",
+      "kryptos-logic-supplied-zero-days-to-intellexa-pred-3e4bf3",
+      "kryptos-logic-supplied-zero-days-to-intellexa-predator-spywa"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-10-95453c76",
     "title": "Red Hat Issues Kernel Update for RHEL 10",
     "summary": "Red Hat released a kernel update for RHEL 10 that addresses multiple security bugs and includes enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified kernel flaws.",
@@ -882,6 +922,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115443-important-libreswan-security-upda-0e29717c",
+    "title": "RHSA-2026:115443: Important: libreswan security update",
+    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115443",
+    "publishedAt": "2026-12-15T18:09:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115443-important-libreswan-security-upda",
+      "article-0e29717c",
+      "0e29717c",
+      "rhsa-2026-115443-important-libreswan-security-upda-2ef0da",
+      "rhsa-2026-115443-important-libreswan-security-update"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
     "title": "Apple Releases iPadOS 27.4 Beta",
     "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
@@ -935,6 +994,24 @@ export const news: NewsBrief[] = [
       "486fb0b7",
       "171-fake-github-repos-spread-clickfix-password-ste-3e5ca9",
       "171-fake-github-repos-spread-clickfix-password-stealer"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115442-important-mod-md-security-update-d36a24b6",
+    "title": "RHSA-2026:115442: Important: mod_md security update",
+    "summary": "An update for mod_md is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115442",
+    "publishedAt": "2026-12-15T17:43:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115442-important-mod-md-security-update",
+      "article-d36a24b6",
+      "d36a24b6",
+      "rhsa-2026-115442-important-mod-md-security-update-2ef0da"
     ]
   },
   {
@@ -1051,6 +1128,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115024-moderate-curl-security-update-ade1fb69",
+    "title": "RHSA-2026:115024: Moderate: curl security update",
+    "summary": "An update for curl is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115024",
+    "publishedAt": "2026-12-15T16:34:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115024-moderate-curl-security-update",
+      "article-ade1fb69",
+      "ade1fb69",
+      "rhsa-2026-115024-moderate-curl-security-update-2ef0cb"
+    ]
+  },
+  {
     "slug": "aurascape-secures-55m-series-b-funding-84d2202f",
     "title": "Aurascape Secures $55M Series B Funding",
     "summary": "Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.",
@@ -1066,6 +1161,24 @@ export const news: NewsBrief[] = [
       "article-84d2202f",
       "84d2202f",
       "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115016-important-expat-security-update-1f182546",
+    "title": "RHSA-2026:115016: Important: expat security update",
+    "summary": "An update for expat is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115016",
+    "publishedAt": "2026-12-15T16:29:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115016-important-expat-security-update",
+      "article-1f182546",
+      "1f182546",
+      "rhsa-2026-115016-important-expat-security-update-2ef0cb"
     ]
   },
   {
@@ -9458,121 +9571,6 @@ export const news: NewsBrief[] = [
       "article-d865d281",
       "d865d281",
       "apple-releases-homeview-27-3-update-288a43"
-    ]
-  },
-  {
-    "slug": "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix-3cb0512e",
-    "title": "Ubuntu libXi Vulnerabilities CVE-2026-93541/42 Fixed",
-    "summary": "Ubuntu 16.04 LTS users face two libXi flaws (CVE-2026-93541 and CVE-2026-93542) that mishandle X server replies, enabling remote attackers to crash applications. Both vulnerabilities trigger denial-of-service by causing improper data handling in input device state queries and class information processing. Canonical released USN-9756-2 updates for 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; administrators should apply the patch.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9756-2",
-    "publishedAt": "2026-12-10T17:43:51.000Z",
-    "cves": [
-      "CVE-2026-93541",
-      "CVE-2026-93542"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix",
-      "article-3cb0512e",
-      "3cb0512e",
-      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix-7e24ba",
-      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fixed"
-    ]
-  },
-  {
-    "slug": "python-library-with-238-million-monthly-downloads-fcac994a",
-    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-    "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-    "publishedAt": "2026-12-10T17:43:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "python-library-with-238-million-monthly-downloads",
-      "article-fcac994a",
-      "fcac994a",
-      "python-library-with-238-million-monthly-downloads-735dcb",
-      "python-library-with-238-million-monthly-downloads-has-unpatc"
-    ]
-  },
-  {
-    "slug": "red-hat-gdm-update-addresses-security-bugs-770b03ad",
-    "title": "Red Hat gdm Update Addresses Security Bugs",
-    "summary": "Red Hat released an Important gdm update for RHEL 9, addressing security bugs and adding enhancements. The advisory lists multiple CVEs with CVSS scores in the 7-8 range, indicating high-severity vulnerabilities that could allow local privilege escalation or denial of service. Administrators should apply the update immediately to patch the gdm component and mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112866",
-    "publishedAt": "2026-12-10T17:29:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-gdm-update-addresses-security-bugs",
-      "article-770b03ad",
-      "770b03ad",
-      "red-hat-gdm-update-addresses-security-bugs-2eef8c"
-    ]
-  },
-  {
-    "slug": "threat-hunting-with-wazuh-finding-threats-that-eva-16d53341",
-    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-    "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-    "publishedAt": "2026-12-10T17:28:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "threat-hunting-with-wazuh-finding-threats-that-eva",
-      "article-16d53341",
-      "16d53341",
-      "threat-hunting-with-wazuh-finding-threats-that-eva-539d42",
-      "threat-hunting-with-wazuh-finding-threats-that-evade-detecti"
-    ]
-  },
-  {
-    "slug": "raskin-demands-fbi-answers-on-sensitive-data-hacks-96bad8f8",
-    "title": "Raskin Demands FBI Answers on Sensitive Data Hacks",
-    "summary": "Rep. Jamie Raskin of Maryland wrote a letter to FBI Director Christopher Wray demanding answers about hacks that compromised sensitive data. The letter requests Wray to appear before the committee by the end of the year to explain the incidents. No specific breach details are disclosed, but the action signals congressional scrutiny of federal cyber incident handling.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-    "publishedAt": "2026-12-10T17:09:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "raskin-demands-fbi-answers-on-sensitive-data-hacks",
-      "article-96bad8f8",
-      "96bad8f8",
-      "raskin-demands-fbi-answers-on-sensitive-data-hacks-551a14"
-    ]
-  },
-  {
-    "slug": "anthropic-tightens-claude-encryption-amid-ai-safet-75360eed",
-    "title": "Anthropic Tightens Claude Encryption Amid AI Safety Calls",
-    "summary": "Anthropic has tightened Claude’s encryption rules in response to identified weaknesses in its cryptographic implementation. The update addresses vulnerabilities that could allow attackers to decrypt or tamper with data exchanged between Claude and users. Microsoft has called for AI safety legislation to prevent future doomsday scenarios, urging Congress to act.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
-    "publishedAt": "2026-12-10T17:04:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-tightens-claude-encryption-amid-ai-safet",
-      "article-75360eed",
-      "75360eed",
-      "anthropic-tightens-claude-encryption-amid-ai-safet-238564",
-      "anthropic-tightens-claude-encryption-amid-ai-safety-calls"
     ]
   }
 ];
