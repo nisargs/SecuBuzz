@@ -10149,5 +10149,17 @@
   "https://access.redhat.com/errata/RHSA-2026:115437",
   "https://access.redhat.com/errata/RHSA-2026:115009",
   "https://access.redhat.com/errata/RHSA-2026:113694",
-  "https://access.redhat.com/errata/RHSA-2026:113674"
+  "https://access.redhat.com/errata/RHSA-2026:113674",
+  "https://access.redhat.com/errata/RHSA-2026:116455",
+  "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "https://ubuntu.com/security/notices/USN-9709-2",
+  "https://www.cybernewsai.com/blog/mitel-micollab-revised-hardening-lupovis-exploitation",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
+  "https://access.redhat.com/errata/RHSA-2026:116463",
+  "https://ubuntu.com/security/notices/USN-9812-1",
+  "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "https://access.redhat.com/errata/RHSA-2026:115078",
+  "https://access.redhat.com/errata/RHSA-2026:114996"
 ]

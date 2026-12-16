@@ -11,6 +11,103 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab",
+    "title": "Chromium CVE-2026-141717 Use-After-Free Vulnerability",
+    "summary": "Chromium's rendering engine contains a use-after-free flaw, identified as CVE-2026-141717, that could allow attackers to execute arbitrary code. The vulnerability arises when memory is freed before all references are cleared, potentially leading to memory corruption. Microsoft has not released a patch yet; users should monitor Chromium updates and apply any future security releases promptly.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
+    "publishedAt": "2026-12-16T05:34:54.000Z",
+    "cves": [
+      "CVE-2026-141717"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-141717-use-after-free-vulnerabil",
+      "article-276e61ab",
+      "276e61ab",
+      "chromium-cve-2026-141717-use-after-free-vulnerabil-1fc1f5",
+      "chromium-cve-2026-141717-use-after-free-vulnerability"
+    ]
+  },
+  {
+    "slug": "chromium-cve-2026-141685-use-after-free-vulnerabil-e7b1680f",
+    "title": "Chromium CVE-2026-141685 Use-After-Free Vulnerability",
+    "summary": "Chromium's rendering engine includes a use-after-free flaw, CVE-2026-141685, that may enable arbitrary code execution in the wild. The defect occurs when a freed memory block is accessed again, leading to potential memory corruption. No patch has been released; users should keep Chromium up to date and apply forthcoming security updates.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
+    "publishedAt": "2026-12-16T05:34:48.000Z",
+    "cves": [
+      "CVE-2026-141685"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-141685-use-after-free-vulnerabil",
+      "article-e7b1680f",
+      "e7b1680f",
+      "chromium-cve-2026-141685-use-after-free-vulnerabil-1fc1f8",
+      "chromium-cve-2026-141685-use-after-free-vulnerability"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-update-for-rhel9-874ed56e",
+    "title": "Red Hat Releases Kernel Update for RHEL9",
+    "summary": "Red Hat issued a kernel update for Red Enterprise Linux 9, addressing multiple security issues. The update is rated Important by Product Security, and each vulnerability’s CVSS base score is listed in the advisory references. No active exploitation is reported; organizations should apply the patch to maintain kernel integrity today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116455",
+    "publishedAt": "2026-12-16T04:16:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-update-for-rhel9",
+      "article-874ed56e",
+      "874ed56e",
+      "red-hat-releases-kernel-update-for-rhel9-2ef14f"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-skopeo-security-update-for-rhel-9-85e5066f",
+    "title": "Red Hat Releases Skopeo Security Update for RHEL 9.8",
+    "summary": "Red Hat issued a security update for the skopeo container image transfer tool on RHEL 9.8 Extended Update Support. The update addresses multiple vulnerabilities, each rated Important by Red Hat Product Security, with CVSS base scores listed in the CVE references. Users should apply the RHSA-2026:116463 update immediately to mitigate potential remote code execution risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116463",
+    "publishedAt": "2026-12-16T04:01:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-skopeo-security-update-for-rhel-9",
+      "article-85e5066f",
+      "85e5066f",
+      "red-hat-releases-skopeo-security-update-for-rhel-9-2ef14f",
+      "red-hat-releases-skopeo-security-update-for-rhel-9-8"
+    ]
+  },
+  {
+    "slug": "ai-attack-platforms-fuel-corporate-breaches-68bc3155",
+    "title": "AI Attack Platforms Fuel Corporate Breaches",
+    "summary": "AI-driven cyberattack platforms have accelerated data breaches and outages across U.S. corporate and government systems. These tools bypass zero-day exploitation, instead exploiting existing infosec weaknesses, allowing attackers to quickly locate and exploit vulnerable assets. Security teams should audit legacy configurations, enforce least-privilege, and monitor for anomalous AI-generated attack patterns today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "publishedAt": "2026-12-16T03:00:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-attack-platforms-fuel-corporate-breaches",
+      "article-68bc3155",
+      "68bc3155",
+      "ai-attack-platforms-fuel-corporate-breaches-79d65f"
+    ]
+  },
+  {
     "slug": "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-e14231a8",
     "title": "CISA Alerts on Exploited VMware vCenter Vulnerability",
     "summary": "CISA warned that attackers exploit CVE-2026-123903, a critical flaw in VMware vCenter Server that bypasses authentication. The vulnerability permits unauthenticated remote code execution, enabling attackers to gain full administrative control over affected virtual environments. VMware released an urgent patch; federal agencies must apply it by December 18 and enforce strict access controls.",
@@ -29,6 +126,27 @@ export const news: NewsBrief[] = [
       "e14231a8",
       "cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-5fb862",
       "cisa-alerts-on-exploited-vmware-vcenter-vulnerability"
+    ]
+  },
+  {
+    "slug": "usn-9812-1-gdcm-vulnerabilities-247d0b6d",
+    "title": "USN-9812-1: GDCM vulnerabilities",
+    "summary": "If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information. (CVE-2024-25569) Morgen Malinoski discovered that GDCM did not correctly handle parsing certain DICOM files.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9812-1",
+    "publishedAt": "2026-12-16T00:48:20.000Z",
+    "cves": [
+      "CVE-2024-25569",
+      "CVE-2025-11266"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9812-1-gdcm-vulnerabilities",
+      "article-247d0b6d",
+      "247d0b6d",
+      "usn-9812-1-gdcm-vulnerabilities-7e1883"
     ]
   },
   {
@@ -52,6 +170,25 @@ export const news: NewsBrief[] = [
       "6e8acfd9",
       "ubuntu-fixes-multiple-wget-credential-and-resource-7e1887",
       "ubuntu-fixes-multiple-wget-credential-and-resource-abuse-bug"
+    ]
+  },
+  {
+    "slug": "mitel-releases-hardening-script-against-active-awv-2bf6edd8",
+    "title": "Mitel Releases Hardening Script Against Active AWV Exploits",
+    "summary": "Mitel MiCollab faced active AWV exploitation via the vcs_conf_schedule command, prompting defensive action. The flaw lets attackers execute arbitrary code by manipulating AWV configuration, and Lupovis confirmed attacks actively before zero-day patches. Mitel released a revised hardening script on December 10; users should apply it immediately to block the exploit in the wild.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/mitel-micollab-revised-hardening-lupovis-exploitation",
+    "publishedAt": "2026-12-16T00:15:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mitel-releases-hardening-script-against-active-awv",
+      "article-2bf6edd8",
+      "2bf6edd8",
+      "mitel-releases-hardening-script-against-active-awv-4ce904",
+      "mitel-releases-hardening-script-against-active-awv-exploits"
     ]
   },
   {
@@ -169,6 +306,24 @@ export const news: NewsBrief[] = [
       "6ab2d1bd",
       "rhsa-2026-115963-important-red-hat-ansible-automat-2ef0ed",
       "rhsa-2026-115963-important-red-hat-ansible-automation-platfo"
+    ]
+  },
+  {
+    "slug": "artex-like-framework-drives-rapid-credential-theft-aea18a2e",
+    "title": "Artex-Like Framework Drives Rapid Credential Theft",
+    "summary": "Attackers leveraged an Artex-like offensive framework to rapidly inject credential-stealing malware into German engine diagnostics supply chains. The malware was revised and redistributed seven times in under two hours, compromising credentials across hundreds of organizations. Immediate patching of affected diagnostics software and credential rotation are required to mitigate further compromise.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+    "publishedAt": "2026-12-15T22:06:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-like-framework-drives-rapid-credential-theft",
+      "article-aea18a2e",
+      "aea18a2e",
+      "artex-like-framework-drives-rapid-credential-theft-4ae875"
     ]
   },
   {
@@ -473,6 +628,27 @@ export const news: NewsBrief[] = [
       "article-bdd3d0a7",
       "bdd3d0a7",
       "usn-9810-1-gnu-patch-vulnerability-7e188b"
+    ]
+  },
+  {
+    "slug": "varnish-regression-causes-install-failure-on-ubunt-fcbeca45",
+    "title": "Varnish Regression Causes Install Failure on Ubuntu 24.04",
+    "summary": "A regression in Varnish caused the 24.04 LTS update to ship duplicate systemd service files, preventing installation on merged-/usr systems. The original advisory cited CVE-2022-23959, where Varnish failed to close HTTP/1 connections, enabling potential request smuggling attacks. Ubuntu released USN-9709-2 to correct the service file duplication and address the CVE, restoring proper installation and mitigating the smuggling risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9709-2",
+    "publishedAt": "2026-12-15T19:42:06.000Z",
+    "cves": [
+      "CVE-2022-23959"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "varnish-regression-causes-install-failure-on-ubunt",
+      "article-fcbeca45",
+      "fcbeca45",
+      "varnish-regression-causes-install-failure-on-ubunt-7e26f5",
+      "varnish-regression-causes-install-failure-on-ubuntu-24-04"
     ]
   },
   {
@@ -1107,6 +1283,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-114996-moderate-glib2-security-update-64288775",
+    "title": "RHSA-2026:114996: Moderate: glib2 security update",
+    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114996",
+    "publishedAt": "2026-12-15T17:03:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114996-moderate-glib2-security-update",
+      "article-64288775",
+      "64288775",
+      "rhsa-2026-114996-moderate-glib2-security-update-2ef079"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115078-important-freerdp-security-update-bb732914",
+    "title": "RHSA-2026:115078: Important: freerdp security update",
+    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115078",
+    "publishedAt": "2026-12-15T17:03:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115078-important-freerdp-security-update",
+      "article-bb732914",
+      "bb732914",
+      "rhsa-2026-115078-important-freerdp-security-update-2ef0cc"
+    ]
+  },
+  {
     "slug": "trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a",
     "title": "Trezor Confirms Shipping Partner Data Breach Exposes 114k Customers",
     "summary": "Trezor confirmed a data breach at shipping partner Skladon exposed personal information of 114,133 customers, including names, phone numbers, addresses, emails, and order details. The breach involved two datasets disclosed in December, but Trezor’s systems, wallet backups, PINs, and passphrases were not compromised. Trezor advises customers to monitor activity, change addresses, and security measures while the partner addresses the incident.",
@@ -1483,21 +1695,21 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626",
+    "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-5d09d009",
     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
     "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
     "category": "General",
     "severity": "MEDIUM",
     "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
     "publishedAt": "2026-12-15T16:18:25.000Z",
     "cves": [],
     "additionalSources": [],
     "aliases": [
       "phishing-kit-hijacks-2-800-microsoft-365-accounts",
-      "article-76464626",
-      "76464626",
-      "phishing-kit-hijacks-2-800-microsoft-365-accounts-432632",
+      "article-5d09d009",
+      "5d09d009",
+      "phishing-kit-hijacks-2-800-microsoft-365-accounts-5bc291",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
     ]
   },
@@ -9331,247 +9543,6 @@ export const news: NewsBrief[] = [
       "article-c35983a2",
       "c35983a2",
       "usn-9753-2-cups-regression-7e24c6"
-    ]
-  },
-  {
-    "slug": "solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df",
-    "title": "SolarWinds Web Help Desk Exposes RCE and Access Control Flaws",
-    "summary": "SolarWinds issued a security advisory for Web Help Desk, citing two critical flaws: RCE (CVE-2026-28333) and broken access control (CVE-2026-127238). The RCE flaw lets unauthenticated attackers run arbitrary code via crafted HTTP requests; the access control bug enables privilege escalation. Apply vendor patches or upgrade to the latest Web Help Desk release to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
-    "publishedAt": "2026-12-10T19:35:10.000Z",
-    "cves": [
-      "CVE-2026-28333",
-      "CVE-2026-127238"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "solarwinds-web-help-desk-exposes-rce-and-access-co",
-      "article-4c4fc7df",
-      "4c4fc7df",
-      "solarwinds-web-help-desk-exposes-rce-and-access-co-6ef0c7",
-      "solarwinds-web-help-desk-exposes-rce-and-access-control-flaw"
-    ]
-  },
-  {
-    "slug": "mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd",
-    "title": "Mbed TLS Vulnerabilities Allow Client Cert Bypass",
-    "summary": "Ubuntu’s Mbed TLS library has two flaws that can compromise secure connections. CVE-2026-93776 lets a remote attacker resume a TLS session with a different virtual host, bypassing client-certificate authentication, and another flaw leaks key material via speculative-execution side-channels. Ubuntu released an update that separates session caches and adds host-policy enforcement; users should patch to stop authentication bypass and key leakage.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9785-1",
-    "publishedAt": "2026-12-10T19:23:09.000Z",
-    "cves": [
-      "CVE-2026-93776"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mbed-tls-vulnerabilities-allow-client-cert-bypass",
-      "article-3f44f9fd",
-      "3f44f9fd",
-      "mbed-tls-vulnerabilities-allow-client-cert-bypass-7e2361"
-    ]
-  },
-  {
-    "slug": "unemployment-systems-targeted-in-17-state-cyberatt-205426a4",
-    "title": "Unemployment Systems Targeted in 17-State Cyberattacks",
-    "summary": "Cyberattacks disrupted unemployment systems in at least 17 U.S. states, enabling fraudsters to file claims in deceased individuals' names. Attackers exploited system vulnerabilities to alter claimants’ bank details, redirecting payouts and compromising state financial integrity. State agencies must apply security patches, enforce multi-factor authentication, and monitor anomalous claim activity to mitigate further fraud.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
-    "publishedAt": "2026-12-10T19:17:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "unemployment-systems-targeted-in-17-state-cyberatt",
-      "article-205426a4",
-      "205426a4",
-      "unemployment-systems-targeted-in-17-state-cyberatt-7ee1bb",
-      "unemployment-systems-targeted-in-17-state-cyberattacks"
-    ]
-  },
-  {
-    "slug": "cisco-announces-upcoming-firewall-security-advisor-434fe41a",
-    "title": "Cisco Announces Upcoming Firewall Security Advisories",
-    "summary": "Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco PSIRT",
-    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1",
-    "publishedAt": "2026-12-10T19:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-announces-upcoming-firewall-security-advisor",
-      "article-434fe41a",
-      "434fe41a",
-      "cisco-announces-upcoming-firewall-security-advisor-64bd8b",
-      "cisco-announces-upcoming-firewall-security-advisories"
-    ]
-  },
-  {
-    "slug": "holiday-cybersecurity-event-planning-tips-383e0521",
-    "title": "Holiday Cybersecurity Event Planning Tips",
-    "summary": "During the holiday season, security professionals face increased threat activity and workforce fatigue. New attack vectors, such as supply-chain compromises and phishing spikes, can exploit complacency, leading to data breaches. Pierre recommends proactive threat hunting, reinforcing employee training, scheduling regular security briefings, and ensuring daily timely patching to maintain vigilance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-    "publishedAt": "2026-12-10T19:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "holiday-cybersecurity-event-planning-tips",
-      "article-383e0521",
-      "383e0521",
-      "holiday-cybersecurity-event-planning-tips-7de0eb"
-    ]
-  },
-  {
-    "slug": "trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71",
-    "title": "Trump Nominee Promises to Tackle Escalating Cyber Threats",
-    "summary": "Donald Trump nominated a cyber chief to lead the White House cyber office amid rising AI-enabled attacks. The nominee outlined plans to rebuild a depleted federal cyber workforce and counter sophisticated AI-driven threat actors and outline a comprehensive strategy. However, the nominee avoided addressing specific policy gaps or the 2020 election interference allegations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/national-cyber-director-trump",
-    "publishedAt": "2026-12-10T18:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trump-nominee-promises-to-tackle-escalating-cyber",
-      "article-b3a08b71",
-      "b3a08b71",
-      "trump-nominee-promises-to-tackle-escalating-cyber-7e152e",
-      "trump-nominee-promises-to-tackle-escalating-cyber-threats"
-    ]
-  },
-  {
-    "slug": "fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8",
-    "title": "Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE",
-    "summary": "Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-    "publishedAt": "2026-12-10T18:44:25.000Z",
-    "cves": [
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-fortimanager-analyzer-vulnerability-enabl",
-      "article-4700f6f8",
-      "4700f6f8",
-      "fortinet-fortimanager-analyzer-vulnerability-enabl-1f05d6",
-      "fortinet-fortimanager-analyzer-vulnerability-enables-unauthe"
-    ]
-  },
-  {
-    "slug": "usn-9784-1-apache-http-server-vulnerabilities-9132fc65",
-    "title": "USN-9784-1: Apache HTTP Server vulnerabilities",
-    "summary": "A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this issue to cause a denial of service. (CVE-2026-128881) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability during connection shutdown with HTTP/2.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9784-1",
-    "publishedAt": "2026-12-10T18:36:14.000Z",
-    "cves": [
-      "CVE-2026-106165",
-      "CVE-2026-128881",
-      "CVE-2026-121991",
-      "CVE-2026-130807",
-      "CVE-2026-130902",
-      "CVE-2026-135118",
-      "CVE-2026-136280",
-      "CVE-2026-137827",
-      "CVE-2026-137884",
-      "CVE-2026-138782",
-      "CVE-2026-138785",
-      "CVE-2026-140065",
-      "CVE-2026-141404",
-      "CVE-2026-58577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9784-1-apache-http-server-vulnerabilities",
-      "article-9132fc65",
-      "9132fc65",
-      "usn-9784-1-apache-http-server-vulnerabilities-7e2365"
-    ]
-  },
-  {
-    "slug": "malicious-chrome-extension-walletlink-hijacks-bank-af5dad9a",
-    "title": "Malicious Chrome Extension WalletLink Hijacks Bank Transfers",
-    "summary": "A malicious Chrome extension named WalletLink hijacks online banking sessions on Windows, silently injecting code to alter transfer recipient details and amounts. The malware captures transaction data, enabling fraudsters to redirect funds and inflate amounts during the transfer process. Security teams should block WalletLink via policy, uninstall the extension, enforce multi-factor authentication, and monitor for anomalous transfer patterns.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
-    "publishedAt": "2026-12-10T18:34:17.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
-      }
-    ],
-    "aliases": [
-      "malicious-chrome-extension-walletlink-hijacks-bank",
-      "article-af5dad9a",
-      "af5dad9a",
-      "malicious-chrome-extension-walletlink-hijacks-bank-4d21b6",
-      "malicious-chrome-extension-walletlink-hijacks-bank-transfers"
-    ]
-  },
-  {
-    "slug": "ai-hackers-exploit-critical-iis-flaw-to-breach-us-fc2ea0bc",
-    "title": "AI Hackers Exploit Critical IIS Flaw to Breach US Agencies",
-    "summary": "AI-powered attackers exploited the CVE-2026-142748 flaw in Microsoft IIS to breach dozens of U.S. government servers, including NASA and DOE. The vulnerability allows unauthenticated remote code execution, granting attackers full control over affected web servers. Microsoft released a patch; administrators should apply it immediately and verify IIS settings to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33600",
-    "publishedAt": "2026-12-10T18:27:32.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
-      }
-    ],
-    "aliases": [
-      "ai-hackers-exploit-critical-iis-flaw-to-breach-us",
-      "article-fc2ea0bc",
-      "fc2ea0bc",
-      "ai-hackers-exploit-critical-iis-flaw-to-breach-us-57dd84",
-      "ai-hackers-exploit-critical-iis-flaw-to-breach-us-agencies"
-    ]
-  },
-  {
-    "slug": "palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421",
-    "title": "Palo Alto PAN-OS SAML Flaw Exploited in Wild",
-    "summary": "Palo Alto Networks disclosed an actively exploited flaw in PAN-OS SAML authentication, identified as CVE-2026-0342. The improper signature validation flaw, rated CVSS 8.3, permits attackers to forge authentication tokens and potentially disrupt firewall operations. Palo Alto recommends applying the latest PAN-OS update or the vendor-issued patch to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-    "publishedAt": "2026-12-10T18:18:28.000Z",
-    "cves": [
-      "CVE-2026-0342"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-pan-os-saml-flaw-exploited-in-wild",
-      "article-3bad0421",
-      "3bad0421",
-      "palo-alto-pan-os-saml-flaw-exploited-in-wild-139468"
     ]
   }
 ];

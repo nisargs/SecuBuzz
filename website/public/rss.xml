@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:45:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chromium CVE-2026-141717 Use-After-Free Vulnerability</title>
+      <link>https://secubuzz.com/news/chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab</guid>
+      <description><![CDATA[Chromium's rendering engine contains a use-after-free flaw, identified as CVE-2026-141717, that could allow attackers to execute arbitrary code. The vulnerability arises when memory is freed before all references are cleared, potentially leading to memory corruption. Microsoft has not released a patch yet; users should monitor Chromium updates and apply any future security releases promptly.]]></description>
+      <pubDate>Wed, 16 Dec 2026 05:34:54 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141685 Use-After-Free Vulnerability</title>
+      <link>https://secubuzz.com/news/chromium-cve-2026-141685-use-after-free-vulnerabil-e7b1680f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141685-use-after-free-vulnerabil-e7b1680f</guid>
+      <description><![CDATA[Chromium's rendering engine includes a use-after-free flaw, CVE-2026-141685, that may enable arbitrary code execution in the wild. The defect occurs when a freed memory block is accessed again, leading to potential memory corruption. No patch has been released; users should keep Chromium up to date and apply forthcoming security updates.]]></description>
+      <pubDate>Wed, 16 Dec 2026 05:34:48 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Kernel Update for RHEL9</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel9-874ed56e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel9-874ed56e</guid>
+      <description><![CDATA[Red Hat issued a kernel update for Red Enterprise Linux 9, addressing multiple security issues. The update is rated Important by Product Security, and each vulnerability’s CVSS base score is listed in the advisory references. No active exploitation is reported; organizations should apply the patch to maintain kernel integrity today.]]></description>
+      <pubDate>Wed, 16 Dec 2026 04:16:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116455">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Skopeo Security Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-skopeo-security-update-for-rhel-9-85e5066f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-skopeo-security-update-for-rhel-9-85e5066f</guid>
+      <description><![CDATA[Red Hat issued a security update for the skopeo container image transfer tool on RHEL 9.8 Extended Update Support. The update addresses multiple vulnerabilities, each rated Important by Red Hat Product Security, with CVSS base scores listed in the CVE references. Users should apply the RHSA-2026:116463 update immediately to mitigate potential remote code execution risks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 04:01:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116463">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Attack Platforms Fuel Corporate Breaches</title>
+      <link>https://secubuzz.com/news/ai-attack-platforms-fuel-corporate-breaches-68bc3155</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-attack-platforms-fuel-corporate-breaches-68bc3155</guid>
+      <description><![CDATA[AI-driven cyberattack platforms have accelerated data breaches and outages across U.S. corporate and government systems. These tools bypass zero-day exploitation, instead exploiting existing infosec weaknesses, allowing attackers to quickly locate and exploit vulnerable assets. Security teams should audit legacy configurations, enforce least-privilege, and monitor for anomalous AI-generated attack patterns today.]]></description>
+      <pubDate>Wed, 16 Dec 2026 03:00:29 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">Krebs on Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>CISA Alerts on Exploited VMware vCenter Vulnerability</title>
       <link>https://secubuzz.com/news/cisa-alerts-on-exploited-vmware-vcenter-vulnerabil-e14231a8</link>
@@ -17,6 +62,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>USN-9812-1: GDCM vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9812-1-gdcm-vulnerabilities-247d0b6d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9812-1-gdcm-vulnerabilities-247d0b6d</guid>
+      <description><![CDATA[If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information. (CVE-2024-25569) Morgen Malinoski discovered that GDCM did not correctly handle parsing certain DICOM files.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:48:20 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9812-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Ubuntu Fixes Multiple Wget Credential and Resource Abuse Bugs</title>
       <link>https://secubuzz.com/news/ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-multiple-wget-credential-and-resource-6e8acfd9</guid>
@@ -24,6 +78,15 @@
       <pubDate>Wed, 16 Dec 2026 00:24:40 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9811-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Mitel Releases Hardening Script Against Active AWV Exploits</title>
+      <link>https://secubuzz.com/news/mitel-releases-hardening-script-against-active-awv-2bf6edd8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mitel-releases-hardening-script-against-active-awv-2bf6edd8</guid>
+      <description><![CDATA[Mitel MiCollab faced active AWV exploitation via the vcs_conf_schedule command, prompting defensive action. The flaw lets attackers execute arbitrary code by manipulating AWV configuration, and Lupovis confirmed attacks actively before zero-day patches. Mitel released a revised hardening script on December 10; users should apply it immediately to block the exploit in the wild.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:15:10 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/mitel-micollab-revised-hardening-lupovis-exploitation">CyberNews AI</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Libreswan Update for RHEL 9.2 SAP</title>
@@ -78,6 +141,15 @@
       <pubDate>Tue, 15 Dec 2026 22:12:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115963">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Artex-Like Framework Drives Rapid Credential Theft</title>
+      <link>https://secubuzz.com/news/artex-like-framework-drives-rapid-credential-theft-aea18a2e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-like-framework-drives-rapid-credential-theft-aea18a2e</guid>
+      <description><![CDATA[Attackers leveraged an Artex-like offensive framework to rapidly inject credential-stealing malware into German engine diagnostics supply chains. The malware was revised and redistributed seven times in under two hours, compromising credentials across hundreds of organizations. Immediate patching of affected diagnostics software and credential rotation are required to mitigate further compromise.]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:06:45 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>RHSA-2026:115933: Important: kernel security update</title>
@@ -213,6 +285,15 @@
       <pubDate>Tue, 15 Dec 2026 19:58:44 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9810-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Varnish Regression Causes Install Failure on Ubuntu 24.04</title>
+      <link>https://secubuzz.com/news/varnish-regression-causes-install-failure-on-ubunt-fcbeca45</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/varnish-regression-causes-install-failure-on-ubunt-fcbeca45</guid>
+      <description><![CDATA[A regression in Varnish caused the 24.04 LTS update to ship duplicate systemd service files, preventing installation on merged-/usr systems. The original advisory cited CVE-2022-23959, where Varnish failed to close HTTP/1 connections, enabling potential request smuggling attacks. Ubuntu released USN-9709-2 to correct the service file duplication and address the CVE, restoring proper installation and mitigating the smuggling risk.]]></description>
+      <pubDate>Tue, 15 Dec 2026 19:42:06 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9709-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Ubuntu Updates Certbot Default Key to P-384</title>
@@ -375,87 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 18:22:08 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115517">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>19 Firefox Add-ons Steal Banco do Brasil Credentials</title>
-      <link>https://secubuzz.com/news/19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e</guid>
-      <description><![CDATA[Nineteen malicious Firefox add-ons posed as Banco do Brasil support tools, targeting corporate banking customers to harvest login credentials. Listed on Mozilla’s official marketplace, the extensions captured passwords, session cookies, and one-time codes by abusing the browser’s privileged API. Users should uninstall the add-ons, enable two-factor authentication, and monitor accounts; Mozilla has removed the malicious extensions.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:21:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/firefox-add-ons/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115522: Important: freeradius security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e</guid>
-      <description><![CDATA[An update for freeradius is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:17:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115522">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat SSO 7.6 Update Addresses Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40</guid>
-      <description><![CDATA[Red Hat released a security update for Single Sign-On 7.6, addressing multiple vulnerabilities that could impact authentication services. The update is rated Important, but no CVE identifiers are disclosed, and no exploitation evidence is reported. Red Hat recommends applying the patch via the Customer Portal to mitigate potential authentication risks.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:17:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115640">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PostgreSQL 15 Update Fixes Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f</guid>
-      <description><![CDATA[Red Enterprise Linux 9.8 Extended Update Support now offers a PostgreSQL 15 patch that fixes multiple security issues. The update is rated Important, with no CVE identifiers listed, and no active exploitation has been reported. Users should apply the update through the standard package manager to maintain database integrity regularly.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:15:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115030">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115082: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b</guid>
-      <description><![CDATA[An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:15:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115082">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115519: Important: libfontenc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8</guid>
-      <description><![CDATA[An update for libfontenc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:10:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115519">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115443: Important: libreswan security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115443-important-libreswan-security-upda-0e29717c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115443-important-libreswan-security-upda-0e29717c</guid>
-      <description><![CDATA[An update for libreswan is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:09:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115443">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases iPadOS 27.4 Beta</title>
-      <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</guid>
-      <description><![CDATA[Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261215e/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NemesIIS Worm Accelerates Exploitation of Microsoft .NET Flaw</title>
-      <link>https://secubuzz.com/news/nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4</guid>
-      <description><![CDATA[The self-spreading NemesIIS worm propagates across Windows servers, targeting machines vulnerable to a critical Microsoft .NET flaw already widely exploited. It automates lateral movement, accelerating exploit deployment and expanding the attack surface while shortening compromise time. Patch the .NET flaw, monitor for anomalous processes, and isolate infected hosts to contain the worm.]]></description>
-      <pubDate>Tue, 15 Dec 2026 17:46:26 GMT</pubDate>
-      <source url="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers">Dark Reading</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
