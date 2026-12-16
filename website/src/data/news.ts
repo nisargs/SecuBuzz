@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96",
+    "title": "Allstate Blames AI-Driven Attacks for Service Outages",
+    "summary": "Allstate Corporation blamed mid-November service disruptions in the United States on artificial intelligence-driven cyberattacks. The insurer reported that the attacks targeted its digital services, causing intermittent outages across its U.S. operations. Allstate has not confirmed any data compromise and is collaborating with security teams to mitigate the incidents across its network infrastructure.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "publishedAt": "2026-12-16T09:34:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "allstate-blames-ai-driven-attacks-for-service-outa",
+      "article-6fef6c96",
+      "6fef6c96",
+      "allstate-blames-ai-driven-attacks-for-service-outa-3d1131",
+      "allstate-blames-ai-driven-attacks-for-service-outages"
+    ]
+  },
+  {
+    "slug": "onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd",
+    "title": "OnlyOffice Zero-Day Enables Remote Unauthenticated RCE",
+    "summary": "A remote, unauthenticated RCE flaw in OnlyOffice was exploited as a zero-day. The vulnerability permits arbitrary command execution without authentication, enabling attackers to compromise affected installations; no CVE is publicly referenced, and exploitation has been observed in the wild. CISA recommends immediate patching, and vendors should apply the latest update to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+    "publishedAt": "2026-12-16T09:30:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "onlyoffice-zero-day-enables-remote-unauthenticated",
+      "article-073cbcfd",
+      "073cbcfd",
+      "onlyoffice-zero-day-enables-remote-unauthenticated-3eebda",
+      "onlyoffice-zero-day-enables-remote-unauthenticated-rce"
+    ]
+  },
+  {
+    "slug": "red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf",
+    "title": "Red Hat Recommends gstreamer1 Update for RHEL 10.2",
+    "summary": "Red Hat issued a security update for gstreamer1 on RHEL 10.2 Extended Update Support. The update addresses a critical vulnerability rated Important, with a CVSS base score indicating high severity; the flaw could allow remote code execution if exploited. Administrators should apply the gstreamer1 update immediately to eliminate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116509",
+    "publishedAt": "2026-12-16T09:27:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-recommends-gstreamer1-update-for-rhel-10-2",
+      "article-9e88cdcf",
+      "9e88cdcf",
+      "red-hat-recommends-gstreamer1-update-for-rhel-10-2-2ef152"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a",
+    "title": "Red Hat Issues httpd:2.4 Update for RHEL 8",
+    "summary": "Red Hat released a critical security update for the httpd:2.4 module on RHEL 8. The update mitigates an Important-rated vulnerability with a high CVSS score that could enable attackers to execute arbitrary code with system privileges. Apply the httpd:2.4 update promptly to secure affected systems and prevent exploitation and mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116496",
+    "publishedAt": "2026-12-16T09:25:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-httpd-2-4-update-for-rhel-8",
+      "article-6722991a",
+      "6722991a",
+      "red-hat-issues-httpd-2-4-update-for-rhel-8-2ef14f"
+    ]
+  },
+  {
     "slug": "cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c",
     "title": "CISA Warns Ransomware Actors Exploit VMware Authentication Flaw",
     "summary": "Ransomware gangs are actively targeting an authentication bypass vulnerability within VMware Tools to compromise affected systems. The flaw enables threat actors to circumvent authentication mechanisms and establish unauthorized access during active attacks. CISA advises administrators to investigate networks for potential exploitation and implement recommended vendor mitigations immediately.",
@@ -110,6 +184,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "metlife-breach-hits-group-benefits-portals-5d9c80e9",
+    "title": "MetLife Breach Hits Group Benefits Portals",
+    "summary": "MetLife confirmed a breach of its US group benefits portals, forcing partial system shutdown. The incident exposed portal authentication weaknesses, enabling unauthorized access to employee benefit data. MetLife applied temporary access controls, is investigating, and advises affected users to monitor account activity, report suspicious activity to security team for further investigation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "publishedAt": "2026-12-16T07:19:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "metlife-breach-hits-group-benefits-portals",
+      "article-5d9c80e9",
+      "5d9c80e9",
+      "metlife-breach-hits-group-benefits-portals-5f05c2"
+    ]
+  },
+  {
     "slug": "new-rust-backdoor-hides-from-security-scans-while-ef65397e",
     "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
     "summary": "A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host.",
@@ -182,6 +274,26 @@ export const news: NewsBrief[] = [
       "30794728",
       "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-4fc881",
       "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerability"
+    ]
+  },
+  {
+    "slug": "cisa-flags-vmware-vcenter-onlyoffice-exploits-748019d4",
+    "title": "CISA Flags VMware vCenter, ONLYOFFICE Exploits",
+    "summary": "CISA added VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The vCenter flaw (CVE-2026-123903, CVSS 9.8) permits improper authentication, enabling attackers to gain unauthorized administrative access. VMware has released a patch; administrators should apply the update immediately and verify authentication controls and monitor for suspicious activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "publishedAt": "2026-12-16T05:46:48.000Z",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-flags-vmware-vcenter-onlyoffice-exploits",
+      "article-748019d4",
+      "748019d4",
+      "cisa-flags-vmware-vcenter-onlyoffice-exploits-6f589b"
     ]
   },
   {
@@ -2299,6 +2411,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-cve-2026-147990-missing-enterprise-authoriz-2e8f4f18",
+    "title": "Chrome CVE-2026-147990 Missing Enterprise Authorization",
+    "summary": "Google Chrome CVE-2026-147990 exposes missing authorization in the Enterprise feature, allowing privileged actions without proper checks. The flaw permits unauthorized users to modify enterprise settings, potentially escalating privileges within the browser environment. Microsoft Edge (Chromium-based) incorporates the fix; users should update to the latest Chrome or Edge release to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147990"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-147990-missing-enterprise-authoriz",
+      "article-2e8f4f18",
+      "2e8f4f18",
+      "chrome-cve-2026-147990-missing-enterprise-authoriz-1fbf32",
+      "chrome-cve-2026-147990-missing-enterprise-authorization"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-147853-incorrect-paint-authorizati-ba7474d8",
+    "title": "Chrome CVE-2026-147853 Incorrect Paint Authorization",
+    "summary": "Google Chrome CVE-2026-147853 reveals incorrect authorization in the Paint component, enabling unauthorized manipulation of canvas data. The vulnerability allows attackers to inject malicious scripts into paint operations, potentially leading to privilege escalation or data exfiltration. Microsoft Edge (Chromium-based) includes the patch; users should update Chrome or Edge to the latest release to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147853"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-147853-incorrect-paint-authorizati",
+      "article-ba7474d8",
+      "ba7474d8",
+      "chrome-cve-2026-147853-incorrect-paint-authorizati-1fbf36",
+      "chrome-cve-2026-147853-incorrect-paint-authorization"
+    ]
+  },
+  {
     "slug": "chrome-confused-deputy-vulnerability-cve-2026-1479-0f8f18bd",
     "title": "Chrome Confused Deputy Vulnerability CVE-2026-147917",
     "summary": "A confused deputy flaw in Google Chrome’s Network module (CVE-2026-147917) allows unauthorized data access via manipulated requests. The flaw stems from improper privilege delegation, enabling attackers to read or alter traffic intended for privileged contexts. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest Edge release.",
@@ -3072,6 +3226,45 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "siemens-comos-buffer-overflow-vulnerability-expose-455f1768",
+    "title": "Siemens COMOS Buffer Overflow Vulnerability Exposed",
+    "summary": "Siemens COMOS suffers heap-based buffer overflows in PDFium, enabling attackers to run arbitrary code by tricking users into opening crafted PDFs. CVE-2026-2648, with a CVSS score of 8.8, permits unauthenticated remote code execution, threatening industrial control systems. Siemens released an updated COMOS version; apply the patch or upgrade immediately to eliminate the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-2648"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-comos-buffer-overflow-vulnerability-expose",
+      "article-455f1768",
+      "455f1768",
+      "siemens-comos-buffer-overflow-vulnerability-expose-418f15",
+      "siemens-comos-buffer-overflow-vulnerability-exposed"
+    ]
+  },
+  {
+    "slug": "schneider-ples-credential-exposure-vulnerability-347c4373",
+    "title": "Schneider PLES Credential Exposure Vulnerability",
+    "summary": "Schneider Electric’s PowerLogic Engineering Suite contains insufficiently protected credentials, allowing attackers to gain unauthorized access or modify application data. The flaw, rated CVSS 7.3, exposes sensitive configuration information in critical manufacturing and energy sectors worldwide. Schneider recommends applying the provided remediations or upgrading to the latest PLES version to secure credentials.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "schneider-ples-credential-exposure-vulnerability",
+      "article-347c4373",
+      "347c4373",
+      "schneider-ples-credential-exposure-vulnerability-418f15"
+    ]
+  },
+  {
     "slug": "siemens-polarion-vulnerabilities-cve-2026-33859-2a99baaa",
     "title": "Siemens Polarion Vulnerabilities CVE-2026-33859",
     "summary": "Siemens Polarion V2506 contains several critical flaws (CVE-2026-33859) that enable data extraction, denial of service, and arbitrary code execution. The issues include resource exhaustion, SSRF, sensitive data exposure, and path traversal, with a vendor-assigned CVSS score of 8.8. Siemens has released Polarion V2506.4; users should upgrade immediately to mitigate the vulnerabilities.",
@@ -3454,6 +3647,27 @@ export const news: NewsBrief[] = [
       "article-fde68114",
       "fde68114",
       "eve-online-data-leak-reveals-players-real-names-6dc48c"
+    ]
+  },
+  {
+    "slug": "ubuntu-perl-cves-enable-dos-and-host-redirection-689679c2",
+    "title": "Ubuntu Perl CVEs Enable DoS and Host Redirection",
+    "summary": "Ubuntu’s Perl interpreter has three CVEs-CVE-2025-15649, CVE-2026-40558, and a YAML parsing flaw-allowing denial-of-service or arbitrary host connections via crafted ZIP, FTP, or YAML files. Attackers can trigger resource exhaustion or redirect clients to malicious servers, disrupting services without authentication. Ubuntu released updates for 26.04 LTS; users should apply the patches to mitigate the flaws.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9806-1",
+    "publishedAt": "2026-12-15T10:09:02.000Z",
+    "cves": [
+      "CVE-2025-15649",
+      "CVE-2026-40558"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-perl-cves-enable-dos-and-host-redirection",
+      "article-689679c2",
+      "689679c2",
+      "ubuntu-perl-cves-enable-dos-and-host-redirection-7e18e9"
     ]
   },
   {
@@ -9308,240 +9522,6 @@ export const news: NewsBrief[] = [
       "f42f9035",
       "libaec-vulnerability-can-trigger-dos-and-data-expo-7e244d",
       "libaec-vulnerability-can-trigger-dos-and-data-exposure"
-    ]
-  },
-  {
-    "slug": "10-million-losses-more-common-at-firms-hit-by-bot-42d2cc29",
-    "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
-    "summary": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
-    "publishedAt": "2026-12-11T05:30:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "10-million-losses-more-common-at-firms-hit-by-bot",
-      "article-42d2cc29",
-      "42d2cc29",
-      "10-million-losses-more-common-at-firms-hit-by-bot-165e0e",
-      "10-million-losses-more-common-at-firms-hit-by-both-ai-agent-"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-rce-vulnerability-cve-2026-105519-pa-63dcd8f0",
-    "title": "Microsoft IIS RCE Vulnerability CVE-2026-105519 Patches Active Exploitation",
-    "summary": "Microsoft's IIS servers were compromised by a critical remote code execution flaw, CVE-2026-105519, allowing unauthenticated attackers to run arbitrary code. The vulnerability stemmed from improper path equivalence resolution in ASP.NET Forms, enabling attackers to exploit servers without authentication. Microsoft released an emergency patch, urging administrators to apply it immediately, verify ASP.NET Forms settings, and monitor logs for exploitation signs.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "publishedAt": "2026-12-11T05:03:54.000Z",
-    "cves": [
-      "CVE-2026-142748",
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [
-      {
-        "source": "Microsoft Security",
-        "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-      },
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-      }
-    ],
-    "aliases": [
-      "microsoft-iis-rce-vulnerability-cve-2026-105519-pa",
-      "article-63dcd8f0",
-      "63dcd8f0",
-      "microsoft-iis-rce-vulnerability-cve-2026-105519-pa-b274cf",
-      "microsoft-iis-rce-vulnerability-cve-2026-105519-patches-acti"
-    ]
-  },
-  {
-    "slug": "phishing-emails-claiming-miracle-cures-target-empl-81b1db18",
-    "title": "Phishing Emails Claiming Miracle Cures Target Employees",
-    "summary": "Employees reported a 33% rise in emails masquerading as CNN and CBS News, claiming miracle cures. The phishing vectors bypassed filters, exploiting social engineering to lure users into clicking malicious links or attachments, potentially exposing credentials or malware. Security teams should enforce stricter filtering, conduct targeted phishing simulations, and reinforce user training to recognize spoofed news outlets.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/hoxhunt-recruitment-phishing-scams-report/",
-    "publishedAt": "2026-12-11T05:00:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-emails-claiming-miracle-cures-target-empl",
-      "article-81b1db18",
-      "81b1db18",
-      "phishing-emails-claiming-miracle-cures-target-empl-688f28",
-      "phishing-emails-claiming-miracle-cures-target-employees"
-    ]
-  },
-  {
-    "slug": "insignary-launches-clarity-rx-to-expose-running-vu-9dcdd7a5",
-    "title": "Insignary Launches Clarity RX to Expose Running Vulnerable Software",
-    "summary": "Insignary announced Clarity RX (Runtime eXposure), a new module for its Insignary Clarity binary software composition analysis platform. The module identifies which vulnerable components are actively in use and potentially reachable from the internet, enabling teams to prioritize remediation by highest risk. Security teams can use Clarity RX to focus remediation on exposed vulnerable software running in environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
-    "publishedAt": "2026-12-11T03:39:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "insignary-launches-clarity-rx-to-expose-running-vu",
-      "article-9dcdd7a5",
-      "9dcdd7a5",
-      "insignary-launches-clarity-rx-to-expose-running-vu-2b69c8",
-      "insignary-launches-clarity-rx-to-expose-running-vulnerable-s"
-    ]
-  },
-  {
-    "slug": "orjson-library-exposes-unpatched-code-execution-fl-b687043a",
-    "title": "orjson Library Exposes Unpatched Code Execution Flaws",
-    "summary": "Security researchers Trail of Bits and OpenAI disclosed critical vulnerabilities in the orjson Python library, used by 8 million daily downloads. The flaws enable arbitrary code execution or access-control bypass in Python apps, with both teams demonstrating successful exploitation in tests. Developers should replace orjson with a patched version or apply vendor patches once released, as no fix is available.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/python-json-library-orjson-flaws/",
-    "publishedAt": "2026-12-11T03:20:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "orjson-library-exposes-unpatched-code-execution-fl",
-      "article-b687043a",
-      "b687043a",
-      "orjson-library-exposes-unpatched-code-execution-fl-11b594",
-      "orjson-library-exposes-unpatched-code-execution-flaws"
-    ]
-  },
-  {
-    "slug": "cisa-adds-six-exploited-flaws-to-catalog-de110690",
-    "title": "CISA Adds Six Exploited Flaws to Catalog",
-    "summary": "CISA added six exploited flaws to its Exploited Vulnerabilities Catalog, covering Microsoft .NET Framework, Cisco Secure Email Gateway, two F5 products, the Linux kernel, and Meta’s WhatsApp for Android. The catalog cites active exploitation, with attackers using zero-day flaws to gain unauthorized access or deploy ransomware. Security teams should review the catalog, apply patches, and enforce MFA to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
-    "publishedAt": "2026-12-11T03:12:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-six-exploited-flaws-to-catalog",
-      "article-de110690",
-      "de110690",
-      "cisa-adds-six-exploited-flaws-to-catalog-61d7cc"
-    ]
-  },
-  {
-    "slug": "hikvision-exposes-four-remote-code-execution-flaws-5397c11d",
-    "title": "Hikvision Exposes Four Remote Code Execution Flaws",
-    "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional that allow attackers to gain administrator privileges, execute commands remotely, or obtain SYSTEM rights on a server. Three flaws carry critical severity scores, and two can be exploited over the network without authentication, enabling remote code execution. Hikvision issued advisory HSRC-202612-01 and urges customers to apply the latest firmware patch.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/",
-    "publishedAt": "2026-12-11T02:45:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hikvision-exposes-four-remote-code-execution-flaws",
-      "article-5397c11d",
-      "5397c11d",
-      "hikvision-exposes-four-remote-code-execution-flaws-692a20"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-emergency-patch-for-critical-iis-ec0d4eed",
-    "title": "Microsoft Issues Emergency Patch for Critical IIS Remote Code Execution Vulnerability CVE-2026-105519",
-    "summary": "Microsoft disclosed a critical remote-code-execution vulnerability (CVE-2026-105519) affecting Internet Information Services (IIS) on Windows Server, enabling unauthenticated attackers to execute arbitrary code. The flaw permits bypassing application access controls, potentially exposing sensitive data, disrupting services, or allowing full system compromise. Microsoft issued an emergency out-of-band patch and urged all IIS customers to apply it immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
-    "publishedAt": "2026-12-11T02:10:51.000Z",
-    "cves": [
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [
-      {
-        "source": "AWS Security Bulletins",
-        "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/"
-      }
-    ],
-    "aliases": [
-      "microsoft-issues-emergency-patch-for-critical-iis",
-      "article-ec0d4eed",
-      "ec0d4eed",
-      "microsoft-issues-emergency-patch-for-critical-iis-4434d2",
-      "microsoft-issues-emergency-patch-for-critical-iis-remote-cod"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-released-on-december-10-2026-b7ae059e",
-    "title": "ISC Stormcast Podcast Released on December 10, 2026",
-    "summary": "The SANS Internet Storm Center released the ISC Stormcast podcast on December 10, 2026, providing daily threat intelligence updates. The episode covers current cyber threat trends and incidents, offering analysts actionable insights into emerging risks. Listeners can download or stream the episode from the ISC website, licensed under Creative Commons Attribution-Noncommercial 3.0 United States License.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33606",
-    "publishedAt": "2026-12-11T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SANS Internet Storm Center",
-        "sourceUrl": "https://isc.sans.edu/diary/rss/33598"
-      }
-    ],
-    "aliases": [
-      "isc-stormcast-podcast-released-on-december-10-2026",
-      "article-b7ae059e",
-      "b7ae059e",
-      "isc-stormcast-podcast-released-on-december-10-2026-57dd85"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-patch-for-exploited-iis-rce-cve-2-d4528bca",
-    "title": "Microsoft Issues Patch for Exploited IIS RCE CVE-2026-105519",
-    "summary": "Microsoft IIS is affected by CVE-2026-105519, a remote code execution flaw disclosed out-of-band. The vulnerability allows unauthenticated attackers to execute arbitrary code, has been actively exploited in the wild, and carries a critical severity rating. Microsoft has released an out-of-band patch; organizations must apply it immediately to mitigate the exploitation risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-    "publishedAt": "2026-12-11T01:30:30.000Z",
-    "cves": [
-      "CVE-2026-105519"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-issues-patch-for-exploited-iis-rce-cve-2",
-      "article-d4528bca",
-      "d4528bca",
-      "microsoft-issues-patch-for-exploited-iis-rce-cve-2-55d19d",
-      "microsoft-issues-patch-for-exploited-iis-rce-cve-2026-105519"
-    ]
-  },
-  {
-    "slug": "gnu-patch-vulnerabilities-cause-denial-of-service-941a8ee4",
-    "title": "GNU Patch Vulnerabilities Cause Denial of Service",
-    "summary": "USN-9783-1 cites CVE-2026-56288 and CVE-2026-56289 flaws in GNU patch that mishandle malformed hunks during parsing. Each flaw can trigger a NULL pointer dereference or infinite loop, causing GNU patch to crash or hang and leading to denial of service. The GNU project released a patch; users should update to the latest version to mitigate the risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9783-1",
-    "publishedAt": "2026-12-11T00:54:26.000Z",
-    "cves": [
-      "CVE-2026-56288",
-      "CVE-2026-56289"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gnu-patch-vulnerabilities-cause-denial-of-service",
-      "article-941a8ee4",
-      "941a8ee4",
-      "gnu-patch-vulnerabilities-cause-denial-of-service-7e2368"
     ]
   }
 ];

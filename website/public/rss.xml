@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:51:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:50:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Allstate Blames AI-Driven Attacks for Service Outages</title>
+      <link>https://secubuzz.com/news/allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96</guid>
+      <description><![CDATA[Allstate Corporation blamed mid-November service disruptions in the United States on artificial intelligence-driven cyberattacks. The insurer reported that the attacks targeted its digital services, causing intermittent outages across its U.S. operations. Allstate has not confirmed any data compromise and is collaborating with security teams to mitigate the incidents across its network infrastructure.]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:34:00 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>OnlyOffice Zero-Day Enables Remote Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd</guid>
+      <description><![CDATA[A remote, unauthenticated RCE flaw in OnlyOffice was exploited as a zero-day. The vulnerability permits arbitrary command execution without authentication, enabling attackers to compromise affected installations; no CVE is publicly referenced, and exploitation has been observed in the wild. CISA recommends immediate patching, and vendors should apply the latest update to mitigate the risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:30:43 GMT</pubDate>
+      <source url="https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Recommends gstreamer1 Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf</guid>
+      <description><![CDATA[Red Hat issued a security update for gstreamer1 on RHEL 10.2 Extended Update Support. The update addresses a critical vulnerability rated Important, with a CVSS base score indicating high severity; the flaw could allow remote code execution if exploited. Administrators should apply the gstreamer1 update immediately to eliminate the risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:27:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116509">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues httpd:2.4 Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a</guid>
+      <description><![CDATA[Red Hat released a critical security update for the httpd:2.4 module on RHEL 8. The update mitigates an Important-rated vulnerability with a high CVSS score that could enable attackers to execute arbitrary code with system privileges. Apply the httpd:2.4 update promptly to secure affected systems and prevent exploitation and mitigate risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:25:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116496">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>CISA Warns Ransomware Actors Exploit VMware Authentication Flaw</title>
       <link>https://secubuzz.com/news/cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c</link>
@@ -53,6 +89,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>MetLife Breach Hits Group Benefits Portals</title>
+      <link>https://secubuzz.com/news/metlife-breach-hits-group-benefits-portals-5d9c80e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/metlife-breach-hits-group-benefits-portals-5d9c80e9</guid>
+      <description><![CDATA[MetLife confirmed a breach of its US group benefits portals, forcing partial system shutdown. The incident exposed portal authentication weaknesses, enabling unauthorized access to employee benefit data. MetLife applied temporary access controls, is investigating, and advises affected users to monitor account activity, report suspicious activity to security team for further investigation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 07:19:18 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs</title>
       <link>https://secubuzz.com/news/new-rust-backdoor-hides-from-security-scans-while-ef65397e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/new-rust-backdoor-hides-from-security-scans-while-ef65397e</guid>
@@ -87,6 +132,15 @@
       <pubDate>Wed, 16 Dec 2026 06:14:32 GMT</pubDate>
       <source url="https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/">Cyber Security News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Flags VMware vCenter, ONLYOFFICE Exploits</title>
+      <link>https://secubuzz.com/news/cisa-flags-vmware-vcenter-onlyoffice-exploits-748019d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-vmware-vcenter-onlyoffice-exploits-748019d4</guid>
+      <description><![CDATA[CISA added VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The vCenter flaw (CVE-2026-123903, CVSS 9.8) permits improper authentication, enabling attackers to gain unauthorized administrative access. VMware has released a patch; administrators should apply the update immediately and verify authentication controls and monitor for suspicious activity.]]></description>
+      <pubDate>Wed, 16 Dec 2026 05:46:48 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Chromium CVE-2026-141717 Use-After-Free Vulnerability</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 20:00:03 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9810-1: GNU patch vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9810-1-gnu-patch-vulnerability-bdd3d0a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9810-1-gnu-patch-vulnerability-bdd3d0a7</guid>
-      <description><![CDATA[It was discovered that GNU patch did not properly check file names when reverse-applying a patch that deletes a file. If a user or automated system were tricked into applying a specially crafted patch file, an attacker could possibly use this issue to create files outside of the intended working directory.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:58:44 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9810-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Varnish Regression Causes Install Failure on Ubuntu 24.04</title>
-      <link>https://secubuzz.com/news/varnish-regression-causes-install-failure-on-ubunt-fcbeca45</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/varnish-regression-causes-install-failure-on-ubunt-fcbeca45</guid>
-      <description><![CDATA[A regression in Varnish caused the 24.04 LTS update to ship duplicate systemd service files, preventing installation on merged-/usr systems. The original advisory cited CVE-2022-23959, where Varnish failed to close HTTP/1 connections, enabling potential request smuggling attacks. Ubuntu released USN-9709-2 to correct the service file duplication and address the CVE, restoring proper installation and mitigating the smuggling risk.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:42:06 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9709-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu Updates Certbot Default Key to P-384</title>
-      <link>https://secubuzz.com/news/ubuntu-updates-certbot-default-key-to-p-384-ec132148</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-certbot-default-key-to-p-384-ec132148</guid>
-      <description><![CDATA[Ubuntu issued USN-9809-1 updating Certbot, which previously generated P-256 keys by default for certificate issuance workflows. P-256 keys are no longer recommended and will be distrusted in the near future, creating compatibility and trust risks for deployments relying on the prior default. The update changes Certbot's default key generation from P-256 to P-384 for newly generated keys.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:40:36 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9809-1">Ubuntu Security Notices</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9808-1: LibBPF vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9808-1-libbpf-vulnerability-14675cb3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9808-1-libbpf-vulnerability-14675cb3</guid>
-      <description><![CDATA[It was discovered that LibBPF incorrectly handled certain malformed BPF object files. An attacker could possibly use this issue to cause LibBPF to crash, resulting in a denial of service, or possibly execute arbitrary code.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:32:13 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9808-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chinese National Charged for Supporting Myanmar Scam Operations</title>
-      <link>https://secubuzz.com/news/chinese-national-charged-for-supporting-myanmar-sc-5ede5e69</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-national-charged-for-supporting-myanmar-sc-5ede5e69</guid>
-      <description><![CDATA[U.S. prosecutors charged Chinese national Wu Huagang for operating Laos Mobile, a firm that supplied internet access and proxy services to scam centers in Myanmar. The service enabled scam operators to conceal their traffic and facilitate fraudulent activities across the region. The indictment underscores U.S. enforcement efforts against cross-border cybercrime infrastructure.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:31:00 GMT</pubDate>
-      <source url="https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Kryptos Logic Supplied Zero-Days to Intellexa Predator Spyware</title>
-      <link>https://secubuzz.com/news/kryptos-logic-supplied-zero-days-to-intellexa-pred-917f8045</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kryptos-logic-supplied-zero-days-to-intellexa-pred-917f8045</guid>
-      <description><![CDATA[Amnesty International and Lighthouse Reports reveal that US security firm Kryptos Logic supplied iOS and Android zero-days that Intellexa Predator spyware exploited. The zero-days bypassed operating-system sandboxing, enabling remote code execution and persistent data exfiltration on compromised devices, with no authentication required. Affected vendors should release OS patches, and security teams must enforce device hardening and monitor for anomalous telemetry.]]></description>
-      <pubDate>Tue, 15 Dec 2026 19:30:20 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/kryptos-logic-intellexa-predator-spyware-zero-days">CyberNews AI</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
