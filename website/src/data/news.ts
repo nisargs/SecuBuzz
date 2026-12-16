@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f",
+    "title": "Germany Issues Alerts via Keenadu Backdoor on Android",
+    "summary": "Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "publishedAt": "2026-12-16T17:00:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "germany-issues-alerts-via-keenadu-backdoor-on-andr",
+      "article-edb1a02f",
+      "edb1a02f",
+      "germany-issues-alerts-via-keenadu-backdoor-on-andr-4f03f1",
+      "germany-issues-alerts-via-keenadu-backdoor-on-android"
+    ]
+  },
+  {
+    "slug": "julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359",
+    "title": "Julia CI Breach Steals AWS Keys, PyPI Tokens",
+    "summary": "Attackers accessed the continuous integration systems of the Julia programming language, exfiltrating four AWS access keys and two PyPI publishing tokens. The breach involved credential theft via compromised CI credentials, but no tampered artifacts were detected in the Julia build pipeline. Maintainers revoked the stolen keys, tightened CI access controls, and advised users to rotate credentials.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "publishedAt": "2026-12-16T16:56:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "julia-ci-breach-steals-aws-keys-pypi-tokens",
+      "article-8b5e9359",
+      "8b5e9359",
+      "julia-ci-breach-steals-aws-keys-pypi-tokens-575b90"
+    ]
+  },
+  {
     "slug": "fortiweb-authentication-bypass-enables-internal-ap-b4dc6774",
     "title": "FortiWeb Authentication Bypass Enables Internal App Compromise",
     "summary": "Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.",
@@ -29,6 +66,43 @@ export const news: NewsBrief[] = [
       "b4dc6774",
       "fortiweb-authentication-bypass-enables-internal-ap-15f1fd",
       "fortiweb-authentication-bypass-enables-internal-app-compromi"
+    ]
+  },
+  {
+    "slug": "cisco-vpn-web-server-buffer-overflow-enables-remot-05f286b5",
+    "title": "Cisco VPN Web Server Buffer Overflow Enables Remote Code",
+    "summary": "A buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD allows unauthenticated remote attackers to send crafted HTTP requests. The flaw permits arbitrary code execution as root or a crash, enabling full device compromise; no public exploit status indicated. Cisco has issued patches; no workarounds exist, so immediate update is required.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cisco PSIRT",
+    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-vpn-web-server-buffer-overflow-enables-remot",
+      "article-05f286b5",
+      "05f286b5",
+      "cisco-vpn-web-server-buffer-overflow-enables-remot-2be098",
+      "cisco-vpn-web-server-buffer-overflow-enables-remote-code"
+    ]
+  },
+  {
+    "slug": "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-d20e908d",
+    "title": "Cisco SSL VPN Auth Bypass Vulnerabilities Exposed",
+    "summary": "Multiple vulnerabilities in Cisco Secure Firewall Adaptive Security Appliance and Threat Defense software allow unauthenticated attackers to bypass SSL VPN authentication and obtain a session. The flaws arise from improper session state handling during SSL handshake, letting attackers forge authentication tokens without credentials. Cisco released patches; administrators should apply them and enforce strict VPN access controls.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cisco PSIRT",
+    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed",
+      "article-d20e908d",
+      "d20e908d",
+      "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-1ef76a"
     ]
   },
   {
@@ -109,6 +183,50 @@ export const news: NewsBrief[] = [
       "56d60d28",
       "linux-kernel-patch-fixes-network-driver-and-hfs-cv-7e170c",
       "linux-kernel-patch-fixes-network-driver-and-hfs-cves"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0",
+    "title": "Linux Kernel Vulnerability Affects Bluetooth Subsystem",
+    "summary": "A kernel flaw in the Linux Bluetooth subsystem could allow attackers to compromise affected systems. The vulnerability lacks a public exploit but may enable privilege escalation or denial of service if leveraged by a local attacker. Ubuntu has released an update correcting the flaw; administrators should apply the patch promptly to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9848-1",
+    "publishedAt": "2026-12-16T15:29:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vulnerability-affects-bluetooth-subsy",
+      "article-bc6e54c0",
+      "bc6e54c0",
+      "linux-kernel-vulnerability-affects-bluetooth-subsy-7e1710",
+      "linux-kernel-vulnerability-affects-bluetooth-subsystem"
+    ]
+  },
+  {
+    "slug": "linux-kernel-file-lock-vulnerability-enables-local-0dab97cc",
+    "title": "Linux Kernel File Lock Vulnerability Enables Local DoS",
+    "summary": "A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9847-1",
+    "publishedAt": "2026-12-16T15:29:23.000Z",
+    "cves": [
+      "CVE-2022-0480",
+      "CVE-2022-50300",
+      "CVE-2025-38676",
+      "CVE-2026-53266",
+      "CVE-2026-64320"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-file-lock-vulnerability-enables-local",
+      "article-0dab97cc",
+      "0dab97cc",
+      "linux-kernel-file-lock-vulnerability-enables-local-7e1713",
+      "linux-kernel-file-lock-vulnerability-enables-local-dos"
     ]
   },
   {
@@ -204,6 +322,26 @@ export const news: NewsBrief[] = [
       "408ce8a6",
       "oracle-issues-vulnerability-advisory-for-multiple-490b0b",
       "oracle-issues-vulnerability-advisory-for-multiple-products"
+    ]
+  },
+  {
+    "slug": "sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3",
+    "title": "SAP NetWeaver SAML Bypass Grants Superuser Access",
+    "summary": "The CVE-2026-120017 SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP allows remote unauthenticated attackers to forge authentication responses. Exploitation enables attackers to assume any user identity, including SAP system super user and DDIC super user, granting full platform control. SAP has not yet released a patch; administrators should disable SAML authentication or apply vendor updates as soon as available.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+    "publishedAt": "2026-12-16T15:05:35.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sap-netweaver-saml-bypass-grants-superuser-access",
+      "article-b88b6fd3",
+      "b88b6fd3",
+      "sap-netweaver-saml-bypass-grants-superuser-access-24a695"
     ]
   },
   {
@@ -1083,6 +1221,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116486-important-nodejs22-security-updat-b94e359e",
+    "title": "RHSA-2026:116486: Important: nodejs22 security update",
+    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116486",
+    "publishedAt": "2026-12-16T08:27:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116486-important-nodejs22-security-updat",
+      "article-b94e359e",
+      "b94e359e",
+      "rhsa-2026-116486-important-nodejs22-security-updat-2ef14f",
+      "rhsa-2026-116486-important-nodejs22-security-update"
+    ]
+  },
+  {
     "slug": "gitlab-patches-critical-image-processing-remote-co-24febe4c",
     "title": "GitLab Patches Critical Image Processing Remote Code Execution",
     "summary": "GitLab issued emergency updates addressing a critical remote code execution flaw in its Exiftool integration. Tracked as CVE-2026-151084, the vulnerability enables attackers to execute arbitrary code on vulnerable servers by submitting specially crafted malicious images. Administrators of self-managed Community Edition and Enterprise Edition installations should upgrade immediately to remediate the vulnerability.",
@@ -1120,6 +1277,25 @@ export const news: NewsBrief[] = [
       "99edef33",
       "vmware-vcenter-flaw-exploited-by-ai-assisted-actor-6ae7fa",
       "vmware-vcenter-flaw-exploited-by-ai-assisted-actors"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116481-important-mod-md-security-bug-fix-5941e5f3",
+    "title": "RHSA-2026:116481: Important: mod_md security, bug fix, and enhancement update",
+    "summary": "An update for mod_md is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116481",
+    "publishedAt": "2026-12-16T08:10:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116481-important-mod-md-security-bug-fix",
+      "article-5941e5f3",
+      "5941e5f3",
+      "rhsa-2026-116481-important-mod-md-security-bug-fix-2ef14f",
+      "rhsa-2026-116481-important-mod-md-security-bug-fix-and-enhan"
     ]
   },
   {
@@ -9434,172 +9610,6 @@ export const news: NewsBrief[] = [
       "2e04689c",
       "mobile-networks-remain-enterprise-security-blind-s-4d3ced",
       "mobile-networks-remain-enterprise-security-blind-spot"
-    ]
-  },
-  {
-    "slug": "pentagon-networks-breached-by-foreign-adversary-b7a3d153",
-    "title": "Pentagon Networks Breached by Foreign Adversary",
-    "summary": "A foreign adversary breached two US Cyber Command networks, according to sources. Investigators suspect the attackers employed a modified AI tool, though no exploitation details or data exfiltration have been confirmed. Cyber Command has not issued a patch; security teams should monitor for anomalous activity and apply standard network hardening practices.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
-    "publishedAt": "2026-12-11T14:30:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pentagon-networks-breached-by-foreign-adversary",
-      "article-b7a3d153",
-      "b7a3d153",
-      "pentagon-networks-breached-by-foreign-adversary-17d768"
-    ]
-  },
-  {
-    "slug": "rhel10-0-httpd-update-fixes-critical-security-flaw-2594af8e",
-    "title": "RHEL10.0 httpd update fixes critical security flaw",
-    "summary": "Red Hat released a critical security update for the httpd web server and its mod_http2 module on Enterprise Linux 10.0 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS scores provided in the CVE references, though no individual CVE identifiers are disclosed. Administrators should install the httpd update immediately to prevent exploitation of the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113732",
-    "publishedAt": "2026-12-11T14:28:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel10-0-httpd-update-fixes-critical-security-flaw",
-      "article-2594af8e",
-      "2594af8e",
-      "rhel10-0-httpd-update-fixes-critical-security-flaw-2eeffd"
-    ]
-  },
-  {
-    "slug": "board-oversight-must-focus-on-cyber-incident-recov-dec0bdcf",
-    "title": "Board Oversight Must Focus on Cyber Incident Recovery Timelines",
-    "summary": "SecurityWeek published an analysis addressing corporate board oversight of enterprise cyber resilience and system recovery operational metrics. The piece highlights that organizational leaders often focus on prevention budgets while neglecting post-incident recovery timelines needed to maintain critical operations during cyberattack failures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-    "publishedAt": "2026-12-11T14:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "board-oversight-must-focus-on-cyber-incident-recov",
-      "article-dec0bdcf",
-      "dec0bdcf",
-      "board-oversight-must-focus-on-cyber-incident-recov-b84536",
-      "board-oversight-must-focus-on-cyber-incident-recovery-timeli"
-    ]
-  },
-  {
-    "slug": "runa-gift-card-balances-vanish-in-cyberattack-wave-38736f3c",
-    "title": "Runa gift card balances vanish in cyberattack wave",
-    "summary": "Runa, a British gift-card provider, and several of its business customers reported a breach that caused consumer card balances to disappear during a series of cyberattacks. The incident exposed financial information and left consumers uncertain about reimbursement, while Runa filed breach notifications to authorities. Affected users should monitor account activity and contact Runa for guidance on recovering lost balances.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-    "publishedAt": "2026-12-11T14:11:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "runa-gift-card-balances-vanish-in-cyberattack-wave",
-      "article-38736f3c",
-      "38736f3c",
-      "runa-gift-card-balances-vanish-in-cyberattack-wave-259423"
-    ]
-  },
-  {
-    "slug": "wiz-launches-supply-chain-gateway-to-block-malicio-eb4fdfb3",
-    "title": "Wiz Launches Supply Chain Gateway to Block Malicious Packages",
-    "summary": "AI coding agents install open-source npm and PyPI packages at machine speed, creating new supply chain risks for development environments. Wiz Supply Chain Gateway intercepts package installation, using policies and Wiz threat intelligence to block malicious packages before they reach the build system.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway",
-    "publishedAt": "2026-12-11T14:08:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-launches-supply-chain-gateway-to-block-malicio",
-      "article-eb4fdfb3",
-      "eb4fdfb3",
-      "wiz-launches-supply-chain-gateway-to-block-malicio-4d858b",
-      "wiz-launches-supply-chain-gateway-to-block-malicious-package"
-    ]
-  },
-  {
-    "slug": "rhel8-kernel-update-fixes-important-security-bugs-8f2430cd",
-    "title": "RHEL8 kernel update fixes important security bugs",
-    "summary": "A kernel update for Red Hat Enterprise Linux 8 addresses multiple security bugs affecting the operating system kernel. The update includes fixes for vulnerabilities with CVSS base scores listed in the CVE references, but no specific CVE identifiers are named. Security teams should apply the kernel patch immediately to eliminate the identified weaknesses and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113721",
-    "publishedAt": "2026-12-11T14:00:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel8-kernel-update-fixes-important-security-bugs",
-      "article-8f2430cd",
-      "8f2430cd",
-      "rhel8-kernel-update-fixes-important-security-bugs-2eeffd"
-    ]
-  },
-  {
-    "slug": "msps-must-govern-shadow-ai-risks-12ac234d",
-    "title": "MSPs Must Govern Shadow AI Risks",
-    "summary": "Shadow AI practices expose client data to unverified models, creating new security gaps for managed service providers. The article urges MSPs to initiate AI governance conversations, establish guardrails, and assess third-party model risks before deployment. Implementing policy frameworks and continuous monitoring can mitigate data leakage and ensure compliance with emerging AI security standards.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
-    "publishedAt": "2026-12-11T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "msps-must-govern-shadow-ai-risks",
-      "article-12ac234d",
-      "12ac234d",
-      "msps-must-govern-shadow-ai-risks-666aa2"
-    ]
-  },
-  {
-    "slug": "infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e",
-    "title": "Infire: Rust Inference Engine Open-Sourced for GPU Efficiency",
-    "summary": "Infire, a Rust-based inference engine, uses disaggregated prefill over RDMA to boost GPU efficiency. Benchmarking shows Infire achieves up to 44% faster prefill than SGLang on Kimi K2.7 Code, reducing inference latency. The project is now open-source, providing a reference implementation and lessons for developers building high-performance inference pipelines in production environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "publishedAt": "2026-12-11T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "infire-rust-inference-engine-open-sourced-for-gpu",
-      "article-9d4f0a4e",
-      "9d4f0a4e",
-      "infire-rust-inference-engine-open-sourced-for-gpu-4200b0",
-      "infire-rust-inference-engine-open-sourced-for-gpu-efficiency"
-    ]
-  },
-  {
-    "slug": "ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4",
-    "title": "IBM Expands Post-Quantum Offerings Amid AI, Quantum Pressure",
-    "summary": "IBM is expanding its post-quantum cybersecurity portfolio as AI and quantum advances pressure organizations to modernize encryption. The technical drivers include the threat of quantum-assisted brute-force attacks on RSA and ECC, which could break current public-key schemes. IBM recommends customers adopt quantum-resistant algorithms, plan migration to post-quantum key management, and use SDKs and reference implementations in the upcoming release cycle.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-    "publishedAt": "2026-12-11T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ibm-expands-post-quantum-offerings-amid-ai-quantum",
-      "article-572459e4",
-      "572459e4",
-      "ibm-expands-post-quantum-offerings-amid-ai-quantum-1c02dd",
-      "ibm-expands-post-quantum-offerings-amid-ai-quantum-pressure"
     ]
   }
 ];

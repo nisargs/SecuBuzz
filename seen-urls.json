@@ -10255,5 +10255,14 @@
   "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
   "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
   "https://access.redhat.com/errata/RHSA-2026:116536",
-  "https://access.redhat.com/errata/RHSA-2026:116485"
+  "https://access.redhat.com/errata/RHSA-2026:116485",
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
+  "https://ubuntu.com/security/notices/USN-9848-1",
+  "https://ubuntu.com/security/notices/USN-9847-1",
+  "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
+  "https://access.redhat.com/errata/RHSA-2026:116486",
+  "https://access.redhat.com/errata/RHSA-2026:116481"
 ]

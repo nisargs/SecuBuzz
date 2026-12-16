@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:44:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:47:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Germany Issues Alerts via Keenadu Backdoor on Android</title>
+      <link>https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</guid>
+      <description><![CDATA[Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:00:55 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Julia CI Breach Steals AWS Keys, PyPI Tokens</title>
+      <link>https://secubuzz.com/news/julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359</guid>
+      <description><![CDATA[Attackers accessed the continuous integration systems of the Julia programming language, exfiltrating four AWS access keys and two PyPI publishing tokens. The breach involved credential theft via compromised CI credentials, but no tampered artifacts were detected in the Julia build pipeline. Maintainers revoked the stolen keys, tightened CI access controls, and advised users to rotate credentials.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:56:17 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>FortiWeb Authentication Bypass Enables Internal App Compromise</title>
       <link>https://secubuzz.com/news/fortiweb-authentication-bypass-enables-internal-ap-b4dc6774</link>
@@ -15,6 +33,24 @@
       <pubDate>Wed, 16 Dec 2026 16:36:21 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/">Help Net Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Cisco VPN Web Server Buffer Overflow Enables Remote Code</title>
+      <link>https://secubuzz.com/news/cisco-vpn-web-server-buffer-overflow-enables-remot-05f286b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-vpn-web-server-buffer-overflow-enables-remot-05f286b5</guid>
+      <description><![CDATA[A buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD allows unauthenticated remote attackers to send crafted HTTP requests. The flaw permits arbitrary code execution as root or a crash, enabling full device compromise; no public exploit status indicated. Cisco has issued patches; no workarounds exist, so immediate update is required.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1">Cisco PSIRT</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cisco SSL VPN Auth Bypass Vulnerabilities Exposed</title>
+      <link>https://secubuzz.com/news/cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-d20e908d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-d20e908d</guid>
+      <description><![CDATA[Multiple vulnerabilities in Cisco Secure Firewall Adaptive Security Appliance and Threat Defense software allow unauthenticated attackers to bypass SSL VPN authentication and obtain a session. The flaws arise from improper session state handling during SSL handshake, letting attackers forge authentication tokens without credentials. Cisco released patches; administrators should apply them and enforce strict VPN access controls.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1">Cisco PSIRT</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>SANS Retires Dean Johannes Ullrich</title>
@@ -50,6 +86,24 @@
       <description><![CDATA[Linux kernel vulnerabilities affecting network drivers and the HFS+ file system were identified, potentially enabling attackers to compromise affected systems. The issues, catalogued as CVE-2022-49519 and CVE-2025-38714, have not been confirmed exploited but could allow remote code execution if exploited. Ubuntu's USN-9849-1 patch addresses the affected subsystems; users should install the update promptly to close the security gaps.]]></description>
       <pubDate>Wed, 16 Dec 2026 15:30:26 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9849-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Linux Kernel Vulnerability Affects Bluetooth Subsystem</title>
+      <link>https://secubuzz.com/news/linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0</guid>
+      <description><![CDATA[A kernel flaw in the Linux Bluetooth subsystem could allow attackers to compromise affected systems. The vulnerability lacks a public exploit but may enable privilege escalation or denial of service if leveraged by a local attacker. Ubuntu has released an update correcting the flaw; administrators should apply the patch promptly to mitigate potential exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:29:58 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9848-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux Kernel File Lock Vulnerability Enables Local DoS</title>
+      <link>https://secubuzz.com/news/linux-kernel-file-lock-vulnerability-enables-local-0dab97cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-file-lock-vulnerability-enables-local-0dab97cc</guid>
+      <description><![CDATA[A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:29:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9847-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -96,6 +150,15 @@
       <pubDate>Wed, 16 Dec 2026 15:07:39 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SAP NetWeaver SAML Bypass Grants Superuser Access</title>
+      <link>https://secubuzz.com/news/sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3</guid>
+      <description><![CDATA[The CVE-2026-120017 SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP allows remote unauthenticated attackers to forge authentication responses. Exploitation enables attackers to assume any user identity, including SAP system super user and DDIC super user, granting full platform control. SAP has not yet released a patch; administrators should disable SAML authentication or apply vendor updates as soon as available.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:05:35 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/">Help Net Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Assessing Exposure Amid Growing CISA Vulnerability Catalog</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[Red Hat released a security update for the Xorg X11 server on RHEL 8.8 SAP and Telecommunications Update Services, addressing multiple vulnerabilities identified by CVE references. The flaws involve privilege escalation and denial of service, with CVSS scores indicating high severity, and a buffer overflow. Red Hat recommends applying the update immediately to mitigate exploitation.]]></description>
       <pubDate>Wed, 16 Dec 2026 10:23:56 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:116537">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116534: Moderate: openssh security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116534-moderate-openssh-security-update-090cb6b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116534-moderate-openssh-security-update-090cb6b5</guid>
-      <description><![CDATA[An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:20:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116534">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116536: Important: xorg-x11-server security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116536-important-xorg-x11-server-securit-71170408</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116536-important-xorg-x11-server-securit-71170408</guid>
-      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 16 Dec 2026 10:15:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116536">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>QR Code Christmas Invites Spread Malware</title>
-      <link>https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/qr-code-christmas-invites-spread-malware-96a0b043</guid>
-      <description><![CDATA[Hackers used QR-code Christmas invitations and fake greeting cards to deliver malware, targeting employees via Windows PCs. The campaigns leveraged social engineering, directing users to a Microsoft sign-in page or malicious executable, exploiting trust in holiday communications and bypassing standard security checks. Security teams should verify QR code sources, enforce MFA, and deploy email filtering to block such phishing vectors.]]></description>
-      <pubDate>Wed, 16 Dec 2026 09:34:37 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/qr-code-christmas-invitations/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Allstate Blames AI-Driven Attacks for Service Outages</title>
-      <link>https://secubuzz.com/news/allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96</guid>
-      <description><![CDATA[Allstate Corporation blamed mid-November service disruptions in the United States on artificial intelligence-driven cyberattacks. The insurer reported that the attacks targeted its digital services, causing intermittent outages across its U.S. operations. Allstate has not confirmed any data compromise and is collaborating with security teams to mitigate the incidents across its network infrastructure.]]></description>
-      <pubDate>Wed, 16 Dec 2026 09:34:00 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OnlyOffice Zero-Day Enables Remote Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd</guid>
-      <description><![CDATA[A remote, unauthenticated RCE flaw in OnlyOffice was exploited as a zero-day. The vulnerability permits arbitrary command execution without authentication, enabling attackers to compromise affected installations; no CVE is publicly referenced, and exploitation has been observed in the wild. CISA recommends immediate patching, and vendors should apply the latest update to mitigate the risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 09:30:43 GMT</pubDate>
-      <source url="https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Recommends gstreamer1 Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf</guid>
-      <description><![CDATA[Red Hat issued a security update for gstreamer1 on RHEL 10.2 Extended Update Support. The update addresses a critical vulnerability rated Important, with a CVSS base score indicating high severity; the flaw could allow remote code execution if exploited. Administrators should apply the gstreamer1 update immediately to eliminate the risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 09:27:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116509">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues httpd:2.4 Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a</guid>
-      <description><![CDATA[Red Hat released a critical security update for the httpd:2.4 module on RHEL 8. The update mitigates an Important-rated vulnerability with a high CVSS score that could enable attackers to execute arbitrary code with system privileges. Apply the httpd:2.4 update promptly to secure affected systems and prevent exploitation and mitigate risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 09:25:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116496">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

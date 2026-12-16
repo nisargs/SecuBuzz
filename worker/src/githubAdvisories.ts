@@ -1217,32 +1217,5 @@ export const GITHUB_ADVISORIES = [
       }
     ],
     "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85280",
-    "cveID": "CVE-2026-85280",
-    "slug": "cve-2026-85280",
-    "vendor": "Go",
-    "product": "swag (yamlutils) · go-openapi",
-    "name": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "yamlutils.YAMLToJSON resolves YAML anchor/alias references by re-walking and re-expanding the aliased node tree on every reference (yamlNode, case yaml.AliasNode), rather than memoizing already-resolved aliases. A YAML document with a short chain of anchors, each does not benefit from the stdlib decoder's built-in max-nesting-depth guard (in place since Go 1.15).",
-    "requiredAction": "Upgrade swag (yamlutils) · go-openapi to version 0.27.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hwp8-w8pv-xq8f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85280"
-      }
-    ],
-    "source": "GITHUB"
   }
 ];
