@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:48:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:50:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Ubuntu Fixes Multiple Wget Credential and Resource Abuse Bugs</title>
@@ -33,6 +33,15 @@
       <pubDate>Tue, 15 Dec 2026 22:46:02 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115948">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Catalogs VMware vCenter and ONLYOFFICE Exploits</title>
+      <link>https://secubuzz.com/news/cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6</guid>
+      <description><![CDATA[CISA added two exploited flaws to its KEV catalog: CVE-2026-123903 in VMware vCenter and CVE-2026-142119 in ONLYOFFICE Workspace, exposing infrastructure and document tools. Both vulnerabilities enable remote code execution through malformed configuration files, carry CVSS scores above 9.0, and have public proof-of-concept exploits. Security teams should apply vendor patches as soon as released and validate configuration integrity to prevent exploitation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:45:40 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-vcenter-onlyoffice-dec15-exploits">CyberNews AI</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>The Apple Security Update Review for December 2026</title>
@@ -134,6 +143,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>NemesIIS Exploits IIS CVE-2026-142748 for Worms</title>
+      <link>https://secubuzz.com/news/nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291</guid>
+      <description><![CDATA[NemesIIS Autohunt exploits IIS flaw CVE-2026-142748 to launch self-spreading worms and deliver ransomware to Mallox, Weaxor, and Sorry. The flaw allows remote code execution via malformed HTTP requests, enabling attackers to install backdoors and encrypt victim data without authentication. Microsoft advises applying the IIS patch and tightening firewall rules to block exploit traffic, while teams should monitor for outbound connections.]]></description>
+      <pubDate>Tue, 15 Dec 2026 21:15:30 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/nemesiis-autohunt-worm-cve-2026-142748-iis-ransomware">CyberNews AI</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365</title>
       <link>https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</link>
       <guid isPermaLink="true">https://secubuzz.com/news/softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955</guid>
@@ -141,6 +159,15 @@
       <pubDate>Tue, 15 Dec 2026 21:06:58 GMT</pubDate>
       <source url="https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365">Dark Reading</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Redsys Payment Gateway Breach Exposes 500,000 Cards</title>
+      <link>https://secubuzz.com/news/redsys-payment-gateway-breach-exposes-500-000-card-912fd036</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/redsys-payment-gateway-breach-exposes-500-000-card-912fd036</guid>
+      <description><![CDATA[Hackers breached a segment of Redsys's e-commerce payment gateway, exposing data for 500,000 credit cards. The attack leveraged a misconfigured API endpoint that allowed unauthorized retrieval of cardholder information, but no evidence of card number theft was reported. Redsys issued a security advisory and urged affected merchants to update credentials and monitor for suspicious activity.]]></description>
+      <pubDate>Tue, 15 Dec 2026 20:53:52 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>USN-8685-2: bzip2 vulnerability</title>
@@ -159,6 +186,15 @@
       <pubDate>Tue, 15 Dec 2026 20:19:30 GMT</pubDate>
       <source url="https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation">Wiz Research</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DEUTZ SerDia Update Supply Chain Attack Deploys Infostealer</title>
+      <link>https://secubuzz.com/news/deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2</guid>
+      <description><![CDATA[An AI-driven supply chain attack hijacked DEUTZ's SerDia update infrastructure, injecting infostealer malware into the diagnostic software. The hijacked update mechanism delivered malicious payloads to hundreds of organizations without user interaction, though no data exfiltration was reported. DEUTZ issued a security advisory, urging users to verify update signatures and apply the latest patch.]]></description>
+      <pubDate>Tue, 15 Dec 2026 20:00:03 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>USN-9810-1: GNU patch vulnerability</title>
@@ -359,6 +395,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:115082: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b</guid>
+      <description><![CDATA[An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:15:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115082">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115519: Important: libfontenc security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8</guid>
+      <description><![CDATA[An update for libfontenc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:10:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115519">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Apple Releases iPadOS 27.4 Beta</title>
       <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-dcfc7986</guid>
@@ -401,60 +455,6 @@
       <description><![CDATA[Doppel announced a $150 million Series D funding round, raising its valuation to $1.25 billion. The company’s platform defends organizations and individuals against AI-generated impersonation, deception, phishing, and fraud attacks. Investors include major venture firms, and the new capital will support product expansion and threat-intelligence research.]]></description>
       <pubDate>Tue, 15 Dec 2026 17:26:33 GMT</pubDate>
       <source url="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Update for RHEL 10.2 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda</guid>
-      <description><![CDATA[Red Hat released a kernel update for Red Enterprise Linux 10.2 EUS, fixing multiple vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.]]></description>
-      <pubDate>Tue, 15 Dec 2026 17:04:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115014">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Trezor Confirms Shipping Partner Data Breach Exposes 114k Customers</title>
-      <link>https://secubuzz.com/news/trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a</guid>
-      <description><![CDATA[Trezor confirmed a data breach at shipping partner Skladon exposed personal information of 114,133 customers, including names, phone numbers, addresses, emails, and order details. The breach involved two datasets disclosed in December, but Trezor’s systems, wallet backups, PINs, and passphrases were not compromised. Trezor advises customers to monitor activity, change addresses, and security measures while the partner addresses the incident.]]></description>
-      <pubDate>Tue, 15 Dec 2026 17:02:46 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/trezor-shipping-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-ae3d274e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-ae3d274e</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 8, addressing several vulnerabilities that could allow privilege escalation or denial of service. The update lists multiple CVE identifiers, each with a high CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately and reviewing the CVE references for detailed impact.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:59:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115319">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>iOS 27.3 Exposes Real IPs via Private Relay Flaw</title>
-      <link>https://secubuzz.com/news/ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be</guid>
-      <description><![CDATA[Apple’s iOS 27.3 reintroduced a flaw (CVE-2026-114938) in iCloud Private Relay that can expose users’ real IP addresses to websites. Researchers discovered Safari could open a WebTransport connection outside Private Relay, bypassing the privacy service while HTTPS traffic stayed protected. Apple released a patch; users should update to the latest iOS version and confirm Private Relay remains enabled.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:53:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ios-27-3-private-relay-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Aurascape Secures $55M Series B Funding</title>
-      <link>https://secubuzz.com/news/aurascape-secures-55m-series-b-funding-84d2202f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aurascape-secures-55m-series-b-funding-84d2202f</guid>
-      <description><![CDATA[Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:32:56 GMT</pubDate>
-      <source url="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113670: Critical: OpenShift Container Platform 4.22.26 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113670-critical-openshift-container-plat-1445d62e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113670-critical-openshift-container-plat-1445d62e</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.22.26 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:25:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113670">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
   </channel>

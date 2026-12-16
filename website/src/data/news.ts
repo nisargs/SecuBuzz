@@ -70,6 +70,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6",
+    "title": "CISA Catalogs VMware vCenter and ONLYOFFICE Exploits",
+    "summary": "CISA added two exploited flaws to its KEV catalog: CVE-2026-123903 in VMware vCenter and CVE-2026-142119 in ONLYOFFICE Workspace, exposing infrastructure and document tools. Both vulnerabilities enable remote code execution through malformed configuration files, carry CVSS scores above 9.0, and have public proof-of-concept exploits. Security teams should apply vendor patches as soon as released and validate configuration integrity to prevent exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-vcenter-onlyoffice-dec15-exploits",
+    "publishedAt": "2026-12-15T22:45:40.000Z",
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi",
+      "article-46e24eb6",
+      "46e24eb6",
+      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-7ac648",
+      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploits"
+    ]
+  },
+  {
     "slug": "the-apple-security-update-review-for-december-2026-ef099252",
     "title": "The Apple Security Update Review for December 2026",
     "summary": "It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.",
@@ -302,6 +324,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291",
+    "title": "NemesIIS Exploits IIS CVE-2026-142748 for Worms",
+    "summary": "NemesIIS Autohunt exploits IIS flaw CVE-2026-142748 to launch self-spreading worms and deliver ransomware to Mallox, Weaxor, and Sorry. The flaw allows remote code execution via malformed HTTP requests, enabling attackers to install backdoors and encrypt victim data without authentication. Microsoft advises applying the IIS patch and tightening firewall rules to block exploit traffic, while teams should monitor for outbound connections.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/nemesiis-autohunt-worm-cve-2026-142748-iis-ransomware",
+    "publishedAt": "2026-12-15T21:15:30.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploits-iis-cve-2026-142748-for-worms",
+      "article-28fb3291",
+      "28fb3291",
+      "nemesiis-exploits-iis-cve-2026-142748-for-worms-76a577"
+    ]
+  },
+  {
     "slug": "softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955",
     "title": "SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365",
     "summary": "A flaw in Microsoft 365, dubbed SoftSeal, lets attackers chain four native features to forge emails from over 100 brands. The flaw allows creation of legitimate-looking messages that bypass authentication checks, potentially delivering phishing or malware to millions. Microsoft has issued a patch and recommends users enable multi-factor authentication and monitor outbound mail flows for anomalous activity.",
@@ -318,6 +360,25 @@ export const news: NewsBrief[] = [
       "24bc9955",
       "softseal-exploit-enables-mass-email-spoofing-via-m-204e6d",
       "softseal-exploit-enables-mass-email-spoofing-via-microsoft-3"
+    ]
+  },
+  {
+    "slug": "redsys-payment-gateway-breach-exposes-500-000-card-912fd036",
+    "title": "Redsys Payment Gateway Breach Exposes 500,000 Cards",
+    "summary": "Hackers breached a segment of Redsys's e-commerce payment gateway, exposing data for 500,000 credit cards. The attack leveraged a misconfigured API endpoint that allowed unauthorized retrieval of cardholder information, but no evidence of card number theft was reported. Redsys issued a security advisory and urged affected merchants to update credentials and monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "publishedAt": "2026-12-15T20:53:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redsys-payment-gateway-breach-exposes-500-000-card",
+      "article-912fd036",
+      "912fd036",
+      "redsys-payment-gateway-breach-exposes-500-000-card-24a3f7",
+      "redsys-payment-gateway-breach-exposes-500-000-cards"
     ]
   },
   {
@@ -354,6 +415,25 @@ export const news: NewsBrief[] = [
       "article-07ecf2ac",
       "07ecf2ac",
       "nemesiis-exploitation-found-on-6-000-iis-servers-4e82f6"
+    ]
+  },
+  {
+    "slug": "deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2",
+    "title": "DEUTZ SerDia Update Supply Chain Attack Deploys Infostealer",
+    "summary": "An AI-driven supply chain attack hijacked DEUTZ's SerDia update infrastructure, injecting infostealer malware into the diagnostic software. The hijacked update mechanism delivered malicious payloads to hundreds of organizations without user interaction, though no data exfiltration was reported. DEUTZ issued a security advisory, urging users to verify update signatures and apply the latest patch.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "publishedAt": "2026-12-15T20:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deutz-serdia-update-supply-chain-attack-deploys-in",
+      "article-b54d07a2",
+      "b54d07a2",
+      "deutz-serdia-update-supply-chain-attack-deploys-in-356b63",
+      "deutz-serdia-update-supply-chain-attack-deploys-infostealer"
     ]
   },
   {
@@ -764,6 +844,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b",
+    "title": "RHSA-2026:115082: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 security update",
+    "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115082",
+    "publishedAt": "2026-12-15T18:15:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211",
+      "article-86554c2b",
+      "86554c2b",
+      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-2ef0cc",
+      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-16-1-kpatc"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8",
+    "title": "RHSA-2026:115519: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115519",
+    "publishedAt": "2026-12-15T18:10:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115519-important-libfontenc-security-upd",
+      "article-2f92bae8",
+      "2f92bae8",
+      "rhsa-2026-115519-important-libfontenc-security-upd-2ef0de",
+      "rhsa-2026-115519-important-libfontenc-security-update"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
     "title": "Apple Releases iPadOS 27.4 Beta",
     "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
@@ -948,6 +1066,44 @@ export const news: NewsBrief[] = [
       "article-84d2202f",
       "84d2202f",
       "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-security-update-for-rh-f3cd62b1",
+    "title": "Red Hat Releases gstreamer1 Security Update for RHEL7",
+    "summary": "Red Hat released a gstreamer1 update for RHEL 7 ELS, fixing vulnerabilities that could allow local privilege escalation. The advisory cites CVEs with moderate CVSS scores, but no active exploitation has been observed in the wild. Apply the gstreamer1 patch via yum or dnf immediately in your environment to mitigate risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114985",
+    "publishedAt": "2026-12-15T16:26:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-security-update-for-rh",
+      "article-f3cd62b1",
+      "f3cd62b1",
+      "red-hat-releases-gstreamer1-security-update-for-rh-2ef079",
+      "red-hat-releases-gstreamer1-security-update-for-rhel7"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-77bcee98",
+    "title": "RHSA-2026:115026: Critical: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security, bug fix, and enhancement update",
+    "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115026",
+    "publishedAt": "2026-12-15T16:26:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553",
+      "article-77bcee98",
+      "77bcee98",
+      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-2ef0cb",
+      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-109-1-kpat"
     ]
   },
   {
@@ -9417,163 +9573,6 @@ export const news: NewsBrief[] = [
       "75360eed",
       "anthropic-tightens-claude-encryption-amid-ai-safet-238564",
       "anthropic-tightens-claude-encryption-amid-ai-safety-calls"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-19-receives-important-security-4f3a787e",
-    "title": "Red Hat Satellite 6.19 Receives Important Security Update",
-    "summary": "Red Hat issued an Important security update for Satellite 6.19, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores in the 7-8 range, potentially enabling local privilege escalation or denial of service within the Satellite management platform. System administrators should install the update promptly to secure the Satellite environment.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112937",
-    "publishedAt": "2026-12-10T16:48:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-19-receives-important-security",
-      "article-4f3a787e",
-      "4f3a787e",
-      "red-hat-satellite-6-19-receives-important-security-2eef90",
-      "red-hat-satellite-6-19-receives-important-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-17-receives-important-security-2c33574c",
-    "title": "Red Hat Satellite 6.17 Receives Important Security Update",
-    "summary": "Red Hat Satellite 6.17 has a new security update addressing multiple vulnerabilities that could affect management and provisioning functions. The update is rated Important by Red Hat Product Security; CVSS base scores for each flaw are listed in the CVE references. Administrators should apply the patch promptly to maintain secure satellite operations.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112933",
-    "publishedAt": "2026-12-10T16:47:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-17-receives-important-security",
-      "article-2c33574c",
-      "2c33574c",
-      "red-hat-satellite-6-17-receives-important-security-2eef90",
-      "red-hat-satellite-6-17-receives-important-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112936-important-satellite-6-18-security-2d2408dc",
-    "title": "RHSA-2026:112936: Important: Satellite 6.18 security update",
-    "summary": "A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112936",
-    "publishedAt": "2026-12-10T16:47:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112936-important-satellite-6-18-security",
-      "article-2d2408dc",
-      "2d2408dc",
-      "rhsa-2026-112936-important-satellite-6-18-security-2eef90",
-      "rhsa-2026-112936-important-satellite-6-18-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a",
-    "title": "RHSA-2026:112931: Important: Satellite 6.16 EUS security update",
-    "summary": "A security update for Red Hat Satellite 6.16 EUS is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112931",
-    "publishedAt": "2026-12-10T16:46:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112931-important-satellite-6-16-eus-secu",
-      "article-0017543a",
-      "0017543a",
-      "rhsa-2026-112931-important-satellite-6-16-eus-secu-2eef90",
-      "rhsa-2026-112931-important-satellite-6-16-eus-security-updat"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-portal-enhances-security-visibility-d737e272",
-    "title": "Arctic Wolf Portal Enhances Security Visibility",
-    "summary": "Arctic Wolf Portal delivers visibility and self-service capabilities via Aurora Super Intelligence Platform for AI-era threats. The portal integrates AI-driven threat intelligence to track security health, correlate alerts, and enable automated response actions. Security teams can adopt the portal to streamline operations, reduce mean-time-to-respond, and improve overall resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-the-unified-portal-delivers-visibility-and-functionality/",
-    "publishedAt": "2026-12-10T16:36:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-portal-enhances-security-visibility",
-      "article-d737e272",
-      "d737e272",
-      "arctic-wolf-portal-enhances-security-visibility-598a79"
-    ]
-  },
-  {
-    "slug": "emperador-ransomware-spreads-to-sister-company-34d807b5",
-    "title": "Emperador Ransomware Spreads to Sister Company",
-    "summary": "The Imperialis threat group leveraged credentials stolen from an initial intrusion to launch an Emperador ransomware attack against a sister company. The coordinated operation demonstrates credential reuse across corporate entities, potentially enabling lateral movement and data exfiltration before encryption. Security teams should enforce strict credential hygiene, monitor for lateral activity, and apply the Emperador ransomware mitigations released by vendors.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-    "publishedAt": "2026-12-10T16:33:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "emperador-ransomware-spreads-to-sister-company",
-      "article-34d807b5",
-      "34d807b5",
-      "emperador-ransomware-spreads-to-sister-company-1f9753"
-    ]
-  },
-  {
-    "slug": "djvulibre-vulnerabilities-enable-denial-of-service-a796f20e",
-    "title": "DjVuLibre Vulnerabilities Enable Denial of Service Attacks",
-    "summary": "DjVuLibre’s handling of thumbnail, include, and navigation directory chunks can trigger uncontrolled recursion or infinite loops, causing denial of service. The flaws, CVE-2026-145798 and CVE-2026-145799, lack remote code execution but can exhaust resources when a crafted file is opened. Users should update to the latest DjVuLibre release or apply vendor patches to prevent service disruption.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9763-1",
-    "publishedAt": "2026-12-10T16:32:19.000Z",
-    "cves": [
-      "CVE-2026-145798",
-      "CVE-2026-145799"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "djvulibre-vulnerabilities-enable-denial-of-service",
-      "article-a796f20e",
-      "a796f20e",
-      "djvulibre-vulnerabilities-enable-denial-of-service-7e2451",
-      "djvulibre-vulnerabilities-enable-denial-of-service-attacks"
-    ]
-  },
-  {
-    "slug": "imagemagick-vulnerabilities-allow-file-deletion-do-4cbbf263",
-    "title": "ImageMagick Vulnerabilities Allow File Deletion, DoS, Auth Bypass",
-    "summary": "ImageMagick on Ubuntu 14.04 and 16.04 has three flaws that bypass security policy, recursion limits, and authentication. CVE-2016-3715 permits arbitrary file deletion, CVE-2026-25971 and CVE-2026-109267 trigger denial-of-service via uncontrolled recursion, and an unauthenticated pixel-cache flaw allows remote image modification. Ubuntu released USN-9762-1; users should update ImageMagick to the latest version to address all three CVEs.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9762-1",
-    "publishedAt": "2026-12-10T16:28:28.000Z",
-    "cves": [
-      "CVE-2016-3715",
-      "CVE-2026-25971",
-      "CVE-2026-109267"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "imagemagick-vulnerabilities-allow-file-deletion-do",
-      "article-4cbbf263",
-      "4cbbf263",
-      "imagemagick-vulnerabilities-allow-file-deletion-do-7e2455",
-      "imagemagick-vulnerabilities-allow-file-deletion-dos-auth-byp"
     ]
   }
 ];
