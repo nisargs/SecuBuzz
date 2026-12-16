@@ -11,6 +11,161 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-cockpit-update-addresses-critical-security-113e3df6",
+    "title": "Red Hat Cockpit Update Addresses Critical Security Flaw",
+    "summary": "Red Hat released a cockpit security update for Enterprise Linux 9.4, addressing a flaw that could allow unauthorized web interface access. The vulnerability, rated Important by Red Hat Product Security, permits potential privilege escalation within cockpit, though no CVE ID is disclosed. Administrators should apply the RHSA-2026:117179 update immediately and review cockpit configuration to ensure secure operation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117179",
+    "publishedAt": "2026-12-16T19:27:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-cockpit-update-addresses-critical-security",
+      "article-113e3df6",
+      "113e3df6",
+      "red-hat-cockpit-update-addresses-critical-security-2ef1b8",
+      "red-hat-cockpit-update-addresses-critical-security-flaw"
+    ]
+  },
+  {
+    "slug": "new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "publishedAt": "2026-12-16T19:26:51.000Z",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "new-linux-dirty-wrap-exploit-lets-unprivileged-use",
+      "article-92e2ec99",
+      "92e2ec99",
+      "new-linux-dirty-wrap-exploit-lets-unprivileged-use-4545ac",
+      "new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-ro"
+    ]
+  },
+  {
+    "slug": "chrome-for-android-update-58fe68b6",
+    "title": "Chrome for Android Update",
+    "summary": "We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html",
+    "publishedAt": "2026-12-16T19:12:47.420Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-for-android-update",
+      "article-58fe68b6",
+      "58fe68b6",
+      "chrome-for-android-update-632431"
+    ]
+  },
+  {
+    "slug": "f5-releases-multiple-product-security-updates-1f75bc13",
+    "title": "F5 Releases Multiple Product Security Updates",
+    "summary": "F5 Networks released advisory AV26-461, updating BIG-IP and Next CNF modules to fix multiple security issues. The patch set covers versions of BIG-IP APM, Advanced WAF/ASM, DDoS Hybrid Defender, Next CNF, and Next SPK, but no CVE IDs are listed. Administrators should install the latest firmware releases and verify configuration settings to mitigate potential vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+    "publishedAt": "2026-12-16T19:09:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "f5-releases-multiple-product-security-updates",
+      "article-1f75bc13",
+      "1f75bc13",
+      "f5-releases-multiple-product-security-updates-610e90"
+    ]
+  },
+  {
+    "slug": "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. The vulnerability is tracked as CVE-2026-131524.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "publishedAt": "2026-12-16T19:04:36.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw",
+      "article-8cfcd189",
+      "8cfcd189",
+      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-624a34",
+      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-"
+    ]
+  },
+  {
+    "slug": "cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "publishedAt": "2026-12-16T18:49:03.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-discloses-actively-exploited-cvss-10-0-vpn-r",
+      "article-b44da8bb",
+      "b44da8bb",
+      "cisco-discloses-actively-exploited-cvss-10-0-vpn-r-2aeeb9",
+      "cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in"
+    ]
+  },
+  {
+    "slug": "oracle-database-pre-auth-rce-exposes-system-privil-264a3d58",
+    "title": "Oracle Database Pre-Auth RCE Exposes System Privileges",
+    "summary": "A 24-year-old Oracle Database flaw, dubbed Oracle24Shell, permits remote attackers to execute arbitrary commands without authentication. The vulnerability resides in the default configuration, enabling system-level code execution and representing a critical pre-auth RCE that could be leveraged for full compromise. Oracle has issued a patch; administrators should apply the update immediately and verify default settings to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "publishedAt": "2026-12-16T18:15:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oracle-database-pre-auth-rce-exposes-system-privil",
+      "article-264a3d58",
+      "264a3d58",
+      "oracle-database-pre-auth-rce-exposes-system-privil-51334c",
+      "oracle-database-pre-auth-rce-exposes-system-privileges"
+    ]
+  },
+  {
+    "slug": "red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0",
+    "title": "Red Hat Recommends Libreswan Update for RHEL 8",
+    "summary": "Red Hat released a libreswan update for Enterprise Linux 8, fixing a moderate-severity flaw. The advisory, rated Moderate, does not list a CVE ID but warns of potential privilege escalation in the VPN service. Administrators should apply the RHSA-2026:117143 update and review libreswan settings to ensure secure operation regularly in production.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117143",
+    "publishedAt": "2026-12-16T18:13:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-recommends-libreswan-update-for-rhel-8",
+      "article-32bc56d0",
+      "32bc56d0",
+      "red-hat-recommends-libreswan-update-for-rhel-8-2ef1b8"
+    ]
+  },
+  {
     "slug": "apple-december-2026-security-update-overview-62af21b3",
     "title": "Apple December 2026 Security Update Overview",
     "summary": "Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.",
@@ -26,6 +181,25 @@ export const news: NewsBrief[] = [
       "article-62af21b3",
       "62af21b3",
       "apple-december-2026-security-update-overview-4736c5"
+    ]
+  },
+  {
+    "slug": "5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480",
+    "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
+    "summary": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
+    "publishedAt": "2026-12-16T17:40:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "5-9-million-sandbox-analyses-reveal-5-threat-trend",
+      "article-97b2c480",
+      "97b2c480",
+      "5-9-million-sandbox-analyses-reveal-5-threat-trend-42166c",
+      "5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-can"
     ]
   },
   {
@@ -9442,180 +9616,6 @@ export const news: NewsBrief[] = [
       "af2c934b",
       "microsoft-iis-vulnerability-cve-2026-142748-exploi-24e45f",
       "microsoft-iis-vulnerability-cve-2026-142748-exploited-on-tho"
-    ]
-  },
-  {
-    "slug": "phantompulse-rat-adds-in-process-powershell-and-en-1f9afbba",
-    "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
-    "summary": "PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/phantompulse-rat/",
-    "publishedAt": "2026-12-11T16:08:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phantompulse-rat-adds-in-process-powershell-and-en",
-      "article-1f9afbba",
-      "1f9afbba",
-      "phantompulse-rat-adds-in-process-powershell-and-en-69ad81",
-      "phantompulse-rat-adds-in-process-powershell-and-encrypted-bl"
-    ]
-  },
-  {
-    "slug": "nestl-data-breach-hackers-access-employee-and-cons-06aaf7c1",
-    "title": "Nestlé Data Breach: Hackers Access Employee and Consumer Records",
-    "summary": "Nestlé confirmed that two hacking groups accessed employee, consumer, and partner data, with one group demanding an $80 million ransom. The breach exposed sensitive personal information, including contact details and purchase histories, indicating insufficient data protection controls. Nestlé should conduct a full forensic investigation, notify affected individuals, and strengthen encryption and access controls to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
-    "publishedAt": "2026-12-11T16:07:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-data-breach-hackers-access-employee-and-cons",
-      "article-06aaf7c1",
-      "06aaf7c1",
-      "nestl-data-breach-hackers-access-employee-and-cons-42db3f",
-      "nestl-data-breach-hackers-access-employee-and-consumer-recor"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-security-update-for-rhel-8-ec9988b8",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 8",
-    "summary": "Red Hat released a kernel update for RHEL 8 addressing multiple security bugs and enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the kernel patch promptly, following Red Hat’s guidance, to mitigate the identified vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113743",
-    "publishedAt": "2026-12-11T16:00:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-security-update-for-rhel-8",
-      "article-ec9988b8",
-      "ec9988b8",
-      "red-hat-issues-kernel-security-update-for-rhel-8-2eeffd"
-    ]
-  },
-  {
-    "slug": "microsoft-quic-spoofing-vulnerability-cve-2026-122-e7260482",
-    "title": "Microsoft QUIC Spoofing Vulnerability CVE-2026-122187",
-    "summary": "Microsoft disclosed a QUIC protocol spoofing flaw, CVE-2026-122187, affecting its network stack. The flaw permits forged QUIC packets, potentially enabling session hijacking or denial of service, though no public exploits are publicly known. Microsoft issued a patch in the latest update; users should apply it promptly to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
-    "publishedAt": "2026-12-11T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-122187"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-quic-spoofing-vulnerability-cve-2026-122",
-      "article-e7260482",
-      "e7260482",
-      "microsoft-quic-spoofing-vulnerability-cve-2026-122-1fddc5",
-      "microsoft-quic-spoofing-vulnerability-cve-2026-122187"
-    ]
-  },
-  {
-    "slug": "microsoft-publishes-azure-cli-rce-cve-2026-125590-35f3548e",
-    "title": "Microsoft Publishes Azure CLI RCE CVE-2026-125590",
-    "summary": "Microsoft announced a CVE-2026-125590 vulnerability affecting Azure CLI that could allow remote code execution. The advisory notes that the update table has been corrected and the change is informational, with no active exploitation reported. Users should apply the Azure CLI patch when available, following Microsoft’s guidance, to eliminate the potential RCE vector.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
-    "publishedAt": "2026-12-11T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-125590"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-publishes-azure-cli-rce-cve-2026-125590",
-      "article-35f3548e",
-      "35f3548e",
-      "microsoft-publishes-azure-cli-rce-cve-2026-125590-1fdc59"
-    ]
-  },
-  {
-    "slug": "microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252",
-    "title": "Microsoft Publishes Azure CLI RCE CVE-2026-126522",
-    "summary": "Microsoft disclosed a CVE-2026-126522 vulnerability in Azure CLI that could enable remote code execution. The advisory indicates the security updates table has been corrected, and the change is informational with no active exploitation reported. Apply the Azure CLI patch when released, following Microsoft’s instructions, to remove the RCE risk promptly.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
-    "publishedAt": "2026-12-11T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-126522"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-publishes-azure-cli-rce-cve-2026-126522",
-      "article-04afa252",
-      "04afa252",
-      "microsoft-publishes-azure-cli-rce-cve-2026-126522-1fdbe5"
-    ]
-  },
-  {
-    "slug": "cloudflare-accelerates-post-quantum-migration-ahea-1019ff08",
-    "title": "Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline",
-    "summary": "Weaknesses in P-256 CA keys will cause browsers to reject them from March 2027, forcing domain owners to migrate to quantum-safe algorithms. The flaw stems from insufficient quantum-resistance, exposing domains to certificate validation failures and potential downgrade attacks if unaddressed. Cloudflare has deployed interim post-quantum key rotations and offers customers guidance to transition to quantum-safe certificates before the browser deadline.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/pq-your-domain/",
-    "publishedAt": "2026-12-11T15:59:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-accelerates-post-quantum-migration-ahea",
-      "article-1019ff08",
-      "1019ff08",
-      "cloudflare-accelerates-post-quantum-migration-ahea-79fa34",
-      "cloudflare-accelerates-post-quantum-migration-ahead-of-2027-"
-    ]
-  },
-  {
-    "slug": "github-stole-4-300-internal-repositories-no-custom-612d8423",
-    "title": "GitHub Stole 4,300 Internal Repositories, No Customer Data Accessed",
-    "summary": "GitHub confirmed that attackers copied about 4,300 private repositories in May 2026, some containing customer names and contact details. The breach did not involve direct access to customer enterprises or stored data, and GitHub found no evidence of further exploitation. GitHub urges affected customers to review repository permissions and implement stricter access controls to prevent future leaks.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/github-data-breach-customer/",
-    "publishedAt": "2026-12-11T15:58:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-stole-4-300-internal-repositories-no-custom",
-      "article-612d8423",
-      "612d8423",
-      "github-stole-4-300-internal-repositories-no-custom-4964fb",
-      "github-stole-4-300-internal-repositories-no-customer-data-ac"
-    ]
-  },
-  {
-    "slug": "paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a",
-    "title": "Paragon Spyware Targets Thai Opposition Leader's iPhone",
-    "summary": "Paragon commercial spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 prime ministerial campaign. The surveillance tool maintained persistent operation by executing specific functions even after device reboots and iOS software updates. Mobile security administrators must investigate persistent spyware vectors and enforce strict device isolation protocols for high-risk users.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/powerful-spyware/",
-    "publishedAt": "2026-12-11T15:42:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "paragon-spyware-targets-thai-opposition-leader-s-i",
-      "article-ade5333a",
-      "ade5333a",
-      "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
-      "paragon-spyware-targets-thai-opposition-leader-s-iphone"
     ]
   }
 ];

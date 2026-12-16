@@ -1,5 +1,86 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-59719",
+    "cveID": "CVE-2026-59719",
+    "slug": "cve-2026-59719",
+    "vendor": "Pip",
+    "product": "vllm",
+    "name": "vllm: Oversized images can exhaust server memory and disrupt service",
+    "dateAdded": "2026-12-16",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-409",
+    "ransomware": false,
+    "description": "The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.",
+    "requiredAction": "Upgrade vllm to version 0.25.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59719"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-59718",
+    "cveID": "CVE-2026-59718",
+    "slug": "cve-2026-59718",
+    "vendor": "Pip",
+    "product": "vllm",
+    "name": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+    "dateAdded": "2026-12-16",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.",
+    "requiredAction": "Upgrade vllm to version 0.25.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59718"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69209",
+    "cveID": "CVE-2026-69209",
+    "slug": "cve-2026-69209",
+    "vendor": "Java (Maven)",
+    "product": "org.http4s:http4s-ember-core_2.12",
+    "name": "http4s: Unbounded WebSocket message buffering enables denial of service",
+    "dateAdded": "2026-12-16",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory: - Defragmentation accumulates fragments into an unbounded accumulator. - The frame transcoder accepts any declared length up to Int.MaxValue Unauthenticated (post-handshake) remote denial of service via memory exhaustion on any server exposing a WebSocket endpoint.",
+    "requiredAction": "Upgrade org.http4s:http4s-ember-core_2.12 to version 0.23.35 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69209"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-6jjj-57g2-ph6c",
     "cveID": "GHSA-6jjj-57g2-ph6c",
     "slug": "ghsa-6jjj-57g2-ph6c",
@@ -1133,87 +1214,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97383"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-75515",
-    "cveID": "CVE-2026-75515",
-    "slug": "cve-2026-75515",
-    "vendor": "Pip",
-    "product": "async-upnp-client",
-    "name": "async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 3.1,
-    "severity": "Low",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "A malicious UPnP device on the local network — or an attacker able to inject SSDP responses — can cause an application using async-upnp-client to issue HTTP requests to arbitrary internal or external hosts, including cloud-metadata endpoints (169.254.169.254), loopback services, and other internal systems. Two weaknesses contribute: 1. Unvalidated service URLs (primary).",
-    "requiredAction": "Upgrade async-upnp-client to version 0.47.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-94v4-2fvf-ff8p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75515"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-96635",
-    "cveID": "CVE-2026-96635",
-    "slug": "cve-2026-96635",
-    "vendor": "Composer",
-    "product": "adminneo-org/adminneo",
-    "name": "AdminNeo: X-Forwarded-Prefix open redirect",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "AdminNeo's reverse-proxy support prepends the client-supplied X-Forwarded-Prefix header to $_SERVER[\"REQUEST_URI\"] on every request, with no configuration gate and no validation.",
-    "requiredAction": "Upgrade adminneo-org/adminneo to version 5.5.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r2r4-v3vq-qv2g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96635"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-86057",
-    "cveID": "CVE-2026-86057",
-    "slug": "cve-2026-86057",
-    "vendor": "Pip",
-    "product": "btrfs-backup-ng",
-    "name": "btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.7,
-    "severity": "Medium",
-    "cwe": "CWE-311",
-    "ransomware": false,
-    "description": "A raw target (raw:// / raw+ssh://) configured with encrypt = \"gpg\" or encrypt = \"openssl_enc\" was written unencrypted. The configuration loader dropped the encrypt / gpg_recipient / gpg_keyring / openssl_cipher settings, so the raw endpoint received no encryption method and produced plaintext stream files — with no error or warning.",
-    "requiredAction": "Upgrade btrfs-backup-ng to version 0.8.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vr25-6vrh-869j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86057"
       }
     ],
     "source": "GITHUB"

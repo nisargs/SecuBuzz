@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:05:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:46:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Cockpit Update Addresses Critical Security Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-cockpit-update-addresses-critical-security-113e3df6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-cockpit-update-addresses-critical-security-113e3df6</guid>
+      <description><![CDATA[Red Hat released a cockpit security update for Enterprise Linux 9.4, addressing a flaw that could allow unauthorized web interface access. The vulnerability, rated Important by Red Hat Product Security, permits potential privilege escalation within cockpit, though no CVE ID is disclosed. Administrators should apply the RHSA-2026:117179 update immediately and review cockpit configuration to ensure secure operation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:27:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117179">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>New Linux &apos;Dirty Wrap&apos; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
+      <link>https://secubuzz.com/news/new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99</guid>
+      <description><![CDATA[A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:26:51 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome for Android Update</title>
+      <link>https://secubuzz.com/news/chrome-for-android-update-58fe68b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-for-android-update-58fe68b6</guid>
+      <description><![CDATA[We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:12:47 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>F5 Releases Multiple Product Security Updates</title>
+      <link>https://secubuzz.com/news/f5-releases-multiple-product-security-updates-1f75bc13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/f5-releases-multiple-product-security-updates-1f75bc13</guid>
+      <description><![CDATA[F5 Networks released advisory AV26-461, updating BIG-IP and Next CNF modules to fix multiple security issues. The patch set covers versions of BIG-IP APM, Advanced WAF/ASM, DDoS Hybrid Defender, Next CNF, and Next SPK, but no CVE IDs are listed. Administrators should install the latest firmware releases and verify configuration settings to mitigate potential vulnerabilities.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:09:15 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
+      <link>https://secubuzz.com/news/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189</guid>
+      <description><![CDATA[Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. The vulnerability is tracked as CVE-2026-131524.]]></description>
+      <pubDate>Wed, 16 Dec 2026 19:04:36 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
+      <link>https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</guid>
+      <description><![CDATA[A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:49:03 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Oracle Database Pre-Auth RCE Exposes System Privileges</title>
+      <link>https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</guid>
+      <description><![CDATA[A 24-year-old Oracle Database flaw, dubbed Oracle24Shell, permits remote attackers to execute arbitrary commands without authentication. The vulnerability resides in the default configuration, enabling system-level code execution and representing a critical pre-auth RCE that could be leveraged for full compromise. Oracle has issued a patch; administrators should apply the update immediately and verify default settings to mitigate the risk.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:15:05 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Recommends Libreswan Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0</guid>
+      <description><![CDATA[Red Hat released a libreswan update for Enterprise Linux 8, fixing a moderate-severity flaw. The advisory, rated Moderate, does not list a CVE ID but warns of potential privilege escalation in the VPN service. Administrators should apply the RHSA-2026:117143 update and review libreswan settings to ensure secure operation regularly in production.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:13:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117143">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Apple December 2026 Security Update Overview</title>
       <link>https://secubuzz.com/news/apple-december-2026-security-update-overview-62af21b3</link>
@@ -15,6 +87,15 @@
       <pubDate>Wed, 16 Dec 2026 17:43:38 GMT</pubDate>
       <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026">Zero Day Initiative</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027</title>
+      <link>https://secubuzz.com/news/5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480</guid>
+      <description><![CDATA[A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question.]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:40:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Germany Issues Alerts via Keenadu Backdoor on Android</title>
@@ -375,87 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 12:15:21 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:116583">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Finds Tax Loopholes in 202 Countries</title>
-      <link>https://secubuzz.com/news/ai-finds-tax-loopholes-in-202-countries-2f1d4f0a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-finds-tax-loopholes-in-202-countries-2f1d4f0a</guid>
-      <description><![CDATA[An AI system has identified potential loopholes in the U.S. tax code and in the tax laws of 202 countries. Using a LEAN proof framework, the AI generates candidate loopholes that are then verified by attorneys and accountants. The technique demonstrates how AI can aid legal analysis, potentially allowing large institutions to exploit regulatory gaps.]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:02:57 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Frontier Access Faces Accelerating Vulnerability Surge</title>
-      <link>https://secubuzz.com/news/frontier-access-faces-accelerating-vulnerability-s-18153077</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/frontier-access-faces-accelerating-vulnerability-s-18153077</guid>
-      <description><![CDATA[The author reflects on a year of accelerating vulnerability discovery in frontier-access environments, noting a mismatch between discovery rates and upstream remediation capacity. The commentary highlights that many organizations face a growing wall of severe flaws that exceed current patching workflows. The piece calls for improved coordination and faster upstream fixes to mitigate the escalating risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:46:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/rebuild-planet.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks</title>
-      <link>https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad</guid>
-      <description><![CDATA[Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:40:32 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitLab Fixes ExifTool Code Execution Flaw</title>
-      <link>https://secubuzz.com/news/gitlab-fixes-exiftool-code-execution-flaw-3ed27afe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-fixes-exiftool-code-execution-flaw-3ed27afe</guid>
-      <description><![CDATA[GitLab patched a critical flaw in Image::ExifTool that could let attackers execute arbitrary Perl code via crafted image files. CVE-2026-151084 arises from unsafe EXIF metadata handling and may enable remote code execution in GitLab Community and Enterprise Editions. Apply the released patch for CE and EE versions 13.20-13.67 immediately to eliminate the vulnerability.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:24:34 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SAP NetWeaver Vulnerability Allows Unauthenticated Compromise</title>
-      <link>https://secubuzz.com/news/sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa</guid>
-      <description><![CDATA[A missing authentication flaw in SAP NetWeaver, CVE-2026-120017, permits unauthenticated attackers to fully compromise affected systems. The flaw, rated max severity, has been actively exploited, allowing attackers to bypass authentication and seize full control. SAP released a patch; security teams should apply it immediately and verify authentication controls to block exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:18:31 GMT</pubDate>
-      <source url="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee</guid>
-      <description><![CDATA[An update for 389-ds-base is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:08:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116552">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Update for 389-ds-base</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-389-ds-base-d2d551bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-389-ds-base-d2d551bb</guid>
-      <description><![CDATA[Red Hat released a critical update for 389-ds-base on RHEL 10.2 EUS, fixing multiple security flaws. The patch addresses high-severity CVEs with CVSS scores up to 9.0, preventing remote code execution and privilege escalation. Red Hat advises installing RHSA-2026:116551 immediately via standard update channels to mitigate risk; no workarounds are available.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:08:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116551">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116558: Important: fontforge security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116558-important-fontforge-security-upda-6f303fab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116558-important-fontforge-security-upda-6f303fab</guid>
-      <description><![CDATA[An update for fontforge is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:05:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116558">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Trend Micro Partner Portal Breached via NemesIIS Vulnerability (CVE-2026-142748)</title>
-      <link>https://secubuzz.com/news/trend-micro-partner-portal-breached-via-nemesiis-v-bab81f8b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-partner-portal-breached-via-nemesiis-v-bab81f8b</guid>
-      <description><![CDATA[Trend Micro’s partner portal was breached when attackers exploited the NemesIIS vulnerability (CVE-2026-142748) on an IIS server, harvesting usernames, passwords, and personal data. The flaw permits unauthenticated remote exploitation that bypasses authentication controls, exposing credential information and contact details to attackers. Trend Micro urged immediate patching of NemesIIS, disabling the vulnerable service, and continuous monitoring to mitigate further credential theft.]]></description>
-      <pubDate>Wed, 16 Dec 2026 11:04:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
