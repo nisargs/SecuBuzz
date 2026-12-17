@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:08:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:45:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PHP Releases Patch for Five Critical Code Execution Flaws</title>
+      <link>https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</guid>
+      <description><![CDATA[The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:35:51 GMT</pubDate>
+      <source url="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Satellite 6.16 EUS Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-satellite-6-16-eus-security-update-40e6ae70</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-satellite-6-16-eus-security-update-40e6ae70</guid>
+      <description><![CDATA[Red Hat released a security update for Satellite 6.16 EUS, addressing multiple vulnerabilities and adding enhancements. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed issues.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:34:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118191">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Kernel Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</guid>
+      <description><![CDATA[Red Hat issued a kernel update for Red Hat Enterprise Linux 10, addressing multiple security defects and enhancements. The advisory lists several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed vulnerabilities.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:15:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117766">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-113734-critical-openshift-container-plat-db92417a</link>
@@ -44,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>PHP Vulnerabilities Affect Versions Up to 8.6.1</title>
+      <link>https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</guid>
+      <description><![CDATA[The Canadian Centre for Cyber Security released advisory AV26-1278, indicating PHP versions before 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 contain undisclosed vulnerabilities. The flaws lack public proof of exploitation but could enable remote code execution or privilege escalation under specific conditions. Administrators should review the advisory links and apply forthcoming patches as soon as they become available.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:34:01 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:118078: Important: php:8.2 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</guid>
@@ -60,6 +96,24 @@
       <pubDate>Thu, 17 Dec 2026 16:04:25 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118085">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Word Information Disclosure CVE-2026-112720</title>
+      <link>https://secubuzz.com/news/microsoft-word-information-disclosure-cve-2026-112-840331e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-word-information-disclosure-cve-2026-112-840331e3</guid>
+      <description><![CDATA[Microsoft released CVE-2026-112720, an information disclosure flaw affecting Office Word that could expose user data through malformed documents. The vulnerability arises from improper handling of embedded content, allowing attackers to read memory contents without authentication, but no active exploitation has been reported. Microsoft has issued a patch; administrators should apply the update immediately to mitigate potential data exposure.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Windows App Store Elevation CVE-2026-119987</title>
+      <link>https://secubuzz.com/news/microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-119987, an elevation of privilege flaw in the Windows App Store that could allow local users to gain administrative rights. The defect stems from validation of app package signatures, enabling malicious packages to execute with elevated privileges installed. Microsoft has released a patch; users should update the App Store client to the latest version to prevent privilege escalation.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-109500</title>
@@ -86,6 +140,15 @@
       <description><![CDATA[Microsoft Office Excel contains a remote code execution flaw, CVE-2026-118732, that could allow attackers to run arbitrary code via crafted spreadsheets. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
       <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hackers Exploit SAP NetWeaver CVE-2026-120017</title>
+      <link>https://secubuzz.com/news/hackers-exploit-sap-netweaver-cve-2026-120017-def57448</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-sap-netweaver-cve-2026-120017-def57448</guid>
+      <description><![CDATA[Attackers exploited SAP NetWeaver CVE-2026-120017, a critical flaw in the SAML 2.0 SSO component that allows passwordless administrator access under certain configurations. The flaw stems from improper SAML assertion validation, letting attackers impersonate privileged accounts like SAP* and DDIC; automated exploitation appeared in December. SAP released a patch on November 10, 2026; administrators must apply it and audit SAML settings.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:51:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/">Cyber Security News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -179,12 +242,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft</title>
+      <link>https://secubuzz.com/news/new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2</guid>
+      <description><![CDATA[A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:53:41 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-hashwhisker-windows-rat/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Qt Framework Faces Multiple Vulnerabilities</title>
       <link>https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</guid>
       <description><![CDATA[Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.]]></description>
       <pubDate>Thu, 17 Dec 2026 14:51:54 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9879-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Enable Supply Chain Delivery to Fortune 500</title>
+      <link>https://secubuzz.com/news/ai-agents-enable-supply-chain-delivery-to-fortune-8656f162</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-enable-supply-chain-delivery-to-fortune-8656f162</guid>
+      <description><![CDATA[Researchers exposed a supply-chain vector that lets attackers embed malicious code into Fortune 500 firms via AI agents without repository compromise. The method leverages AI skill modules, bypassing human interaction and repository integrity checks, enabling payload delivery directly to production. Teams should audit AI agent skill usage, enforce strict package validation, and apply vendor patches to mitigate this emerging vector.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:49:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 11:47:09 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/">Cyber Security News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Hijack Fuels cPanel Credential Theft Campaign</title>
-      <link>https://secubuzz.com/news/github-hijack-fuels-cpanel-credential-theft-campai-66814f6c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-hijack-fuels-cpanel-credential-theft-campai-66814f6c</guid>
-      <description><![CDATA[Hackers hijacked GitHub accounts to launch a distributed scanning operation that exploited vulnerable cPanel servers. The Shellpanel campaign logged 1,167 successful exploits and harvested 195,501 credentials, including passwords, tokens, and API keys. Administrators should patch cPanel to the latest recently version, disable unused services, and monitor for anomalous credential usage.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:31:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/github-accounts-2/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Apple Watch AI Features Could Capture Private Conversations</title>
-      <link>https://secubuzz.com/news/apple-watch-ai-features-could-capture-private-conv-c6a23d43</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-watch-ai-features-could-capture-private-conv-c6a23d43</guid>
-      <description><![CDATA[Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:21:02 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117816: Important: perl-libwww-perl:6.34 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4</guid>
-      <description><![CDATA[An update for the perl-libwww-perl:6.34 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:20:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117816">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Exploits IIS2Bleed Flaw in Live Attacks</title>
-      <link>https://secubuzz.com/news/microsoft-exploits-iis2bleed-flaw-in-live-attacks-0b7b47ea</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exploits-iis2bleed-flaw-in-live-attacks-0b7b47ea</guid>
-      <description><![CDATA[A high-severity flaw in Microsoft Windows HTTP.sys kernel driver, IIS2Bleed, is now actively exploited. The vulnerability allows remote code execution via malformed HTTP requests, with a CVSS score of 9.8, and has been confirmed in the wild with PoC exploits. Microsoft released an out-of-band patch on 15 December; security teams should apply it immediately and monitor for anomalous traffic.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:19:46 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NVIDIA Kernel Update Released for RHEL 10</title>
-      <link>https://secubuzz.com/news/nvidia-kernel-update-released-for-rhel-10-b7b89eb2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-kernel-update-released-for-rhel-10-b7b89eb2</guid>
-      <description><![CDATA[Red Hat released a kernel security update for NVIDIA drivers on RHEL 10, addressing multiple vulnerabilities. The update contains fixes for several kernel bugs, each assigned a CVSS base score, but no active exploitation has been reported. Customers should apply the RHSA-2026:117883 update promptly and verify kernel integrity after installation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:56:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117883">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117880: Important: nodejs:24 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977</guid>
-      <description><![CDATA[An update for the nodejs:24 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:55:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117880">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Abbott Breach Affects 14.5 Million Individuals</title>
-      <link>https://secubuzz.com/news/abbott-breach-affects-14-5-million-individuals-e84628fc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/abbott-breach-affects-14-5-million-individuals-e84628fc</guid>
-      <description><![CDATA[A cyberattack on Abbott’s Cancer Diagnostics division, formerly Exact Sciences, exposed personal data of approximately 14.5 million individuals. The breach involved unauthorized access to customer records, including medical and demographic information, though the exact vector remains undisclosed. Abbott has begun notifying affected parties and is investigating the incident while strengthening its data protection controls.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:54:33 GMT</pubDate>
-      <source url="https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Cisco Firewalls Vulnerable to Remote Code Execution</title>
-      <link>https://secubuzz.com/news/cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a</guid>
-      <description><![CDATA[CVE-2026-131524 exposes a remote code execution flaw in Cisco ASA and FTD firewalls, enabling root access. The flaw stems from improper input validation in the firewall's configuration parser, enabling arbitrary code execution; exploits are publicly available and observed in the wild. Cisco released a patch on 17 December 2026; administrators should apply it immediately to prevent exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:37:49 GMT</pubDate>
-      <source url="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117817: Important: nodejs:22 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117817-important-nodejs-22-security-bug-905562c1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117817-important-nodejs-22-security-bug-905562c1</guid>
-      <description><![CDATA[An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:33:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117817">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

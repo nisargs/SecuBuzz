@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "php-releases-patch-for-five-critical-code-executio-072056f3",
+    "title": "PHP Releases Patch for Five Critical Code Execution Flaws",
+    "summary": "The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "publishedAt": "2026-12-17T18:35:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-releases-patch-for-five-critical-code-executio",
+      "article-072056f3",
+      "072056f3",
+      "php-releases-patch-for-five-critical-code-executio-2b5a7e",
+      "php-releases-patch-for-five-critical-code-execution-flaws"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-satellite-6-16-eus-security-update-40e6ae70",
+    "title": "Red Hat Issues Satellite 6.16 EUS Security Update",
+    "summary": "Red Hat released a security update for Satellite 6.16 EUS, addressing multiple vulnerabilities and adding enhancements. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118191",
+    "publishedAt": "2026-12-17T18:34:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-satellite-6-16-eus-security-update",
+      "article-40e6ae70",
+      "40e6ae70",
+      "red-hat-issues-satellite-6-16-eus-security-update-2ef22d"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-update-for-rhel-10-7fdca579",
+    "title": "Red Hat Releases Kernel Update for RHEL 10",
+    "summary": "Red Hat issued a kernel update for Red Hat Enterprise Linux 10, addressing multiple security defects and enhancements. The advisory lists several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117766",
+    "publishedAt": "2026-12-17T18:15:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-update-for-rhel-10",
+      "article-7fdca579",
+      "7fdca579",
+      "red-hat-releases-kernel-update-for-rhel-10-2ef1ce"
+    ]
+  },
+  {
     "slug": "rhsa-2026-113734-critical-openshift-container-plat-db92417a",
     "title": "RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update",
     "summary": "Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Critical.",
@@ -86,6 +141,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9",
+    "title": "PHP Vulnerabilities Affect Versions Up to 8.6.1",
+    "summary": "The Canadian Centre for Cyber Security released advisory AV26-1278, indicating PHP versions before 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 contain undisclosed vulnerabilities. The flaws lack public proof of exploitation but could enable remote code execution or privilege escalation under specific conditions. Administrators should review the advisory links and apply forthcoming patches as soon as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+    "publishedAt": "2026-12-17T16:34:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-vulnerabilities-affect-versions-up-to-8-6-1",
+      "article-713e91e9",
+      "713e91e9",
+      "php-vulnerabilities-affect-versions-up-to-8-6-1-5fec5b"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118078-important-php-8-2-security-update-b524954a",
     "title": "RHSA-2026:118078: Important: php:8.2 security update",
     "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -120,6 +193,48 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-word-information-disclosure-cve-2026-112-840331e3",
+    "title": "Microsoft Word Information Disclosure CVE-2026-112720",
+    "summary": "Microsoft released CVE-2026-112720, an information disclosure flaw affecting Office Word that could expose user data through malformed documents. The vulnerability arises from improper handling of embedded content, allowing attackers to read memory contents without authentication, but no active exploitation has been reported. Microsoft has issued a patch; administrators should apply the update immediately to mitigate potential data exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-112720"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-word-information-disclosure-cve-2026-112",
+      "article-840331e3",
+      "840331e3",
+      "microsoft-word-information-disclosure-cve-2026-112-1febc7",
+      "microsoft-word-information-disclosure-cve-2026-112720"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6",
+    "title": "Microsoft Windows App Store Elevation CVE-2026-119987",
+    "summary": "Microsoft disclosed CVE-2026-119987, an elevation of privilege flaw in the Windows App Store that could allow local users to gain administrative rights. The defect stems from validation of app package signatures, enabling malicious packages to execute with elevated privileges installed. Microsoft has released a patch; users should update the App Store client to the latest version to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-119987"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-app-store-elevation-cve-2026-119",
+      "article-b13bacf6",
+      "b13bacf6",
+      "microsoft-windows-app-store-elevation-cve-2026-119-1fe890",
+      "microsoft-windows-app-store-elevation-cve-2026-119987"
     ]
   },
   {
@@ -183,6 +298,26 @@ export const news: NewsBrief[] = [
       "66b308bf",
       "microsoft-office-excel-remote-code-execution-vulne-1fe90d",
       "microsoft-office-excel-remote-code-execution-vulnerability-c"
+    ]
+  },
+  {
+    "slug": "hackers-exploit-sap-netweaver-cve-2026-120017-def57448",
+    "title": "Hackers Exploit SAP NetWeaver CVE-2026-120017",
+    "summary": "Attackers exploited SAP NetWeaver CVE-2026-120017, a critical flaw in the SAML 2.0 SSO component that allows passwordless administrator access under certain configurations. The flaw stems from improper SAML assertion validation, letting attackers impersonate privileged accounts like SAP* and DDIC; automated exploitation appeared in December. SAP released a patch on November 10, 2026; administrators must apply it and audit SAML settings.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+    "publishedAt": "2026-12-17T15:51:06.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-sap-netweaver-cve-2026-120017",
+      "article-def57448",
+      "def57448",
+      "hackers-exploit-sap-netweaver-cve-2026-120017-39e5de"
     ]
   },
   {
@@ -379,6 +514,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2",
+    "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+    "summary": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+    "publishedAt": "2026-12-17T14:53:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-hashwhisker-windows-rat-uses-22-commands-for-k",
+      "article-f568ddd2",
+      "f568ddd2",
+      "new-hashwhisker-windows-rat-uses-22-commands-for-k-229bea",
+      "new-hashwhisker-windows-rat-uses-22-commands-for-keylogging-"
+    ]
+  },
+  {
     "slug": "qt-framework-faces-multiple-vulnerabilities-1154c74d",
     "title": "Qt Framework Faces Multiple Vulnerabilities",
     "summary": "Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.",
@@ -399,6 +553,25 @@ export const news: NewsBrief[] = [
       "article-1154c74d",
       "1154c74d",
       "qt-framework-faces-multiple-vulnerabilities-7e15af"
+    ]
+  },
+  {
+    "slug": "ai-agents-enable-supply-chain-delivery-to-fortune-8656f162",
+    "title": "AI Agents Enable Supply Chain Delivery to Fortune 500",
+    "summary": "Researchers exposed a supply-chain vector that lets attackers embed malicious code into Fortune 500 firms via AI agents without repository compromise. The method leverages AI skill modules, bypassing human interaction and repository integrity checks, enabling payload delivery directly to production. Teams should audit AI agent skill usage, enforce strict package validation, and apply vendor patches to mitigate this emerging vector.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "publishedAt": "2026-12-17T14:49:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-enable-supply-chain-delivery-to-fortune",
+      "article-8656f162",
+      "8656f162",
+      "ai-agents-enable-supply-chain-delivery-to-fortune-4a7cd2",
+      "ai-agents-enable-supply-chain-delivery-to-fortune-500"
     ]
   },
   {
@@ -1445,6 +1618,44 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "zdi-26-1275-pwn2own-litellm-google-external-accoun-12be7e27",
+    "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+    "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1275-pwn2own-litellm-google-external-accoun",
+      "article-12be7e27",
+      "12be7e27",
+      "zdi-26-1275-pwn2own-litellm-google-external-accoun-77f43b",
+      "zdi-26-1275-pwn2own-litellm-google-external-account-allow-ex"
+    ]
+  },
+  {
+    "slug": "zdi-26-1270-cisco-snort-file-find-and-extract-vba-15640cfd",
+    "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1270-cisco-snort-file-find-and-extract-vba",
+      "article-15640cfd",
+      "15640cfd",
+      "zdi-26-1270-cisco-snort-file-find-and-extract-vba-77f43b",
+      "zdi-26-1270-cisco-snort-file-find-and-extract-vba-out-of-bou"
     ]
   },
   {
@@ -9427,208 +9638,6 @@ export const news: NewsBrief[] = [
       "0cadafa8",
       "australian-police-legal-aid-tafe-breach-exposes-1-2b9f2d",
       "australian-police-legal-aid-tafe-breach-exposes-1-600-identi"
-    ]
-  },
-  {
-    "slug": "deutz-serdia-update-channel-hijacked-for-password-20cad198",
-    "title": "DEUTZ SerDia Update Channel Hijacked for Password Theft",
-    "summary": "Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool, to deliver password-stealing malware to over 1,000 Windows devices. The flaw replaced legitimate update binaries with malicious payloads, enabling credential theft without user interaction and silently propagating across enterprises. Security teams should verify update signatures, enforce integrity checks, and block the compromised server to stop further infections.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-hackers-hijack-software-updates/",
-    "publishedAt": "2026-12-15T08:21:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deutz-serdia-update-channel-hijacked-for-password",
-      "article-20cad198",
-      "20cad198",
-      "deutz-serdia-update-channel-hijacked-for-password-2a0c93",
-      "deutz-serdia-update-channel-hijacked-for-password-theft"
-    ]
-  },
-  {
-    "slug": "israel-conscripts-young-hackers-into-idf-30dd8dd9",
-    "title": "Israel Conscripts Young Hackers into IDF",
-    "summary": "Israeli youths are conscripted into the IDF for 32 months, creating a pipeline of technically skilled individuals. Alon Noy served about 150 months, illustrating the program’s long-term commitment and depth of training. The IDF’s structured training fosters advanced hacking skills, raising concerns about potential export to adversarial actors and the proliferation of these capabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-    "publishedAt": "2026-12-15T07:56:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "israel-conscripts-young-hackers-into-idf",
-      "article-30dd8dd9",
-      "30dd8dd9",
-      "israel-conscripts-young-hackers-into-idf-5ec6fa"
-    ]
-  },
-  {
-    "slug": "apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7",
-    "title": "Apple Releases iOS 27.3 Patch for 100+ Security Flaws",
-    "summary": "Apple released iOS 27.3 and iPadOS 27.3, fixing more than 100 security flaws that could allow apps to read sensitive data, record keystrokes, or gain root access. The update also addresses vulnerabilities that could crash apps or expose data, mitigating multiple potential exploitation paths. Users should install the latest OS version to ensure protection against these vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/",
-    "publishedAt": "2026-12-15T07:48:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ios-27-3-patch-for-100-security-fla",
-      "article-dd8d52c7",
-      "dd8d52c7",
-      "apple-releases-ios-27-3-patch-for-100-security-fla-496e62",
-      "apple-releases-ios-27-3-patch-for-100-security-flaws"
-    ]
-  },
-  {
-    "slug": "fig-promotes-secops-as-code-standard-591eac35",
-    "title": "Fig Promotes SecOps-as-Code Standard",
-    "summary": "Fig proposes treating security operations as code, arguing infrastructure reliability is the key metric for investment returns. The company outlines a framework that integrates detection platforms, data pipelines, and toolchains into version-controlled repositories, enabling automated testing and continuous validation. Security teams should adopt 'SecOps-as-Code' to reduce misconfigurations, accelerate incident response, and align operational practices with engineering best practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/",
-    "publishedAt": "2026-12-15T07:42:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fig-promotes-secops-as-code-standard",
-      "article-591eac35",
-      "591eac35",
-      "fig-promotes-secops-as-code-standard-57126f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114365-important-expat-security-update-84be576e",
-    "title": "RHSA-2026:114365: Important: expat security update",
-    "summary": "An update for expat is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114365",
-    "publishedAt": "2026-12-15T07:39:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114365-important-expat-security-update",
-      "article-84be576e",
-      "84be576e",
-      "rhsa-2026-114365-important-expat-security-update-2ef062"
-    ]
-  },
-  {
-    "slug": "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a",
-    "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
-    "summary": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/",
-    "publishedAt": "2026-12-15T07:30:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year",
-      "article-4472b03a",
-      "4472b03a",
-      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-13ff9c",
-      "microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-s-vulnera"
-    ]
-  },
-  {
-    "slug": "barnes-noble-exposes-customer-data-after-provider-4d4143f6",
-    "title": "Barnes & Noble Exposes Customer Data After Provider Breach",
-    "summary": "Barnes & Noble customers were exposed when hackers breached a third-party service provider linked to the retailer. The breach involved unauthorized access to the provider's systems, leading to exposure of customer names, addresses, and payment details. Barnes & Noble advised affected customers to monitor accounts, change passwords, and offered credit-monitoring services; the provider is implementing additional security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-    "publishedAt": "2026-12-15T07:29:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "barnes-noble-exposes-customer-data-after-provider",
-      "article-4d4143f6",
-      "4d4143f6",
-      "barnes-noble-exposes-customer-data-after-provider-24b72c",
-      "barnes-noble-exposes-customer-data-after-provider-breach"
-    ]
-  },
-  {
-    "slug": "soar-tools-pricing-and-value-ranked-2027-ecce24d5",
-    "title": "SOAR Tools Pricing and Value Ranked 2027",
-    "summary": "SOAR pricing is opaque, vendors charge by action volume, user count, integrations, or subscription. The article compares ten 2027 SOAR tools, assessing cost models, feature depth, and scalability for teams. It demonstrates that a cheap platform for a small team can become costly when automation volume scales, urging pricing alignment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-soar-tools-compared-on-pricing-and-value-in-2027-power-rankings/",
-    "publishedAt": "2026-12-15T07:05:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "soar-tools-pricing-and-value-ranked-2027",
-      "article-ecce24d5",
-      "ecce24d5",
-      "soar-tools-pricing-and-value-ranked-2027-a02c40"
-    ]
-  },
-  {
-    "slug": "microsoft-sentinel-alternatives-ranked-for-2027-e3afc242",
-    "title": "Microsoft Sentinel Alternatives Ranked for 2027",
-    "summary": "Microsoft Sentinel, a cloud-native SIEM platform, is not universally adopted, prompting security teams to evaluate alternatives. Factors driving the search include vendor lock-in, escalating consumption pricing, lack of no-code automation, and the need for independent SOAR capabilities. The article ranks ten leading alternatives for 2027, offering a comparative view of features, pricing models, and integration depth.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings/",
-    "publishedAt": "2026-12-15T07:01:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-sentinel-alternatives-ranked-for-2027",
-      "article-e3afc242",
-      "e3afc242",
-      "microsoft-sentinel-alternatives-ranked-for-2027-2ce80f"
-    ]
-  },
-  {
-    "slug": "open-source-security-requires-rapid-updates-96f3f3eb",
-    "title": "Open-Source Security Requires Rapid Updates",
-    "summary": "Nearly 85% of enterprise software is open source, placing most risk outside an organization’s direct control. Recent advances in AI enable rapid scanning of open-source projects, uncovering multiple vulnerabilities, including chained impacts, in a fraction of the time compared to traditional methods. Security teams must integrate AI-driven vulnerability discovery into their supply-chain processes and apply patches promptly to mitigate exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
-    "publishedAt": "2026-12-15T07:00:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "open-source-security-requires-rapid-updates",
-      "article-96f3f3eb",
-      "96f3f3eb",
-      "open-source-security-requires-rapid-updates-42109a"
-    ]
-  },
-  {
-    "slug": "cert-eu-releases-vigilo-ai-pentest-tool-44daef22",
-    "title": "CERT-EU Releases Vigilo AI Pentest Tool",
-    "summary": "CERT-EU unveiled Vigilo, an open-source AI agent framework that performs automated penetration testing on applications. In white-box mode, the agents analyze source code, confirm bugs against a running instance, and generate fix suggestions, while black-box mode relies on runtime interaction. Users receive a comprehensive report detailing each proven vulnerability, enabling teams to prioritize remediation and improve application security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
-    "publishedAt": "2026-12-15T06:30:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cert-eu-releases-vigilo-ai-pentest-tool",
-      "article-44daef22",
-      "44daef22",
-      "cert-eu-releases-vigilo-ai-pentest-tool-483dc1"
     ]
   }
 ];

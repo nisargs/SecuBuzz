@@ -10491,5 +10491,16 @@
   "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
   "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995",
+  "https://access.redhat.com/errata/RHSA-2026:117766",
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+  "https://access.redhat.com/errata/RHSA-2026:118191",
+  "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+  "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+  "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/"
 ]
