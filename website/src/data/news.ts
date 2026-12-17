@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sentinelone-partners-with-cmu-cylab-48529551",
+    "title": "SentinelOne Partners with CMU CyLab",
+    "summary": "SentinelOne has partnered with Carnegie Mellon University’s CyLab to advance autonomous cyber defense. The collaboration centers on the Cyber Autonomy Initiative, which develops realistic testing environments and blends human oversight with AI decision-making. Security teams should monitor the initiative’s releases for new autonomous detection frameworks and incorporate them into existing defense pipelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
+    "publishedAt": "2026-12-17T08:05:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sentinelone-partners-with-cmu-cylab",
+      "article-48529551",
+      "48529551",
+      "sentinelone-partners-with-cmu-cylab-5ca681"
+    ]
+  },
+  {
+    "slug": "justice-department-alert-system-breached-data-exfi-0d655129",
+    "title": "Justice Department Alert System Breached, Data Exfiltrated",
+    "summary": "Hackers accessed the U.S. Justice Department’s emergency alert system, a platform that dispatches alerts to federal personnel. The intrusion leveraged AI-assisted tools to exfiltrate employee phone numbers and text communications, exposing sensitive contact data. The department has taken the system offline and is retiring it, but no patch or mitigation guidance is yet available.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "publishedAt": "2026-12-17T08:01:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "justice-department-alert-system-breached-data-exfi",
+      "article-0d655129",
+      "0d655129",
+      "justice-department-alert-system-breached-data-exfi-34af0b",
+      "justice-department-alert-system-breached-data-exfiltrated"
+    ]
+  },
+  {
+    "slug": "gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4",
+    "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
+    "summary": "Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/",
+    "publishedAt": "2026-12-17T08:01:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gemini-titanium-uncovers-100-zero-day-vulnerabilit",
+      "article-21ab1ca4",
+      "21ab1ca4",
+      "gemini-titanium-uncovers-100-zero-day-vulnerabilit-660aa5",
+      "gemini-titanium-uncovers-100-zero-day-vulnerabilities-in-jus"
+    ]
+  },
+  {
+    "slug": "vulnerability-count-doubles-no-immediate-crisis-930ed886",
+    "title": "Vulnerability Count Doubles, No Immediate Crisis",
+    "summary": "Root Evidence reports that the number of publicly disclosed CVEs has doubled to 409,080 this year. Of those, 625 have appeared in cyber-insurance loss records, indicating financial risk exposures across VPNs, firewalls, and web servers. The findings suggest that while vulnerability volume rises, the immediate threat level remains manageable, and organizations should continue routine patching.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+    "publishedAt": "2026-12-17T08:00:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vulnerability-count-doubles-no-immediate-crisis",
+      "article-930ed886",
+      "930ed886",
+      "vulnerability-count-doubles-no-immediate-crisis-764d6e"
+    ]
+  },
+  {
     "slug": "rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0",
     "title": "RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update",
     "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -101,6 +175,43 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "hackers-target-uae-saudi-institutions-for-data-har-191e2601",
+    "title": "Hackers Target UAE, Saudi Institutions for Data Harvest",
+    "summary": "A covert threat group, acting on behalf of unidentified clients, has begun targeting institutions in the UAE and Saudi Arabia. The group is collecting policy documents and investment strategy data, potentially enabling strategic intelligence or future targeted attacks. Security teams should monitor for anomalous data exfiltration and consider tightening access controls to sensitive policy repositories.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-target-uae-saudi-institutions-for-data-har",
+      "article-191e2601",
+      "191e2601",
+      "hackers-target-uae-saudi-institutions-for-data-har-5d9015",
+      "hackers-target-uae-saudi-institutions-for-data-harvest"
+    ]
+  },
+  {
+    "slug": "irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce",
+    "title": "Irregular Bags Raises $200M at $1.5B Valuation",
+    "summary": "Venture firm Irregular Bags has secured $200 million, valuing the company at $1.5 billion. The capital will expand research and engineering personnel and upgrade compute and training infrastructure. Stakeholders should track product releases for security implications of accelerated development, ensuring new features undergo rigorous testing before deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "publishedAt": "2026-12-17T05:31:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "irregular-bags-raises-200m-at-1-5b-valuation",
+      "article-fdc125ce",
+      "fdc125ce",
+      "irregular-bags-raises-200m-at-1-5b-valuation-24a1d7"
     ]
   },
   {
@@ -197,6 +308,24 @@ export const news: NewsBrief[] = [
       "828a5aac",
       "hackers-compromise-two-redis-github-accounts-to-ta-5349ee",
       "hackers-compromise-two-redis-github-accounts-to-target-ci-cd"
+    ]
+  },
+  {
+    "slug": "gstreamer-recursion-bug-causes-potential-dos-c73d788e",
+    "title": "GStreamer Recursion Bug Causes Potential DoS",
+    "summary": "A recursion limit flaw in GStreamer’s media capability parser allows attackers to send deeply nested strings. When processed, the flaw can trigger a crash, leading to a denial of service on affected applications. Users should apply the vendor’s patch or upgrade to the latest GStreamer release to mitigate the issue.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9878-1",
+    "publishedAt": "2026-12-17T02:34:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gstreamer-recursion-bug-causes-potential-dos",
+      "article-c73d788e",
+      "c73d788e",
+      "gstreamer-recursion-bug-causes-potential-dos-7e15b3"
     ]
   },
   {
@@ -1078,6 +1207,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115147-critical-red-hat-jboss-core-servi-a18fc7fb",
+    "title": "RHSA-2026:115147: Critical: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP9 security update",
+    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 9 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115147",
+    "publishedAt": "2026-12-16T16:47:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115147-critical-red-hat-jboss-core-servi",
+      "article-a18fc7fb",
+      "a18fc7fb",
+      "rhsa-2026-115147-critical-red-hat-jboss-core-servi-2ef0cf",
+      "rhsa-2026-115147-critical-red-hat-jboss-core-services-apache"
+    ]
+  },
+  {
     "slug": "randreaper-wiper-masquerades-as-chkdsk-da696214",
     "title": "RandReaper Wiper Masquerades as CHKDSK",
     "summary": "RandReaper, a Rust-based UEFI wiper, targeted an Israeli company, erasing drives while masquerading as Windows CHKDSK. The malware runs at firmware level, bypassing OS security and leaving no visible process, complicating detection. Teams should update UEFI firmware, enable secure boot, and conduct comprehensive disk activity monitoring to mitigate similar attacks.",
@@ -1093,6 +1241,25 @@ export const news: NewsBrief[] = [
       "article-da696214",
       "da696214",
       "randreaper-wiper-masquerades-as-chkdsk-db117b"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115150-critical-red-hat-jboss-core-servi-0c5e59f3",
+    "title": "RHSA-2026:115150: Critical: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP9 security update",
+    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 9 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115150",
+    "publishedAt": "2026-12-16T16:44:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115150-critical-red-hat-jboss-core-servi",
+      "article-0c5e59f3",
+      "0c5e59f3",
+      "rhsa-2026-115150-critical-red-hat-jboss-core-servi-2ef0cf",
+      "rhsa-2026-115150-critical-red-hat-jboss-core-services-apache"
     ]
   },
   {
@@ -1620,6 +1787,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116825-important-libfontenc-security-upd-a36ba208",
+    "title": "RHSA-2026:116825: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116825",
+    "publishedAt": "2026-12-16T15:06:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116825-important-libfontenc-security-upd",
+      "article-a36ba208",
+      "a36ba208",
+      "rhsa-2026-116825-important-libfontenc-security-upd-2ef15d",
+      "rhsa-2026-116825-important-libfontenc-security-update"
+    ]
+  },
+  {
     "slug": "sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3",
     "title": "SAP NetWeaver SAML Bypass Grants Superuser Access",
     "summary": "The CVE-2026-120017 SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP allows remote unauthenticated attackers to forge authentication responses. Exploitation enables attackers to assume any user identity, including SAP system super user and DDIC super user, granting full platform control. SAP has not yet released a patch; administrators should disable SAML authentication or apply vendor updates as soon as available.",
@@ -1637,6 +1823,24 @@ export const news: NewsBrief[] = [
       "article-b88b6fd3",
       "b88b6fd3",
       "sap-netweaver-saml-bypass-grants-superuser-access-24a695"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116828-important-squid-4-security-update-d34ad77b",
+    "title": "RHSA-2026:116828: Important: squid:4 security update",
+    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116828",
+    "publishedAt": "2026-12-16T15:01:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116828-important-squid-4-security-update",
+      "article-d34ad77b",
+      "d34ad77b",
+      "rhsa-2026-116828-important-squid-4-security-update-2ef15d"
     ]
   },
   {
@@ -3603,6 +3807,24 @@ export const news: NewsBrief[] = [
       "2bf6edd8",
       "mitel-releases-hardening-script-against-active-awv-4ce904",
       "mitel-releases-hardening-script-against-active-awv-exploits"
+    ]
+  },
+  {
+    "slug": "holiday-decision-maker-availability-warning-665b08f7",
+    "title": "Holiday Decision-Maker Availability Warning",
+    "summary": "On December 16 UTC, a note highlights that by December 24 many decision-makers will be away for holidays. The piece lists family dinners, airports, and silent phones as typical distractions. Security teams should anticipate reduced availability of key personnel during the holiday period and plan incident-response coverage accordingly, and establish remote monitoring.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33628",
+    "publishedAt": "2026-12-16T00:11:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "holiday-decision-maker-availability-warning",
+      "article-665b08f7",
+      "665b08f7",
+      "holiday-decision-maker-availability-warning-57dd85"
     ]
   },
   {
@@ -9374,241 +9596,6 @@ export const news: NewsBrief[] = [
       "article-190e41d9",
       "190e41d9",
       "ledger-wallet-flaw-enables-remote-bitcoin-theft-7c73f4"
-    ]
-  },
-  {
-    "slug": "medcom-breach-compromises-500-000-patient-records-be03a789",
-    "title": "MedCom Breach Compromises 500,000 Patient Records",
-    "summary": "Hackers accessed MedCom Solutions’ servers, hosted by a third-party provider, and exfiltrated patient information affecting 500,000 individuals. The breach exposed personal health data, including identifiers and medical histories, but no evidence of financial data theft was reported. MedCom advised affected patients to monitor accounts, change passwords, and report suspicious activity while the company collaborates with authorities to investigate.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-    "publishedAt": "2026-12-14T12:19:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "medcom-breach-compromises-500-000-patient-records",
-      "article-be03a789",
-      "be03a789",
-      "medcom-breach-compromises-500-000-patient-records-20983d"
-    ]
-  },
-  {
-    "slug": "deloitte-alerts-employees-to-payroll-data-breach-8ee535a1",
-    "title": "Deloitte Alerts Employees to Payroll Data Breach",
-    "summary": "A threat actor accessed Deloitte’s payroll records in September, exposing employees’ personal and financial data. The breach involved unauthorized retrieval of payroll information, potentially enabling identity theft or financial fraud. Deloitte notified affected employees and advised monitoring accounts, but no technical remediation was required as the incident was data exfiltration.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-    "publishedAt": "2026-12-14T12:06:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deloitte-alerts-employees-to-payroll-data-breach",
-      "article-8ee535a1",
-      "8ee535a1",
-      "deloitte-alerts-employees-to-payroll-data-breach-1d5dd4"
-    ]
-  },
-  {
-    "slug": "ai-deciphers-1915-military-cipher-b6d89906",
-    "title": "AI Deciphers 1915 Military Cipher",
-    "summary": "An AI model solved the 1915 J. O. Mauborgone cipher, a 499-letter challenge sent from Manila to Fort Leavenworth. The cipher, circulated by the Army Signal School in December 1915, remained unsolved until the AI breakthrough. Louis Kruh recovered the original sheet in 1993, but the plaintext and method are still unknown, making the AI solution unique.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-    "publishedAt": "2026-12-14T12:04:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-deciphers-1915-military-cipher",
-      "article-b6d89906",
-      "b6d89906",
-      "ai-deciphers-1915-military-cipher-2469c4"
-    ]
-  },
-  {
-    "slug": "g7-cybersecurity-working-group-statement-on-streng-47462da4",
-    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-    "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Visit CISA’s resources for small and medium businesses .",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "g7-cybersecurity-working-group-statement-on-streng",
-      "article-47462da4",
-      "47462da4",
-      "g7-cybersecurity-working-group-statement-on-streng-71e1e3",
-      "g7-cybersecurity-working-group-statement-on-strengthening-sm"
-    ]
-  },
-  {
-    "slug": "microsoft-update-install-failures-reported-7a0365d1",
-    "title": "Microsoft Update Install Failures Reported",
-    "summary": "Microsoft investigated December 2026 security update failures on PCs that had installed updates since October. The failures arise from an installation error that blocks critical patches, leaving systems exposed to known vulnerabilities; no exploitation reported. Microsoft advises users to verify update status, manually reinstall affected packages, and monitor for official fixes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-    "publishedAt": "2026-12-14T11:46:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-update-install-failures-reported",
-      "article-7a0365d1",
-      "7a0365d1",
-      "microsoft-update-install-failures-reported-22f63b"
-    ]
-  },
-  {
-    "slug": "ci-cd-pipelines-must-govern-production-access-25ce5d32",
-    "title": "CI/CD Pipelines Must Govern Production Access",
-    "summary": "CI/CD pipelines granting production access expose organizations to privilege misuse if workflow control is weak. Lack of governance over pipeline modifications, credential access, or production deployments lets attackers steal credentials, inject malicious code, or disrupt services; third-party components can expand the risk. Teams should enforce role-based access, audit pipeline changes, and isolate deployment credentials to reduce privilege escalation risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-    "publishedAt": "2026-12-14T11:40:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ci-cd-pipelines-must-govern-production-access",
-      "article-25ce5d32",
-      "25ce5d32",
-      "ci-cd-pipelines-must-govern-production-access-2b4a5e"
-    ]
-  },
-  {
-    "slug": "hackers-use-fake-microsoft-teams-call-to-access-11-1a13f459",
-    "title": "Hackers Use Fake Microsoft Teams Call to Access 11,300 Australian Justice Files and Victims’ Data",
-    "summary": "A caller posing as an IT staff member on Microsoft Teams gained access to 11,300 Queensland Department of Justice documents after an employee shared their screen and login details. The files included judgments from closed courts and children’s courts.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-microsoft-teams-call/",
-    "publishedAt": "2026-12-14T11:20:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-fake-microsoft-teams-call-to-access-11",
-      "article-1a13f459",
-      "1a13f459",
-      "hackers-use-fake-microsoft-teams-call-to-access-11-68559c",
-      "hackers-use-fake-microsoft-teams-call-to-access-11-300-austr"
-    ]
-  },
-  {
-    "slug": "etherscan-servers-breached-via-microsoft-iis-vulne-e06449f0",
-    "title": "Etherscan Servers Breached via Microsoft IIS Vulnerabilities",
-    "summary": "Etherscan disclosed attackers breached its servers by exploiting Microsoft IIS vulnerabilities, including CVE-2026-142748. CVE-2026-142748 permits unauthenticated remote code execution via crafted HTTP requests, giving attackers full server control and data exfiltration; the breach exposed credentials and security keys. Etherscan applied updates, replaced compromised keys, and is auditing; Microsoft released patches for affected IIS versions, and users should update immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/",
-    "publishedAt": "2026-12-14T11:17:17.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "etherscan-servers-breached-via-microsoft-iis-vulne",
-      "article-e06449f0",
-      "e06449f0",
-      "etherscan-servers-breached-via-microsoft-iis-vulne-6e0409",
-      "etherscan-servers-breached-via-microsoft-iis-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "us-government-iis-servers-compromised-by-nemesiis-9ecbbb00",
-    "title": "US Government IIS Servers Compromised by NemesIIS Vulnerability, Enabling Ransomware Deployment",
-    "summary": "US government IIS servers were compromised when attackers exploited the NemesIIS CVE-2026-142748 vulnerability, allowing remote code execution. The flaw, a buffer overflow in the IIS module, enabled attackers to deploy ransomware, encrypt files, and exfiltrate data via webshells. Microsoft urges immediate patching of the CVE, disabling unused IIS features, and monitoring for webshell indicators to mitigate the threat.",
-    "category": "Ransomware",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-    "publishedAt": "2026-12-14T11:03:06.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
-      }
-    ],
-    "aliases": [
-      "us-government-iis-servers-compromised-by-nemesiis",
-      "article-9ecbbb00",
-      "9ecbbb00",
-      "us-government-iis-servers-compromised-by-nemesiis-3536cf",
-      "us-government-iis-servers-compromised-by-nemesiis-vulnerabil"
-    ]
-  },
-  {
-    "slug": "uk-blames-russia-for-energy-sector-cyberattack-49019550",
-    "title": "UK Blames Russia for Energy Sector Cyberattack",
-    "summary": "The UK government attributed a June cyberattack on the energy sector to Russia, according to the British Leader. The attack reportedly had limited impact and did not threaten the national energy supply, though details were not disclosed. No patch or technical mitigation is required; the incident underscores the need for continued monitoring of critical infrastructure.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-    "publishedAt": "2026-12-14T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-blames-russia-for-energy-sector-cyberattack",
-      "article-49019550",
-      "49019550",
-      "uk-blames-russia-for-energy-sector-cyberattack-3dba90"
-    ]
-  },
-  {
-    "slug": "mailbird-installer-tampering-enables-malware-deliv-b2219304",
-    "title": "Mailbird Installer Tampering Enables Malware Delivery",
-    "summary": "Mailbird’s official Windows installer and update packages were tampered in a supply-chain attack, allowing attackers to deliver malware that granted system access. The malicious code bypassed integrity checks, exploiting the trust model of software distribution to execute arbitrary payloads on victim machines. Users should verify installer hashes, apply vendor patches, and employ application whitelisting to mitigate future supply-chain threats.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-    "publishedAt": "2026-12-14T10:59:08.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-      }
-    ],
-    "aliases": [
-      "mailbird-installer-tampering-enables-malware-deliv",
-      "article-b2219304",
-      "b2219304",
-      "mailbird-installer-tampering-enables-malware-deliv-450ae7",
-      "mailbird-installer-tampering-enables-malware-delivery"
-    ]
-  },
-  {
-    "slug": "iphone-zero-day-enables-app-data-theft-d707aa58",
-    "title": "iPhone Zero-Day Enables App Data Theft",
-    "summary": "Hotd0g, a newly disclosed iPhone zero-day, targets iOS 15.0-27.3 RC, letting malicious apps read and modify files normally isolated from other apps. The flaw bypasses app-sandboxing, enabling unauthorized data access without user interaction, and currently lacks an Apple patch or CVE. Teams should monitor app sources, enforce sandbox policies, and apply future iOS updates once Apple releases a patch.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-iphone-zero-day/",
-    "publishedAt": "2026-12-14T10:42:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iphone-zero-day-enables-app-data-theft",
-      "article-d707aa58",
-      "d707aa58",
-      "iphone-zero-day-enables-app-data-theft-713951"
     ]
   }
 ];

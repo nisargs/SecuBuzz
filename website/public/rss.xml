@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:46:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:50:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SentinelOne Partners with CMU CyLab</title>
+      <link>https://secubuzz.com/news/sentinelone-partners-with-cmu-cylab-48529551</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sentinelone-partners-with-cmu-cylab-48529551</guid>
+      <description><![CDATA[SentinelOne has partnered with Carnegie Mellon University’s CyLab to advance autonomous cyber defense. The collaboration centers on the Cyber Autonomy Initiative, which develops realistic testing environments and blends human oversight with AI decision-making. Security teams should monitor the initiative’s releases for new autonomous detection frameworks and incorporate them into existing defense pipelines.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:05:00 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Justice Department Alert System Breached, Data Exfiltrated</title>
+      <link>https://secubuzz.com/news/justice-department-alert-system-breached-data-exfi-0d655129</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/justice-department-alert-system-breached-data-exfi-0d655129</guid>
+      <description><![CDATA[Hackers accessed the U.S. Justice Department’s emergency alert system, a platform that dispatches alerts to federal personnel. The intrusion leveraged AI-assisted tools to exfiltrate employee phone numbers and text communications, exposing sensitive contact data. The department has taken the system offline and is retiring it, but no patch or mitigation guidance is yet available.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:01:26 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours</title>
+      <link>https://secubuzz.com/news/gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4</guid>
+      <description><![CDATA[Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:01:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Vulnerability Count Doubles, No Immediate Crisis</title>
+      <link>https://secubuzz.com/news/vulnerability-count-doubles-no-immediate-crisis-930ed886</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vulnerability-count-doubles-no-immediate-crisis-930ed886</guid>
+      <description><![CDATA[Root Evidence reports that the number of publicly disclosed CVEs has doubled to 409,080 this year. Of those, 625 have appeared in cyber-insurance loss records, indicating financial risk exposures across VPNs, firewalls, and web servers. The findings suggest that while vulnerability volume rises, the immediate threat level remains manageable, and organizations should continue routine patching.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:00:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update</title>
       <link>https://secubuzz.com/news/rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0</link>
@@ -53,6 +89,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Hackers Target UAE, Saudi Institutions for Data Harvest</title>
+      <link>https://secubuzz.com/news/hackers-target-uae-saudi-institutions-for-data-har-191e2601</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-uae-saudi-institutions-for-data-har-191e2601</guid>
+      <description><![CDATA[A covert threat group, acting on behalf of unidentified clients, has begun targeting institutions in the UAE and Saudi Arabia. The group is collecting policy documents and investment strategy data, potentially enabling strategic intelligence or future targeted attacks. Security teams should monitor for anomalous data exfiltration and consider tightening access controls to sensitive policy repositories.]]></description>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Irregular Bags Raises $200M at $1.5B Valuation</title>
+      <link>https://secubuzz.com/news/irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce</guid>
+      <description><![CDATA[Venture firm Irregular Bags has secured $200 million, valuing the company at $1.5 billion. The capital will expand research and engineering personnel and upgrade compute and training infrastructure. Stakeholders should track product releases for security implications of accelerated development, ensuring new features undergo rigorous testing before deployment.]]></description>
+      <pubDate>Thu, 17 Dec 2026 05:31:30 GMT</pubDate>
+      <source url="https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Security advisories aren’t always the starting gun for exploitation</title>
       <link>https://secubuzz.com/news/security-advisories-aren-t-always-the-starting-gun-8de0cf77</link>
       <guid isPermaLink="true">https://secubuzz.com/news/security-advisories-aren-t-always-the-starting-gun-8de0cf77</guid>
@@ -96,6 +150,15 @@
       <pubDate>Thu, 17 Dec 2026 03:04:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/redis-github-accounts-compromised/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>GStreamer Recursion Bug Causes Potential DoS</title>
+      <link>https://secubuzz.com/news/gstreamer-recursion-bug-causes-potential-dos-c73d788e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gstreamer-recursion-bug-causes-potential-dos-c73d788e</guid>
+      <description><![CDATA[A recursion limit flaw in GStreamer’s media capability parser allows attackers to send deeply nested strings. When processed, the flaw can trigger a crash, leading to a denial of service on affected applications. Users should apply the vendor’s patch or upgrade to the latest GStreamer release to mitigate the issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 02:34:09 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9878-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>USN-9877-1: kdcproxy vulnerabilities</title>
@@ -393,69 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 18:51:41 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html">Google Chrome Releases</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
-      <link>https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb</guid>
-      <description><![CDATA[A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:49:03 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9854-1: RRDtool vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9854-1-rrdtool-vulnerability-871d1bd8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9854-1-rrdtool-vulnerability-871d1bd8</guid>
-      <description><![CDATA[It was discovered that RRDtool's rrdcached daemon did not properly validate the size of CREATE requests. A local attacker with access to a rrdcached socket could possibly use this issue to cause rrdcached to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:33:35 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9854-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Socket Names Rhys Arkins as Product Head</title>
-      <link>https://secubuzz.com/news/socket-names-rhys-arkins-as-product-head-54b3cc85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-names-rhys-arkins-as-product-head-54b3cc85</guid>
-      <description><![CDATA[Socket announced the hiring of Rhys Arkins, creator of Renovate, as its new Head of Product. The move signals a focus on autonomous remediation and AI-driven dependency management, though no specific vulnerability is addressed. No security patches or mitigations are required; the announcement reflects a strategic shift in product development.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:18:14 GMT</pubDate>
-      <source url="https://socket.dev/blog/rhys-arkins-joins-socket">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Oracle Database Pre-Auth RCE Exposes System Privileges</title>
-      <link>https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oracle-database-pre-auth-rce-exposes-system-privil-264a3d58</guid>
-      <description><![CDATA[A 24-year-old Oracle Database flaw, dubbed Oracle24Shell, permits remote attackers to execute arbitrary commands without authentication. The vulnerability resides in the default configuration, enabling system-level code execution and representing a critical pre-auth RCE that could be leveraged for full compromise. Oracle has issued a patch; administrators should apply the update immediately and verify default settings to mitigate the risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:15:05 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Recommends Libreswan Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0</guid>
-      <description><![CDATA[Red Hat released a libreswan update for Enterprise Linux 8, fixing a moderate-severity flaw. The advisory, rated Moderate, does not list a CVE ID but warns of potential privilege escalation in the VPN service. Administrators should apply the RHSA-2026:117143 update and review libreswan settings to ensure secure operation regularly in production.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:13:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117143">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome 161 Promoted to Beta Channel</title>
-      <link>https://secubuzz.com/news/chrome-161-promoted-to-beta-channel-56808e71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-161-promoted-to-beta-channel-56808e71</guid>
-      <description><![CDATA[Google Chrome promoted version 161.0.8219.4 to the Beta channel for Windows, macOS, and Linux, offering early access to new features. The update delivers performance and stability tweaks and introduces several new capabilities, with no security vulnerabilities reported. Users may switch to Beta via Chrome settings, file bugs on Chromium's tracker, or seek help on the community forum.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:58:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_01783658602.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple December 2026 Security Update Overview</title>
-      <link>https://secubuzz.com/news/apple-december-2026-security-update-overview-62af21b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-december-2026-security-update-overview-62af21b3</guid>
-      <description><![CDATA[Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:43:38 GMT</pubDate>
-      <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026">Zero Day Initiative</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
