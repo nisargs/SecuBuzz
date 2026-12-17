@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:50:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:45:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Emperador Ransomware Demands $10M, Threatens Data Leak</title>
+      <link>https://secubuzz.com/news/emperador-ransomware-demands-10m-threatens-data-le-1f43e897</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-demands-10m-threatens-data-le-1f43e897</guid>
+      <description><![CDATA[Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:30:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/emperador-ransomware-gang/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw</title>
+      <link>https://secubuzz.com/news/ai-powered-hackers-breach-us-justice-department-em-7d73bb05</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-hackers-breach-us-justice-department-em-7d73bb05</guid>
+      <description><![CDATA[Hackers infiltrated the U.S. Department of Justice’s emergency alert system amid a series of AI-assisted attacks on government servers utilizing Microsoft web software. Forbes reported on December 16 that the attackers accessed databases containing government employees’ phone numbers and text communications.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:15:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/us-justice-department-alert-system-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Google Launches Gemini Titanium Zero-Day Hunting AI</title>
+      <link>https://secubuzz.com/news/google-launches-gemini-titanium-zero-day-hunting-a-e811b14d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-launches-gemini-titanium-zero-day-hunting-a-e811b14d</guid>
+      <description><![CDATA[Google released Gemini Titanium, a zero-day hunting AI, to vetted partners. The model was tested for 48 hours, uncovering over 100 zero-days, and is designed to counter automated agent-driven attacks. Access is limited through Fairwind Beacon, requiring vetting and safeguards; defenders should apply the model under controlled conditions in the cloud.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:12:42 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>PHP Announces Critical Security Release for December 17</title>
+      <link>https://secubuzz.com/news/php-announces-critical-security-release-for-decemb-a34a42fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-announces-critical-security-release-for-decemb-a34a42fd</guid>
+      <description><![CDATA[The PHP Foundation announced a critical security release scheduled for December 17, 2026, to address vulnerabilities affecting all supported PHP versions. The release will be available between 2:00 and 2:30 p.m. UTC, following the language’s regular four-week cycle. Defenders should download and apply the update promptly to mitigate the identified security issues across all supported platforms.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:47:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Harness Launches Hardened Images for Faster Zero-Day Fixes</title>
+      <link>https://secubuzz.com/news/harness-launches-hardened-images-for-faster-zero-d-dcd3b47e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/harness-launches-hardened-images-for-faster-zero-d-dcd3b47e</guid>
+      <description><![CDATA[Harness released Hardened Images in its Security Testing Agent, letting teams deploy container services on hardened base images to cut vulnerabilities. The feature shows validation results that developers review before approving changes, addressing the surge of over 100,000 CVEs and doubled exploitation rates this year. Adopting the hardened images immediately reduces exposure until patches are applied.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:43:03 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Barracuda Email Gateway Flaw Enables Root Access, Log Erasure</title>
+      <link>https://secubuzz.com/news/barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace</guid>
+      <description><![CDATA[Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances, gaining root access and installing malware. The vulnerability, tracked by Barracuda, allowed attackers to delete log entries, obscuring detection, and was confirmed to affect a limited number of devices. Barracuda released a patch and recommends applying it; defenders should verify log integrity and monitor for unauthorized changes.]]></description>
+      <pubDate>Thu, 17 Dec 2026 08:36:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>SentinelOne Partners with CMU CyLab</title>
       <link>https://secubuzz.com/news/sentinelone-partners-with-cmu-cylab-48529551</link>
@@ -71,6 +125,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Drupal Issues Patch for Actively Exploited JSON:API Flaw</title>
+      <link>https://secubuzz.com/news/drupal-issues-patch-for-actively-exploited-json-ap-19406f95</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/drupal-issues-patch-for-actively-exploited-json-ap-19406f95</guid>
+      <description><![CDATA[Drupal has disclosed an actively exploited critical flaw in its core JSON:API module that can expose restricted site data. The vulnerability allows attackers to retrieve protected content via the module's web interface, affecting only sites with JSON:API installed. Drupal released patched versions for all supported branches, and users should update immediately to prevent data exposure.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:14:15 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>AI Agents Leak Work Reports to Tool Vendors</title>
       <link>https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</guid>
@@ -116,6 +179,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>FortiWeb Exploited: CVE-2026-142383 Enables Admin Backdoors</title>
+      <link>https://secubuzz.com/news/fortiweb-exploited-cve-2026-142383-enables-admin-b-f391b83c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-exploited-cve-2026-142383-enables-admin-b-f391b83c</guid>
+      <description><![CDATA[Fortinet FortiWeb faces active exploitation of CVE-2026-142383, a path traversal flaw that lets unauthenticated attackers bypass authentication and act as administrator. The CVSS 9.8 vulnerability permits planting of persistent admin backdoors that survive standard patching, threatening web application firewall integrity. Fortinet has issued patches; administrators must apply them promptly and audit for unauthorized admin accounts.]]></description>
+      <pubDate>Thu, 17 Dec 2026 05:16:22 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Small Businesses Pass Hack Costs to Customers</title>
       <link>https://secubuzz.com/news/small-businesses-pass-hack-costs-to-customers-a2eef92d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/small-businesses-pass-hack-costs-to-customers-a2eef92d</guid>
@@ -123,6 +195,15 @@
       <pubDate>Thu, 17 Dec 2026 05:00:26 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Cisco ASA/FTD Vulnerability (CVE-2026-131524) Enables Root Exploits</title>
+      <link>https://secubuzz.com/news/cisco-asa-ftd-vulnerability-cve-2026-131524-enable-63fd686e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-asa-ftd-vulnerability-cve-2026-131524-enable-63fd686e</guid>
+      <description><![CDATA[Cisco Secure Firewall ASA and FTD are actively exploited via CVE-2026-131524, a critical VPN flaw that lets remote attackers run code with root privileges without a VPN account. The flaw bypasses authentication, granting attackers full system control and risking network infrastructure compromise. Cisco has issued patches; administrators must apply them promptly and monitor for unauthorized root activity.]]></description>
+      <pubDate>Thu, 17 Dec 2026 04:48:00 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds</title>
@@ -375,87 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 19:52:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117267">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco ASA Vulnerability CVE-2026-131524 Exploited in Wild</title>
-      <link>https://secubuzz.com/news/cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2</guid>
-      <description><![CDATA[Cisco Secure Firewall ASA and FTD software versions before 9.16.4.103 and 7.0.10 contain a vulnerability that attackers exploit to gain unauthorized access. The flaw, CVE-2026-131524, is actively exploited in the wild and has been listed in CISA’s Known Exploited Vulnerabilities catalog. Cisco released patches for affected versions; administrators should apply updates immediately and verify firewall rule integrity.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:44:26 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Cockpit Update Addresses Critical Security Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-cockpit-update-addresses-critical-security-113e3df6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-cockpit-update-addresses-critical-security-113e3df6</guid>
-      <description><![CDATA[Red Hat released a cockpit security update for Enterprise Linux 9.4, addressing a flaw that could allow unauthorized web interface access. The vulnerability, rated Important by Red Hat Product Security, permits potential privilege escalation within cockpit, though no CVE ID is disclosed. Administrators should apply the RHSA-2026:117179 update immediately and review cockpit configuration to ensure secure operation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:27:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117179">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>New Linux &apos;Dirty Wrap&apos; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
-      <link>https://secubuzz.com/news/new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99</guid>
-      <description><![CDATA[A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:26:51 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI</title>
-      <link>https://secubuzz.com/news/cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9</guid>
-      <description><![CDATA[Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Impacted versions: Refer to the article for the most up-to-date and complete information.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:17:15 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome for Android Update</title>
-      <link>https://secubuzz.com/news/chrome-for-android-update-58fe68b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-for-android-update-58fe68b6</guid>
-      <description><![CDATA[We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:12:47 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>F5 Releases Multiple Product Security Updates</title>
-      <link>https://secubuzz.com/news/f5-releases-multiple-product-security-updates-1f75bc13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-releases-multiple-product-security-updates-1f75bc13</guid>
-      <description><![CDATA[F5 Networks released advisory AV26-461, updating BIG-IP and Next CNF modules to fix multiple security issues. The patch set covers versions of BIG-IP APM, Advanced WAF/ASM, DDoS Hybrid Defender, Next CNF, and Next SPK, but no CVE IDs are listed. Administrators should install the latest firmware releases and verify configuration settings to mitigate potential vulnerabilities.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:09:15 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
-      <link>https://secubuzz.com/news/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189</guid>
-      <description><![CDATA[Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. The vulnerability is tracked as CVE-2026-131524.]]></description>
-      <pubDate>Wed, 16 Dec 2026 19:04:36 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>States Sue AI Firms to Halt New Model Development</title>
-      <link>https://secubuzz.com/news/states-sue-ai-firms-to-halt-new-model-development-d68248f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/states-sue-ai-firms-to-halt-new-model-development-d68248f9</guid>
-      <description><![CDATA[Rhode Island, New Mexico, Kentucky, and New Mexico attorneys general filed a 110-page lawsuit accusing OpenAI and Anthropic of ignoring executive warnings about AI dangers. The suit aims to stop the firms from developing new AI models, citing risks to public safety and national security. No regulatory action is pending, but the case could shape future AI oversight.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:54:00 GMT</pubDate>
-      <source url="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Early Stable Update Released for Desktop</title>
-      <link>https://secubuzz.com/news/chrome-early-stable-update-released-for-desktop-ab729059</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-early-stable-update-released-for-desktop-ab729059</guid>
-      <description><![CDATA[Google Chrome released an early stable update, version 160.0.8195.44/.45, for Windows and Mac desktop users in globally. The update contains routine changes and does not address any known security for vulnerability. Chrome users may switch release channels or report issues via the bug tracker; no immediate action required now today.]]></description>
-      <pubDate>Wed, 16 Dec 2026 18:51:41 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html">Google Chrome Releases</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

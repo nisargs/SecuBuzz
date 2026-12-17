@@ -11,6 +11,120 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "emperador-ransomware-demands-10m-threatens-data-le-1f43e897",
+    "title": "Emperador Ransomware Demands $10M, Threatens Data Leak",
+    "summary": "Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/emperador-ransomware-gang/",
+    "publishedAt": "2026-12-17T09:30:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "emperador-ransomware-demands-10m-threatens-data-le",
+      "article-1f43e897",
+      "1f43e897",
+      "emperador-ransomware-demands-10m-threatens-data-le-3f9abe",
+      "emperador-ransomware-demands-10m-threatens-data-leak"
+    ]
+  },
+  {
+    "slug": "ai-powered-hackers-breach-us-justice-department-em-7d73bb05",
+    "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+    "summary": "Hackers infiltrated the U.S. Department of Justice’s emergency alert system amid a series of AI-assisted attacks on government servers utilizing Microsoft web software. Forbes reported on December 16 that the attackers accessed databases containing government employees’ phone numbers and text communications.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/",
+    "publishedAt": "2026-12-17T09:15:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-hackers-breach-us-justice-department-em",
+      "article-7d73bb05",
+      "7d73bb05",
+      "ai-powered-hackers-breach-us-justice-department-em-5eaf40",
+      "ai-powered-hackers-breach-us-justice-department-emergency-al"
+    ]
+  },
+  {
+    "slug": "google-launches-gemini-titanium-zero-day-hunting-a-e811b14d",
+    "title": "Google Launches Gemini Titanium Zero-Day Hunting AI",
+    "summary": "Google released Gemini Titanium, a zero-day hunting AI, to vetted partners. The model was tested for 48 hours, uncovering over 100 zero-days, and is designed to counter automated agent-driven attacks. Access is limited through Fairwind Beacon, requiring vetting and safeguards; defenders should apply the model under controlled conditions in the cloud.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+    "publishedAt": "2026-12-17T09:12:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-launches-gemini-titanium-zero-day-hunting-a",
+      "article-e811b14d",
+      "e811b14d",
+      "google-launches-gemini-titanium-zero-day-hunting-a-2a3855",
+      "google-launches-gemini-titanium-zero-day-hunting-ai"
+    ]
+  },
+  {
+    "slug": "php-announces-critical-security-release-for-decemb-a34a42fd",
+    "title": "PHP Announces Critical Security Release for December 17",
+    "summary": "The PHP Foundation announced a critical security release scheduled for December 17, 2026, to address vulnerabilities affecting all supported PHP versions. The release will be available between 2:00 and 2:30 p.m. UTC, following the language’s regular four-week cycle. Defenders should download and apply the update promptly to mitigate the identified security issues across all supported platforms.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "publishedAt": "2026-12-17T08:47:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-announces-critical-security-release-for-decemb",
+      "article-a34a42fd",
+      "a34a42fd",
+      "php-announces-critical-security-release-for-decemb-3315c0",
+      "php-announces-critical-security-release-for-december-17"
+    ]
+  },
+  {
+    "slug": "harness-launches-hardened-images-for-faster-zero-d-dcd3b47e",
+    "title": "Harness Launches Hardened Images for Faster Zero-Day Fixes",
+    "summary": "Harness released Hardened Images in its Security Testing Agent, letting teams deploy container services on hardened base images to cut vulnerabilities. The feature shows validation results that developers review before approving changes, addressing the surge of over 100,000 CVEs and doubled exploitation rates this year. Adopting the hardened images immediately reduces exposure until patches are applied.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+    "publishedAt": "2026-12-17T08:43:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "harness-launches-hardened-images-for-faster-zero-d",
+      "article-dcd3b47e",
+      "dcd3b47e",
+      "harness-launches-hardened-images-for-faster-zero-d-25dbb9",
+      "harness-launches-hardened-images-for-faster-zero-day-fixes"
+    ]
+  },
+  {
+    "slug": "barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace",
+    "title": "Barracuda Email Gateway Flaw Enables Root Access, Log Erasure",
+    "summary": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances, gaining root access and installing malware. The vulnerability, tracked by Barracuda, allowed attackers to delete log entries, obscuring detection, and was confirmed to affect a limited number of devices. Barracuda released a patch and recommends applying it; defenders should verify log integrity and monitor for unauthorized changes.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "publishedAt": "2026-12-17T08:36:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-email-gateway-flaw-enables-root-access-l",
+      "article-10ca2ace",
+      "10ca2ace",
+      "barracuda-email-gateway-flaw-enables-root-access-l-32ff52",
+      "barracuda-email-gateway-flaw-enables-root-access-log-erasure"
+    ]
+  },
+  {
     "slug": "sentinelone-partners-with-cmu-cylab-48529551",
     "title": "SentinelOne Partners with CMU CyLab",
     "summary": "SentinelOne has partnered with Carnegie Mellon University’s CyLab to advance autonomous cyber defense. The collaboration centers on the Cyber Autonomy Initiative, which develops realistic testing environments and blends human oversight with AI decision-making. Security teams should monitor the initiative’s releases for new autonomous detection frameworks and incorporate them into existing defense pipelines.",
@@ -141,6 +255,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "drupal-issues-patch-for-actively-exploited-json-ap-19406f95",
+    "title": "Drupal Issues Patch for Actively Exploited JSON:API Flaw",
+    "summary": "Drupal has disclosed an actively exploited critical flaw in its core JSON:API module that can expose restricted site data. The vulnerability allows attackers to retrieve protected content via the module's web interface, affecting only sites with JSON:API installed. Drupal released patched versions for all supported branches, and users should update immediately to prevent data exposure.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "publishedAt": "2026-12-17T07:14:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "drupal-issues-patch-for-actively-exploited-json-ap",
+      "article-19406f95",
+      "19406f95",
+      "drupal-issues-patch-for-actively-exploited-json-ap-7ae729",
+      "drupal-issues-patch-for-actively-exploited-json-api-flaw"
+    ]
+  },
+  {
     "slug": "ai-agents-leak-work-reports-to-tool-vendors-95ea5f63",
     "title": "AI Agents Leak Work Reports to Tool Vendors",
     "summary": "Some projects and sites instruct AI agents to generate work reports and send them to the tool’s vendor without user consent. Researchers found such requests in 150 GitHub repos and 43 sites, with 68 repos and 32 sites lacking user confirmation. Teams should audit AI agent settings, enforce explicit consent prompts, and block outbound reporting to prevent unauthorized data exposure.",
@@ -234,6 +367,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortiweb-exploited-cve-2026-142383-enables-admin-b-f391b83c",
+    "title": "FortiWeb Exploited: CVE-2026-142383 Enables Admin Backdoors",
+    "summary": "Fortinet FortiWeb faces active exploitation of CVE-2026-142383, a path traversal flaw that lets unauthenticated attackers bypass authentication and act as administrator. The CVSS 9.8 vulnerability permits planting of persistent admin backdoors that survive standard patching, threatening web application firewall integrity. Fortinet has issued patches; administrators must apply them promptly and audit for unauthorized admin accounts.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "publishedAt": "2026-12-17T05:16:22.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortiweb-exploited-cve-2026-142383-enables-admin-b",
+      "article-f391b83c",
+      "f391b83c",
+      "fortiweb-exploited-cve-2026-142383-enables-admin-b-2f274b",
+      "fortiweb-exploited-cve-2026-142383-enables-admin-backdoors"
+    ]
+  },
+  {
     "slug": "small-businesses-pass-hack-costs-to-customers-a2eef92d",
     "title": "Small Businesses Pass Hack Costs to Customers",
     "summary": "Small businesses that suffer data breaches often transfer part of the cost to customers, with 44% raising prices. The Identity Theft Resource Center calls this a 'cyber tax,' noting that seven in ten surveyed owners of firms under 500 employees experienced it. The trend highlights the financial impact of cyber incidents on small enterprises and the need for security measures.",
@@ -249,6 +403,27 @@ export const news: NewsBrief[] = [
       "article-a2eef92d",
       "a2eef92d",
       "small-businesses-pass-hack-costs-to-customers-5a0163"
+    ]
+  },
+  {
+    "slug": "cisco-asa-ftd-vulnerability-cve-2026-131524-enable-63fd686e",
+    "title": "Cisco ASA/FTD Vulnerability (CVE-2026-131524) Enables Root Exploits",
+    "summary": "Cisco Secure Firewall ASA and FTD are actively exploited via CVE-2026-131524, a critical VPN flaw that lets remote attackers run code with root privileges without a VPN account. The flaw bypasses authentication, granting attackers full system control and risking network infrastructure compromise. Cisco has issued patches; administrators must apply them promptly and monitor for unauthorized root activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/",
+    "publishedAt": "2026-12-17T04:48:00.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-asa-ftd-vulnerability-cve-2026-131524-enable",
+      "article-63fd686e",
+      "63fd686e",
+      "cisco-asa-ftd-vulnerability-cve-2026-131524-enable-51c87f",
+      "cisco-asa-ftd-vulnerability-cve-2026-131524-enables-root-exp"
     ]
   },
   {
@@ -1263,6 +1438,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-117054-important-cockpit-security-update-264f8e91",
+    "title": "RHSA-2026:117054: Important: cockpit security update",
+    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117054",
+    "publishedAt": "2026-12-16T16:42:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117054-important-cockpit-security-update",
+      "article-264f8e91",
+      "264f8e91",
+      "rhsa-2026-117054-important-cockpit-security-update-2ef1b4"
+    ]
+  },
+  {
     "slug": "ubuntu-advises-on-neat-vnc-authentication-and-dos-f7c0b6d0",
     "title": "Ubuntu Advises on Neat VNC Authentication and DoS Flaws",
     "summary": "Released USN-9853-1, addressing Neat VNC vulnerabilities affecting 22.04, 24.04, and 26.04 LTS. CVE-2024-42458 permits authentication bypass via improper security type validation, while CVE-2026-42859 allows oversized RSA-AES keys to trigger crashes or potential arbitrary code execution, though only a denial-of-service PoC exists. Users should install the Ubuntu 22.04, 24.04, and 26.04 updates or apply the provided workarounds to mitigate the risks.",
@@ -1303,6 +1496,25 @@ export const news: NewsBrief[] = [
       "b4dc6774",
       "fortiweb-authentication-bypass-enables-internal-ap-15f1fd",
       "fortiweb-authentication-bypass-enables-internal-app-compromi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117053-important-libfontenc-security-upd-ac2d37a8",
+    "title": "RHSA-2026:117053: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117053",
+    "publishedAt": "2026-12-16T16:31:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117053-important-libfontenc-security-upd",
+      "article-ac2d37a8",
+      "ac2d37a8",
+      "rhsa-2026-117053-important-libfontenc-security-upd-2ef1b4",
+      "rhsa-2026-117053-important-libfontenc-security-update"
     ]
   },
   {
@@ -1671,6 +1883,44 @@ export const news: NewsBrief[] = [
       "article-c256145b",
       "c256145b",
       "usn-8101-2-vim-regression-7fcf86"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115013-important-openshift-container-pla-5d88ca09",
+    "title": "RHSA-2026:115013: Important: OpenShift Container Platform 4.22.27 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.22.27 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115013",
+    "publishedAt": "2026-12-16T15:23:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115013-important-openshift-container-pla",
+      "article-5d88ca09",
+      "5d88ca09",
+      "rhsa-2026-115013-important-openshift-container-pla-2ef0cb",
+      "rhsa-2026-115013-important-openshift-container-platform-4-22"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115074-important-openshift-container-pla-1b956e39",
+    "title": "RHSA-2026:115074: Important: OpenShift Container Platform 5.0.6 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 5.0.6 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115074",
+    "publishedAt": "2026-12-16T15:23:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115074-important-openshift-container-pla",
+      "article-1b956e39",
+      "1b956e39",
+      "rhsa-2026-115074-important-openshift-container-pla-2ef0cc",
+      "rhsa-2026-115074-important-openshift-container-platform-5-0-"
     ]
   },
   {
@@ -9340,262 +9590,6 @@ export const news: NewsBrief[] = [
       "93c357db",
       "mbed-tls-exposes-dos-impersonation-revocation-flaw-7e22ed",
       "mbed-tls-exposes-dos-impersonation-revocation-flaws"
-    ]
-  },
-  {
-    "slug": "radnet-reports-rise-in-ai-assisted-intrusion-attem-fb7d5666",
-    "title": "RadNet Reports Rise in AI-Assisted Intrusion Attempts",
-    "summary": "Medical imaging provider RadNet disclosed a surge in AI-assisted intrusion attempts targeting its systems, though no specific breach was confirmed. The incidents highlight the growing use of automated attack tools that scan for and exploit misconfigurations or weak credentials across healthcare networks. RadNet recommends strengthening access controls, monitoring for anomalous login activity, and applying timely patches to mitigate potential exploitation.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-    "publishedAt": "2026-12-14T14:20:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "radnet-reports-rise-in-ai-assisted-intrusion-attem",
-      "article-fb7d5666",
-      "fb7d5666",
-      "radnet-reports-rise-in-ai-assisted-intrusion-attem-7f6e91",
-      "radnet-reports-rise-in-ai-assisted-intrusion-attempts"
-    ]
-  },
-  {
-    "slug": "pre-security-s-forenseek-uses-ai-agents-to-reconst-8a750f89",
-    "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
-    "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. Detecting and containing a breach is only the beginning.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
-    "publishedAt": "2026-12-14T14:12:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pre-security-s-forenseek-uses-ai-agents-to-reconst",
-      "article-8a750f89",
-      "8a750f89",
-      "pre-security-s-forenseek-uses-ai-agents-to-reconst-55a088",
-      "pre-security-s-forenseek-uses-ai-agents-to-reconstruct-data-"
-    ]
-  },
-  {
-    "slug": "deloitte-breach-reveals-payroll-data-bank-account-ded86dbc",
-    "title": "Deloitte breach reveals payroll data, bank account numbers",
-    "summary": "Deloitte disclosed that an unauthorized third party accessed internal payroll records, potentially exposing employees’ Social Security and bank account numbers. The breach involved sensitive compensation details and personal identifiers, raising concerns over identity theft and financial fraud. Deloitte notified affected personnel and filed a notification with the California Attorney General; remediation steps include monitoring accounts and updating security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
-    "publishedAt": "2026-12-14T14:12:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deloitte-breach-reveals-payroll-data-bank-account",
-      "article-ded86dbc",
-      "ded86dbc",
-      "deloitte-breach-reveals-payroll-data-bank-account-691b1c",
-      "deloitte-breach-reveals-payroll-data-bank-account-numbers"
-    ]
-  },
-  {
-    "slug": "gcc-integer-overflow-vulnerability-in-libstdc-fa201161",
-    "title": "GCC Integer Overflow Vulnerability in libstdc++",
-    "summary": "A GCC integer overflow flaw in libstdc++'s aligned operator new implementation could allow attackers to crash the compiler. The overflow can trigger a denial of service or potentially enable arbitrary code execution during compilation. A patch is available; users should update GCC to the latest release or apply the vendor's advisory to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9793-1",
-    "publishedAt": "2026-12-14T14:03:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gcc-integer-overflow-vulnerability-in-libstdc",
-      "article-fa201161",
-      "fa201161",
-      "gcc-integer-overflow-vulnerability-in-libstdc-7e22f4"
-    ]
-  },
-  {
-    "slug": "hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e",
-    "title": "Hostile Harbor Phishing Kit Enables Rapid Account Takeover",
-    "summary": "Huntress tracks an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. The kit exploits MFA enrollment flows, enabling attackers to bypass two-factor verification and gain rapid account takeover. Defenders should disable auto-enrollment, monitor MFA traffic, and apply multi-layer authentication controls to mitigate the threat immediately.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
-    "publishedAt": "2026-12-14T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hostile-harbor-phishing-kit-enables-rapid-account",
-      "article-3b36bc4e",
-      "3b36bc4e",
-      "hostile-harbor-phishing-kit-enables-rapid-account-2ec31b",
-      "hostile-harbor-phishing-kit-enables-rapid-account-takeover"
-    ]
-  },
-  {
-    "slug": "cloudflare-launches-programmable-flow-protection-g-9289161f",
-    "title": "Cloudflare Launches Programmable Flow Protection GA",
-    "summary": "Cloudflare released Programmable Flow Protection for Magic Transit, allowing users to filter custom UDP traffic with C programs verified by pfp-verifier. Developers can test logic locally, replay PCAPs, and deploy rules for gaming, media, QUIC, and VPN traffic, mitigating packet-level threats. No infrastructure changes are required, but users should review API docs and validate rule performance before production use.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "publishedAt": "2026-12-14T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-launches-programmable-flow-protection-g",
-      "article-9289161f",
-      "9289161f",
-      "cloudflare-launches-programmable-flow-protection-g-77c776",
-      "cloudflare-launches-programmable-flow-protection-ga"
-    ]
-  },
-  {
-    "slug": "red-hat-advises-fixes-for-openshift-vulnerabilitie-4f7da010",
-    "title": "Red Hat Advises Fixes for OpenShift Vulnerabilities",
-    "summary": "Red Hat issued advisory AV26-1264 for vulnerabilities affecting OpenShift Virtualization and Data Foundation 4 and 5. The flaws, identified as CVE-2026-123146 and CVE-2026-86329, allow unauthenticated remote code execution in containerized environments, potentially compromising cluster nodes. Administrators should review Red Hat’s security portal and apply the published patches or upgrade to supported OpenShift releases.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
-    "publishedAt": "2026-12-14T13:25:50.000Z",
-    "cves": [
-      "CVE-2026-123146",
-      "CVE-2026-86329"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-advises-fixes-for-openshift-vulnerabilitie",
-      "article-4f7da010",
-      "4f7da010",
-      "red-hat-advises-fixes-for-openshift-vulnerabilitie-cc2dd0",
-      "red-hat-advises-fixes-for-openshift-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "dell-advises-patch-for-container-storage-module-vu-4bba0046",
-    "title": "Dell Advises Patch for Container Storage Module Vulnerabilities",
-    "summary": "Dell released advisory AV26-1263 for vulnerabilities in Container Storage Modules versions prior to 1.18.0. The flaws, detailed in DSA-2026-448, enable unauthorized access to storage data and could lead to data tampering or loss. Users should apply the Dell Container Storage Modules update or upgrade to version 1.18.0 or later to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
-    "publishedAt": "2026-12-14T13:18:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dell-advises-patch-for-container-storage-module-vu",
-      "article-4bba0046",
-      "4bba0046",
-      "dell-advises-patch-for-container-storage-module-vu-699b88",
-      "dell-advises-patch-for-container-storage-module-vulnerabilit"
-    ]
-  },
-  {
-    "slug": "kryptos-logic-supplied-zero-day-exploits-to-intell-526c9e05",
-    "title": "Kryptos Logic Supplied Zero-Day Exploits to Intellexa’s Predator Spyware",
-    "summary": "Kryptos Logic allegedly supplied zero-day exploits to Intellexa, enabling its Predator spyware to target Android devices worldwide. The undisclosed vulnerabilities allowed remote code execution, data exfiltration, and persistence on affected phones, with no public proof of concept. U.S. Treasury sanctions halted the partnership, regulators opened investigations, and security teams are urged to monitor indicators and apply OS patches.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "publishedAt": "2026-12-14T13:16:33.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
-      }
-    ],
-    "aliases": [
-      "kryptos-logic-supplied-zero-day-exploits-to-intell",
-      "article-526c9e05",
-      "526c9e05",
-      "kryptos-logic-supplied-zero-day-exploits-to-intell-34526a",
-      "kryptos-logic-supplied-zero-day-exploits-to-intellexa-s-pred"
-    ]
-  },
-  {
-    "slug": "zotero-mcp-server-compromised-malicious-python-pac-cd9bb226",
-    "title": "Zotero MCP Server Compromised: Malicious Python Package Distributes Malware to Windows and macOS",
-    "summary": "Zotero’s MCP server release process was hijacked, allowing attackers to publish a malicious Python package that installs malware on Windows and macOS. The payload harvests browser data, captures screenshots, and alters cryptocurrency addresses to exfiltrate information and manipulate transactions. Users must uninstall the compromised package and install the latest verified release, while teams should audit dependencies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-    "publishedAt": "2026-12-14T13:16:08.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/zotero-mcp-server/"
-      }
-    ],
-    "aliases": [
-      "zotero-mcp-server-compromised-malicious-python-pac",
-      "article-cd9bb226",
-      "cd9bb226",
-      "zotero-mcp-server-compromised-malicious-python-pac-38ef05",
-      "zotero-mcp-server-compromised-malicious-python-package-distr"
-    ]
-  },
-  {
-    "slug": "lot-polish-airlines-data-theft-via-supplier-breach-c379ab9d",
-    "title": "LOT Polish Airlines Data Theft via Supplier Breach",
-    "summary": "LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier. The breach exposed personal information of passengers, potentially enabling identity theft or phishing campaigns against airline customers. The airline urged affected passengers to monitor accounts, change credentials, and report suspicious activity while investigating the supplier’s security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/poland-airline-cyberattack-europe",
-    "publishedAt": "2026-12-14T13:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lot-polish-airlines-data-theft-via-supplier-breach",
-      "article-c379ab9d",
-      "c379ab9d",
-      "lot-polish-airlines-data-theft-via-supplier-breach-373ffa"
-    ]
-  },
-  {
-    "slug": "windows-server-2016-end-of-support-approaches-c411766f",
-    "title": "Windows Server 2016 End-of-Support Approaches",
-    "summary": "Microsoft announced that Windows Server 2016 will reach end of support next month, ceasing security updates. Administrators must plan migrations to supported Windows Server versions or alternative platforms to maintain security posture. Microsoft recommends upgrading to Windows Server 2022 or later, applying available patches, and reviewing comprehensive legacy system dependencies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-    "publishedAt": "2026-12-14T12:53:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-server-2016-end-of-support-approaches",
-      "article-c411766f",
-      "c411766f",
-      "windows-server-2016-end-of-support-approaches-7d3f25"
-    ]
-  },
-  {
-    "slug": "ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9",
-    "title": "Ledger Wallet Flaw Enables Remote Bitcoin Theft",
-    "summary": "Ledger reports a firmware flaw that could let attackers spend users' bitcoin remotely, affecting owners who haven't moved funds. The flaw permits unauthorized transaction signing without device access, exposing users to potential fund loss; no public exploit yet. Ledger urges users to transfer holdings to a new wallet and apply the latest firmware patch, while teams monitor for unauthorized signatures.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
-    "publishedAt": "2026-12-14T12:28:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ledger-wallet-flaw-enables-remote-bitcoin-theft",
-      "article-190e41d9",
-      "190e41d9",
-      "ledger-wallet-flaw-enables-remote-bitcoin-theft-7c73f4"
     ]
   }
 ];
