@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:08:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:44:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Signed Drivers Still Vulnerable to BYOVD Attacks</title>
+      <link>https://secubuzz.com/news/signed-drivers-still-vulnerable-to-byovd-attacks-3549b612</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/signed-drivers-still-vulnerable-to-byovd-attacks-3549b612</guid>
+      <description><![CDATA[Attackers can bypass endpoint security by leveraging signed drivers in BYOVD attacks, exploiting the trust Windows places in vendor signatures. The vulnerability arises because a signed driver performs legitimate functions, but attackers can modify its behavior to execute malicious code. Defenders should enforce driver integrity checks, monitor for anomalous driver behavior, and apply least-privilege policies to mitigate BYOVD risks.]]></description>
+      <pubDate>Thu, 17 Dec 2026 20:26:01 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Tenable Security Center Vulnerabilities Prompt Patch</title>
+      <link>https://secubuzz.com/news/tenable-security-center-vulnerabilities-prompt-pat-505e2d29</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tenable-security-center-vulnerabilities-prompt-pat-505e2d29</guid>
+      <description><![CDATA[Tenable Security Center versions prior to 6.8.0, 6.9.1, and 6.10.0 contain undisclosed vulnerabilities that could allow privileged attackers to compromise the platform. The advisory references a stand-alone patch SC-202612.1, but does not disclose CVSS scores or exploit evidence, indicating a moderate risk level. Administrators should download and apply SC-202612.1 to affected Security Center installations immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Thu, 17 Dec 2026 20:24:07 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Booking.com Alerts to Third-Party ID Data Breach</title>
+      <link>https://secubuzz.com/news/booking-com-alerts-to-third-party-id-data-breach-31c9b8bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-alerts-to-third-party-id-data-breach-31c9b8bb</guid>
+      <description><![CDATA[Booking.com reported a breach at a third-party identity verification provider that exposed sensitive personal information, including identification documents. The incident potentially compromised millions of users’ ID data, raising concerns over privacy and regulatory compliance for the travel platform. Booking.com urged affected customers to monitor accounts and offered identity-monitoring services while the provider investigates the breach.]]></description>
+      <pubDate>Thu, 17 Dec 2026 20:19:23 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Acronis Backup Vulnerabilities Exploited in Wild</title>
+      <link>https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</guid>
+      <description><![CDATA[Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.]]></description>
+      <pubDate>Thu, 17 Dec 2026 20:09:01 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>SageMaker SDK Default S3 Bucket Ownership Flaw</title>
+      <link>https://secubuzz.com/news/sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d</guid>
+      <description><![CDATA[The SageMaker Python SDK’s training workflows use a predictable default S3 bucket name without verifying ownership, letting a remote actor create that bucket and access customer training data before first use. CVE-2026-149929 permits data exfiltration and model artifact tampering, threatening downstream workflows and model integrity. AWS advises upgrading to SDK 3.1.0+ and enabling bucket ownership checks to mitigate the risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:55:24 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118196: Important: flatpak security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118196-important-flatpak-security-update-b3cf565d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118196-important-flatpak-security-update-b3cf565d</guid>
+      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:47:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118196">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases OpenShift 4.14.81 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</link>
@@ -24,6 +78,15 @@
       <pubDate>Thu, 17 Dec 2026 18:56:04 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118184">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115811: Important: OpenShift Container Platform 4.18.64 packages and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115811-important-openshift-container-pla-33548aa5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115811-important-openshift-container-pla-33548aa5</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:55:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115811">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>PHP Releases Patch for Five Critical Code Execution Flaws</title>
@@ -104,6 +167,15 @@
       <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Thu, 17 Dec 2026 16:28:12 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118078">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Candiru Spyware Exploits Zero-Click RCE in WeChat</title>
+      <link>https://secubuzz.com/news/candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66</guid>
+      <description><![CDATA[Candiru spyware leveraged a zero-click remote code execution chain, BADFRIEND, to compromise Android WeChat users via the app’s friend-request system. The exploit triggers attacker-controlled code with full app privileges when the user opens or foregrounds WeChat, without any interaction. WeChat developers should release an update to patch the vulnerable friend-request handling and users should install the latest app version.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:13:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/candiru-android-zero-click-exploit/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 13:48:21 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118034">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118035: Important: vim security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118035-important-vim-security-update-9a214ca0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118035-important-vim-security-update-9a214ca0</guid>
-      <description><![CDATA[An update for vim is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:39:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118035">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118033: Important: fontforge security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb</guid>
-      <description><![CDATA[An update for fontforge is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:29:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118033">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.4 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:19:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118023">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Germany Seizes Android Malware C&amp;C to Warn Users</title>
-      <link>https://secubuzz.com/news/germany-seizes-android-malware-c-c-to-warn-users-ba5be789</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/germany-seizes-android-malware-c-c-to-warn-users-ba5be789</guid>
-      <description><![CDATA[Germany’s cybersecurity agency commandeered the command-and-control servers of a pre-installed Android malware strain that targets inexpensive tablets. The operation repurposes the compromised infrastructure to deliver pop-up warnings to device owners, informing them of the infection. This defensive tactic demonstrates proactive threat mitigation and may reduce user exposure to the malware’s persistence mechanisms.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://therecord.media/germany-android-malware-infection">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>jsDelivr CDN Used for WebRTC Card Skimmers</title>
-      <link>https://secubuzz.com/news/jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60</guid>
-      <description><![CDATA[Researchers uncovered a WebRTC-based skimmer that leveraged the legitimate jsDelivr CDN to serve malicious JavaScript on eight compromised sites. The loader opens a WebRTC data channel on UDP port 40000, executing received code via eval, enabling real-time card data exfiltration. Security teams should block traffic to the CDN’s malicious endpoints, update site scripts, and monitor for unauthorized WebRTC connections.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:57:41 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://secubuzz.com/news/when-attackers-move-at-machine-speed-7-predictions-46eb9737</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/when-attackers-move-at-machine-speed-7-predictions-46eb9737</guid>
-      <description><![CDATA[AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. On December 9, CISA added six vulnerabilities to its Known Exploited .]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:40:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DOJ Breached via NemesIIS Exploit, Databases Stolen</title>
-      <link>https://secubuzz.com/news/doj-breached-via-nemesiis-exploit-databases-stolen-153743f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doj-breached-via-nemesiis-exploit-databases-stolen-153743f5</guid>
-      <description><![CDATA[Hackers exploited the NemesIIS vulnerability to breach the U.S. Justice Department’s crisis communications system and exfiltrate backups of eight databases. The incident demonstrates the vulnerability’s ability to bypass authentication and provide remote code execution, enabling attackers to access sensitive data. Security teams should patch NemesIIS immediately, enforce strict access controls, and audit logs for unauthorized activity.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:34:51 GMT</pubDate>
-      <source url="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Cisco Firewalls Face Active RCE Exploitation CVE-2026-131524</title>
-      <link>https://secubuzz.com/news/cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471</guid>
-      <description><![CDATA[Attackers exploit CVE-2026-131524, a remote code execution flaw in Cisco Secure Firewall ASA and FTD VPN web servers via crafted HTTP requests. The flaw arises from improper internal buffer handling, allowing crashes that can deny service; it is actively exploited in the wild. Cisco issued an urgent patch; apply the latest firmware update immediately to mitigate the risk.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:30:04 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/">Help Net Security</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

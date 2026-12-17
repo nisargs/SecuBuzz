@@ -11,6 +11,120 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "signed-drivers-still-vulnerable-to-byovd-attacks-3549b612",
+    "title": "Signed Drivers Still Vulnerable to BYOVD Attacks",
+    "summary": "Attackers can bypass endpoint security by leveraging signed drivers in BYOVD attacks, exploiting the trust Windows places in vendor signatures. The vulnerability arises because a signed driver performs legitimate functions, but attackers can modify its behavior to execute malicious code. Defenders should enforce driver integrity checks, monitor for anomalous driver behavior, and apply least-privilege policies to mitigate BYOVD risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/",
+    "publishedAt": "2026-12-17T20:26:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "signed-drivers-still-vulnerable-to-byovd-attacks",
+      "article-3549b612",
+      "3549b612",
+      "signed-drivers-still-vulnerable-to-byovd-attacks-497dc9"
+    ]
+  },
+  {
+    "slug": "tenable-security-center-vulnerabilities-prompt-pat-505e2d29",
+    "title": "Tenable Security Center Vulnerabilities Prompt Patch",
+    "summary": "Tenable Security Center versions prior to 6.8.0, 6.9.1, and 6.10.0 contain undisclosed vulnerabilities that could allow privileged attackers to compromise the platform. The advisory references a stand-alone patch SC-202612.1, but does not disclose CVSS scores or exploit evidence, indicating a moderate risk level. Administrators should download and apply SC-202612.1 to affected Security Center installations immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+    "publishedAt": "2026-12-17T20:24:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tenable-security-center-vulnerabilities-prompt-pat",
+      "article-505e2d29",
+      "505e2d29",
+      "tenable-security-center-vulnerabilities-prompt-pat-73713e",
+      "tenable-security-center-vulnerabilities-prompt-patch"
+    ]
+  },
+  {
+    "slug": "booking-com-alerts-to-third-party-id-data-breach-31c9b8bb",
+    "title": "Booking.com Alerts to Third-Party ID Data Breach",
+    "summary": "Booking.com reported a breach at a third-party identity verification provider that exposed sensitive personal information, including identification documents. The incident potentially compromised millions of users’ ID data, raising concerns over privacy and regulatory compliance for the travel platform. Booking.com urged affected customers to monitor accounts and offered identity-monitoring services while the provider investigates the breach.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "publishedAt": "2026-12-17T20:19:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "booking-com-alerts-to-third-party-id-data-breach",
+      "article-31c9b8bb",
+      "31c9b8bb",
+      "booking-com-alerts-to-third-party-id-data-breach-32f596"
+    ]
+  },
+  {
+    "slug": "acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4",
+    "title": "Acronis Backup Vulnerabilities Exploited in Wild",
+    "summary": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+    "publishedAt": "2026-12-17T20:09:01.000Z",
+    "cves": [
+      "CVE-2026-152070",
+      "CVE-2026-152079"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "acronis-backup-vulnerabilities-exploited-in-wild",
+      "article-fb6c9be4",
+      "fb6c9be4",
+      "acronis-backup-vulnerabilities-exploited-in-wild-3a0375"
+    ]
+  },
+  {
+    "slug": "sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d",
+    "title": "SageMaker SDK Default S3 Bucket Ownership Flaw",
+    "summary": "The SageMaker Python SDK’s training workflows use a predictable default S3 bucket name without verifying ownership, letting a remote actor create that bucket and access customer training data before first use. CVE-2026-149929 permits data exfiltration and model artifact tampering, threatening downstream workflows and model integrity. AWS advises upgrading to SDK 3.1.0+ and enabling bucket ownership checks to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+    "publishedAt": "2026-12-17T19:55:24.000Z",
+    "cves": [
+      "CVE-2026-149929"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sagemaker-sdk-default-s3-bucket-ownership-flaw",
+      "article-ec7e860d",
+      "ec7e860d",
+      "sagemaker-sdk-default-s3-bucket-ownership-flaw-2144da"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118196-important-flatpak-security-update-b3cf565d",
+    "title": "RHSA-2026:118196: Important: flatpak security update",
+    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118196",
+    "publishedAt": "2026-12-17T19:47:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118196-important-flatpak-security-update",
+      "article-b3cf565d",
+      "b3cf565d",
+      "rhsa-2026-118196-important-flatpak-security-update-2ef22d"
+    ]
+  },
+  {
     "slug": "red-hat-releases-openshift-4-14-81-security-update-5f4eac3f",
     "title": "Red Hat Releases OpenShift 4.14.81 Security Update",
     "summary": "Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.",
@@ -44,6 +158,25 @@ export const news: NewsBrief[] = [
       "article-b2aada21",
       "b2aada21",
       "red-hat-updates-postgresql-odbc-driver-2ef22d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115811-important-openshift-container-pla-33548aa5",
+    "title": "RHSA-2026:115811: Important: OpenShift Container Platform 4.18.64 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115811",
+    "publishedAt": "2026-12-17T18:55:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115811-important-openshift-container-pla",
+      "article-33548aa5",
+      "33548aa5",
+      "rhsa-2026-115811-important-openshift-container-pla-2ef0e9",
+      "rhsa-2026-115811-important-openshift-container-platform-4-18"
     ]
   },
   {
@@ -210,6 +343,24 @@ export const news: NewsBrief[] = [
       "article-b524954a",
       "b524954a",
       "rhsa-2026-118078-important-php-8-2-security-update-2ef229"
+    ]
+  },
+  {
+    "slug": "candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66",
+    "title": "Candiru Spyware Exploits Zero-Click RCE in WeChat",
+    "summary": "Candiru spyware leveraged a zero-click remote code execution chain, BADFRIEND, to compromise Android WeChat users via the app’s friend-request system. The exploit triggers attacker-controlled code with full app privileges when the user opens or foregrounds WeChat, without any interaction. WeChat developers should release an update to patch the vulnerable friend-request handling and users should install the latest app version.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+    "publishedAt": "2026-12-17T16:13:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "candiru-spyware-exploits-zero-click-rce-in-wechat",
+      "article-865aec66",
+      "865aec66",
+      "candiru-spyware-exploits-zero-click-rce-in-wechat-ca7689"
     ]
   },
   {
@@ -1006,6 +1157,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "tenda-technology-co-hg15-9a8fa07d",
+    "title": "Tenda Technology Co. HG15",
+    "summary": "The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 . Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-134905",
+      "CVE-2026-146410"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "tenda-technology-co-hg15",
+      "article-9a8fa07d",
+      "9a8fa07d",
+      "tenda-technology-co-hg15-4184a0"
+    ]
+  },
+  {
     "slug": "inductive-ignition-cve-2026-146833-allows-unauthor-bcebcd94",
     "title": "Inductive Ignition CVE-2026-146833 Allows Unauthorized DB Writes",
     "summary": "Inductive Automation Ignition Gateway 8.3.0+ is affected by CVE-2026-146833, allowing authenticated Vision clients lacking legacy database access permission to write to database connections. The vulnerability stems from improper enforcement of the Legacy Database Access permission, enabling data tampering without elevated privileges. Inductive Automation has issued a patch; administrators should upgrade firmware and verify permission settings to mitigate the risk.",
@@ -1565,6 +1737,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "any-run-enhances-soc-threat-triage-efficiency-9224d697",
+    "title": "ANY.RUN Enhances SOC Threat Triage Efficiency",
+    "summary": "ANY.RUN merges interactive malware analysis with real-world threat intelligence to let SOCs triage and respond to more threats using existing resources. The solution automates validation, enrichment, and correlation across disconnected tools, cutting alert queues, escalations, and response times that otherwise widen exposure. Adopting ANY.RUN accelerates investigations, expands detection coverage, and preserves capacity for proactive defense.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+    "publishedAt": "2026-12-17T08:46:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "any-run-enhances-soc-threat-triage-efficiency",
+      "article-9224d697",
+      "9224d697",
+      "any-run-enhances-soc-threat-triage-efficiency-649ea7"
+    ]
+  },
+  {
     "slug": "harness-launches-hardened-images-for-faster-zero-d-dcd3b47e",
     "title": "Harness Launches Hardened Images for Faster Zero-Day Fixes",
     "summary": "Harness released Hardened Images in its Security Testing Agent, letting teams deploy container services on hardened base images to cut vulnerabilities. The feature shows validation results that developers review before approving changes, addressing the surge of over 100,000 CVEs and doubled exploitation rates this year. Adopting the hardened images immediately reduces exposure until patches are applied.",
@@ -1805,6 +1995,88 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "vmware-workstation-lpe-via-untrusted-env-variable-c66cf78e",
+    "title": "VMware Workstation LPE via Untrusted Env Variable",
+    "summary": "VMware Workstation versions with vmware-authd contain a local privilege escalation flaw, CVE-2026-149561, triggered by untrusted environment variables. An attacker must first execute low-privileged code on the host to exploit the flaw, which then grants root access. Apply the vendor’s latest patch or upgrade to a version that removes the vulnerable environment variable handling.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149561"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-workstation-lpe-via-untrusted-env-variable",
+      "article-c66cf78e",
+      "c66cf78e",
+      "vmware-workstation-lpe-via-untrusted-env-variable-77f43f"
+    ]
+  },
+  {
+    "slug": "vmware-workstation-lpe-via-link-following-1bcee05a",
+    "title": "VMware Workstation LPE via Link Following",
+    "summary": "VMware Workstation Pro contains a local privilege escalation flaw, CVE-2026-149560, triggered by following malicious links in the vmware-authd component. The vulnerability requires an attacker to first run low-privileged code on the host, after which it escalates to root. Install the latest VMware Workstation update that removes the vulnerable link-following logic or apply the vendor’s patch.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149560"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-workstation-lpe-via-link-following",
+      "article-1bcee05a",
+      "1bcee05a",
+      "vmware-workstation-lpe-via-link-following-77f43f"
+    ]
+  },
+  {
+    "slug": "vmware-workstation-local-privilege-escalation-via-f9bae86e",
+    "title": "VMware Workstation Local Privilege Escalation via HGFS",
+    "summary": "A local privilege escalation flaw in VMware Workstation’s HGFS link-following feature lets attackers who execute low-privileged code on a guest gain host privileges. CVE-2026-149559 scores 7.8 on CVSS and requires local code execution, classifying it as a high-severity vulnerability for virtualized systems. VMware released patch 17.0.1; administrators should apply it immediately to mitigate the privilege escalation risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149559"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-workstation-local-privilege-escalation-via",
+      "article-f9bae86e",
+      "f9bae86e",
+      "vmware-workstation-local-privilege-escalation-via-77f43f",
+      "vmware-workstation-local-privilege-escalation-via-hgfs"
+    ]
+  },
+  {
+    "slug": "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c-1dce6c63",
+    "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+    "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-121878.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-121878"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c",
+      "article-1dce6c63",
+      "1dce6c63",
+      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c-77f43f",
+      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-credentials"
     ]
   },
   {
@@ -7935,6 +8207,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-uninitialized-variable-vulnerability-in-ang-aca6d791",
+    "title": "Chrome Uninitialized Variable Vulnerability in ANGLE",
+    "summary": "Chromium CVE-2026-147922 exposes an uninitialized variable in the ANGLE graphics layer of Google Chrome, potentially affecting all Chromium-based browsers. The flaw arises from improper memory initialization during rendering, but no active exploitation or public PoC has been reported. Microsoft Edge and Google Chrome have released patches in the latest update; users should install the update to mitigate the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147922"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-uninitialized-variable-vulnerability-in-ang",
+      "article-aca6d791",
+      "aca6d791",
+      "chrome-uninitialized-variable-vulnerability-in-ang-1fbf33",
+      "chrome-uninitialized-variable-vulnerability-in-angle"
+    ]
+  },
+  {
+    "slug": "chrome-uninitialized-gpu-resource-vulnerability-6d5c5857",
+    "title": "Chrome Uninitialized GPU Resource Vulnerability",
+    "summary": "Chromium CVE-2026-147856 reveals an uninitialized resource in the GPU subsystem of Google Chrome, potentially impacting all Chromium-based browsers. The defect occurs when GPU memory is allocated without proper initialization, but no active exploitation or public PoC has been disclosed. Google Chrome and Microsoft Edge have issued patches in the latest release; users should apply the update to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147856"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-uninitialized-gpu-resource-vulnerability",
+      "article-6d5c5857",
+      "6d5c5857",
+      "chrome-uninitialized-gpu-resource-vulnerability-1fbf36"
+    ]
+  },
+  {
     "slug": "chrome-autofill-use-after-free-cve-2026-147921-46ec879b",
     "title": "Chrome Autofill Use-After-Free CVE-2026-147921",
     "summary": "A use-after-free flaw in Chrome’s Autofill, CVE-2026-147921, corrupts memory during form handling. The flaw stems from improper deallocation of autofill data, possibly allowing arbitrary code execution if a malicious page is loaded; no exploit is known. Microsoft Edge, built on Chromium, includes the same patch in its latest update; users should install the newest Edge release to mitigate the risk.",
@@ -9331,306 +9644,6 @@ export const news: NewsBrief[] = [
       "70a5a2d4",
       "siemens-wibu-codemeter-runtime-vulnerabilities-fix-418f15",
       "siemens-wibu-codemeter-runtime-vulnerabilities-fixed"
-    ]
-  },
-  {
-    "slug": "siemens-sentron-data-manager-cve-2026-98432-exploi-bf905391",
-    "title": "Siemens SENTRON Data Manager CVE-2026-98432 Exploit Risk",
-    "summary": "Siemens SENTRON 7KT PAC1261 Data Manager is vulnerable to CVE-2026-98432, a use-after-free in the Linux kernel’s IPv4 TCP handling. The flaw, with a CVSS v3 score of 9.8, permits unauthenticated remote attackers to corrupt memory, cause denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends applying available mitigations for affected versions until patches are released.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-98432"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-sentron-data-manager-cve-2026-98432-exploi",
-      "article-bf905391",
-      "bf905391",
-      "siemens-sentron-data-manager-cve-2026-98432-exploi-418f15",
-      "siemens-sentron-data-manager-cve-2026-98432-exploit-risk"
-    ]
-  },
-  {
-    "slug": "schneider-electric-plc-vulnerability-cve-2026-1271-09776127",
-    "title": "Schneider Electric PLC Vulnerability CVE-2026-127148",
-    "summary": "Schneider Electric products, including Modicon, PacDrive, and EcoStruxure Microgrid, are affected by CVE-2026-127148, a flaw in the CODESYS Control runtime. The vulnerability allows unauthenticated remote code execution, potentially disrupting operations and compromising system integrity, and is classified as critical by the vendor.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-127148"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "schneider-electric-plc-vulnerability-cve-2026-1271",
-      "article-09776127",
-      "09776127",
-      "schneider-electric-plc-vulnerability-cve-2026-1271-418f15",
-      "schneider-electric-plc-vulnerability-cve-2026-127148"
-    ]
-  },
-  {
-    "slug": "hostile-harbor-phishing-kit-takes-over-microsoft-3-994e0c42",
-    "title": "Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds",
-    "summary": "Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishing email.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hostile-harbor-phishing-kit/",
-    "publishedAt": "2026-12-15T11:44:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hostile-harbor-phishing-kit-takes-over-microsoft-3",
-      "article-994e0c42",
-      "994e0c42",
-      "hostile-harbor-phishing-kit-takes-over-microsoft-3-421b13",
-      "hostile-harbor-phishing-kit-takes-over-microsoft-365-account"
-    ]
-  },
-  {
-    "slug": "chrome-dev-161-released-for-android-7dbe795a",
-    "title": "Chrome Dev 161 Released for Android",
-    "summary": "Google released Chrome Dev 161 for Android, adding new features and bug fixes. The update incorporates multiple platform enhancements and bug fixes, with no security impact reported, and references new Chromium blog posts. Users should install the update via Google Play to benefit from the improvements; no additional action required.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html",
-    "publishedAt": "2026-12-15T11:43:32.411Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-161-released-for-android",
-      "article-7dbe795a",
-      "7dbe795a",
-      "chrome-dev-161-released-for-android-2ff069"
-    ]
-  },
-  {
-    "slug": "openai-launches-voice-controlled-desktop-interface-bf314cce",
-    "title": "OpenAI Launches Voice-Controlled Desktop Interface",
-    "summary": "OpenAI launches Skydive, a voice-driven interface that converts spoken or typed commands into real-time desktop actions. The feature uses ChatGPT’s API to parse input and execute system calls, enabling hands-free control without extra hardware. Users activate Skydive via a desktop icon, Dock shortcut, or keyboard trigger, and can disable it by closing the app or revoking permissions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
-    "publishedAt": "2026-12-15T11:41:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-launches-voice-controlled-desktop-interface",
-      "article-bf314cce",
-      "bf314cce",
-      "openai-launches-voice-controlled-desktop-interface-7318fe"
-    ]
-  },
-  {
-    "slug": "akira-ransomware-disrupted-suspect-arrested-41794d42",
-    "title": "Akira Ransomware Disrupted, Suspect Arrested",
-    "summary": "Investigators disrupted Akira ransomware operations, arresting a suspect in Romania and seizing over 300 servers and domains. The disruption halted the botnet’s command-and-control infrastructure, preventing further distribution of the Akira ransomware payload and recovering more than $3.2 million in ransom proceeds.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-    "publishedAt": "2026-12-15T11:29:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "akira-ransomware-disrupted-suspect-arrested",
-      "article-41794d42",
-      "41794d42",
-      "akira-ransomware-disrupted-suspect-arrested-661b6f"
-    ]
-  },
-  {
-    "slug": "woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33",
-    "title": "Woolworths Suffers $180M Sales Loss from Cyberattack",
-    "summary": "Australian retailer Woolworths faced a cyberattack that shut down its online store, causing $180 million in sales loss. The outage lasted several days, disrupting e-commerce operations and customer service, though no data breach was confirmed. Woolworths has deployed incident response teams and is collaborating with law enforcement to investigate and restore services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-    "publishedAt": "2026-12-15T11:14:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-suffers-180m-sales-loss-from-cyberattac",
-      "article-6b77ca33",
-      "6b77ca33",
-      "woolworths-suffers-180m-sales-loss-from-cyberattac-1d847a",
-      "woolworths-suffers-180m-sales-loss-from-cyberattack"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-gawk-security-update-2adbddce",
-    "title": "Red Hat Releases Moderate gawk Security Update",
-    "summary": "Red Hat issued a gawk update for Enterprise Linux 9.2 SAP solutions, addressing a moderate-severity vulnerability that could affect script parsing and execution. The flaw stems from improper handling of user-supplied input, potentially allowing attackers to execute arbitrary code within privileged contexts. Customers should apply the RHSA-2026:114430 update immediately to mitigate the risk of privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114430",
-    "publishedAt": "2026-12-15T11:09:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-gawk-security-update",
-      "article-2adbddce",
-      "2adbddce",
-      "red-hat-releases-moderate-gawk-security-update-2ef066"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b",
-    "title": "RHSA-2026:114424: Critical: kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
-    "summary": "An update for kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114424",
-    "publishedAt": "2026-12-15T11:06:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477",
-      "article-0ce19d9b",
-      "0ce19d9b",
-      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-2ef066",
-      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-107-1-kpat"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-gawk-update-for-rhel-9-6-2c0b5326",
-    "title": "Red Hat Issues Moderate gawk Update for RHEL 9.6",
-    "summary": "Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses one or more vulnerabilities with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Administrators should apply the RHSA-2026:115022 patch to mitigate the identified weaknesses and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115022",
-    "publishedAt": "2026-12-15T11:05:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-gawk-update-for-rhel-9-6",
-      "article-2c0b5326",
-      "2c0b5326",
-      "red-hat-issues-moderate-gawk-update-for-rhel-9-6-2ef0cb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-96d7fd66",
-    "title": "Red Hat Issues Moderate gawk Update for RHEL 9.4 SAP",
-    "summary": "Red Hat released a moderate-impact update for the gawk utility on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The patch addresses vulnerabilities with CVSS base scores listed in the CVE references, though no active exploitation has been reported. Administrators should apply the RHSA-2026:114416 update to mitigate the identified weaknesses and preserve system security.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114416",
-    "publishedAt": "2026-12-15T11:03:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s",
-      "article-96d7fd66",
-      "96d7fd66",
-      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-s-2ef066",
-      "red-hat-issues-moderate-gawk-update-for-rhel-9-4-sap"
-    ]
-  },
-  {
-    "slug": "citizen-developers-need-credential-guardrails-8ff0e0eb",
-    "title": "Citizen Developers Need Credential Guardrails",
-    "summary": "Citizen developers using AI assistants copy keys into code, logs, and transcripts, raising credential exposure during rapid app builds. Lack of guardrails makes credential rotation slow and risky, while capturing credentials as typed can prevent costly cleanup after leaks. Teams should enforce real-time credential capture, strict access controls, and automated rotation to mitigate citizen-developer risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-    "publishedAt": "2026-12-15T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "citizen-developers-need-credential-guardrails",
-      "article-8ff0e0eb",
-      "8ff0e0eb",
-      "citizen-developers-need-credential-guardrails-56ad45"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-a1af1440",
-    "title": "RHSA-2026:112666: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112666",
-    "publishedAt": "2026-12-15T10:54:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570",
-      "article-a1af1440",
-      "a1af1440",
-      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-2eef85",
-      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-116-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115025-important-nodejs22-security-updat-7d623542",
-    "title": "RHSA-2026:115025: Important: nodejs22 security update",
-    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115025",
-    "publishedAt": "2026-12-15T10:51:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115025-important-nodejs22-security-updat",
-      "article-7d623542",
-      "7d623542",
-      "rhsa-2026-115025-important-nodejs22-security-updat-2ef0cb",
-      "rhsa-2026-115025-important-nodejs22-security-update"
-    ]
-  },
-  {
-    "slug": "malware-found-in-mailbird-windows-installers-bddbb5a1",
-    "title": "Malware Found in Mailbird Windows Installers",
-    "summary": "Mailbird Next 4.38.2 Windows installers and in-app updates were found to contain malicious code enabling remote access. Modified binaries were distributed under the same version number, allowing attackers to bypass authentication and execute code. Users should verify installer integrity, avoid untrusted sources, and apply the official patch or reinstall from the vendor’s secure channel.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
-    "publishedAt": "2026-12-15T10:38:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malware-found-in-mailbird-windows-installers",
-      "article-bddbb5a1",
-      "bddbb5a1",
-      "malware-found-in-mailbird-windows-installers-3e28cd"
-    ]
-  },
-  {
-    "slug": "eve-online-data-leak-reveals-players-real-names-fde68114",
-    "title": "EVE Online Data Leak Reveals Players’ Real Names",
-    "summary": "A breach of EVE Online’s player database exposed personal identifiers, linking characters to users’ emails, real names, and birth dates. The compromise stemmed from weak access controls and unencrypted personal data, enabling attackers to harvest sensitive information without authentication. Game operators should enforce stricter access policies, encrypt personal data at rest, and notify affected players per data-breach regulations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
-    "publishedAt": "2026-12-15T10:32:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eve-online-data-leak-reveals-players-real-names",
-      "article-fde68114",
-      "fde68114",
-      "eve-online-data-leak-reveals-players-real-names-6dc48c"
     ]
   }
 ];

@@ -1,5 +1,78 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-68540",
+    "cveID": "CVE-2026-68540",
+    "slug": "cve-2026-68540",
+    "vendor": "Rust (Cargo)",
+    "product": "fulgur",
+    "name": "fulgur denial of service via quadratic style processing",
+    "dateAdded": "2026-12-17",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "fulgur converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-positioned ::before / ::after pseudo-elements walked positioned ancestors and, at each match plus the body fallback, invoked the full visual-style extractor...",
+    "requiredAction": "Upgrade fulgur to version 0.33.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68540"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-fr98-mjq9-7jmj",
+    "cveID": "GHSA-fr98-mjq9-7jmj",
+    "slug": "ghsa-fr98-mjq9-7jmj",
+    "vendor": "Composer",
+    "product": "wwbn/avideo",
+    "name": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+    "dateAdded": "2026-12-17",
+    "dueDate": "",
+    "cvss": 6.4,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "AVideo's encoder download-by-URL flow was hardened for SSRF (CVE-2026-27732 -> CVE-2026-39370) by adding an unconditional isSSRFSafeURL() check and a DNS-pinned, per-redirect-validated fetch (ssrfPinnedFetchToFile). However, a fallback added in the same hardening retries the fetch without the DNS pin when the pinned attempt fails.",
+    "requiredAction": "Upgrade wwbn/avideo to version 29.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-rhpm-4qpj-gpx6",
+    "cveID": "GHSA-rhpm-4qpj-gpx6",
+    "slug": "ghsa-rhpm-4qpj-gpx6",
+    "vendor": "Composer",
+    "product": "j0k3r/graby",
+    "name": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+    "dateAdded": "2026-12-17",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Graby::cleanupXss() (src/Graby.php:1038-1048) configures htmLawed with 'deny_attribute' => 'style srcdoc' (space-separated). htmLawed's config parser splits deny_attribute on commas only, after first stripping all whitespace. So this value collapses into the single, non-matching token 'stylesrcdoc'. Neither style nor srcdoc is ever added to htmLawed's deny-list.",
+    "requiredAction": "Upgrade j0k3r/graby to version 2.5.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-59719",
     "cveID": "CVE-2026-59719",
     "slug": "cve-2026-59719",
@@ -1106,87 +1179,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87007"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-95857",
-    "cveID": "CVE-2026-95857",
-    "slug": "cve-2026-95857",
-    "vendor": "npm",
-    "product": "@circleci/mcp-server-circleci",
-    "name": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "The get_build_failure_logs and download_usage_api_data tools accept an outputDir parameter that is passed directly to fs.mkdirSync() and fs.writeFileSync() without path validation, allowing arbitrary directory creation and file writes anywhere the MCP server process has filesystem access. The find_underused_resource_classes tool has the same gap on the read side via csvFilePath.",
-    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.19.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-87003",
-    "cveID": "CVE-2026-87003",
-    "slug": "cve-2026-87003",
-    "vendor": "Go",
-    "product": "gortex · zzet",
-    "name": "Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.5,
-    "severity": "Medium",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "An improper link resolution flaw in gortex's repository indexer allows a symlinked file entry pointing outside the indexed repository root to be silently walked, content-indexed, and later served verbatim — including to a fully out-of-root target — by the search_text MCP tool's live re-read sink, which never applies the project's own guardSymlinkWithinRepo confinement check.",
-    "requiredAction": "Upgrade gortex · zzet to version 0.63.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6vhf-4wcm-2r83"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87003"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-87001",
-    "cveID": "CVE-2026-87001",
-    "slug": "cve-2026-87001",
-    "vendor": "npm",
-    "product": "openlore",
-    "name": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "Summary: An attacker who controls the content of a repository analyzed by openlore generate can cause the OpenSpec spec-generation pipeline to write attacker-influenced Markdown to an arbitrary filesystem path outside the target project, because the domain value returned by the Stage-3 LLM extraction call is used verbatim to build a spec's output path with no traversal sanitization and no...",
-    "requiredAction": "Upgrade openlore to version 2.1.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87001"
       }
     ],
     "source": "GITHUB"

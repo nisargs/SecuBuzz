@@ -9645,5 +9645,21 @@
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
   "https://access.redhat.com/errata/RHSA-2026:118033",
-  "https://access.redhat.com/errata/RHSA-2026:118035"
+  "https://access.redhat.com/errata/RHSA-2026:118035",
+  "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+  "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+  "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+  "https://access.redhat.com/errata/RHSA-2026:118196",
+  "https://access.redhat.com/errata/RHSA-2026:115811",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856",
+  "https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/"
 ]
