@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+    "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+    "headline": "The real challenge isn’t the deadline, it’s knowing your exposure",
+    "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-17T06:00:44.000Z",
+    "ingestedAt": "2026-12-17T06:11:37.015Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
     "title": "Security advisories aren’t always the starting gun for exploitation",
@@ -8301,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/10-leading-soar-tools-for-healthcare-in-2027-power-rankings/",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-soar-tools-for-healthcare-in-2027-power-rankings/",
-    "title": "Top Ten SOAR Tools for Healthcare 2027",
-    "headline": "Top Ten SOAR Tools for Healthcare 2027",
-    "summary": "Cyber Security News published a ranking of the top ten SOAR platforms tailored for healthcare organizations in 2027. The article evaluates each tool on integration capabilities, automation efficiency, and compliance alignment for clinical environments. It offers a comparative overview for SOC teams seeking to enhance incident response without detailing a specific vulnerability.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-14T07:48:23.000Z",
-    "ingestedAt": "2026-12-14T10:44:05.205Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/10-leading-soar-tools-for-healthcare-in-2027-power-rankings/",
     "additionalSources": []
   }
 ]

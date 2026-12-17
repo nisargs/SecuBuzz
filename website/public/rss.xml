@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:12:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The real challenge isn’t the deadline, it’s knowing your exposure</title>
+      <link>https://secubuzz.com/news/the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15</guid>
+      <description><![CDATA[When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.]]></description>
+      <pubDate>Thu, 17 Dec 2026 06:00:44 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Security advisories aren’t always the starting gun for exploitation</title>
       <link>https://secubuzz.com/news/security-advisories-aren-t-always-the-starting-gun-8de0cf77</link>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 17:00:55 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Julia CI Breach Steals AWS Keys, PyPI Tokens</title>
-      <link>https://secubuzz.com/news/julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359</guid>
-      <description><![CDATA[Attackers accessed the continuous integration systems of the Julia programming language, exfiltrating four AWS access keys and two PyPI publishing tokens. The breach involved credential theft via compromised CI credentials, but no tampered artifacts were detected in the Julia build pipeline. Maintainers revoked the stolen keys, tightened CI access controls, and advised users to rotate credentials.]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:56:17 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

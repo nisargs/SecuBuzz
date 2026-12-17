@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15",
+    "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+    "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+    "publishedAt": "2026-12-17T06:00:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "the-real-challenge-isn-t-the-deadline-it-s-knowing",
+      "article-23919c15",
+      "23919c15",
+      "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
+      "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
     "slug": "security-advisories-aren-t-always-the-starting-gun-8de0cf77",
     "title": "Security advisories aren’t always the starting gun for exploitation",
     "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.",
@@ -9609,24 +9628,6 @@ export const news: NewsBrief[] = [
       "article-3261d2db",
       "3261d2db",
       "mitel-releases-updated-micollab-hardening-script-7bfd96"
-    ]
-  },
-  {
-    "slug": "top-ten-soar-tools-for-healthcare-2027-35f44c26",
-    "title": "Top Ten SOAR Tools for Healthcare 2027",
-    "summary": "Cyber Security News published a ranking of the top ten SOAR platforms tailored for healthcare organizations in 2027. The article evaluates each tool on integration capabilities, automation efficiency, and compliance alignment for clinical environments. It offers a comparative overview for SOC teams seeking to enhance incident response without detailing a specific vulnerability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-soar-tools-for-healthcare-in-2027-power-rankings/",
-    "publishedAt": "2026-12-14T07:48:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-ten-soar-tools-for-healthcare-2027",
-      "article-35f44c26",
-      "35f44c26",
-      "top-ten-soar-tools-for-healthcare-2027-3adde6"
     ]
   }
 ];
