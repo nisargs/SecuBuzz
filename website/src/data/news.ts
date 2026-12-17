@@ -11,6 +11,49 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010",
+    "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+    "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+    "publishedAt": "2026-12-17T22:42:42.000Z",
+    "cves": [
+      "CVE-2026-154223"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-154223-type-confusion-in-the-mqtt5-client",
+      "article-799a4010",
+      "799a4010",
+      "cve-2026-154223-type-confusion-in-the-mqtt5-client-4a3929",
+      "cve-2026-154223-type-confusion-in-the-mqtt5-client-acknowled"
+    ]
+  },
+  {
+    "slug": "issue-with-strands-shell-url-path-scope-enforcemen-ef8872d1",
+    "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+    "summary": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+    "publishedAt": "2026-12-17T22:42:23.000Z",
+    "cves": [
+      "CVE-2026-150292",
+      "CVE-2026-150370"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "issue-with-strands-shell-url-path-scope-enforcemen",
+      "article-ef8872d1",
+      "ef8872d1",
+      "issue-with-strands-shell-url-path-scope-enforcemen-22f9b2",
+      "issue-with-strands-shell-url-path-scope-enforcement-issues-c"
+    ]
+  },
+  {
     "slug": "chinese-code-detected-in-air-force-platform-one-c96170aa",
     "title": "Chinese Code Detected in Air Force Platform One",
     "summary": "Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.",
@@ -592,6 +635,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118084-important-nodejs24-security-bug-f-1d1a944f",
+    "title": "RHSA-2026:118084: Important: nodejs24 security, bug fix, and enhancement update",
+    "summary": "An update for nodejs24 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118084",
+    "publishedAt": "2026-12-17T16:23:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118084-important-nodejs24-security-bug-f",
+      "article-1d1a944f",
+      "1d1a944f",
+      "rhsa-2026-118084-important-nodejs24-security-bug-f-2ef229",
+      "rhsa-2026-118084-important-nodejs24-security-bug-fix-and-enh"
+    ]
+  },
+  {
     "slug": "candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66",
     "title": "Candiru Spyware Exploits Zero-Click RCE in WeChat",
     "summary": "Candiru spyware leveraged a zero-click remote code execution chain, BADFRIEND, to compromise Android WeChat users via the app’s friend-request system. The exploit triggers attacker-controlled code with full app privileges when the user opens or foregrounds WeChat, without any interaction. WeChat developers should release an update to patch the vulnerable friend-request handling and users should install the latest app version.",
@@ -790,6 +852,24 @@ export const news: NewsBrief[] = [
       "article-3d6842aa",
       "3d6842aa",
       "sonicwall-security-advisory-av26-1277-4a3d75"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118076-important-grafana-security-update-821b590c",
+    "title": "RHSA-2026:118076: Important: grafana security update",
+    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118076",
+    "publishedAt": "2026-12-17T15:37:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118076-important-grafana-security-update",
+      "article-821b590c",
+      "821b590c",
+      "rhsa-2026-118076-important-grafana-security-update-2ef229"
     ]
   },
   {
@@ -1421,6 +1501,51 @@ export const news: NewsBrief[] = [
       "article-3d7a3da5",
       "3d7a3da5",
       "red-hat-issues-important-update-for-redis-7-2ef1d5"
+    ]
+  },
+  {
+    "slug": "tycon-systems-tpdin-sc48-20-6ea018a9",
+    "title": "Tycon Systems TPDIN-SC48-20",
+    "summary": "Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-149932",
+      "CVE-2026-149933",
+      "CVE-2026-149934",
+      "CVE-2026-149935",
+      "CVE-2026-149936",
+      "CVE-2026-149937"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "tycon-systems-tpdin-sc48-20",
+      "article-6ea018a9",
+      "6ea018a9",
+      "tycon-systems-tpdin-sc48-20-4184a0"
+    ]
+  },
+  {
+    "slug": "netis-systems-mw5360-ae691b23",
+    "title": "Netis Systems MW5360",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality. The flaw is tracked as CVE-2026-144285.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-144285"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "netis-systems-mw5360",
+      "article-ae691b23",
+      "ae691b23",
+      "netis-systems-mw5360-4184a0"
     ]
   },
   {
@@ -9513,122 +9638,6 @@ export const news: NewsBrief[] = [
       "31b56cc6",
       "insurance-gaint-metlife-confirms-data-breach-expos-3302bc",
       "insurance-gaint-metlife-confirms-data-breach-exposing-inform"
-    ]
-  },
-  {
-    "slug": "woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6",
-    "title": "Woolworths Breach Halts Online Shopping, Empty Shelves",
-    "summary": "A cyberattack on Woolworths disrupted online shopping services and caused physical store shelves to be emptied across Australia. The breach exploited vulnerabilities in the retailer’s e-commerce platform, leading to denial of service and potential data compromise, though no customer data leaks were confirmed. Woolworths is investigating the incident, has restored services, and is tightening security controls on its online infrastructure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-    "publishedAt": "2026-12-15T13:24:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-breach-halts-online-shopping-empty-shel",
-      "article-cbe24ef6",
-      "cbe24ef6",
-      "woolworths-breach-halts-online-shopping-empty-shel-235a27",
-      "woolworths-breach-halts-online-shopping-empty-shelves"
-    ]
-  },
-  {
-    "slug": "eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790",
-    "title": "EU Sanctions Iranian Hackers for Refrigerator Attacks",
-    "summary": "The EU sanctioned three individuals and an IRGC cyber unit for supermarket refrigerator attacks on EU territory. The attacks targeted refrigeration systems to disrupt supply chains, with no reported data exfiltration or system compromise. Sanctions aim to deter future state-sponsored supply-chain attacks; affected entities should monitor threat activity and enforce supply-chain security controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-    "publishedAt": "2026-12-15T13:19:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-sanctions-iranian-hackers-for-refrigerator-atta",
-      "article-5b4fe790",
-      "5b4fe790",
-      "eu-sanctions-iranian-hackers-for-refrigerator-atta-2f6871",
-      "eu-sanctions-iranian-hackers-for-refrigerator-attacks"
-    ]
-  },
-  {
-    "slug": "bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975",
-    "title": "Bex Supply Chain Attack Exfiltrates Credentials via GitHub Logs",
-    "summary": "Malicious commits in Bex bypassed secret masking, letting attackers exfiltrate cloud and Kubernetes credentials through public GitHub Actions logs. The flaw exploits the platform’s lack of log sanitization, exposing tokens to any observer without authentication. Bex issued a patch enforcing secret masking in all GitHub Actions workflows; teams should audit logs and apply the update.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/bex-compromise",
-    "publishedAt": "2026-12-15T13:10:28.506Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bex-supply-chain-attack-exfiltrates-credentials-vi",
-      "article-44d6a975",
-      "44d6a975",
-      "bex-supply-chain-attack-exfiltrates-credentials-vi-540245",
-      "bex-supply-chain-attack-exfiltrates-credentials-via-github-l"
-    ]
-  },
-  {
-    "slug": "engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e",
-    "title": "Engine Manufacturer Supply Chain Attack Hits Hundreds of Customers",
-    "summary": "A threat actor compromised the hosting service for SerDia updates, enabling a supply chain attack that impacted hundreds of engine manufacturer customers. The attackers injected malicious code into the update pipeline, potentially delivering unauthorized binaries to downstream users without authentication. The manufacturer released a security advisory urging customers to verify update signatures and apply the latest patches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-    "publishedAt": "2026-12-15T12:54:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "engine-manufacturer-supply-chain-attack-hits-hundr",
-      "article-81ae6d8e",
-      "81ae6d8e",
-      "engine-manufacturer-supply-chain-attack-hits-hundr-67b254",
-      "engine-manufacturer-supply-chain-attack-hits-hundreds-of-cus"
-    ]
-  },
-  {
-    "slug": "2026-cyber-threat-trends-no-soc-can-afford-to-igno-50840e1f",
-    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-    "publishedAt": "2026-12-15T12:40:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-cyber-threat-trends-no-soc-can-afford-to-igno",
-      "article-50840e1f",
-      "50840e1f",
-      "2026-cyber-threat-trends-no-soc-can-afford-to-igno-76184e",
-      "2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027"
-    ]
-  },
-  {
-    "slug": "ai-agent-exploits-cve-2026-141110-on-citrix-netsca-0f26f50b",
-    "title": "AI Agent Exploits CVE-2026-141110 on Citrix NetScaler",
-    "summary": "An agentic threat actor exploited the CVE-2026-141110 flaw in Citrix NetScaler Service Virtual Machine, bypassing authentication to access restricted resources. The vulnerability, scored 9.4 on CVSS, permits unauthenticated remote code execution and configuration theft, and was actively exploited within a six-hour window. Citrix released a patch in an out-of-band update; administrators should apply the fix immediately and verify appliance integrity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "publishedAt": "2026-12-15T12:35:00.000Z",
-    "cves": [
-      "CVE-2026-141110"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-exploits-cve-2026-141110-on-citrix-netsca",
-      "article-0f26f50b",
-      "0f26f50b",
-      "ai-agent-exploits-cve-2026-141110-on-citrix-netsca-785004",
-      "ai-agent-exploits-cve-2026-141110-on-citrix-netscaler"
     ]
   }
 ];

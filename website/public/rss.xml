@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:53:29 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt</title>
+      <link>https://secubuzz.com/news/cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010</guid>
+      <description><![CDATA[Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:42:42 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)</title>
+      <link>https://secubuzz.com/news/issue-with-strands-shell-url-path-scope-enforcemen-ef8872d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/issue-with-strands-shell-url-path-scope-enforcemen-ef8872d1</guid>
+      <description><![CDATA[Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:42:23 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Chinese Code Detected in Air Force Platform One</title>
       <link>https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</link>
@@ -287,6 +305,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:118084: Important: nodejs24 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118084-important-nodejs24-security-bug-f-1d1a944f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118084-important-nodejs24-security-bug-f-1d1a944f</guid>
+      <description><![CDATA[An update for nodejs24 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:23:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118084">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Candiru Spyware Exploits Zero-Click RCE in WeChat</title>
       <link>https://secubuzz.com/news/candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66</link>
       <guid isPermaLink="true">https://secubuzz.com/news/candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66</guid>
@@ -377,6 +404,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:118076: Important: grafana security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118076-important-grafana-security-update-821b590c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118076-important-grafana-security-update-821b590c</guid>
+      <description><![CDATA[An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:37:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118076">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</title>
       <link>https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</link>
       <guid isPermaLink="true">https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</guid>
@@ -420,42 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 15:06:19 GMT</pubDate>
       <source url="https://cybersecuritynews.com/php-releases-security-update/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Fontforge Update Addresses Important Vulnerability</title>
-      <link>https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-804a86d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-804a86d3</guid>
-      <description><![CDATA[Red Enterprise Linux 9.8 EUS users face a fontforge flaw that could allow attackers to exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:02:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118074">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NemesIIS Escalates to Ransomware via IIS Servers</title>
-      <link>https://secubuzz.com/news/nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001</guid>
-      <description><![CDATA[NemesIIS has progressed from reconnaissance to ransomware deployment on compromised IIS servers, exposing organizations that restore unpatched machines to risk. The vulnerability, identified as CVE-2026-142748, allows attackers to execute malicious code after initial reconnaissance, leading to data encryption and extortion. Security teams should verify IIS patches, isolate affected servers, and apply the latest NemesIIS mitigations to prevent ransomware spread.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/">BleepingComputer</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs</title>
-      <link>https://secubuzz.com/news/php-patches-five-critical-flaws-including-two-deca-baca948b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-patches-five-critical-flaws-including-two-deca-baca948b</guid>
-      <description><![CDATA[The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:55:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fontforge Update Addresses Important Vulnerability for RHEL 9.6</title>
-      <link>https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-8b4a9824</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-8b4a9824</guid>
-      <description><![CDATA[Red Enterprise Linux 9.6 EUS users encounter a fontforge flaw that could let attackers exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:53:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118079">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -10550,5 +10550,11 @@
   "https://access.redhat.com/errata/RHSA-2026:113733",
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-  "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/"
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+  "https://access.redhat.com/errata/RHSA-2026:118084",
+  "https://access.redhat.com/errata/RHSA-2026:118076",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
 ]
