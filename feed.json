@@ -38,6 +38,22 @@
     "isFallback": true
   },
   {
+    "id": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "title": "Static OAuth Tokens Expose AI Agents to Prompt Injection",
+    "headline": "Static OAuth Tokens Expose AI Agents to Prompt Injection",
+    "summary": "Unit 42 highlights that static OAuth tokens used by AI agents enable prompt injection hijacks, compromising workflow integrity. The flaw permits attackers to inject malicious prompts into AI processes, potentially causing unintended actions or data leakage. Unit 42 recommends verifying execution intent and securing OAuth workflows to mitigate prompt injection risks.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Unit 42",
+    "publishedAt": "2026-12-16T23:00:45.000Z",
+    "ingestedAt": "2026-12-17T00:17:47.244Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "title": "OMEGA Exposes Customer Data via Third-Party Vulnerability",
@@ -723,6 +739,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://isc.sans.edu/diary/rss/33632",
+    "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9851-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9851-1",
+    "title": "Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1",
+    "headline": "Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1",
+    "summary": "Ubuntu released security notice USN-9851-1 fixing vulnerabilities in Python's configparser, http.client, tarfile, and imaplib modules. CVE-2026-0864 enables configuration key injection via mishandled carriage returns in multi-line values, CVE-2026-103995 causes HTTP response misinterpretation through unvalidated Content-Length and chunk sizes, and CVE-2026-114583 permits writing files outside tar extraction destinations. Administrators should apply the updated Python packages immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-16T15:37:48.000Z",
+    "ingestedAt": "2026-12-17T00:17:37.629Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9851-1",
     "additionalSources": []
   },
   {
@@ -3926,6 +3958,38 @@
     "isFallback": true
   },
   {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
+    "title": "Microsoft Edge Inherits Chromium Fix for Sync Validation Flaw",
+    "headline": "Microsoft Edge Inherits Chromium Fix for Sync Validation Flaw",
+    "summary": "Microsoft disclosed CVE-2026-147991, an improper input validation vulnerability in Google Chrome's Sync component affecting Chromium-based Microsoft Edge. The flaw stems from inadequate input handling within Sync, and Edge inherits exposure because it ingests Chromium code. Google addressed the vulnerability upstream, and Microsoft confirms Edge customers receive the fix through Chromium ingestion; users should update Edge to the latest release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "ingestedAt": "2026-12-17T00:17:37.629Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
+    "title": "Edge Absorbs Chromium Patch for Save to Drive Flaw",
+    "headline": "Edge Absorbs Chromium Patch for Save to Drive Flaw",
+    "summary": "Microsoft published CVE-2026-147919, an improper input validation vulnerability in Google Chrome's Save to Drive component impacting Chromium-based Microsoft Edge. The root cause is insufficient validation of input processed by the Save to Drive functionality, with no active exploitation or public proof-of-concept indicated. Google resolved the flaw in Chromium, and Microsoft advises updating Edge to the current patched version.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "ingestedAt": "2026-12-17T00:17:37.629Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
+    "additionalSources": []
+  },
+  {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
     "title": "Chromium Type Confusion Vulnerability CVE-2026-148060",
@@ -4617,6 +4681,38 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "title": "Siemens Patches SIMATIC S7-1500 Web Server Flaws",
+    "headline": "Siemens Patches SIMATIC S7-1500 Web Server Flaws",
+    "summary": "CISA flagged multiple vulnerabilities in Siemens SIMATIC S7-1500 PLC integrated web servers, including Drive Controller CPU 1504D TF and 1507D TF models. CVE-2026-133110, CVE-2026-135681, and CVE-2026-136204 could let remote attackers retain unauthorized access through active sessions or trigger unintended PLC variable writes via cross-site request forgery, compromising device confidentiality, integrity, and availability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "ingestedAt": "2026-12-17T00:17:37.642Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "title": "Schneider Electric Vulnerable Brotli Decoder Exposes RCE Risk",
+    "headline": "Schneider Electric Vulnerable Brotli Decoder Exposes RCE Risk",
+    "summary": "Schneider Electric identified a critical flaw in its Google Brotli decompression library, also affecting Node.js and .NET components in its products. The Node2Shell vulnerability allows unauthenticated attackers to cause denial of service, leak data, or potentially execute arbitrary code, jeopardizing system availability. Schneider Electric has issued remediation guidance and identified affected product versions, urging customers to apply patches or mitigations.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "ingestedAt": "2026-12-17T00:17:47.244Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
     "additionalSources": []
   },
   {
@@ -8213,111 +8309,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "sourceUrl": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "title": "Chaos Ransomware Group Takedown, Four Arrests",
-    "headline": "Chaos Ransomware Group Takedown, Four Arrests",
-    "summary": "International police forces dismantled the Chaos ransomware network, arresting four members in a coordinated operation. The takedown followed investigations that linked the group to multiple extortion campaigns targeting businesses, though no new attacks were reported during the operation. Law enforcement agencies released a statement urging organizations to remain vigilant against ransomware threats and report suspicious activity.",
-    "category": "RANSOMWARE",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "publishedAt": "2026-12-11T21:13:30.000Z",
-    "ingestedAt": "2026-12-11T23:43:12.802Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:113789",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113789",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS to Fix Privilege Escalation Vulnerabilities",
-    "headline": "Red Hat Issues Kernel Update for RHEL 9.6 EUS to Fix Privilege Escalation Vulnerabilities",
-    "summary": "Red Hat released a kernel update for RHEL 9.6 EUS to address multiple privilege-escalation and denial-of-service vulnerabilities. The patch fixes several kernel bugs referenced by CVE identifiers, none of which have been actively exploited yet. Security teams should apply the RHSA-2026:113789 update immediately and verify kernel integrity to mitigate potential risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-11T21:10:59.000Z",
-    "ingestedAt": "2026-12-11T23:43:12.801Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:113789",
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113830"
-      }
-    ]
-  },
-  {
-    "id": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-    "sourceUrl": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-    "title": "Principal Blocks Millions from Retirement Accounts After Cyberattack",
-    "headline": "Principal Blocks Millions from Retirement Accounts After Cyberattack",
-    "summary": "Principal, a major investment firm, suffered a cyberattack that forced its customer-facing systems offline on December 3, blocking millions of users from accessing retirement accounts. The attack’s vector remains undisclosed, but the outage halted account transactions and disrupted financial operations. Principal is restoring services, with no public patch announced; customers should monitor account activity for anomalies.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "publishedAt": "2026-12-11T21:02:00.000Z",
-    "ingestedAt": "2026-12-12T05:43:15.683Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
-    "title": "pgAdmin 4 Vulnerabilities Prompt Update Advisory",
-    "headline": "pgAdmin 4 Vulnerabilities Prompt Update Advisory",
-    "summary": "Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-11T20:19:21.000Z",
-    "ingestedAt": "2026-12-11T20:43:20.789Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "title": "Ryanair Confirms 500k Passenger Data Breach at Payment Provider APEXX",
-    "headline": "Ryanair Confirms 500k Passenger Data Breach at Payment Provider APEXX",
-    "summary": "Ryanair confirmed a data breach at payment processor APEXX that exposed personal information of roughly 500,000 passengers, including names, contact details, and booking references. The compromise occurred within APEXX’s systems, not Ryanair’s infrastructure, and did not involve payment data or financial loss. Ryanair notified affected customers, advised monitoring accounts, and APEXX is investigating the incident while implementing additional security controls.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-11T20:16:48.000Z",
-    "ingestedAt": "2026-12-11T20:43:20.789Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/ryanair-confirms-data-breach/"
-      }
-    ]
-  },
-  {
-    "id": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-    "sourceUrl": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-    "title": "NASEM Rejects New Cyber Force Proposal",
-    "headline": "NASEM Rejects New Cyber Force Proposal",
-    "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) rejected the proposal to establish a new cyber force, arguing it would create new seams in national security. Instead, NASEM recommends adopting workforce and acquisition reforms to strengthen existing cyber capabilities. The think tank's stance emphasizes incremental improvements over creating a separate cyber service.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Record",
-    "publishedAt": "2026-12-11T19:44:00.000Z",
-    "ingestedAt": "2026-12-11T20:43:30.125Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-    "additionalSources": []
   }
 ]

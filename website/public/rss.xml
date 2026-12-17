@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:24:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows</title>
@@ -24,6 +24,15 @@
       <pubDate>Wed, 16 Dec 2026 23:36:10 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Static OAuth Tokens Expose AI Agents to Prompt Injection</title>
+      <link>https://secubuzz.com/news/static-oauth-tokens-expose-ai-agents-to-prompt-inj-f0491706</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/static-oauth-tokens-expose-ai-agents-to-prompt-inj-f0491706</guid>
+      <description><![CDATA[Unit 42 highlights that static OAuth tokens used by AI agents enable prompt injection hijacks, compromising workflow integrity. The flaw permits attackers to inject malicious prompts into AI processes, potentially causing unintended actions or data leakage. Unit 42 recommends verifying execution intent and securing OAuth workflows to mitigate prompt injection risks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 23:00:45 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/future-of-oauth-threats/">Unit 42</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>OMEGA Exposes Customer Data via Third-Party Vulnerability</title>
@@ -395,6 +404,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1</title>
+      <link>https://secubuzz.com/news/ubuntu-fixes-multiple-python-module-vulnerabilitie-a35a5910</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-multiple-python-module-vulnerabilitie-a35a5910</guid>
+      <description><![CDATA[Ubuntu released security notice USN-9851-1 fixing vulnerabilities in Python's configparser, http.client, tarfile, and imaplib modules. CVE-2026-0864 enables configuration key injection via mishandled carriage returns in multi-line values, CVE-2026-103995 causes HTTP response misinterpretation through unvalidated Content-Length and chunk sizes, and CVE-2026-114583 permits writing files outside tar extraction destinations. Administrators should apply the updated Python packages immediately.]]></description>
+      <pubDate>Wed, 16 Dec 2026 15:37:48 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9851-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>JetBrains Advises Patching Bazel, Hub Vulnerabilities</title>
       <link>https://secubuzz.com/news/jetbrains-advises-patching-bazel-hub-vulnerabiliti-7010bcf7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-advises-patching-bazel-hub-vulnerabiliti-7010bcf7</guid>
@@ -437,24 +455,6 @@
       <description><![CDATA[A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.]]></description>
       <pubDate>Wed, 16 Dec 2026 15:29:23 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9847-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CISA Alerts VMware vCenter Server Exploitation</title>
-      <link>https://secubuzz.com/news/cisa-alerts-vmware-vcenter-server-exploitation-885ff0f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-alerts-vmware-vcenter-server-exploitation-885ff0f7</guid>
-      <description><![CDATA[CISA reports attackers exploiting a critical CVE-2026-123903 vulnerability in VMware vCenter Server, enabling unauthenticated remote code execution. The flaw allows attackers to run arbitrary commands on the vCenter host, potentially compromising virtual infrastructure and data. VMware has issued an emergency patch; administrators must apply the update immediately and verify the fix via the advisory.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:28:51 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-8101-2: Vim regression</title>
-      <link>https://secubuzz.com/news/usn-8101-2-vim-regression-c256145b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-8101-2-vim-regression-c256145b</guid>
-      <description><![CDATA[USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417 introduced a regression in netrw that caused it to reject valid hostnames when reading or writing files on remote hosts. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-25749) It was discovered that Vim did not correctly handle processing certain specialKey commands.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:26:57 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-8101-2">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
   </channel>

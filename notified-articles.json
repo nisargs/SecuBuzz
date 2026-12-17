@@ -9442,5 +9442,11 @@
   "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
   "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
   "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
-  "https://ubuntu.com/security/notices/USN-8101-2"
+  "https://ubuntu.com/security/notices/USN-8101-2",
+  "https://ubuntu.com/security/notices/USN-9851-1",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
 ]
