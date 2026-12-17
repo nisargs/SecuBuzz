@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "security-advisories-aren-t-always-the-starting-gun-8de0cf77",
+    "title": "Security advisories aren’t always the starting gun for exploitation",
+    "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+    "publishedAt": "2026-12-17T05:30:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "security-advisories-aren-t-always-the-starting-gun",
+      "article-8de0cf77",
+      "8de0cf77",
+      "security-advisories-aren-t-always-the-starting-gun-5b1a2f",
+      "security-advisories-aren-t-always-the-starting-gun-for-explo"
+    ]
+  },
+  {
+    "slug": "small-businesses-pass-hack-costs-to-customers-a2eef92d",
+    "title": "Small Businesses Pass Hack Costs to Customers",
+    "summary": "Small businesses that suffer data breaches often transfer part of the cost to customers, with 44% raising prices. The Identity Theft Resource Center calls this a 'cyber tax,' noting that seven in ten surveyed owners of firms under 500 employees experienced it. The trend highlights the financial impact of cyber incidents on small enterprises and the need for security measures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+    "publishedAt": "2026-12-17T05:00:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "small-businesses-pass-hack-costs-to-customers",
+      "article-a2eef92d",
+      "a2eef92d",
+      "small-businesses-pass-hack-costs-to-customers-5a0163"
+    ]
+  },
+  {
+    "slug": "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-dbdaa551",
+    "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+    "summary": "A Linux kernel vulnerability called Dirty Wrap lets an unprivileged user gain root access on affected systems by changing a protected file in memory without touching the copy on disk. Disclosed on December 16, 2026, CVE-2026-145930 traces back to Linux 4.20, released in 2018.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/",
+    "publishedAt": "2026-12-17T04:18:03.000Z",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users",
+      "article-dbdaa551",
+      "dbdaa551",
+      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-5da300",
+      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-gain-root-"
+    ]
+  },
+  {
     "slug": "php-urges-users-to-prepare-for-critical-security-u-b75c5d6a",
     "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
     "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to 8:00 p.m.",
@@ -85,6 +143,42 @@ export const news: NewsBrief[] = [
       "article-b4714220",
       "b4714220",
       "doj-investigates-emergency-communications-breach-3f453c"
+    ]
+  },
+  {
+    "slug": "usn-9874-1-murano-client-vulnerability-c0495962",
+    "title": "USN-9874-1: Murano Client vulnerability",
+    "summary": "Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader when parsing application packages and UI definitions. An attacker could possibly use this issue to execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9874-1",
+    "publishedAt": "2026-12-17T00:31:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9874-1-murano-client-vulnerability",
+      "article-c0495962",
+      "c0495962",
+      "usn-9874-1-murano-client-vulnerability-7e15c2"
+    ]
+  },
+  {
+    "slug": "usn-9873-1-pylxd-vulnerability-c24da087",
+    "title": "USN-9873-1: pylxd vulnerability",
+    "summary": "It was discovered that pylxd did not verify server certificates when using websocket connections to run commands and receive events. A remote attacker could possibly use this issue to perform a machine-in-the-middle attack and obtain sensitive information or spoof command output.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9873-1",
+    "publishedAt": "2026-12-17T00:14:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9873-1-pylxd-vulnerability",
+      "article-c24da087",
+      "c24da087",
+      "usn-9873-1-pylxd-vulnerability-7e15c5"
     ]
   },
   {
@@ -2149,6 +2243,25 @@ export const news: NewsBrief[] = [
       "968ac4ad",
       "two-more-acronis-backup-plugin-vulnerabilities-exp-1e3fe6",
       "two-more-acronis-backup-plugin-vulnerabilities-exploited-in-"
+    ]
+  },
+  {
+    "slug": "us-insurers-report-data-breaches-amid-cyberattack-939926d7",
+    "title": "US Insurers Report Data Breaches Amid Cyberattack Wave",
+    "summary": "Three major US insurers-MetLife, Athene, and Allstate-reported intrusions this week, exposing customer data and attributing attacks to AI-driven tactics. The breaches involved unauthorized access to policyholder records, potentially compromising personal information and financial details. Insurers urged customers to monitor accounts, change passwords, and enable multi-factor authentication while deploying vendor-issued security patches.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+    "publishedAt": "2026-12-16T11:31:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-insurers-report-data-breaches-amid-cyberattack",
+      "article-939926d7",
+      "939926d7",
+      "us-insurers-report-data-breaches-amid-cyberattack-4508c9",
+      "us-insurers-report-data-breaches-amid-cyberattack-wave"
     ]
   },
   {
@@ -6141,6 +6254,57 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "siemens-simatic-s7-1500-firmware-vulnerabilities-e-46ed4ced",
+    "title": "Siemens SIMATIC S7-1500 Firmware Vulnerabilities Exposed",
+    "summary": "Siemens disclosed two memory disclosure and denial-of-service flaws in SIMATIC S7-1500 controllers, affecting CPU 1504D TF, 1507D TF, and ET 200SP 1510SP models. Unauthenticated attackers can read memory or trigger a crash via CVE-2026-136161 and CVE-2026-136162, compromising device confidentiality and availability. Siemens released firmware updates for all affected versions and recommends upgrade; interim mitigations are available for unpatched products.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-136161",
+      "CVE-2026-136162"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-simatic-s7-1500-firmware-vulnerabilities-e",
+      "article-46ed4ced",
+      "46ed4ced",
+      "siemens-simatic-s7-1500-firmware-vulnerabilities-e-418f15",
+      "siemens-simatic-s7-1500-firmware-vulnerabilities-exposed"
+    ]
+  },
+  {
+    "slug": "cisa-malcolm-42298a74",
+    "title": "CISA Malcolm",
+    "summary": "The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 . Expand All + CVE-2026-140285 With WISE enabled, ARKIME_ALLOW_WISE_GUI_CONFIG=true set, and the example PIN left unchanged, an attacker who can reach the WISE configuration interface submits WISE2019 when prompted for the configuration PIN and the change is accepted, since the PIN is publicly documented rather than operator-specific.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-140285",
+      "CVE-2026-140286",
+      "CVE-2026-140287",
+      "CVE-2026-140288",
+      "CVE-2026-140296",
+      "CVE-2026-140305",
+      "CVE-2026-140308",
+      "CVE-2026-140309",
+      "CVE-2026-140310",
+      "CVE-2026-140311"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-malcolm",
+      "article-42298a74",
+      "42298a74",
+      "cisa-malcolm-418f15"
+    ]
+  },
+  {
     "slug": "advance-care-ip-nurse-call-system-missing-auth-vul-71c284f0",
     "title": "Advance Care IP Nurse Call System Missing Auth Vulnerability",
     "summary": "A missing authorization flaw in the Advance Care IP Nurse Call System web interface lets unauthenticated attackers modify device settings. CVE-2026-146700 carries a CVSS score of 5.3 and could affect healthcare infrastructure in Australia, New Zealand, Singapore, and Canada. Advance Care has issued patches for all affected firmware; administrators should apply updates immediately to block unauthorized configuration changes.",
@@ -9463,156 +9627,6 @@ export const news: NewsBrief[] = [
       "article-35f44c26",
       "35f44c26",
       "top-ten-soar-tools-for-healthcare-2027-3adde6"
-    ]
-  },
-  {
-    "slug": "top-10-best-secure-web-gateway-swg-solutions-in-20-5de4c8e6",
-    "title": "Top 10 Best Secure Web Gateway (SWG) Solutions in 2026",
-    "summary": "A secure web gateway inspects outbound web traffic blocking malicious sites, enforcing acceptable-use policy, decrypting TLS, and stopping malware before it reaches a browser. Zscaler leads on scale and maturity, Netskope leads when data protection drives the requirement, and Cloudflare offers the most accessible entry point of any credible platform.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-secure-web-gateway-solutions/",
-    "publishedAt": "2026-12-14T07:37:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-best-secure-web-gateway-swg-solutions-in-20",
-      "article-5de4c8e6",
-      "5de4c8e6",
-      "top-10-best-secure-web-gateway-swg-solutions-in-20-4d2038",
-      "top-10-best-secure-web-gateway-swg-solutions-in-2026"
-    ]
-  },
-  {
-    "slug": "aisoc-open-source-ai-soc-platform-c82c7db5",
-    "title": "AiSOC: Open-Source AI SOC Platform",
-    "summary": "AiSOC is an open-source platform that automates SOC operations using AI agents to triage and investigate alerts. It ingests data from existing security products, applies detection rules, groups alerts into incidents, and logs each step. Deploying AiSOC streamlines alert handling, but teams must integrate it with current tools and monitor AI decisions for accuracy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
-    "publishedAt": "2026-12-14T07:00:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aisoc-open-source-ai-soc-platform",
-      "article-c82c7db5",
-      "c82c7db5",
-      "aisoc-open-source-ai-soc-platform-6dfd87"
-    ]
-  },
-  {
-    "slug": "sshole-password-authentication-bypass-cve-2026-123-3732b1ff",
-    "title": "SSHole password authentication bypass (CVE-2026-123158)",
-    "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). An example of a platform using musl libc without PAM is Alpine Linux.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
-    "publishedAt": "2026-12-14T07:00:00.000Z",
-    "cves": [
-      "CVE-2026-123158"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sshole-password-authentication-bypass-cve-2026-123",
-      "article-3732b1ff",
-      "3732b1ff",
-      "sshole-password-authentication-bypass-cve-2026-123-3bcda5",
-      "sshole-password-authentication-bypass-cve-2026-123158"
-    ]
-  },
-  {
-    "slug": "phishing-email-uses-html-credential-stealer-863e58dd",
-    "title": "Phishing Email Uses HTML Credential Stealer",
-    "summary": "A phishing email titled 'December Salaris Bonus' delivered an HTML attachment that contained a credential-stealing kit. The kit exploits user interaction by parsing the HTML to harvest login credentials, but contains no malware binaries, limiting payload to credential theft. Security teams should block similar attachments, enforce attachment scanning, and educate users to avoid opening unexpected bonus emails.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33622",
-    "publishedAt": "2026-12-14T06:30:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-email-uses-html-credential-stealer",
-      "article-863e58dd",
-      "863e58dd",
-      "phishing-email-uses-html-credential-stealer-57dd85"
-    ]
-  },
-  {
-    "slug": "eu-wallet-credentials-enable-automated-bribery-att-c604819c",
-    "title": "EU Wallet Credentials Enable Automated Bribery Attacks",
-    "summary": "Researchers showed EU Digital Identity Wallet credentials can be used as proof to trigger bribery via smart contracts or sealed hardware. By pairing a signed record with a payment contract, attackers verify evidence and transfer funds, exposing wallet holders and data-collecting services. Security teams should enforce stricter credential revocation, monitor anomalous smart contract activity, and educate users about credential misuse.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
-    "publishedAt": "2026-12-14T06:30:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-wallet-credentials-enable-automated-bribery-att",
-      "article-c604819c",
-      "c604819c",
-      "eu-wallet-credentials-enable-automated-bribery-att-651f6a",
-      "eu-wallet-credentials-enable-automated-bribery-attacks"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113918-important-dbus-security-update-e3b2dede",
-    "title": "RHSA-2026:113918: Important: dbus security update",
-    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113918",
-    "publishedAt": "2026-12-14T06:14:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113918-important-dbus-security-update",
-      "article-e3b2dede",
-      "e3b2dede",
-      "rhsa-2026-113918-important-dbus-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113930-important-unbound-security-update-f9c0392d",
-    "title": "RHSA-2026:113930: Important: unbound security update",
-    "summary": "An update for unbound is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113930",
-    "publishedAt": "2026-12-14T06:14:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113930-important-unbound-security-update",
-      "article-f9c0392d",
-      "f9c0392d",
-      "rhsa-2026-113930-important-unbound-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "job-seekers-avoid-questions-that-shield-them-from-c842bc31",
-    "title": "Job Seekers Avoid Questions That Shield Them From Scams",
-    "summary": "LinkedIn reports that nearly one in three U.S. professionals have fallen victim to job scams. The FBI’s IC3 logged employment scam complaints in 2025, totaling hundreds of millions in losses. Security teams should educate candidates on red flags, enforce verification, and monitor postings for deceptive patterns to mitigate future losses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
-    "publishedAt": "2026-12-14T06:00:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "job-seekers-avoid-questions-that-shield-them-from",
-      "article-c842bc31",
-      "c842bc31",
-      "job-seekers-avoid-questions-that-shield-them-from-6f3ec6",
-      "job-seekers-avoid-questions-that-shield-them-from-scams"
     ]
   }
 ];
