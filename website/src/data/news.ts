@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apple-watch-ai-features-could-capture-private-conv-c6a23d43",
+    "title": "Apple Watch AI Features Could Capture Private Conversations",
+    "summary": "Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch",
+    "publishedAt": "2026-12-17T11:21:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-watch-ai-features-could-capture-private-conv",
+      "article-c6a23d43",
+      "c6a23d43",
+      "apple-watch-ai-features-could-capture-private-conv-31d8ef",
+      "apple-watch-ai-features-could-capture-private-conversations"
+    ]
+  },
+  {
+    "slug": "microsoft-exploits-iis2bleed-flaw-in-live-attacks-0b7b47ea",
+    "title": "Microsoft Exploits IIS2Bleed Flaw in Live Attacks",
+    "summary": "A high-severity flaw in Microsoft Windows HTTP.sys kernel driver, IIS2Bleed, is now actively exploited. The vulnerability allows remote code execution via malformed HTTP requests, with a CVSS score of 9.8, and has been confirmed in the wild with PoC exploits. Microsoft released an out-of-band patch on 15 December; security teams should apply it immediately and monitor for anomalous traffic.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "publishedAt": "2026-12-17T11:19:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exploits-iis2bleed-flaw-in-live-attacks",
+      "article-0b7b47ea",
+      "0b7b47ea",
+      "microsoft-exploits-iis2bleed-flaw-in-live-attacks-7768ba"
+    ]
+  },
+  {
+    "slug": "nvidia-kernel-update-released-for-rhel-10-b7b89eb2",
+    "title": "NVIDIA Kernel Update Released for RHEL 10",
+    "summary": "Red Hat released a kernel security update for NVIDIA drivers on RHEL 10, addressing multiple vulnerabilities. The update contains fixes for several kernel bugs, each assigned a CVSS base score, but no active exploitation has been reported. Customers should apply the RHSA-2026:117883 update promptly and verify kernel integrity after installation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117883",
+    "publishedAt": "2026-12-17T10:56:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-kernel-update-released-for-rhel-10",
+      "article-b7b89eb2",
+      "b7b89eb2",
+      "nvidia-kernel-update-released-for-rhel-10-2ef1d2"
+    ]
+  },
+  {
     "slug": "cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a",
     "title": "Cisco Firewalls Vulnerable to Remote Code Execution",
     "summary": "CVE-2026-131524 exposes a remote code execution flaw in Cisco ASA and FTD firewalls, enabling root access. The flaw stems from improper input validation in the firewall's configuration parser, enabling arbitrary code execution; exploits are publicly available and observed in the wild. Cisco released a patch on 17 December 2026; administrators should apply it immediately to prevent exploitation.",
@@ -51,6 +106,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "kernel-update-for-rhel-9-released-64ae3437",
+    "title": "Kernel Update for RHEL 9 Released",
+    "summary": "Red Hat issued a kernel security update for RHEL 9, fixing several bugs and adding enhancements. The patch addresses multiple kernel vulnerabilities, each with a CVSS base score, but no active exploitation has been reported, and it includes performance improvements. Systems should install RHSA-2026:117765, verify kernel stability post-update, and restart affected services.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117765",
+    "publishedAt": "2026-12-17T09:37:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-9-released",
+      "article-64ae3437",
+      "64ae3437",
+      "kernel-update-for-rhel-9-released-2ef1ce"
+    ]
+  },
+  {
     "slug": "emperador-ransomware-demands-10m-threatens-data-le-1f43e897",
     "title": "Emperador Ransomware Demands $10M, Threatens Data Leak",
     "summary": "Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.",
@@ -67,6 +140,25 @@ export const news: NewsBrief[] = [
       "1f43e897",
       "emperador-ransomware-demands-10m-threatens-data-le-3f9abe",
       "emperador-ransomware-demands-10m-threatens-data-leak"
+    ]
+  },
+  {
+    "slug": "ai-deepfake-tool-generates-fake-nudes-for-extortio-c880ee54",
+    "title": "AI Deepfake Tool Generates Fake Nudes for Extortion",
+    "summary": "A dark-web AI deepfake tool can transform a single photo into pornographic videos, enabling scammers to extort victims. The tool uses generative adversarial networks to create realistic sexual content, bypassing traditional image-editing limits and enabling rapid threat production. Security teams should monitor unsolicited requests, block deepfake domains, and educate users on risks of sharing personal images.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
+    "publishedAt": "2026-12-17T09:25:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-deepfake-tool-generates-fake-nudes-for-extortio",
+      "article-c880ee54",
+      "c880ee54",
+      "ai-deepfake-tool-generates-fake-nudes-for-extortio-47f73f",
+      "ai-deepfake-tool-generates-fake-nudes-for-extortion"
     ]
   },
   {
@@ -143,6 +235,25 @@ export const news: NewsBrief[] = [
       "dcd3b47e",
       "harness-launches-hardened-images-for-faster-zero-d-25dbb9",
       "harness-launches-hardened-images-for-faster-zero-day-fixes"
+    ]
+  },
+  {
+    "slug": "ohm-surpasses-90-cybersecurity-clients-redefining-8f8cb4e3",
+    "title": "OHM Surpasses 90 Cybersecurity Clients, Redefining PR",
+    "summary": "Omri Hurwitz Media (OHM) has exceeded 90 active cybersecurity retainer clients, marking a milestone in its technology PR strategy. OHM’s Modern PR model blends earned media, proprietary assets, executive thought leadership, broadcast media, digital amplification, and data-driven distribution. Growth reflects demand for integrated communications that combine media outreach with data-driven insights across cybersecurity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
+    "publishedAt": "2026-12-17T08:40:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ohm-surpasses-90-cybersecurity-clients-redefining",
+      "article-8f8cb4e3",
+      "8f8cb4e3",
+      "ohm-surpasses-90-cybersecurity-clients-redefining-4d61ab",
+      "ohm-surpasses-90-cybersecurity-clients-redefining-pr"
     ]
   },
   {
@@ -1808,6 +1919,44 @@ export const news: NewsBrief[] = [
       "a35a5910",
       "ubuntu-fixes-multiple-python-module-vulnerabilitie-7e16b6",
       "ubuntu-fixes-multiple-python-module-vulnerabilities-in-usn-9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115060-important-openshift-container-pla-94b41add",
+    "title": "RHSA-2026:115060: Important: OpenShift Container Platform 4.19.60 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.19.60 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115060",
+    "publishedAt": "2026-12-16T15:34:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115060-important-openshift-container-pla",
+      "article-94b41add",
+      "94b41add",
+      "rhsa-2026-115060-important-openshift-container-pla-2ef0cb",
+      "rhsa-2026-115060-important-openshift-container-platform-4-19"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115054-important-openshift-container-pla-c3c415f5",
+    "title": "RHSA-2026:115054: Important: OpenShift Container Platform 4.20.51 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.20.51 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115054",
+    "publishedAt": "2026-12-16T15:34:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115054-important-openshift-container-pla",
+      "article-c3c415f5",
+      "c3c415f5",
+      "rhsa-2026-115054-important-openshift-container-pla-2ef0cb",
+      "rhsa-2026-115054-important-openshift-container-platform-4-20"
     ]
   },
   {
@@ -9421,157 +9570,6 @@ export const news: NewsBrief[] = [
       "article-62d0b5d8",
       "62d0b5d8",
       "backups-become-core-security-control-for-msps-566dce"
-    ]
-  },
-  {
-    "slug": "aurora-ransomware-exploits-vpn-to-encrypt-shares-c223dbc3",
-    "title": "Aurora Ransomware Exploits VPN to Encrypt Shares",
-    "summary": "Aurora ransomware leveraged compromised VPN credentials to access network shares and encrypt data. The malware used stolen VPN tokens to bypass authentication, enabling remote execution of encryption scripts across multiple file systems, causing widespread data loss. Defenders should enforce MFA on VPN, isolate privileged accounts, apply the latest patch for the VPN software, and restore from backups.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/aurora-ransomware",
-    "publishedAt": "2026-12-14T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aurora-ransomware-exploits-vpn-to-encrypt-shares",
-      "article-c223dbc3",
-      "c223dbc3",
-      "aurora-ransomware-exploits-vpn-to-encrypt-shares-76fc88"
-    ]
-  },
-  {
-    "slug": "gift-card-outages-affect-european-families-92536f53",
-    "title": "Gift Card Outages Affect European Families",
-    "summary": "Three European gift card providers experienced security incidents that caused outages, shutting down Red Cross grocery cards for days. The incidents disrupted payment services for families relying on these cards, though no data breach was reported. Providers are investigating root causes and have not released patches; users should monitor for service restoration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
-    "publishedAt": "2026-12-14T14:55:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gift-card-outages-affect-european-families",
-      "article-92536f53",
-      "92536f53",
-      "gift-card-outages-affect-european-families-51ba0f"
-    ]
-  },
-  {
-    "slug": "europol-seizes-300-servers-supporting-akira-ransom-f2360343",
-    "title": "Europol Seizes 300 Servers Supporting Akira Ransomware",
-    "summary": "Europol disrupted over 300 servers and domains used by Akira ransomware, a group attacking businesses, schools, healthcare, and government. The operation targeted bulletproof hosting that kept criminal infrastructure online and resulted in a Romanian arrest of a suspect linked to the provider. Security teams should monitor hosting domains and coordinate with international partners to dismantle ransomware supply chains.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
-    "publishedAt": "2026-12-14T14:51:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "europol-seizes-300-servers-supporting-akira-ransom",
-      "article-f2360343",
-      "f2360343",
-      "europol-seizes-300-servers-supporting-akira-ransom-5f4c55",
-      "europol-seizes-300-servers-supporting-akira-ransomware"
-    ]
-  },
-  {
-    "slug": "pango-suffers-two-cve-2026-14732x-buffer-overflows-502036a0",
-    "title": "Pango suffers two CVE-2026-14732x buffer overflows",
-    "summary": "The Pango text layout library contains two separate buffer overflow flaws, identified as CVE-2026-147322 and CVE-2026-147323. CVE-2026-147322 stems from mishandling attribute-based break tailoring, allowing out-of-bounds writes that can crash or corrupt memory; CVE-2026-147323 arises from miscollecting HarfBuzz features with letter-spacing attributes, causing a stack-based overflow. Ubuntu has released a patch in USN-9792-1; users should update Pango to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9792-1",
-    "publishedAt": "2026-12-14T14:50:13.000Z",
-    "cves": [
-      "CVE-2026-14732",
-      "CVE-2026-147322",
-      "CVE-2026-147323"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pango-suffers-two-cve-2026-14732x-buffer-overflows",
-      "article-502036a0",
-      "502036a0",
-      "pango-suffers-two-cve-2026-14732x-buffer-overflows-7e22f8"
-    ]
-  },
-  {
-    "slug": "hackers-deface-moscow-film-school-website-3b86777c",
-    "title": "Hackers Deface Moscow Film School Website",
-    "summary": "Hackers defaced the Moscow film school’s website, replacing the homepage with demands accusing an instructor of sexual harassment and coercing students to send intimate photos. The incident prompted the school to suspend the instructor, though no personal data or credentials were reported as compromised. Security teams should strengthen web controls, enforce strict access policies, and monitor for defacement indicators.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-    "publishedAt": "2026-12-14T14:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-deface-moscow-film-school-website",
-      "article-3b86777c",
-      "3b86777c",
-      "hackers-deface-moscow-film-school-website-6f37df"
-    ]
-  },
-  {
-    "slug": "rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521",
-    "title": "RSA ID Plus Sovereign Enables Passwordless Air-Gapped Authentication",
-    "summary": "RSA ID Plus Sovereign will be generally available in January 2027, enabling organizations to run the full RSA ID Plus platform in private clouds, data centers, or air-gapped networks. The option follows NIST cryptography guidance, offering crypto-agility and local-law governance for passwordless authentication. Security teams should plan integration, validate air-gapped deployment, and verify regulatory compliance before rollout.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-    "publishedAt": "2026-12-14T14:32:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rsa-id-plus-sovereign-enables-passwordless-air-gap",
-      "article-36f3a521",
-      "36f3a521",
-      "rsa-id-plus-sovereign-enables-passwordless-air-gap-3f689f",
-      "rsa-id-plus-sovereign-enables-passwordless-air-gapped-authen"
-    ]
-  },
-  {
-    "slug": "eu-sanctions-iranian-cyber-unit-for-french-fridge-884ce0b1",
-    "title": "EU Sanctions Iranian Cyber Unit for French Fridge Sabotage",
-    "summary": "EU sanctions Iranian cyber unit for sabotage of refrigeration systems at about 700 French supermarkets. The unit targeted refrigeration control systems, causing widespread temperature failures and operational disruptions across the supply chain. EU imposed sanctions on the IRGC unit and officers, restricting financial transactions and travel, aiming to deter future sabotage.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/iran-cyberattacks-france-eu",
-    "publishedAt": "2026-12-14T14:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-sanctions-iranian-cyber-unit-for-french-fridge",
-      "article-884ce0b1",
-      "884ce0b1",
-      "eu-sanctions-iranian-cyber-unit-for-french-fridge-4a0f73",
-      "eu-sanctions-iranian-cyber-unit-for-french-fridge-sabotage"
-    ]
-  },
-  {
-    "slug": "moroccan-arrest-targets-kazu-ransomware-operator-26c0982d",
-    "title": "Moroccan Arrest Targets Kazu Ransomware Operator",
-    "summary": "Authorities arrested a suspected operator of the Kazu ransomware group in Morocco, a gang active since mid-2025 that has targeted at least 42 organizations across healthcare, government, and other sectors. The arrest follows coordinated international efforts to disrupt the group’s infrastructure and mitigate its ransomware campaigns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-    "publishedAt": "2026-12-14T14:27:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "moroccan-arrest-targets-kazu-ransomware-operator",
-      "article-26c0982d",
-      "26c0982d",
-      "moroccan-arrest-targets-kazu-ransomware-operator-3fb2aa"
     ]
   }
 ];
