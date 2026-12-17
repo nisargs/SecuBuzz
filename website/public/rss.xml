@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:24:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:51:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DOJ Investigates Emergency Communications Breach</title>
+      <link>https://secubuzz.com/news/doj-investigates-emergency-communications-breach-b4714220</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doj-investigates-emergency-communications-breach-b4714220</guid>
+      <description><![CDATA[A cyberattack compromised the U.S. Department of Justice’s emergency communications system, exploiting the NemesIIS vulnerability. The flaw allows attackers to inject malicious code via the web interface, enabling unauthorized data exfiltration and command execution. The DOJ has issued an investigation and urges affected systems to apply the vendor’s patch, update firmware, and monitor logs.]]></description>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows</title>
       <link>https://secubuzz.com/news/cve-2026-149930-command-injection-through-alias-ar-840fdc2c</link>
@@ -62,6 +71,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Warner Eyes AI Agenda as Senate Intel Chair</title>
+      <link>https://secubuzz.com/news/warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059</guid>
+      <description><![CDATA[The incoming Senate Intelligence Committee chair plans to prioritize artificial intelligence, revitalize the U.S. spy community, and refocus national security toward Iran and Russia. The shift signals heightened concern over AI-driven threats and aims to align intelligence capabilities with emerging technological challenges. No operational impact is reported, but agencies will review AI integration plans and update oversight frameworks.]]></description>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+      <source url="https://therecord.media/warner-senate-intelligence-ai">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Ransomware Gangs Exploit NemesIIS Bug Rapidly</title>
       <link>https://secubuzz.com/news/ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a</guid>
@@ -69,6 +87,15 @@
       <pubDate>Wed, 16 Dec 2026 20:52:00 GMT</pubDate>
       <source url="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS">The Record</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Resy Service Down for Over Seven Hours After Incident</title>
+      <link>https://secubuzz.com/news/resy-service-down-for-over-seven-hours-after-incid-ccf440c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/resy-service-down-for-over-seven-hours-after-incid-ccf440c3</guid>
+      <description><![CDATA[Resy, a restaurant booking platform, experienced a security incident that disrupted its reservation service for more than seven hours on Wednesday. Investigations indicate suspicious activity on Resy's systems, though the exact nature of the breach or exploitation remains unclear. Resy has confirmed the incident and is working to restore service, recommending users monitor for potential account compromise.]]></description>
+      <pubDate>Wed, 16 Dec 2026 20:46:03 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Australia Faces Dozens of Cyberattacks, PM Blames AI</title>
@@ -186,6 +213,15 @@
       <pubDate>Wed, 16 Dec 2026 19:04:36 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>States Sue AI Firms to Halt New Model Development</title>
+      <link>https://secubuzz.com/news/states-sue-ai-firms-to-halt-new-model-development-d68248f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/states-sue-ai-firms-to-halt-new-model-development-d68248f9</guid>
+      <description><![CDATA[Rhode Island, New Mexico, Kentucky, and New Mexico attorneys general filed a 110-page lawsuit accusing OpenAI and Anthropic of ignoring executive warnings about AI dangers. The suit aims to stop the firms from developing new AI models, citing risks to public safety and national security. No regulatory action is pending, but the case could shape future AI oversight.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:54:00 GMT</pubDate>
+      <source url="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>Chrome Early Stable Update Released for Desktop</title>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 15:31:03 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux Kernel Patch Addresses Multiple CVEs</title>
-      <link>https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-cves-76ac17d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-cves-76ac17d2</guid>
-      <description><![CDATA[Linux kernel vulnerabilities in IPv4, IPv6, Ethernet bridge, Netfilter, and XFRM subsystems were discovered, potentially allowing attackers to compromise affected systems. The flaws, identified as CVE-2026-80844 and CVE-2026-99999, lack confirmed exploitation but could enable remote code execution if leveraged. Ubuntu released USN-9850-1 to patch the affected subsystems; administrators should apply the update immediately to mitigate risk.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:30:51 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9850-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Linux Kernel Patch Fixes Network Driver and HFS+ CVEs</title>
-      <link>https://secubuzz.com/news/linux-kernel-patch-fixes-network-driver-and-hfs-cv-56d60d28</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-patch-fixes-network-driver-and-hfs-cv-56d60d28</guid>
-      <description><![CDATA[Linux kernel vulnerabilities affecting network drivers and the HFS+ file system were identified, potentially enabling attackers to compromise affected systems. The issues, catalogued as CVE-2022-49519 and CVE-2025-38714, have not been confirmed exploited but could allow remote code execution if exploited. Ubuntu's USN-9849-1 patch addresses the affected subsystems; users should install the update promptly to close the security gaps.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:30:26 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9849-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Linux Kernel Vulnerability Affects Bluetooth Subsystem</title>
-      <link>https://secubuzz.com/news/linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0</guid>
-      <description><![CDATA[A kernel flaw in the Linux Bluetooth subsystem could allow attackers to compromise affected systems. The vulnerability lacks a public exploit but may enable privilege escalation or denial of service if leveraged by a local attacker. Ubuntu has released an update correcting the flaw; administrators should apply the patch promptly to mitigate potential exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:29:58 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9848-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux Kernel File Lock Vulnerability Enables Local DoS</title>
-      <link>https://secubuzz.com/news/linux-kernel-file-lock-vulnerability-enables-local-0dab97cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-file-lock-vulnerability-enables-local-0dab97cc</guid>
-      <description><![CDATA[A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:29:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9847-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

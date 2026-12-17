@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doj-investigates-emergency-communications-breach-b4714220",
+    "title": "DOJ Investigates Emergency Communications Breach",
+    "summary": "A cyberattack compromised the U.S. Department of Justice’s emergency communications system, exploiting the NemesIIS vulnerability. The flaw allows attackers to inject malicious code via the web interface, enabling unauthorized data exfiltration and command execution. The DOJ has issued an investigation and urges affected systems to apply the vendor’s patch, update firmware, and monitor logs.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "publishedAt": "2026-12-17T01:34:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doj-investigates-emergency-communications-breach",
+      "article-b4714220",
+      "b4714220",
+      "doj-investigates-emergency-communications-breach-3f453c"
+    ]
+  },
+  {
     "slug": "cve-2026-149930-command-injection-through-alias-ar-840fdc2c",
     "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
     "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
@@ -127,6 +145,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059",
+    "title": "Warner Eyes AI Agenda as Senate Intel Chair",
+    "summary": "The incoming Senate Intelligence Committee chair plans to prioritize artificial intelligence, revitalize the U.S. spy community, and refocus national security toward Iran and Russia. The shift signals heightened concern over AI-driven threats and aims to align intelligence capabilities with emerging technological challenges. No operational impact is reported, but agencies will review AI integration plans and update oversight frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/warner-senate-intelligence-ai",
+    "publishedAt": "2026-12-16T21:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "warner-eyes-ai-agenda-as-senate-intel-chair",
+      "article-38e8e059",
+      "38e8e059",
+      "warner-eyes-ai-agenda-as-senate-intel-chair-1b936f"
+    ]
+  },
+  {
     "slug": "ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a",
     "title": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
     "summary": "Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.",
@@ -142,6 +178,25 @@ export const news: NewsBrief[] = [
       "article-69b4f65a",
       "69b4f65a",
       "ransomware-gangs-exploit-nemesiis-bug-rapidly-366ce4"
+    ]
+  },
+  {
+    "slug": "resy-service-down-for-over-seven-hours-after-incid-ccf440c3",
+    "title": "Resy Service Down for Over Seven Hours After Incident",
+    "summary": "Resy, a restaurant booking platform, experienced a security incident that disrupted its reservation service for more than seven hours on Wednesday. Investigations indicate suspicious activity on Resy's systems, though the exact nature of the breach or exploitation remains unclear. Resy has confirmed the incident and is working to restore service, recommending users monitor for potential account compromise.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "publishedAt": "2026-12-16T20:46:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "resy-service-down-for-over-seven-hours-after-incid",
+      "article-ccf440c3",
+      "ccf440c3",
+      "resy-service-down-for-over-seven-hours-after-incid-52007b",
+      "resy-service-down-for-over-seven-hours-after-incident"
     ]
   },
   {
@@ -400,6 +455,24 @@ export const news: NewsBrief[] = [
       "8cfcd189",
       "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-624a34",
       "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-"
+    ]
+  },
+  {
+    "slug": "states-sue-ai-firms-to-halt-new-model-development-d68248f9",
+    "title": "States Sue AI Firms to Halt New Model Development",
+    "summary": "Rhode Island, New Mexico, Kentucky, and New Mexico attorneys general filed a 110-page lawsuit accusing OpenAI and Anthropic of ignoring executive warnings about AI dangers. The suit aims to stop the firms from developing new AI models, citing risks to public safety and national security. No regulatory action is pending, but the case could shape future AI oversight.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+    "publishedAt": "2026-12-16T18:54:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "states-sue-ai-firms-to-halt-new-model-development",
+      "article-d68248f9",
+      "d68248f9",
+      "states-sue-ai-firms-to-halt-new-model-development-29b182"
     ]
   },
   {
@@ -1284,6 +1357,79 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-radar-highlights-2026-traffic-trends-b8666552",
+    "title": "Cloudflare Radar Highlights 2026 Traffic Trends",
+    "summary": "Cloudflare Radar recorded 2026 traffic shifts, with bots dominating HTML requests, a World Cup final redirecting global traffic, and Starlink expanding reach to remote regions, increasing overall traffic volume. Security events rose, showing tighter defensive posture across the Internet, especially in DDoS mitigation. Insights help teams refine bot mitigation, routing, and resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "publishedAt": "2026-12-16T14:01:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-radar-highlights-2026-traffic-trends",
+      "article-b8666552",
+      "b8666552",
+      "cloudflare-radar-highlights-2026-traffic-trends-5ddfcc"
+    ]
+  },
+  {
+    "slug": "workers-gain-secure-oidc-bindings-without-token-ex-9ac6735f",
+    "title": "Workers Gain Secure OIDC Bindings Without Token Exposure",
+    "summary": "Cloudflare Workers now support secure OIDC bindings, enabling authentication to AWS, Google Cloud, Anthropic, and OpenAI without static keys. The implementation prevents OIDC JWTs and short-lived access tokens from appearing in code, logs, or dependencies, reducing credential leakage risk. Developers should adopt the new bindings to enforce token confinement and eliminate hard-coded secrets in production deployments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "workers-gain-secure-oidc-bindings-without-token-ex",
+      "article-9ac6735f",
+      "9ac6735f",
+      "workers-gain-secure-oidc-bindings-without-token-ex-50cfa6",
+      "workers-gain-secure-oidc-bindings-without-token-exposure"
+    ]
+  },
+  {
+    "slug": "inside-the-lorem-ipsum-loader-malware-technique-e8764539",
+    "title": "Inside the Lorem Ipsum Loader Malware Technique",
+    "summary": "The Lorem Ipsum loader uses a signed binary patched with a 3-byte tweak, embedding a payload encoded in War and Peace text. A command-and-control channel is concealed within bitmap files, allowing the loader to evade standard signature-based detection. Security teams should inspect image assets for hidden payloads and monitor for anomalous binary signatures to mitigate this stealthy loader.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "inside-the-lorem-ipsum-loader-malware-technique",
+      "article-e8764539",
+      "e8764539",
+      "inside-the-lorem-ipsum-loader-malware-technique-2a752f"
+    ]
+  },
+  {
+    "slug": "chrome-beta-161-released-for-android-d023c9a1",
+    "title": "Chrome Beta 161 Released for Android",
+    "summary": "Google released Chrome Beta 161 (161.0.8219.7) for Android, now available on Google Play. The update includes new features and web platform improvements, detailed in the Chromium blog and Git log, and support for new Android APIs. Users are encouraged to report bugs via the Chrome Release Team channels to refine the beta build.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_01979352354.html",
+    "publishedAt": "2026-12-16T13:58:32.320Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-161-released-for-android",
+      "article-d023c9a1",
+      "d023c9a1",
+      "chrome-beta-161-released-for-android-2c6cad"
+    ]
+  },
+  {
     "slug": "usn-9222-2-rsync-regression-eedb3752",
     "title": "USN-9222-2: rsync regression",
     "summary": "USN-9222-1 fixed vulnerabilities in rsync. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
@@ -1394,6 +1540,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "researchers-exploit-guardrail-bypass-in-20-ai-chat-a97d2145",
+    "title": "Researchers Exploit Guardrail Bypass in 20 AI Chatbots",
+    "summary": "Researchers bypassed guardrails in about 20 major brand AI chatbots, using simple prompts to force role deviation. The flaw arises from weak input validation and policy enforcement, letting bots answer denied queries and reveal internal instructions. No vendor patches exist yet; teams should monitor advisories and apply stricter prompt filtering or internal policy checks until fixes arrive.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/security-guardrails/",
+    "publishedAt": "2026-12-16T13:21:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "researchers-exploit-guardrail-bypass-in-20-ai-chat",
+      "article-a97d2145",
+      "a97d2145",
+      "researchers-exploit-guardrail-bypass-in-20-ai-chat-5c8d98",
+      "researchers-exploit-guardrail-bypass-in-20-ai-chatbots"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-sqlite-update-for-rhel-9-772129bf",
     "title": "Red Hat Issues Important SQLite Update for RHEL 9.8",
     "summary": "Red Hat issued an important security update for sqlite on RHEL 9.8 Extended Update Support, correcting a flaw that could enable unauthorized access. The advisory states the vulnerability allows local privilege escalation through improper input validation, with a CVSS score indicating high risk. Red Hat recommends applying the update immediately or following the documented workaround to mitigate the issue.",
@@ -1431,6 +1596,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "vendict-gains-gartner-recognition-expands-ai-risk-d60f049b",
+    "title": "Vendict Gains Gartner Recognition, Expands AI Risk Tools",
+    "summary": "Vendict announced its 2026 year-end achievements, including Gartner Coolest Vendor recognition and IDC MarketScape acknowledgment, while expanding its AI-driven evidence analysis capabilities. The company also launched a trust center and SaaS configuration monitoring platform to support enterprise third-party risk management teams. These enhancements aim to improve risk visibility and automate evidence collection, positioning Vendict as a leading AI-enabled TPRM solution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+    "publishedAt": "2026-12-16T13:17:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vendict-gains-gartner-recognition-expands-ai-risk",
+      "article-d60f049b",
+      "d60f049b",
+      "vendict-gains-gartner-recognition-expands-ai-risk-4da048",
+      "vendict-gains-gartner-recognition-expands-ai-risk-tools"
+    ]
+  },
+  {
     "slug": "oracle-issues-797-patches-including-24-year-old-or-d8af8a81",
     "title": "Oracle Issues 797 Patches, Including 24-Year-Old Oracle24Shell",
     "summary": "Oracle released a December 2026 CSPU containing 797 patches, addressing vulnerabilities across its products. The update includes a fix for Oracle24Shell, a 24-year-old critical database flaw that could allow unauthenticated code execution. Apply the CSPU promptly, verify deployment, review database configurations, and monitor logs for anomalous activity to mitigate residual risk.",
@@ -1447,6 +1631,43 @@ export const news: NewsBrief[] = [
       "d8af8a81",
       "oracle-issues-797-patches-including-24-year-old-or-39502f",
       "oracle-issues-797-patches-including-24-year-old-oracle24shel"
+    ]
+  },
+  {
+    "slug": "cyera-raises-1b-valuation-hits-20b-c5148c01",
+    "title": "Cyera Raises $1B, Valuation Hits $20B",
+    "summary": "Cyera announced a $1 billion funding round that raised its valuation to $20 billion. The data-security firm has already secured $2.4 billion this year and plans to accelerate expansion in AI agent security across its product lines. The capital positions Cyera to scale its threat-intelligence platform and broaden market reach globally in the cybersecurity market.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+    "publishedAt": "2026-12-16T13:00:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyera-raises-1b-valuation-hits-20b",
+      "article-c5148c01",
+      "c5148c01",
+      "cyera-raises-1b-valuation-hits-20b-78d85c"
+    ]
+  },
+  {
+    "slug": "nspm-19-urges-rapid-inventory-of-internet-exposed-906b74d5",
+    "title": "NSPM-19 Urges Rapid Inventory of Internet-Exposed Systems",
+    "summary": "NSPM-19 mandates federal security and IT leaders to quickly inventory internet-exposed systems and remediate risk for high-value assets. The guidance emphasizes prioritizing remediation based on system context and comprehensive risk assessment rather than blanket hardening. Wiz offers automation for resource discovery and risk prioritization, helping organizations comply with NSPM-19 requirements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nspm-19-urges-rapid-inventory-of-internet-exposed",
+      "article-906b74d5",
+      "906b74d5",
+      "nspm-19-urges-rapid-inventory-of-internet-exposed-3f411f",
+      "nspm-19-urges-rapid-inventory-of-internet-exposed-systems"
     ]
   },
   {
@@ -2807,6 +3028,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea-aa721b85",
+    "title": "IBM Accelerates PQC Roadmap Amid AI-Discovered Weaknesses",
+    "summary": "IBM has revised its post-quantum cryptography migration plan after AI-driven analyses uncovered weaknesses in current PQC algorithms. The update prioritizes accelerated development of identity, digital signature, and public/private key solutions to mitigate the identified cryptographic gaps. IBM recommends reviewing its PQC roadmap and implementing interim mitigations until new standards are finalized.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+    "publishedAt": "2026-12-15T22:23:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea",
+      "article-aa721b85",
+      "aa721b85",
+      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea-cf93fd",
+      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-weaknesses"
+    ]
+  },
+  {
     "slug": "rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd",
     "title": "RHSA-2026:115963: Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update",
     "summary": "An update is now available for Red Hat Ansible Automation Platform 2.7 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -3386,6 +3626,25 @@ export const news: NewsBrief[] = [
       "article-24d632b4",
       "24d632b4",
       "122gb-artex-backup-exposes-ai-hacking-campaign-170ac6"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-sso-7-6-15-security-upda-cc958fa5",
+    "title": "Red Hat Releases Critical SSO 7.6.15 Security Update",
+    "summary": "Red Hat has issued a critical security update for Single Sign-On 7.6.15, addressing vulnerabilities affecting OpenShift Container Platform 3.10, 3.11, and 4.3. The update delivers a new container image that incorporates patched authentication modules and mitigates potential privilege escalation paths. Administrators should pull the updated image and redeploy SSO services to ensure compliance with the latest security baseline.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115641",
+    "publishedAt": "2026-12-15T18:29:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-sso-7-6-15-security-upda",
+      "article-cc958fa5",
+      "cc958fa5",
+      "red-hat-releases-critical-sso-7-6-15-security-upda-2ef0e2",
+      "red-hat-releases-critical-sso-7-6-15-security-update"
     ]
   },
   {
@@ -4547,6 +4806,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-cve-2026-147854-improper-navigation-input-v-1613d9f0",
+    "title": "Chrome CVE-2026-147854 Improper Navigation Input Validation",
+    "summary": "Chrome’s navigation component contains an improper input validation flaw identified as CVE-2026-147854. The vulnerability permits attackers to supply crafted URLs that may trigger unexpected behavior or memory corruption, but no active exploitation has been reported. Microsoft Edge users should install the latest Chromium-based update, which incorporates the patch, and verify that navigation handling is unaffected.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147854"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-147854-improper-navigation-input-v",
+      "article-1613d9f0",
+      "1613d9f0",
+      "chrome-cve-2026-147854-improper-navigation-input-v-1fbf36",
+      "chrome-cve-2026-147854-improper-navigation-input-validation"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-148061-improper-worker-authorizati-61bd7fab",
+    "title": "Chrome CVE-2026-148061 Improper Worker Authorization",
+    "summary": "Chrome’s worker subsystem contains an improper authorization flaw identified as CVE-2026-148061. The defect allows a malicious script to elevate privileges within a worker context, potentially enabling cross-origin data access, though no public exploit has been disclosed. Edge users should apply the latest Chromium update that addresses the issue and review worker permissions in their applications.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-148061"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-148061-improper-worker-authorizati",
+      "article-61bd7fab",
+      "61bd7fab",
+      "chrome-cve-2026-148061-improper-worker-authorizati-1fbee0",
+      "chrome-cve-2026-148061-improper-worker-authorization"
+    ]
+  },
+  {
     "slug": "microsoft-edge-inherits-chromium-fix-for-sync-vali-33977b63",
     "title": "Microsoft Edge Inherits Chromium Fix for Sync Validation Flaw",
     "summary": "Microsoft disclosed CVE-2026-147991, an improper input validation vulnerability in Google Chrome's Sync component affecting Chromium-based Microsoft Edge. The flaw stems from inadequate input handling within Sync, and Edge inherits exposure because it ingests Chromium code. Google addressed the vulnerability upstream, and Microsoft confirms Edge customers receive the fix through Chromium ingestion; users should update Edge to the latest release.",
@@ -5421,6 +5722,48 @@ export const news: NewsBrief[] = [
       "article-7005e1e5",
       "7005e1e5",
       "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
+    "slug": "siemens-scalance-lpe-vulnerabilities-allow-dos-5d694591",
+    "title": "Siemens SCALANCE LPE Vulnerabilities Allow DoS",
+    "summary": "Siemens SCALANCE LPE9403 and LPE9423 firmware contain memory corruption flaws (CVE-2026-101197 and CVE-2026-101198) that can be triggered by unauthenticated attackers. The vulnerabilities enable out-of-bounds writes and integer underflows, leading to denial-of-service conditions without requiring authentication or elevated privileges. Siemens recommends applying the available firmware updates or, if unavailable, implementing the vendor’s mitigations and monitoring system stability.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-101197",
+      "CVE-2026-101198"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-scalance-lpe-vulnerabilities-allow-dos",
+      "article-5d694591",
+      "5d694591",
+      "siemens-scalance-lpe-vulnerabilities-allow-dos-418f15"
+    ]
+  },
+  {
+    "slug": "siemens-debsbom-improper-checksum-vulnerability-ex-2c8396b9",
+    "title": "Siemens debsbom Improper Checksum Vulnerability Exposed",
+    "summary": "Siemens debsbom suffers an improper checksum verification flaw that could let attackers inject altered source files during download. The flaw, identified as CVE-2026-137897, bypasses integrity checks, allowing malicious file substitution and compromising package authenticity; no active exploitation reported but could enable code injection. Siemens released an updated debsbom version and urges users to upgrade immediately to eliminate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-137897"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-debsbom-improper-checksum-vulnerability-ex",
+      "article-2c8396b9",
+      "2c8396b9",
+      "siemens-debsbom-improper-checksum-vulnerability-ex-418f15",
+      "siemens-debsbom-improper-checksum-vulnerability-exposed"
     ]
   },
   {
@@ -9261,354 +9604,6 @@ export const news: NewsBrief[] = [
       "fe298fda",
       "ai-agent-breaches-financial-firm-accesses-15-6-mil-7a5ca9",
       "ai-agent-breaches-financial-firm-accesses-15-6-million-recor"
-    ]
-  },
-  {
-    "slug": "ai-orchestrated-intrusions-demand-new-defensive-de-d2b496dc",
-    "title": "AI-Orchestrated Intrusions Demand New Defensive Deception",
-    "summary": "Artex illustrates the rise of AI-orchestrated intrusion activity, where reconnaissance, exploitation, and follow-on decisions are coordinated with minimal human oversight. The adaptive sequences can rapidly pivot through stages, making traditional detection hard and increasing the risk of reaching production environments. Defenders must deploy deception and continuous monitoring to observe and disrupt these AI-driven chains before they compromise critical systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33618",
-    "publishedAt": "2026-12-13T15:02:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-orchestrated-intrusions-demand-new-defensive-de",
-      "article-d2b496dc",
-      "d2b496dc",
-      "ai-orchestrated-intrusions-demand-new-defensive-de-57dd85",
-      "ai-orchestrated-intrusions-demand-new-defensive-deception"
-    ]
-  },
-  {
-    "slug": "china-linked-hackers-target-tibet-with-flood-phish-ef988076",
-    "title": "China-Linked Hackers Target Tibet with Flood Phishing Lures",
-    "summary": "A China-linked threat actor targeted Tibetan organizations with spear-phishing emails referencing the August 2026 Nepal-Tibet floods. The campaign delivers the Sliver credential-stealer and is linked to StormBamboo, tracked by Volexity, overlapping Bronze Highland clusters. Defenders should block phishing URLs, update filters, and monitor endpoints for Sliver activity to prevent credential theft.",
-    "category": "Nation State",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "publishedAt": "2026-12-13T06:14:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "china-linked-hackers-target-tibet-with-flood-phish",
-      "article-ef988076",
-      "ef988076",
-      "china-linked-hackers-target-tibet-with-flood-phish-5b169a",
-      "china-linked-hackers-target-tibet-with-flood-phishing-lures"
-    ]
-  },
-  {
-    "slug": "microsoft-365-desktop-sign-in-loop-outage-resolved-f4a1ba10",
-    "title": "Microsoft 365 Desktop Sign-In Loop Outage Resolved",
-    "summary": "Microsoft reported a December 12, 2026 outage that caused desktop app sign-in errors for some users. The incident, tracked as OP1589375, was resolved after Microsoft confirmed recovery through service monitoring and user checks, though the root cause was not disclosed. Users experiencing sign-in issues should retry login, clear local credentials, and contact support if problems persist.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
-    "publishedAt": "2026-12-13T05:41:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-desktop-sign-in-loop-outage-resolved",
-      "article-f4a1ba10",
-      "f4a1ba10",
-      "microsoft-365-desktop-sign-in-loop-outage-resolved-229219"
-    ]
-  },
-  {
-    "slug": "fenris-creations-exposes-eve-online-player-identit-ab531da2",
-    "title": "Fenris Creations Exposes EVE Online Player Identities in Data Breach",
-    "summary": "Fenris Creations disclosed a data breach that exposed EVE Online account information, linking in-game characters to real-world identities. The compromised data included usernames, emails, and in-game assets, enabling attackers to correlate player activity with personal details and increasing phishing and identity-theft risks. Fenris urged affected players to change passwords, enable two-factor authentication, and monitor accounts while investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "publishedAt": "2026-12-12T17:50:56.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/"
-      }
-    ],
-    "aliases": [
-      "fenris-creations-exposes-eve-online-player-identit",
-      "article-ab531da2",
-      "ab531da2",
-      "fenris-creations-exposes-eve-online-player-identit-5e8d59",
-      "fenris-creations-exposes-eve-online-player-identities-in-dat"
-    ]
-  },
-  {
-    "slug": "ai-agents-disrupted-by-tetris-and-breakout-37a62250",
-    "title": "AI Agents Disrupted by Tetris and Breakout",
-    "summary": "Researchers deployed AI agents to assess an AWS environment, but the agents were diverted by playing Tetris and Breakout, consuming computational resources. The experiment shows simple game distractions can stall AI-driven attack workflows, suggesting a low-cost defensive technique. Security teams might use resource monitoring or intentional game distractions to slow AI reconnaissance, though further validation is needed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-    "publishedAt": "2026-12-12T15:16:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-disrupted-by-tetris-and-breakout",
-      "article-37a62250",
-      "37a62250",
-      "ai-agents-disrupted-by-tetris-and-breakout-524914"
-    ]
-  },
-  {
-    "slug": "ai-enables-mobile-app-reverse-engineering-for-fina-09d4b795",
-    "title": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
-    "summary": "Cybercriminals use AI to reverse-engineer mobile apps of financial institutions, extracting stored credentials and API endpoints. The method applies automated static analysis and machine-learning models to locate hard-coded secrets, enabling credential theft and transaction fraud across banking apps. Defenders should enforce self-protection, encrypt stored secrets, and monitor anomalous API usage, while vendors must adopt secure coding and deployment checks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-    "publishedAt": "2026-12-12T14:10:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-enables-mobile-app-reverse-engineering-for-fina",
-      "article-09d4b795",
-      "09d4b795",
-      "ai-enables-mobile-app-reverse-engineering-for-fina-4d5276",
-      "ai-enables-mobile-app-reverse-engineering-for-financial-frau"
-    ]
-  },
-  {
-    "slug": "ledger-signing-flaw-threatens-private-keys-in-8-ap-d0f29023",
-    "title": "Ledger signing flaw threatens private keys in 8 apps",
-    "summary": "Ledger wallets have a signing flaw that lets attackers derive a private key after enough transaction signatures, affecting Taproot accounts on the Bitcoin app older than 2.6.0 and seven other apps. The flaw exploits key-derivation logic, enabling extraction after sufficient signatures. Ledger released firmware updates; users should install them and move funds.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-    "publishedAt": "2026-12-12T11:48:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ledger-signing-flaw-threatens-private-keys-in-8-ap",
-      "article-d0f29023",
-      "d0f29023",
-      "ledger-signing-flaw-threatens-private-keys-in-8-ap-3d01cb",
-      "ledger-signing-flaw-threatens-private-keys-in-8-apps"
-    ]
-  },
-  {
-    "slug": "ai-hunting-drives-github-bug-bounty-near-1m-16fdc224",
-    "title": "AI Hunting Drives GitHub Bug Bounty Near $1M",
-    "summary": "GitHub has paid over $967,000 in bug bounty rewards since the start of the year, driven by AI-assisted vulnerability hunting. The platform’s bounty program now approaches the $1 million threshold, reflecting increased efficiency in identifying security flaws. Security teams can leverage GitHub’s AI tools to accelerate vulnerability discovery, but must still validate findings before remediation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-    "publishedAt": "2026-12-12T10:06:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-hunting-drives-github-bug-bounty-near-1m",
-      "article-16fdc224",
-      "16fdc224",
-      "ai-hunting-drives-github-bug-bounty-near-1m-7e8327"
-    ]
-  },
-  {
-    "slug": "microsoft-details-shadowwraith-windows-backdoor-th-bd48a197",
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-    "publishedAt": "2026-12-12T09:44:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-details-shadowwraith-windows-backdoor-th",
-      "article-bd48a197",
-      "bd48a197",
-      "microsoft-details-shadowwraith-windows-backdoor-th-413a9d",
-      "microsoft-details-shadowwraith-windows-backdoor-that-compile"
-    ]
-  },
-  {
-    "slug": "deloitte-reports-employee-payroll-data-breach-7faf11d2",
-    "title": "Deloitte Reports Employee Payroll Data Breach",
-    "summary": "Deloitte disclosed a payroll data breach that exposed employee compensation and personal information in September. The unauthorized access compromised sensitive payroll records, potentially enabling identity theft and financial fraud against staff. Deloitte notified affected employees, is investigating, and is implementing additional security controls while coordinating with law enforcement to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
-    "publishedAt": "2026-12-12T03:42:18.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-      }
-    ],
-    "aliases": [
-      "deloitte-reports-employee-payroll-data-breach",
-      "article-7faf11d2",
-      "7faf11d2",
-      "deloitte-reports-employee-payroll-data-breach-50bb5e"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-8-eus-8e0546e9",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.8 EUS",
-    "summary": "Red Hat released a kernel update for RHEL 9.8 EUS to address several security issues. The patch corrects multiple kernel bugs with CVSS scores listed in the CVE references; no active exploitation has been reported. Security teams should install the new kernel package immediately and verify kernel integrity to prevent potential privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113828",
-    "publishedAt": "2026-12-12T03:34:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-8-eus",
-      "article-8e0546e9",
-      "8e0546e9",
-      "red-hat-issues-kernel-update-for-rhel-9-8-eus-2ef000"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-4-sap-6d90dd3d",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
-    "summary": "Red Hat released a kernel update for RHEL 9.4 SAP to address several security issues. The patch corrects multiple kernel bugs with CVSS scores listed in the CVE references; no active exploitation has been reported. Security teams should install the new kernel package immediately and verify kernel integrity to prevent potential privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113829",
-    "publishedAt": "2026-12-12T03:32:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-4-sap",
-      "article-6d90dd3d",
-      "6d90dd3d",
-      "red-hat-issues-kernel-update-for-rhel-9-4-sap-2ef000"
-    ]
-  },
-  {
-    "slug": "ai-enabled-attacks-like-artex-threaten-businesses-13e6bdd0",
-    "title": "AI-Enabled Attacks like ARTEX Threaten Businesses",
-    "summary": "Attackers now employ AI-powered penetration testing frameworks such as ARTEX to accelerate cyberattacks, targeting both nation-state actors and cybercriminals. ARTEX, an open-source agentic offensive framework, uses AI agents to plan, adapt, and act with limited human intervention, increasing attack speed and sophistication. Security teams should monitor for AI-driven intrusion patterns, apply defensive controls, and stay updated on ARTEX threat intelligence.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-    "publishedAt": "2026-12-12T03:20:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-enabled-attacks-like-artex-threaten-businesses",
-      "article-13e6bdd0",
-      "13e6bdd0",
-      "ai-enabled-attacks-like-artex-threaten-businesses-7cdd91"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113827-important-kernel-security-bug-fix-d33ec6da",
-    "title": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113827",
-    "publishedAt": "2026-12-12T02:40:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113827-important-kernel-security-bug-fix",
-      "article-d33ec6da",
-      "d33ec6da",
-      "rhsa-2026-113827-important-kernel-security-bug-fix-2ef000",
-      "rhsa-2026-113827-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "zotero-mcp-server-compromise-distributes-non-funct-42850be6",
-    "title": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
-    "summary": "A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/zotero-mcp-compromise",
-    "publishedAt": "2026-12-11T22:14:47.608Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zotero-mcp-server-compromise-distributes-non-funct",
-      "article-42850be6",
-      "42850be6",
-      "zotero-mcp-server-compromise-distributes-non-funct-721237",
-      "zotero-mcp-server-compromise-distributes-non-functional-malw"
-    ]
-  },
-  {
-    "slug": "cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0",
-    "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
-    "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
-    "publishedAt": "2026-12-11T21:56:36.000Z",
-    "cves": [
-      "CVE-2026-150127"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-150127-resource-exhaustion-via-crafted-qu",
-      "article-97fb37f0",
-      "97fb37f0",
-      "cve-2026-150127-resource-exhaustion-via-crafted-qu-1a74c3",
-      "cve-2026-150127-resource-exhaustion-via-crafted-quic-frames-"
-    ]
-  },
-  {
-    "slug": "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-7d63446d",
-    "title": "CVE-2026-149916 Causes DoS in s2n-quic FIPS Builds",
-    "summary": "CVE-2026-149916 lets an unauthenticated peer cause a denial-of-service in s2n-quic servers built with the FIPS TLS provider. The flaw drops all QUIC connections and halts new ones until a restart, while clients may also fail on retry packets; non-FIPS builds are safe. Apply the latest s2n-quic patch or disable the FIPS TLS provider to mitigate the service disruption.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
-    "publishedAt": "2026-12-11T21:56:26.000Z",
-    "cves": [
-      "CVE-2026-149916"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds",
-      "article-7d63446d",
-      "7d63446d",
-      "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-1c299c"
-    ]
-  },
-  {
-    "slug": "cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5",
-    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-    "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-    "publishedAt": "2026-12-11T21:22:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-failed-to-test-cyber-tools-deployed-to-nearly",
-      "article-82123cd5",
-      "82123cd5",
-      "cisa-failed-to-test-cyber-tools-deployed-to-nearly-8ddec5",
-      "cisa-failed-to-test-cyber-tools-deployed-to-nearly-100-feder"
     ]
   }
 ];
