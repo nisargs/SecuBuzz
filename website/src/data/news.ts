@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-openshift-4-14-81-security-update-5f4eac3f",
+    "title": "Red Hat Releases OpenShift 4.14.81 Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113725",
+    "publishedAt": "2026-12-17T19:01:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-openshift-4-14-81-security-update",
+      "article-5f4eac3f",
+      "5f4eac3f",
+      "red-hat-releases-openshift-4-14-81-security-update-2eeffd"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-postgresql-odbc-driver-b2aada21",
+    "title": "Red Hat Updates PostgreSQL-ODBC Driver",
+    "summary": "Red Hat issued a security update for the postgresql-odbc driver on Enterprise Linux 10. The update addresses vulnerabilities that could enable unauthorized access to database credentials, with CVSS scores linked via CVE references, though no exploitation has been reported. Deploy the new driver version to eliminate the identified risks immediately.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118184",
+    "publishedAt": "2026-12-17T18:56:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-postgresql-odbc-driver",
+      "article-b2aada21",
+      "b2aada21",
+      "red-hat-updates-postgresql-odbc-driver-2ef22d"
+    ]
+  },
+  {
     "slug": "php-releases-patch-for-five-critical-code-executio-072056f3",
     "title": "PHP Releases Patch for Five Critical Code Execution Flaws",
     "summary": "The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.",
@@ -594,6 +630,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "whitearmor-steals-896-gb-from-colombian-clinics-3af80db0",
+    "title": "WhiteArmor Steals 896 GB From Colombian Clinics",
+    "summary": "WhiteArmor extortion group exfiltrated approximately 896 GB of data from five Colombian healthcare institutions and erased databases at three of them. The attack targeted UROSOFT electronic health record platforms, exploiting system vulnerabilities to gain access, but no active exploitation of a public zero-day was reported. Affected clinics should conduct forensic investigations, restore backups, and apply security hardening to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/whitearmor-hackers/",
+    "publishedAt": "2026-12-17T14:36:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whitearmor-steals-896-gb-from-colombian-clinics",
+      "article-3af80db0",
+      "3af80db0",
+      "whitearmor-steals-896-gb-from-colombian-clinics-3c8b50"
+    ]
+  },
+  {
     "slug": "ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a",
     "title": "Ubuntu 22.04 LTS Qt Vulnerabilities Allow Remote DoS",
     "summary": "Ubuntu 22.04 LTS users face Qt library flaws enabling remote denial-of-service via malformed HTTP/2 headers, XML documents, or crafted fonts. Integer arithmetic bug (CVE-2023-51714), XML serialization flaw (CVE-2025-30348), and font handling issue (CVE-2026-124650) trigger resource exhaustion or crashes without authentication. Ubuntu patches all affected releases; administrators should install the latest updates to prevent DoS.",
@@ -675,6 +729,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "italian-fashion-houses-probe-ransomware-attacks-f2786088",
+    "title": "Italian Fashion Houses Probe Ransomware Attacks",
+    "summary": "Brunello Cucinelli and Loro Piana are probing ransomware attacks after a group claimed to have stolen data from four fashion houses and demanded $1.55 million. The incidents reportedly targeted corporate networks, but no confirmed compromise or data exfiltration has been verified by the companies.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+    "publishedAt": "2026-12-17T14:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "italian-fashion-houses-probe-ransomware-attacks",
+      "article-f2786088",
+      "f2786088",
+      "italian-fashion-houses-probe-ransomware-attacks-6834b0"
+    ]
+  },
+  {
     "slug": "iran-aligned-hackers-use-destructive-uefi-malware-97088acd",
     "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
     "summary": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system.",
@@ -691,6 +763,24 @@ export const news: NewsBrief[] = [
       "97088acd",
       "iran-aligned-hackers-use-destructive-uefi-malware-1ead16",
       "iran-aligned-hackers-use-destructive-uefi-malware-on-israeli"
+    ]
+  },
+  {
+    "slug": "booking-com-exposes-travelers-id-documents-7f707e4b",
+    "title": "Booking.com Exposes Travelers’ ID Documents",
+    "summary": "Booking.com disclosed that an external identity verification provider may have exposed travelers’ passport and ID card data, including images and verification results. The breach involved unauthorized access to the provider’s database, potentially compromising sensitive personal identifiers and biometric images. Booking.com urged affected customers to monitor accounts and offered guidance on securing personal information, while the provider investigates the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+    "publishedAt": "2026-12-17T14:01:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "booking-com-exposes-travelers-id-documents",
+      "article-7f707e4b",
+      "7f707e4b",
+      "booking-com-exposes-travelers-id-documents-1112b2"
     ]
   },
   {
@@ -731,6 +821,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118035-important-vim-security-update-9a214ca0",
+    "title": "RHSA-2026:118035: Important: vim security update",
+    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118035",
+    "publishedAt": "2026-12-17T13:39:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118035-important-vim-security-update",
+      "article-9a214ca0",
+      "9a214ca0",
+      "rhsa-2026-118035-important-vim-security-update-2ef228"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb",
+    "title": "RHSA-2026:118033: Important: fontforge security update",
+    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118033",
+    "publishedAt": "2026-12-17T13:29:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118033-important-fontforge-security-upda",
+      "article-3c6eebeb",
+      "3c6eebeb",
+      "rhsa-2026-118033-important-fontforge-security-upda-2ef228",
+      "rhsa-2026-118033-important-fontforge-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8",
     "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
     "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.",
@@ -764,6 +891,24 @@ export const news: NewsBrief[] = [
       "article-ba5be789",
       "ba5be789",
       "germany-seizes-android-malware-c-c-to-warn-users-7cf381"
+    ]
+  },
+  {
+    "slug": "jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60",
+    "title": "jsDelivr CDN Used for WebRTC Card Skimmers",
+    "summary": "Researchers uncovered a WebRTC-based skimmer that leveraged the legitimate jsDelivr CDN to serve malicious JavaScript on eight compromised sites. The loader opens a WebRTC data channel on UDP port 40000, executing received code via eval, enabling real-time card data exfiltration. Security teams should block traffic to the CDN’s malicious endpoints, update site scripts, and monitor for unauthorized WebRTC connections.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "publishedAt": "2026-12-17T12:57:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jsdelivr-cdn-used-for-webrtc-card-skimmers",
+      "article-27912c60",
+      "27912c60",
+      "jsdelivr-cdn-used-for-webrtc-card-skimmers-5aeb6b"
     ]
   },
   {
@@ -858,6 +1003,48 @@ export const news: NewsBrief[] = [
       "article-3d7a3da5",
       "3d7a3da5",
       "red-hat-issues-important-update-for-redis-7-2ef1d5"
+    ]
+  },
+  {
+    "slug": "inductive-ignition-cve-2026-146833-allows-unauthor-bcebcd94",
+    "title": "Inductive Ignition CVE-2026-146833 Allows Unauthorized DB Writes",
+    "summary": "Inductive Automation Ignition Gateway 8.3.0+ is affected by CVE-2026-146833, allowing authenticated Vision clients lacking legacy database access permission to write to database connections. The vulnerability stems from improper enforcement of the Legacy Database Access permission, enabling data tampering without elevated privileges. Inductive Automation has issued a patch; administrators should upgrade firmware and verify permission settings to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-146833"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "inductive-ignition-cve-2026-146833-allows-unauthor",
+      "article-bcebcd94",
+      "bcebcd94",
+      "inductive-ignition-cve-2026-146833-allows-unauthor-4184a0",
+      "inductive-ignition-cve-2026-146833-allows-unauthorized-db-wr"
+    ]
+  },
+  {
+    "slug": "lantronix-eds5000-cve-2026-147700-enables-root-fil-e71dc416",
+    "title": "Lantronix EDS5000 CVE-2026-147700 Enables Root File Overwrite",
+    "summary": "Lantronix EDS5000 Device Server firmware before 1.0.0 is affected by CVE-2026-147700, allowing unauthenticated attackers to create or overwrite predictable root files. The vulnerability stems from improper link resolution before file access, as the dsrcts_server service listens on TCP 8887 without authentication and writes to /var/run/. Lantronix released a firmware patch; operators should upgrade and restrict access to the dsrcts_server port.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-147700"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "lantronix-eds5000-cve-2026-147700-enables-root-fil",
+      "article-e71dc416",
+      "e71dc416",
+      "lantronix-eds5000-cve-2026-147700-enables-root-fil-4184a0",
+      "lantronix-eds5000-cve-2026-147700-enables-root-file-overwrit"
     ]
   },
   {
@@ -9444,200 +9631,6 @@ export const news: NewsBrief[] = [
       "article-fde68114",
       "fde68114",
       "eve-online-data-leak-reveals-players-real-names-6dc48c"
-    ]
-  },
-  {
-    "slug": "ubuntu-perl-cves-enable-dos-and-host-redirection-689679c2",
-    "title": "Ubuntu Perl CVEs Enable DoS and Host Redirection",
-    "summary": "Ubuntu’s Perl interpreter has three CVEs-CVE-2025-15649, CVE-2026-40558, and a YAML parsing flaw-allowing denial-of-service or arbitrary host connections via crafted ZIP, FTP, or YAML files. Attackers can trigger resource exhaustion or redirect clients to malicious servers, disrupting services without authentication. Ubuntu released updates for 26.04 LTS; users should apply the patches to mitigate the flaws.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9806-1",
-    "publishedAt": "2026-12-15T10:09:02.000Z",
-    "cves": [
-      "CVE-2025-15649",
-      "CVE-2026-40558"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-perl-cves-enable-dos-and-host-redirection",
-      "article-689679c2",
-      "689679c2",
-      "ubuntu-perl-cves-enable-dos-and-host-redirection-7e18e9"
-    ]
-  },
-  {
-    "slug": "apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5",
-    "title": "Apple 27.3 Updates Expand Siri AI Personal Data Access",
-    "summary": "Apple’s 27.3 update extends Siri’s ability to access personal data across apps like Calendar, Messages, Mail, Safari, Photos. It also adds device-security options and patches flaws that could let malicious apps bypass privacy restrictions to read sensitive data. Install the 27.3 update and audit app permissions to maintain privacy controls.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
-    "publishedAt": "2026-12-15T10:06:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-27-3-updates-expand-siri-ai-personal-data-ac",
-      "article-c71075b5",
-      "c71075b5",
-      "apple-27-3-updates-expand-siri-ai-personal-data-ac-788d8b",
-      "apple-27-3-updates-expand-siri-ai-personal-data-access"
-    ]
-  },
-  {
-    "slug": "microsoft-alerts-on-tpm-free-pcs-performance-issue-5d81f322",
-    "title": "Microsoft Alerts on TPM-Free PCs Performance Issues",
-    "summary": "Microsoft warned that PCs lacking a Trusted Platform Module (TPM) 2.0 may experience freezes and performance degradation after installing the 2026 security updates. The issue stems from the updates’ reliance on TPM-based cryptographic functions, causing resource contention on systems without the hardware module. Microsoft recommends installing TPM 2.0 firmware or applying the forthcoming hotpatch to mitigate freezes and restore stability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-    "publishedAt": "2026-12-15T09:54:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-alerts-on-tpm-free-pcs-performance-issue",
-      "article-5d81f322",
-      "5d81f322",
-      "microsoft-alerts-on-tpm-free-pcs-performance-issue-1f875a",
-      "microsoft-alerts-on-tpm-free-pcs-performance-issues"
-    ]
-  },
-  {
-    "slug": "critical-aws-ai-application-flaws-could-let-hacker-b18e37a0",
-    "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
-    "summary": "Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/aws-ai-application-flaws/",
-    "publishedAt": "2026-12-15T09:17:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "critical-aws-ai-application-flaws-could-let-hacker",
-      "article-b18e37a0",
-      "b18e37a0",
-      "critical-aws-ai-application-flaws-could-let-hacker-5f25e1",
-      "critical-aws-ai-application-flaws-could-let-hackers-gain-adm"
-    ]
-  },
-  {
-    "slug": "hackers-compromise-official-mailbird-installers-an-1463e50b",
-    "title": "Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs",
-    "summary": "Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users who installed or updated to version 4.38.2 on 64-bit Windows.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mailbird-installers-compromised/",
-    "publishedAt": "2026-12-15T09:15:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-compromise-official-mailbird-installers-an",
-      "article-1463e50b",
-      "1463e50b",
-      "hackers-compromise-official-mailbird-installers-an-431b54",
-      "hackers-compromise-official-mailbird-installers-and-updates-"
-    ]
-  },
-  {
-    "slug": "modsecurity-flaws-leak-secrets-and-crash-apache-se-9e1e64aa",
-    "title": "ModSecurity Flaws Leak Secrets and Crash Apache Servers",
-    "summary": "Researchers identified critical ModSecurity vulnerabilities that allow attackers to leak server secrets or crash Apache worker processes without authentication. The most severe flaw, rated 9.1 CVSS, targets the mod_security2 module and can be exploited even when administrators use the recommended configuration. Security teams should apply the latest ModSecurity patch and verify configuration settings to prevent data exposure and service disruption.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/",
-    "publishedAt": "2026-12-15T09:14:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "modsecurity-flaws-leak-secrets-and-crash-apache-se",
-      "article-9e1e64aa",
-      "9e1e64aa",
-      "modsecurity-flaws-leak-secrets-and-crash-apache-se-4f21bc",
-      "modsecurity-flaws-leak-secrets-and-crash-apache-servers"
-    ]
-  },
-  {
-    "slug": "hackers-automate-nemesiis-exploitation-with-self-s-0e0d33e8",
-    "title": "Hackers Automate NemesIIS Exploitation with Self-Spreading Malware",
-    "summary": "Attackers now automate the exploitation of Microsoft IIS and ASP.NET systems by deploying self-spreading malware that targets the critical NemesIIS vulnerability CVE-2026-142748. The worm scans networks, identifies vulnerable servers, and leverages the CVSS 9.8 flaw to execute arbitrary code without authentication. Microsoft has issued an out-of-band patch; administrators should apply it immediately and disable unused IIS services to stop propagation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-    "publishedAt": "2026-12-15T08:55:30.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-automate-nemesiis-exploitation-with-self-s",
-      "article-0e0d33e8",
-      "0e0d33e8",
-      "hackers-automate-nemesiis-exploitation-with-self-s-644e16",
-      "hackers-automate-nemesiis-exploitation-with-self-spreading-m"
-    ]
-  },
-  {
-    "slug": "microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca",
-    "title": "Microsoft Releases Hotpatch for Windows Startup Failures",
-    "summary": "Microsoft issued an emergency hotpatch to fix Windows startup failures on devices that had installed KB5135659, KB5143587, or KB5143900 December 2026 updates. The issue was caused by a corrupted system registry entry that prevented the boot loader from loading critical services. Users should apply the hotpatch immediately or roll back the problematic updates to restore normal boot behavior.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-    "publishedAt": "2026-12-15T08:47:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-releases-hotpatch-for-windows-startup-fa",
-      "article-7ad3e0ca",
-      "7ad3e0ca",
-      "microsoft-releases-hotpatch-for-windows-startup-fa-4b0844",
-      "microsoft-releases-hotpatch-for-windows-startup-failures"
-    ]
-  },
-  {
-    "slug": "malicious-firefox-extensions-steal-corporate-banki-97041d89",
-    "title": "Malicious Firefox Extensions Steal Corporate Banking Credentials",
-    "summary": "A set of 19 malicious Firefox add-ons, posing as diagnostic tools, targets Banco do Brasil corporate banking customers. Once installed, the extensions harvest banking credentials, session cookies, and one-time codes, exploiting the add-on vector; no CVE is cited but the flaw enables credential theft. Security teams should block the add-ons via the official store and enforce extension whitelisting.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-    "publishedAt": "2026-12-15T08:46:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malicious-firefox-extensions-steal-corporate-banki",
-      "article-97041d89",
-      "97041d89",
-      "malicious-firefox-extensions-steal-corporate-banki-41bbef",
-      "malicious-firefox-extensions-steal-corporate-banking-credent"
-    ]
-  },
-  {
-    "slug": "australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8",
-    "title": "Australian Police, Legal Aid, TAFE Breach Exposes 1,600 Identities",
-    "summary": "A cyberattack compromised NSW Police, Legal Aid NSW, and TAFE NSW, exposing email addresses and user IDs of about 1,600 students and staff. The breach involved unauthorized access to internal email systems, with no credential theft reported, underscoring weak perimeter controls and lack of MFA. Security teams should review access logs, enforce MFA, and apply timely patches to exposed services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cyberattacks-hit-australian-police/",
-    "publishedAt": "2026-12-15T08:46:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australian-police-legal-aid-tafe-breach-exposes-1",
-      "article-0cadafa8",
-      "0cadafa8",
-      "australian-police-legal-aid-tafe-breach-exposes-1-2b9f2d",
-      "australian-police-legal-aid-tafe-breach-exposes-1-600-identi"
     ]
   }
 ];

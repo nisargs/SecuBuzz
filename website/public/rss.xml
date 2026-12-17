@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:08:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases OpenShift 4.14.81 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</guid>
+      <description><![CDATA[Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:01:41 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113725">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates PostgreSQL-ODBC Driver</title>
+      <link>https://secubuzz.com/news/red-hat-updates-postgresql-odbc-driver-b2aada21</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-postgresql-odbc-driver-b2aada21</guid>
+      <description><![CDATA[Red Hat issued a security update for the postgresql-odbc driver on Enterprise Linux 10. The update addresses vulnerabilities that could enable unauthorized access to database credentials, with CVSS scores linked via CVE references, though no exploitation has been reported. Deploy the new driver version to eliminate the identified risks immediately.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:56:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118184">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>PHP Releases Patch for Five Critical Code Execution Flaws</title>
       <link>https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</link>
@@ -278,6 +296,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>WhiteArmor Steals 896 GB From Colombian Clinics</title>
+      <link>https://secubuzz.com/news/whitearmor-steals-896-gb-from-colombian-clinics-3af80db0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/whitearmor-steals-896-gb-from-colombian-clinics-3af80db0</guid>
+      <description><![CDATA[WhiteArmor extortion group exfiltrated approximately 896 GB of data from five Colombian healthcare institutions and erased databases at three of them. The attack targeted UROSOFT electronic health record platforms, exploiting system vulnerabilities to gain access, but no active exploitation of a public zero-day was reported. Affected clinics should conduct forensic investigations, restore backups, and apply security hardening to prevent recurrence.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:36:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/whitearmor-hackers/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Ubuntu 22.04 LTS Qt Vulnerabilities Allow Remote DoS</title>
       <link>https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</guid>
@@ -314,6 +341,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Italian Fashion Houses Probe Ransomware Attacks</title>
+      <link>https://secubuzz.com/news/italian-fashion-houses-probe-ransomware-attacks-f2786088</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/italian-fashion-houses-probe-ransomware-attacks-f2786088</guid>
+      <description><![CDATA[Brunello Cucinelli and Loro Piana are probing ransomware attacks after a group claimed to have stolen data from four fashion houses and demanded $1.55 million. The incidents reportedly targeted corporate networks, but no confirmed compromise or data exfiltration has been verified by the companies.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
+      <source url="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
       <title>Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties</title>
       <link>https://secubuzz.com/news/iran-aligned-hackers-use-destructive-uefi-malware-97088acd</link>
       <guid isPermaLink="true">https://secubuzz.com/news/iran-aligned-hackers-use-destructive-uefi-malware-97088acd</guid>
@@ -321,6 +357,15 @@
       <pubDate>Thu, 17 Dec 2026 14:14:07 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Booking.com Exposes Travelers’ ID Documents</title>
+      <link>https://secubuzz.com/news/booking-com-exposes-travelers-id-documents-7f707e4b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-exposes-travelers-id-documents-7f707e4b</guid>
+      <description><![CDATA[Booking.com disclosed that an external identity verification provider may have exposed travelers’ passport and ID card data, including images and verification results. The breach involved unauthorized access to the provider’s database, potentially compromising sensitive personal identifiers and biometric images. Booking.com urged affected customers to monitor accounts and offered guidance on securing personal information, while the provider investigates the incident.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:01:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/booking-com-third-party-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
@@ -341,6 +386,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:118035: Important: vim security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118035-important-vim-security-update-9a214ca0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118035-important-vim-security-update-9a214ca0</guid>
+      <description><![CDATA[An update for vim is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 17 Dec 2026 13:39:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118035">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118033: Important: fontforge security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb</guid>
+      <description><![CDATA[An update for fontforge is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 13:29:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118033">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Kernel Update for RHEL 9.4 SAP</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</guid>
@@ -357,6 +420,15 @@
       <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
       <source url="https://therecord.media/germany-android-malware-infection">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>jsDelivr CDN Used for WebRTC Card Skimmers</title>
+      <link>https://secubuzz.com/news/jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60</guid>
+      <description><![CDATA[Researchers uncovered a WebRTC-based skimmer that leveraged the legitimate jsDelivr CDN to serve malicious JavaScript on eight compromised sites. The loader opens a WebRTC data channel on UDP port 40000, executing received code via eval, enabling real-time card data exfiltration. Security teams should block traffic to the CDN’s malicious endpoints, update site scripts, and monitor for unauthorized WebRTC connections.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:57:41 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[Attackers exploit CVE-2026-131524, a remote code execution flaw in Cisco Secure Firewall ASA and FTD VPN web servers via crafted HTTP requests. The flaw arises from improper internal buffer handling, allowing crashes that can deny service; it is actively exploited in the wild. Cisco issued an urgent patch; apply the latest firmware update immediately to mitigate the risk.]]></description>
       <pubDate>Thu, 17 Dec 2026 12:30:04 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for redis:6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-redis-6-40981c27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-redis-6-40981c27</guid>
-      <description><![CDATA[Red Hat released a security update for redis:6 on RHEL8, fixing vulnerabilities that could let attackers exploit the in-memory store. The update references CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:6 exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:09:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117913">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for redis:7</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-redis-7-3d7a3da5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-redis-7-3d7a3da5</guid>
-      <description><![CDATA[Red Hat released a security update for redis:7 on RHEL9, fixing vulnerabilities that could let attackers exploit the in-memory store. The update cites CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:7 exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:03:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117914">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DPS Telecom NetGuardian832-G5</title>
-      <link>https://secubuzz.com/news/dps-telecom-netguardian832-g5-c9c057d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dps-telecom-netguardian832-g5-c9c057d2</guid>
-      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 . Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OFFIS DCMTK</title>
-      <link>https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</guid>
-      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Oxford Instruments Imaris Viewer</title>
-      <link>https://secubuzz.com/news/oxford-instruments-imaris-viewer-19f1130f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oxford-instruments-imaris-viewer-19f1130f</guid>
-      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 . Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer.]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Reports In-Wild Exploitation of IIS2Bleed</title>
-      <link>https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</guid>
-      <description><![CDATA[Microsoft reported in-the-wild exploitation of the IIS2Bleed flaw, tracked as CVE-2026-145705, which allows remote unauthenticated attackers to read memory from a privileged HTTP.sys process. The flaw exposes sensitive data without authentication, but no evidence of active exploitation beyond proof-of-concept is documented. Microsoft has issued a patch for affected Windows versions; administrators should apply the update promptly to prevent memory disclosure.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:53:15 GMT</pubDate>
-      <source url="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>WhatsApp Scammers Use Stolen Hostelworld Booking Data</title>
-      <link>https://secubuzz.com/news/whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a</guid>
-      <description><![CDATA[After a data breach at Hostelworld, attackers used stolen booking details to send scam WhatsApp messages to affected customers. The messages impersonate legitimate booking confirmations, tricking users into revealing personal information or transferring money. Customers should verify messages through official channels and report suspicious activity to Hostelworld and law enforcement.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:51:00 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Fortinet FortiWeb CVE Exploited for Password Theft</title>
-      <link>https://secubuzz.com/news/fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644</guid>
-      <description><![CDATA[Fortinet FortiWeb suffered a critical flaw, CVE-2026-142383, that attackers use to create hidden administrator accounts and exfiltrate passwords. The vulnerability, rated 9.8/10, allows unauthenticated remote code execution and was actively exploited by intruders to steal firewall configurations and access internal applications. Fortinet released a patch on December 9, 2026; administrators should apply the update immediately to mitigate the CVE.]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:47:09 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/">Cyber Security News</source>
       <category>CVE</category>
     </item>
   </channel>
