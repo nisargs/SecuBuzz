@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chinese-code-detected-in-air-force-platform-one-c96170aa",
+    "title": "Chinese Code Detected in Air Force Platform One",
+    "summary": "Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "publishedAt": "2026-12-17T21:30:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-code-detected-in-air-force-platform-one",
+      "article-c96170aa",
+      "c96170aa",
+      "chinese-code-detected-in-air-force-platform-one-1454cb"
+    ]
+  },
+  {
     "slug": "signed-drivers-still-vulnerable-to-byovd-attacks-3549b612",
     "title": "Signed Drivers Still Vulnerable to BYOVD Attacks",
     "summary": "Attackers can bypass endpoint security by leveraging signed drivers in BYOVD attacks, exploiting the trust Windows places in vendor signatures. The vulnerability arises because a signed driver performs legitimate functions, but attackers can modify its behavior to execute malicious code. Defenders should enforce driver integrity checks, monitor for anomalous driver behavior, and apply least-privilege policies to mitigate BYOVD risks.",
@@ -162,6 +180,84 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a",
+    "title": "Candiru Spyware Zero-Click Exploit Targets WeChat Users",
+    "summary": "Candiru spyware deployed a zero-click exploit against WeChat users in Israel, Finland, China, and Yemen, leveraging a client-side vulnerability. Researchers determined the attack chain required no user interaction, enabling remote code execution via a malformed message payload. Security teams should update WeChat to the latest version and monitor for anomalous outbound traffic to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+    "publishedAt": "2026-12-17T19:33:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "candiru-spyware-zero-click-exploit-targets-wechat",
+      "article-adb57e7a",
+      "adb57e7a",
+      "candiru-spyware-zero-click-exploit-targets-wechat-3a156e",
+      "candiru-spyware-zero-click-exploit-targets-wechat-users"
+    ]
+  },
+  {
+    "slug": "apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71",
+    "title": "Apache Traffic Server Vulnerabilities Fixed in 10.2.2",
+    "summary": "Apache Traffic Server versions up to 10.2.1 contain multiple vulnerabilities that could allow remote attackers to execute arbitrary code. The flaws stem from insufficient input validation in the HTTP/2 module, leading to potential denial-of-service and code execution. Apache released Traffic Server 9.2.17 and 10.2.2 with fixes; administrators should upgrade promptly to eliminate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+    "publishedAt": "2026-12-17T19:27:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-traffic-server-vulnerabilities-fixed-in-10",
+      "article-4553fb71",
+      "4553fb71",
+      "apache-traffic-server-vulnerabilities-fixed-in-10-5e4b2a",
+      "apache-traffic-server-vulnerabilities-fixed-in-10-2-2"
+    ]
+  },
+  {
+    "slug": "redis-breach-exposes-customer-database-backups-20899598",
+    "title": "Redis Breach Exposes Customer Database Backups",
+    "summary": "Redis disclosed a breach where attackers accessed its development and software release infrastructure, exposing customer database backups. The incident involved unauthorized credential compromise, but no evidence of active exploitation or data exfiltration beyond backup files. Redis is investigating the breach and has not released a patch, but recommends monitoring for anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "publishedAt": "2026-12-17T19:24:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redis-breach-exposes-customer-database-backups",
+      "article-20899598",
+      "20899598",
+      "redis-breach-exposes-customer-database-backups-8cad46"
+    ]
+  },
+  {
+    "slug": "vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df",
+    "title": "VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion",
+    "summary": "VMware issued advisory AV26-1279, warning of multiple vulnerabilities affecting ESXi, vCenter, Workstation, Fusion, and Remote Console. The flaws, identified by CVE-2026-149556, CVE-2026-149557, and others, could allow authenticated attackers to gain elevated privileges or execute code. VMware recommends applying the VMSA-2026-0012 updates immediately to mitigate the identified security risks and monitor for related alerts.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+    "publishedAt": "2026-12-17T19:22:43.000Z",
+    "cves": [
+      "CVE-2026-149556",
+      "CVE-2026-149557"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-advises-on-multiple-vulnerabilities-in-esxi",
+      "article-617402df",
+      "617402df",
+      "vmware-advises-on-multiple-vulnerabilities-in-esxi-785300",
+      "vmware-advises-on-multiple-vulnerabilities-in-esxi-workstati"
+    ]
+  },
+  {
     "slug": "red-hat-releases-openshift-4-14-81-security-update-5f4eac3f",
     "title": "Red Hat Releases OpenShift 4.14.81 Security Update",
     "summary": "Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.",
@@ -195,6 +291,25 @@ export const news: NewsBrief[] = [
       "article-b2aada21",
       "b2aada21",
       "red-hat-updates-postgresql-odbc-driver-2ef22d"
+    ]
+  },
+  {
+    "slug": "threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d",
+    "title": "ThreatsDay Highlights Rapid Account Hijacks and AI-Driven Bank Hacks",
+    "summary": "ThreatsDay reports that attackers can hijack accounts in 18 seconds, leveraging AI to automate bank hacks and exploit over 100 critical flaws. The report emphasizes that many attacks rely on legacy vulnerabilities, with attackers using automated tools to identify and exploit weak servers. Security teams should prioritize patching known flaws, enable multi-factor authentication, and monitor for anomalous login activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "publishedAt": "2026-12-17T18:55:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "threatsday-highlights-rapid-account-hijacks-and-ai",
+      "article-8d2a0a4d",
+      "8d2a0a4d",
+      "threatsday-highlights-rapid-account-hijacks-and-ai-4ad42a",
+      "threatsday-highlights-rapid-account-hijacks-and-ai-driven-ba"
     ]
   },
   {
@@ -292,6 +407,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-satellite-6-17-receives-important-security-08bc9330",
+    "title": "Red Hat Satellite 6.17 Receives Important Security Update",
+    "summary": "Red Hat released an important security update for Satellite 6.17, addressing multiple vulnerabilities identified in the product. The update mitigates potential remote code execution and privilege escalation flaws, though specific CVE identifiers are not disclosed. Administrators should apply the update immediately and review the CVE links for detailed severity information.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118188",
+    "publishedAt": "2026-12-17T18:32:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-satellite-6-17-receives-important-security",
+      "article-08bc9330",
+      "08bc9330",
+      "red-hat-satellite-6-17-receives-important-security-2ef22d",
+      "red-hat-satellite-6-17-receives-important-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-update-for-rhel-10-7fdca579",
     "title": "Red Hat Releases Kernel Update for RHEL 10",
     "summary": "Red Hat issued a kernel update for Red Hat Enterprise Linux 10, addressing multiple security defects and enhancements. The advisory lists several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed vulnerabilities.",
@@ -307,6 +441,25 @@ export const news: NewsBrief[] = [
       "article-7fdca579",
       "7fdca579",
       "red-hat-releases-kernel-update-for-rhel-10-2ef1ce"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113733-important-openshift-container-pla-e90f7afd",
+    "title": "RHSA-2026:113733: Important: OpenShift Container Platform 4.12.106 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113733",
+    "publishedAt": "2026-12-17T18:06:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113733-important-openshift-container-pla",
+      "article-e90f7afd",
+      "e90f7afd",
+      "rhsa-2026-113733-important-openshift-container-pla-2eeffd",
+      "rhsa-2026-113733-important-openshift-container-platform-4-12"
     ]
   },
   {
@@ -473,6 +626,27 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-purview-privilege-escalation-vulnerabili-07842795",
+    "title": "Microsoft Purview Privilege Escalation Vulnerability",
+    "summary": "A Microsoft Purview authentication bypass allows attackers to spoof credentials and elevate privileges across a network. The flaw, identified as CVE-2026-125148, exploits improper session validation and could enable unauthorized access to protected resources. Microsoft has released a patch for all affected Purview versions; administrators should apply the update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-125148"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-purview-privilege-escalation-vulnerabili",
+      "article-07842795",
+      "07842795",
+      "microsoft-purview-privilege-escalation-vulnerabili-1fdc69",
+      "microsoft-purview-privilege-escalation-vulnerability"
     ]
   },
   {
@@ -1247,6 +1421,48 @@ export const news: NewsBrief[] = [
       "article-3d7a3da5",
       "3d7a3da5",
       "red-hat-issues-important-update-for-redis-7-2ef1d5"
+    ]
+  },
+  {
+    "slug": "crebri-erp-password-reset-exploit-enables-account-8d43b4af",
+    "title": "Crebri ERP Password Reset Exploit Enables Account Takeover",
+    "summary": "A vulnerability in Crebri Technologies ERP allows unauthenticated attackers to take over user accounts via weak password recovery. The flaw, CVE-2026-147536, permits attackers to access any user’s password reset token, enabling account takeover; CVSS 9.8 signals severe risk. No vendor patch is available; organizations should disable password reset functionality or enforce multi-factor authentication until a fix is released.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-147536"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "crebri-erp-password-reset-exploit-enables-account",
+      "article-8d43b4af",
+      "8d43b4af",
+      "crebri-erp-password-reset-exploit-enables-account-4184a0",
+      "crebri-erp-password-reset-exploit-enables-account-takeover"
+    ]
+  },
+  {
+    "slug": "tozed-router-os-command-injection-enables-remote-c-726b3b47",
+    "title": "Tozed Router OS Command Injection Enables Remote Code Execution",
+    "summary": "Tozed Kangwei ZLT X300 5G CPE routers contain an OS command injection flaw in the TR-069/CWMP client daemon. CVE-2026-147761 lets attackers using a rogue LTE base station inject unsanitized parameters, enabling code execution; CVSS 8.8 signals high risk. No patch exists; operators should block TR-069 or apply firmware updates once a fix is released.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-147761"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "tozed-router-os-command-injection-enables-remote-c",
+      "article-726b3b47",
+      "726b3b47",
+      "tozed-router-os-command-injection-enables-remote-c-4184a0",
+      "tozed-router-os-command-injection-enables-remote-code-execut"
     ]
   },
   {
@@ -2111,6 +2327,27 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "keepassxc-browser-integration-exposes-sensitive-da-ba7ec716",
+    "title": "KeePassXC Browser Integration Exposes Sensitive Data",
+    "summary": "KeePassXC’s browser integration contains a flaw that lets attackers read sensitive data when a user opens a malicious file or visits a malicious page. CVE-2026-126960 carries a CVSS score of 6.5 and requires user interaction to exploit. No patch is available; users should avoid untrusted sites and disable browser integration until a fix is released.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-126960"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "keepassxc-browser-integration-exposes-sensitive-da",
+      "article-ba7ec716",
+      "ba7ec716",
+      "keepassxc-browser-integration-exposes-sensitive-da-77f43b",
+      "keepassxc-browser-integration-exposes-sensitive-data"
     ]
   },
   {
@@ -9392,251 +9629,6 @@ export const news: NewsBrief[] = [
       "0f26f50b",
       "ai-agent-exploits-cve-2026-141110-on-citrix-netsca-785004",
       "ai-agent-exploits-cve-2026-141110-on-citrix-netscaler"
-    ]
-  },
-  {
-    "slug": "cloudflare-secures-8-6b-ai-compute-deal-62cf1faa",
-    "title": "Cloudflare Secures $8.6B AI Compute Deal",
-    "summary": "Cloudflare announced a seven-year, $8.6 billion agreement with a leading U.S. AI company to provide CPU compute infrastructure. The contract includes a $7.9 billion CPU compute component and a $750 million cloud services pool-of-funds agreement, reflecting rising CPU demand from AI agents. Cloudflare will expand its infrastructure capacity to support the AI workloads, with no immediate security implications reported.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
-    "publishedAt": "2026-12-15T12:33:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-secures-8-6b-ai-compute-deal",
-      "article-62cf1faa",
-      "62cf1faa",
-      "cloudflare-secures-8-6b-ai-compute-deal-568f38"
-    ]
-  },
-  {
-    "slug": "microsoft-365-authenticates-phishing-for-100-brand-4508abef",
-    "title": "Microsoft 365 Authenticates Phishing for 100 Brands",
-    "summary": "Attackers used Microsoft 365 authentication to send phishing emails spoofing over 100 brands, bypassing SPF, DKIM, and DMARC. The SoftSeal technique exploited properly configured brand mailboxes, enabling attackers to deliver convincing messages that likely increased credential-stealing success. Security teams should enforce stricter domain authentication, monitor anomalous outbound mail, and apply Microsoft’s hardening guidelines to mitigate SoftSeal.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
-    "publishedAt": "2026-12-15T12:31:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-authenticates-phishing-for-100-brand",
-      "article-4508abef",
-      "4508abef",
-      "microsoft-365-authenticates-phishing-for-100-brand-7188a4",
-      "microsoft-365-authenticates-phishing-for-100-brands"
-    ]
-  },
-  {
-    "slug": "apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581",
-    "title": "Apple Fixes 347 Vulnerabilities, Including Chrome Exploit",
-    "summary": "Apple patched 347 macOS vulnerabilities, including a flaw exploited in Chrome that could allow remote code execution, root privilege escalation, and Gatekeeper bypass. The flaw stems from improper input validation in the browser engine, enabling attackers to execute arbitrary code and elevate privileges. Apple released the update via macOS 14.5; users should install it immediately to mitigate the exploitation vector.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-    "publishedAt": "2026-12-15T12:28:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-fixes-347-vulnerabilities-including-chrome-e",
-      "article-7af6a581",
-      "7af6a581",
-      "apple-fixes-347-vulnerabilities-including-chrome-e-2e569b",
-      "apple-fixes-347-vulnerabilities-including-chrome-exploit"
-    ]
-  },
-  {
-    "slug": "apple-fixes-password-capture-flaw-in-iphone-update-9b10c998",
-    "title": "Apple Fixes Password-Capture Flaw in iPhone Update",
-    "summary": "Apple’s latest iPhone update addresses more than 100 flaws, including a vulnerability that could allow an application to capture passwords typed into other apps. The flaw arises from insufficient isolation between input fields, enabling malicious apps to intercept keystrokes and exfiltrate credentials. Users should install the iOS 17.5 update immediately to eliminate the credential-capture risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type",
-    "publishedAt": "2026-12-15T12:21:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-fixes-password-capture-flaw-in-iphone-update",
-      "article-9b10c998",
-      "9b10c998",
-      "apple-fixes-password-capture-flaw-in-iphone-update-7584fa"
-    ]
-  },
-  {
-    "slug": "ai-recovers-typing-from-audio-7005e1e5",
-    "title": "AI Recovers Typing from Audio",
-    "summary": "Researchers showed GPT Astra 6.3 can reconstruct keystrokes from a video, proving typing patterns are recoverable from audio cues. The method exploits subtle acoustic signatures of key presses, allowing passive eavesdroppers to capture sensitive input without device access. No vendor patch is available; organizations should enforce secure audio handling, restrict recording permissions, and monitor for anomalous audio capture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-    "publishedAt": "2026-12-15T12:03:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-recovers-typing-from-audio",
-      "article-7005e1e5",
-      "7005e1e5",
-      "ai-recovers-typing-from-audio-647c54"
-    ]
-  },
-  {
-    "slug": "siemens-fcm-configurator-vulnerability-enables-cod-1351caf6",
-    "title": "Siemens FCM Configurator Vulnerability Enables Code Execution",
-    "summary": "A directory path traversal flaw in Siemens SICAM FCM Configurator lets attackers overwrite local files, enabling arbitrary code execution. CVE-2026-121879 carries a CVSS 9.8 score and is exploitable without authentication, threatening critical manufacturing and energy sectors worldwide. Siemens has issued patches for all affected versions and recommends immediate update or applying vendor-issued mitigations for unpatched deployments.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-121879"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-fcm-configurator-vulnerability-enables-cod",
-      "article-1351caf6",
-      "1351caf6",
-      "siemens-fcm-configurator-vulnerability-enables-cod-418f15",
-      "siemens-fcm-configurator-vulnerability-enables-code-executio"
-    ]
-  },
-  {
-    "slug": "siemens-simatic-s7-1500-firmware-vulnerabilities-e-46ed4ced",
-    "title": "Siemens SIMATIC S7-1500 Firmware Vulnerabilities Exposed",
-    "summary": "Siemens disclosed two memory disclosure and denial-of-service flaws in SIMATIC S7-1500 controllers, affecting CPU 1504D TF, 1507D TF, and ET 200SP 1510SP models. Unauthenticated attackers can read memory or trigger a crash via CVE-2026-136161 and CVE-2026-136162, compromising device confidentiality and availability. Siemens released firmware updates for all affected versions and recommends upgrade; interim mitigations are available for unpatched products.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-136161",
-      "CVE-2026-136162"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-simatic-s7-1500-firmware-vulnerabilities-e",
-      "article-46ed4ced",
-      "46ed4ced",
-      "siemens-simatic-s7-1500-firmware-vulnerabilities-e-418f15",
-      "siemens-simatic-s7-1500-firmware-vulnerabilities-exposed"
-    ]
-  },
-  {
-    "slug": "cisa-malcolm-42298a74",
-    "title": "CISA Malcolm",
-    "summary": "The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 . Expand All + CVE-2026-140285 With WISE enabled, ARKIME_ALLOW_WISE_GUI_CONFIG=true set, and the example PIN left unchanged, an attacker who can reach the WISE configuration interface submits WISE2019 when prompted for the configuration PIN and the change is accepted, since the PIN is publicly documented rather than operator-specific.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-140285",
-      "CVE-2026-140286",
-      "CVE-2026-140287",
-      "CVE-2026-140288",
-      "CVE-2026-140296",
-      "CVE-2026-140305",
-      "CVE-2026-140308",
-      "CVE-2026-140309",
-      "CVE-2026-140310",
-      "CVE-2026-140311"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-malcolm",
-      "article-42298a74",
-      "42298a74",
-      "cisa-malcolm-418f15"
-    ]
-  },
-  {
-    "slug": "advance-care-ip-nurse-call-system-missing-auth-vul-71c284f0",
-    "title": "Advance Care IP Nurse Call System Missing Auth Vulnerability",
-    "summary": "A missing authorization flaw in the Advance Care IP Nurse Call System web interface lets unauthenticated attackers modify device settings. CVE-2026-146700 carries a CVSS score of 5.3 and could affect healthcare infrastructure in Australia, New Zealand, Singapore, and Canada. Advance Care has issued patches for all affected firmware; administrators should apply updates immediately to block unauthorized configuration changes.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-146700"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "advance-care-ip-nurse-call-system-missing-auth-vul",
-      "article-71c284f0",
-      "71c284f0",
-      "advance-care-ip-nurse-call-system-missing-auth-vul-4b3d48",
-      "advance-care-ip-nurse-call-system-missing-auth-vulnerability"
-    ]
-  },
-  {
-    "slug": "siemens-simatic-s7-plc-web-server-request-smugglin-238989c2",
-    "title": "Siemens SIMATIC S7 PLC Web Server Request Smuggling Vulnerabilities",
-    "summary": "Siemens SIMATIC S7-1500 PLCs have two HTTP request smuggling flaws in their web server that let unauthenticated attackers desynchronize requests behind an intermediate HTTP proxy. The flaws, CVE-2026-64978 and CVE-2026-64979, can compromise confidentiality and integrity of affected systems. Siemens released updated firmware for all affected models and advises applying the latest versions or mitigations if updates are not yet available.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-64978",
-      "CVE-2026-64979"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-simatic-s7-plc-web-server-request-smugglin",
-      "article-238989c2",
-      "238989c2",
-      "siemens-simatic-s7-plc-web-server-request-smugglin-418f15",
-      "siemens-simatic-s7-plc-web-server-request-smuggling-vulnerab"
-    ]
-  },
-  {
-    "slug": "siemens-plant-simulation-vulnerabilities-enable-ar-01409b55",
-    "title": "Siemens Plant Simulation Vulnerabilities Enable Arbitrary Code Execution",
-    "summary": "Siemens Tecnomatix Plant Simulation V2504 and V2606 have two file parsing flaws that trigger when processing SPP files, causing crashes or execution. The flaws stem from an integer overflow and signed-to-unsigned conversion error, rated CVSS 7.8, and can be triggered by malicious SPP files without user interaction. Siemens released updated versions; security teams should upgrade immediately to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-plant-simulation-vulnerabilities-enable-ar",
-      "article-01409b55",
-      "01409b55",
-      "siemens-plant-simulation-vulnerabilities-enable-ar-418f15",
-      "siemens-plant-simulation-vulnerabilities-enable-arbitrary-co"
-    ]
-  },
-  {
-    "slug": "siemens-building-x-access-oauth-vulnerabilities-ex-a45b4eb1",
-    "title": "Siemens Building X Access OAuth Vulnerabilities Expose Tokens",
-    "summary": "Siemens Building X Access for Android and iOS contains multiple OAuth handling flaws that can allow attackers to obtain access tokens. The root causes include nonce reuse, key pair reuse in encryption, and sensitive data logged, rated CVSS 6.5, and can be exploited without user interaction. Siemens released updates; teams should upgrade to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-building-x-access-oauth-vulnerabilities-ex",
-      "article-a45b4eb1",
-      "a45b4eb1",
-      "siemens-building-x-access-oauth-vulnerabilities-ex-418f15",
-      "siemens-building-x-access-oauth-vulnerabilities-expose-token"
     ]
   }
 ];

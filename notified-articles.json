@@ -9671,5 +9671,17 @@
   "https://access.redhat.com/errata/RHSA-2026:118189",
   "https://ubuntu.com/security/notices/USN-9881-1",
   "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/"
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "https://access.redhat.com/errata/RHSA-2026:118188",
+  "https://access.redhat.com/errata/RHSA-2026:113733",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/"
 ]

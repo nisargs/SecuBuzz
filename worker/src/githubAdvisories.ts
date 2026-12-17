@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-59872",
+    "cveID": "CVE-2026-59872",
+    "slug": "cve-2026-59872",
+    "vendor": "Composer",
+    "product": "baserproject/basercms",
+    "name": "baserCMS Admin API SQL injection via unvalidated query conditions",
+    "dateAdded": "2026-12-17",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions UploaderFilesService::createAdminIndexConditions() accepts a raw conditions array from user-supplied query parameters and passes it directly to CakePHP's Query::where() without any allowlist validation or escaping.",
+    "requiredAction": "Upgrade baserproject/basercms to version 5.2.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59872"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-68540",
     "cveID": "CVE-2026-68540",
     "slug": "cve-2026-68540",
@@ -1152,33 +1179,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-87007",
-    "cveID": "CVE-2026-87007",
-    "slug": "cve-2026-87007",
-    "vendor": "Rust (Cargo)",
-    "product": "crw-renderer",
-    "name": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-441",
-    "ransomware": false,
-    "description": "Summary In crw-server, the SSRF allow/deny-list (crw_core::url_safety) is enforced only once, against the caller-supplied url, before the request is dispatched to a renderer; the CDP-driven JS-rendering tiers (LightPanda — the default JS renderer — and Chrome) then drive the target page via Page.navigate and follow every subsequent redirect, JS-triggered navigation, and in-page XHR/fetch entirely...",
-    "requiredAction": "Upgrade crw-renderer to version 0.30.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5jp3-339h-vxqw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87007"
       }
     ],
     "source": "GITHUB"

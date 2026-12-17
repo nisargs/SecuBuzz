@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:44:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:44:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chinese Code Detected in Air Force Platform One</title>
+      <link>https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</guid>
+      <description><![CDATA[Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.]]></description>
+      <pubDate>Thu, 17 Dec 2026 21:30:07 GMT</pubDate>
+      <source url="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Signed Drivers Still Vulnerable to BYOVD Attacks</title>
       <link>https://secubuzz.com/news/signed-drivers-still-vulnerable-to-byovd-attacks-3549b612</link>
@@ -80,6 +89,42 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Candiru Spyware Zero-Click Exploit Targets WeChat Users</title>
+      <link>https://secubuzz.com/news/candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a</guid>
+      <description><![CDATA[Candiru spyware deployed a zero-click exploit against WeChat users in Israel, Finland, China, and Yemen, leveraging a client-side vulnerability. Researchers determined the attack chain required no user interaction, enabling remote code execution via a malformed message payload. Security teams should update WeChat to the latest version and monitor for anomalous outbound traffic to mitigate the threat.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:33:00 GMT</pubDate>
+      <source url="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat">The Record</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apache Traffic Server Vulnerabilities Fixed in 10.2.2</title>
+      <link>https://secubuzz.com/news/apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71</guid>
+      <description><![CDATA[Apache Traffic Server versions up to 10.2.1 contain multiple vulnerabilities that could allow remote attackers to execute arbitrary code. The flaws stem from insufficient input validation in the HTTP/2 module, leading to potential denial-of-service and code execution. Apache released Traffic Server 9.2.17 and 10.2.2 with fixes; administrators should upgrade promptly to eliminate the risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:27:51 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Redis Breach Exposes Customer Database Backups</title>
+      <link>https://secubuzz.com/news/redis-breach-exposes-customer-database-backups-20899598</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/redis-breach-exposes-customer-database-backups-20899598</guid>
+      <description><![CDATA[Redis disclosed a breach where attackers accessed its development and software release infrastructure, exposing customer database backups. The incident involved unauthorized credential compromise, but no evidence of active exploitation or data exfiltration beyond backup files. Redis is investigating the breach and has not released a patch, but recommends monitoring for anomalous activity.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:24:00 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion</title>
+      <link>https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</guid>
+      <description><![CDATA[VMware issued advisory AV26-1279, warning of multiple vulnerabilities affecting ESXi, vCenter, Workstation, Fusion, and Remote Console. The flaws, identified by CVE-2026-149556, CVE-2026-149557, and others, could allow authenticated attackers to gain elevated privileges or execute code. VMware recommends applying the VMSA-2026-0012 updates immediately to mitigate the identified security risks and monitor for related alerts.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:22:43 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Hat Releases OpenShift 4.14.81 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</guid>
@@ -96,6 +141,15 @@
       <pubDate>Thu, 17 Dec 2026 18:56:04 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118184">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ThreatsDay Highlights Rapid Account Hijacks and AI-Driven Bank Hacks</title>
+      <link>https://secubuzz.com/news/threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d</guid>
+      <description><![CDATA[ThreatsDay reports that attackers can hijack accounts in 18 seconds, leveraging AI to automate bank hacks and exploit over 100 critical flaws. The report emphasizes that many attacks rely on legacy vulnerabilities, with attackers using automated tools to identify and exploit weak servers. Security teams should prioritize patching known flaws, enable multi-factor authentication, and monitor for anomalous login activity.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:55:47 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html">The Hacker News</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:115811: Important: OpenShift Container Platform 4.18.64 packages and security update</title>
@@ -143,6 +197,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Satellite 6.17 Receives Important Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-08bc9330</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-08bc9330</guid>
+      <description><![CDATA[Red Hat released an important security update for Satellite 6.17, addressing multiple vulnerabilities identified in the product. The update mitigates potential remote code execution and privilege escalation flaws, though specific CVE identifiers are not disclosed. Administrators should apply the update immediately and review the CVE links for detailed severity information.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:32:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118188">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases Kernel Update for RHEL 10</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</guid>
@@ -150,6 +213,15 @@
       <pubDate>Thu, 17 Dec 2026 18:15:47 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117766">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113733: Important: OpenShift Container Platform 4.12.106 packages and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113733-important-openshift-container-pla-e90f7afd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113733-important-openshift-container-pla-e90f7afd</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:06:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113733">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update</title>
@@ -231,6 +303,15 @@
       <pubDate>Thu, 17 Dec 2026 16:04:25 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118085">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Purview Privilege Escalation Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-purview-privilege-escalation-vulnerabili-07842795</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-purview-privilege-escalation-vulnerabili-07842795</guid>
+      <description><![CDATA[A Microsoft Purview authentication bypass allows attackers to spoof credentials and elevate privileges across a network. The flaw, identified as CVE-2026-125148, exploits improper session validation and could enable unauthorized access to protected resources. Microsoft has released a patch for all affected Purview versions; administrators should apply the update immediately to mitigate the risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Word Information Disclosure CVE-2026-112720</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[Red Enterprise Linux 9.6 EUS users encounter a fontforge flaw that could let attackers exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.]]></description>
       <pubDate>Thu, 17 Dec 2026 14:53:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118079">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft</title>
-      <link>https://secubuzz.com/news/new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2</guid>
-      <description><![CDATA[A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:53:41 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-hashwhisker-windows-rat/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Qt Framework Faces Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</guid>
-      <description><![CDATA[Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:51:54 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9879-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agents Enable Supply Chain Delivery to Fortune 500</title>
-      <link>https://secubuzz.com/news/ai-agents-enable-supply-chain-delivery-to-fortune-8656f162</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-enable-supply-chain-delivery-to-fortune-8656f162</guid>
-      <description><![CDATA[Researchers exposed a supply-chain vector that lets attackers embed malicious code into Fortune 500 firms via AI agents without repository compromise. The method leverages AI skill modules, bypassing human interaction and repository integrity checks, enabling payload delivery directly to production. Teams should audit AI agent skill usage, enforce strict package validation, and apply vendor patches to mitigate this emerging vector.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:49:19 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ironscales Launches Agentic Shield to Block Prompt Injection Emails</title>
-      <link>https://secubuzz.com/news/ironscales-launches-agentic-shield-to-block-prompt-809c2fb1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ironscales-launches-agentic-shield-to-block-prompt-809c2fb1</guid>
-      <description><![CDATA[Ironscales launched Agentic Shield, a tool that scans emails for hidden prompt injection aimed at AI assistants like Copilot and Gemini. It flags covert text that bypasses human review, preventing AI assistants from executing malicious commands hidden in normal messages. Three additional modules protect employee accounts, long-time vendors, and outbound mail; organizations should deploy the solution to mitigate this vector.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:39:18 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WhiteArmor Steals 896 GB From Colombian Clinics</title>
-      <link>https://secubuzz.com/news/whitearmor-steals-896-gb-from-colombian-clinics-3af80db0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whitearmor-steals-896-gb-from-colombian-clinics-3af80db0</guid>
-      <description><![CDATA[WhiteArmor extortion group exfiltrated approximately 896 GB of data from five Colombian healthcare institutions and erased databases at three of them. The attack targeted UROSOFT electronic health record platforms, exploiting system vulnerabilities to gain access, but no active exploitation of a public zero-day was reported. Affected clinics should conduct forensic investigations, restore backups, and apply security hardening to prevent recurrence.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:36:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/whitearmor-hackers/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ubuntu 22.04 LTS Qt Vulnerabilities Allow Remote DoS</title>
-      <link>https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</guid>
-      <description><![CDATA[Ubuntu 22.04 LTS users face Qt library flaws enabling remote denial-of-service via malformed HTTP/2 headers, XML documents, or crafted fonts. Integer arithmetic bug (CVE-2023-51714), XML serialization flaw (CVE-2025-30348), and font handling issue (CVE-2026-124650) trigger resource exhaustion or crashes without authentication. Ubuntu patches all affected releases; administrators should install the latest updates to prevent DoS.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:30:55 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9880-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Silver Fox Targets Belarusian Organization via Telegram</title>
-      <link>https://secubuzz.com/news/silver-fox-targets-belarusian-organization-via-tel-7fceb6b9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-targets-belarusian-organization-via-tel-7fceb6b9</guid>
-      <description><![CDATA[Researchers report that the China-linked Silver Fox group is using Telegram to target a Belarusian organization. The activity indicates an expansion of Silver Fox’s footprint beyond Asia, potentially aiming for financial or espionage gains. Security teams should monitor Telegram channels for suspicious messages and apply stricter access controls to protect the targeted organization.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:28:00 GMT</pubDate>
-      <source url="https://therecord.media/belarus-silver-fox-china-malware">The Record</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>SAP NetWeaver Authentication Bypass Exploited by Hackers</title>
-      <link>https://secubuzz.com/news/sap-netweaver-authentication-bypass-exploited-by-h-5807e10b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-netweaver-authentication-bypass-exploited-by-h-5807e10b</guid>
-      <description><![CDATA[Hackers are actively exploiting a maximum-severity SAP NetWeaver flaw that allows authentication bypass and user impersonation. The vulnerability, identified as CVE-2026-120017, has a CVSS base score of 9.8 and is publicly documented with PoC code. SAP has released a patch; administrators should apply the update immediately to prevent unauthorized access.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:27:54 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Resource-Agents Update for RHEL 7</title>
-      <link>https://secubuzz.com/news/red-hat-releases-resource-agents-update-for-rhel-7-0bfa35cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-resource-agents-update-for-rhel-7-0bfa35cc</guid>
-      <description><![CDATA[Red Hat released a security update for the resource-agents package on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update fixes several vulnerabilities referenced by CVE identifiers, each rated as Important by Red Hat Product Security. Administrators should install the patch promptly to prevent exploitation of the identified weaknesses.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:26:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118056">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
