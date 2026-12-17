@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:47:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:23:39 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 9.4 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.]]></description>
+      <pubDate>Thu, 17 Dec 2026 13:19:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118023">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Germany Seizes Android Malware C&amp;C to Warn Users</title>
+      <link>https://secubuzz.com/news/germany-seizes-android-malware-c-c-to-warn-users-ba5be789</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/germany-seizes-android-malware-c-c-to-warn-users-ba5be789</guid>
+      <description><![CDATA[Germany’s cybersecurity agency commandeered the command-and-control servers of a pre-installed Android malware strain that targets inexpensive tablets. The operation repurposes the compromised infrastructure to deliver pop-up warnings to device owners, informing them of the infection. This defensive tactic demonstrates proactive threat mitigation and may reduce user exposure to the malware’s persistence mechanisms.]]></description>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://therecord.media/germany-android-malware-infection">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>DOJ Breached via NemesIIS Exploit, Databases Stolen</title>
       <link>https://secubuzz.com/news/doj-breached-via-nemesiis-exploit-databases-stolen-153743f5</link>
@@ -62,12 +80,39 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Fortinet FortiWeb CVE Exploited for Password Theft</title>
+      <link>https://secubuzz.com/news/fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644</guid>
+      <description><![CDATA[Fortinet FortiWeb suffered a critical flaw, CVE-2026-142383, that attackers use to create hidden administrator accounts and exfiltrate passwords. The vulnerability, rated 9.8/10, allows unauthenticated remote code execution and was actively exploited by intruders to steal firewall configurations and access internal applications. Fortinet released a patch on December 9, 2026; administrators should apply the update immediately to mitigate the CVE.]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:47:09 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>GitHub Hijack Fuels cPanel Credential Theft Campaign</title>
+      <link>https://secubuzz.com/news/github-hijack-fuels-cpanel-credential-theft-campai-66814f6c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-hijack-fuels-cpanel-credential-theft-campai-66814f6c</guid>
+      <description><![CDATA[Hackers hijacked GitHub accounts to launch a distributed scanning operation that exploited vulnerable cPanel servers. The Shellpanel campaign logged 1,167 successful exploits and harvested 195,501 credentials, including passwords, tokens, and API keys. Administrators should patch cPanel to the latest recently version, disable unused services, and monitor for anomalous credential usage.]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:31:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/github-accounts-2/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Apple Watch AI Features Could Capture Private Conversations</title>
       <link>https://secubuzz.com/news/apple-watch-ai-features-could-capture-private-conv-c6a23d43</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-watch-ai-features-could-capture-private-conv-c6a23d43</guid>
       <description><![CDATA[Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.]]></description>
       <pubDate>Thu, 17 Dec 2026 11:21:02 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:117816: Important: perl-libwww-perl:6.34 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4</guid>
+      <description><![CDATA[An update for the perl-libwww-perl:6.34 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:20:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117816">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -96,6 +141,15 @@
       <pubDate>Thu, 17 Dec 2026 10:37:49 GMT</pubDate>
       <source url="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/">SecurityWeek</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:117814: Important: nodejs22 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201</guid>
+      <description><![CDATA[An update for nodejs22 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:29:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117814">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>CISA Adds 22 Flaws to Exploited Vulnerabilities Catalog</title>
@@ -402,60 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 01:34:34 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9874-1: Murano Client vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9874-1-murano-client-vulnerability-c0495962</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9874-1-murano-client-vulnerability-c0495962</guid>
-      <description><![CDATA[Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader when parsing application packages and UI definitions. An attacker could possibly use this issue to execute arbitrary code.]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:31:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9874-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9873-1: pylxd vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9873-1-pylxd-vulnerability-c24da087</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9873-1-pylxd-vulnerability-c24da087</guid>
-      <description><![CDATA[It was discovered that pylxd did not verify server certificates when using websocket connections to run commands and receive events. A remote attacker could possibly use this issue to perform a machine-in-the-middle attack and obtain sensitive information or spoof command output.]]></description>
-      <pubDate>Thu, 17 Dec 2026 00:14:06 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9873-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9870-1: cookie-signature vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9870-1-cookie-signature-vulnerability-a7380beb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9870-1-cookie-signature-vulnerability-a7380beb</guid>
-      <description><![CDATA[It was discovered that cookie-signature did not compare signatures in constant time when verifying signed cookies. A remote attacker could possibly use this issue to conduct a timing attack and forge signed cookies.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:44:28 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9870-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9869-1: nvi vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9869-1-nvi-vulnerability-503e83fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9869-1-nvi-vulnerability-503e83fb</guid>
-      <description><![CDATA[It was discovered that nvi incorrectly handled compiling certain large regular expressions on 32-bit systems. An attacker could possibly use this issue to cause nvi to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:44:13 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9869-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows</title>
-      <link>https://secubuzz.com/news/cve-2026-149930-command-injection-through-alias-ar-840fdc2c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-149930-command-injection-through-alias-ar-840fdc2c</guid>
-      <description><![CDATA[Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:39:14 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9865-1: game-music-emu vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9865-1-game-music-emu-vulnerabilities-836bf480</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9865-1-game-music-emu-vulnerabilities-836bf480</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-111152) It was discovered that game-music-emu incorrectly handled NSF files that used more sound channels than expected. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-111153) It was discovered that game-music-emu did not properly validate the PSG clock rate in VGM files.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:37:47 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9865-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

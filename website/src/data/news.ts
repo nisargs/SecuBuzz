@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
+    "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118023",
+    "publishedAt": "2026-12-17T13:19:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-9-4-sap",
+      "article-76326cf8",
+      "76326cf8",
+      "red-hat-issues-kernel-update-for-rhel-9-4-sap-2ef228"
+    ]
+  },
+  {
+    "slug": "germany-seizes-android-malware-c-c-to-warn-users-ba5be789",
+    "title": "Germany Seizes Android Malware C&C to Warn Users",
+    "summary": "Germany’s cybersecurity agency commandeered the command-and-control servers of a pre-installed Android malware strain that targets inexpensive tablets. The operation repurposes the compromised infrastructure to deliver pop-up warnings to device owners, informing them of the infection. This defensive tactic demonstrates proactive threat mitigation and may reduce user exposure to the malware’s persistence mechanisms.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/germany-android-malware-infection",
+    "publishedAt": "2026-12-17T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "germany-seizes-android-malware-c-c-to-warn-users",
+      "article-ba5be789",
+      "ba5be789",
+      "germany-seizes-android-malware-c-c-to-warn-users-7cf381"
+    ]
+  },
+  {
     "slug": "doj-breached-via-nemesiis-exploit-databases-stolen-153743f5",
     "title": "DOJ Breached via NemesIIS Exploit, Databases Stolen",
     "summary": "Hackers exploited the NemesIIS vulnerability to breach the U.S. Justice Department’s crisis communications system and exfiltrate backups of eight databases. The incident demonstrates the vulnerability’s ability to bypass authentication and provide remote code execution, enabling attackers to access sensitive data. Security teams should patch NemesIIS immediately, enforce strict access controls, and audit logs for unauthorized activity.",
@@ -126,6 +162,45 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644",
+    "title": "Fortinet FortiWeb CVE Exploited for Password Theft",
+    "summary": "Fortinet FortiWeb suffered a critical flaw, CVE-2026-142383, that attackers use to create hidden administrator accounts and exfiltrate passwords. The vulnerability, rated 9.8/10, allows unauthenticated remote code execution and was actively exploited by intruders to steal firewall configurations and access internal applications. Fortinet released a patch on December 9, 2026; administrators should apply the update immediately to mitigate the CVE.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/",
+    "publishedAt": "2026-12-17T11:47:09.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-fortiweb-cve-exploited-for-password-theft",
+      "article-47fe2644",
+      "47fe2644",
+      "fortinet-fortiweb-cve-exploited-for-password-theft-4024e5"
+    ]
+  },
+  {
+    "slug": "github-hijack-fuels-cpanel-credential-theft-campai-66814f6c",
+    "title": "GitHub Hijack Fuels cPanel Credential Theft Campaign",
+    "summary": "Hackers hijacked GitHub accounts to launch a distributed scanning operation that exploited vulnerable cPanel servers. The Shellpanel campaign logged 1,167 successful exploits and harvested 195,501 credentials, including passwords, tokens, and API keys. Administrators should patch cPanel to the latest recently version, disable unused services, and monitor for anomalous credential usage.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/github-accounts-2/",
+    "publishedAt": "2026-12-17T11:31:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-hijack-fuels-cpanel-credential-theft-campai",
+      "article-66814f6c",
+      "66814f6c",
+      "github-hijack-fuels-cpanel-credential-theft-campai-17f760",
+      "github-hijack-fuels-cpanel-credential-theft-campaign"
+    ]
+  },
+  {
     "slug": "apple-watch-ai-features-could-capture-private-conv-c6a23d43",
     "title": "Apple Watch AI Features Could Capture Private Conversations",
     "summary": "Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.",
@@ -142,6 +217,25 @@ export const news: NewsBrief[] = [
       "c6a23d43",
       "apple-watch-ai-features-could-capture-private-conv-31d8ef",
       "apple-watch-ai-features-could-capture-private-conversations"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4",
+    "title": "RHSA-2026:117816: Important: perl-libwww-perl:6.34 security update",
+    "summary": "An update for the perl-libwww-perl:6.34 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117816",
+    "publishedAt": "2026-12-17T11:20:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117816-important-perl-libwww-perl-6-34-s",
+      "article-734b97b4",
+      "734b97b4",
+      "rhsa-2026-117816-important-perl-libwww-perl-6-34-s-2ef1d2",
+      "rhsa-2026-117816-important-perl-libwww-perl-6-34-security-up"
     ]
   },
   {
@@ -199,6 +293,25 @@ export const news: NewsBrief[] = [
       "2773db3a",
       "cisco-firewalls-vulnerable-to-remote-code-executio-2aa5d6",
       "cisco-firewalls-vulnerable-to-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201",
+    "title": "RHSA-2026:117814: Important: nodejs22 security, bug fix, and enhancement update",
+    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117814",
+    "publishedAt": "2026-12-17T10:29:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117814-important-nodejs22-security-bug-f",
+      "article-194ff201",
+      "194ff201",
+      "rhsa-2026-117814-important-nodejs22-security-bug-f-2ef1d2",
+      "rhsa-2026-117814-important-nodejs22-security-bug-fix-and-enh"
     ]
   },
   {
@@ -1859,6 +1972,24 @@ export const news: NewsBrief[] = [
       "21736155",
       "rhsa-2026-115493-important-red-hat-jboss-web-serve-2ef0db",
       "rhsa-2026-115493-important-red-hat-jboss-web-server-6-3-0-re"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116917-important-freerdp-security-update-0523ecc0",
+    "title": "RHSA-2026:116917: Important: freerdp security update",
+    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116917",
+    "publishedAt": "2026-12-16T16:10:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116917-important-freerdp-security-update",
+      "article-0523ecc0",
+      "0523ecc0",
+      "rhsa-2026-116917-important-freerdp-security-update-2ef161"
     ]
   },
   {
@@ -9435,143 +9566,6 @@ export const news: NewsBrief[] = [
       "7af8321f",
       "cloudflare-updates-privacy-policy-and-subscription-798208",
       "cloudflare-updates-privacy-policy-and-subscription-agreement"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-plugins-good-update-for-b92b9a01",
-    "title": "Red Hat Issues gstreamer1-plugins-good Update for Enterprise Linux 9",
-    "summary": "Red Hat released a gstreamer1-plugins-good update for Enterprise Linux 9 to remediate important-severity vulnerabilities in the multimedia framework. The flaws allow remote code execution via crafted media files, with CVSS scores up to 8.5, but no active exploitation has been reported. Apply the update through Red Hat’s standard channels to eliminate the remote code execution risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113912",
-    "publishedAt": "2026-12-14T17:12:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-plugins-good-update-for",
-      "article-b92b9a01",
-      "b92b9a01",
-      "red-hat-issues-gstreamer1-plugins-good-update-for-2ef004",
-      "red-hat-issues-gstreamer1-plugins-good-update-for-enterprise"
-    ]
-  },
-  {
-    "slug": "schneier-announces-upcoming-speaking-engagements-dd79d7c4",
-    "title": "Schneier Announces Upcoming Speaking Engagements",
-    "summary": "Bruce Schneier will speak at Capricon 47 in Chicago on January 29, 2027, addressing security professionals. The event is part of a broader conference series, featuring sessions that cover emerging threats, defensive strategies, and policy implications. Attendees can view the full schedule and session details on the official Capricon website, ensuring up-to-date information.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-    "publishedAt": "2026-12-14T17:09:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "schneier-announces-upcoming-speaking-engagements",
-      "article-dd79d7c4",
-      "dd79d7c4",
-      "schneier-announces-upcoming-speaking-engagements-14d93d"
-    ]
-  },
-  {
-    "slug": "law-enforcement-disrupts-akira-ransomware-gang-34f1fe1e",
-    "title": "Law Enforcement Disrupts Akira Ransomware Gang",
-    "summary": "International law enforcement operation disrupted Akira ransomware gang, a prominent cybercrime group active since 2023. The gang had leveraged compromised infrastructure and data exfiltration tactics, but the coordinated operation severed their command and control servers, halting extortion campaigns. Authorities seized servers and assets; law enforcement recommends monitoring for residual infrastructure and updating incident response playbooks.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/akira-ransomware-takedown",
-    "publishedAt": "2026-12-14T17:09:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "law-enforcement-disrupts-akira-ransomware-gang",
-      "article-34f1fe1e",
-      "34f1fe1e",
-      "law-enforcement-disrupts-akira-ransomware-gang-4c5498"
-    ]
-  },
-  {
-    "slug": "hackers-use-ai-tools-to-steal-data-rapidly-06ace9a7",
-    "title": "Hackers Use AI Tools to Steal Data Rapidly",
-    "summary": "Hackers employed AI-powered security testing tools to exfiltrate large data volumes and rotate infrastructure within days, per a JPCERT/CC report. The attacks used automated reconnaissance and credential-guessing, shutting servers after two to three days, limiting forensic visibility. Teams should monitor anomalous outbound traffic, enforce strict access controls, and deploy AI-based detection to counter rapid infrastructure rotation.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-cyberattack-warning/",
-    "publishedAt": "2026-12-14T17:07:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-ai-tools-to-steal-data-rapidly",
-      "article-06ace9a7",
-      "06ace9a7",
-      "hackers-use-ai-tools-to-steal-data-rapidly-1d2eed"
-    ]
-  },
-  {
-    "slug": "microsoft-365-softseal-flaw-enables-spoofing-of-10-f848b122",
-    "title": "Microsoft 365 SoftSeal Flaw Enables Spoofing of 100+ Trusted Brands",
-    "summary": "Microsoft 365's SoftSeal flaw exposed in October 2026 allowed attackers to spoof over 100 trusted brands, including GitHub and Cisco, tricking users into phishing emails. The vulnerability bypassed SPF, DKIM, and DMARC checks, forging sender addresses that appeared legitimate and bypassed email authentication. Microsoft released a patch; organizations must apply it and strengthen email authentication controls to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "publishedAt": "2026-12-14T17:01:55.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/microsoft-365-softseal-flaw/"
-      }
-    ],
-    "aliases": [
-      "microsoft-365-softseal-flaw-enables-spoofing-of-10",
-      "article-f848b122",
-      "f848b122",
-      "microsoft-365-softseal-flaw-enables-spoofing-of-10-641f9c",
-      "microsoft-365-softseal-flaw-enables-spoofing-of-100-trusted-"
-    ]
-  },
-  {
-    "slug": "mac-endpoint-security-functionality-and-gaps-7b10e2f9",
-    "title": "Mac Endpoint Security: Functionality and Gaps",
-    "summary": "Apple’s Mac Endpoint Security framework, including Gatekeeper, XProtect, and the Endpoint Security API, protects enterprise devices. However, built-in defenses have limitations, leaving gaps that can be exploited by advanced threats, and businesses must supplement with additional controls. Security teams should deploy third-party endpoint solutions, enforce strict application whitelisting, and monitor API events to close these gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
-    "publishedAt": "2026-12-14T17:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mac-endpoint-security-functionality-and-gaps",
-      "article-7b10e2f9",
-      "7b10e2f9",
-      "mac-endpoint-security-functionality-and-gaps-54ff20"
-    ]
-  },
-  {
-    "slug": "authorities-seize-300-akira-ransomware-servers-8774b53f",
-    "title": "Authorities Seize 300+ Akira Ransomware Servers",
-    "summary": "Authorities disrupted more than 300 servers and domains used by the Akira ransomware group during a coordinated operation on December 9, 2026. The action targeted the group's hosting infrastructure, severing command-and-control channels and preventing further ransomware distribution. The seizure was announced by Europol and Eurojust, and the disrupted assets are now offline pending further investigation.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/authorities-disrupt-300-servers/",
-    "publishedAt": "2026-12-14T16:57:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "authorities-seize-300-akira-ransomware-servers",
-      "article-8774b53f",
-      "8774b53f",
-      "authorities-seize-300-akira-ransomware-servers-543b6f"
     ]
   }
 ];
