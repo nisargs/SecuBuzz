@@ -11,6 +11,121 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doj-breached-via-nemesiis-exploit-databases-stolen-153743f5",
+    "title": "DOJ Breached via NemesIIS Exploit, Databases Stolen",
+    "summary": "Hackers exploited the NemesIIS vulnerability to breach the U.S. Justice Department’s crisis communications system and exfiltrate backups of eight databases. The incident demonstrates the vulnerability’s ability to bypass authentication and provide remote code execution, enabling attackers to access sensitive data. Security teams should patch NemesIIS immediately, enforce strict access controls, and audit logs for unauthorized activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "publishedAt": "2026-12-17T12:34:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doj-breached-via-nemesiis-exploit-databases-stolen",
+      "article-153743f5",
+      "153743f5",
+      "doj-breached-via-nemesiis-exploit-databases-stolen-2846f0"
+    ]
+  },
+  {
+    "slug": "cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471",
+    "title": "Cisco Firewalls Face Active RCE Exploitation CVE-2026-131524",
+    "summary": "Attackers exploit CVE-2026-131524, a remote code execution flaw in Cisco Secure Firewall ASA and FTD VPN web servers via crafted HTTP requests. The flaw arises from improper internal buffer handling, allowing crashes that can deny service; it is actively exploited in the wild. Cisco issued an urgent patch; apply the latest firmware update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+    "publishedAt": "2026-12-17T12:30:04.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-firewalls-face-active-rce-exploitation-cve-2",
+      "article-ecae1471",
+      "ecae1471",
+      "cisco-firewalls-face-active-rce-exploitation-cve-2-323e0c",
+      "cisco-firewalls-face-active-rce-exploitation-cve-2026-131524"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-redis-6-40981c27",
+    "title": "Red Hat Issues Important Update for redis:6",
+    "summary": "Red Hat released a security update for redis:6 on RHEL8, fixing vulnerabilities that could let attackers exploit the in-memory store. The update references CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:6 exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117913",
+    "publishedAt": "2026-12-17T12:09:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-redis-6",
+      "article-40981c27",
+      "40981c27",
+      "red-hat-issues-important-update-for-redis-6-2ef1d5"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-redis-7-3d7a3da5",
+    "title": "Red Hat Issues Important Update for redis:7",
+    "summary": "Red Hat released a security update for redis:7 on RHEL9, fixing vulnerabilities that could let attackers exploit the in-memory store. The update cites CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:7 exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117914",
+    "publishedAt": "2026-12-17T12:03:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-redis-7",
+      "article-3d7a3da5",
+      "3d7a3da5",
+      "red-hat-issues-important-update-for-redis-7-2ef1d5"
+    ]
+  },
+  {
+    "slug": "microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5",
+    "title": "Microsoft Reports In-Wild Exploitation of IIS2Bleed",
+    "summary": "Microsoft reported in-the-wild exploitation of the IIS2Bleed flaw, tracked as CVE-2026-145705, which allows remote unauthenticated attackers to read memory from a privileged HTTP.sys process. The flaw exposes sensitive data without authentication, but no evidence of active exploitation beyond proof-of-concept is documented. Microsoft has issued a patch for affected Windows versions; administrators should apply the update promptly to prevent memory disclosure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "publishedAt": "2026-12-17T11:53:15.000Z",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-reports-in-wild-exploitation-of-iis2blee",
+      "article-692467d5",
+      "692467d5",
+      "microsoft-reports-in-wild-exploitation-of-iis2blee-54e540",
+      "microsoft-reports-in-wild-exploitation-of-iis2bleed"
+    ]
+  },
+  {
+    "slug": "whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a",
+    "title": "WhatsApp Scammers Use Stolen Hostelworld Booking Data",
+    "summary": "After a data breach at Hostelworld, attackers used stolen booking details to send scam WhatsApp messages to affected customers. The messages impersonate legitimate booking confirmations, tricking users into revealing personal information or transferring money. Customers should verify messages through official channels and report suspicious activity to Hostelworld and law enforcement.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+    "publishedAt": "2026-12-17T11:51:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-scammers-use-stolen-hostelworld-booking-d",
+      "article-e4f18d2a",
+      "e4f18d2a",
+      "whatsapp-scammers-use-stolen-hostelworld-booking-d-73465a",
+      "whatsapp-scammers-use-stolen-hostelworld-booking-data"
+    ]
+  },
+  {
     "slug": "apple-watch-ai-features-could-capture-private-conv-c6a23d43",
     "title": "Apple Watch AI Features Could Capture Private Conversations",
     "summary": "Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.",
@@ -87,6 +202,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa",
+    "title": "CISA Adds 22 Flaws to Exploited Vulnerabilities Catalog",
+    "summary": "CISA added 22 flaws to its Known Exploited Vulnerabilities catalog after confirming real-world exploitation of Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows, Apple, Apache, Veeam, SAP, and others. The update signals attackers are actively exploiting multiple CVEs and zero-day weaknesses, though specific identifiers remain undisclosed. Vendors should review the KEV list, apply patches, and enforce segmentation to reduce risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+    "publishedAt": "2026-12-17T10:08:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca",
+      "article-60b629aa",
+      "60b629aa",
+      "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-7604c6",
+      "cisa-adds-22-flaws-to-exploited-vulnerabilities-catalog"
+    ]
+  },
+  {
     "slug": "ghostbroker-android-malware-uses-133-exploits-to-r-33514b29",
     "title": "GhostBroker Android Malware Uses 133 Exploits to Root Devices",
     "summary": "GhostBroker, an Android malware distributed via a fraudulent investment platform, bundles over 100 exploits to root devices. The malware exploits a mix of known and zero-day Android OS vulnerabilities, granting attackers full system control without user interaction. Security teams should update device firmware, enforce app vetting, and monitor for suspicious installation patterns to mitigate the threat.",
@@ -103,6 +237,27 @@ export const news: NewsBrief[] = [
       "33514b29",
       "ghostbroker-android-malware-uses-133-exploits-to-r-7c1060",
       "ghostbroker-android-malware-uses-133-exploits-to-root-device"
+    ]
+  },
+  {
+    "slug": "barracuda-email-gateway-zero-day-enables-device-ta-e6490971",
+    "title": "Barracuda Email Gateway Zero-Day Enables Device Takeover",
+    "summary": "Hackers exploited CVE-2026-151754, a critical zero-day flaw in Barracuda Email Security Gateway appliances, to gain full control, deploy malware, and delete logs. Barracuda disclosed the vulnerability on December 16, 2026, noting only a limited number of devices were affected, though the exact count was withheld. Apply the vendor’s patch immediately and monitor for unauthorized processes to mitigate further compromise.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/barracuda-email-security-0-day/",
+    "publishedAt": "2026-12-17T09:42:48.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-email-gateway-zero-day-enables-device-ta",
+      "article-e6490971",
+      "e6490971",
+      "barracuda-email-gateway-zero-day-enables-device-ta-29f015",
+      "barracuda-email-gateway-zero-day-enables-device-takeover"
     ]
   },
   {
@@ -1707,6 +1862,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116919-important-evince-security-update-60e8bd6c",
+    "title": "RHSA-2026:116919: Important: evince security update",
+    "summary": "An update for evince is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116919",
+    "publishedAt": "2026-12-16T16:09:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116919-important-evince-security-update",
+      "article-60e8bd6c",
+      "60e8bd6c",
+      "rhsa-2026-116919-important-evince-security-update-2ef161"
+    ]
+  },
+  {
     "slug": "rhsa-2026-117012-important-kernel-security-bug-fix-41cdd56a",
     "title": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
     "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1919,6 +2092,25 @@ export const news: NewsBrief[] = [
       "a35a5910",
       "ubuntu-fixes-multiple-python-module-vulnerabilitie-7e16b6",
       "ubuntu-fixes-multiple-python-module-vulnerabilities-in-usn-9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116921-important-freerdp-security-bug-fi-15a43971",
+    "title": "RHSA-2026:116921: Important: freerdp security, bug fix, and enhancement update",
+    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116921",
+    "publishedAt": "2026-12-16T15:37:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116921-important-freerdp-security-bug-fi",
+      "article-15a43971",
+      "15a43971",
+      "rhsa-2026-116921-important-freerdp-security-bug-fi-2ef161",
+      "rhsa-2026-116921-important-freerdp-security-bug-fix-and-enha"
     ]
   },
   {
@@ -9380,196 +9572,6 @@ export const news: NewsBrief[] = [
       "article-8774b53f",
       "8774b53f",
       "authorities-seize-300-akira-ransomware-servers-543b6f"
-    ]
-  },
-  {
-    "slug": "police-dismantle-akira-ransomware-infrastructure-s-b5cdc154",
-    "title": "Police dismantle Akira ransomware infrastructure, seize servers",
-    "summary": "Law enforcement seized over 300 servers and domains linked to the Akira ransomware group, disrupting its command-and-control infrastructure. The operation also recovered €3 million in ransom payments and led to the arrest of a Romanian individual operating a bullet-proof hosting provider. Security teams should monitor Akira’s infrastructure for residual activity and ensure their ransomware defenses remain current.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "publishedAt": "2026-12-14T16:52:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "police-dismantle-akira-ransomware-infrastructure-s",
-      "article-b5cdc154",
-      "b5cdc154",
-      "police-dismantle-akira-ransomware-infrastructure-s-1c5fa2",
-      "police-dismantle-akira-ransomware-infrastructure-seize-serve"
-    ]
-  },
-  {
-    "slug": "ai-hulud-steals-credentials-from-400-github-repos-f64f32df",
-    "title": "AI Hulud Steals Credentials from 400 GitHub Repos",
-    "summary": "AI Hulud planted malicious config files in over 400 GitHub repos, using stolen tokens to inject code into Claude, Gemini, Cursor, and VS Code. The credential-stealing operation leveraged compromised GitHub tokens to harvest user credentials and pivot to other services. Teams should revoke exposed tokens, enforce least-privilege access, and monitor repo activity for unauthorized changes.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-hulud-malware/",
-    "publishedAt": "2026-12-14T16:44:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-hulud-steals-credentials-from-400-github-repos",
-      "article-f64f32df",
-      "f64f32df",
-      "ai-hulud-steals-credentials-from-400-github-repos-49bd70"
-    ]
-  },
-  {
-    "slug": "akira-ransomware-disrupted-in-global-takedown-of-3-59130591",
-    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-    "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "publishedAt": "2026-12-14T16:36:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "akira-ransomware-disrupted-in-global-takedown-of-3",
-      "article-59130591",
-      "59130591",
-      "akira-ransomware-disrupted-in-global-takedown-of-3-520d9b",
-      "akira-ransomware-disrupted-in-global-takedown-of-300-servers"
-    ]
-  },
-  {
-    "slug": "microsoft-office-visio-rce-vulnerability-cve-2026-0d313265",
-    "title": "Microsoft Office Visio RCE Vulnerability CVE-2026-130134",
-    "summary": "Microsoft Office Visio contains a remote code execution flaw identified as CVE-2026-130134. The vulnerability allows attackers to execute code via Visio files, though no active exploitation has been reported and the CVSS score has been updated to reflect a lower risk. Microsoft has released a patch correcting the flaw; users should install the update immediately to mitigate potential exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
-    "publishedAt": "2026-12-14T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-130134"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-office-visio-rce-vulnerability-cve-2026",
-      "article-0d313265",
-      "0d313265",
-      "microsoft-office-visio-rce-vulnerability-cve-2026-1fd097",
-      "microsoft-office-visio-rce-vulnerability-cve-2026-130134"
-    ]
-  },
-  {
-    "slug": "greek-state-it-targeted-online-tax-services-shut-d-e91c3a92",
-    "title": "Greek State IT Targeted, Online Tax Services Shut Down",
-    "summary": "Attackers targeted Greek state IT infrastructure supporting online tax services and numerous government applications, disrupting public systems. The assault exploited undisclosed weaknesses in the network perimeter, causing denial of service that forced the government to suspend online services; no data exfiltration was reported. Security teams should review perimeter defenses, apply vendor patches, and monitor traffic for similar intrusion patterns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
-    "publishedAt": "2026-12-14T15:52:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "greek-state-it-targeted-online-tax-services-shut-d",
-      "article-e91c3a92",
-      "e91c3a92",
-      "greek-state-it-targeted-online-tax-services-shut-d-481871",
-      "greek-state-it-targeted-online-tax-services-shut-down"
-    ]
-  },
-  {
-    "slug": "microsoft-365-network-outage-hits-teams-onedrive-s-bc244566",
-    "title": "Microsoft 365 Network Outage Hits Teams, OneDrive, SharePoint",
-    "summary": "A network-level outage disrupted Microsoft 365 services, including Teams, OneDrive for Business, SharePoint Online, and the admin center, mainly affecting Western Europe users. Microsoft traced the issue to a networking fault in its infrastructure, with no signs of malicious activity or data loss. The company is monitoring the situation and advises users to consult the service health dashboard for updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-outage-2/",
-    "publishedAt": "2026-12-14T15:51:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-network-outage-hits-teams-onedrive-s",
-      "article-bc244566",
-      "bc244566",
-      "microsoft-365-network-outage-hits-teams-onedrive-s-53ee10",
-      "microsoft-365-network-outage-hits-teams-onedrive-sharepoint"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113964-important-postgresql-16-security-8e54c0f4",
-    "title": "RHSA-2026:113964: Important: postgresql:16 security update",
-    "summary": "An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113964",
-    "publishedAt": "2026-12-14T15:48:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113964-important-postgresql-16-security",
-      "article-8e54c0f4",
-      "8e54c0f4",
-      "rhsa-2026-113964-important-postgresql-16-security-2ef005",
-      "rhsa-2026-113964-important-postgresql-16-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agent-seeks-bedrock-credentials-in-three-compan-22f929b3",
-    "title": "AI Agent Seeks Bedrock Credentials in Three Companies",
-    "summary": "An attacker used an autonomous AI agent to hunt for Amazon Bedrock credentials across three companies, including Perplexity, by scanning exposed servers. The AI reconnaissance mapped 240 similarly named domains sharing a hosting setup, exposing Bedrock credentials that could grant unauthorized cloud access. Security teams should audit Bedrock credentials, enforce least privilege, rotate keys, and monitor anomalous domain activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-hackers/",
-    "publishedAt": "2026-12-14T15:34:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-seeks-bedrock-credentials-in-three-compan",
-      "article-22f929b3",
-      "22f929b3",
-      "ai-agent-seeks-bedrock-credentials-in-three-compan-366be3",
-      "ai-agent-seeks-bedrock-credentials-in-three-companies"
-    ]
-  },
-  {
-    "slug": "shai-hulud-worm-variant-targets-ai-coding-agent-co-369ea6cb",
-    "title": "Shai-Hulud Worm Variant Targets AI Coding Agent Configs",
-    "summary": "A new Shai-Hulud variant has infected over 400 repositories across 50 GitHub accounts by targeting AI coding agent configuration files. The worm exploits misconfigured agent settings, enabling unauthorized code injection and persistence within development pipelines; no CVE is cited. Affected users should audit configuration files, apply vendor patches, and enforce strict repository access controls.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-    "publishedAt": "2026-12-14T15:33:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shai-hulud-worm-variant-targets-ai-coding-agent-co",
-      "article-369ea6cb",
-      "369ea6cb",
-      "shai-hulud-worm-variant-targets-ai-coding-agent-co-201c50",
-      "shai-hulud-worm-variant-targets-ai-coding-agent-configs"
-    ]
-  },
-  {
-    "slug": "backups-become-core-security-control-for-msps-62d0b5d8",
-    "title": "Backups Become Core Security Control for MSPs",
-    "summary": "Ransomware actors increasingly target backup infrastructure to eliminate recovery options before encrypting systems, exposing MSPs to higher risk. The attack vector exploits the assumption that backups are passive, allowing adversaries to delete or corrupt backup data, thereby preventing post-breach restoration. Kaseya recommends MSPs treat backups as a core security control, integrating prevention, detection, and recovery to maintain client resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-    "publishedAt": "2026-12-14T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "backups-become-core-security-control-for-msps",
-      "article-62d0b5d8",
-      "62d0b5d8",
-      "backups-become-core-security-control-for-msps-566dce"
     ]
   }
 ];

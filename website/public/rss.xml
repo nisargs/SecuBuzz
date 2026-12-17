@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:46:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:47:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DOJ Breached via NemesIIS Exploit, Databases Stolen</title>
+      <link>https://secubuzz.com/news/doj-breached-via-nemesiis-exploit-databases-stolen-153743f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doj-breached-via-nemesiis-exploit-databases-stolen-153743f5</guid>
+      <description><![CDATA[Hackers exploited the NemesIIS vulnerability to breach the U.S. Justice Department’s crisis communications system and exfiltrate backups of eight databases. The incident demonstrates the vulnerability’s ability to bypass authentication and provide remote code execution, enabling attackers to access sensitive data. Security teams should patch NemesIIS immediately, enforce strict access controls, and audit logs for unauthorized activity.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:34:51 GMT</pubDate>
+      <source url="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cisco Firewalls Face Active RCE Exploitation CVE-2026-131524</title>
+      <link>https://secubuzz.com/news/cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471</guid>
+      <description><![CDATA[Attackers exploit CVE-2026-131524, a remote code execution flaw in Cisco Secure Firewall ASA and FTD VPN web servers via crafted HTTP requests. The flaw arises from improper internal buffer handling, allowing crashes that can deny service; it is actively exploited in the wild. Cisco issued an urgent patch; apply the latest firmware update immediately to mitigate the risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:30:04 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Update for redis:6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-redis-6-40981c27</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-redis-6-40981c27</guid>
+      <description><![CDATA[Red Hat released a security update for redis:6 on RHEL8, fixing vulnerabilities that could let attackers exploit the in-memory store. The update references CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:6 exploitation.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:09:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117913">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Update for redis:7</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-redis-7-3d7a3da5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-redis-7-3d7a3da5</guid>
+      <description><![CDATA[Red Hat released a security update for redis:7 on RHEL9, fixing vulnerabilities that could let attackers exploit the in-memory store. The update cites CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:7 exploitation.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:03:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117914">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Reports In-Wild Exploitation of IIS2Bleed</title>
+      <link>https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</guid>
+      <description><![CDATA[Microsoft reported in-the-wild exploitation of the IIS2Bleed flaw, tracked as CVE-2026-145705, which allows remote unauthenticated attackers to read memory from a privileged HTTP.sys process. The flaw exposes sensitive data without authentication, but no evidence of active exploitation beyond proof-of-concept is documented. Microsoft has issued a patch for affected Windows versions; administrators should apply the update promptly to prevent memory disclosure.]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:53:15 GMT</pubDate>
+      <source url="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>WhatsApp Scammers Use Stolen Hostelworld Booking Data</title>
+      <link>https://secubuzz.com/news/whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a</guid>
+      <description><![CDATA[After a data breach at Hostelworld, attackers used stolen booking details to send scam WhatsApp messages to affected customers. The messages impersonate legitimate booking confirmations, tricking users into revealing personal information or transferring money. Customers should verify messages through official channels and report suspicious activity to Hostelworld and law enforcement.]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:51:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Apple Watch AI Features Could Capture Private Conversations</title>
       <link>https://secubuzz.com/news/apple-watch-ai-features-could-capture-private-conv-c6a23d43</link>
@@ -44,6 +98,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>CISA Adds 22 Flaws to Exploited Vulnerabilities Catalog</title>
+      <link>https://secubuzz.com/news/cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa</guid>
+      <description><![CDATA[CISA added 22 flaws to its Known Exploited Vulnerabilities catalog after confirming real-world exploitation of Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows, Apple, Apache, Veeam, SAP, and others. The update signals attackers are actively exploiting multiple CVEs and zero-day weaknesses, though specific identifiers remain undisclosed. Vendors should review the KEV list, apply patches, and enforce segmentation to reduce risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:08:37 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>GhostBroker Android Malware Uses 133 Exploits to Root Devices</title>
       <link>https://secubuzz.com/news/ghostbroker-android-malware-uses-133-exploits-to-r-33514b29</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ghostbroker-android-malware-uses-133-exploits-to-r-33514b29</guid>
@@ -51,6 +114,15 @@
       <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/">BleepingComputer</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Barracuda Email Gateway Zero-Day Enables Device Takeover</title>
+      <link>https://secubuzz.com/news/barracuda-email-gateway-zero-day-enables-device-ta-e6490971</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-email-gateway-zero-day-enables-device-ta-e6490971</guid>
+      <description><![CDATA[Hackers exploited CVE-2026-151754, a critical zero-day flaw in Barracuda Email Security Gateway appliances, to gain full control, deploy malware, and delete logs. Barracuda disclosed the vulnerability on December 16, 2026, noting only a limited number of devices were affected, though the exact count was withheld. Apply the vendor’s patch immediately and monitor for unauthorized processes to mitigate further compromise.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:42:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/barracuda-email-security-0-day/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Kernel Update for RHEL 9 Released</title>
@@ -384,78 +456,6 @@
       <pubDate>Wed, 16 Dec 2026 23:37:47 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9865-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9867-1: shadow vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9867-1-shadow-vulnerability-694f5c88</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9867-1-shadow-vulnerability-694f5c88</guid>
-      <description><![CDATA[Matko Zlatić discovered that the account management utilities in shadow incorrectly handled the --prefix and --root options. If a privileged process passed an attacker-controlled argument to one of these utilities, such as a user's real name stored by AccountsService, a local attacker could possibly use this issue to escalate privileges.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:36:49 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9867-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin</title>
-      <link>https://secubuzz.com/news/cve-2026-151802-field-level-security-bypass-via-te-b14d243d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-151802-field-level-security-bypass-via-te-b14d243d</guid>
-      <description><![CDATA[Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. Refer to the article for the most up-to-date and complete information.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:36:10 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9872-1: kafka-python vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9872-1-kafka-python-vulnerabilities-e5ff95a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9872-1-kafka-python-vulnerabilities-e5ff95a9</guid>
-      <description><![CDATA[A malicious Kafka broker could possibly use this issue to cause kafka-python to consume excessive memory or stop responding, resulting in a denial of service. (CVE-2026-10142) It was discovered that kafka-python did not limit the SCRAM iteration count sent by a broker during authentication. A malicious Kafka broker could possibly use this issue to cause kafka-python to stop responding, resulting in a denial of service.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:34:35 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9872-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Static OAuth Tokens Expose AI Agents to Prompt Injection</title>
-      <link>https://secubuzz.com/news/static-oauth-tokens-expose-ai-agents-to-prompt-inj-f0491706</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/static-oauth-tokens-expose-ai-agents-to-prompt-inj-f0491706</guid>
-      <description><![CDATA[Unit 42 highlights that static OAuth tokens used by AI agents enable prompt injection hijacks, compromising workflow integrity. The flaw permits attackers to inject malicious prompts into AI processes, potentially causing unintended actions or data leakage. Unit 42 recommends verifying execution intent and securing OAuth workflows to mitigate prompt injection risks.]]></description>
-      <pubDate>Wed, 16 Dec 2026 23:00:45 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/future-of-oauth-threats/">Unit 42</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OMEGA Exposes Customer Data via Third-Party Vulnerability</title>
-      <link>https://secubuzz.com/news/omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5</guid>
-      <description><![CDATA[Watchmaker OMEGA disclosed a data breach where attackers exploited a vulnerability in a third-party component to access customers' personal data. The flaw enabled unauthenticated read of stored personal information, including names, addresses, and purchase histories, without credential compromise. OMEGA issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.]]></description>
-      <pubDate>Wed, 16 Dec 2026 22:32:21 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Insurers Targeted by AI-Enabled Attackers</title>
-      <link>https://secubuzz.com/news/insurers-targeted-by-ai-enabled-attackers-6ac54b7f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/insurers-targeted-by-ai-enabled-attackers-6ac54b7f</guid>
-      <description><![CDATA[Allstate, MetLife, and other insurers face increased attacks as AI-enabled adversaries target their sensitive data and complex business interconnections. These attackers leverage machine learning to automate credential stuffing, phishing, and exploit discovery, amplifying the scale and sophistication of breaches. Security teams should adopt AI-driven threat detection, enforce multi-factor authentication, and conduct regular penetration testing to mitigate evolving risks.]]></description>
-      <pubDate>Wed, 16 Dec 2026 22:23:17 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hostelworld Breach Exposes Guest Booking Data</title>
-      <link>https://secubuzz.com/news/hostelworld-breach-exposes-guest-booking-data-617d34b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hostelworld-breach-exposes-guest-booking-data-617d34b3</guid>
-      <description><![CDATA[Hostelworld notified customers of a data breach where attackers exploited a vulnerability in its IT systems to access guest booking information. The flaw allowed unauthenticated read of personal details, including names, contact numbers, and itineraries, without user credentials. Hostelworld issued a security advisory, urged guests to monitor accounts, and is investigating the incident.]]></description>
-      <pubDate>Wed, 16 Dec 2026 21:37:40 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Warner Eyes AI Agenda as Senate Intel Chair</title>
-      <link>https://secubuzz.com/news/warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059</guid>
-      <description><![CDATA[The incoming Senate Intelligence Committee chair plans to prioritize artificial intelligence, revitalize the U.S. spy community, and refocus national security toward Iran and Russia. The shift signals heightened concern over AI-driven threats and aims to align intelligence capabilities with emerging technological challenges. No operational impact is reported, but agencies will review AI integration plans and update oversight frameworks.]]></description>
-      <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://therecord.media/warner-senate-intelligence-ai">The Record</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
