@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "php-issues-patches-for-two-critical-apache-rce-fla-342399ae",
+    "title": "PHP Issues Patches for Two Critical Apache RCE Flaws",
+    "summary": "PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "publishedAt": "2026-12-17T16:38:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-issues-patches-for-two-critical-apache-rce-fla",
+      "article-342399ae",
+      "342399ae",
+      "php-issues-patches-for-two-critical-apache-rce-fla-6b5c68",
+      "php-issues-patches-for-two-critical-apache-rce-flaws"
+    ]
+  },
+  {
+    "slug": "sonicwall-security-advisory-av26-1277-3d6842aa",
+    "title": "SonicWall security advisory (AV26-1277)",
+    "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+    "publishedAt": "2026-12-17T15:38:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-security-advisory-av26-1277",
+      "article-3d6842aa",
+      "3d6842aa",
+      "sonicwall-security-advisory-av26-1277-4a3d75"
+    ]
+  },
+  {
     "slug": "drupal-core-cve-2026-154269-exploited-in-wild-b724793e",
     "title": "Drupal Core CVE-2026-154269 Exploited in Wild",
     "summary": "Drupal core versions prior to 10.6.24, 11.4.15, 11.5.1, and 12.0.1 are vulnerable to CVE-2026-154269, an information-disclosure flaw exploited in the wild. The flaw allows attackers to read sensitive configuration data without authentication, potentially exposing credentials and internal network details. Drupal recommends applying the latest core update or patch, and administrators should verify that affected versions are upgraded promptly.",
@@ -48,6 +85,25 @@ export const news: NewsBrief[] = [
       "article-f6bfd279",
       "f6bfd279",
       "barracuda-esg-command-injection-exploited-in-wild-4904ee"
+    ]
+  },
+  {
+    "slug": "php-releases-security-update-for-critical-rce-and-bd11f088",
+    "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+    "summary": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1.",
+    "category": "General",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/php-releases-security-update/",
+    "publishedAt": "2026-12-17T15:06:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-releases-security-update-for-critical-rce-and",
+      "article-bd11f088",
+      "bd11f088",
+      "php-releases-security-update-for-critical-rce-and-311f5e",
+      "php-releases-security-update-for-critical-rce-and-sql-inject"
     ]
   },
   {
@@ -169,6 +225,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a",
+    "title": "Ubuntu 22.04 LTS Qt Vulnerabilities Allow Remote DoS",
+    "summary": "Ubuntu 22.04 LTS users face Qt library flaws enabling remote denial-of-service via malformed HTTP/2 headers, XML documents, or crafted fonts. Integer arithmetic bug (CVE-2023-51714), XML serialization flaw (CVE-2025-30348), and font handling issue (CVE-2026-124650) trigger resource exhaustion or crashes without authentication. Ubuntu patches all affected releases; administrators should install the latest updates to prevent DoS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9880-1",
+    "publishedAt": "2026-12-17T14:30:55.000Z",
+    "cves": [
+      "CVE-2023-51714",
+      "CVE-2025-30348",
+      "CVE-2026-124650"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d",
+      "article-f041008a",
+      "f041008a",
+      "ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-7e155c",
+      "ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-dos"
+    ]
+  },
+  {
     "slug": "silver-fox-targets-belarusian-organization-via-tel-7fceb6b9",
     "title": "Silver Fox Targets Belarusian Organization via Telegram",
     "summary": "Researchers report that the China-linked Silver Fox group is using Telegram to target a Belarusian organization. The activity indicates an expansion of Silver Fox’s footprint beyond Asia, potentially aiming for financial or espionage gains. Security teams should monitor Telegram channels for suspicious messages and apply stricter access controls to protect the targeted organization.",
@@ -206,6 +285,24 @@ export const news: NewsBrief[] = [
       "5807e10b",
       "sap-netweaver-authentication-bypass-exploited-by-h-1ebd00",
       "sap-netweaver-authentication-bypass-exploited-by-hackers"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-resource-agents-update-for-rhel-7-0bfa35cc",
+    "title": "Red Hat Releases Resource-Agents Update for RHEL 7",
+    "summary": "Red Hat released a security update for the resource-agents package on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update fixes several vulnerabilities referenced by CVE identifiers, each rated as Important by Red Hat Product Security. Administrators should install the patch promptly to prevent exploitation of the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118056",
+    "publishedAt": "2026-12-17T14:26:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-resource-agents-update-for-rhel-7",
+      "article-0bfa35cc",
+      "0bfa35cc",
+      "red-hat-releases-resource-agents-update-for-rhel-7-2ef228"
     ]
   },
   {
@@ -395,6 +492,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "offis-dcmtk-9ba5d5c7",
+    "title": "OFFIS DCMTK",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-125131",
+      "CVE-2026-44031"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "offis-dcmtk",
+      "article-9ba5d5c7",
+      "9ba5d5c7",
+      "offis-dcmtk-4b47bc"
+    ]
+  },
+  {
+    "slug": "oxford-instruments-imaris-viewer-19f1130f",
+    "title": "Oxford Instruments Imaris Viewer",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 . Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-1234",
+      "CVE-2026-12345"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "oxford-instruments-imaris-viewer",
+      "article-19f1130f",
+      "19f1130f",
+      "oxford-instruments-imaris-viewer-4b47bc"
+    ]
+  },
+  {
     "slug": "microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5",
     "title": "Microsoft Reports In-Wild Exploitation of IIS2Bleed",
     "summary": "Microsoft reported in-the-wild exploitation of the IIS2Bleed flaw, tracked as CVE-2026-145705, which allows remote unauthenticated attackers to read memory from a privileged HTTP.sys process. The flaw exposes sensitive data without authentication, but no evidence of active exploitation beyond proof-of-concept is documented. Microsoft has issued a patch for affected Windows versions; administrators should apply the update promptly to prevent memory disclosure.",
@@ -545,6 +684,25 @@ export const news: NewsBrief[] = [
       "article-b7b89eb2",
       "b7b89eb2",
       "nvidia-kernel-update-released-for-rhel-10-2ef1d2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977",
+    "title": "RHSA-2026:117880: Important: nodejs:24 security update",
+    "summary": "An update for the nodejs:24 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117880",
+    "publishedAt": "2026-12-17T10:55:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117880-important-nodejs-24-security-upda",
+      "article-fdb22977",
+      "fdb22977",
+      "rhsa-2026-117880-important-nodejs-24-security-upda-2ef1d2",
+      "rhsa-2026-117880-important-nodejs-24-security-update"
     ]
   },
   {
@@ -9447,144 +9605,6 @@ export const news: NewsBrief[] = [
       "article-e97f18d3",
       "e97f18d3",
       "kazu-ransomware-operator-arrested-in-morocco-2e09d3"
-    ]
-  },
-  {
-    "slug": "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates-900a3b47",
-    "title": "Axis SSRF Vulnerabilities Fixed in Ubuntu Updates",
-    "summary": "Axis in Ubuntu 20.04, 22.04, 24.04, and 26.04 permits remote SSRF by following HTTP redirects when fetching XML, as described in CVE-2019-0227. The vulnerability also allows unauthenticated SSRF via the admin service and unsafe class loading from SOAP faults, potentially exposing internal resources.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9802-1",
-    "publishedAt": "2026-12-14T19:57:47.000Z",
-    "cves": [
-      "CVE-2019-0227"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates",
-      "article-900a3b47",
-      "900a3b47",
-      "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates-7e18f8"
-    ]
-  },
-  {
-    "slug": "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98",
-    "title": "Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL",
-    "summary": "A flaw in uutils coreutils’ id utility on Ubuntu 24.04 LTS misreported group and user IDs when real and effective IDs differed. CVE-2026-35370 and CVE-2026-35371 enable local attackers to alter access control decisions in scripts parsing id output, risking privilege escalation. Ubuntu has issued a patch; administrators should update uutils-coreutils to the latest version to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9800-1",
-    "publishedAt": "2026-12-14T19:42:05.000Z",
-    "cves": [
-      "CVE-2026-35370",
-      "CVE-2026-35371"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac",
-      "article-a5c2ac98",
-      "a5c2ac98",
-      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-7e18ff",
-      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-acl"
-    ]
-  },
-  {
-    "slug": "uk-releases-national-cyber-action-plan-d73d6488",
-    "title": "UK Releases National Cyber Action Plan",
-    "summary": "The UK government released its National Cyber Action Plan on December 9, outlining a strategy for cyber resilience. Developed with intelligence agencies, law enforcement, and over 500 businesses, the plan assigns responsibility to every individual, organisation, and business in the U.K. Implementation will involve policy updates, workforce development, and enhanced threat intelligence sharing to strengthen the national cyber posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog-uk/what-the-national-cyber-action-plan-means-for-uk-organisations/",
-    "publishedAt": "2026-12-14T19:37:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-releases-national-cyber-action-plan",
-      "article-d73d6488",
-      "d73d6488",
-      "uk-releases-national-cyber-action-plan-124809"
-    ]
-  },
-  {
-    "slug": "python-fastcore-library-vulnerability-unpatched-af-c33b067f",
-    "title": "Python fastcore Library Vulnerability Unpatched After Disclosure",
-    "summary": "A critical flaw in the Python fastcore library remains unpatched five months after responsible disclosure. A released proof-of-concept exploit demonstrates that the vulnerability could allow arbitrary code execution or privilege escalation in affected Python environments. Maintainers have not yet issued a fix; users should monitor the project’s issue tracker and apply any available patches when released.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-    "publishedAt": "2026-12-14T19:32:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "python-fastcore-library-vulnerability-unpatched-af",
-      "article-c33b067f",
-      "c33b067f",
-      "python-fastcore-library-vulnerability-unpatched-af-1035c1",
-      "python-fastcore-library-vulnerability-unpatched-after-disclo"
-    ]
-  },
-  {
-    "slug": "usn-9801-1-openrefine-vulnerability-cd4bf367",
-    "title": "USN-9801-1: OpenRefine vulnerability",
-    "summary": "It was discovered that OpenRefine did not properly restrict the URL protocols allowed when creating a project from a URL. An attacker could possibly use this issue to perform server-side request forgery attacks and obtain sensitive information.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9801-1",
-    "publishedAt": "2026-12-14T19:27:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9801-1-openrefine-vulnerability",
-      "article-cd4bf367",
-      "cd4bf367",
-      "usn-9801-1-openrefine-vulnerability-7e18fb"
-    ]
-  },
-  {
-    "slug": "stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f",
-    "title": "StormBamboo Compromises Nepal Email, Spreads Malware",
-    "summary": "StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after recent floods. The spoofed messages contained links that downloaded malware, exploiting the trust of recipients; the attack leveraged compromised credentials to bypass authentication, but no data exfiltration was reported. Security teams should verify email authenticity, enforce multi-factor authentication, and monitor for similar phishing campaigns.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nepal-government-email/",
-    "publishedAt": "2026-12-14T19:19:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stormbamboo-compromises-nepal-email-spreads-malwar",
-      "article-ed431a8f",
-      "ed431a8f",
-      "stormbamboo-compromises-nepal-email-spreads-malwar-3cb546",
-      "stormbamboo-compromises-nepal-email-spreads-malware"
-    ]
-  },
-  {
-    "slug": "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419",
-    "title": "Ubuntu OpenCV CVE-2026-135290,137083 Vulnerabilities",
-    "summary": "Ubuntu 18.04-26.04 LTS has CVE-2026-135290 and CVE-2026-137083 flaws that let attackers supply MJPEG frames, causing infinite loops or out-of-bounds reads. The defects trigger service and expose sensitive data, but no exploitation has been reported and CVSS scores are unknown. Affected Ubuntu releases remain vulnerable until patched, so users should monitor security advisories for updates.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9799-1",
-    "publishedAt": "2026-12-14T19:18:02.000Z",
-    "cves": [
-      "CVE-2026-135290",
-      "CVE-2026-137083"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti",
-      "article-93f71419",
-      "93f71419",
-      "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-7e22de",
-      "ubuntu-opencv-cve-2026-135290-137083-vulnerabilities"
     ]
   }
 ];

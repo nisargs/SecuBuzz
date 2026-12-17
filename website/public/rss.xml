@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:45:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:44:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PHP Issues Patches for Two Critical Apache RCE Flaws</title>
+      <link>https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</guid>
+      <description><![CDATA[PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:38:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SonicWall security advisory (AV26-1277)</title>
+      <link>https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</guid>
+      <description><![CDATA[Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:38:39 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Drupal Core CVE-2026-154269 Exploited in Wild</title>
       <link>https://secubuzz.com/news/drupal-core-cve-2026-154269-exploited-in-wild-b724793e</link>
@@ -24,6 +42,15 @@
       <pubDate>Thu, 17 Dec 2026 15:15:38 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities</title>
+      <link>https://secubuzz.com/news/php-releases-security-update-for-critical-rce-and-bd11f088</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-releases-security-update-for-critical-rce-and-bd11f088</guid>
+      <description><![CDATA[PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:06:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/php-releases-security-update/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Fontforge Update Addresses Important Vulnerability</title>
@@ -80,6 +107,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Ubuntu 22.04 LTS Qt Vulnerabilities Allow Remote DoS</title>
+      <link>https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-22-04-lts-qt-vulnerabilities-allow-remote-d-f041008a</guid>
+      <description><![CDATA[Ubuntu 22.04 LTS users face Qt library flaws enabling remote denial-of-service via malformed HTTP/2 headers, XML documents, or crafted fonts. Integer arithmetic bug (CVE-2023-51714), XML serialization flaw (CVE-2025-30348), and font handling issue (CVE-2026-124650) trigger resource exhaustion or crashes without authentication. Ubuntu patches all affected releases; administrators should install the latest updates to prevent DoS.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:30:55 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9880-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Silver Fox Targets Belarusian Organization via Telegram</title>
       <link>https://secubuzz.com/news/silver-fox-targets-belarusian-organization-via-tel-7fceb6b9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-targets-belarusian-organization-via-tel-7fceb6b9</guid>
@@ -96,6 +132,15 @@
       <pubDate>Thu, 17 Dec 2026 14:27:54 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Resource-Agents Update for RHEL 7</title>
+      <link>https://secubuzz.com/news/red-hat-releases-resource-agents-update-for-rhel-7-0bfa35cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-resource-agents-update-for-rhel-7-0bfa35cc</guid>
+      <description><![CDATA[Red Hat released a security update for the resource-agents package on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update fixes several vulnerabilities referenced by CVE identifiers, each rated as Important by Red Hat Product Security. Administrators should install the patch promptly to prevent exploitation of the identified weaknesses.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:26:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118056">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties</title>
@@ -188,6 +233,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>OFFIS DCMTK</title>
+      <link>https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</guid>
+      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Oxford Instruments Imaris Viewer</title>
+      <link>https://secubuzz.com/news/oxford-instruments-imaris-viewer-19f1130f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/oxford-instruments-imaris-viewer-19f1130f</guid>
+      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 . Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Microsoft Reports In-Wild Exploitation of IIS2Bleed</title>
       <link>https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5</guid>
@@ -257,6 +320,15 @@
       <description><![CDATA[Red Hat released a kernel security update for NVIDIA drivers on RHEL 10, addressing multiple vulnerabilities. The update contains fixes for several kernel bugs, each assigned a CVSS base score, but no active exploitation has been reported. Customers should apply the RHSA-2026:117883 update promptly and verify kernel integrity after installation.]]></description>
       <pubDate>Thu, 17 Dec 2026 10:56:14 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117883">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:117880: Important: nodejs:24 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977</guid>
+      <description><![CDATA[An update for the nodejs:24 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:55:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117880">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[The PHP Foundation announced a critical security release scheduled for December 17, 2026, to address vulnerabilities affecting all supported PHP versions. The release will be available between 2:00 and 2:30 p.m. UTC, following the language’s regular four-week cycle. Defenders should download and apply the update promptly to mitigate the identified security issues across all supported platforms.]]></description>
       <pubDate>Thu, 17 Dec 2026 08:47:35 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Harness Launches Hardened Images for Faster Zero-Day Fixes</title>
-      <link>https://secubuzz.com/news/harness-launches-hardened-images-for-faster-zero-d-dcd3b47e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/harness-launches-hardened-images-for-faster-zero-d-dcd3b47e</guid>
-      <description><![CDATA[Harness released Hardened Images in its Security Testing Agent, letting teams deploy container services on hardened base images to cut vulnerabilities. The feature shows validation results that developers review before approving changes, addressing the surge of over 100,000 CVEs and doubled exploitation rates this year. Adopting the hardened images immediately reduces exposure until patches are applied.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:43:03 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OHM Surpasses 90 Cybersecurity Clients, Redefining PR</title>
-      <link>https://secubuzz.com/news/ohm-surpasses-90-cybersecurity-clients-redefining-8f8cb4e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ohm-surpasses-90-cybersecurity-clients-redefining-8f8cb4e3</guid>
-      <description><![CDATA[Omri Hurwitz Media (OHM) has exceeded 90 active cybersecurity retainer clients, marking a milestone in its technology PR strategy. OHM’s Modern PR model blends earned media, proprietary assets, executive thought leadership, broadcast media, digital amplification, and data-driven distribution. Growth reflects demand for integrated communications that combine media outreach with data-driven insights across cybersecurity.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:40:38 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Barracuda Email Gateway Flaw Enables Root Access, Log Erasure</title>
-      <link>https://secubuzz.com/news/barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace</guid>
-      <description><![CDATA[Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances, gaining root access and installing malware. The vulnerability, tracked by Barracuda, allowed attackers to delete log entries, obscuring detection, and was confirmed to affect a limited number of devices. Barracuda released a patch and recommends applying it; defenders should verify log integrity and monitor for unauthorized changes.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:36:28 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SentinelOne Partners with CMU CyLab</title>
-      <link>https://secubuzz.com/news/sentinelone-partners-with-cmu-cylab-48529551</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sentinelone-partners-with-cmu-cylab-48529551</guid>
-      <description><![CDATA[SentinelOne has partnered with Carnegie Mellon University’s CyLab to advance autonomous cyber defense. The collaboration centers on the Cyber Autonomy Initiative, which develops realistic testing environments and blends human oversight with AI decision-making. Security teams should monitor the initiative’s releases for new autonomous detection frameworks and incorporate them into existing defense pipelines.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:05:00 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/">SentinelOne</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Justice Department Alert System Breached, Data Exfiltrated</title>
-      <link>https://secubuzz.com/news/justice-department-alert-system-breached-data-exfi-0d655129</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/justice-department-alert-system-breached-data-exfi-0d655129</guid>
-      <description><![CDATA[Hackers accessed the U.S. Justice Department’s emergency alert system, a platform that dispatches alerts to federal personnel. The intrusion leveraged AI-assisted tools to exfiltrate employee phone numbers and text communications, exposing sensitive contact data. The department has taken the system offline and is retiring it, but no patch or mitigation guidance is yet available.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:01:26 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours</title>
-      <link>https://secubuzz.com/news/gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4</guid>
-      <description><![CDATA[Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:01:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vulnerability Count Doubles, No Immediate Crisis</title>
-      <link>https://secubuzz.com/news/vulnerability-count-doubles-no-immediate-crisis-930ed886</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vulnerability-count-doubles-no-immediate-crisis-930ed886</guid>
-      <description><![CDATA[Root Evidence reports that the number of publicly disclosed CVEs has doubled to 409,080 this year. Of those, 625 have appeared in cyber-insurance loss records, indicating financial risk exposures across VPNs, firewalls, and web servers. The findings suggest that while vulnerability volume rises, the immediate threat level remains manageable, and organizations should continue routine patching.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:00:12 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0</guid>
-      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:35:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117701">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
   </channel>

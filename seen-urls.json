@@ -10466,5 +10466,13 @@
   "https://access.redhat.com/errata/RHSA-2026:118079",
   "https://ubuntu.com/security/notices/USN-9879-1",
   "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "https://cybersecuritynews.com/php-releases-security-update/",
+  "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+  "https://ubuntu.com/security/notices/USN-9880-1",
+  "https://access.redhat.com/errata/RHSA-2026:118056",
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+  "https://access.redhat.com/errata/RHSA-2026:117880",
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
 ]
