@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "php-urges-users-to-prepare-for-critical-security-u-b75c5d6a",
+    "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
+    "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to 8:00 p.m.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-php-security-vulnerabilities/",
+    "publishedAt": "2026-12-17T03:20:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-urges-users-to-prepare-for-critical-security-u",
+      "article-b75c5d6a",
+      "b75c5d6a",
+      "php-urges-users-to-prepare-for-critical-security-u-4edc17",
+      "php-urges-users-to-prepare-for-critical-security-update-affe"
+    ]
+  },
+  {
+    "slug": "hackers-compromise-two-redis-github-accounts-to-ta-828a5aac",
+    "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+    "summary": "A threat actor used two compromised Redis engineer accounts to target the GitHub systems that build and release Redis software. The second created and deleted branches in the Redis Cloud Terraform provider repository without pushing the malicious workflow there.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+    "publishedAt": "2026-12-17T03:04:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-compromise-two-redis-github-accounts-to-ta",
+      "article-828a5aac",
+      "828a5aac",
+      "hackers-compromise-two-redis-github-accounts-to-ta-5349ee",
+      "hackers-compromise-two-redis-github-accounts-to-target-ci-cd"
+    ]
+  },
+  {
     "slug": "usn-9877-1-kdcproxy-vulnerabilities-985dfcf0",
     "title": "USN-9877-1: kdcproxy vulnerabilities",
     "summary": "If kdcproxy connected to a malicious KDC server, a remote attacker could possibly use this issue to cause kdcproxy to use excessive resources, leading to a denial of service. (CVE-2025-59089) The fix for the server-side request forgery issue changes the default behaviour of kdcproxy.",
@@ -68,6 +106,47 @@ export const news: NewsBrief[] = [
       "840fdc2c",
       "cve-2026-149930-command-injection-through-alias-ar-1a7177",
       "cve-2026-149930-command-injection-through-alias-arguments-in"
+    ]
+  },
+  {
+    "slug": "usn-9865-1-game-music-emu-vulnerabilities-836bf480",
+    "title": "USN-9865-1: game-music-emu vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-111152) It was discovered that game-music-emu incorrectly handled NSF files that used more sound channels than expected. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-111153) It was discovered that game-music-emu did not properly validate the PSG clock rate in VGM files.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9865-1",
+    "publishedAt": "2026-12-16T23:37:47.000Z",
+    "cves": [
+      "CVE-2026-111152",
+      "CVE-2026-111153",
+      "CVE-2026-151647",
+      "CVE-2026-151648"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9865-1-game-music-emu-vulnerabilities",
+      "article-836bf480",
+      "836bf480",
+      "usn-9865-1-game-music-emu-vulnerabilities-7e1632"
+    ]
+  },
+  {
+    "slug": "usn-9867-1-shadow-vulnerability-694f5c88",
+    "title": "USN-9867-1: shadow vulnerability",
+    "summary": "Matko Zlatić discovered that the account management utilities in shadow incorrectly handled the --prefix and --root options. If a privileged process passed an attacker-controlled argument to one of these utilities, such as a user's real name stored by AccountsService, a local attacker could possibly use this issue to escalate privileges.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9867-1",
+    "publishedAt": "2026-12-16T23:36:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9867-1-shadow-vulnerability",
+      "article-694f5c88",
+      "694f5c88",
+      "usn-9867-1-shadow-vulnerability-7e162b"
     ]
   },
   {
@@ -3158,6 +3237,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-159-released-for-android-95d36a0d",
+    "title": "Chrome 159 Released for Android",
+    "summary": "Chrome 159 (159.0.8154.107) has been released for Android, offering stability and performance improvements. This release aligns with desktop security fixes, ensuring that Android, Windows, Mac, and Linux receive identical patches unless explicitly noted. Users should install via Google Play within the next few days, and report any new issues through the Chrome bug tracker.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html",
+    "publishedAt": "2026-12-15T23:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-159-released-for-android",
+      "article-95d36a0d",
+      "95d36a0d",
+      "chrome-159-released-for-android-77ac59"
+    ]
+  },
+  {
     "slug": "ghostscript-update-for-rhel-7-els-2262a44c",
     "title": "Ghostscript Update for RHEL 7 ELS",
     "summary": "Red Hat released an important security update for ghostscript on RHEL 7 Lifecycle Support, addressing multiple vulnerabilities that could affect PDF rendering and script execution. The flaws involve improper handling of certain document formats, potentially allowing attackers to execute arbitrary code or cause denial of service. The patch is available via the RHEL update channels; administrators should apply it promptly.",
@@ -3558,6 +3655,24 @@ export const news: NewsBrief[] = [
       "article-07ecf2ac",
       "07ecf2ac",
       "nemesiis-exploitation-found-on-6-000-iis-servers-4e82f6"
+    ]
+  },
+  {
+    "slug": "chrome-160-stable-for-ios-d164ec9e",
+    "title": "Chrome 160 Stable for iOS",
+    "summary": "Chrome Stable 160 (160.0.8195.43) has been released for iOS, delivering stability and performance improvements. The update follows the same pattern as desktop releases, ensuring consistent security fixes across all platforms. Users should download the update from the App Store within hours, and file any new issues via the Chrome bug tracker.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update_01243705994.html",
+    "publishedAt": "2026-12-15T20:13:32.614Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-160-stable-for-ios",
+      "article-d164ec9e",
+      "d164ec9e",
+      "chrome-160-stable-for-ios-39e7ec"
     ]
   },
   {
@@ -4043,6 +4158,24 @@ export const news: NewsBrief[] = [
       "49fc214f",
       "postgresql-15-update-fixes-multiple-vulnerabilitie-2ef0cb",
       "postgresql-15-update-fixes-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "red-hat-keycloak-26-4-19-critical-update-c6d80ce3",
+    "title": "Red Hat Keycloak 26.4.19 Critical Update",
+    "summary": "Red Hat released a critical security update for its Keycloak 26.4.19 images and Operator on OpenShift. The update fixes an undisclosed flaw that could enable unauthorized access to Keycloak services if unpatched images are used. Red Hat advises pulling the latest images and redeploying the Operator immediately; no workaround exists until the patch is applied.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115616",
+    "publishedAt": "2026-12-15T18:15:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-keycloak-26-4-19-critical-update",
+      "article-c6d80ce3",
+      "c6d80ce3",
+      "red-hat-keycloak-26-4-19-critical-update-2ef0e1"
     ]
   },
   {
@@ -9473,134 +9606,6 @@ export const news: NewsBrief[] = [
       "article-31fec5a0",
       "31fec5a0",
       "podman-security-update-for-rhel-10-2-2ef004"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-xorg-x11-server-update-for-rhel-9-af910aac",
-    "title": "Red Hat Releases xorg-x11-server Update for RHEL 9.4",
-    "summary": "Red Hat released a security update for the xorg-x11-server package on RHEL 9.4 SAP Solutions, addressing an important vulnerability. The CVSS base score for the flaw is provided via CVE references, indicating a high-severity risk that could enable local privilege escalation. Users should promptly apply the update, installing the latest xorg-x11-server package to close the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113941",
-    "publishedAt": "2026-12-14T05:34:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-xorg-x11-server-update-for-rhel-9",
-      "article-af910aac",
-      "af910aac",
-      "red-hat-releases-xorg-x11-server-update-for-rhel-9-2ef004",
-      "red-hat-releases-xorg-x11-server-update-for-rhel-9-4"
-    ]
-  },
-  {
-    "slug": "trustd-mobile-offers-ios-device-and-network-securi-39a2bc85",
-    "title": "Trustd Mobile Offers iOS Device and Network Security",
-    "summary": "Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
-    "publishedAt": "2026-12-14T05:30:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trustd-mobile-offers-ios-device-and-network-securi",
-      "article-39a2bc85",
-      "39a2bc85",
-      "trustd-mobile-offers-ios-device-and-network-securi-7123ec",
-      "trustd-mobile-offers-ios-device-and-network-security"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-xorg-x11-server-security-update-9e924a60",
-    "title": "Red Hat Releases xorg-x11-server Security Update",
-    "summary": "Red Hat issued a security update for the xorg-x11-server package on RHEL 9.2 SAP Solutions, addressing an important vulnerability. The vulnerability’s CVSS base score is listed in the CVE references, indicating a high-severity flaw that could allow local privilege escalation. Customers should apply the update immediately, ensuring the latest xorg-x11-server package is installed to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113939",
-    "publishedAt": "2026-12-14T05:30:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-xorg-x11-server-security-update",
-      "article-9e924a60",
-      "9e924a60",
-      "red-hat-releases-xorg-x11-server-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-json-glib-security-update-ba8e6a12",
-    "title": "Red Hat Issues json-glib Security Update",
-    "summary": "Red Hat issued a json-glib security update for Red Enterprise Linux 7 Extended Lifecycle Support, marking the vulnerabilities as Important. The advisory lists CVE references for each flaw, though no specific CVE is highlighted in the title; the update addresses potential memory corruption and denial-of-service issues. Users should install the json-glib update to prevent exploitation of these vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113960",
-    "publishedAt": "2026-12-14T05:26:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-json-glib-security-update",
-      "article-ba8e6a12",
-      "ba8e6a12",
-      "red-hat-issues-json-glib-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-podman-security-update-f6d4c0e7",
-    "title": "Red Hat Issues Podman Security Update",
-    "summary": "Red Hat released a podman security update for Red Enterprise Linux 9, addressing multiple vulnerabilities with an Important security impact rating. The advisory references CVE identifiers for each flaw, but no specific CVE is named in the title; the update mitigates potential privilege escalation and code execution risks. Administrators should apply the podman update immediately to secure container environments.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113952",
-    "publishedAt": "2026-12-14T05:26:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-podman-security-update",
-      "article-f6d4c0e7",
-      "f6d4c0e7",
-      "red-hat-issues-podman-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-rpm-update-for-rhel-8-6-7e8d890d",
-    "title": "Red Hat Issues rpm Update for RHEL 8.6",
-    "summary": "Red Hat released an rpm security update for RHEL 8.6, fixing vulnerabilities that could enable local privilege escalation. The update is rated Moderate, with CVSS base scores for each CVE, indicating medium severity but no active exploitation reported. Red Hat recommends applying the patch via official repositories immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113933",
-    "publishedAt": "2026-12-14T05:15:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-rpm-update-for-rhel-8-6",
-      "article-7e8d890d",
-      "7e8d890d",
-      "red-hat-issues-rpm-update-for-rhel-8-6-2ef004"
-    ]
-  },
-  {
-    "slug": "meta-outage-hits-instagram-facebook-whatsapp-467fcc6f",
-    "title": "Meta Outage Hits Instagram, Facebook, WhatsApp",
-    "summary": "On December 14, 2026, Meta experienced a widespread outage affecting WhatsApp, Instagram, and Facebook users worldwide. Users reported issues such as blocked photo and video uploads on WhatsApp, failed post publishing on Facebook, and feed loading errors on Instagram. Meta has not yet released a root cause, but teams are monitoring system logs and deploying fixes to restore full functionality.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/meta-outage/",
-    "publishedAt": "2026-12-14T05:08:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-outage-hits-instagram-facebook-whatsapp",
-      "article-467fcc6f",
-      "467fcc6f",
-      "meta-outage-hits-instagram-facebook-whatsapp-68e69a"
     ]
   }
 ];
