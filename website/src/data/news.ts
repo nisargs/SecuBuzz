@@ -11,6 +11,102 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ironscales-launches-agentic-shield-to-block-prompt-809c2fb1",
+    "title": "Ironscales Launches Agentic Shield to Block Prompt Injection Emails",
+    "summary": "Ironscales launched Agentic Shield, a tool that scans emails for hidden prompt injection aimed at AI assistants like Copilot and Gemini. It flags covert text that bypasses human review, preventing AI assistants from executing malicious commands hidden in normal messages. Three additional modules protect employee accounts, long-time vendors, and outbound mail; organizations should deploy the solution to mitigate this vector.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+    "publishedAt": "2026-12-17T14:39:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ironscales-launches-agentic-shield-to-block-prompt",
+      "article-809c2fb1",
+      "809c2fb1",
+      "ironscales-launches-agentic-shield-to-block-prompt-6603d2",
+      "ironscales-launches-agentic-shield-to-block-prompt-injection"
+    ]
+  },
+  {
+    "slug": "silver-fox-targets-belarusian-organization-via-tel-7fceb6b9",
+    "title": "Silver Fox Targets Belarusian Organization via Telegram",
+    "summary": "Researchers report that the China-linked Silver Fox group is using Telegram to target a Belarusian organization. The activity indicates an expansion of Silver Fox’s footprint beyond Asia, potentially aiming for financial or espionage gains. Security teams should monitor Telegram channels for suspicious messages and apply stricter access controls to protect the targeted organization.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/belarus-silver-fox-china-malware",
+    "publishedAt": "2026-12-17T14:28:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "silver-fox-targets-belarusian-organization-via-tel",
+      "article-7fceb6b9",
+      "7fceb6b9",
+      "silver-fox-targets-belarusian-organization-via-tel-1bad63",
+      "silver-fox-targets-belarusian-organization-via-telegram"
+    ]
+  },
+  {
+    "slug": "sap-netweaver-authentication-bypass-exploited-by-h-5807e10b",
+    "title": "SAP NetWeaver Authentication Bypass Exploited by Hackers",
+    "summary": "Hackers are actively exploiting a maximum-severity SAP NetWeaver flaw that allows authentication bypass and user impersonation. The vulnerability, identified as CVE-2026-120017, has a CVSS base score of 9.8 and is publicly documented with PoC code. SAP has released a patch; administrators should apply the update immediately to prevent unauthorized access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "publishedAt": "2026-12-17T14:27:54.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sap-netweaver-authentication-bypass-exploited-by-h",
+      "article-5807e10b",
+      "5807e10b",
+      "sap-netweaver-authentication-bypass-exploited-by-h-1ebd00",
+      "sap-netweaver-authentication-bypass-exploited-by-hackers"
+    ]
+  },
+  {
+    "slug": "iran-aligned-hackers-use-destructive-uefi-malware-97088acd",
+    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+    "summary": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+    "publishedAt": "2026-12-17T14:14:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iran-aligned-hackers-use-destructive-uefi-malware",
+      "article-97088acd",
+      "97088acd",
+      "iran-aligned-hackers-use-destructive-uefi-malware-1ead16",
+      "iran-aligned-hackers-use-destructive-uefi-malware-on-israeli"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118034-important-vim-security-update-d95e695c",
+    "title": "RHSA-2026:118034: Important: vim security update",
+    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118034",
+    "publishedAt": "2026-12-17T13:48:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118034-important-vim-security-update",
+      "article-d95e695c",
+      "d95e695c",
+      "rhsa-2026-118034-important-vim-security-update-2ef228"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8",
     "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
     "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.",
@@ -44,6 +140,25 @@ export const news: NewsBrief[] = [
       "article-ba5be789",
       "ba5be789",
       "germany-seizes-android-malware-c-c-to-warn-users-7cf381"
+    ]
+  },
+  {
+    "slug": "when-attackers-move-at-machine-speed-7-predictions-46eb9737",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. On December 9, CISA added six vulnerabilities to its Known Exploited .",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "publishedAt": "2026-12-17T12:40:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "when-attackers-move-at-machine-speed-7-predictions",
+      "article-46eb9737",
+      "46eb9737",
+      "when-attackers-move-at-machine-speed-7-predictions-5258d1",
+      "when-attackers-move-at-machine-speed-7-predictions-for-cyber"
     ]
   },
   {
@@ -275,6 +390,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "abbott-breach-affects-14-5-million-individuals-e84628fc",
+    "title": "Abbott Breach Affects 14.5 Million Individuals",
+    "summary": "A cyberattack on Abbott’s Cancer Diagnostics division, formerly Exact Sciences, exposed personal data of approximately 14.5 million individuals. The breach involved unauthorized access to customer records, including medical and demographic information, though the exact vector remains undisclosed. Abbott has begun notifying affected parties and is investigating the incident while strengthening its data protection controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "publishedAt": "2026-12-17T10:54:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "abbott-breach-affects-14-5-million-individuals",
+      "article-e84628fc",
+      "e84628fc",
+      "abbott-breach-affects-14-5-million-individuals-5ee3d4"
+    ]
+  },
+  {
     "slug": "cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a",
     "title": "Cisco Firewalls Vulnerable to Remote Code Execution",
     "summary": "CVE-2026-131524 exposes a remote code execution flaw in Cisco ASA and FTD firewalls, enabling root access. The flaw stems from improper input validation in the firewall's configuration parser, enabling arbitrary code execution; exploits are publicly available and observed in the wild. Cisco released a patch on 17 December 2026; administrators should apply it immediately to prevent exploitation.",
@@ -293,6 +426,44 @@ export const news: NewsBrief[] = [
       "2773db3a",
       "cisco-firewalls-vulnerable-to-remote-code-executio-2aa5d6",
       "cisco-firewalls-vulnerable-to-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117817-important-nodejs-22-security-bug-905562c1",
+    "title": "RHSA-2026:117817: Important: nodejs:22 security, bug fix, and enhancement update",
+    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117817",
+    "publishedAt": "2026-12-17T10:33:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117817-important-nodejs-22-security-bug",
+      "article-905562c1",
+      "905562c1",
+      "rhsa-2026-117817-important-nodejs-22-security-bug-2ef1d2",
+      "rhsa-2026-117817-important-nodejs-22-security-bug-fix-and-en"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-117818-important-nodejs-22-security-bug-2611d1bb",
+    "title": "RHSA-2026:117818: Important: nodejs:22 security, bug fix, and enhancement update",
+    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117818",
+    "publishedAt": "2026-12-17T10:30:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117818-important-nodejs-22-security-bug",
+      "article-2611d1bb",
+      "2611d1bb",
+      "rhsa-2026-117818-important-nodejs-22-security-bug-2ef1d2",
+      "rhsa-2026-117818-important-nodejs-22-security-bug-fix-and-en"
     ]
   },
   {
@@ -944,6 +1115,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "keystone-middleware-vulnerability-enables-privileg-a15c38d1",
+    "title": "Keystone Middleware Vulnerability Enables Privilege Escalation",
+    "summary": "Keystone Middleware in Ubuntu 18.04 LTS contains a flaw that lets attackers bypass X-Service-Token validation, enabling privilege escalation. The issue, CVE-2026-115642, allows authenticated users with limited credentials to circumvent access rules and expose sensitive data. Ubuntu has issued patches enforcing proper token checks; administrators should apply them promptly to eliminate the escalation vector.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9876-1",
+    "publishedAt": "2026-12-17T01:37:33.000Z",
+    "cves": [
+      "CVE-2026-115642"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "keystone-middleware-vulnerability-enables-privileg",
+      "article-a15c38d1",
+      "a15c38d1",
+      "keystone-middleware-vulnerability-enables-privileg-7e15ba",
+      "keystone-middleware-vulnerability-enables-privilege-escalati"
+    ]
+  },
+  {
     "slug": "doj-investigates-emergency-communications-breach-b4714220",
     "title": "DOJ Investigates Emergency Communications Breach",
     "summary": "A cyberattack compromised the U.S. Department of Justice’s emergency communications system, exploiting the NemesIIS vulnerability. The flaw allows attackers to inject malicious code via the web interface, enabling unauthorized data exfiltration and command execution. The DOJ has issued an investigation and urges affected systems to apply the vendor’s patch, update firmware, and monitor logs.",
@@ -959,6 +1151,28 @@ export const news: NewsBrief[] = [
       "article-b4714220",
       "b4714220",
       "doj-investigates-emergency-communications-breach-3f453c"
+    ]
+  },
+  {
+    "slug": "gnu-chess-vulnerabilities-enable-crash-and-code-ex-4449364c",
+    "title": "GNU Chess Vulnerabilities Enable Crash and Code Execution",
+    "summary": "GNU Chess on Ubuntu 16.04 LTS contains input validation flaws that can crash the program or enable arbitrary code execution. The flaws, CVE-2015-8972 and CVE-2019-15767, stem from unchecked move lengths and EPD file positions, allowing denial of service or code execution. Ubuntu patches enforce compiler bounds checks; users should update GNU Chess to the latest release to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9875-1",
+    "publishedAt": "2026-12-17T01:02:16.000Z",
+    "cves": [
+      "CVE-2015-8972",
+      "CVE-2019-15767"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gnu-chess-vulnerabilities-enable-crash-and-code-ex",
+      "article-4449364c",
+      "4449364c",
+      "gnu-chess-vulnerabilities-enable-crash-and-code-ex-7e15be",
+      "gnu-chess-vulnerabilities-enable-crash-and-code-execution"
     ]
   },
   {
@@ -6672,6 +6886,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-cve-2026-147993-enables-unauthorized-pass-82e96894",
+    "title": "Chromium CVE-2026-147993 Enables Unauthorized Passkey Use",
+    "summary": "Chromium’s CVE-2026-147993 flaw allows unauthorized use of Web Authentication passkeys by bypassing authorization checks. The issue, affecting Google Chrome and inherited by Microsoft Edge, could let attackers authenticate as legitimate users without the physical key. Google has released a patch in the latest Chrome update; users should upgrade promptly to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147993"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-147993-enables-unauthorized-pass",
+      "article-82e96894",
+      "82e96894",
+      "chromium-cve-2026-147993-enables-unauthorized-pass-1fbf32",
+      "chromium-cve-2026-147993-enables-unauthorized-passkey-use"
+    ]
+  },
+  {
     "slug": "copilot-fusion-cuts-coding-energy-by-41-b62dcc77",
     "title": "Copilot Fusion Cuts Coding Energy by 41%",
     "summary": "GitHub Copilot Fusion cuts energy usage for coding agent tasks by 41% versus the runner-up on Terminal-Bench 4.1, per a Microsoft AI for Good Lab analysis. The study highlights that computational demands translate to reduced carbon footprints for developers using AI-assisted coding. Organizations can adopt Copilot Fusion to improve sustainability metrics while maintaining productivity, though no security implications are noted.",
@@ -9337,235 +9572,6 @@ export const news: NewsBrief[] = [
       "article-b479e9b3",
       "b479e9b3",
       "apple-releases-app-store-connect-update-288a33"
-    ]
-  },
-  {
-    "slug": "apple-unveils-xcode-27-3-build-27c47-c469f588",
-    "title": "Apple Unveils Xcode 27.3 Build 27C47",
-    "summary": "Apple released Xcode 27.3 (build 27C47), the integrated development environment for macOS and iOS development. The release notes indicate updates to the compiler, debugger, and simulator, along with bug fixes, performance improvements, and support for new Swift language features. Developers should download the new version and verify compatibility with existing projects and toolchains.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214h/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-unveils-xcode-27-3-build-27c47",
-      "article-c469f588",
-      "c469f588",
-      "apple-unveils-xcode-27-3-build-27c47-288a33"
-    ]
-  },
-  {
-    "slug": "apple-issues-watchos-27-3-security-update-41702ac2",
-    "title": "Apple Issues watchOS 27.3 Security Update",
-    "summary": "Apple released watchOS 27.3 (24S310) update, which is part of the company's regular security patch cycle. The update is available through the Apple Watch app and includes a set of unspecified fixes aimed at enhancing device stability and security posture. Users are advised to install the update promptly to maintain optimal device performance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214b/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-issues-watchos-27-3-security-update",
-      "article-41702ac2",
-      "41702ac2",
-      "apple-issues-watchos-27-3-security-update-288a34"
-    ]
-  },
-  {
-    "slug": "apple-issues-routine-visionos-27-3-update-8a808a54",
-    "title": "Apple Issues Routine visionOS 27.3 Update",
-    "summary": "Apple released visionOS 27.3, a routine update for its mixed-reality platform. The update includes minor bug fixes, performance improvements, and kernel module updates, with no publicly disclosed security flaws or CVEs, and refines the rendering pipeline to reduce latency and improve frame consistency. Users should install the update via the system settings to maintain compatibility and stability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214c/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-issues-routine-visionos-27-3-update",
-      "article-8a808a54",
-      "8a808a54",
-      "apple-issues-routine-visionos-27-3-update-288a34"
-    ]
-  },
-  {
-    "slug": "apple-releases-tvos-27-3-update-a9a0d15e",
-    "title": "Apple Releases tvOS 27.3 Update",
-    "summary": "Apple released tvOS 27.3, version 24K312, as part of routine maintenance. The update includes unspecified fixes and improvements, with no publicly disclosed vulnerabilities or security issues, and is available for all supported devices. Users should download and install the update via the Apple TV settings or the App Store to ensure current security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214d/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-tvos-27-3-update",
-      "article-a9a0d15e",
-      "a9a0d15e",
-      "apple-releases-tvos-27-3-update-288a34"
-    ]
-  },
-  {
-    "slug": "apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a",
-    "title": "Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues",
-    "summary": "Apple released iOS and iPadOS 27.3 (24C69) to fix security, privacy, and stability vulnerabilities on iPhone and iPad devices worldwide. The update patches multiple firmware bugs and performance regressions that could let attackers exploit device weaknesses or compromise user data. Users should install the patch via Settings or iTunes immediately to maintain security and prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214g/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Apple Security Updates",
-        "sourceUrl": "https://developer.apple.com/news/releases/release-20261214f/"
-      }
-    ],
-    "aliases": [
-      "apple-releases-ios-and-ipados-27-3-update-to-patch",
-      "article-6946352a",
-      "6946352a",
-      "apple-releases-ios-and-ipados-27-3-update-to-patch-288a34",
-      "apple-releases-ios-and-ipados-27-3-update-to-patch-security-"
-    ]
-  },
-  {
-    "slug": "fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c",
-    "title": "Fake Ukrainian Dating App Steals Android Photos, Hijacks PCs",
-    "summary": "A counterfeit Ukrainian dating app, 'Ukrainian Queens', distributed a malicious Android app and a Windows executable. The Android payload, CamelSpy, exfiltrates photos, contacts, and call logs after user consent; the Windows backdoor allows remote command execution. Users should uninstall the app, delete the Windows file, run anti-malware scans, and security teams must block the domain.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-ukrainian-dating-app/",
-    "publishedAt": "2026-12-14T17:57:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-ukrainian-dating-app-steals-android-photos-hi",
-      "article-24f4260c",
-      "24f4260c",
-      "fake-ukrainian-dating-app-steals-android-photos-hi-2bf0ca",
-      "fake-ukrainian-dating-app-steals-android-photos-hijacks-pcs"
-    ]
-  },
-  {
-    "slug": "cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90",
-    "title": "CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server",
-    "summary": "CVE-2026-150272 shows that the AWS-ApplyChefRecipes document can start a Chef local mode server without authentication during a run. The unauthenticated server allows a local user on Linux or Windows instances to execute code as root, affecting Chef Client 11 and 12 pre-2026-11-03. Apply the latest Chef Client updates and review Systems Manager document settings to block unauthorized code execution.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
-    "publishedAt": "2026-12-14T17:54:16.000Z",
-    "cves": [
-      "CVE-2026-150272"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-150272-exposes-unauthenticated-chef-local",
-      "article-3ea72f90",
-      "3ea72f90",
-      "cve-2026-150272-exposes-unauthenticated-chef-local-18bfea",
-      "cve-2026-150272-exposes-unauthenticated-chef-local-mode-serv"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114108-important-libfontenc-security-upd-854eaf00",
-    "title": "RHSA-2026:114108: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114108",
-    "publishedAt": "2026-12-14T17:32:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114108-important-libfontenc-security-upd",
-      "article-854eaf00",
-      "854eaf00",
-      "rhsa-2026-114108-important-libfontenc-security-upd-2ef05a",
-      "rhsa-2026-114108-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-libfontenc-security-update-fb7d92eb",
-    "title": "Red Hat Releases libfontenc Security Update",
-    "summary": "Red Hat released a security update for libfontenc on RHEL 9.8 EUS, fixing vulnerabilities that could enable local privilege escalation. The update is rated Important, with CVSS base scores available via CVE links, indicating moderate to high severity. Red Hat recommends applying the patch immediately; no work-arounds exist, so administrators should update libfontenc to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114055",
-    "publishedAt": "2026-12-14T17:30:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-libfontenc-security-update",
-      "article-fb7d92eb",
-      "fb7d92eb",
-      "red-hat-releases-libfontenc-security-update-2ef057"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-rpm-update-for-enterprise-linux-8-66515438",
-    "title": "Red Hat Releases rpm Update for Enterprise Linux 8",
-    "summary": "Red Hat released an rpm update for Enterprise Linux 8 to fix moderate-severity rpm package flaws. The vulnerabilities enable local privilege escalation via malformed package metadata, with CVSS scores up to 7.0, but no exploitation has been observed. Apply the update through Red Hat’s standard channels to remove the privilege escalation risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113969",
-    "publishedAt": "2026-12-14T17:27:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-rpm-update-for-enterprise-linux-8",
-      "article-66515438",
-      "66515438",
-      "red-hat-releases-rpm-update-for-enterprise-linux-8-2ef005"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee",
-    "title": "RHSA-2026:113908: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113908",
-    "publishedAt": "2026-12-14T17:19:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113908-important-kernel-security-bug-fix",
-      "article-0b6782ee",
-      "0b6782ee",
-      "rhsa-2026-113908-important-kernel-security-bug-fix-2ef004",
-      "rhsa-2026-113908-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "cloudflare-updates-privacy-policy-and-subscription-7af8321f",
-    "title": "Cloudflare Updates Privacy Policy and Subscription Agreements",
-    "summary": "Cloudflare has revised its privacy policy and subscription agreements to clarify how real-time defenses are powered amid AI-driven attacks that move in minutes. The updates maintain customer privacy commitments while detailing the mechanisms behind Cloudflare’s automated threat mitigation. Security teams should review the new agreements and adjust compliance processes accordingly to align with the updated privacy framework.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-    "publishedAt": "2026-12-14T17:16:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-updates-privacy-policy-and-subscription",
-      "article-7af8321f",
-      "7af8321f",
-      "cloudflare-updates-privacy-policy-and-subscription-798208",
-      "cloudflare-updates-privacy-policy-and-subscription-agreement"
     ]
   }
 ];
