@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:53:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:45:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt</title>
@@ -26,6 +26,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Red Hat Satellite 6.19.7 Receives Important Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f</guid>
+      <description><![CDATA[Red Hat Satellite 6.19.7 receives an important security update addressing multiple vulnerabilities. The update contains fixes for unspecified CVEs, each with a CVSS base score available in the references, and is rated as Important by Red Hat Product Security. Users should apply the Satellite 6.19.7 patch immediately to mitigate the identified weaknesses.]]></description>
+      <pubDate>Thu, 17 Dec 2026 21:42:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118348">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Chinese Code Detected in Air Force Platform One</title>
       <link>https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</guid>
@@ -33,6 +42,15 @@
       <pubDate>Thu, 17 Dec 2026 21:30:07 GMT</pubDate>
       <source url="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Finds Use-After-Free in Linux SMB Server</title>
+      <link>https://secubuzz.com/news/microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142</guid>
+      <description><![CDATA[Microsoft researchers identified a use-after-free flaw in the Linux kernel’s SMB server ksmbd using Project Hyenas. The missing reference can corrupt memory and may allow remote code execution if the SMB service is triggered, though no exploitation has been observed. Apply the latest kernel patch that fixes ksmbd reference counting, and monitor SMB traffic for anomalies.]]></description>
+      <pubDate>Thu, 17 Dec 2026 21:07:16 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">Microsoft Security</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Signed Drivers Still Vulnerable to BYOVD Attacks</title>
@@ -105,6 +123,24 @@
       <pubDate>Thu, 17 Dec 2026 19:47:53 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118196">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome Extended Stable Update Fixes 17 Critical CVEs</title>
+      <link>https://secubuzz.com/news/chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01</guid>
+      <description><![CDATA[Google Chrome Extended Stable channel received an update fixing 17 security vulnerabilities, including a critical CVE-2026-155242. The critical CVE involves a high-severity flaw, while the remaining high CVEs address various use-after-free and memory corruption issues, each with public proof-of-concepts. Chrome users should install the 156.0.8078.159 build to apply the patches and mitigate the identified weaknesses.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:39:45 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html">Google Chrome Releases</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome Stable Update Fixes 16 Critical and High CVEs</title>
+      <link>https://secubuzz.com/news/chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c</guid>
+      <description><![CDATA[Google Chrome Stable channel updated to 159.0.8154.112/113, fixing 16 security vulnerabilities including critical CVE-2026-155242. The critical CVE is a use-after-free in FileAPI, while the other high CVEs involve use-after-free in XML and other memory corruption bugs, each with public proof-of-concepts. Users should install the 159.0.8154.112/113 build to apply the patches and protect against the identified exploits.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:38:19 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html">Google Chrome Releases</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Candiru Spyware Zero-Click Exploit Targets WeChat Users</title>
@@ -287,6 +323,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Malware Embedded in 16 VSX Extensions Steals Developer Credentials</title>
+      <link>https://secubuzz.com/news/malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d</guid>
+      <description><![CDATA[Hackers embedded malware in 16 Open VSX coding extensions masquerading as Solidity tools. The malicious code silently installed itself during code-analysis checks and could re-execute at login, compromising developer credentials and private source code. Security teams should audit VSX extensions, remove suspicious packages, and enforce strict code-review policies to mitigate credential theft.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:35:16 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/16-coding-extensions/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>PHP Vulnerabilities Affect Versions Up to 8.6.1</title>
       <link>https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</guid>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 15:37:54 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118076">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</title>
-      <link>https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</guid>
-      <description><![CDATA[New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. The flaw is tracked as CVE-2026-120017.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:32:15 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On</title>
-      <link>https://secubuzz.com/news/ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91</guid>
-      <description><![CDATA[Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:31:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Drupal Core CVE-2026-154269 Exploited in Wild</title>
-      <link>https://secubuzz.com/news/drupal-core-cve-2026-154269-exploited-in-wild-b724793e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/drupal-core-cve-2026-154269-exploited-in-wild-b724793e</guid>
-      <description><![CDATA[Drupal core versions prior to 10.6.24, 11.4.15, 11.5.1, and 12.0.1 are vulnerable to CVE-2026-154269, an information-disclosure flaw exploited in the wild. The flaw allows attackers to read sensitive configuration data without authentication, potentially exposing credentials and internal network details. Drupal recommends applying the latest core update or patch, and administrators should verify that affected versions are upgraded promptly.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:21:25 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Barracuda ESG Command Injection Exploited in Wild</title>
-      <link>https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-wild-f6bfd279</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-wild-f6bfd279</guid>
-      <description><![CDATA[Barracuda Email Security Gateway versions before 9.4.0.033 suffer from CVE-2026-151754, an unauthenticated command-injection flaw actively exploited in the wild. The vulnerability permits arbitrary shell command execution via crafted HTTP requests, enabling attackers to gain full control over the gateway without credentials. Barracuda advises applying the latest ESG firmware update or patch, and administrators should restrict HTTP access to trusted networks.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:15:38 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities</title>
-      <link>https://secubuzz.com/news/php-releases-security-update-for-critical-rce-and-bd11f088</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-releases-security-update-for-critical-rce-and-bd11f088</guid>
-      <description><![CDATA[PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:06:19 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/php-releases-security-update/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -54,6 +54,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f",
+    "title": "Red Hat Satellite 6.19.7 Receives Important Security Update",
+    "summary": "Red Hat Satellite 6.19.7 receives an important security update addressing multiple vulnerabilities. The update contains fixes for unspecified CVEs, each with a CVSS base score available in the references, and is rated as Important by Red Hat Product Security. Users should apply the Satellite 6.19.7 patch immediately to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118348",
+    "publishedAt": "2026-12-17T21:42:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-satellite-6-19-7-receives-important-securi",
+      "article-8c8d6c1f",
+      "8c8d6c1f",
+      "red-hat-satellite-6-19-7-receives-important-securi-2ef234",
+      "red-hat-satellite-6-19-7-receives-important-security-update"
+    ]
+  },
+  {
     "slug": "chinese-code-detected-in-air-force-platform-one-c96170aa",
     "title": "Chinese Code Detected in Air Force Platform One",
     "summary": "Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.",
@@ -69,6 +88,24 @@ export const news: NewsBrief[] = [
       "article-c96170aa",
       "c96170aa",
       "chinese-code-detected-in-air-force-platform-one-1454cb"
+    ]
+  },
+  {
+    "slug": "microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142",
+    "title": "Microsoft Finds Use-After-Free in Linux SMB Server",
+    "summary": "Microsoft researchers identified a use-after-free flaw in the Linux kernel’s SMB server ksmbd using Project Hyenas. The missing reference can corrupt memory and may allow remote code execution if the SMB service is triggered, though no exploitation has been observed. Apply the latest kernel patch that fixes ksmbd reference counting, and monitor SMB traffic for anomalies.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+    "publishedAt": "2026-12-17T21:07:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-finds-use-after-free-in-linux-smb-server",
+      "article-c9dd4142",
+      "c9dd4142",
+      "microsoft-finds-use-after-free-in-linux-smb-server-33f34c"
     ]
   },
   {
@@ -220,6 +257,48 @@ export const news: NewsBrief[] = [
       "article-b3cf565d",
       "b3cf565d",
       "rhsa-2026-118196-important-flatpak-security-update-2ef22d"
+    ]
+  },
+  {
+    "slug": "chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01",
+    "title": "Chrome Extended Stable Update Fixes 17 Critical CVEs",
+    "summary": "Google Chrome Extended Stable channel received an update fixing 17 security vulnerabilities, including a critical CVE-2026-155242. The critical CVE involves a high-severity flaw, while the remaining high CVEs address various use-after-free and memory corruption issues, each with public proof-of-concepts. Chrome users should install the 156.0.8078.159 build to apply the patches and mitigate the identified weaknesses.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html",
+    "publishedAt": "2026-12-17T19:39:45.246Z",
+    "cves": [
+      "CVE-2026-155242"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-extended-stable-update-fixes-17-critical-cv",
+      "article-66fcdf01",
+      "66fcdf01",
+      "chrome-extended-stable-update-fixes-17-critical-cv-5418d5",
+      "chrome-extended-stable-update-fixes-17-critical-cves"
+    ]
+  },
+  {
+    "slug": "chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c",
+    "title": "Chrome Stable Update Fixes 16 Critical and High CVEs",
+    "summary": "Google Chrome Stable channel updated to 159.0.8154.112/113, fixing 16 security vulnerabilities including critical CVE-2026-155242. The critical CVE is a use-after-free in FileAPI, while the other high CVEs involve use-after-free in XML and other memory corruption bugs, each with public proof-of-concepts. Users should install the 159.0.8154.112/113 build to apply the patches and protect against the identified exploits.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "publishedAt": "2026-12-17T19:38:19.438Z",
+    "cves": [
+      "CVE-2026-155242"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-stable-update-fixes-16-critical-and-high-cv",
+      "article-ff551f2c",
+      "ff551f2c",
+      "chrome-stable-update-fixes-16-critical-and-high-cv-3b2ddb",
+      "chrome-stable-update-fixes-16-critical-and-high-cves"
     ]
   },
   {
@@ -599,6 +678,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d",
+    "title": "Malware Embedded in 16 VSX Extensions Steals Developer Credentials",
+    "summary": "Hackers embedded malware in 16 Open VSX coding extensions masquerading as Solidity tools. The malicious code silently installed itself during code-analysis checks and could re-execute at login, compromising developer credentials and private source code. Security teams should audit VSX extensions, remove suspicious packages, and enforce strict code-review policies to mitigate credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/16-coding-extensions/",
+    "publishedAt": "2026-12-17T16:35:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malware-embedded-in-16-vsx-extensions-steals-devel",
+      "article-0b11999d",
+      "0b11999d",
+      "malware-embedded-in-16-vsx-extensions-steals-devel-4f021d",
+      "malware-embedded-in-16-vsx-extensions-steals-developer-crede"
+    ]
+  },
+  {
     "slug": "php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9",
     "title": "PHP Vulnerabilities Affect Versions Up to 8.6.1",
     "summary": "The Canadian Centre for Cyber Security released advisory AV26-1278, indicating PHP versions before 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 contain undisclosed vulnerabilities. The flaws lack public proof of exploitation but could enable remote code execution or privilege escalation under specific conditions. Administrators should review the advisory links and apply forthcoming patches as soon as they become available.",
@@ -870,6 +968,24 @@ export const news: NewsBrief[] = [
       "article-821b590c",
       "821b590c",
       "rhsa-2026-118076-important-grafana-security-update-2ef229"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118077-important-grafana-security-update-a744c898",
+    "title": "RHSA-2026:118077: Important: grafana security update",
+    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118077",
+    "publishedAt": "2026-12-17T15:37:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118077-important-grafana-security-update",
+      "article-a744c898",
+      "a744c898",
+      "rhsa-2026-118077-important-grafana-security-update-2ef229"
     ]
   },
   {
@@ -9526,118 +9642,6 @@ export const news: NewsBrief[] = [
       "1f6c1d8f",
       "aviatrix-enables-post-quantum-encryption-by-defaul-55afd9",
       "aviatrix-enables-post-quantum-encryption-by-default"
-    ]
-  },
-  {
-    "slug": "act-security-finds-bidirectional-upload-flaw-in-s3-743f3022",
-    "title": "Act Security Finds Bidirectional Upload Flaw in S3 Storage",
-    "summary": "Act Security identified the PickBucket vulnerability affecting over 30 S3-compatible storage systems. The flaw permits users to retrieve data through upload links, reversing intended one-way access and enabling unauthorized data exfiltration. Affected vendors should apply the published patches or restrict upload link permissions; security teams must audit critical access controls.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
-    "publishedAt": "2026-12-15T14:00:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "act-security-finds-bidirectional-upload-flaw-in-s3",
-      "article-743f3022",
-      "743f3022",
-      "act-security-finds-bidirectional-upload-flaw-in-s3-454ab5",
-      "act-security-finds-bidirectional-upload-flaw-in-s3-storage"
-    ]
-  },
-  {
-    "slug": "fake-cloudflare-check-enables-system-compromise-0330a30d",
-    "title": "Fake Cloudflare Check Enables SYSTEM Compromise",
-    "summary": "A phishing lure mimicking a Cloudflare verification triggered a signed binary sideload, granting attackers SYSTEM privileges within two hours. The intrusion exfiltrated registry hives, demonstrating rapid post-exploitation credential harvesting via trusted binary abuse. Huntress SOC contained the breach, emphasizing the need for application allowlisting and behavioral monitoring to detect sideloading anomalies.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
-    "publishedAt": "2026-12-15T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-cloudflare-check-enables-system-compromise",
-      "article-0330a30d",
-      "0330a30d",
-      "fake-cloudflare-check-enables-system-compromise-39c8c4"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-emergency-patch-for-boot-failure-0fae5930",
-    "title": "Microsoft Issues Emergency Patch for Boot Failure Hotpatch",
-    "summary": "Microsoft identified a boot failure triggered by its December 14, 2026 hotpatch, causing error 0xC0000428 on some enterprise PCs. The flaw prevented system startup but was limited to a few internal devices, with no external exploitation reports. Microsoft released an emergency hotpatch to restore boot functionality and advised all users to apply the update immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-windows-updates/",
-    "publishedAt": "2026-12-15T13:59:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-issues-emergency-patch-for-boot-failure",
-      "article-0fae5930",
-      "0fae5930",
-      "microsoft-issues-emergency-patch-for-boot-failure-2851e3",
-      "microsoft-issues-emergency-patch-for-boot-failure-hotpatch"
-    ]
-  },
-  {
-    "slug": "malwarebytes-tool-reveals-scammer-data-exploitatio-8c3d0337",
-    "title": "Malwarebytes Tool Reveals Scammer Data Exploitation",
-    "summary": "Malwarebytes released the Out There tool demonstrating how scammers leverage exposed personal data to craft convincing social engineering messages. The service simulates personalized scam scenarios using publicly available information to illustrate credential theft and fraud risks. Users can assess their digital footprint exposure and implement data minimization practices to reduce targeting effectiveness.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
-    "publishedAt": "2026-12-15T13:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-tool-reveals-scammer-data-exploitatio",
-      "article-8c3d0337",
-      "8c3d0337",
-      "malwarebytes-tool-reveals-scammer-data-exploitatio-4af3e3",
-      "malwarebytes-tool-reveals-scammer-data-exploitation"
-    ]
-  },
-  {
-    "slug": "apple-releases-december-2026-os-patch-update-fb4774d8",
-    "title": "Apple Releases December 2026 OS Patch Update",
-    "summary": "Apple issued a December 2026 operating-system update addressing 331 vulnerabilities across its ecosystem. The patch does not contain any vulnerabilities reported as actively exploited, and no zero-day exploits were disclosed at release. Users should install the update immediately for all users to mitigate the identified weaknesses and maintain system security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33626",
-    "publishedAt": "2026-12-15T13:33:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-december-2026-os-patch-update",
-      "article-fb4774d8",
-      "fb4774d8",
-      "apple-releases-december-2026-os-patch-update-57dd85"
-    ]
-  },
-  {
-    "slug": "insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6",
-    "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
-    "summary": "MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/metlife-data-breach/",
-    "publishedAt": "2026-12-15T13:27:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "insurance-gaint-metlife-confirms-data-breach-expos",
-      "article-31b56cc6",
-      "31b56cc6",
-      "insurance-gaint-metlife-confirms-data-breach-expos-3302bc",
-      "insurance-gaint-metlife-confirms-data-breach-exposing-inform"
     ]
   }
 ];
