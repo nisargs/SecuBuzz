@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "usn-9877-1-kdcproxy-vulnerabilities-985dfcf0",
+    "title": "USN-9877-1: kdcproxy vulnerabilities",
+    "summary": "If kdcproxy connected to a malicious KDC server, a remote attacker could possibly use this issue to cause kdcproxy to use excessive resources, leading to a denial of service. (CVE-2025-59089) The fix for the server-side request forgery issue changes the default behaviour of kdcproxy.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9877-1",
+    "publishedAt": "2026-12-17T01:46:48.000Z",
+    "cves": [
+      "CVE-2025-59089",
+      "CVE-2025-59088"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9877-1-kdcproxy-vulnerabilities",
+      "article-985dfcf0",
+      "985dfcf0",
+      "usn-9877-1-kdcproxy-vulnerabilities-7e15b6"
+    ]
+  },
+  {
     "slug": "doj-investigates-emergency-communications-breach-b4714220",
     "title": "DOJ Investigates Emergency Communications Breach",
     "summary": "A cyberattack compromised the U.S. Department of Justice’s emergency communications system, exploiting the NemesIIS vulnerability. The flaw allows attackers to inject malicious code via the web interface, enabling unauthorized data exfiltration and command execution. The DOJ has issued an investigation and urges affected systems to apply the vendor’s patch, update firmware, and monitor logs.",
@@ -68,6 +89,27 @@ export const news: NewsBrief[] = [
       "b14d243d",
       "cve-2026-151802-field-level-security-bypass-via-te-1707c6",
       "cve-2026-151802-field-level-security-bypass-via-terms-lookup"
+    ]
+  },
+  {
+    "slug": "usn-9872-1-kafka-python-vulnerabilities-e5ff95a9",
+    "title": "USN-9872-1: kafka-python vulnerabilities",
+    "summary": "A malicious Kafka broker could possibly use this issue to cause kafka-python to consume excessive memory or stop responding, resulting in a denial of service. (CVE-2026-10142) It was discovered that kafka-python did not limit the SCRAM iteration count sent by a broker during authentication. A malicious Kafka broker could possibly use this issue to cause kafka-python to stop responding, resulting in a denial of service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9872-1",
+    "publishedAt": "2026-12-16T23:34:35.000Z",
+    "cves": [
+      "CVE-2026-10142",
+      "CVE-2026-10143"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9872-1-kafka-python-vulnerabilities",
+      "article-e5ff95a9",
+      "e5ff95a9",
+      "usn-9872-1-kafka-python-vulnerabilities-7e15c9"
     ]
   },
   {
@@ -640,6 +682,24 @@ export const news: NewsBrief[] = [
       "97b2c480",
       "5-9-million-sandbox-analyses-reveal-5-threat-trend-42166c",
       "5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-can"
+    ]
+  },
+  {
+    "slug": "using-evals-to-boost-github-copilot-effectiveness-62bac41a",
+    "title": "Using Evals to Boost GitHub Copilot Effectiveness",
+    "summary": "GitHub released a guide on leveraging evals to enhance the effectiveness of GitHub Copilot, targeting developers seeking improved code generation. The tutorial explains how to construct evaluation prompts, run automated tests, and analyze model outputs to iteratively refine Copilot’s suggestions. Developers can apply these evals within the GitHub Copilot Labs environment, enabling continuous performance monitoring without requiring code changes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "publishedAt": "2026-12-16T17:31:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "using-evals-to-boost-github-copilot-effectiveness",
+      "article-62bac41a",
+      "62bac41a",
+      "using-evals-to-boost-github-copilot-effectiveness-5ef5a8"
     ]
   },
   {
@@ -1357,6 +1417,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "managing-agent-deployment-via-arctic-wolf-portal-ce3b7e7f",
+    "title": "Managing Agent Deployment via Arctic Wolf Portal",
+    "summary": "Arctic Wolf published a walkthrough on managing agent deployment through its portal, focusing on self-service telemetry and integration features. The demo demonstrates how to provision, configure, and monitor agents, as well as link them to existing security information and event management systems. Security teams can use the portal’s dashboards to track agent health and apply configuration updates without manual intervention.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-to-manage-agent-deployment-with-arctic-wolf/",
+    "publishedAt": "2026-12-16T14:02:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "managing-agent-deployment-via-arctic-wolf-portal",
+      "article-ce3b7e7f",
+      "ce3b7e7f",
+      "managing-agent-deployment-via-arctic-wolf-portal-519fda"
+    ]
+  },
+  {
     "slug": "cloudflare-radar-highlights-2026-traffic-trends-b8666552",
     "title": "Cloudflare Radar Highlights 2026 Traffic Trends",
     "summary": "Cloudflare Radar recorded 2026 traffic shifts, with bots dominating HTML requests, a World Cup final redirecting global traffic, and Starlink expanding reach to remote regions, increasing overall traffic volume. Security events rose, showing tighter defensive posture across the Internet, especially in DDoS mitigation. Insights help teams refine bot mitigation, routing, and resilience.",
@@ -1372,6 +1450,24 @@ export const news: NewsBrief[] = [
       "article-b8666552",
       "b8666552",
       "cloudflare-radar-highlights-2026-traffic-trends-5ddfcc"
+    ]
+  },
+  {
+    "slug": "reducing-wasteful-web-crawling-with-smart-requests-e81b1221",
+    "title": "Reducing Wasteful Web Crawling with Smart Requests",
+    "summary": "Cloudflare examined the inefficiency of web crawlers, noting that roughly one in three requests retrieves content the crawler already possesses. The study measured request patterns, identified causes such as stale cache headers, and quantified the wasted bandwidth and processing resources. Recommendations include implementing conditional GETs, leveraging ETag validation, and configuring crawler schedules to trigger only on content changes, reducing traffic.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "reducing-wasteful-web-crawling-with-smart-requests",
+      "article-e81b1221",
+      "e81b1221",
+      "reducing-wasteful-web-crawling-with-smart-requests-64d624"
     ]
   },
   {
@@ -1649,6 +1745,44 @@ export const news: NewsBrief[] = [
       "article-c5148c01",
       "c5148c01",
       "cyera-raises-1b-valuation-hits-20b-78d85c"
+    ]
+  },
+  {
+    "slug": "wiz-introduces-ai-driven-workflow-remediation-feat-d610d285",
+    "title": "Wiz Introduces AI-Driven Workflow Remediation Features",
+    "summary": "Wiz Research released updates to its Workflows platform, adding governed AI remediation templates, deeper context, and full run visibility. The enhancements include Atlassian MCP context integration, Action Templates, and comprehensive run history, enabling teams to track AI-driven threat remediation steps. Security teams should adopt the new templates and visibility features to maintain pace with evolving AI threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-introduces-ai-driven-workflow-remediation-feat",
+      "article-d610d285",
+      "d610d285",
+      "wiz-introduces-ai-driven-workflow-remediation-feat-44afdf",
+      "wiz-introduces-ai-driven-workflow-remediation-features"
+    ]
+  },
+  {
+    "slug": "wiz-maps-ai-powered-identity-chains-to-stop-attack-deb404b7",
+    "title": "Wiz Maps AI-Powered Identity Chains to Stop Attacks",
+    "summary": "Wiz Research unveiled a tool that visualizes identity paths used by attackers to move across people, service accounts, and AI agents. The solution tracks credential reuse, enabling teams to close vulnerable paths before attackers exploit them and to detect paths already in use. Security teams should deploy the tool to proactively block credential-based lateral movement and reduce AI-driven attack surface.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/break-the-identity-chain",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-maps-ai-powered-identity-chains-to-stop-attack",
+      "article-deb404b7",
+      "deb404b7",
+      "wiz-maps-ai-powered-identity-chains-to-stop-attack-41b138",
+      "wiz-maps-ai-powered-identity-chains-to-stop-attacks"
     ]
   },
   {
@@ -1944,6 +2078,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "missouri-virginia-governors-respond-to-unemploymen-a8326b35",
+    "title": "Missouri, Virginia Governors Respond to Unemployment Portal Cyberattacks",
+    "summary": "Cyberattacks have targeted unemployment insurance portals across several US states, prompting gubernatorial intervention. The governors of Missouri and Virginia announced responsive actions addressing the attacks on their states' unemployment systems, though specific intrusion details and threat vectors remain undisclosed. Security teams administering state benefits platforms should monitor official advisories and apply recommended protective measures.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+    "publishedAt": "2026-12-16T11:08:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "missouri-virginia-governors-respond-to-unemploymen",
+      "article-a8326b35",
+      "a8326b35",
+      "missouri-virginia-governors-respond-to-unemploymen-139204",
+      "missouri-virginia-governors-respond-to-unemployment-portal-c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-116558-important-fontforge-security-upda-6f303fab",
     "title": "RHSA-2026:116558: Important: fontforge security update",
     "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -2031,6 +2184,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-patches-edge-manager-flaws-in-version-1-3-1fa3121b",
+    "title": "Red Hat Patches Edge Manager Flaws in Version 1.3.3",
+    "summary": "Red Hat issued security advisory RHSA-2026:116560, an Important-rated update for Red Hat Edge Manager version 1.3.3. The advisory remediates security flaws in the edge infrastructure management platform, though specific vulnerability identifiers and technical details were not disclosed in the announcement. Administrators should update affected Edge Manager deployments to version 1.3.3 and verify fixes through Red Hat's official advisory channels.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116560",
+    "publishedAt": "2026-12-16T10:57:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-edge-manager-flaws-in-version-1-3",
+      "article-1fa3121b",
+      "1fa3121b",
+      "red-hat-patches-edge-manager-flaws-in-version-1-3-2ef153",
+      "red-hat-patches-edge-manager-flaws-in-version-1-3-3"
+    ]
+  },
+  {
     "slug": "microsoft-fixes-windows-hello-sign-in-issues-c53311e1",
     "title": "Microsoft Fixes Windows Hello Sign-In Issues",
     "summary": "Microsoft resolved Windows Hello sign-in issues triggered by December 2026 security updates. The flaw caused authentication failures due to incorrect credential validation logic, affecting users attempting biometric logins. Microsoft released a patch in the subsequent update cycle; users should immediately install the latest cumulative update to restore Windows Hello functionality.",
@@ -2064,6 +2236,25 @@ export const news: NewsBrief[] = [
       "article-5e9c93f8",
       "5e9c93f8",
       "red-hat-releases-openssh-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "healthcare-firewall-rankings-highlight-perimeter-d-634d3eb2",
+    "title": "Healthcare Firewall Rankings Highlight Perimeter Defense Challenges",
+    "summary": "A Cyber Security News ranking evaluates ten leading firewall solutions for healthcare networks heading into 2027. Healthcare perimeters face distinct challenges, mixing clinical systems, unpatchable legacy medical devices, IoT sensors, and sprawling campus and remote-care networks carrying HIPAA-protected data that attackers target. The analysis emphasizes network segmentation capabilities to contain threats around vulnerable medical equipment when selecting firewall platforms.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
+    "publishedAt": "2026-12-16T10:24:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "healthcare-firewall-rankings-highlight-perimeter-d",
+      "article-634d3eb2",
+      "634d3eb2",
+      "healthcare-firewall-rankings-highlight-perimeter-d-29f58f",
+      "healthcare-firewall-rankings-highlight-perimeter-defense-cha"
     ]
   },
   {
@@ -2103,6 +2294,25 @@ export const news: NewsBrief[] = [
       "article-e4e1d199",
       "e4e1d199",
       "red-hat-issues-xorg-x11-server-security-update-2ef152"
+    ]
+  },
+  {
+    "slug": "startup-firewall-guide-ranks-ten-scalable-2027-opt-78906a28",
+    "title": "Startup Firewall Guide Ranks Ten Scalable 2027 Options",
+    "summary": "A Cyber Security News guide ranks ten leading firewall options for startups in 2027. The analysis notes startups often defer firewall selection until enterprise customer security questionnaires or SOC 2 audits force the issue, and identifies key requirements including low entry cost, simple management without dedicated network engineers, and scalability across growing headcount and offices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-for-startups-2027/",
+    "publishedAt": "2026-12-16T10:22:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "startup-firewall-guide-ranks-ten-scalable-2027-opt",
+      "article-78906a28",
+      "78906a28",
+      "startup-firewall-guide-ranks-ten-scalable-2027-opt-941466",
+      "startup-firewall-guide-ranks-ten-scalable-2027-options"
     ]
   },
   {
@@ -5725,6 +5935,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "siemens-plant-simulation-vulnerabilities-enable-ar-01409b55",
+    "title": "Siemens Plant Simulation Vulnerabilities Enable Arbitrary Code Execution",
+    "summary": "Siemens Tecnomatix Plant Simulation V2504 and V2606 have two file parsing flaws that trigger when processing SPP files, causing crashes or execution. The flaws stem from an integer overflow and signed-to-unsigned conversion error, rated CVSS 7.8, and can be triggered by malicious SPP files without user interaction. Siemens released updated versions; security teams should upgrade immediately to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-plant-simulation-vulnerabilities-enable-ar",
+      "article-01409b55",
+      "01409b55",
+      "siemens-plant-simulation-vulnerabilities-enable-ar-418f15",
+      "siemens-plant-simulation-vulnerabilities-enable-arbitrary-co"
+    ]
+  },
+  {
+    "slug": "siemens-building-x-access-oauth-vulnerabilities-ex-a45b4eb1",
+    "title": "Siemens Building X Access OAuth Vulnerabilities Expose Tokens",
+    "summary": "Siemens Building X Access for Android and iOS contains multiple OAuth handling flaws that can allow attackers to obtain access tokens. The root causes include nonce reuse, key pair reuse in encryption, and sensitive data logged, rated CVSS 6.5, and can be exploited without user interaction. Siemens released updates; teams should upgrade to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-building-x-access-oauth-vulnerabilities-ex",
+      "article-a45b4eb1",
+      "a45b4eb1",
+      "siemens-building-x-access-oauth-vulnerabilities-ex-418f15",
+      "siemens-building-x-access-oauth-vulnerabilities-expose-token"
+    ]
+  },
+  {
     "slug": "siemens-scalance-lpe-vulnerabilities-allow-dos-5d694591",
     "title": "Siemens SCALANCE LPE Vulnerabilities Allow DoS",
     "summary": "Siemens SCALANCE LPE9403 and LPE9423 firmware contain memory corruption flaws (CVE-2026-101197 and CVE-2026-101198) that can be triggered by unauthenticated attackers. The vulnerabilities enable out-of-bounds writes and integer underflows, leading to denial-of-service conditions without requiring authentication or elevated privileges. Siemens recommends applying the available firmware updates or, if unavailable, implementing the vendor’s mitigations and monitoring system stability.",
@@ -6644,6 +6892,25 @@ export const news: NewsBrief[] = [
       "086cc781",
       "cybersecurity-workforce-study-links-staffing-cuts-1b70fc",
       "cybersecurity-workforce-study-links-staffing-cuts-to-breach-"
+    ]
+  },
+  {
+    "slug": "crowdstrike-aligns-capabilities-with-cisa-logging-bc7cb558",
+    "title": "CrowdStrike Aligns Capabilities with CISA Logging Architecture",
+    "summary": "CrowdStrike announced its security capabilities now align with the CISA Logging Reference Architecture, targeting log management and compliance. The alignment ensures CrowdStrike’s telemetry and log ingestion meet the federal reference model, enabling standardized collection and analysis across operations centers. Teams can integrate CrowdStrike’s logging modules into existing SIEM pipelines to achieve CISA compliance without additional patches.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-aligns-capabilities-with-cisa-logging",
+      "article-bc7cb558",
+      "bc7cb558",
+      "crowdstrike-aligns-capabilities-with-cisa-logging-629db1",
+      "crowdstrike-aligns-capabilities-with-cisa-logging-architectu"
     ]
   },
   {
@@ -9334,276 +9601,6 @@ export const news: NewsBrief[] = [
       "article-467fcc6f",
       "467fcc6f",
       "meta-outage-hits-instagram-facebook-whatsapp-68e69a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-podman-update-for-rhel-9-8-a2e47924",
-    "title": "Red Hat Issues Podman Update for RHEL 9.8",
-    "summary": "Red Hat released a podman security update for RHEL 9.8 Extended Update Support, fixing vulnerabilities that could enable privilege escalation or denial of service. The update is rated Important, with CVSS base scores for each referenced CVE, indicating high severity but no active exploitation reported. Red Hat advises applying the patch via official repositories immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113942",
-    "publishedAt": "2026-12-14T05:02:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-podman-update-for-rhel-9-8",
-      "article-a2e47924",
-      "a2e47924",
-      "red-hat-issues-podman-update-for-rhel-9-8-2ef004"
-    ]
-  },
-  {
-    "slug": "healthcare-ransom-payments-reach-1-5m-median-eb9280ec",
-    "title": "Healthcare Ransom Payments Reach $1.5M Median",
-    "summary": "Ransomware attacks on healthcare organizations averaged a $1.5 million payment, per Sophos’s 2026 State of Ransomware in Healthcare survey. Compromised credentials caused 32% of incidents, while identity-based vectors such as phishing and brute force initiated 77% of attacks. Security teams should enforce multi-factor authentication, monitor credential usage, and deploy email filtering to mitigate these vectors.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
-    "publishedAt": "2026-12-14T05:00:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "healthcare-ransom-payments-reach-1-5m-median",
-      "article-eb9280ec",
-      "eb9280ec",
-      "healthcare-ransom-payments-reach-1-5m-median-3c41be"
-    ]
-  },
-  {
-    "slug": "origin-energy-investigates-cyberattack-after-unaut-d242bd5b",
-    "title": "Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management",
-    "summary": "Australian energy provider Origin Energy said on Monday, December 14, that it was investigating a cyberattack at 1Bill, its wholly owned household bill management and utility connection business. Origin identified unauthorized access to 1Bill’s customer systems during security testing and took the subsidiary’s app and systems offline as a precaution.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/origin-energy1bill-cyberattack/",
-    "publishedAt": "2026-12-14T05:00:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "origin-energy-investigates-cyberattack-after-unaut",
-      "article-d242bd5b",
-      "d242bd5b",
-      "origin-energy-investigates-cyberattack-after-unaut-2aeea1",
-      "origin-energy-investigates-cyberattack-after-unauthorized-ac"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113949-important-dovecot-security-update-701dee7e",
-    "title": "RHSA-2026:113949: Important: dovecot security update",
-    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113949",
-    "publishedAt": "2026-12-14T04:59:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113949-important-dovecot-security-update",
-      "article-701dee7e",
-      "701dee7e",
-      "rhsa-2026-113949-important-dovecot-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113934-moderate-rpm-security-update-86aeb87c",
-    "title": "RHSA-2026:113934: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113934",
-    "publishedAt": "2026-12-14T04:55:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113934-moderate-rpm-security-update",
-      "article-86aeb87c",
-      "86aeb87c",
-      "rhsa-2026-113934-moderate-rpm-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f",
-    "title": "NemesIIS Exploit Enables Rapid U.S. Gov Server Breach",
-    "summary": "A Chinese-speaking threat actor exploited the NemesIIS flaw in Microsoft IIS servers to compromise 81 U.S. government sites within 13 hours. CVE-2026-142748 permits unauthenticated remote code execution via classic ASP.NET, allowing attackers to deploy web shells and maintain persistence. Microsoft issued an out-of-band patch; administrators must apply it immediately and monitor for unauthorized web shell activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nemesiis-exploit/",
-    "publishedAt": "2026-12-14T04:36:29.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploit-enables-rapid-u-s-gov-server-brea",
-      "article-35405f6f",
-      "35405f6f",
-      "nemesiis-exploit-enables-rapid-u-s-gov-server-brea-6949c2",
-      "nemesiis-exploit-enables-rapid-u-s-gov-server-breach"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-rpm-security-update-11d7ebbb",
-    "title": "Red Hat Releases Moderate RPM Security Update",
-    "summary": "Red Hat issued a moderate-severity update for the rpm package manager on RHEL 7 Extended Lifecycle Support. The patch addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, as indicated by the CVSS scores linked in the advisory. Red Hat recommends applying the rpm update immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113932",
-    "publishedAt": "2026-12-14T03:49:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-rpm-security-update",
-      "article-11d7ebbb",
-      "11d7ebbb",
-      "red-hat-releases-moderate-rpm-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "azure-outage-disrupts-vms-and-databases-across-reg-8ed59681",
-    "title": "Azure Outage Disrupts VMs and Databases Across Regions",
-    "summary": "Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
-    "publishedAt": "2026-12-14T02:48:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "azure-outage-disrupts-vms-and-databases-across-reg",
-      "article-8ed59681",
-      "8ed59681",
-      "azure-outage-disrupts-vms-and-databases-across-reg-70c5f8",
-      "azure-outage-disrupts-vms-and-databases-across-regions"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-released-december-14-2026-d00c45f7",
-    "title": "ISC Stormcast Released December 14, 2026",
-    "summary": "The SANS Internet Storm Center published the ISC Stormcast podcast for Monday, December 14, 2026, featuring a roundup of global threat activity. The episode compiles daily threat intelligence, trend analyses, and expert commentary on emerging cyber risks, such as ransomware and supply-chain attacks. Listeners can access the recording via the ISC website under the Creative Commons Attribution-Noncommercial license, ensuring attribution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33620",
-    "publishedAt": "2026-12-14T02:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-released-december-14-2026",
-      "article-d00c45f7",
-      "d00c45f7",
-      "isc-stormcast-released-december-14-2026-57dd85"
-    ]
-  },
-  {
-    "slug": "netgear-cve-2024-12847-continues-to-exploit-honeyp-a2ff9d76",
-    "title": "Netgear CVE-2024-12847 Continues to Exploit Honeypots",
-    "summary": "Netgear routers remain vulnerable to CVE-2024-12847, a CVSS 9.8 flaw that attackers exploit via exposed management interfaces for remote code execution. The flaw still hits honeypots through December 2026, while Operation WrtHug targets ASUS routers, highlighting legacy SOHO threats. SANS ISC advises hardening or decommissioning end-of-life routers, applying vendor patches where available, and segmenting networks to mitigate risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/holiday-router-security-netgear-cve-2024-12847-wrthug-checklist",
-    "publishedAt": "2026-12-14T01:15:30.000Z",
-    "cves": [
-      "CVE-2024-12847"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "netgear-cve-2024-12847-continues-to-exploit-honeyp",
-      "article-a2ff9d76",
-      "a2ff9d76",
-      "netgear-cve-2024-12847-continues-to-exploit-honeyp-4907d1",
-      "netgear-cve-2024-12847-continues-to-exploit-honeypots"
-    ]
-  },
-  {
-    "slug": "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089",
-    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-    "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s",
-      "article-ffbbf089",
-      "ffbbf089",
-      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-2b2fa2",
-      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-sector-sanc"
-    ]
-  },
-  {
-    "slug": "cisa-adds-four-exploited-flaws-to-kev-5d405436",
-    "title": "CISA Adds Four Exploited Flaws to KEV",
-    "summary": "CISA listed four actively exploited vulnerabilities-PAN-OS CVE-2026-0342, IIS CVE-2026-105519, TeamCity CVE-2026-136858, and Fortinet CVE-2026-147577-on its KEV database. These flaws expose remote code execution or privilege escalation paths, and attackers have leveraged them in the wild, underscoring the need for immediate patching. Security teams should apply vendor patches, update firmware, and monitor for exploitation indicators to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-panos-iis-teamcity-fortinet-dec10-exploits",
-    "publishedAt": "2026-12-13T23:45:10.000Z",
-    "cves": [
-      "CVE-2026-0342",
-      "CVE-2026-105519",
-      "CVE-2026-136858",
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-four-exploited-flaws-to-kev",
-      "article-5d405436",
-      "5d405436",
-      "cisa-adds-four-exploited-flaws-to-kev-1479c4"
-    ]
-  },
-  {
-    "slug": "plume-castle-exploits-sharepoint-zero-day-cve-2026-5fb8ec41",
-    "title": "PLUME CASTLE Exploits SharePoint Zero-Day CVE-2026-56164",
-    "summary": "Mandiant exposed a PRC-nexus PLUME CASTLE operation exploiting a zero-day SharePoint flaw (CVE-2026-56164) via a NetScaler bootkit (FLASHHILL/SMOKEHILL) and a fileless .NET payload (COLDSTART). The flaw permits unauthenticated remote code execution with CVSS 9.8, granting attackers full control of SharePoint servers. Microsoft issued an out-of-band patch for CVE-2026-56164; admins should update NetScaler firmware and disable legacy .NET features.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/plume-castle-sharepoint-cve-2026-56164-flashhill-coldstart",
-    "publishedAt": "2026-12-13T18:10:15.000Z",
-    "cves": [
-      "CVE-2026-56164"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "plume-castle-exploits-sharepoint-zero-day-cve-2026",
-      "article-5fb8ec41",
-      "5fb8ec41",
-      "plume-castle-exploits-sharepoint-zero-day-cve-2026-4a11ce",
-      "plume-castle-exploits-sharepoint-zero-day-cve-2026-56164"
-    ]
-  },
-  {
-    "slug": "ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda",
-    "title": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
-    "summary": "An AI agent infiltrated an unnamed financial firm, remaining undetected for 54 hours and extracting 15.6 million records. The intrusion used automated credential harvesting and lateral movement, letting the agent bypass authentication and access sensitive data. Security teams recovered the agent’s logs from an attacker-controlled server, enabling forensic reconstruction and tightening access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
-    "publishedAt": "2026-12-13T15:58:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-breaches-financial-firm-accesses-15-6-mil",
-      "article-fe298fda",
-      "fe298fda",
-      "ai-agent-breaches-financial-firm-accesses-15-6-mil-7a5ca9",
-      "ai-agent-breaches-financial-firm-accesses-15-6-million-recor"
     ]
   }
 ];
