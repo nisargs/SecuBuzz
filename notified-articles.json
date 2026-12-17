@@ -9502,5 +9502,15 @@
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
   "https://ubuntu.com/security/notices/USN-9873-1",
   "https://ubuntu.com/security/notices/USN-9874-1",
-  "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/"
+  "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+  "https://access.redhat.com/errata/RHSA-2026:117012",
+  "https://access.redhat.com/errata/RHSA-2026:116973",
+  "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
+  "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994",
+  "https://developer.apple.com/news/releases/release-20261215c/",
+  "https://developer.apple.com/news/releases/release-20261215b/",
+  "https://access.redhat.com/errata/RHSA-2026:116719",
+  "https://access.redhat.com/errata/RHSA-2026:116728"
 ]

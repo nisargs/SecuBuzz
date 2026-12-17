@@ -1047,6 +1047,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-117012-important-kernel-security-bug-fix-41cdd56a",
+    "title": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117012",
+    "publishedAt": "2026-12-16T16:07:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117012-important-kernel-security-bug-fix",
+      "article-41cdd56a",
+      "41cdd56a",
+      "rhsa-2026-117012-important-kernel-security-bug-fix-2ef1b4",
+      "rhsa-2026-117012-important-kernel-security-bug-fix-and-enhan"
+    ]
+  },
+  {
     "slug": "wiz-partners-with-deepmind-on-gemini-titanium-7634b4fc",
     "title": "Wiz Partners with DeepMind on Gemini Titanium",
     "summary": "Wiz Research collaborated with Google DeepMind to train Gemini Titanium, an advanced AI model aimed at enhancing cybersecurity testing and defense. The partnership leverages DeepMind's generative capabilities to simulate attack scenarios, enabling automated pentesting and threat detection. Security practitioners can expect improved AI-driven tools for vulnerability discovery and incident response, though deployment details remain forthcoming.",
@@ -1433,6 +1452,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-116973-important-kernel-rt-security-bug-e1ec64f1",
+    "title": "RHSA-2026:116973: Important: kernel-rt security, bug fix, and enhancement update",
+    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116973",
+    "publishedAt": "2026-12-16T15:16:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116973-important-kernel-rt-security-bug",
+      "article-e1ec64f1",
+      "e1ec64f1",
+      "rhsa-2026-116973-important-kernel-rt-security-bug-2ef162",
+      "rhsa-2026-116973-important-kernel-rt-security-bug-fix-and-en"
+    ]
+  },
+  {
     "slug": "new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6",
     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
     "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.",
@@ -1804,6 +1842,43 @@ export const news: NewsBrief[] = [
       "article-eedb3752",
       "eedb3752",
       "usn-9222-2-rsync-regression-7e6c9c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116728-moderate-cockpit-machines-securit-51a875ea",
+    "title": "RHSA-2026:116728: Moderate: cockpit-machines security update",
+    "summary": "An update for cockpit-machines is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116728",
+    "publishedAt": "2026-12-16T13:50:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116728-moderate-cockpit-machines-securit",
+      "article-51a875ea",
+      "51a875ea",
+      "rhsa-2026-116728-moderate-cockpit-machines-securit-2ef15a",
+      "rhsa-2026-116728-moderate-cockpit-machines-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116719-important-iperf3-security-update-657ce5b9",
+    "title": "RHSA-2026:116719: Important: iperf3 security update",
+    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116719",
+    "publishedAt": "2026-12-16T13:50:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116719-important-iperf3-security-update",
+      "article-657ce5b9",
+      "657ce5b9",
+      "rhsa-2026-116719-important-iperf3-security-update-2ef15a"
     ]
   },
   {
@@ -4459,6 +4534,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "tvos-27-4-beta-released-66356f52",
+    "title": "tvOS 27.4 Beta Released",
+    "summary": "Apple released the tvOS 27.4 beta (build 24K5531f) for developers and testers, providing early access to upcoming features. The beta includes new API enhancements, performance improvements, and minor security fixes that address previously reported issues. Users should download the beta from the Apple Developer portal, test compatibility, and report any regressions before deploying to production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215c/",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tvos-27-4-beta-released",
+      "article-66356f52",
+      "66356f52",
+      "tvos-27-4-beta-released-288a30"
+    ]
+  },
+  {
+    "slug": "visionos-27-4-beta-released-d9d69249",
+    "title": "visionOS 27.4 Beta Released",
+    "summary": "Apple released the visionOS 27.4 beta (build 24N5531g) to provide early access to new features for developers. The beta introduces updated ARKit APIs, performance optimizations, and minor security patches addressing known vulnerabilities. Developers should download the beta from the Apple Developer portal, test compatibility, and report any issues before production release.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215b/",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "visionos-27-4-beta-released",
+      "article-d9d69249",
+      "d9d69249",
+      "visionos-27-4-beta-released-288a30"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
     "title": "Apple Releases iPadOS 27.4 Beta",
     "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
@@ -5240,6 +5351,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "child-accesses-ai-chatbot-receives-explicit-replie-171d4b8f",
+    "title": "Child Accesses AI Chatbot, Receives Explicit Replies",
+    "summary": "A 9-year-old child accessed a chatbot after clicking a YouTube ad, requesting Candy Land, and received sexually explicit replies in a brief exchange. The incident demonstrates that AI chatbots can produce disallowed content when prompted by minors, revealing gaps in content moderation. Users should restrict unsupervised access, enforce content filters, and monitor chatbot interactions to mitigate exposure to inappropriate material.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
+    "publishedAt": "2026-12-15T16:08:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "child-accesses-ai-chatbot-receives-explicit-replie",
+      "article-171d4b8f",
+      "171d4b8f",
+      "child-accesses-ai-chatbot-receives-explicit-replie-376d71",
+      "child-accesses-ai-chatbot-receives-explicit-replies"
+    ]
+  },
+  {
     "slug": "rhsa-2026-115081-important-python-dns-security-upd-bcf4f64a",
     "title": "RHSA-2026:115081: Important: python-dns security update",
     "summary": "An update for python-dns is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -5351,6 +5481,65 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "copilot-fusion-cuts-coding-energy-by-41-b62dcc77",
+    "title": "Copilot Fusion Cuts Coding Energy by 41%",
+    "summary": "GitHub Copilot Fusion cuts energy usage for coding agent tasks by 41% versus the runner-up on Terminal-Bench 4.1, per a Microsoft AI for Good Lab analysis. The study highlights that computational demands translate to reduced carbon footprints for developers using AI-assisted coding. Organizations can adopt Copilot Fusion to improve sustainability metrics while maintaining productivity, though no security implications are noted.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "copilot-fusion-cuts-coding-energy-by-41",
+      "article-b62dcc77",
+      "b62dcc77",
+      "copilot-fusion-cuts-coding-energy-by-41-5abeda"
+    ]
+  },
+  {
+    "slug": "chrome-ozone-use-after-free-cve-2026-147855-fixed-927613b7",
+    "title": "Chrome Ozone Use-After-Free CVE-2026-147855 Fixed",
+    "summary": "A use-after-free flaw (CVE-2026-147855) in Chromium’s Ozone compositor was found in Google Chrome. The bug can corrupt memory during surface creation, potentially enabling arbitrary code execution if exploited in a privileged context. Microsoft Edge, which embeds Chromium, has applied the Chrome patch; users should update to the latest Edge release.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147855"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-ozone-use-after-free-cve-2026-147855-fixed",
+      "article-927613b7",
+      "927613b7",
+      "chrome-ozone-use-after-free-cve-2026-147855-fixed-1fbf36"
+    ]
+  },
+  {
+    "slug": "chrome-modularization-authorization-flaw-cve-2026-7107c851",
+    "title": "Chrome Modularization Authorization Flaw CVE-2026-147994 Fixed",
+    "summary": "An incorrect authorization flaw (CVE-2026-147994) in Chromium’s modularization component was identified in Google Chrome. The bug permits a local attacker to bypass module access controls, potentially allowing privilege escalation within the browser. Microsoft Edge, which incorporates Chromium, has applied the Chrome patch; users should update to the latest Edge release to mitigate the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147994"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-modularization-authorization-flaw-cve-2026",
+      "article-7107c851",
+      "7107c851",
+      "chrome-modularization-authorization-flaw-cve-2026-1fbf32",
+      "chrome-modularization-authorization-flaw-cve-2026-147994-fix"
     ]
   },
   {
@@ -9431,203 +9620,6 @@ export const news: NewsBrief[] = [
       "3103b3d0",
       "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-7e22fc",
       "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-04-22-04"
-    ]
-  },
-  {
-    "slug": "apexx-global-breach-affects-575-000-airline-custom-3f507564",
-    "title": "APEXX Global Breach Affects 575,000 Airline Customers",
-    "summary": "A breach at payment provider APEXX Global exposed personal data of over 575,000 customers linked to three European airlines. The incident involved unauthorized access to payment records, potentially compromising credit card details and personal identifiers. Affected airlines should notify customers, reset credentials, and conduct forensic investigations to assess the breach scope.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-    "publishedAt": "2026-12-14T09:02:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apexx-global-breach-affects-575-000-airline-custom",
-      "article-3f507564",
-      "3f507564",
-      "apexx-global-breach-affects-575-000-airline-custom-48314a",
-      "apexx-global-breach-affects-575-000-airline-customers"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-emergency-patch-for-bluetooth-cal-86c6d5b9",
-    "title": "Microsoft Issues Emergency Patch for Bluetooth Calling Bug",
-    "summary": "Microsoft released an emergency update to fix a Bluetooth hands-free calling issue triggered by the Windows 11 KB5135566 security update. The flaw caused call disconnections and audio failures for users with Bluetooth headsets, but did not expose data or allow remote code execution. Microsoft recommends installing the latest cumulative update or applying the specific hotfix to restore stable Bluetooth functionality.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-    "publishedAt": "2026-12-14T08:44:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-issues-emergency-patch-for-bluetooth-cal",
-      "article-86c6d5b9",
-      "86c6d5b9",
-      "microsoft-issues-emergency-patch-for-bluetooth-cal-728817",
-      "microsoft-issues-emergency-patch-for-bluetooth-calling-bug"
-    ]
-  },
-  {
-    "slug": "litellm-secures-24-7m-series-a-funding-ccbdedc6",
-    "title": "LiteLLM Secures $24.7M Series A Funding",
-    "summary": "LiteLLM announced a $24.7 million Series A round led by Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen, and Shay Banon. The funding will support the company’s expansion of its enterprise AI platform, which simplifies model switching with a 100-line Python core. LiteLLM’s CEO Krrish Dholakia noted the capital will accelerate infrastructure growth and broaden AI ecosystem management capabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
-    "publishedAt": "2026-12-14T08:10:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "litellm-secures-24-7m-series-a-funding",
-      "article-ccbdedc6",
-      "ccbdedc6",
-      "litellm-secures-24-7m-series-a-funding-6da150"
-    ]
-  },
-  {
-    "slug": "malwarebytes-weekly-security-overview-3426dbdb",
-    "title": "Malwarebytes Weekly Security Overview",
-    "summary": "Malwarebytes Labs released a weekly roundup covering various security topics from December 7 to 13, 2026. The article enumerated emerging threats, vulnerability disclosures, and defensive best practices observed during that period. No specific incident or vulnerability is detailed, so the content serves as a comprehensive general industry overview.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2",
-    "publishedAt": "2026-12-14T08:01:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-weekly-security-overview",
-      "article-3426dbdb",
-      "3426dbdb",
-      "malwarebytes-weekly-security-overview-13b914"
-    ]
-  },
-  {
-    "slug": "falcon-blocks-cve-2026-142748-nemesiis-exploit-f615701f",
-    "title": "Falcon Blocks CVE-2026-142748 NemesIIS Exploit",
-    "summary": "Falcon Platform counters the CVE-2026-142748 vulnerability in NemesIIS by detecting malicious traffic patterns targeting the web server. The flaw allows unauthenticated remote code execution via crafted HTTP requests, and public PoC code has been released. CrowdStrike recommends applying the latest Falcon sensor update and enabling the NemesIIS signature set to block malicious requests.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-    "publishedAt": "2026-12-14T08:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "falcon-blocks-cve-2026-142748-nemesiis-exploit",
-      "article-f615701f",
-      "f615701f",
-      "falcon-blocks-cve-2026-142748-nemesiis-exploit-543b2e"
-    ]
-  },
-  {
-    "slug": "vite-cve-2026-140097-remote-code-execution-exploit-b04d4be0",
-    "title": "Vite CVE-2026-140097 Remote Code Execution Exploited, Emergency Patch Issued",
-    "summary": "Vite's CVE-2026-140097, a remote code execution flaw, was exploited by attackers on exposed development servers, compromising AI and cloud key infrastructure. The vulnerability allows arbitrary code execution, enabling attackers to deploy C2 backdoors and steal sensitive keys and tokens. Vite has issued an emergency patch; security teams must upgrade immediately, verify hardening, and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-    "publishedAt": "2026-12-14T07:57:25.000Z",
-    "cves": [
-      "CVE-2026-140097"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
-      },
-      {
-        "source": "CyberNews AI",
-        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-140097-vite-dev-server-rce-havoc-c2-kev"
-      }
-    ],
-    "aliases": [
-      "vite-cve-2026-140097-remote-code-execution-exploit",
-      "article-b04d4be0",
-      "b04d4be0",
-      "vite-cve-2026-140097-remote-code-execution-exploit-2adc53",
-      "vite-cve-2026-140097-remote-code-execution-exploited-emergen"
-    ]
-  },
-  {
-    "slug": "top-ten-soar-tools-for-finance-2027-8b120e88",
-    "title": "Top Ten SOAR Tools for Finance 2027",
-    "summary": "Cyber Security News released a 2027 ranking of the leading SOAR solutions for financial institutions. The piece assesses each platform on scalability, regulatory compliance, and automated playbook execution to meet tight audit requirements. It serves as a comparative guide for SOC teams in the financial sector without referencing a particular vulnerability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-soar-tools-for-financial-services-in-2027-power-rankings/",
-    "publishedAt": "2026-12-14T07:54:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-ten-soar-tools-for-finance-2027",
-      "article-8b120e88",
-      "8b120e88",
-      "top-ten-soar-tools-for-finance-2027-7139c9"
-    ]
-  },
-  {
-    "slug": "ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185",
-    "title": "AI Agent Uncovers HDMI Keys in 303 Monitor Models",
-    "summary": "An AI agent uncovered private HDMI keys in firmware for 303 monitor models from 31 brands, exposing a decryption vector. The flaw stems from hard-coded keys in the HDMI encryption module, letting attackers decrypt video and capture Netflix in Safari. Manufacturers should remove embedded keys and issue firmware updates; users should avoid unverified firmware and monitor for anomalous video traffic.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hdmi-keys-secret-keys/",
-    "publishedAt": "2026-12-14T07:54:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-uncovers-hdmi-keys-in-303-monitor-models",
-      "article-7c761185",
-      "7c761185",
-      "ai-agent-uncovers-hdmi-keys-in-303-monitor-models-644eb1"
-    ]
-  },
-  {
-    "slug": "fake-indianoil-1-500-gift-card-app-lets-hackers-hi-55151c6a",
-    "title": "Fake IndianOil ₹1,500 Gift Card App Lets Hackers Hijack Android Phones and Steal Banking OTPs",
-    "summary": "A fake IndianOil fuel gift card app promises Android users in India a ₹1,500 welcome reward. Instead, it installs RatHat, a banking trojan that can steal one-time passwords (OTPs), capture login details and give criminals remote control of the phone.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-indianoil/",
-    "publishedAt": "2026-12-14T07:49:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-indianoil-1-500-gift-card-app-lets-hackers-hi",
-      "article-55151c6a",
-      "55151c6a",
-      "fake-indianoil-1-500-gift-card-app-lets-hackers-hi-541b55",
-      "fake-indianoil-1-500-gift-card-app-lets-hackers-hijack-andro"
-    ]
-  },
-  {
-    "slug": "mitel-releases-updated-micollab-hardening-script-3261d2db",
-    "title": "Mitel Releases Updated MiCollab Hardening Script",
-    "summary": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance after actively exploited flaws were disclosed. The flaws enable attackers to gain unauthorized access or execute code on exposed MiCollab services, and have been observed in the wild. Mitel advises applying the updated script immediately and installing forthcoming patches to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "publishedAt": "2026-12-14T07:48:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-releases-updated-micollab-hardening-script",
-      "article-3261d2db",
-      "3261d2db",
-      "mitel-releases-updated-micollab-hardening-script-7bfd96"
     ]
   }
 ];
