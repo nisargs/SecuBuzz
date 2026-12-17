@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:46:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:08:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113734-critical-openshift-container-plat-db92417a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113734-critical-openshift-container-plat-db92417a</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:57:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113734">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Germany sends Android device alerts to Keenadu malware victims</title>
       <link>https://secubuzz.com/news/germany-sends-android-device-alerts-to-keenadu-mal-d7cff391</link>
@@ -32,6 +41,15 @@
       <description><![CDATA[PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.]]></description>
       <pubDate>Thu, 17 Dec 2026 16:38:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118078: Important: php:8.2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</guid>
+      <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:28:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118078">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -87,6 +105,15 @@
       <pubDate>Thu, 17 Dec 2026 15:32:15 GMT</pubDate>
       <source url="https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On</title>
+      <link>https://secubuzz.com/news/ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91</guid>
+      <description><![CDATA[Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:31:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Drupal Core CVE-2026-154269 Exploited in Wild</title>
@@ -428,33 +455,6 @@
       <description><![CDATA[An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Thu, 17 Dec 2026 10:33:02 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117817">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117818: Important: nodejs:22 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117818-important-nodejs-22-security-bug-2611d1bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117818-important-nodejs-22-security-bug-2611d1bb</guid>
-      <description><![CDATA[An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:30:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117818">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:117814: Important: nodejs22 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201</guid>
-      <description><![CDATA[An update for nodejs22 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:29:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117814">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Adds 22 Flaws to Exploited Vulnerabilities Catalog</title>
-      <link>https://secubuzz.com/news/cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa</guid>
-      <description><![CDATA[CISA added 22 flaws to its Known Exploited Vulnerabilities catalog after confirming real-world exploitation of Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows, Apple, Apache, Veeam, SAP, and others. The update signals attackers are actively exploiting multiple CVEs and zero-day weaknesses, though specific identifiers remain undisclosed. Vendors should review the KEV list, apply patches, and enforce segmentation to reduce risk.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:08:37 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

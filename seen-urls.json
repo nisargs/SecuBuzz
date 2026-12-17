@@ -10482,5 +10482,14 @@
   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
   "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
   "https://access.redhat.com/errata/RHSA-2026:118164",
-  "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/"
+  "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+  "https://access.redhat.com/errata/RHSA-2026:113734",
+  "https://access.redhat.com/errata/RHSA-2026:118078",
+  "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995"
 ]

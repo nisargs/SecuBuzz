@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-113734-critical-openshift-container-plat-db92417a",
+    "title": "RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113734",
+    "publishedAt": "2026-12-17T17:57:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113734-critical-openshift-container-plat",
+      "article-db92417a",
+      "db92417a",
+      "rhsa-2026-113734-critical-openshift-container-plat-2eeffd",
+      "rhsa-2026-113734-critical-openshift-container-platform-4-12-"
+    ]
+  },
+  {
     "slug": "germany-sends-android-device-alerts-to-keenadu-mal-d7cff391",
     "title": "Germany sends Android device alerts to Keenadu malware victims",
     "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
@@ -64,6 +83,24 @@ export const news: NewsBrief[] = [
       "342399ae",
       "php-issues-patches-for-two-critical-apache-rce-fla-6b5c68",
       "php-issues-patches-for-two-critical-apache-rce-flaws"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118078-important-php-8-2-security-update-b524954a",
+    "title": "RHSA-2026:118078: Important: php:8.2 security update",
+    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118078",
+    "publishedAt": "2026-12-17T16:28:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118078-important-php-8-2-security-update",
+      "article-b524954a",
+      "b524954a",
+      "rhsa-2026-118078-important-php-8-2-security-update-2ef229"
     ]
   },
   {
@@ -185,6 +222,25 @@ export const news: NewsBrief[] = [
       "bc570285",
       "offsec-offers-free-monthly-labs-as-exploit-timelin-16edd2",
       "offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-"
+    ]
+  },
+  {
+    "slug": "ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91",
+    "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+    "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+    "publishedAt": "2026-12-17T15:31:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-s-overlooked-security-threat-exploitable-softwa",
+      "article-f5f35b91",
+      "f5f35b91",
+      "ai-s-overlooked-security-threat-exploitable-softwa-7521b1",
+      "ai-s-overlooked-security-threat-exploitable-software-in-devi"
     ]
   },
   {
@@ -1389,6 +1445,90 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-e1f78a95",
+    "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135195.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-135195"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file",
+      "article-e1f78a95",
+      "e1f78a95",
+      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-77f43b",
+      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-parsing-ou"
+    ]
+  },
+  {
+    "slug": "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-b2e80385",
+    "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135196.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-135196"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file",
+      "article-b2e80385",
+      "b2e80385",
+      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-77f43b",
+      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-parsing-im"
+    ]
+  },
+  {
+    "slug": "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-3a6f6698",
+    "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135197.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-135197"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file",
+      "article-3a6f6698",
+      "3a6f6698",
+      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-77f43b",
+      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-parsing-me"
+    ]
+  },
+  {
+    "slug": "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-0793cd39",
+    "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135198.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-135198"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file",
+      "article-0793cd39",
+      "0793cd39",
+      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-77f43b",
+      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-parsing-ou"
     ]
   },
   {
@@ -7397,6 +7537,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-autofill-use-after-free-cve-2026-147921-46ec879b",
+    "title": "Chrome Autofill Use-After-Free CVE-2026-147921",
+    "summary": "A use-after-free flaw in Chrome’s Autofill, CVE-2026-147921, corrupts memory during form handling. The flaw stems from improper deallocation of autofill data, possibly allowing arbitrary code execution if a malicious page is loaded; no exploit is known. Microsoft Edge, built on Chromium, includes the same patch in its latest update; users should install the newest Edge release to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147921"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-autofill-use-after-free-cve-2026-147921",
+      "article-46ec879b",
+      "46ec879b",
+      "chrome-autofill-use-after-free-cve-2026-147921-1fbf33"
+    ]
+  },
+  {
+    "slug": "chrome-pdfium-use-after-free-cve-2026-147995-05e42e1c",
+    "title": "Chrome PDFium Use-After-Free CVE-2026-147995",
+    "summary": "A use-after-free vulnerability in Chrome’s PDFium renderer, CVE-2026-147995, can corrupt memory when parsing malicious PDFs. The flaw stems from improper handling of PDF objects, possibly allowing arbitrary code execution if a crafted document is opened; no exploit is known. Microsoft Edge, built on Chromium, includes the same patch in its latest update; users should update to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147995"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-pdfium-use-after-free-cve-2026-147995",
+      "article-05e42e1c",
+      "05e42e1c",
+      "chrome-pdfium-use-after-free-cve-2026-147995-1fbf32"
+    ]
+  },
+  {
     "slug": "chromium-cve-2026-147993-enables-unauthorized-pass-82e96894",
     "title": "Chromium CVE-2026-147993 Enables Unauthorized Passkey Use",
     "summary": "Chromium’s CVE-2026-147993 flaw allows unauthorized use of Web Authentication passkeys by bypassing authorization checks. The issue, affecting Google Chrome and inherited by Microsoft Edge, could let attackers authenticate as legitimate users without the physical key. Google has released a patch in the latest Chrome update; users should upgrade promptly to mitigate the risk.",
@@ -9449,185 +9629,6 @@ export const news: NewsBrief[] = [
       "article-44daef22",
       "44daef22",
       "cert-eu-releases-vigilo-ai-pentest-tool-483dc1"
-    ]
-  },
-  {
-    "slug": "cybersecurity-workforce-study-links-staffing-cuts-086cc781",
-    "title": "Cybersecurity Workforce Study Links Staffing Cuts to Breach Risk",
-    "summary": "The study surveyed 17,332 professionals worldwide, finding that nearly a third expect budget cuts and hiring restrictions over the next year. 71% believe staffing cuts raise breach risk, while 75% say organizations should be held accountable if a breach follows cuts. Findings underscore the need to maintain adequate staffing to mitigate breach risk, with no technical fix cited.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
-    "publishedAt": "2026-12-15T06:00:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cybersecurity-workforce-study-links-staffing-cuts",
-      "article-086cc781",
-      "086cc781",
-      "cybersecurity-workforce-study-links-staffing-cuts-1b70fc",
-      "cybersecurity-workforce-study-links-staffing-cuts-to-breach-"
-    ]
-  },
-  {
-    "slug": "crowdstrike-aligns-capabilities-with-cisa-logging-bc7cb558",
-    "title": "CrowdStrike Aligns Capabilities with CISA Logging Architecture",
-    "summary": "CrowdStrike announced its security capabilities now align with the CISA Logging Reference Architecture, targeting log management and compliance. The alignment ensures CrowdStrike’s telemetry and log ingestion meet the federal reference model, enabling standardized collection and analysis across operations centers. Teams can integrate CrowdStrike’s logging modules into existing SIEM pipelines to achieve CISA compliance without additional patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
-    "publishedAt": "2026-12-15T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-aligns-capabilities-with-cisa-logging",
-      "article-bc7cb558",
-      "bc7cb558",
-      "crowdstrike-aligns-capabilities-with-cisa-logging-629db1",
-      "crowdstrike-aligns-capabilities-with-cisa-logging-architectu"
-    ]
-  },
-  {
-    "slug": "zdi-26-1268-oracle-database-xml-db-authorization-p-007579dc",
-    "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-127507.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
-    "publishedAt": "2026-12-15T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-127507"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1268-oracle-database-xml-db-authorization-p",
-      "article-007579dc",
-      "007579dc",
-      "zdi-26-1268-oracle-database-xml-db-authorization-p-77f438",
-      "zdi-26-1268-oracle-database-xml-db-authorization-parsing-int"
-    ]
-  },
-  {
-    "slug": "github-tools-embrace-ai-for-attack-and-defense-ffe8e320",
-    "title": "GitHub Tools Embrace AI for Attack and Defense",
-    "summary": "Hack The Box researchers reviewed 6,055 publications from 646 sources, finding supply chain compromise the most studied technique in 2026's ten months. Phishing followed, exploitation of public-facing apps grew fastest, reaching 22.8% of offensive research in October versus 8.8% earlier. Findings emphasize a shift toward AI-enabled tools that use or disrupt AI, highlighting the need for supply-chain and application security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
-    "publishedAt": "2026-12-15T05:30:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-tools-embrace-ai-for-attack-and-defense",
-      "article-ffe8e320",
-      "ffe8e320",
-      "github-tools-embrace-ai-for-attack-and-defense-74f620"
-    ]
-  },
-  {
-    "slug": "current-cybersecurity-job-openings-in-germany-and-bc9143d9",
-    "title": "Current Cybersecurity Job Openings in Germany and India",
-    "summary": "The post lists current cybersecurity job openings in Germany and India, including roles for Cloud Security Engineer and Privileged Access Management Analyst. Positions require cloud architecture assessment, red/purple team exercises, incident response, forensic analysis, and maintaining threat detection monitoring and runbooks. Employers seek candidates with experience in threat detection, monitoring, runbook maintenance, and on-site deployment of security controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
-    "publishedAt": "2026-12-15T05:00:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "current-cybersecurity-job-openings-in-germany-and",
-      "article-bc9143d9",
-      "bc9143d9",
-      "current-cybersecurity-job-openings-in-germany-and-3d2f38",
-      "current-cybersecurity-job-openings-in-germany-and-india"
-    ]
-  },
-  {
-    "slug": "windows-11-update-failure-error-0x800f081f-reporte-fbdf8616",
-    "title": "Windows 11 Update Failure Error 0x800f081f Reported",
-    "summary": "Microsoft warned that some Windows 11 PCs fail to finish the December 2026 security update, stopping at 99% with error 0x800f081f. The fault, noted in KB5135566, blocks final update installation, leaving systems potentially exposed to unpatched vulnerabilities currently. Microsoft is investigating; users should retry installations and await the forthcoming fix.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/",
-    "publishedAt": "2026-12-15T03:08:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-11-update-failure-error-0x800f081f-reporte",
-      "article-fbdf8616",
-      "fbdf8616",
-      "windows-11-update-failure-error-0x800f081f-reporte-482c1c",
-      "windows-11-update-failure-error-0x800f081f-reported"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-briefing-for-dec-15-2026-a750d57a",
-    "title": "ISC Stormcast Briefing for Dec 15, 2026",
-    "summary": "The SANS Internet Storm Center released its daily Stormcast briefing for Tuesday, December 15, 2026, summarizing recent cyber threat activity. The briefing covers emerging malware campaigns, phishing trends, and notable infrastructure attacks observed over the past 24 hours. Subscribers can access the full report via the ISC website and incorporate insights into threat intelligence workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33624",
-    "publishedAt": "2026-12-15T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-briefing-for-dec-15-2026",
-      "article-a750d57a",
-      "a750d57a",
-      "isc-stormcast-briefing-for-dec-15-2026-57dd85"
-    ]
-  },
-  {
-    "slug": "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-6e0cc9a9",
-    "title": "Ubuntu UnRAR Vulnerabilities Allow Arbitrary Code Execution",
-    "summary": "Ubuntu 16.04 LTS users face UnRAR flaws that mishandle symbolic links and memory during extraction. The CVE-2017-12938, CVE-2017-12940, CVE-2017-12941, and CVE-2017-12942 flaws enable attackers to bypass directory traversal, cause denial of service, or possibly execute arbitrary code via crafted RAR archives. Canonical released updates for Ubuntu 16.04 LTS; apply patches or upgrade to newer releases to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9805-1",
-    "publishedAt": "2026-12-15T00:43:04.000Z",
-    "cves": [
-      "CVE-2017-12938",
-      "CVE-2017-12940",
-      "CVE-2017-12941",
-      "CVE-2017-12942"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code",
-      "article-6e0cc9a9",
-      "6e0cc9a9",
-      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-7e18ec",
-      "ubuntu-unrar-vulnerabilities-allow-arbitrary-code-execution"
-    ]
-  },
-  {
-    "slug": "usn-9804-1-sudo-vulnerabilities-36ca46af",
-    "title": "USN-9804-1: Sudo vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2015-8239) It was discovered that the Sudo log server (sudo_logsrvd) did not properly handle restarted I/O log sessions when exit logging was enabled. A remote attacker could possibly use this issue to cause the Sudo log server to crash, resulting in a denial of service, or prevent command exit events from being logged.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9804-1",
-    "publishedAt": "2026-12-15T00:38:03.000Z",
-    "cves": [
-      "CVE-2015-8239",
-      "CVE-2026-149763",
-      "CVE-2026-150135"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9804-1-sudo-vulnerabilities",
-      "article-36ca46af",
-      "36ca46af",
-      "usn-9804-1-sudo-vulnerabilities-7e18f0"
     ]
   }
 ];
