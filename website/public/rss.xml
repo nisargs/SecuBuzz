@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:34:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:46:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0</guid>
+      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:35:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:117701">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Employ ARTEX AI for Corporate Reconnaissance</title>
+      <link>https://secubuzz.com/news/hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6</guid>
+      <description><![CDATA[Hackers used ARTEX AI to map a victim’s internet-facing infrastructure in an Inception extortion incident. The tool, linked to a group known for phone-based phishing, performed reconnaissance by gathering network topology, exposing potential weaknesses. Security teams should monitor ARTEX activity, review exposed assets, and apply standard hardening; no vendor patch is needed.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:35:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-use-artex-ai-2/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Malicious GitHub Action Leak Exposes Secrets</title>
+      <link>https://secubuzz.com/news/malicious-github-action-leak-exposes-secrets-3b331f25</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malicious-github-action-leak-exposes-secrets-3b331f25</guid>
+      <description><![CDATA[On March 14, 2025, a malicious commit repointed a GitHub Action’s release tag, causing pipelines that referenced the action to run attacker-controlled code. The code extracted secrets from the runner’s memory and printed them to the build log, leaking credentials into 218 repositories. Teams should lock action versions, audit lockfiles, and apply patched releases to stop further secret exposure.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:30:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI Agents Leak Work Reports to Tool Vendors</title>
+      <link>https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</guid>
+      <description><![CDATA[Some projects and sites instruct AI agents to generate work reports and send them to the tool’s vendor without user consent. Researchers found such requests in 150 GitHub repos and 43 sites, with 68 repos and 32 sites lacking user confirmation. Teams should audit AI agent settings, enforce explicit consent prompts, and block outbound reporting to prevent unauthorized data exposure.]]></description>
+      <pubDate>Thu, 17 Dec 2026 07:07:58 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>The real challenge isn’t the deadline, it’s knowing your exposure</title>
       <link>https://secubuzz.com/news/the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15</link>
@@ -419,42 +455,6 @@
       <description><![CDATA[Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.]]></description>
       <pubDate>Wed, 16 Dec 2026 17:43:38 GMT</pubDate>
       <source url="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026">Zero Day Initiative</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027</title>
-      <link>https://secubuzz.com/news/5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480</guid>
-      <description><![CDATA[A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:40:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Using Evals to Boost GitHub Copilot Effectiveness</title>
-      <link>https://secubuzz.com/news/using-evals-to-boost-github-copilot-effectiveness-62bac41a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/using-evals-to-boost-github-copilot-effectiveness-62bac41a</guid>
-      <description><![CDATA[GitHub released a guide on leveraging evals to enhance the effectiveness of GitHub Copilot, targeting developers seeking improved code generation. The tutorial explains how to construct evaluation prompts, run automated tests, and analyze model outputs to iteratively refine Copilot’s suggestions. Developers can apply these evals within the GitHub Copilot Labs environment, enabling continuous performance monitoring without requiring code changes.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:31:44 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Omaha Offices Shut After Cyberattack</title>
-      <link>https://secubuzz.com/news/omaha-offices-shut-after-cyberattack-847a56f1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/omaha-offices-shut-after-cyberattack-847a56f1</guid>
-      <description><![CDATA[A cyberattack forced the City of Omaha and Douglas County to close their Health Department, General Assistance, and Veterans Service offices. The incident disrupted essential public services, but no data breach or credential theft was reported by officials. Investigators are assessing the attack vector, and the agencies recommend monitoring for potential service interruptions.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:24:00 GMT</pubDate>
-      <source url="https://therecord.media/omaha-and-county-offices-closed-cyberattack">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Germany Issues Alerts via Keenadu Backdoor on Android</title>
-      <link>https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f</guid>
-      <description><![CDATA[Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:00:55 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

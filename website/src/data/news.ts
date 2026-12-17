@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0",
+    "title": "RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117701",
+    "publishedAt": "2026-12-17T07:35:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117701-important-xorg-x11-server-securit",
+      "article-30055fd0",
+      "30055fd0",
+      "rhsa-2026-117701-important-xorg-x11-server-securit-2ef1ce",
+      "rhsa-2026-117701-important-xorg-x11-server-security-bug-fix-"
+    ]
+  },
+  {
+    "slug": "hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6",
+    "title": "Hackers Employ ARTEX AI for Corporate Reconnaissance",
+    "summary": "Hackers used ARTEX AI to map a victim’s internet-facing infrastructure in an Inception extortion incident. The tool, linked to a group known for phone-based phishing, performed reconnaissance by gathering network topology, exposing potential weaknesses. Security teams should monitor ARTEX activity, review exposed assets, and apply standard hardening; no vendor patch is needed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-artex-ai-2/",
+    "publishedAt": "2026-12-17T07:35:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-employ-artex-ai-for-corporate-reconnaissan",
+      "article-9c94d3f6",
+      "9c94d3f6",
+      "hackers-employ-artex-ai-for-corporate-reconnaissan-56cc9d",
+      "hackers-employ-artex-ai-for-corporate-reconnaissance"
+    ]
+  },
+  {
+    "slug": "malicious-github-action-leak-exposes-secrets-3b331f25",
+    "title": "Malicious GitHub Action Leak Exposes Secrets",
+    "summary": "On March 14, 2025, a malicious commit repointed a GitHub Action’s release tag, causing pipelines that referenced the action to run attacker-controlled code. The code extracted secrets from the runner’s memory and printed them to the build log, leaking credentials into 218 repositories. Teams should lock action versions, audit lockfiles, and apply patched releases to stop further secret exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+    "publishedAt": "2026-12-17T07:30:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malicious-github-action-leak-exposes-secrets",
+      "article-3b331f25",
+      "3b331f25",
+      "malicious-github-action-leak-exposes-secrets-1da4b1"
+    ]
+  },
+  {
+    "slug": "ai-agents-leak-work-reports-to-tool-vendors-95ea5f63",
+    "title": "AI Agents Leak Work Reports to Tool Vendors",
+    "summary": "Some projects and sites instruct AI agents to generate work reports and send them to the tool’s vendor without user consent. Researchers found such requests in 150 GitHub repos and 43 sites, with 68 repos and 32 sites lacking user confirmation. Teams should audit AI agent settings, enforce explicit consent prompts, and block outbound reporting to prevent unauthorized data exposure.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+    "publishedAt": "2026-12-17T07:07:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-leak-work-reports-to-tool-vendors",
+      "article-95ea5f63",
+      "95ea5f63",
+      "ai-agents-leak-work-reports-to-tool-vendors-3083d3"
+    ]
+  },
+  {
     "slug": "the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15",
     "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
     "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.",
@@ -986,6 +1060,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-117055-important-cockpit-security-update-40e39771",
+    "title": "RHSA-2026:117055: Important: cockpit security update",
+    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117055",
+    "publishedAt": "2026-12-16T16:50:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-117055-important-cockpit-security-update",
+      "article-40e39771",
+      "40e39771",
+      "rhsa-2026-117055-important-cockpit-security-update-2ef1b4"
+    ]
+  },
+  {
     "slug": "randreaper-wiper-masquerades-as-chkdsk-da696214",
     "title": "RandReaper Wiper Masquerades as CHKDSK",
     "summary": "RandReaper, a Rust-based UEFI wiper, targeted an Israeli company, erasing drives while masquerading as Windows CHKDSK. The malware runs at firmware level, bypassing OS security and leaving no visible process, complicating detection. Teams should update UEFI firmware, enable secure boot, and conduct comprehensive disk activity monitoring to mitigate similar attacks.",
@@ -1564,6 +1656,42 @@ export const news: NewsBrief[] = [
       "bad657e1",
       "assessing-exposure-amid-growing-cisa-vulnerability-4d40ac",
       "assessing-exposure-amid-growing-cisa-vulnerability-catalog"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116832-important-squid-4-security-update-3b22295f",
+    "title": "RHSA-2026:116832: Important: squid:4 security update",
+    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116832",
+    "publishedAt": "2026-12-16T14:57:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116832-important-squid-4-security-update",
+      "article-3b22295f",
+      "3b22295f",
+      "rhsa-2026-116832-important-squid-4-security-update-2ef15d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116829-important-squid-4-security-update-a7bb468f",
+    "title": "RHSA-2026:116829: Important: squid:4 security update",
+    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116829",
+    "publishedAt": "2026-12-16T14:56:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116829-important-squid-4-security-update",
+      "article-a7bb468f",
+      "a7bb468f",
+      "rhsa-2026-116829-important-squid-4-security-update-2ef15d"
     ]
   },
   {
@@ -6462,6 +6590,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "siemens-fcm-configurator-vulnerability-enables-cod-1351caf6",
+    "title": "Siemens FCM Configurator Vulnerability Enables Code Execution",
+    "summary": "A directory path traversal flaw in Siemens SICAM FCM Configurator lets attackers overwrite local files, enabling arbitrary code execution. CVE-2026-121879 carries a CVSS 9.8 score and is exploitable without authentication, threatening critical manufacturing and energy sectors worldwide. Siemens has issued patches for all affected versions and recommends immediate update or applying vendor-issued mitigations for unpatched deployments.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-121879"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-fcm-configurator-vulnerability-enables-cod",
+      "article-1351caf6",
+      "1351caf6",
+      "siemens-fcm-configurator-vulnerability-enables-cod-418f15",
+      "siemens-fcm-configurator-vulnerability-enables-code-executio"
+    ]
+  },
+  {
     "slug": "siemens-simatic-s7-1500-firmware-vulnerabilities-e-46ed4ced",
     "title": "Siemens SIMATIC S7-1500 Firmware Vulnerabilities Exposed",
     "summary": "Siemens disclosed two memory disclosure and denial-of-service flaws in SIMATIC S7-1500 controllers, affecting CPU 1504D TF, 1507D TF, and ET 200SP 1510SP models. Unauthenticated attackers can read memory or trigger a crash via CVE-2026-136161 and CVE-2026-136162, compromising device confidentiality and availability. Siemens released firmware updates for all affected versions and recommends upgrade; interim mitigations are available for unpatched products.",
@@ -9460,166 +9609,6 @@ export const news: NewsBrief[] = [
       "article-d707aa58",
       "d707aa58",
       "iphone-zero-day-enables-app-data-theft-713951"
-    ]
-  },
-  {
-    "slug": "ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4",
-    "title": "UKAEA Shuts Microsoft Services After Cyber Incident",
-    "summary": "The UK Atomic Energy Authority disabled several Microsoft services following a cyber incident that prompted precautionary measures. The incident details remain undisclosed, but the agency confirmed the shutdown to mitigate potential compromise of its fusion research infrastructure. Security teams should monitor for related alerts and ensure Microsoft services are updated to the latest security patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
-    "publishedAt": "2026-12-14T10:05:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ukaea-shuts-microsoft-services-after-cyber-inciden",
-      "article-47b560d4",
-      "47b560d4",
-      "ukaea-shuts-microsoft-services-after-cyber-inciden-4fb131",
-      "ukaea-shuts-microsoft-services-after-cyber-incident"
-    ]
-  },
-  {
-    "slug": "etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556",
-    "title": "Etherscan Servers Breached via ASP.NET and IIS CVEs",
-    "summary": "Etherscan revealed that attackers compromised some servers by exploiting recently disclosed Microsoft ASP.NET and IIS vulnerabilities. The flaws, identified as CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), allow remote code execution and have been actively used in the wild. Etherscan recommends applying vendor patches for ASP.NET and IIS immediately and monitoring for unauthorized activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-    "publishedAt": "2026-12-14T10:03:00.000Z",
-    "cves": [
-      "CVE-2026-142748",
-      "CVE-2026-145705"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "etherscan-servers-breached-via-asp-net-and-iis-cve",
-      "article-f47c5556",
-      "f47c5556",
-      "etherscan-servers-breached-via-asp-net-and-iis-cve-300b8a",
-      "etherscan-servers-breached-via-asp-net-and-iis-cves"
-    ]
-  },
-  {
-    "slug": "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af",
-    "title": "Certbot 5.11.0 Defaults to P-384 Keys After NSA Alert",
-    "summary": "Certbot 5.11.0 changes the default key for new ECDSA HTTPS certificates from P-256 to P-384. The update follows an NSA warning that P-256 may be vulnerable to future quantum attacks, but it does not replace existing certificates. Operators should install the new release and, if they reuse keys, manually rotate private keys to P-384 to maintain security.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/certbot-5-11-0-p-384/",
-    "publishedAt": "2026-12-14T09:53:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al",
-      "article-1f0763af",
-      "1f0763af",
-      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-660e07",
-      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-alert"
-    ]
-  },
-  {
-    "slug": "india-mandates-sim-binding-for-messaging-apps-effe-cc89831c",
-    "title": "India Mandates SIM Binding for Messaging Apps Effective 2027",
-    "summary": "India's Ministry of Communications has mandated that WhatsApp, Telegram, and Signal bind user accounts to SIM cards, effective January 1, 2027. The directive requires SIM verification for new accounts and retroactive binding for existing ones, ensuring mobile number authenticity. App providers must implement the checks and notify users of required steps before the deadline, with non-compliance leading to temporary suspension.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-    "publishedAt": "2026-12-14T09:28:23.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/"
-      }
-    ],
-    "aliases": [
-      "india-mandates-sim-binding-for-messaging-apps-effe",
-      "article-cc89831c",
-      "cc89831c",
-      "india-mandates-sim-binding-for-messaging-apps-effe-233fb8",
-      "india-mandates-sim-binding-for-messaging-apps-effective-2027"
-    ]
-  },
-  {
-    "slug": "russian-fsb-hackers-target-uk-energy-infrastructur-6892252a",
-    "title": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack",
-    "summary": "The UK government says it is “almost certain” that hackers from Russia’s Federal Security Service (FSB) carried out a cyberattack on Britain’s energy sector in June 2026. Prime Minister Andy Burnham named FSB Center 16, a unit of Russia’s domestic intelligence service, as the suspected attacker.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/russian-fsb-cyberattack/",
-    "publishedAt": "2026-12-14T09:27:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-fsb-hackers-target-uk-energy-infrastructur",
-      "article-6892252a",
-      "6892252a",
-      "russian-fsb-hackers-target-uk-energy-infrastructur-6a656f",
-      "russian-fsb-hackers-target-uk-energy-infrastructure-in-first"
-    ]
-  },
-  {
-    "slug": "trump-orders-federal-cybersecurity-review-amid-ai-709b8cd6",
-    "title": "Trump Orders Federal Cybersecurity Review Amid AI Attacks",
-    "summary": "President Trump issued a memo directing federal agencies to conduct a cybersecurity review amid AI-driven attacks on state entities. The memo calls for deploying advanced AI tools to enhance threat detection, analysis, and defensive posture. Implementation will involve coordination with DHS, CISA, and other agencies to assess capabilities and gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-    "publishedAt": "2026-12-14T09:26:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trump-orders-federal-cybersecurity-review-amid-ai",
-      "article-709b8cd6",
-      "709b8cd6",
-      "trump-orders-federal-cybersecurity-review-amid-ai-682fa5",
-      "trump-orders-federal-cybersecurity-review-amid-ai-attacks"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114077-important-apicurio-registry-conta-126a2785",
-    "title": "RHSA-2026:114077: Important: Apicurio Registry (container images) release and security update [ 3.2.4 GA ]",
-    "summary": "An update to the images for Red Hat build of Apicurio Registry is now available from the Red Hat Container Catalog. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114077",
-    "publishedAt": "2026-12-14T09:09:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114077-important-apicurio-registry-conta",
-      "article-126a2785",
-      "126a2785",
-      "rhsa-2026-114077-important-apicurio-registry-conta-2ef057",
-      "rhsa-2026-114077-important-apicurio-registry-container-image"
-    ]
-  },
-  {
-    "slug": "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-3103b3d0",
-    "title": "Samba LDAP Crash Vulnerability Fixed in Ubuntu 20.04, 22.04",
-    "summary": "A Samba LDAP server flaw allows unauthenticated clients to send an extended response as the first message, potentially causing a crash. The vulnerability, which triggers a denial-of-service, is not exploited in the wild but can be leveraged by attackers to disrupt services. Ubuntu has released patches for 20.04 LTS and 22.04 LTS; administrators should apply the update to prevent crashes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9791-1",
-    "publishedAt": "2026-12-14T09:03:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20",
-      "article-3103b3d0",
-      "3103b3d0",
-      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-7e22fc",
-      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-04-22-04"
     ]
   }
 ];
