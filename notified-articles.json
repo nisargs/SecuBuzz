@@ -9661,5 +9661,15 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856",
   "https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/",
-  "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/"
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+  "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+  "https://access.redhat.com/errata/RHSA-2026:113726",
+  "https://access.redhat.com/errata/RHSA-2026:118189",
+  "https://ubuntu.com/security/notices/USN-9881-1",
+  "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/"
 ]

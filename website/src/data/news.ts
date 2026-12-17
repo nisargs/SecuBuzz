@@ -66,6 +66,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "zimbra-security-advisory-av26-1282-90490d22",
+    "title": "Zimbra security advisory (AV26-1282)",
+    "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+    "publishedAt": "2026-12-17T20:14:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zimbra-security-advisory-av26-1282",
+      "article-90490d22",
+      "90490d22",
+      "zimbra-security-advisory-av26-1282-6cc627"
+    ]
+  },
+  {
     "slug": "acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4",
     "title": "Acronis Backup Vulnerabilities Exploited in Wild",
     "summary": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.",
@@ -104,6 +122,25 @@ export const news: NewsBrief[] = [
       "article-ec7e860d",
       "ec7e860d",
       "sagemaker-sdk-default-s3-bucket-ownership-flaw-2144da"
+    ]
+  },
+  {
+    "slug": "critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "publishedAt": "2026-12-17T19:48:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "critical-node-js-26-json-parse-flaw-could-allow-un",
+      "article-45d687ee",
+      "45d687ee",
+      "critical-node-js-26-json-parse-flaw-could-allow-un-704100",
+      "critical-node-js-26-json-parse-flaw-could-allow-unauthentica"
     ]
   },
   {
@@ -180,6 +217,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-113726-critical-openshift-container-plat-89f307ae",
+    "title": "RHSA-2026:113726: Critical: OpenShift Container Platform 4.14.81 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.14.81 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113726",
+    "publishedAt": "2026-12-17T18:53:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113726-critical-openshift-container-plat",
+      "article-89f307ae",
+      "89f307ae",
+      "rhsa-2026-113726-critical-openshift-container-plat-2eeffd",
+      "rhsa-2026-113726-critical-openshift-container-platform-4-14-"
+    ]
+  },
+  {
     "slug": "php-releases-patch-for-five-critical-code-executio-072056f3",
     "title": "PHP Releases Patch for Five Critical Code Execution Flaws",
     "summary": "The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.",
@@ -214,6 +270,25 @@ export const news: NewsBrief[] = [
       "article-40e6ae70",
       "40e6ae70",
       "red-hat-issues-satellite-6-16-eus-security-update-2ef22d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118189-important-satellite-6-18-security-46b7cf5c",
+    "title": "RHSA-2026:118189: Important: Satellite 6.18 security update",
+    "summary": "A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118189",
+    "publishedAt": "2026-12-17T18:33:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118189-important-satellite-6-18-security",
+      "article-46b7cf5c",
+      "46b7cf5c",
+      "rhsa-2026-118189-important-satellite-6-18-security-2ef22d",
+      "rhsa-2026-118189-important-satellite-6-18-security-update"
     ]
   },
   {
@@ -270,6 +345,24 @@ export const news: NewsBrief[] = [
       "d7cff391",
       "germany-sends-android-device-alerts-to-keenadu-mal-77aa23",
       "germany-sends-android-device-alerts-to-keenadu-malware-victi"
+    ]
+  },
+  {
+    "slug": "usn-9881-1-talloc-vulnerability-c2a76c37",
+    "title": "USN-9881-1: talloc vulnerability",
+    "summary": "Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested. An attacker could possibly use this issue to cause a program using talloc to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9881-1",
+    "publishedAt": "2026-12-17T17:10:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9881-1-talloc-vulnerability",
+      "article-c2a76c37",
+      "c2a76c37",
+      "usn-9881-1-talloc-vulnerability-7e1558"
     ]
   },
   {
@@ -1157,6 +1250,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-three-known-exploited-vulnerabilities-to-d3c3cea0",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-133146, CVE-2026-151754, CVE-2026-154269.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-151754",
+      "CVE-2026-154269"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-three-known-exploited-vulnerabilities-to",
+      "article-d3c3cea0",
+      "d3c3cea0",
+      "cisa-adds-three-known-exploited-vulnerabilities-to-144f46",
+      "cisa-adds-three-known-exploited-vulnerabilities-to-catalog"
+    ]
+  },
+  {
     "slug": "tenda-technology-co-hg15-9a8fa07d",
     "title": "Tenda Technology Co. HG15",
     "summary": "The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 . Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential.",
@@ -1995,6 +2111,90 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "zdi-26-1280-apple-macos-usd-file-parsing-integer-o-aa3c228c",
+    "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132553.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-132553"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1280-apple-macos-usd-file-parsing-integer-o",
+      "article-aa3c228c",
+      "aa3c228c",
+      "zdi-26-1280-apple-macos-usd-file-parsing-integer-o-77f43e",
+      "zdi-26-1280-apple-macos-usd-file-parsing-integer-overflow-re"
+    ]
+  },
+  {
+    "slug": "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo-3f65a478",
+    "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132552.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-132552"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo",
+      "article-3f65a478",
+      "3f65a478",
+      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo-77f43c",
+      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bounds-write"
+    ]
+  },
+  {
+    "slug": "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c-30083005",
+    "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132551.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-132551"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c",
+      "article-30083005",
+      "30083005",
+      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c-77f43c",
+      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-conversion-"
+    ]
+  },
+  {
+    "slug": "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base-98aa21f7",
+    "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-76430.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-76430"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base",
+      "article-98aa21f7",
+      "98aa21f7",
+      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base-77f43c",
+      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-based-buffer-o"
     ]
   },
   {
@@ -9437,213 +9637,6 @@ export const news: NewsBrief[] = [
       "a45b4eb1",
       "siemens-building-x-access-oauth-vulnerabilities-ex-418f15",
       "siemens-building-x-access-oauth-vulnerabilities-expose-token"
-    ]
-  },
-  {
-    "slug": "siemens-scalance-lpe-vulnerabilities-allow-dos-5d694591",
-    "title": "Siemens SCALANCE LPE Vulnerabilities Allow DoS",
-    "summary": "Siemens SCALANCE LPE9403 and LPE9423 firmware contain memory corruption flaws (CVE-2026-101197 and CVE-2026-101198) that can be triggered by unauthenticated attackers. The vulnerabilities enable out-of-bounds writes and integer underflows, leading to denial-of-service conditions without requiring authentication or elevated privileges. Siemens recommends applying the available firmware updates or, if unavailable, implementing the vendor’s mitigations and monitoring system stability.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-101197",
-      "CVE-2026-101198"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-scalance-lpe-vulnerabilities-allow-dos",
-      "article-5d694591",
-      "5d694591",
-      "siemens-scalance-lpe-vulnerabilities-allow-dos-418f15"
-    ]
-  },
-  {
-    "slug": "siemens-debsbom-improper-checksum-vulnerability-ex-2c8396b9",
-    "title": "Siemens debsbom Improper Checksum Vulnerability Exposed",
-    "summary": "Siemens debsbom suffers an improper checksum verification flaw that could let attackers inject altered source files during download. The flaw, identified as CVE-2026-137897, bypasses integrity checks, allowing malicious file substitution and compromising package authenticity; no active exploitation reported but could enable code injection. Siemens released an updated debsbom version and urges users to upgrade immediately to eliminate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-137897"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-debsbom-improper-checksum-vulnerability-ex",
-      "article-2c8396b9",
-      "2c8396b9",
-      "siemens-debsbom-improper-checksum-vulnerability-ex-418f15",
-      "siemens-debsbom-improper-checksum-vulnerability-exposed"
-    ]
-  },
-  {
-    "slug": "siemens-patches-simatic-s7-1500-web-server-flaws-0a33d038",
-    "title": "Siemens Patches SIMATIC S7-1500 Web Server Flaws",
-    "summary": "CISA flagged multiple vulnerabilities in Siemens SIMATIC S7-1500 PLC integrated web servers, including Drive Controller CPU 1504D TF and 1507D TF models. CVE-2026-133110, CVE-2026-135681, and CVE-2026-136204 could let remote attackers retain unauthorized access through active sessions or trigger unintended PLC variable writes via cross-site request forgery, compromising device confidentiality, integrity, and availability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-133110",
-      "CVE-2026-135681",
-      "CVE-2026-136204"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-patches-simatic-s7-1500-web-server-flaws",
-      "article-0a33d038",
-      "0a33d038",
-      "siemens-patches-simatic-s7-1500-web-server-flaws-418f15"
-    ]
-  },
-  {
-    "slug": "schneider-electric-vulnerable-brotli-decoder-expos-0090b7ec",
-    "title": "Schneider Electric Vulnerable Brotli Decoder Exposes RCE Risk",
-    "summary": "Schneider Electric identified a critical flaw in its Google Brotli decompression library, also affecting Node.js and .NET components in its products. The Node2Shell vulnerability allows unauthenticated attackers to cause denial of service, leak data, or potentially execute arbitrary code, jeopardizing system availability. Schneider Electric has issued remediation guidance and identified affected product versions, urging customers to apply patches or mitigations.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "schneider-electric-vulnerable-brotli-decoder-expos",
-      "article-0090b7ec",
-      "0090b7ec",
-      "schneider-electric-vulnerable-brotli-decoder-expos-418f15",
-      "schneider-electric-vulnerable-brotli-decoder-exposes-rce-ris"
-    ]
-  },
-  {
-    "slug": "siemens-comos-buffer-overflow-vulnerability-expose-455f1768",
-    "title": "Siemens COMOS Buffer Overflow Vulnerability Exposed",
-    "summary": "Siemens COMOS suffers heap-based buffer overflows in PDFium, enabling attackers to run arbitrary code by tricking users into opening crafted PDFs. CVE-2026-2648, with a CVSS score of 8.8, permits unauthenticated remote code execution, threatening industrial control systems. Siemens released an updated COMOS version; apply the patch or upgrade immediately to eliminate the flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-2648"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-comos-buffer-overflow-vulnerability-expose",
-      "article-455f1768",
-      "455f1768",
-      "siemens-comos-buffer-overflow-vulnerability-expose-418f15",
-      "siemens-comos-buffer-overflow-vulnerability-exposed"
-    ]
-  },
-  {
-    "slug": "schneider-ples-credential-exposure-vulnerability-347c4373",
-    "title": "Schneider PLES Credential Exposure Vulnerability",
-    "summary": "Schneider Electric’s PowerLogic Engineering Suite contains insufficiently protected credentials, allowing attackers to gain unauthorized access or modify application data. The flaw, rated CVSS 7.3, exposes sensitive configuration information in critical manufacturing and energy sectors worldwide. Schneider recommends applying the provided remediations or upgrading to the latest PLES version to secure credentials.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "schneider-ples-credential-exposure-vulnerability",
-      "article-347c4373",
-      "347c4373",
-      "schneider-ples-credential-exposure-vulnerability-418f15"
-    ]
-  },
-  {
-    "slug": "siemens-polarion-vulnerabilities-cve-2026-33859-2a99baaa",
-    "title": "Siemens Polarion Vulnerabilities CVE-2026-33859",
-    "summary": "Siemens Polarion V2506 contains several critical flaws (CVE-2026-33859) that enable data extraction, denial of service, and arbitrary code execution. The issues include resource exhaustion, SSRF, sensitive data exposure, and path traversal, with a vendor-assigned CVSS score of 8.8. Siemens has released Polarion V2506.4; users should upgrade immediately to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-33859"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-polarion-vulnerabilities-cve-2026-33859",
-      "article-2a99baaa",
-      "2a99baaa",
-      "siemens-polarion-vulnerabilities-cve-2026-33859-418f15"
-    ]
-  },
-  {
-    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-d99df4a6",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-123903",
-      "CVE-2026-142119"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
-      "article-d99df4a6",
-      "d99df4a6",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c-4bcad6",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-d871951c",
-    "title": "Mitsubishi GX Works3 Auth Bypass Vulnerability CVE-2026-128787",
-    "summary": "A local authentication bypass flaw in Mitsubishi Electric GX Works3’s Block Password function lets attackers open protected project files. CVE-2026-128787 carries a CVSS 8.8 score, enabling tampering, deletion, or destruction of control program data. All GX Works3 releases are affected; users should apply the vendor patch or disable Block Password to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-128787"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve",
-      "article-d871951c",
-      "d871951c",
-      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-418f15",
-      "mitsubishi-gx-works3-auth-bypass-vulnerability-cve-2026-1287"
-    ]
-  },
-  {
-    "slug": "siemens-wibu-codemeter-runtime-vulnerabilities-fix-70a5a2d4",
-    "title": "Siemens WIBU CodeMeter Runtime Vulnerabilities Fixed",
-    "summary": "Siemens WIBU CodeMeter Runtime in several Siemens industrial products has multiple vulnerabilities, including CVE-2026-81572 through CVE-2026-81576. These flaws affect SIMATIC PCS neo and WinCC OA versions, potentially allowing remote attackers to exploit the runtime, though no active exploitation has been reported. Siemens recommends updating to the latest runtime releases; the patches are available via the vendor’s support portal.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-81572",
-      "CVE-2026-81576"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-wibu-codemeter-runtime-vulnerabilities-fix",
-      "article-70a5a2d4",
-      "70a5a2d4",
-      "siemens-wibu-codemeter-runtime-vulnerabilities-fix-418f15",
-      "siemens-wibu-codemeter-runtime-vulnerabilities-fixed"
     ]
   }
 ];

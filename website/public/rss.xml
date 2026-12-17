@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:44:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:44:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Signed Drivers Still Vulnerable to BYOVD Attacks</title>
@@ -35,6 +35,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Zimbra security advisory (AV26-1282)</title>
+      <link>https://secubuzz.com/news/zimbra-security-advisory-av26-1282-90490d22</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zimbra-security-advisory-av26-1282-90490d22</guid>
+      <description><![CDATA[Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
+      <pubDate>Thu, 17 Dec 2026 20:14:29 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Acronis Backup Vulnerabilities Exploited in Wild</title>
       <link>https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</guid>
@@ -51,6 +60,15 @@
       <pubDate>Thu, 17 Dec 2026 19:55:24 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
+      <link>https://secubuzz.com/news/critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee</guid>
+      <description><![CDATA[A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:48:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:118196: Important: flatpak security update</title>
@@ -89,6 +107,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:113726: Critical: OpenShift Container Platform 4.14.81 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113726-critical-openshift-container-plat-89f307ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113726-critical-openshift-container-plat-89f307ae</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.14.81 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:53:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113726">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>PHP Releases Patch for Five Critical Code Execution Flaws</title>
       <link>https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</guid>
@@ -104,6 +131,15 @@
       <description><![CDATA[Red Hat released a security update for Satellite 6.16 EUS, addressing multiple vulnerabilities and adding enhancements. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed issues.]]></description>
       <pubDate>Thu, 17 Dec 2026 18:34:14 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118191">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118189: Important: Satellite 6.18 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118189-important-satellite-6-18-security-46b7cf5c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118189-important-satellite-6-18-security-46b7cf5c</guid>
+      <description><![CDATA[A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:33:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118189">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -132,6 +168,15 @@
       <pubDate>Thu, 17 Dec 2026 17:32:37 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>USN-9881-1: talloc vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9881-1-talloc-vulnerability-c2a76c37</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9881-1-talloc-vulnerability-c2a76c37</guid>
+      <description><![CDATA[Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested. An attacker could possibly use this issue to cause a program using talloc to crash, resulting in a denial of service, or possibly execute arbitrary code.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:10:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9881-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:118164: Important: curl security update</title>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 14:26:45 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118056">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Italian Fashion Houses Probe Ransomware Attacks</title>
-      <link>https://secubuzz.com/news/italian-fashion-houses-probe-ransomware-attacks-f2786088</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/italian-fashion-houses-probe-ransomware-attacks-f2786088</guid>
-      <description><![CDATA[Brunello Cucinelli and Loro Piana are probing ransomware attacks after a group claimed to have stolen data from four fashion houses and demanded $1.55 million. The incidents reportedly targeted corporate networks, but no confirmed compromise or data exfiltration has been verified by the companies.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
-      <source url="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties</title>
-      <link>https://secubuzz.com/news/iran-aligned-hackers-use-destructive-uefi-malware-97088acd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iran-aligned-hackers-use-destructive-uefi-malware-97088acd</guid>
-      <description><![CDATA[A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:14:07 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Booking.com Exposes Travelers’ ID Documents</title>
-      <link>https://secubuzz.com/news/booking-com-exposes-travelers-id-documents-7f707e4b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-exposes-travelers-id-documents-7f707e4b</guid>
-      <description><![CDATA[Booking.com disclosed that an external identity verification provider may have exposed travelers’ passport and ID card data, including images and verification results. The breach involved unauthorized access to the provider’s database, potentially compromising sensitive personal identifiers and biometric images. Booking.com urged affected customers to monitor accounts and offered guidance on securing personal information, while the provider investigates the incident.]]></description>
-      <pubDate>Thu, 17 Dec 2026 14:01:04 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/booking-com-third-party-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-      <link>https://secubuzz.com/news/candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702</guid>
-      <description><![CDATA[A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:51:19 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118034: Important: vim security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118034-important-vim-security-update-d95e695c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118034-important-vim-security-update-d95e695c</guid>
-      <description><![CDATA[An update for vim is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 17 Dec 2026 13:48:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118034">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
