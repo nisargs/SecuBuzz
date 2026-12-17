@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:44:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:46:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Germany sends Android device alerts to Keenadu malware victims</title>
+      <link>https://secubuzz.com/news/germany-sends-android-device-alerts-to-keenadu-mal-d7cff391</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/germany-sends-android-device-alerts-to-keenadu-mal-d7cff391</guid>
+      <description><![CDATA[Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:32:37 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118164: Important: curl security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118164-important-curl-security-update-e6cd10fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118164-important-curl-security-update-e6cd10fe</guid>
+      <description><![CDATA[An update for curl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:10:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118164">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
     <item>
       <title>PHP Issues Patches for Two Critical Apache RCE Flaws</title>
       <link>https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</link>
@@ -17,6 +35,42 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-9fad1eab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-9fad1eab</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Hat Enterprise Linux 10.2 EUS, fixing multiple privilege-escalation and denial-of-service flaws. The advisory cites CVE references and provides CVSS base scores, indicating an Important severity range of 7.0-8.9. Red Hat urges immediate application of the patch via standard update channels to mitigate the identified kernel weaknesses.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:04:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118085">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-109500</title>
+      <link>https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-31d3c7fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-31d3c7fd</guid>
+      <description><![CDATA[Microsoft Office Word has a remote code execution flaw, CVE-2026-109500, that could let attackers run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-110054</title>
+      <link>https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-74054fed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-74054fed</guid>
+      <description><![CDATA[Microsoft Office Word contains a remote code execution flaw, CVE-2026-110054, that could allow attackers to run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Office Excel Remote Code Execution Vulnerability CVE-2026-118732</title>
+      <link>https://secubuzz.com/news/microsoft-office-excel-remote-code-execution-vulne-66b308bf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-excel-remote-code-execution-vulne-66b308bf</guid>
+      <description><![CDATA[Microsoft Office Excel contains a remote code execution flaw, CVE-2026-118732, that could allow attackers to run arbitrary code via crafted spreadsheets. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>SonicWall security advisory (AV26-1277)</title>
       <link>https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</link>
       <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</guid>
@@ -24,6 +78,15 @@
       <pubDate>Thu, 17 Dec 2026 15:38:39 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277">Canadian Centre for Cyber Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</title>
+      <link>https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285</guid>
+      <description><![CDATA[New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. The flaw is tracked as CVE-2026-120017.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:32:15 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Drupal Core CVE-2026-154269 Exploited in Wild</title>
@@ -233,6 +296,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>DPS Telecom NetGuardian832-G5</title>
+      <link>https://secubuzz.com/news/dps-telecom-netguardian832-g5-c9c057d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dps-telecom-netguardian832-g5-c9c057d2</guid>
+      <description><![CDATA[View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 . Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing.]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>OFFIS DCMTK</title>
       <link>https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/offis-dcmtk-9ba5d5c7</guid>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 10:08:37 GMT</pubDate>
       <source url="https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GhostBroker Android Malware Uses 133 Exploits to Root Devices</title>
-      <link>https://secubuzz.com/news/ghostbroker-android-malware-uses-133-exploits-to-r-33514b29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ghostbroker-android-malware-uses-133-exploits-to-r-33514b29</guid>
-      <description><![CDATA[GhostBroker, an Android malware distributed via a fraudulent investment platform, bundles over 100 exploits to root devices. The malware exploits a mix of known and zero-day Android OS vulnerabilities, granting attackers full system control without user interaction. Security teams should update device firmware, enforce app vetting, and monitor for suspicious installation patterns to mitigate the threat.]]></description>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Barracuda Email Gateway Zero-Day Enables Device Takeover</title>
-      <link>https://secubuzz.com/news/barracuda-email-gateway-zero-day-enables-device-ta-e6490971</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-email-gateway-zero-day-enables-device-ta-e6490971</guid>
-      <description><![CDATA[Hackers exploited CVE-2026-151754, a critical zero-day flaw in Barracuda Email Security Gateway appliances, to gain full control, deploy malware, and delete logs. Barracuda disclosed the vulnerability on December 16, 2026, noting only a limited number of devices were affected, though the exact count was withheld. Apply the vendor’s patch immediately and monitor for unauthorized processes to mitigate further compromise.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:42:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/barracuda-email-security-0-day/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kernel Update for RHEL 9 Released</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-9-released-64ae3437</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-9-released-64ae3437</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for RHEL 9, fixing several bugs and adding enhancements. The patch addresses multiple kernel vulnerabilities, each with a CVSS base score, but no active exploitation has been reported, and it includes performance improvements. Systems should install RHSA-2026:117765, verify kernel stability post-update, and restart affected services.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:37:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:117765">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Emperador Ransomware Demands $10M, Threatens Data Leak</title>
-      <link>https://secubuzz.com/news/emperador-ransomware-demands-10m-threatens-data-le-1f43e897</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-demands-10m-threatens-data-le-1f43e897</guid>
-      <description><![CDATA[Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:30:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/emperador-ransomware-gang/">Cyber Security News</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>AI Deepfake Tool Generates Fake Nudes for Extortion</title>
-      <link>https://secubuzz.com/news/ai-deepfake-tool-generates-fake-nudes-for-extortio-c880ee54</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-deepfake-tool-generates-fake-nudes-for-extortio-c880ee54</guid>
-      <description><![CDATA[A dark-web AI deepfake tool can transform a single photo into pornographic videos, enabling scammers to extort victims. The tool uses generative adversarial networks to create realistic sexual content, bypassing traditional image-editing limits and enabling rapid threat production. Security teams should monitor unsolicited requests, block deepfake domains, and educate users on risks of sharing personal images.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:25:03 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes">Malwarebytes Labs</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw</title>
-      <link>https://secubuzz.com/news/ai-powered-hackers-breach-us-justice-department-em-7d73bb05</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-hackers-breach-us-justice-department-em-7d73bb05</guid>
-      <description><![CDATA[Hackers infiltrated the U.S. Department of Justice’s emergency alert system amid a series of AI-assisted attacks on government servers utilizing Microsoft web software. Forbes reported on December 16 that the attackers accessed databases containing government employees’ phone numbers and text communications.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:15:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/us-justice-department-alert-system-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Google Launches Gemini Titanium Zero-Day Hunting AI</title>
-      <link>https://secubuzz.com/news/google-launches-gemini-titanium-zero-day-hunting-a-e811b14d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-launches-gemini-titanium-zero-day-hunting-a-e811b14d</guid>
-      <description><![CDATA[Google released Gemini Titanium, a zero-day hunting AI, to vetted partners. The model was tested for 48 hours, uncovering over 100 zero-days, and is designed to counter automated agent-driven attacks. Access is limited through Fairwind Beacon, requiring vetting and safeguards; defenders should apply the model under controlled conditions in the cloud.]]></description>
-      <pubDate>Thu, 17 Dec 2026 09:12:42 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PHP Announces Critical Security Release for December 17</title>
-      <link>https://secubuzz.com/news/php-announces-critical-security-release-for-decemb-a34a42fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-announces-critical-security-release-for-decemb-a34a42fd</guid>
-      <description><![CDATA[The PHP Foundation announced a critical security release scheduled for December 17, 2026, to address vulnerabilities affecting all supported PHP versions. The release will be available between 2:00 and 2:30 p.m. UTC, following the language’s regular four-week cycle. Defenders should download and apply the update promptly to mitigate the identified security issues across all supported platforms.]]></description>
-      <pubDate>Thu, 17 Dec 2026 08:47:35 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

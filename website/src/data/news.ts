@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "germany-sends-android-device-alerts-to-keenadu-mal-d7cff391",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "publishedAt": "2026-12-17T17:32:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "germany-sends-android-device-alerts-to-keenadu-mal",
+      "article-d7cff391",
+      "d7cff391",
+      "germany-sends-android-device-alerts-to-keenadu-mal-77aa23",
+      "germany-sends-android-device-alerts-to-keenadu-malware-victi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118164-important-curl-security-update-e6cd10fe",
+    "title": "RHSA-2026:118164: Important: curl security update",
+    "summary": "An update for curl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118164",
+    "publishedAt": "2026-12-17T17:10:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118164-important-curl-security-update",
+      "article-e6cd10fe",
+      "e6cd10fe",
+      "rhsa-2026-118164-important-curl-security-update-2ef22c"
+    ]
+  },
+  {
     "slug": "php-issues-patches-for-two-critical-apache-rce-fla-342399ae",
     "title": "PHP Issues Patches for Two Critical Apache RCE Flaws",
     "summary": "PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.",
@@ -30,6 +67,88 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-9fad1eab",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 10.2 EUS",
+    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 10.2 EUS, fixing multiple privilege-escalation and denial-of-service flaws. The advisory cites CVE references and provides CVSS base scores, indicating an Important severity range of 7.0-8.9. Red Hat urges immediate application of the patch via standard update channels to mitigate the identified kernel weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118085",
+    "publishedAt": "2026-12-17T16:04:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel-10",
+      "article-9fad1eab",
+      "9fad1eab",
+      "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
+      "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-office-word-remote-code-execution-vulner-31d3c7fd",
+    "title": "Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-109500",
+    "summary": "Microsoft Office Word has a remote code execution flaw, CVE-2026-109500, that could let attackers run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-109500"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-office-word-remote-code-execution-vulner",
+      "article-31d3c7fd",
+      "31d3c7fd",
+      "microsoft-office-word-remote-code-execution-vulner-1ff6b8",
+      "microsoft-office-word-remote-code-execution-vulnerability-cv"
+    ]
+  },
+  {
+    "slug": "microsoft-office-word-remote-code-execution-vulner-74054fed",
+    "title": "Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-110054",
+    "summary": "Microsoft Office Word contains a remote code execution flaw, CVE-2026-110054, that could allow attackers to run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-110054"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-office-word-remote-code-execution-vulner",
+      "article-74054fed",
+      "74054fed",
+      "microsoft-office-word-remote-code-execution-vulner-1fecca",
+      "microsoft-office-word-remote-code-execution-vulnerability-cv"
+    ]
+  },
+  {
+    "slug": "microsoft-office-excel-remote-code-execution-vulne-66b308bf",
+    "title": "Microsoft Office Excel Remote Code Execution Vulnerability CVE-2026-118732",
+    "summary": "Microsoft Office Excel contains a remote code execution flaw, CVE-2026-118732, that could allow attackers to run arbitrary code via crafted spreadsheets. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-118732"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-office-excel-remote-code-execution-vulne",
+      "article-66b308bf",
+      "66b308bf",
+      "microsoft-office-excel-remote-code-execution-vulne-1fe90d",
+      "microsoft-office-excel-remote-code-execution-vulnerability-c"
+    ]
+  },
+  {
     "slug": "sonicwall-security-advisory-av26-1277-3d6842aa",
     "title": "SonicWall security advisory (AV26-1277)",
     "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -45,6 +164,27 @@ export const news: NewsBrief[] = [
       "article-3d6842aa",
       "3d6842aa",
       "sonicwall-security-advisory-av26-1277-4a3d75"
+    ]
+  },
+  {
+    "slug": "offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285",
+    "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+    "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. The flaw is tracked as CVE-2026-120017.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+    "publishedAt": "2026-12-17T15:32:15.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "offsec-offers-free-monthly-labs-as-exploit-timelin",
+      "article-bc570285",
+      "bc570285",
+      "offsec-offers-free-monthly-labs-as-exploit-timelin-16edd2",
+      "offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-"
     ]
   },
   {
@@ -489,6 +629,41 @@ export const news: NewsBrief[] = [
       "article-3d7a3da5",
       "3d7a3da5",
       "red-hat-issues-important-update-for-redis-7-2ef1d5"
+    ]
+  },
+  {
+    "slug": "dps-telecom-netguardian832-g5-c9c057d2",
+    "title": "DPS Telecom NetGuardian832-G5",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 . Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-134590",
+      "CVE-2026-134906",
+      "CVE-2026-134911",
+      "CVE-2026-140328",
+      "CVE-2026-140438",
+      "CVE-2026-140439",
+      "CVE-2026-141678",
+      "CVE-2026-144494",
+      "CVE-2026-144495",
+      "CVE-2026-146742",
+      "CVE-2026-146745",
+      "CVE-2026-146852",
+      "CVE-2026-147462",
+      "CVE-2026-147468",
+      "CVE-2026-147469",
+      "CVE-2026-149190"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "dps-telecom-netguardian832-g5",
+      "article-c9c057d2",
+      "c9c057d2",
+      "dps-telecom-netguardian832-g5-4184a0"
     ]
   },
   {
@@ -9453,158 +9628,6 @@ export const news: NewsBrief[] = [
       "article-36ca46af",
       "36ca46af",
       "usn-9804-1-sudo-vulnerabilities-7e18f0"
-    ]
-  },
-  {
-    "slug": "cisco-fmc-exploited-by-cyclops-blink-backdoor-837026a1",
-    "title": "Cisco FMC Exploited by Cyclops Blink Backdoor",
-    "summary": "Cisco FMC devices were compromised by the Cyclops Blink backdoor, granting attackers privileged access for internal reconnaissance. The flaw stems from missing authentication in the FMC interface, enabling remote code execution and credential theft, and has been actively exploited. Cisco issued an out-of-band patch; operators should update FMC firmware, disable unused services, and monitor traffic for anomalies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Sophos Threat Research",
-    "sourceUrl": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-fmc-exploited-by-cyclops-blink-backdoor",
-      "article-837026a1",
-      "837026a1",
-      "cisco-fmc-exploited-by-cyclops-blink-backdoor-5b29f7"
-    ]
-  },
-  {
-    "slug": "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-686138c8",
-    "title": "GitLab Recommends Immediate Upgrade to 19.6.4/19.5.11/19.4.13",
-    "summary": "GitLab released critical patch versions 19.6.4, 19.5.11, and 19.4.13 for its Community and Enterprise Editions, addressing multiple high-severity vulnerabilities. The update includes fixes for bugs that could lead to unauthorized access or code execution, with CVE references publicly disclosed in the issue tracker. Self-managed installations should upgrade immediately to mitigate exploitation risks, while GitLab.com and Dedicated customers are already protected.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "GitLab Security Releases",
-    "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5",
-      "article-686138c8",
-      "686138c8",
-      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-75b002",
-      "gitlab-recommends-immediate-upgrade-to-19-6-4-19-5-11-19-4-1"
-    ]
-  },
-  {
-    "slug": "new-booba-extortion-group-targets-healthcare-87636856",
-    "title": "New Booba Extortion Group Targets Healthcare",
-    "summary": "Unit 42 reports the Booba Project, a new extortion group targeting medical organizations through ransomware tactics. The group leverages credential theft and encrypted data exfiltration, causing operational downtime and patient data exposure, though no public exploit details are disclosed. Security teams should enforce multi-factor authentication, isolate critical systems, and maintain up-to-date backups to mitigate potential attacks.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-    "publishedAt": "2026-12-14T23:00:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-booba-extortion-group-targets-healthcare",
-      "article-87636856",
-      "87636856",
-      "new-booba-extortion-group-targets-healthcare-e556a0"
-    ]
-  },
-  {
-    "slug": "usn-9803-1-lua-vulnerability-9ab1c208",
-    "title": "USN-9803-1: Lua vulnerability",
-    "summary": "It was discovered that the Lua parser incorrectly handled garbage collection when processing specially crafted Lua scripts. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9803-1",
-    "publishedAt": "2026-12-14T22:04:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9803-1-lua-vulnerability",
-      "article-9ab1c208",
-      "9ab1c208",
-      "usn-9803-1-lua-vulnerability-7e18f4"
-    ]
-  },
-  {
-    "slug": "issue-with-aws-defect-detection-application-edge-c-15c76a81",
-    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
-    "summary": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
-    "publishedAt": "2026-12-14T22:00:47.000Z",
-    "cves": [
-      "CVE-2026-150126",
-      "CVE-2026-150290",
-      "CVE-2026-150291"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "issue-with-aws-defect-detection-application-edge-c",
-      "article-15c76a81",
-      "15c76a81",
-      "issue-with-aws-defect-detection-application-edge-c-170b12",
-      "issue-with-aws-defect-detection-application-edge-cv-portal-a"
-    ]
-  },
-  {
-    "slug": "popup-maker-feed-poisoning-backdoors-wordpress-sit-c64732c5",
-    "title": "Popup Maker Feed Poisoning Backdoors WordPress Sites",
-    "summary": "Hackers poisoned the official notification feed of the Popup Maker WordPress plugin, enabling a supply-chain attack that injects malicious JavaScript into sites. The flaw lets attackers embed scripts that run in the site context, potentially compromising credentials and enabling further payloads. Administrators should update Popup Maker, disable or remove it if unused, and monitor traffic for unexpected script injections.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "publishedAt": "2026-12-14T21:56:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "popup-maker-feed-poisoning-backdoors-wordpress-sit",
-      "article-c64732c5",
-      "c64732c5",
-      "popup-maker-feed-poisoning-backdoors-wordpress-sit-1d2d88",
-      "popup-maker-feed-poisoning-backdoors-wordpress-sites"
-    ]
-  },
-  {
-    "slug": "stormbamboo-spear-phishes-tibetans-using-nepal-flo-b5e116b9",
-    "title": "StormBamboo Spear-Phishes Tibetans Using Nepal Floods",
-    "summary": "StormBamboo, a China-linked threat actor, leveraged the Nepal-Tibet floods to spear-phish Tibetan organizations, embedding malicious attachments that initiate a malware chain. The chain delivers the Sliver C2 implant, enabling remote command and control, data exfiltration, and potential lateral movement within compromised networks. Defenders should block known Sliver domains, update email filters, and conduct user awareness training on disaster-related phishing.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-    "publishedAt": "2026-12-14T20:49:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stormbamboo-spear-phishes-tibetans-using-nepal-flo",
-      "article-b5e116b9",
-      "b5e116b9",
-      "stormbamboo-spear-phishes-tibetans-using-nepal-flo-4ca1dd",
-      "stormbamboo-spear-phishes-tibetans-using-nepal-floods"
-    ]
-  },
-  {
-    "slug": "kazu-ransomware-operator-arrested-in-morocco-e97f18d3",
-    "title": "Kazu Ransomware Operator Arrested in Morocco",
-    "summary": "An alleged key operator of the Kazu ransomware gang was arrested in Morocco following a coordinated effort by U.S. and New Zealand law-enforcement agencies to dismantle the group’s infrastructure. The operation targeted command-and-control servers, payment channels, and distribution networks, disrupting the gang’s ability to deliver ransomware payloads. Law-enforcement agencies recommend monitoring for residual infrastructure and ensuring ransomware defenses remain current.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ransomware-kazu-morocco-arrest",
-    "publishedAt": "2026-12-14T20:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kazu-ransomware-operator-arrested-in-morocco",
-      "article-e97f18d3",
-      "e97f18d3",
-      "kazu-ransomware-operator-arrested-in-morocco-2e09d3"
     ]
   }
 ];
