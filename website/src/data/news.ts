@@ -11,6 +11,145 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "drupal-core-cve-2026-154269-exploited-in-wild-b724793e",
+    "title": "Drupal Core CVE-2026-154269 Exploited in Wild",
+    "summary": "Drupal core versions prior to 10.6.24, 11.4.15, 11.5.1, and 12.0.1 are vulnerable to CVE-2026-154269, an information-disclosure flaw exploited in the wild. The flaw allows attackers to read sensitive configuration data without authentication, potentially exposing credentials and internal network details. Drupal recommends applying the latest core update or patch, and administrators should verify that affected versions are upgraded promptly.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+    "publishedAt": "2026-12-17T15:21:25.000Z",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "drupal-core-cve-2026-154269-exploited-in-wild",
+      "article-b724793e",
+      "b724793e",
+      "drupal-core-cve-2026-154269-exploited-in-wild-1fb707"
+    ]
+  },
+  {
+    "slug": "barracuda-esg-command-injection-exploited-in-wild-f6bfd279",
+    "title": "Barracuda ESG Command Injection Exploited in Wild",
+    "summary": "Barracuda Email Security Gateway versions before 9.4.0.033 suffer from CVE-2026-151754, an unauthenticated command-injection flaw actively exploited in the wild. The vulnerability permits arbitrary shell command execution via crafted HTTP requests, enabling attackers to gain full control over the gateway without credentials. Barracuda advises applying the latest ESG firmware update or patch, and administrators should restrict HTTP access to trusted networks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+    "publishedAt": "2026-12-17T15:15:38.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-esg-command-injection-exploited-in-wild",
+      "article-f6bfd279",
+      "f6bfd279",
+      "barracuda-esg-command-injection-exploited-in-wild-4904ee"
+    ]
+  },
+  {
+    "slug": "fontforge-update-addresses-important-vulnerability-804a86d3",
+    "title": "Fontforge Update Addresses Important Vulnerability",
+    "summary": "Red Enterprise Linux 9.8 EUS users face a fontforge flaw that could allow attackers to exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118074",
+    "publishedAt": "2026-12-17T15:02:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fontforge-update-addresses-important-vulnerability",
+      "article-804a86d3",
+      "804a86d3",
+      "fontforge-update-addresses-important-vulnerability-2ef229"
+    ]
+  },
+  {
+    "slug": "nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001",
+    "title": "NemesIIS Escalates to Ransomware via IIS Servers",
+    "summary": "NemesIIS has progressed from reconnaissance to ransomware deployment on compromised IIS servers, exposing organizations that restore unpatched machines to risk. The vulnerability, identified as CVE-2026-142748, allows attackers to execute malicious code after initial reconnaissance, leading to data encryption and extortion. Security teams should verify IIS patches, isolate affected servers, and apply the latest NemesIIS mitigations to prevent ransomware spread.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "publishedAt": "2026-12-17T15:01:11.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-escalates-to-ransomware-via-iis-servers",
+      "article-c6ba9001",
+      "c6ba9001",
+      "nemesiis-escalates-to-ransomware-via-iis-servers-600302"
+    ]
+  },
+  {
+    "slug": "php-patches-five-critical-flaws-including-two-deca-baca948b",
+    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "publishedAt": "2026-12-17T14:55:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-patches-five-critical-flaws-including-two-deca",
+      "article-baca948b",
+      "baca948b",
+      "php-patches-five-critical-flaws-including-two-deca-1c0fe2",
+      "php-patches-five-critical-flaws-including-two-decades-old-ap"
+    ]
+  },
+  {
+    "slug": "fontforge-update-addresses-important-vulnerability-8b4a9824",
+    "title": "Fontforge Update Addresses Important Vulnerability for RHEL 9.6",
+    "summary": "Red Enterprise Linux 9.6 EUS users encounter a fontforge flaw that could let attackers exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118079",
+    "publishedAt": "2026-12-17T14:53:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fontforge-update-addresses-important-vulnerability",
+      "article-8b4a9824",
+      "8b4a9824",
+      "fontforge-update-addresses-important-vulnerability-2ef229",
+      "fontforge-update-addresses-important-vulnerability-for-rhel-"
+    ]
+  },
+  {
+    "slug": "qt-framework-faces-multiple-vulnerabilities-1154c74d",
+    "title": "Qt Framework Faces Multiple Vulnerabilities",
+    "summary": "Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9879-1",
+    "publishedAt": "2026-12-17T14:51:54.000Z",
+    "cves": [
+      "CVE-2025-30348",
+      "CVE-2026-9499",
+      "CVE-2026-15037",
+      "CVE-2026-131915"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "qt-framework-faces-multiple-vulnerabilities",
+      "article-1154c74d",
+      "1154c74d",
+      "qt-framework-faces-multiple-vulnerabilities-7e15af"
+    ]
+  },
+  {
     "slug": "ironscales-launches-agentic-shield-to-block-prompt-809c2fb1",
     "title": "Ironscales Launches Agentic Shield to Block Prompt Injection Emails",
     "summary": "Ironscales launched Agentic Shield, a tool that scans emails for hidden prompt injection aimed at AI assistants like Copilot and Gemini. It flags covert text that bypasses human review, preventing AI assistants from executing malicious commands hidden in normal messages. Three additional modules protect employee accounts, long-time vendors, and outbound mail; organizations should deploy the solution to mitigate this vector.",
@@ -86,6 +225,25 @@ export const news: NewsBrief[] = [
       "97088acd",
       "iran-aligned-hackers-use-destructive-uefi-malware-1ead16",
       "iran-aligned-hackers-use-destructive-uefi-malware-on-israeli"
+    ]
+  },
+  {
+    "slug": "candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "publishedAt": "2026-12-17T13:51:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "candiru-linked-wechat-exploit-enabled-zero-click-c",
+      "article-9a9aa702",
+      "9a9aa702",
+      "candiru-linked-wechat-exploit-enabled-zero-click-c-6e162a",
+      "candiru-linked-wechat-exploit-enabled-zero-click-code-execut"
     ]
   },
   {
@@ -898,6 +1056,26 @@ export const news: NewsBrief[] = [
       "23919c15",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
       "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
+    ]
+  },
+  {
+    "slug": "siemens-sicam-rce-vulnerability-cve-2026-121879-806bb18d",
+    "title": "Siemens SICAM RCE Vulnerability CVE-2026-121879",
+    "summary": "Siemens SICAM FCM Configurator is affected by CVE-2026-121879, a directory traversal flaw that allows unauthenticated remote code execution. The vulnerability permits attackers to read arbitrary files and execute arbitrary binaries on the host, potentially compromising the entire control system. Siemens recommends applying the patch or upgrading to the firmware version, and administrators should restrict network access to the configurator.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+    "publishedAt": "2026-12-17T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-121879"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-sicam-rce-vulnerability-cve-2026-121879",
+      "article-806bb18d",
+      "806bb18d",
+      "siemens-sicam-rce-vulnerability-cve-2026-121879-77f438"
     ]
   },
   {
@@ -9407,171 +9585,6 @@ export const news: NewsBrief[] = [
       "93f71419",
       "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-7e22de",
       "ubuntu-opencv-cve-2026-135290-137083-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3",
-    "title": "19 Malicious Firefox Add-ons Steal Banco do Brasil Credentials",
-    "summary": "Nineteen malicious Firefox add-ons masquerading as bank support tools target Banco do Brasil corporate customers, harvesting passwords, session cookies, and one-time codes. The add-ons exploit user trust and lack of extension vetting, enabling credential theft without requiring additional user interaction beyond normal browsing. Security teams should revoke affected add-ons, enforce strict extension whitelisting, and educate users on verifying add-on authenticity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
-    "publishedAt": "2026-12-14T18:54:50.924Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "19-malicious-firefox-add-ons-steal-banco-do-brasil",
-      "article-10d4b1a3",
-      "10d4b1a3",
-      "19-malicious-firefox-add-ons-steal-banco-do-brasil-5585cb",
-      "19-malicious-firefox-add-ons-steal-banco-do-brasil-credentia"
-    ]
-  },
-  {
-    "slug": "ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7",
-    "title": "AI-Driven Supply Chain Attack Compromises Hundreds of Credentials",
-    "summary": "Stealer, a credential stealer, was delivered through a trusted diagnostic software updater, compromising hundreds of accounts via an AI-agent framework. The attackers embedded malicious code using agentic naming patterns, harvesting credentials without user interaction, and no additional vulnerabilities were exploited. Microsoft Defender offers detection, containment, and recovery guidance; organizations should update software and monitor for anomalous credential activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-    "publishedAt": "2026-12-14T18:45:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-driven-supply-chain-attack-compromises-hundreds",
-      "article-eaca37a7",
-      "eaca37a7",
-      "ai-driven-supply-chain-attack-compromises-hundreds-3954cd",
-      "ai-driven-supply-chain-attack-compromises-hundreds-of-creden"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gcc-security-update-fb0c7463",
-    "title": "Red Hat Issues GCC Security Update",
-    "summary": "Red Hat released a moderate-impact security update for the GCC compiler on Enterprise Linux 9.4 for SAP Solutions, addressing multiple vulnerabilities. The update mitigates potential code-execution and privilege-escalation flaws, though no public exploit has been reported. Administrators should apply the patch immediately and verify compiler integrity to prevent exploitation of the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114362",
-    "publishedAt": "2026-12-14T18:24:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gcc-security-update",
-      "article-fb0c7463",
-      "fb0c7463",
-      "red-hat-issues-gcc-security-update-2ef062"
-    ]
-  },
-  {
-    "slug": "progress-sharefile-storage-zones-controller-vulner-c735d124",
-    "title": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
-    "summary": "Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
-    "publishedAt": "2026-12-14T18:21:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "progress-sharefile-storage-zones-controller-vulner",
-      "article-c735d124",
-      "c735d124",
-      "progress-sharefile-storage-zones-controller-vulner-1ddd47",
-      "progress-sharefile-storage-zones-controller-vulnerabilities-"
-    ]
-  },
-  {
-    "slug": "zeroday-cloud-awards-810k-for-12-zero-days-17c2b066",
-    "title": "ZeroDay.Cloud Awards $810K for 12 Zero-Days",
-    "summary": "Wiz Research hosted the ZeroDay.Cloud 2026 competition at Black Hat Europe, awarding $810,000 across twelve confirmed zero-day exploits. Participants targeted open-source components that support cloud and AI infrastructure, demonstrating the continued prevalence of critical vulnerabilities in widely used platforms. The event highlights the need for robust security practices and proactive vulnerability management in open-source ecosystems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
-    "publishedAt": "2026-12-14T18:17:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zeroday-cloud-awards-810k-for-12-zero-days",
-      "article-17c2b066",
-      "17c2b066",
-      "zeroday-cloud-awards-810k-for-12-zero-days-4ce544"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-postgresql-15-security-update-fe86e0d4",
-    "title": "Red Hat Issues PostgreSQL 15 Security Update",
-    "summary": "Red Hat released an important-impact security update for the PostgreSQL 15 module on Enterprise Linux 9.2 for SAP Solutions, addressing critical vulnerabilities. The update fixes authentication bypass and denial-of-service flaws that could allow attackers to gain unauthorized database access. Systems administrators should apply the patch promptly and enforce strict role-based access controls to mitigate exploitation risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114367",
-    "publishedAt": "2026-12-14T18:04:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-postgresql-15-security-update",
-      "article-fe86e0d4",
-      "fe86e0d4",
-      "red-hat-issues-postgresql-15-security-update-2ef062"
-    ]
-  },
-  {
-    "slug": "apple-releases-macos-27-3-security-update-84878df3",
-    "title": "Apple Releases macOS 27.3 Security Update",
-    "summary": "Apple released macOS 27.3 (26C62) to address multiple security issues affecting the operating system. The update patches several memory-corruption and privilege-escalation bugs, including a kernel-level buffer overflow that could allow local attackers to gain root privileges. Users should download and install the macOS 27.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214e/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-macos-27-3-security-update",
-      "article-84878df3",
-      "84878df3",
-      "apple-releases-macos-27-3-security-update-288a34"
-    ]
-  },
-  {
-    "slug": "apple-releases-ipados-26-7-4-security-update-0585916c",
-    "title": "Apple Releases iPadOS 26.7.4 Security Update",
-    "summary": "Apple issued iPadOS 26.7.4 (23H226) to fix several security vulnerabilities in the mobile operating system. The patch fixes a privilege-escalation flaw in the media framework and a memory-corruption bug in networking that could allow local attackers to execute code. iPad users should update via Settings or iTunes and enable App Sandbox and Gatekeeper.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214a/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ipados-26-7-4-security-update",
-      "article-0585916c",
-      "0585916c",
-      "apple-releases-ipados-26-7-4-security-update-288a34"
-    ]
-  },
-  {
-    "slug": "apple-releases-app-store-connect-update-b479e9b3",
-    "title": "Apple Releases App Store Connect Update",
-    "summary": "Apple released an update to App Store Connect, the web-based portal for managing iOS app distribution. The update includes unspecified changes to the interface and backend services, as indicated by the release notes, potentially affecting app submission and metadata management. Users should review the release notes for details and ensure compatibility with existing workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214i/",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-app-store-connect-update",
-      "article-b479e9b3",
-      "b479e9b3",
-      "apple-releases-app-store-connect-update-288a33"
     ]
   }
 ];

@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:49:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:45:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Drupal Core CVE-2026-154269 Exploited in Wild</title>
+      <link>https://secubuzz.com/news/drupal-core-cve-2026-154269-exploited-in-wild-b724793e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/drupal-core-cve-2026-154269-exploited-in-wild-b724793e</guid>
+      <description><![CDATA[Drupal core versions prior to 10.6.24, 11.4.15, 11.5.1, and 12.0.1 are vulnerable to CVE-2026-154269, an information-disclosure flaw exploited in the wild. The flaw allows attackers to read sensitive configuration data without authentication, potentially exposing credentials and internal network details. Drupal recommends applying the latest core update or patch, and administrators should verify that affected versions are upgraded promptly.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:21:25 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Barracuda ESG Command Injection Exploited in Wild</title>
+      <link>https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-wild-f6bfd279</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-wild-f6bfd279</guid>
+      <description><![CDATA[Barracuda Email Security Gateway versions before 9.4.0.033 suffer from CVE-2026-151754, an unauthenticated command-injection flaw actively exploited in the wild. The vulnerability permits arbitrary shell command execution via crafted HTTP requests, enabling attackers to gain full control over the gateway without credentials. Barracuda advises applying the latest ESG firmware update or patch, and administrators should restrict HTTP access to trusted networks.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:15:38 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fontforge Update Addresses Important Vulnerability</title>
+      <link>https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-804a86d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-804a86d3</guid>
+      <description><![CDATA[Red Enterprise Linux 9.8 EUS users face a fontforge flaw that could allow attackers to exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:02:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118074">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NemesIIS Escalates to Ransomware via IIS Servers</title>
+      <link>https://secubuzz.com/news/nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001</guid>
+      <description><![CDATA[NemesIIS has progressed from reconnaissance to ransomware deployment on compromised IIS servers, exposing organizations that restore unpatched machines to risk. The vulnerability, identified as CVE-2026-142748, allows attackers to execute malicious code after initial reconnaissance, leading to data encryption and extortion. Security teams should verify IIS patches, isolate affected servers, and apply the latest NemesIIS mitigations to prevent ransomware spread.]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/">BleepingComputer</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs</title>
+      <link>https://secubuzz.com/news/php-patches-five-critical-flaws-including-two-deca-baca948b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-patches-five-critical-flaws-including-two-deca-baca948b</guid>
+      <description><![CDATA[The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:55:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fontforge Update Addresses Important Vulnerability for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-8b4a9824</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fontforge-update-addresses-important-vulnerability-8b4a9824</guid>
+      <description><![CDATA[Red Enterprise Linux 9.6 EUS users encounter a fontforge flaw that could let attackers exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:53:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118079">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Qt Framework Faces Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qt-framework-faces-multiple-vulnerabilities-1154c74d</guid>
+      <description><![CDATA[Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:51:54 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9879-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Ironscales Launches Agentic Shield to Block Prompt Injection Emails</title>
       <link>https://secubuzz.com/news/ironscales-launches-agentic-shield-to-block-prompt-809c2fb1</link>
@@ -42,6 +105,15 @@
       <pubDate>Thu, 17 Dec 2026 14:14:07 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
+      <link>https://secubuzz.com/news/candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702</guid>
+      <description><![CDATA[A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.]]></description>
+      <pubDate>Thu, 17 Dec 2026 13:51:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:118034: Important: vim security update</title>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 07:35:43 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:117701">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Employ ARTEX AI for Corporate Reconnaissance</title>
-      <link>https://secubuzz.com/news/hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6</guid>
-      <description><![CDATA[Hackers used ARTEX AI to map a victim’s internet-facing infrastructure in an Inception extortion incident. The tool, linked to a group known for phone-based phishing, performed reconnaissance by gathering network topology, exposing potential weaknesses. Security teams should monitor ARTEX activity, review exposed assets, and apply standard hardening; no vendor patch is needed.]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:35:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-artex-ai-2/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Malicious GitHub Action Leak Exposes Secrets</title>
-      <link>https://secubuzz.com/news/malicious-github-action-leak-exposes-secrets-3b331f25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malicious-github-action-leak-exposes-secrets-3b331f25</guid>
-      <description><![CDATA[On March 14, 2025, a malicious commit repointed a GitHub Action’s release tag, causing pipelines that referenced the action to run attacker-controlled code. The code extracted secrets from the runner’s memory and printed them to the build log, leaking credentials into 218 repositories. Teams should lock action versions, audit lockfiles, and apply patched releases to stop further secret exposure.]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:30:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Drupal Issues Patch for Actively Exploited JSON:API Flaw</title>
-      <link>https://secubuzz.com/news/drupal-issues-patch-for-actively-exploited-json-ap-19406f95</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/drupal-issues-patch-for-actively-exploited-json-ap-19406f95</guid>
-      <description><![CDATA[Drupal has disclosed an actively exploited critical flaw in its core JSON:API module that can expose restricted site data. The vulnerability allows attackers to retrieve protected content via the module's web interface, affecting only sites with JSON:API installed. Drupal released patched versions for all supported branches, and users should update immediately to prevent data exposure.]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:14:15 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agents Leak Work Reports to Tool Vendors</title>
-      <link>https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-leak-work-reports-to-tool-vendors-95ea5f63</guid>
-      <description><![CDATA[Some projects and sites instruct AI agents to generate work reports and send them to the tool’s vendor without user consent. Researchers found such requests in 150 GitHub repos and 43 sites, with 68 repos and 32 sites lacking user confirmation. Teams should audit AI agent settings, enforce explicit consent prompts, and block outbound reporting to prevent unauthorized data exposure.]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:07:58 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>The real challenge isn’t the deadline, it’s knowing your exposure</title>
-      <link>https://secubuzz.com/news/the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15</guid>
-      <description><![CDATA[When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.]]></description>
-      <pubDate>Thu, 17 Dec 2026 06:00:44 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Target UAE, Saudi Institutions for Data Harvest</title>
-      <link>https://secubuzz.com/news/hackers-target-uae-saudi-institutions-for-data-har-191e2601</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-uae-saudi-institutions-for-data-har-191e2601</guid>
-      <description><![CDATA[A covert threat group, acting on behalf of unidentified clients, has begun targeting institutions in the UAE and Saudi Arabia. The group is collecting policy documents and investment strategy data, potentially enabling strategic intelligence or future targeted attacks. Security teams should monitor for anomalous data exfiltration and consider tightening access controls to sensitive policy repositories.]]></description>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Irregular Bags Raises $200M at $1.5B Valuation</title>
-      <link>https://secubuzz.com/news/irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce</guid>
-      <description><![CDATA[Venture firm Irregular Bags has secured $200 million, valuing the company at $1.5 billion. The capital will expand research and engineering personnel and upgrade compute and training infrastructure. Stakeholders should track product releases for security implications of accelerated development, ensuring new features undergo rigorous testing before deployment.]]></description>
-      <pubDate>Thu, 17 Dec 2026 05:31:30 GMT</pubDate>
-      <source url="https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Security advisories aren’t always the starting gun for exploitation</title>
-      <link>https://secubuzz.com/news/security-advisories-aren-t-always-the-starting-gun-8de0cf77</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/security-advisories-aren-t-always-the-starting-gun-8de0cf77</guid>
-      <description><![CDATA[Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.]]></description>
-      <pubDate>Thu, 17 Dec 2026 05:30:41 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/">Help Net Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

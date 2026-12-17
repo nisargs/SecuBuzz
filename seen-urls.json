@@ -10457,5 +10457,14 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
   "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
   "https://access.redhat.com/errata/RHSA-2026:117818",
-  "https://access.redhat.com/errata/RHSA-2026:117817"
+  "https://access.redhat.com/errata/RHSA-2026:117817",
+  "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+  "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+  "https://access.redhat.com/errata/RHSA-2026:118074",
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+  "https://access.redhat.com/errata/RHSA-2026:118079",
+  "https://ubuntu.com/security/notices/USN-9879-1",
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
 ]
