@@ -88,6 +88,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9870-1-cookie-signature-vulnerability-a7380beb",
+    "title": "USN-9870-1: cookie-signature vulnerability",
+    "summary": "It was discovered that cookie-signature did not compare signatures in constant time when verifying signed cookies. A remote attacker could possibly use this issue to conduct a timing attack and forge signed cookies.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9870-1",
+    "publishedAt": "2026-12-16T23:44:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9870-1-cookie-signature-vulnerability",
+      "article-a7380beb",
+      "a7380beb",
+      "usn-9870-1-cookie-signature-vulnerability-7e15d1"
+    ]
+  },
+  {
+    "slug": "usn-9869-1-nvi-vulnerability-503e83fb",
+    "title": "USN-9869-1: nvi vulnerability",
+    "summary": "It was discovered that nvi incorrectly handled compiling certain large regular expressions on 32-bit systems. An attacker could possibly use this issue to cause nvi to crash, resulting in a denial of service, or execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9869-1",
+    "publishedAt": "2026-12-16T23:44:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9869-1-nvi-vulnerability",
+      "article-503e83fb",
+      "503e83fb",
+      "usn-9869-1-nvi-vulnerability-7e1623"
+    ]
+  },
+  {
     "slug": "cve-2026-149930-command-injection-through-alias-ar-840fdc2c",
     "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
     "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
@@ -2038,6 +2074,43 @@ export const news: NewsBrief[] = [
       "c646a911",
       "cisa-expands-known-exploited-vulnerabilities-catal-489730",
       "cisa-expands-known-exploited-vulnerabilities-catalog"
+    ]
+  },
+  {
+    "slug": "chrome-update-addresses-236-security-flaws-138a5722",
+    "title": "Chrome Update Addresses 236 Security Flaws",
+    "summary": "Google released a Chrome update that fixes 236 security flaws, including 22 critical ones that could let attackers run malicious code from compromised sites. The patch covers memory corruption, privilege escalation, and other vulnerabilities that advanced threat actors could exploit. Users should update Chrome immediately to mitigate known exploitation attempts.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
+    "publishedAt": "2026-12-16T11:53:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-update-addresses-236-security-flaws",
+      "article-138a5722",
+      "138a5722",
+      "chrome-update-addresses-236-security-flaws-2d9989"
+    ]
+  },
+  {
+    "slug": "aurascape-launches-zero-bypass-ai-security-platfor-276bef40",
+    "title": "Aurascape Launches Zero Bypass AI Security Platform",
+    "summary": "Aurascape unveiled its Zero Bypass AI Security Platform, designed to prevent any user or AI agent from evading enterprise AI security policies. The platform secures AI applications and agents, and Aurascape announced a $55 million Series B round led by Seligman Ventures. Total funding now exceeds $55 million, with continued investment from Mayfield, Menlo Ventures, Celesta, and CrossPoint Capital.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+    "publishedAt": "2026-12-16T11:46:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aurascape-launches-zero-bypass-ai-security-platfor",
+      "article-276bef40",
+      "276bef40",
+      "aurascape-launches-zero-bypass-ai-security-platfor-34afbb",
+      "aurascape-launches-zero-bypass-ai-security-platform"
     ]
   },
   {
@@ -6068,6 +6141,49 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "advance-care-ip-nurse-call-system-missing-auth-vul-71c284f0",
+    "title": "Advance Care IP Nurse Call System Missing Auth Vulnerability",
+    "summary": "A missing authorization flaw in the Advance Care IP Nurse Call System web interface lets unauthenticated attackers modify device settings. CVE-2026-146700 carries a CVSS score of 5.3 and could affect healthcare infrastructure in Australia, New Zealand, Singapore, and Canada. Advance Care has issued patches for all affected firmware; administrators should apply updates immediately to block unauthorized configuration changes.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-146700"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "advance-care-ip-nurse-call-system-missing-auth-vul",
+      "article-71c284f0",
+      "71c284f0",
+      "advance-care-ip-nurse-call-system-missing-auth-vul-4b3d48",
+      "advance-care-ip-nurse-call-system-missing-auth-vulnerability"
+    ]
+  },
+  {
+    "slug": "siemens-simatic-s7-plc-web-server-request-smugglin-238989c2",
+    "title": "Siemens SIMATIC S7 PLC Web Server Request Smuggling Vulnerabilities",
+    "summary": "Siemens SIMATIC S7-1500 PLCs have two HTTP request smuggling flaws in their web server that let unauthenticated attackers desynchronize requests behind an intermediate HTTP proxy. The flaws, CVE-2026-64978 and CVE-2026-64979, can compromise confidentiality and integrity of affected systems. Siemens released updated firmware for all affected models and advises applying the latest versions or mitigations if updates are not yet available.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-64978",
+      "CVE-2026-64979"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-simatic-s7-plc-web-server-request-smugglin",
+      "article-238989c2",
+      "238989c2",
+      "siemens-simatic-s7-plc-web-server-request-smugglin-418f15",
+      "siemens-simatic-s7-plc-web-server-request-smuggling-vulnerab"
+    ]
+  },
+  {
     "slug": "siemens-plant-simulation-vulnerabilities-enable-ar-01409b55",
     "title": "Siemens Plant Simulation Vulnerabilities Enable Arbitrary Code Execution",
     "summary": "Siemens Tecnomatix Plant Simulation V2504 and V2606 have two file parsing flaws that trigger when processing SPP files, causing crashes or execution. The flaws stem from an integer overflow and signed-to-unsigned conversion error, rated CVSS 7.8, and can be triggered by malicious SPP files without user interaction. Siemens released updated versions; security teams should upgrade immediately to mitigate the vulnerabilities.",
@@ -9497,115 +9613,6 @@ export const news: NewsBrief[] = [
       "c842bc31",
       "job-seekers-avoid-questions-that-shield-them-from-6f3ec6",
       "job-seekers-avoid-questions-that-shield-them-from-scams"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113940-important-xorg-x11-server-securit-c7f626d4",
-    "title": "RHSA-2026:113940: Important: xorg-x11-server security update",
-    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113940",
-    "publishedAt": "2026-12-14T05:56:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113940-important-xorg-x11-server-securit",
-      "article-c7f626d4",
-      "c7f626d4",
-      "rhsa-2026-113940-important-xorg-x11-server-securit-2ef004",
-      "rhsa-2026-113940-important-xorg-x11-server-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113971-important-openssh-security-update-d8be0342",
-    "title": "RHSA-2026:113971: Important: openssh security update",
-    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113971",
-    "publishedAt": "2026-12-14T05:55:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113971-important-openssh-security-update",
-      "article-d8be0342",
-      "d8be0342",
-      "rhsa-2026-113971-important-openssh-security-update-2ef005"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-rpm-security-update-8a28db84",
-    "title": "Red Hat Issues Moderate rpm Security Update",
-    "summary": "Red Hat released a moderate-severity rpm update for RHEL 8.8, targeting the package manager component. The update addresses memory corruption and integer overflow bugs, with CVSS scores up to 7.5, potentially allowing local privilege escalation. Administrators should apply the rpm update promptly and immediately monitor for any anomalous system behavior.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113935",
-    "publishedAt": "2026-12-14T05:53:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-rpm-security-update",
-      "article-8a28db84",
-      "8a28db84",
-      "red-hat-issues-moderate-rpm-security-update-2ef004"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-low-severity-gnupg2-update-477ced2d",
-    "title": "Red Hat Releases Low-Severity gnupg2 Update",
-    "summary": "Red Hat issued a low-severity update for gnupg2 on RHEL 9, addressing multiple security bugs. The vulnerabilities involve improper input validation and memory handling, with CVSS scores ranging from 4.0 to 5.0, and pose limited risk without privileged access. Customers should apply the update immediately and verify that gnupg2 functions correctly after installation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113965",
-    "publishedAt": "2026-12-14T05:51:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-low-severity-gnupg2-update",
-      "article-477ced2d",
-      "477ced2d",
-      "red-hat-releases-low-severity-gnupg2-update-2ef005"
-    ]
-  },
-  {
-    "slug": "python-dns-security-update-for-rhel-9-79835003",
-    "title": "Python-dns Security Update for RHEL 9",
-    "summary": "Red Hat released a python-dns security update for RHEL 9. The update fixes several vulnerabilities rated Important, potentially preventing denial of service and other exploitation vectors, and mitigate potential denial-of-service attacks on DNS resolvers. System administrators should install the update via the RHEL package manager to maintain DNS service integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113961",
-    "publishedAt": "2026-12-14T05:47:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "python-dns-security-update-for-rhel-9",
-      "article-79835003",
-      "79835003",
-      "python-dns-security-update-for-rhel-9-2ef004"
-    ]
-  },
-  {
-    "slug": "podman-security-update-for-rhel-10-2-31fec5a0",
-    "title": "Podman Security Update for RHEL 10.2",
-    "summary": "Red Hat released a podman security update for RHEL 10.2 Extended Update Support. The update addresses multiple vulnerabilities rated Important, though specific CVE identifiers are not listed; the fix mitigates potential privilege escalation and remote code execution risks. Administrators should apply the update immediately via the standard RHEL package manager to secure podman instances.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113953",
-    "publishedAt": "2026-12-14T05:35:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "podman-security-update-for-rhel-10-2",
-      "article-31fec5a0",
-      "31fec5a0",
-      "podman-security-update-for-rhel-10-2-2ef004"
     ]
   }
 ];
