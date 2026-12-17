@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a",
+    "title": "Cisco Firewalls Vulnerable to Remote Code Execution",
+    "summary": "CVE-2026-131524 exposes a remote code execution flaw in Cisco ASA and FTD firewalls, enabling root access. The flaw stems from improper input validation in the firewall's configuration parser, enabling arbitrary code execution; exploits are publicly available and observed in the wild. Cisco released a patch on 17 December 2026; administrators should apply it immediately to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "publishedAt": "2026-12-17T10:37:49.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-firewalls-vulnerable-to-remote-code-executio",
+      "article-2773db3a",
+      "2773db3a",
+      "cisco-firewalls-vulnerable-to-remote-code-executio-2aa5d6",
+      "cisco-firewalls-vulnerable-to-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "ghostbroker-android-malware-uses-133-exploits-to-r-33514b29",
+    "title": "GhostBroker Android Malware Uses 133 Exploits to Root Devices",
+    "summary": "GhostBroker, an Android malware distributed via a fraudulent investment platform, bundles over 100 exploits to root devices. The malware exploits a mix of known and zero-day Android OS vulnerabilities, granting attackers full system control without user interaction. Security teams should update device firmware, enforce app vetting, and monitor for suspicious installation patterns to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "publishedAt": "2026-12-17T10:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghostbroker-android-malware-uses-133-exploits-to-r",
+      "article-33514b29",
+      "33514b29",
+      "ghostbroker-android-malware-uses-133-exploits-to-r-7c1060",
+      "ghostbroker-android-malware-uses-133-exploits-to-root-device"
+    ]
+  },
+  {
     "slug": "emperador-ransomware-demands-10m-threatens-data-le-1f43e897",
     "title": "Emperador Ransomware Demands $10M, Threatens Data Leak",
     "summary": "Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.",
@@ -1518,6 +1558,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115488-important-red-hat-jboss-web-serve-9ccfbce5",
+    "title": "RHSA-2026:115488: Important: Red Hat JBoss Web Server 6.3.0 release and security update",
+    "summary": "Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115488",
+    "publishedAt": "2026-12-16T16:19:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115488-important-red-hat-jboss-web-serve",
+      "article-9ccfbce5",
+      "9ccfbce5",
+      "rhsa-2026-115488-important-red-hat-jboss-web-serve-2ef0db",
+      "rhsa-2026-115488-important-red-hat-jboss-web-server-6-3-0-re"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115493-important-red-hat-jboss-web-serve-21736155",
+    "title": "RHSA-2026:115493: Important: Red Hat JBoss Web Server 6.3.0 release and security update",
+    "summary": "Red Hat JBoss Web Server 6.3.0 zip release is now available for Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9, Red Hat Enterprise Linux 10, and Windows Server. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115493",
+    "publishedAt": "2026-12-16T16:14:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115493-important-red-hat-jboss-web-serve",
+      "article-21736155",
+      "21736155",
+      "rhsa-2026-115493-important-red-hat-jboss-web-serve-2ef0db",
+      "rhsa-2026-115493-important-red-hat-jboss-web-server-6-3-0-re"
+    ]
+  },
+  {
     "slug": "rhsa-2026-117012-important-kernel-security-bug-fix-41cdd56a",
     "title": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
     "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1814,6 +1892,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "thunderbird-update-addresses-multiple-security-fla-40f09ef7",
+    "title": "Thunderbird Update Addresses Multiple Security Flaws",
+    "summary": "Red Hat released a security update for Thunderbird on Enterprise Linux 8, correcting multiple vulnerabilities that could affect the email client. The patch addresses unspecified flaws with a CVSS base score listed in the CVE references, and no active exploitation has been observed. Administrators should install the update promptly, following Red Hat’s guidance, to maintain secure email operations.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116833",
+    "publishedAt": "2026-12-16T15:29:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thunderbird-update-addresses-multiple-security-fla",
+      "article-40f09ef7",
+      "40f09ef7",
+      "thunderbird-update-addresses-multiple-security-fla-2ef15e",
+      "thunderbird-update-addresses-multiple-security-flaws"
+    ]
+  },
+  {
     "slug": "linux-kernel-file-lock-vulnerability-enables-local-0dab97cc",
     "title": "Linux Kernel File Lock Vulnerability Enables Local DoS",
     "summary": "A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.",
@@ -1856,6 +1953,25 @@ export const news: NewsBrief[] = [
       "article-885ff0f7",
       "885ff0f7",
       "cisa-alerts-vmware-vcenter-server-exploitation-70e4b3"
+    ]
+  },
+  {
+    "slug": "openshift-4-21-47-releases-bug-fixes-and-security-98b05d28",
+    "title": "OpenShift 4.21.47 Releases Bug Fixes and Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.21.47, addressing multiple bugs and security issues affecting container orchestration services. The update mitigates unspecified vulnerabilities with a CVSS base score listed in the CVE references, but no public exploit has been reported. Security teams should apply the 4.21.47 update immediately, following Red Hat’s installation guidance, to ensure container workloads remain protected.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115044",
+    "publishedAt": "2026-12-16T15:27:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openshift-4-21-47-releases-bug-fixes-and-security",
+      "article-98b05d28",
+      "98b05d28",
+      "openshift-4-21-47-releases-bug-fixes-and-security-2ef0cb",
+      "openshift-4-21-47-releases-bug-fixes-and-security-update"
     ]
   },
   {
@@ -9456,140 +9572,6 @@ export const news: NewsBrief[] = [
       "article-26c0982d",
       "26c0982d",
       "moroccan-arrest-targets-kazu-ransomware-operator-3fb2aa"
-    ]
-  },
-  {
-    "slug": "usn-9798-1-wavpack-vulnerabilities-ffc36e65",
-    "title": "USN-9798-1: WavPack vulnerabilities",
-    "summary": "If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9798-1",
-    "publishedAt": "2026-12-14T14:24:43.000Z",
-    "cves": [
-      "CVE-2021-44269",
-      "CVE-2022-2476"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9798-1-wavpack-vulnerabilities",
-      "article-ffc36e65",
-      "ffc36e65",
-      "usn-9798-1-wavpack-vulnerabilities-7e22e1"
-    ]
-  },
-  {
-    "slug": "usn-9796-1-nginx-vulnerabilities-a934832c",
-    "title": "USN-9796-1: nginx vulnerabilities",
-    "summary": "This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in use when processing certain subrequests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-141132) It was discovered that nginx incorrectly handled file paths built from variables in certain configurations.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9796-1",
-    "publishedAt": "2026-12-14T14:24:27.000Z",
-    "cves": [
-      "CVE-2026-132779",
-      "CVE-2026-141132",
-      "CVE-2026-137663",
-      "CVE-2026-141128",
-      "CVE-2026-141133",
-      "CVE-2026-141138"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9796-1-nginx-vulnerabilities",
-      "article-a934832c",
-      "a934832c",
-      "usn-9796-1-nginx-vulnerabilities-7e22e9"
-    ]
-  },
-  {
-    "slug": "ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5",
-    "title": "SSA Disconnects State Unemployment Systems to Contain Cyberattacks",
-    "summary": "In early 2024, the Social Security Administration severed connections to state unemployment systems to stop ongoing cyberattacks. The action isolated compromised networks exploited by attackers, reducing cross-domain risk and protecting claimant data. SSA will restore secure links after verifying integrity, coordinating with federal teams, and monitoring traffic for full recovery.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-    "publishedAt": "2026-12-14T14:24:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
-      }
-    ],
-    "aliases": [
-      "ssa-disconnects-state-unemployment-systems-to-cont",
-      "article-2ee7e9c5",
-      "2ee7e9c5",
-      "ssa-disconnects-state-unemployment-systems-to-cont-2b1bfb",
-      "ssa-disconnects-state-unemployment-systems-to-contain-cybera"
-    ]
-  },
-  {
-    "slug": "puppet-vulnerabilities-expose-credentials-and-enab-3f1a4697",
-    "title": "Puppet Vulnerabilities Expose Credentials and Enable RCE",
-    "summary": "Puppet software has two critical flaws that expose HTTP credentials and enable arbitrary code execution on the Puppet Server. CVE-2021-27023 forwards credentials during redirects to external hosts, while CVE-2026-115731 lets trusted agent certificates trigger code execution, affecting Ubuntu 18.04-22.04 LTS. Ubuntu patches are available; administrators should upgrade Puppet to the latest version and verify redirect handling to mitigate credential leakage.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9797-1",
-    "publishedAt": "2026-12-14T14:23:56.000Z",
-    "cves": [
-      "CVE-2021-27023",
-      "CVE-2026-115731"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "puppet-vulnerabilities-expose-credentials-and-enab",
-      "article-3f1a4697",
-      "3f1a4697",
-      "puppet-vulnerabilities-expose-credentials-and-enab-7e22e5",
-      "puppet-vulnerabilities-expose-credentials-and-enable-rce"
-    ]
-  },
-  {
-    "slug": "gnu-binutils-gprofng-creates-insecure-temp-directo-d31ef894",
-    "title": "GNU binutils gprofng creates insecure temp directories",
-    "summary": "The gprofng profiler in GNU binutils creates temporary directories insecurely, allowing local attackers to overwrite files owned by other users. The flaw allows privilege escalation by modifying files the profiler can alter, potentially compromising build environments. Patches are in newer binutils releases; update or apply the temporary directory fix to mitigate.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9794-1",
-    "publishedAt": "2026-12-14T14:23:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gnu-binutils-gprofng-creates-insecure-temp-directo",
-      "article-d31ef894",
-      "d31ef894",
-      "gnu-binutils-gprofng-creates-insecure-temp-directo-7e22f0",
-      "gnu-binutils-gprofng-creates-insecure-temp-directories"
-    ]
-  },
-  {
-    "slug": "mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db",
-    "title": "Mbed TLS Exposes DoS, Impersonation, Revocation Flaws",
-    "summary": "Mbed TLS has three flaws enabling denial of service, impersonation, or revocation bypass. CVE-2026-50582 permits excessive CPU use parsing encrypted private keys; CVE-2026-90470 mismatches wildcard DNS names, enabling spoofing; CVE-2026-90475 drops revocation data on memory exhaustion, letting revoked certificates be accepted. Ubuntu released patches for all affected Mbed TLS versions; administrators should upgrade immediately to mitigate denial-of-service and impersonation risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9795-1",
-    "publishedAt": "2026-12-14T14:22:53.000Z",
-    "cves": [
-      "CVE-2026-50582",
-      "CVE-2026-90470",
-      "CVE-2026-90475"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mbed-tls-exposes-dos-impersonation-revocation-flaw",
-      "article-93c357db",
-      "93c357db",
-      "mbed-tls-exposes-dos-impersonation-revocation-flaw-7e22ed",
-      "mbed-tls-exposes-dos-impersonation-revocation-flaws"
     ]
   }
 ];
