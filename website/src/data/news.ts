@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580",
+    "title": "Node.js Issues Patch for JSON.parse RCE Vulnerability",
+    "summary": "A critical memory corruption flaw in V8’s JSON.parse() enabled remote code execution during routine JSON request processing in Node.js. The bug, discovered via AI-assisted research, lets attackers execute arbitrary code without authentication, posing a high exploitation risk for Node.js apps parsing JSON. Node.js issued an emergency patch in version 20.12.0; users should upgrade immediately and monitor for unpatched instances.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/nodejs-json-parse-rce",
+    "publishedAt": "2026-12-17T23:34:57.669Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-issues-patch-for-json-parse-rce-vulnerabil",
+      "article-7d008580",
+      "7d008580",
+      "node-js-issues-patch-for-json-parse-rce-vulnerabil-40e4a1",
+      "node-js-issues-patch-for-json-parse-rce-vulnerability"
+    ]
+  },
+  {
     "slug": "cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010",
     "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
     "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.",
@@ -51,6 +70,65 @@ export const news: NewsBrief[] = [
       "ef8872d1",
       "issue-with-strands-shell-url-path-scope-enforcemen-22f9b2",
       "issue-with-strands-shell-url-path-scope-enforcement-issues-c"
+    ]
+  },
+  {
+    "slug": "aws-smithy-http-server-vulnerability-enables-dos-c38eb010",
+    "title": "AWS Smithy HTTP Server Vulnerability Enables DoS",
+    "summary": "A resource exhaustion flaw in aws-smithy-http-server and aws-smithy-legacy-http-server lets unauthenticated actors exhaust connections, causing the server to stop accepting new requests. The vulnerability, identified as CVE-2026-152764, impacts availability only and does not disclose or modify data, but can disrupt service for affected applications. AWS recommends upgrading to aws-smithy-http-server 0.69.0 or later and aws-smithy-legacy-http-server 0.68.0 to mitigate the issue.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+    "publishedAt": "2026-12-17T22:42:06.000Z",
+    "cves": [
+      "CVE-2026-152764"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-smithy-http-server-vulnerability-enables-dos",
+      "article-c38eb010",
+      "c38eb010",
+      "aws-smithy-http-server-vulnerability-enables-dos-1f9001"
+    ]
+  },
+  {
+    "slug": "aws-cdk-bundling-allows-os-command-injection-e7318b05",
+    "title": "AWS CDK Bundling Allows OS Command Injection",
+    "summary": "CVE-2026-151627 and CVE-2026-151628 allow OS command injection in AWS CDK’s GoFunction and PythonFunction constructs, enabling arbitrary host command execution. The flaw exists in CDK before 2.269.0-alpha.0 for Go and 2.267.0-alpha.0 for Python, affecting deployment packages. Upgrade to the latest CDK releases and validate construct property inputs to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+    "publishedAt": "2026-12-17T22:41:55.000Z",
+    "cves": [
+      "CVE-2026-151627",
+      "CVE-2026-151628"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-cdk-bundling-allows-os-command-injection",
+      "article-e7318b05",
+      "e7318b05",
+      "aws-cdk-bundling-allows-os-command-injection-1ddb29"
+    ]
+  },
+  {
+    "slug": "abbott-faces-14m-data-breach-and-device-recall-b2c489c7",
+    "title": "Abbott Faces 14M+ Data Breach and Device Recall",
+    "summary": "Abbott disclosed a breach affecting over 14 million records across two divisions, coinciding with a Class 1 device recall. The breach exposed sensitive patient information and internal corporate data, potentially compromising privacy and regulatory compliance for affected stakeholders. Abbott urged customers to monitor accounts, change credentials, and follow its security team guidance during the recall.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "publishedAt": "2026-12-17T22:35:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "abbott-faces-14m-data-breach-and-device-recall",
+      "article-b2c489c7",
+      "b2c489c7",
+      "abbott-faces-14m-data-breach-and-device-recall-7d60d2"
     ]
   },
   {
@@ -358,6 +436,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromeos-lts-150-update-addresses-multiple-cves-3f64c275",
+    "title": "ChromeOS LTS-150 Update Addresses Multiple CVEs",
+    "summary": "Google Chrome released LTS-150 update for ChromeOS devices, addressing multiple BackgroundFetch and other component vulnerabilities. The update mitigates several high-severity CVEs, including CVE-2026-153100 and CVE-2026-153285 use-after-free bugs, CVE-2026-121107 incorrect authorization, and CVE-2026-153272 PDF flaw, all potentially enabling code execution or information disclosure. ChromeOS users should install the LTS-150 version 150.0.7871.323 to apply the patches; no additional workarounds are required.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
+    "publishedAt": "2026-12-17T19:23:17.976Z",
+    "cves": [
+      "CVE-2026-153100",
+      "CVE-2026-153285",
+      "CVE-2026-121107",
+      "CVE-2026-153272"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-lts-150-update-addresses-multiple-cves",
+      "article-3f64c275",
+      "3f64c275",
+      "chromeos-lts-150-update-addresses-multiple-cves-edc12a"
+    ]
+  },
+  {
     "slug": "vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df",
     "title": "VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion",
     "summary": "VMware issued advisory AV26-1279, warning of multiple vulnerabilities affecting ESXi, vCenter, Workstation, Fusion, and Remote Console. The flaws, identified by CVE-2026-149556, CVE-2026-149557, and others, could allow authenticated attackers to gain elevated privileges or execute code. VMware recommends applying the VMSA-2026-0012 updates immediately to mitigate the identified security risks and monitor for related alerts.",
@@ -659,6 +760,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "socket-shield-launches-partner-program-with-15-str-479171ce",
+    "title": "Socket Shield Launches Partner Program with 15 Strategic Partners",
+    "summary": "Socket Shield introduces a partner program targeting security vendors, adding 15 strategic partners including GuidePoint Security across three tiers of commercial and technical benefits. The program offers structured collaboration, tiered access to resources, and joint marketing opportunities, aiming to expand the Shield ecosystem. Partners enroll via the portal, receive defined benefits, and Socket Shield monitors compliance and benefit distribution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/socket-shield-partner-program",
+    "publishedAt": "2026-12-17T16:56:19.901Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-shield-launches-partner-program-with-15-str",
+      "article-479171ce",
+      "479171ce",
+      "socket-shield-launches-partner-program-with-15-str-57c09a",
+      "socket-shield-launches-partner-program-with-15-strategic-par"
+    ]
+  },
+  {
     "slug": "php-issues-patches-for-two-critical-apache-rce-fla-342399ae",
     "title": "PHP Issues Patches for Two Critical Apache RCE Flaws",
     "summary": "PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.",
@@ -712,6 +832,25 @@ export const news: NewsBrief[] = [
       "article-713e91e9",
       "713e91e9",
       "php-vulnerabilities-affect-versions-up-to-8-6-1-5fec5b"
+    ]
+  },
+  {
+    "slug": "ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459",
+    "title": "TA393 Targets Microsoft 365 and Signal for UAE, Saudi",
+    "summary": "Suspected hackers-for-hire group TA393 targeted Microsoft 365 and Signal accounts of UAE and Saudi government ministries and energy firms. Attackers used credential theft and phishing to gain access, enabling surveillance of officials, though no breach reports exist. Security teams should enforce MFA, monitor anomalous logins, and apply latest Microsoft 365 updates to mitigate credential risks.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-for-hire/",
+    "publishedAt": "2026-12-17T16:33:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ta393-targets-microsoft-365-and-signal-for-uae-sau",
+      "article-90e6a459",
+      "90e6a459",
+      "ta393-targets-microsoft-365-and-signal-for-uae-sau-69e9ed",
+      "ta393-targets-microsoft-365-and-signal-for-uae-saudi"
     ]
   },
   {
@@ -786,6 +925,27 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-entra-id-cve-2026-109489-elevates-privil-1268e5e6",
+    "title": "Microsoft Entra ID CVE-2026-109489 Elevates Privileges",
+    "summary": "Microsoft Entra ID contains a CVE-2026-109489 elevation of privilege flaw that allows an authorized attacker to gain higher privileges over a network. The vulnerability stems from untrusted input being used in a security decision, enabling privilege escalation without additional authentication. Microsoft has released a patch; administrators should update Entra ID to the latest version to eliminate the privilege escalation risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-109489"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-entra-id-cve-2026-109489-elevates-privil",
+      "article-1268e5e6",
+      "1268e5e6",
+      "microsoft-entra-id-cve-2026-109489-elevates-privil-1ff6ba",
+      "microsoft-entra-id-cve-2026-109489-elevates-privileges"
     ]
   },
   {
@@ -953,6 +1113,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "us-states-file-lawsuit-against-ai-giants-over-safe-4960ccd0",
+    "title": "US States File Lawsuit Against AI Giants Over Safety",
+    "summary": "Four U.S. states filed a lawsuit targeting OpenAI, Anthropic, Google, Meta, and SpaceX, demanding they halt high-risk AI model development until experts certify safety. Plaintiffs argue current regulatory frameworks lack oversight and seek court-ordered safety reviews before further deployment. If successful, the case could compel the firms to submit models to third-party audits and adopt stricter safety protocols.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+    "publishedAt": "2026-12-17T15:38:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-states-file-lawsuit-against-ai-giants-over-safe",
+      "article-4960ccd0",
+      "4960ccd0",
+      "us-states-file-lawsuit-against-ai-giants-over-safe-73cb34",
+      "us-states-file-lawsuit-against-ai-giants-over-safety"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118076-important-grafana-security-update-821b590c",
     "title": "RHSA-2026:118076: Important: grafana security update",
     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1026,6 +1205,25 @@ export const news: NewsBrief[] = [
       "f5f35b91",
       "ai-s-overlooked-security-threat-exploitable-softwa-7521b1",
       "ai-s-overlooked-security-threat-exploitable-software-in-devi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-fadcc469",
+    "title": "RHSA-2026:118083: Critical: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
+    "summary": "An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118083",
+    "publishedAt": "2026-12-17T15:27:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477",
+      "article-fadcc469",
+      "fadcc469",
+      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-2ef229",
+      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-120-1-kpat"
     ]
   },
   {
@@ -1244,6 +1442,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118045-important-xorg-x11-server-securit-930e5464",
+    "title": "RHSA-2026:118045: Important: xorg-x11-server security update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118045",
+    "publishedAt": "2026-12-17T14:37:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118045-important-xorg-x11-server-securit",
+      "article-930e5464",
+      "930e5464",
+      "rhsa-2026-118045-important-xorg-x11-server-securit-2ef228",
+      "rhsa-2026-118045-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
     "slug": "whitearmor-steals-896-gb-from-colombian-clinics-3af80db0",
     "title": "WhiteArmor Steals 896 GB From Colombian Clinics",
     "summary": "WhiteArmor extortion group exfiltrated approximately 896 GB of data from five Colombian healthcare institutions and erased databases at three of them. The attack targeted UROSOFT electronic health record platforms, exploiting system vulnerabilities to gain access, but no active exploitation of a public zero-day was reported. Affected clinics should conduct forensic investigations, restore backups, and apply security hardening to prevent recurrence.",
@@ -1398,6 +1615,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artex-preview-shows-raw-ai-models-outperform-frame-5faa9747",
+    "title": "ARTEX Preview Shows Raw AI Models Outperform Framework",
+    "summary": "SentinelOne and Incalmo ran 168 tests of ARTEX, comparing it to a conventional AI framework. Results showed raw AI models outperformed the framework, indicating that model capability itself can pose security risks. Teams should monitor deployments, enforce strict access controls, and validate models continuously to mitigate these risks in production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
+    "publishedAt": "2026-12-17T14:00:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-preview-shows-raw-ai-models-outperform-frame",
+      "article-5faa9747",
+      "5faa9747",
+      "artex-preview-shows-raw-ai-models-outperform-frame-14f9a7",
+      "artex-preview-shows-raw-ai-models-outperform-framework"
+    ]
+  },
+  {
     "slug": "candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702",
     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
     "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.",
@@ -1435,6 +1671,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "browser-guard-blocks-malicious-ads-during-checkout-fea05e8e",
+    "title": "Browser Guard Blocks Malicious Ads During Checkout",
+    "summary": "Malwarebytes Browser Guard intercepts malicious advertisements during online shopping, preventing phishing attempts that target payment information. The tool scans ad content for known malicious payloads and blocks scripts that could steal card details at checkout. Users should keep Browser Guard enabled, update its ad-blocking lists regularly, and verify merchant sites use HTTPS to reduce exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
+    "publishedAt": "2026-12-17T13:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "browser-guard-blocks-malicious-ads-during-checkout",
+      "article-fea05e8e",
+      "fea05e8e",
+      "browser-guard-blocks-malicious-ads-during-checkout-5f0d89"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118035-important-vim-security-update-9a214ca0",
     "title": "RHSA-2026:118035: Important: vim security update",
     "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -1469,6 +1723,25 @@ export const news: NewsBrief[] = [
       "3c6eebeb",
       "rhsa-2026-118033-important-fontforge-security-upda-2ef228",
       "rhsa-2026-118033-important-fontforge-security-update"
+    ]
+  },
+  {
+    "slug": "tiktok-faces-1-91-billion-fine-for-addictive-desig-1d25398c",
+    "title": "TikTok Faces €1.91 Billion Fine for Addictive Design",
+    "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act by failing to mitigate its addictive design's effect on user well-being. The penalty signals regulators' demand that platforms proactively protect users from manipulative engagement loops that harm mental health.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "publishedAt": "2026-12-17T13:24:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tiktok-faces-1-91-billion-fine-for-addictive-desig",
+      "article-1d25398c",
+      "1d25398c",
+      "tiktok-faces-1-91-billion-fine-for-addictive-desig-680727",
+      "tiktok-faces-1-91-billion-fine-for-addictive-design"
     ]
   },
   {
@@ -1581,6 +1854,25 @@ export const news: NewsBrief[] = [
       "ecae1471",
       "cisco-firewalls-face-active-rce-exploitation-cve-2-323e0c",
       "cisco-firewalls-face-active-rce-exploitation-cve-2026-131524"
+    ]
+  },
+  {
+    "slug": "windows-reinstall-may-resolve-december-update-fail-115fbae5",
+    "title": "Windows Reinstall May Resolve December Update Failure",
+    "summary": "Microsoft warned that a known issue can cause failures when installing the December 2026 security update, potentially requiring users to reinstall Windows. The issue arises from a conflict in the update process that disrupts system components during patching. Users should apply the latest cumulative update, verify installation logs, and perform a clean reinstall if the update fails to install correctly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "publishedAt": "2026-12-17T12:21:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-reinstall-may-resolve-december-update-fail",
+      "article-115fbae5",
+      "115fbae5",
+      "windows-reinstall-may-resolve-december-update-fail-7e72fa",
+      "windows-reinstall-may-resolve-december-update-failure"
     ]
   },
   {
@@ -9352,296 +9644,6 @@ export const news: NewsBrief[] = [
       "0163c9ab",
       "apple-issues-security-advisory-for-multiple-os-ver-337e94",
       "apple-issues-security-advisory-for-multiple-os-versions"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed",
-    "title": "RHSA-2026:115174: Important: kernel-rt security update",
-    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115174",
-    "publishedAt": "2026-12-15T15:53:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115174-important-kernel-rt-security-upda",
-      "article-192bfaed",
-      "192bfaed",
-      "rhsa-2026-115174-important-kernel-rt-security-upda-2ef0cf",
-      "rhsa-2026-115174-important-kernel-rt-security-update"
-    ]
-  },
-  {
-    "slug": "trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33",
-    "title": "Trend Micro Reports Data Breach from NemesIIS Attack",
-    "summary": "A NemesIIS exploitation of Microsoft IIS ASP.NET servers exposed partner portal data. The vulnerability, identified as CVE-2026-142748, allowed attackers to retrieve names, company names, email addresses, usernames, and portal login passwords from a single affected server. Trend Micro urged customers to apply IIS security updates, monitor logs for anomalous activity, and enforce credential policies to mitigate further exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/trend-micro-data-breach/",
-    "publishedAt": "2026-12-15T15:38:40.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "trend-micro-reports-data-breach-from-nemesiis-atta",
-      "article-113b8f33",
-      "113b8f33",
-      "trend-micro-reports-data-breach-from-nemesiis-atta-7bc79d",
-      "trend-micro-reports-data-breach-from-nemesiis-attack"
-    ]
-  },
-  {
-    "slug": "microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276",
-    "title": "Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)",
-    "summary": "Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/",
-    "publishedAt": "2026-12-15T15:30:38.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patches-nemesiis-vulnerability-cve-2026",
-      "article-c40d6276",
-      "c40d6276",
-      "microsoft-patches-nemesiis-vulnerability-cve-2026-770114",
-      "microsoft-patches-nemesiis-vulnerability-cve-2026-142748"
-    ]
-  },
-  {
-    "slug": "north-korea-hackers-spread-ottercandy-via-maliciou-21c41cda",
-    "title": "North Korea Hackers Spread OtterCandy via Malicious Git Projects",
-    "summary": "North Korea-linked actors are distributing OtterCandy, a credential-stealing tool, through fake coding assignments and deceptive website prompts. Infected developers need only run 'git status' on a downloaded project to trigger the malware, which grants attackers remote access. Security teams should block malicious repositories, enforce code-review policies, and monitor for unauthorized remote connections to mitigate the threat.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/malicious-git-projects/",
-    "publishedAt": "2026-12-15T15:29:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "north-korea-hackers-spread-ottercandy-via-maliciou",
-      "article-21c41cda",
-      "21c41cda",
-      "north-korea-hackers-spread-ottercandy-via-maliciou-533ff7",
-      "north-korea-hackers-spread-ottercandy-via-malicious-git-proj"
-    ]
-  },
-  {
-    "slug": "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e-72e7926a",
-    "title": "Ubuntu xdg-dbus-proxy CVE-2026-93676,94422 Local Exploitation",
-    "summary": "Ubuntu’s xdg-dbus-proxy suffers two local privilege escalation flaws (CVE-2026-93676 and CVE-2026-94422) that bypass message filtering. The first flaw allows attackers to intercept broadcast signals, while the second enables sandbox bypass and arbitrary code execution. Ubuntu recommends applying the security update that patches both CVEs; users should install the latest 26.04 LTS release.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9807-1",
-    "publishedAt": "2026-12-15T15:26:06.000Z",
-    "cves": [
-      "CVE-2026-93676",
-      "CVE-2026-94422"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e",
-      "article-72e7926a",
-      "72e7926a",
-      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-e-7e18e5",
-      "ubuntu-xdg-dbus-proxy-cve-2026-93676-94422-local-exploitatio"
-    ]
-  },
-  {
-    "slug": "cloud-trust-risks-outweigh-credential-rotation-b615824b",
-    "title": "Cloud Trust Risks Outweigh Credential Rotation",
-    "summary": "The HCP Terraform security incident exposes risks in cloud environments that trust external CI/CD platforms to issue credentials. Credential rotation alone fails to address compromised federated trust relationships, allowing persistent unauthorized access despite key revocation. Organizations must investigate, restrict, and revoke federated trust relationships to mitigate supply chain credential abuse.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "publishedAt": "2026-12-15T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloud-trust-risks-outweigh-credential-rotation",
-      "article-b615824b",
-      "b615824b",
-      "cloud-trust-risks-outweigh-credential-rotation-2384da"
-    ]
-  },
-  {
-    "slug": "malicious-vsx-extensions-use-ethereum-for-c2-58f5fb83",
-    "title": "Malicious VSX Extensions Use Ethereum for C2",
-    "summary": "Malicious Open VSX Solidity extensions used Ethereum smart contracts as command-and-control channels, targeting developers who install them. The extensions embed JPEG-based Trojans that load directly into memory, exploiting VSX’s lack of sandboxing to achieve code execution without user interaction. Security teams should audit VSX extension sources, block Solidity packages, and apply the latest VSX platform updates enforcing stricter binary validation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-    "publishedAt": "2026-12-15T15:00:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malicious-vsx-extensions-use-ethereum-for-c2",
-      "article-58f5fb83",
-      "58f5fb83",
-      "malicious-vsx-extensions-use-ethereum-for-c2-261044"
-    ]
-  },
-  {
-    "slug": "citrix-svm-vulnerability-exploited-via-ai-agent-321af994",
-    "title": "Citrix SVM Vulnerability Exploited via AI Agent",
-    "summary": "Citrix disclosed active exploitation of CVE-2026-141110, a critical vulnerability in NetScaler SVM that lets attackers bypass login checks. The incident involved six hours of activity from three IP addresses, and the firm suspects an AI agent orchestrated the attacks. Affected organizations should monitor logs for suspicious SVM activity and apply interim mitigations until a vendor patch is released.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
-    "publishedAt": "2026-12-15T14:57:56.000Z",
-    "cves": [
-      "CVE-2026-141110"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-svm-vulnerability-exploited-via-ai-agent",
-      "article-321af994",
-      "321af994",
-      "citrix-svm-vulnerability-exploited-via-ai-agent-4e95ee"
-    ]
-  },
-  {
-    "slug": "new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b",
-    "title": "New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild",
-    "summary": "A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to exploit them, and reports successful infections. ESET disclosed the worm on December 14, six days after Microsoft released a fix.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/",
-    "publishedAt": "2026-12-15T14:36:25.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "new-self-spreading-worm-exploiting-nemesiis-vulner",
-      "article-5898ac7b",
-      "5898ac7b",
-      "new-self-spreading-worm-exploiting-nemesiis-vulner-1e40f1",
-      "new-self-spreading-worm-exploiting-nemesiis-vulnerability-in"
-    ]
-  },
-  {
-    "slug": "ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4",
-    "title": "iOS 27.3 Reintroduces iCloud Private Relay IP Leak",
-    "summary": "Apple’s iOS 27.3 reintroduces the iCloud Private Relay IP leak, exposing users’ real IPs when the relay is active. The flaw stems from improper relay header handling, allowing attackers to bypass the privacy layer; no exploitation yet, but the issue could enable tracking or phishing. Apple has issued the 27.3 update; users should install it promptly to eliminate the leak.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-    "publishedAt": "2026-12-15T14:27:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ios-27-3-reintroduces-icloud-private-relay-ip-leak",
-      "article-41e1e5d4",
-      "41e1e5d4",
-      "ios-27-3-reintroduces-icloud-private-relay-ip-leak-723521"
-    ]
-  },
-  {
-    "slug": "kaspersky-deploys-ml-to-spot-lateral-movement-c487f321",
-    "title": "Kaspersky Deploys ML to Spot Lateral Movement",
-    "summary": "Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-helps-detect-hackers/",
-    "publishedAt": "2026-12-15T14:25:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kaspersky-deploys-ml-to-spot-lateral-movement",
-      "article-c487f321",
-      "c487f321",
-      "kaspersky-deploys-ml-to-spot-lateral-movement-58252d"
-    ]
-  },
-  {
-    "slug": "radcom-neura-automates-packet-level-network-troubl-b9964827",
-    "title": "RADCOM Neura Automates Packet-Level Network Troubleshooting",
-    "summary": "RADCOM’s Neura suite introduces automated root cause analysis, collapsing alarm floods into single investigations. AI agents layer through KPIs, network elements, subscriber events, and call detail records, delivering packet-level insights that previously required specialist expertise. Operators can deploy Neura to reduce troubleshooting time and improve network reliability, with the solution available as a cloud-based service.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
-    "publishedAt": "2026-12-15T14:24:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "radcom-neura-automates-packet-level-network-troubl",
-      "article-b9964827",
-      "b9964827",
-      "radcom-neura-automates-packet-level-network-troubl-42e00b",
-      "radcom-neura-automates-packet-level-network-troubleshooting"
-    ]
-  },
-  {
-    "slug": "pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa",
-    "title": "PKWARE Provides Free Quantum-Safe Data Exposure Map",
-    "summary": "PKWARE announced a free data exposure map that identifies the most sensitive information and applies post-quantum algorithms to protect it across endpoints, file servers, SharePoint, and mainframes. The tool automates policy enforcement, moving encryption keys to secure locations while safeguarding the data itself wherever it travels. Organizations can adopt PKWARE’s solution to accelerate quantum-readiness without manual key management.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
-    "publishedAt": "2026-12-15T14:10:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pkware-provides-free-quantum-safe-data-exposure-ma",
-      "article-c00e09aa",
-      "c00e09aa",
-      "pkware-provides-free-quantum-safe-data-exposure-ma-44f506",
-      "pkware-provides-free-quantum-safe-data-exposure-map"
-    ]
-  },
-  {
-    "slug": "ukraine-dismantles-deepfake-scam-call-centers-629ae3ca",
-    "title": "Ukraine Dismantles Deepfake Scam Call Centers",
-    "summary": "Ukrainian law enforcement detained dozens of operators across two fraudulent call center networks employing deepfakes and dating scams for financial theft. The operation also uncovered corruption allegations against public officials facilitating the scam infrastructure. Authorities continue investigating the broader criminal ecosystem to disrupt further social engineering and identity fraud campaigns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-    "publishedAt": "2026-12-15T14:05:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ukraine-dismantles-deepfake-scam-call-centers",
-      "article-629ae3ca",
-      "629ae3ca",
-      "ukraine-dismantles-deepfake-scam-call-centers-7d575a"
-    ]
-  },
-  {
-    "slug": "aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f",
-    "title": "Aviatrix Enables Post-Quantum Encryption by Default",
-    "summary": "Aviatrix released Cloud Native Security Fabric 10.2, which automatically applies hybrid post-quantum key exchange to all cloud, inter-cloud, and edge connections. The fabric enforces workload boundaries, encrypts every traffic path, and centralizes crypto agility, allowing customers to switch algorithms from a single console. Organizations should upgrade to 10.2 to ensure quantum-safe communications across their environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
-    "publishedAt": "2026-12-15T14:03:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aviatrix-enables-post-quantum-encryption-by-defaul",
-      "article-1f6c1d8f",
-      "1f6c1d8f",
-      "aviatrix-enables-post-quantum-encryption-by-defaul-55afd9",
-      "aviatrix-enables-post-quantum-encryption-by-default"
     ]
   }
 ];

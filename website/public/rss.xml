@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:45:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:53:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Node.js Issues Patch for JSON.parse RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580</guid>
+      <description><![CDATA[A critical memory corruption flaw in V8’s JSON.parse() enabled remote code execution during routine JSON request processing in Node.js. The bug, discovered via AI-assisted research, lets attackers execute arbitrary code without authentication, posing a high exploitation risk for Node.js apps parsing JSON. Node.js issued an emergency patch in version 20.12.0; users should upgrade immediately and monitor for unpatched instances.]]></description>
+      <pubDate>Thu, 17 Dec 2026 23:34:57 GMT</pubDate>
+      <source url="https://socket.dev/blog/nodejs-json-parse-rce">Socket.dev</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt</title>
       <link>https://secubuzz.com/news/cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010</link>
@@ -24,6 +33,33 @@
       <pubDate>Thu, 17 Dec 2026 22:42:23 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>AWS Smithy HTTP Server Vulnerability Enables DoS</title>
+      <link>https://secubuzz.com/news/aws-smithy-http-server-vulnerability-enables-dos-c38eb010</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-smithy-http-server-vulnerability-enables-dos-c38eb010</guid>
+      <description><![CDATA[A resource exhaustion flaw in aws-smithy-http-server and aws-smithy-legacy-http-server lets unauthenticated actors exhaust connections, causing the server to stop accepting new requests. The vulnerability, identified as CVE-2026-152764, impacts availability only and does not disclose or modify data, but can disrupt service for affected applications. AWS recommends upgrading to aws-smithy-http-server 0.69.0 or later and aws-smithy-legacy-http-server 0.68.0 to mitigate the issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:42:06 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>AWS CDK Bundling Allows OS Command Injection</title>
+      <link>https://secubuzz.com/news/aws-cdk-bundling-allows-os-command-injection-e7318b05</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-cdk-bundling-allows-os-command-injection-e7318b05</guid>
+      <description><![CDATA[CVE-2026-151627 and CVE-2026-151628 allow OS command injection in AWS CDK’s GoFunction and PythonFunction constructs, enabling arbitrary host command execution. The flaw exists in CDK before 2.269.0-alpha.0 for Go and 2.267.0-alpha.0 for Python, affecting deployment packages. Upgrade to the latest CDK releases and validate construct property inputs to mitigate the risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:41:55 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Abbott Faces 14M+ Data Breach and Device Recall</title>
+      <link>https://secubuzz.com/news/abbott-faces-14m-data-breach-and-device-recall-b2c489c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/abbott-faces-14m-data-breach-and-device-recall-b2c489c7</guid>
+      <description><![CDATA[Abbott disclosed a breach affecting over 14 million records across two divisions, coinciding with a Class 1 device recall. The breach exposed sensitive patient information and internal corporate data, potentially compromising privacy and regulatory compliance for affected stakeholders. Abbott urged customers to monitor accounts, change credentials, and follow its security team guidance during the recall.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:35:32 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Satellite 6.19.7 Receives Important Security Update</title>
@@ -170,6 +206,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>ChromeOS LTS-150 Update Addresses Multiple CVEs</title>
+      <link>https://secubuzz.com/news/chromeos-lts-150-update-addresses-multiple-cves-3f64c275</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-lts-150-update-addresses-multiple-cves-3f64c275</guid>
+      <description><![CDATA[Google Chrome released LTS-150 update for ChromeOS devices, addressing multiple BackgroundFetch and other component vulnerabilities. The update mitigates several high-severity CVEs, including CVE-2026-153100 and CVE-2026-153285 use-after-free bugs, CVE-2026-121107 incorrect authorization, and CVE-2026-153272 PDF flaw, all potentially enabling code execution or information disclosure. ChromeOS users should install the LTS-150 version 150.0.7871.323 to apply the patches; no additional workarounds are required.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:23:17 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html">Google Chrome Releases</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion</title>
       <link>https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</link>
       <guid isPermaLink="true">https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</guid>
@@ -314,6 +359,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Socket Shield Launches Partner Program with 15 Strategic Partners</title>
+      <link>https://secubuzz.com/news/socket-shield-launches-partner-program-with-15-str-479171ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-shield-launches-partner-program-with-15-str-479171ce</guid>
+      <description><![CDATA[Socket Shield introduces a partner program targeting security vendors, adding 15 strategic partners including GuidePoint Security across three tiers of commercial and technical benefits. The program offers structured collaboration, tiered access to resources, and joint marketing opportunities, aiming to expand the Shield ecosystem. Partners enroll via the portal, receive defined benefits, and Socket Shield monitors compliance and benefit distribution.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:56:19 GMT</pubDate>
+      <source url="https://socket.dev/blog/socket-shield-partner-program">Socket.dev</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>PHP Issues Patches for Two Critical Apache RCE Flaws</title>
       <link>https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</link>
       <guid isPermaLink="true">https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</guid>
@@ -339,6 +393,15 @@
       <pubDate>Thu, 17 Dec 2026 16:34:01 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>TA393 Targets Microsoft 365 and Signal for UAE, Saudi</title>
+      <link>https://secubuzz.com/news/ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459</guid>
+      <description><![CDATA[Suspected hackers-for-hire group TA393 targeted Microsoft 365 and Signal accounts of UAE and Saudi government ministries and energy firms. Attackers used credential theft and phishing to gain access, enabling surveillance of officials, though no breach reports exist. Security teams should enforce MFA, monitor anomalous logins, and apply latest Microsoft 365 updates to mitigate credential risks.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:33:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-for-hire/">Cyber Security News</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>RHSA-2026:118078: Important: php:8.2 security update</title>
@@ -377,6 +440,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Microsoft Entra ID CVE-2026-109489 Elevates Privileges</title>
+      <link>https://secubuzz.com/news/microsoft-entra-id-cve-2026-109489-elevates-privil-1268e5e6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-entra-id-cve-2026-109489-elevates-privil-1268e5e6</guid>
+      <description><![CDATA[Microsoft Entra ID contains a CVE-2026-109489 elevation of privilege flaw that allows an authorized attacker to gain higher privileges over a network. The vulnerability stems from untrusted input being used in a security decision, enabling privilege escalation without additional authentication. Microsoft has released a patch; administrators should update Entra ID to the latest version to eliminate the privilege escalation risk.]]></description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Microsoft Purview Privilege Escalation Vulnerability</title>
       <link>https://secubuzz.com/news/microsoft-purview-privilege-escalation-vulnerabili-07842795</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-purview-privilege-escalation-vulnerabili-07842795</guid>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Word Information Disclosure CVE-2026-112720</title>
-      <link>https://secubuzz.com/news/microsoft-word-information-disclosure-cve-2026-112-840331e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-word-information-disclosure-cve-2026-112-840331e3</guid>
-      <description><![CDATA[Microsoft released CVE-2026-112720, an information disclosure flaw affecting Office Word that could expose user data through malformed documents. The vulnerability arises from improper handling of embedded content, allowing attackers to read memory contents without authentication, but no active exploitation has been reported. Microsoft has issued a patch; administrators should apply the update immediately to mitigate potential data exposure.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Windows App Store Elevation CVE-2026-119987</title>
-      <link>https://secubuzz.com/news/microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-119987, an elevation of privilege flaw in the Windows App Store that could allow local users to gain administrative rights. The defect stems from validation of app package signatures, enabling malicious packages to execute with elevated privileges installed. Microsoft has released a patch; users should update the App Store client to the latest version to prevent privilege escalation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-109500</title>
-      <link>https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-31d3c7fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-31d3c7fd</guid>
-      <description><![CDATA[Microsoft Office Word has a remote code execution flaw, CVE-2026-109500, that could let attackers run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-110054</title>
-      <link>https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-74054fed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-word-remote-code-execution-vulner-74054fed</guid>
-      <description><![CDATA[Microsoft Office Word contains a remote code execution flaw, CVE-2026-110054, that could allow attackers to run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Office Excel Remote Code Execution Vulnerability CVE-2026-118732</title>
-      <link>https://secubuzz.com/news/microsoft-office-excel-remote-code-execution-vulne-66b308bf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-excel-remote-code-execution-vulne-66b308bf</guid>
-      <description><![CDATA[Microsoft Office Excel contains a remote code execution flaw, CVE-2026-118732, that could allow attackers to run arbitrary code via crafted spreadsheets. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hackers Exploit SAP NetWeaver CVE-2026-120017</title>
-      <link>https://secubuzz.com/news/hackers-exploit-sap-netweaver-cve-2026-120017-def57448</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-sap-netweaver-cve-2026-120017-def57448</guid>
-      <description><![CDATA[Attackers exploited SAP NetWeaver CVE-2026-120017, a critical flaw in the SAML 2.0 SSO component that allows passwordless administrator access under certain configurations. The flaw stems from improper SAML assertion validation, letting attackers impersonate privileged accounts like SAP* and DDIC; automated exploitation appeared in December. SAP released a patch on November 10, 2026; administrators must apply it and audit SAML settings.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:51:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SonicWall security advisory (AV26-1277)</title>
-      <link>https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-security-advisory-av26-1277-3d6842aa</guid>
-      <description><![CDATA[Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:38:39 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118076: Important: grafana security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118076-important-grafana-security-update-821b590c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118076-important-grafana-security-update-821b590c</guid>
-      <description><![CDATA[An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 15:37:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118076">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
