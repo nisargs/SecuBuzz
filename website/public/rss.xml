@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:53:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Italy Bans Social Media for Children Under 13</title>
+      <link>https://secubuzz.com/news/italy-bans-social-media-for-children-under-13-34148ff4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/italy-bans-social-media-for-children-under-13-34148ff4</guid>
+      <description><![CDATA[Italy enacted a law banning social media access for users under 13, aligning with Turkey, Australia, Indonesia, and Malaysia. The regulation prohibits platforms from allowing minors to create accounts or view content, requiring age verification and parental consent. Tech firms must update their age-verification processes and adjust terms of service to comply with the new law.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:32:00 GMT</pubDate>
+      <source url="https://therecord.media/italy-social-media-ban-children">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues PHP Security Update for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-php-security-update-for-rhel-9-6-68d28b34</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-php-security-update-for-rhel-9-6-68d28b34</guid>
+      <description><![CDATA[Red Hat released a PHP security update for Red Hat Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws with varying CVSS scores, though specific identifiers are listed in the advisory references. Customers should apply the update immediately to maintain system security and comply with Red Hat’s extended support policy.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:23:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118840">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Shadow-Utils Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-shadow-utils-security-update-812a7817</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-shadow-utils-security-update-812a7817</guid>
+      <description><![CDATA[Red Hat released a security update for shadow-utils on Red Hat Enterprise Linux 10, addressing multiple critical vulnerabilities. The patch fixes several CVE-identified issues with varying CVSS scores, detailed in the advisory references. Users should apply the update promptly to ensure system integrity and comply with Red Hat’s support guidelines.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:21:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118837">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Police Disrupt Akira, TA393 Phishes Gulf Targets, DoJ Breached</title>
+      <link>https://secubuzz.com/news/police-disrupt-akira-ta393-phishes-gulf-targets-do-a9e0d6e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/police-disrupt-akira-ta393-phishes-gulf-targets-do-a9e0d6e4</guid>
+      <description><![CDATA[Police disrupted Akira's infrastructure, TA393 built rapport with Gulf targets before phishing, and AI-assisted attackers breached the DoJ via NemesIIS. The NemesIIS worm exploits a zero-day IIS flaw, enabling remote code execution and credential theft, while phishing emails deliver malicious attachments. Law enforcement dismantled Akira's command-and-control servers; the DoJ should apply Microsoft patches, enable MFA, and monitor outbound traffic.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:06:17 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/">SentinelOne</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Rust Backdoor SUOMIRAT Deployed via ClickFix Attacks</title>
+      <link>https://secubuzz.com/news/rust-backdoor-suomirat-deployed-via-clickfix-attac-1a9f80e8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rust-backdoor-suomirat-deployed-via-clickfix-attac-1a9f80e8</guid>
+      <description><![CDATA[A Rust-based backdoor, SUOMIRAT, is deployed via ClickFix social-engineering that serves malicious DLL loaders from compromised WordPress sites through KongTuke traffic distribution. The loader decrypts, decompresses, and maps an embedded Rust agent into memory, enabling stealthy persistence and command-and-control. Block KongTuke domains, update web-application firewalls, and monitor DLL injection patterns to mitigate SUOMIRAT.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mitel MiCollab Vulnerabilities Exploited, Including CVE-2026-146888 RCE</title>
+      <link>https://secubuzz.com/news/mitel-micollab-vulnerabilities-exploited-including-b48d5e90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mitel-micollab-vulnerabilities-exploited-including-b48d5e90</guid>
+      <description><![CDATA[Hackers exploit eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, targeting audio and web components. CVE-2026-146888, a command injection with CVSS 9.0, permits unauthenticated remote code execution, letting attackers run arbitrary commands. Mitel issued a hardening script; users must apply it and install the latest patch immediately.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:44:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Releases PHP Security Update for RHEL 9.4</title>
       <link>https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-4-c4940716</link>
@@ -44,12 +98,39 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Microsoft Accelerates Post-Quantum Cryptography Transition</title>
+      <link>https://secubuzz.com/news/microsoft-accelerates-post-quantum-cryptography-tr-e70b8ab2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-accelerates-post-quantum-cryptography-tr-e70b8ab2</guid>
+      <description><![CDATA[Microsoft outlines a strategy to accelerate the industry’s shift toward post-quantum cryptography, addressing the impending threat of quantum-enabled attacks. The article explains the technical challenges of replacing legacy asymmetric algorithms with quantum-resistant primitives, noting performance trade-offs and interoperability constraints. It recommends phased adoption, standardization participation, and ongoing monitoring of emerging PQC algorithms to ensure secure deployment.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Microsoft Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>MDASH Detects Cryptographic Weaknesses in Source Code</title>
+      <link>https://secubuzz.com/news/mdash-detects-cryptographic-weaknesses-in-source-c-151da717</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mdash-detects-cryptographic-weaknesses-in-source-c-151da717</guid>
+      <description><![CDATA[Microsoft introduces MDASH, a static analysis tool that scans source code for cryptographic primitives and flags insecure or deprecated algorithms. The engine flags legacy ciphers, weak key lengths, and quantum-resistant gaps, offering a security impact assessment. Users can apply remediation steps, update to PQC-ready libraries, and integrate MDASH into CI pipelines to maintain cryptographic hygiene.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">Microsoft Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Chrome Dev Channel Updated to 162.0.8222.0</title>
       <link>https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</guid>
       <description><![CDATA[Google Chrome’s Dev channel received an update to version 162.0.8222.0 for Windows, macOS, and Linux platforms. The release includes various bug fixes and performance improvements, with a detailed change log available in the project’s Git repository. Users on the Dev channel should install the update promptly and report any new issues through the Chrome bug-tracking system or community forum.]]></description>
       <pubDate>Fri, 18 Dec 2026 16:58:32 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RPKI Trust Anchor Outage Affects BGP Routing</title>
+      <link>https://secubuzz.com/news/rpki-trust-anchor-outage-affects-bgp-routing-eaa250b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rpki-trust-anchor-outage-affects-bgp-routing-eaa250b1</guid>
+      <description><![CDATA[On November 18, 2026, a renewed RPKI Trust Anchor from RIPE NCC caused an outage that disrupted validation for several networks, destabilizing BGP. The incident exposed the fragility of a single trust anchor and showed how missing ROAs can lead to route hijacks. The article recommends deploying multiple trust anchors, fallback validation, and RPKI status monitoring to mitigate future outages.]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/bgp-during-rpki-outage/">Cloudflare Security</source>
       <category>General</category>
     </item>
     <item>
@@ -98,6 +179,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Com-Affiliated Attackers Hijack Identities for Cloud Lateral Extortion</title>
+      <link>https://secubuzz.com/news/com-affiliated-attackers-hijack-identities-for-clo-d78ab052</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/com-affiliated-attackers-hijack-identities-for-clo-d78ab052</guid>
+      <description><![CDATA[Unit 42 reports that Com-affiliated attackers are exploiting compromised enterprise identities to move laterally within cloud environments and demand ransom. The operation uses stolen credentials, cloud IAM misconfigurations, and privileged access to exfiltrate data or lock services, enabling extortion without encryption. Defenders should enforce least-privilege IAM, monitor anomalous identity activity, and enable multi-factor authentication to detect and block lateral movements.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:00:21 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/">Unit 42</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Chatbots Pose Policy and Regulatory Risks</title>
       <link>https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</guid>
@@ -141,6 +231,15 @@
       <pubDate>Fri, 18 Dec 2026 14:40:06 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118750">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Deloitte Breach, Gemini Titanium, Crypto Theft, and More</title>
+      <link>https://secubuzz.com/news/deloitte-breach-gemini-titanium-crypto-theft-and-m-bbf8687b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-breach-gemini-titanium-crypto-theft-and-m-bbf8687b</guid>
+      <description><![CDATA[Highlights include a Deloitte breach affecting 390,000 users, a Google Gemini Titanium rollout, and a record-setting crypto theft. Reports also cover the NemesIIS worm, a Barnes & Noble incident, and a critical VMware Kubernetes flaw enabling remote code execution. Teams should patch the Kubernetes flaw, monitor for Deloitte credential compromise, and review Gemini Titanium security settings.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:36:17 GMT</pubDate>
+      <source url="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>1Password Breach via Stolen GitHub Token</title>
@@ -357,105 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 10:29:51 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Windows 11 Update Fails at 99 %, Reinstall May Be Needed</title>
-      <link>https://secubuzz.com/news/windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306</guid>
-      <description><![CDATA[Microsoft Windows 11 PCs fail to install the December 2026 security update, reaching 99 % progress. The failure triggers error 0x800f081f; affected PCs initiate automatic repair via Windows Update, but some may require a full reinstall. Microsoft recommends automatic repair, and if unsuccessful, reinstalling the current Windows 11 to resolve the update failure; KB5135566 notes the issue.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:29:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/windows-11-update-fails/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Deloitte Exposes Payroll Data of 390,000 Employees</title>
-      <link>https://secubuzz.com/news/deloitte-exposes-payroll-data-of-390-000-employees-3156699d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-exposes-payroll-data-of-390-000-employees-3156699d</guid>
-      <description><![CDATA[In September, attackers breached Deloitte’s systems, exfiltrating payroll data of nearly 390,000 employees. The breach leveraged undisclosed vulnerabilities in Deloitte’s internal access controls, exposing sensitive personal and financial information; no evidence of credential theft was reported. Deloitte has notified affected staff and is conducting a forensic investigation, urging employees to monitor accounts and change passwords.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:20:40 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Upwind Integrates AI Security Amid Market Consolidation</title>
-      <link>https://secubuzz.com/news/upwind-integrates-ai-security-amid-market-consolid-22c80fe9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/upwind-integrates-ai-security-amid-market-consolid-22c80fe9</guid>
-      <description><![CDATA[Upwind is building AI security into its cloud security platform amid AI security vendor consolidation. While tech firms acquire specialized vendors, Upwind integrates AI protection to keep pace with rapid AI development and meet CISOs' demand for unified defense. Enterprises should evaluate Upwind's integrated solution for AI threat detection and include it in their cloud security strategy.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:50:34 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Booking.com Exposes Customer ID Verification Data</title>
-      <link>https://secubuzz.com/news/booking-com-exposes-customer-id-verification-data-3dd1d9b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-exposes-customer-id-verification-data-3dd1d9b5</guid>
-      <description><![CDATA[Booking.com customers’ identity verification data may have been accessed by unauthorized third parties through an independent verification service provider. The breach’s origin remains unclear, with Booking.com not disclosing the provider’s identity, the access timeline, or the attack vector. Affected customers are advised to monitor accounts, review personal data, and consider additional identity protection measures.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:46:05 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal</title>
-      <link>https://secubuzz.com/news/cisa-warns-of-three-actively-exploited-flaws-affec-e5154707</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-of-three-actively-exploited-flaws-affec-e5154707</guid>
-      <description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. The flaw is tracked as CVE-2026-133146.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:36:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds</title>
-      <link>https://secubuzz.com/news/north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3</guid>
-      <description><![CDATA[North Korean hackers used a fake blockchain company called CITA Lab to lure cryptocurrency employees into job interviews and turn coding tests into a route to corporate funds. The FBI attributed the campaign to TraderTraitor, a North Korean threat group that targeted development operations, or DevOps, staff at blockchain and cryptocurrency companies.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:17:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-job-interviews-2/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SonicWall Alerts to SMA1000 Authentication Bypass</title>
-      <link>https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</guid>
-      <description><![CDATA[SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:16:32 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Barracuda ESG Exploit CVE-2026-151754 Enables Root Access</title>
-      <link>https://secubuzz.com/news/barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4</guid>
-      <description><![CDATA[Barracuda issued a warning after attackers leveraged CVE-2026-151754 to gain root access on its ESG appliances. The flaw allows attackers to delete audit logs and install persistent files, undermining system integrity and facilitating further compromise. Barracuda released a patch; users should apply the update promptly and monitor for unauthorized file changes.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:12:30 GMT</pubDate>
-      <source url="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Abbott Cancer Diagnostics Breach Affects 14.5 Million</title>
-      <link>https://secubuzz.com/news/abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453</guid>
-      <description><![CDATA[A data breach at Abbott’s Cancer Diagnostics, formerly Exact Sciences, exposed personal and health data of nearly 14.5 million individuals. Unauthorized access to files containing identifiers, medical records, and demographic data occurred, though no credential theft was reported. Abbott notified affected persons on December 11, 2026, and urged users to monitor for suspicious activity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:12:18 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>SonicWall Releases Patch for SMA1000 CVE-2026-152654</title>
-      <link>https://secubuzz.com/news/sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959</guid>
-      <description><![CDATA[SonicWall issued a fix for the authentication bypass flaw in its SMA1000 appliance, identified as CVE-2026-152654. The vulnerability permits unauthenticated attackers to read configuration files and gain full operating system control, and was actively exploited in suspected attacks. SonicWall released the patch on Thursday; administrators should apply the update immediately and verify appliance security posture.]]></description>
-      <pubDate>Fri, 18 Dec 2026 09:06:31 GMT</pubDate>
-      <source url="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome CVE-2026-155242 Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/chrome-cve-2026-155242-enables-remote-code-executi-7071d522</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-cve-2026-155242-enables-remote-code-executi-7071d522</guid>
-      <description><![CDATA[Google Chrome versions older than 159.0.8154.112 are vulnerable to CVE-2026-155242, enabling remote code execution via crafted HTML. The flaw bypasses the browser’s sandbox by exploiting a memory corruption bug in the rendering engine, allowing arbitrary code execution outside the browser. Google rolled out the fix to Windows, macOS, and Linux on December 17; users should install the latest Chrome update.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:57:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/">Cyber Security News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

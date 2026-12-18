@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-w2xj-4v44-6rqr",
+    "cveID": "GHSA-w2xj-4v44-6rqr",
+    "slug": "ghsa-w2xj-4v44-6rqr",
+    "vendor": "Actions",
+    "product": "getplumber/plumber",
+    "name": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "plumber analyze runs the binary named by the gitleaksPath field of .plumber.yaml, and .plumber.yaml is read from the repository being analyzed. When plumber scans an untrusted branch, that file and any file committed next to it are controlled by the attacker. An attacker can set gitleaksPath to an executable they committed to the repository, and plumber will run it.",
+    "requiredAction": "Upgrade getplumber/plumber to version 0.3.87 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-fv8q-rwj8-2c55",
     "cveID": "GHSA-fv8q-rwj8-2c55",
     "slug": "ghsa-fv8q-rwj8-2c55",
@@ -1144,33 +1167,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77566"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77563",
-    "cveID": "CVE-2026-77563",
-    "slug": "cve-2026-77563",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Remote Code Execution via config files (checkov)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-440",
-    "ransomware": false,
-    "description": "DevGuard allows repository administrators to supply scanner configuration files that are consumed by the DevGuard scanner (e.g. in the CI/CD pipeline) during security scans.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pr5r-qq8m-ppjq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77563"
       }
     ],
     "source": "GITHUB"
