@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "1password-breach-tied-to-fake-job-interview-malwar-67c3e660",
+    "title": "1Password breach tied to fake job interview malware",
+    "summary": "1Password disclosed attackers used a fake job interview to deliver malware to a developer's PC, accessing customer data from a November breach. The malware leveraged credential theft and lateral movement to exfiltrate sensitive user information, but no ongoing compromise was confirmed. 1Password urged affected users to review activity, reset passwords, and enabled extra security controls while investigating the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "publishedAt": "2026-12-18T08:13:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-breach-tied-to-fake-job-interview-malwar",
+      "article-67c3e660",
+      "67c3e660",
+      "1password-breach-tied-to-fake-job-interview-malwar-7cd933",
+      "1password-breach-tied-to-fake-job-interview-malware"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4",
+    "title": "Red Hat kernel update for RHEL 9.8 EUS",
+    "summary": "Red Hat released a kernel update for RHEL 9.8 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118674",
+    "publishedAt": "2026-12-18T08:00:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-9-8-eus",
+      "article-0c5428a4",
+      "0c5428a4",
+      "red-hat-kernel-update-for-rhel-9-8-eus-2ef23f"
+    ]
+  },
+  {
+    "slug": "broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50",
+    "title": "Broadcom Unveils 13 VMware Vulnerabilities, Three Critical Flaws",
+    "summary": "Broadcom disclosed 13 VMware vulnerabilities, including three critical flaws that let an attacker with administrator privileges inside a virtual machine execute code on the host. VMSA-2026-0012 lists the flaws affecting ESX, vCenter, Workstation, Fusion, and Remote Console with CVSS up to 9.3. Broadcom has issued patches for all affected products; administrators should apply them promptly and verify host isolation controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+    "publishedAt": "2026-12-18T07:59:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "broadcom-unveils-13-vmware-vulnerabilities-three-c",
+      "article-85542e50",
+      "85542e50",
+      "broadcom-unveils-13-vmware-vulnerabilities-three-c-6fdd0a",
+      "broadcom-unveils-13-vmware-vulnerabilities-three-critical-fl"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-9-6-eus-43161405",
+    "title": "Red Hat kernel update for RHEL 9.6 EUS",
+    "summary": "Red Hat released a kernel update for RHEL 9.6 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118675",
+    "publishedAt": "2026-12-18T07:52:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-9-6-eus",
+      "article-43161405",
+      "43161405",
+      "red-hat-kernel-update-for-rhel-9-6-eus-2ef23f"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9",
+    "title": "Red Hat kernel update for RHEL 10.0 EUS",
+    "summary": "Red Hat released a kernel update for RHEL 10.0 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118673",
+    "publishedAt": "2026-12-18T07:48:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-10-0-eus",
+      "article-f927e3d9",
+      "f927e3d9",
+      "red-hat-kernel-update-for-rhel-10-0-eus-2ef23f"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e",
     "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
     "summary": "Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
@@ -63,6 +155,24 @@ export const news: NewsBrief[] = [
       "34bad842",
       "red-hat-issues-kernel-update-for-rhel-8-6-advanced-2ef23f",
       "red-hat-issues-kernel-update-for-rhel-8-6-advanced-support"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118680-important-kernel-security-update-06b6b5cb",
+    "title": "RHSA-2026:118680: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118680",
+    "publishedAt": "2026-12-18T06:57:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118680-important-kernel-security-update",
+      "article-06b6b5cb",
+      "06b6b5cb",
+      "rhsa-2026-118680-important-kernel-security-update-2ef23f"
     ]
   },
   {
@@ -195,6 +305,45 @@ export const news: NewsBrief[] = [
       "37656c66",
       "sonicwall-issues-patch-for-sma-1000-authentication-15e0b3",
       "sonicwall-issues-patch-for-sma-1000-authentication-bypass"
+    ]
+  },
+  {
+    "slug": "broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5",
+    "title": "Broadcom Issues Patches for Four Critical VMware Flaws",
+    "summary": "Broadcom issued updates for 13 VMware vulnerabilities, including four critical flaws that could enable VM escape and host code execution. One identified flaw, CVE-2026-149556, is a heap out-of-bounds memory access in the SVGA device with a CVSS score of 9.3. Broadcom released patches for all affected products; administrators should apply them promptly to mitigate risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "publishedAt": "2026-12-18T05:18:19.000Z",
+    "cves": [
+      "CVE-2026-149556"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "broadcom-issues-patches-for-four-critical-vmware-f",
+      "article-3c49dce5",
+      "3c49dce5",
+      "broadcom-issues-patches-for-four-critical-vmware-f-35c407",
+      "broadcom-issues-patches-for-four-critical-vmware-flaws"
+    ]
+  },
+  {
+    "slug": "fake-interview-exposes-1password-customer-data-59538fd7",
+    "title": "Fake Interview Exposes 1Password Customer Data",
+    "summary": "Fake LinkedIn interview granted attacker access to 1Password’s development environment, stealing customer names, emails, and account details. No vault or password data was accessed, but exposed metadata could aid credential-stuffing or phishing. Affected users should review activity, enable two-factor authentication, and monitor for suspicious logins while 1Password enhances development monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/1password-breach/",
+    "publishedAt": "2026-12-18T04:40:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-interview-exposes-1password-customer-data",
+      "article-59538fd7",
+      "59538fd7",
+      "fake-interview-exposes-1password-customer-data-3f33c1"
     ]
   },
   {
@@ -472,6 +621,24 @@ export const news: NewsBrief[] = [
       "article-5be8aca7",
       "5be8aca7",
       "github-copilot-fusion-model-selection-explained-4289f6"
+    ]
+  },
+  {
+    "slug": "qualys-highlights-ten-toxic-exploit-paths-b7a479f9",
+    "title": "Qualys Highlights Ten Toxic Exploit Paths",
+    "summary": "Qualys mapped ten toxic exploit paths on Dec 2026 Patch Tuesday, including NemesIIS, IIS2Bleed, Exchange auth certs, and Azure API secrets. These paths expose unpatched services that can enable privilege escalation or data exfiltration. Teams should review the report, rotate exposed credentials, and apply the latest patches to mitigate the threats.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/december-2026-patch-tuesday-10-toxic-combinations-defense",
+    "publishedAt": "2026-12-17T23:20:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qualys-highlights-ten-toxic-exploit-paths",
+      "article-b7a479f9",
+      "b7a479f9",
+      "qualys-highlights-ten-toxic-exploit-paths-344b16"
     ]
   },
   {
@@ -9522,173 +9689,6 @@ export const news: NewsBrief[] = [
       "bd673dfb",
       "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-2ef0d3",
       "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-enhanceme"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-74ac18a5",
-    "title": "RHSA-2026:112667: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112667",
-    "publishedAt": "2026-12-15T17:07:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687",
-      "article-74ac18a5",
-      "74ac18a5",
-      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-2eef85",
-      "rhsa-2026-112667-critical-kpatch-patch-5-14-0-687-10-1-kpatc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114974-important-buildah-security-update-6836b895",
-    "title": "RHSA-2026:114974: Important: buildah security update",
-    "summary": "An update for buildah is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114974",
-    "publishedAt": "2026-12-15T17:05:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114974-important-buildah-security-update",
-      "article-6836b895",
-      "6836b895",
-      "rhsa-2026-114974-important-buildah-security-update-2ef079"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda",
-    "title": "Red Hat Releases Kernel Update for RHEL 10.2 EUS",
-    "summary": "Red Hat released a kernel update for Red Enterprise Linux 10.2 EUS, fixing multiple vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115014",
-    "publishedAt": "2026-12-15T17:04:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-rhel-10-2-eus",
-      "article-ac655bda",
-      "ac655bda",
-      "red-hat-releases-kernel-update-for-rhel-10-2-eus-2ef0cb"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-114996-moderate-glib2-security-update-64288775",
-    "title": "RHSA-2026:114996: Moderate: glib2 security update",
-    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114996",
-    "publishedAt": "2026-12-15T17:03:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-114996-moderate-glib2-security-update",
-      "article-64288775",
-      "64288775",
-      "rhsa-2026-114996-moderate-glib2-security-update-2ef079"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115078-important-freerdp-security-update-bb732914",
-    "title": "RHSA-2026:115078: Important: freerdp security update",
-    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115078",
-    "publishedAt": "2026-12-15T17:03:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115078-important-freerdp-security-update",
-      "article-bb732914",
-      "bb732914",
-      "rhsa-2026-115078-important-freerdp-security-update-2ef0cc"
-    ]
-  },
-  {
-    "slug": "trezor-confirms-shipping-partner-data-breach-expos-f02a2c9a",
-    "title": "Trezor Confirms Shipping Partner Data Breach Exposes 114k Customers",
-    "summary": "Trezor confirmed a data breach at shipping partner Skladon exposed personal information of 114,133 customers, including names, phone numbers, addresses, emails, and order details. The breach involved two datasets disclosed in December, but Trezor’s systems, wallet backups, PINs, and passphrases were not compromised. Trezor advises customers to monitor activity, change addresses, and security measures while the partner addresses the incident.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
-    "publishedAt": "2026-12-15T17:02:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trezor-confirms-shipping-partner-data-breach-expos",
-      "article-f02a2c9a",
-      "f02a2c9a",
-      "trezor-confirms-shipping-partner-data-breach-expos-5fc893",
-      "trezor-confirms-shipping-partner-data-breach-exposes-114k-cu"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-ae3d274e",
-    "title": "Red Hat Issues Kernel Update for RHEL 8",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 8, addressing several vulnerabilities that could allow privilege escalation or denial of service. The update lists multiple CVE identifiers, each with a high CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately and reviewing the CVE references for detailed impact.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115319",
-    "publishedAt": "2026-12-15T16:59:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8",
-      "article-ae3d274e",
-      "ae3d274e",
-      "red-hat-issues-kernel-update-for-rhel-8-2ef0d6"
-    ]
-  },
-  {
-    "slug": "ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be",
-    "title": "iOS 27.3 Exposes Real IPs via Private Relay Flaw",
-    "summary": "Apple’s iOS 27.3 reintroduced a flaw (CVE-2026-114938) in iCloud Private Relay that can expose users’ real IP addresses to websites. Researchers discovered Safari could open a WebTransport connection outside Private Relay, bypassing the privacy service while HTTPS traffic stayed protected. Apple released a patch; users should update to the latest iOS version and confirm Private Relay remains enabled.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ios-27-3-private-relay-flaw/",
-    "publishedAt": "2026-12-15T16:53:12.000Z",
-    "cves": [
-      "CVE-2026-114938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ios-27-3-exposes-real-ips-via-private-relay-flaw",
-      "article-646e64be",
-      "646e64be",
-      "ios-27-3-exposes-real-ips-via-private-relay-flaw-710ea7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113674-important-openshift-container-pla-1b8249f1",
-    "title": "RHSA-2026:113674: Important: OpenShift Container Platform 5.0.5 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113674",
-    "publishedAt": "2026-12-15T16:43:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113674-important-openshift-container-pla",
-      "article-1b8249f1",
-      "1b8249f1",
-      "rhsa-2026-113674-important-openshift-container-pla-2eeff9",
-      "rhsa-2026-113674-important-openshift-container-platform-5-0-"
     ]
   }
 ];

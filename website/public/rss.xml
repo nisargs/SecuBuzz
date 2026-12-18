@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:44:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:49:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>1Password breach tied to fake job interview malware</title>
+      <link>https://secubuzz.com/news/1password-breach-tied-to-fake-job-interview-malwar-67c3e660</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-tied-to-fake-job-interview-malwar-67c3e660</guid>
+      <description><![CDATA[1Password disclosed attackers used a fake job interview to deliver malware to a developer's PC, accessing customer data from a November breach. The malware leveraged credential theft and lateral movement to exfiltrate sensitive user information, but no ongoing compromise was confirmed. 1Password urged affected users to review activity, reset passwords, and enabled extra security controls while investigating the incident.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:13:51 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat kernel update for RHEL 9.8 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 9.8 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:00:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118674">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Broadcom Unveils 13 VMware Vulnerabilities, Three Critical Flaws</title>
+      <link>https://secubuzz.com/news/broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50</guid>
+      <description><![CDATA[Broadcom disclosed 13 VMware vulnerabilities, including three critical flaws that let an attacker with administrator privileges inside a virtual machine execute code on the host. VMSA-2026-0012 lists the flaws affecting ESX, vCenter, Workstation, Fusion, and Remote Console with CVSS up to 9.3. Broadcom has issued patches for all affected products; administrators should apply them promptly and verify host isolation controls.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:59:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-vmware-code-execution-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat kernel update for RHEL 9.6 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-eus-43161405</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-eus-43161405</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 9.6 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:52:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118675">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat kernel update for RHEL 10.0 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 10.0 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:48:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118673">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e</link>
@@ -33,6 +78,15 @@
       <pubDate>Fri, 18 Dec 2026 06:58:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118679">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118680: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118680-important-kernel-security-update-06b6b5cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118680-important-kernel-security-update-06b6b5cb</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:57:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118680">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:118677: Important: kernel-rt security update</title>
@@ -96,6 +150,24 @@
       <pubDate>Fri, 18 Dec 2026 05:21:26 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Broadcom Issues Patches for Four Critical VMware Flaws</title>
+      <link>https://secubuzz.com/news/broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5</guid>
+      <description><![CDATA[Broadcom issued updates for 13 VMware vulnerabilities, including four critical flaws that could enable VM escape and host code execution. One identified flaw, CVE-2026-149556, is a heap out-of-bounds memory access in the SVGA device with a CVSS score of 9.3. Broadcom released patches for all affected products; administrators should apply them promptly to mitigate risk.]]></description>
+      <pubDate>Fri, 18 Dec 2026 05:18:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fake Interview Exposes 1Password Customer Data</title>
+      <link>https://secubuzz.com/news/fake-interview-exposes-1password-customer-data-59538fd7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-interview-exposes-1password-customer-data-59538fd7</guid>
+      <description><![CDATA[Fake LinkedIn interview granted attacker access to 1Password’s development environment, stealing customer names, emails, and account details. No vault or password data was accessed, but exposed metadata could aid credential-stuffing or phishing. Affected users should review activity, enable two-factor authentication, and monitor for suspicious logins while 1Password enhances development monitoring.]]></description>
+      <pubDate>Fri, 18 Dec 2026 04:40:41 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/1password-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login</title>
@@ -194,6 +266,15 @@
       <description><![CDATA[GitHub explains how its Copilot Fusion feature selects underlying AI models for code generation. The post details the decision process, including model weighting, fine-tuning data, and cost-optimization strategies, and clarifies that users can influence model choice via configuration. No security implications are noted, but developers should review model updates and monitor for changes in behavior.]]></description>
       <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
       <source url="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Qualys Highlights Ten Toxic Exploit Paths</title>
+      <link>https://secubuzz.com/news/qualys-highlights-ten-toxic-exploit-paths-b7a479f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qualys-highlights-ten-toxic-exploit-paths-b7a479f9</guid>
+      <description><![CDATA[Qualys mapped ten toxic exploit paths on Dec 2026 Patch Tuesday, including NemesIIS, IIS2Bleed, Exchange auth certs, and Azure API secrets. These paths expose unpatched services that can enable privilege escalation or data exfiltration. Teams should review the report, rotate exposed credentials, and apply the latest patches to mitigate the threats.]]></description>
+      <pubDate>Thu, 17 Dec 2026 23:20:50 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/december-2026-patch-tuesday-10-toxic-combinations-defense">CyberNews AI</source>
       <category>General</category>
     </item>
     <item>
@@ -374,87 +455,6 @@
       <description><![CDATA[The SageMaker Python SDK’s training workflows use a predictable default S3 bucket name without verifying ownership, letting a remote actor create that bucket and access customer training data before first use. CVE-2026-149929 permits data exfiltration and model artifact tampering, threatening downstream workflows and model integrity. AWS advises upgrading to SDK 3.1.0+ and enabling bucket ownership checks to mitigate the risk.]]></description>
       <pubDate>Thu, 17 Dec 2026 19:55:24 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
-      <link>https://secubuzz.com/news/critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee</guid>
-      <description><![CDATA[A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:48:21 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118196: Important: flatpak security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118196-important-flatpak-security-update-b3cf565d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118196-important-flatpak-security-update-b3cf565d</guid>
-      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:47:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118196">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome Extended Stable Update Fixes 17 Critical CVEs</title>
-      <link>https://secubuzz.com/news/chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01</guid>
-      <description><![CDATA[Google Chrome Extended Stable channel received an update fixing 17 security vulnerabilities, including a critical CVE-2026-155242. The critical CVE involves a high-severity flaw, while the remaining high CVEs address various use-after-free and memory corruption issues, each with public proof-of-concepts. Chrome users should install the 156.0.8078.159 build to apply the patches and mitigate the identified weaknesses.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:39:45 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Stable Update Fixes 16 Critical and High CVEs</title>
-      <link>https://secubuzz.com/news/chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c</guid>
-      <description><![CDATA[Google Chrome Stable channel updated to 159.0.8154.112/113, fixing 16 security vulnerabilities including critical CVE-2026-155242. The critical CVE is a use-after-free in FileAPI, while the other high CVEs involve use-after-free in XML and other memory corruption bugs, each with public proof-of-concepts. Users should install the 159.0.8154.112/113 build to apply the patches and protect against the identified exploits.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:38:19 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Candiru Spyware Zero-Click Exploit Targets WeChat Users</title>
-      <link>https://secubuzz.com/news/candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a</guid>
-      <description><![CDATA[Candiru spyware deployed a zero-click exploit against WeChat users in Israel, Finland, China, and Yemen, leveraging a client-side vulnerability. Researchers determined the attack chain required no user interaction, enabling remote code execution via a malformed message payload. Security teams should update WeChat to the latest version and monitor for anomalous outbound traffic to mitigate the threat.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:33:00 GMT</pubDate>
-      <source url="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apache Traffic Server Vulnerabilities Fixed in 10.2.2</title>
-      <link>https://secubuzz.com/news/apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71</guid>
-      <description><![CDATA[Apache Traffic Server versions up to 10.2.1 contain multiple vulnerabilities that could allow remote attackers to execute arbitrary code. The flaws stem from insufficient input validation in the HTTP/2 module, leading to potential denial-of-service and code execution. Apache released Traffic Server 9.2.17 and 10.2.2 with fixes; administrators should upgrade promptly to eliminate the risk.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:27:51 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Redis Breach Exposes Customer Database Backups</title>
-      <link>https://secubuzz.com/news/redis-breach-exposes-customer-database-backups-20899598</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/redis-breach-exposes-customer-database-backups-20899598</guid>
-      <description><![CDATA[Redis disclosed a breach where attackers accessed its development and software release infrastructure, exposing customer database backups. The incident involved unauthorized credential compromise, but no evidence of active exploitation or data exfiltration beyond backup files. Redis is investigating the breach and has not released a patch, but recommends monitoring for anomalous activity.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:24:00 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ChromeOS LTS-150 Update Addresses Multiple CVEs</title>
-      <link>https://secubuzz.com/news/chromeos-lts-150-update-addresses-multiple-cves-3f64c275</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-lts-150-update-addresses-multiple-cves-3f64c275</guid>
-      <description><![CDATA[Google Chrome released LTS-150 update for ChromeOS devices, addressing multiple BackgroundFetch and other component vulnerabilities. The update mitigates several high-severity CVEs, including CVE-2026-153100 and CVE-2026-153285 use-after-free bugs, CVE-2026-121107 incorrect authorization, and CVE-2026-153272 PDF flaw, all potentially enabling code execution or information disclosure. ChromeOS users should install the LTS-150 version 150.0.7871.323 to apply the patches; no additional workarounds are required.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:23:17 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion</title>
-      <link>https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df</guid>
-      <description><![CDATA[VMware issued advisory AV26-1279, warning of multiple vulnerabilities affecting ESXi, vCenter, Workstation, Fusion, and Remote Console. The flaws, identified by CVE-2026-149556, CVE-2026-149557, and others, could allow authenticated attackers to gain elevated privileges or execute code. VMware recommends applying the VMSA-2026-0012 updates immediately to mitigate the identified security risks and monitor for related alerts.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:22:43 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
     </item>
   </channel>
