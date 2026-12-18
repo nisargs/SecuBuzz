@@ -252,6 +252,33 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-93547",
+    "cveID": "CVE-2026-93547",
+    "slug": "cve-2026-93547",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-285",
+    "ransomware": false,
+    "description": "A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet also creates the row and the cell.",
+    "requiredAction": "Upgrade com.vaadin:vaadin to version 23.6.14 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7574-87vg-px7c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93547"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-61657",
     "cveID": "CVE-2026-61657",
     "slug": "cve-2026-61657",
@@ -2096,33 +2123,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-149199",
-    "cveID": "CVE-2026-149199",
-    "slug": "cve-2026-149199",
-    "vendor": ".NET (NuGet)",
-    "product": "CliInvoke",
-    "name": "CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.8,
-    "severity": "High",
-    "cwe": "CWE-88",
-    "ransomware": false,
-    "description": "The CliInvoke runner factory has a missing argument-terminator flaw on its non-shell runner code path. When a caller uses RunnerConfigurationFactory.CreateRunnerConfiguration (v3.x) or the equivalent RunnerProcessFactory (v2.x) with a runner that is not detected as PowerShell or cmd (for example, sudo, doas, pkexec, runas), the factory composes the runner's argument vector by appending...",
-    "requiredAction": "Upgrade CliInvoke to version 2.10.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h4rx-7jm8-fr3g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149199"
       }
     ],
     "source": "GITHUB"

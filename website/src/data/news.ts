@@ -11,6 +11,100 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "freshbooks-shuts-down-after-security-threat-6549c69c",
+    "title": "FreshBooks Shuts Down After Security Threat",
+    "summary": "FreshBooks, a cloud accounting platform, disabled its services after detecting a security threat, leaving customers unable to access accounts for over 24 hours. The incident stemmed from an unidentified attack vector that prompted the platform to shut down to prevent potential compromise. FreshBooks has since restored operations and advised users to verify account integrity and monitor for suspicious activity.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "publishedAt": "2026-12-18T21:11:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "freshbooks-shuts-down-after-security-threat",
+      "article-6549c69c",
+      "6549c69c",
+      "freshbooks-shuts-down-after-security-threat-17b9a2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-116565-critical-openshift-container-plat-752b6bca",
+    "title": "RHSA-2026:116565: Critical: OpenShift Container Platform 4.17.62 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.17.62 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.17. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116565",
+    "publishedAt": "2026-12-18T21:03:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-116565-critical-openshift-container-plat",
+      "article-752b6bca",
+      "752b6bca",
+      "rhsa-2026-116565-critical-openshift-container-plat-2ef153",
+      "rhsa-2026-116565-critical-openshift-container-platform-4-17-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115935-critical-openshift-container-plat-654228a2",
+    "title": "RHSA-2026:115935: Critical: OpenShift Container Platform 4.16.79 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.16.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115935",
+    "publishedAt": "2026-12-18T21:03:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115935-critical-openshift-container-plat",
+      "article-654228a2",
+      "654228a2",
+      "rhsa-2026-115935-critical-openshift-container-plat-2ef0ed",
+      "rhsa-2026-115935-critical-openshift-container-platform-4-16-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-6c77a715",
+    "title": "RHSA-2026:118887: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118887",
+    "publishedAt": "2026-12-18T20:51:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427",
+      "article-6c77a715",
+      "6c77a715",
+      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-2ef247",
+      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-100-1-kpat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-058fd2ca",
+    "title": "RHSA-2026:118886: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118886",
+    "publishedAt": "2026-12-18T20:46:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284",
+      "article-058fd2ca",
+      "058fd2ca",
+      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-2ef247",
+      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-148-1-kpat"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118858-important-php8-4-security-update-175942f5",
     "title": "RHSA-2026:118858: Important: php8.4 security update",
     "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -26,6 +120,24 @@ export const news: NewsBrief[] = [
       "article-175942f5",
       "175942f5",
       "rhsa-2026-118858-important-php8-4-security-update-2ef247"
+    ]
+  },
+  {
+    "slug": "polish-energy-firms-hit-by-cyberattacks-d1de5ffb",
+    "title": "Polish Energy Firms Hit by Cyberattacks",
+    "summary": "Polish energy companies Orlen and Tauron experienced cyberattacks that disrupted gas station sales operations and may have compromised internal data. Attackers leveraged phishing and credential theft to gain access to corporate networks, causing temporary shutdowns of point-of-sale systems. Both firms are conducting forensic investigations and have applied security patches to restore full functionality and protect customer transactions.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "publishedAt": "2026-12-18T20:12:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-energy-firms-hit-by-cyberattacks",
+      "article-d1de5ffb",
+      "d1de5ffb",
+      "polish-energy-firms-hit-by-cyberattacks-487faf"
     ]
   },
   {
@@ -99,6 +211,25 @@ export const news: NewsBrief[] = [
       "e905a724",
       "spring-components-vulnerability-affects-multiple-v-7742fa",
       "spring-components-vulnerability-affects-multiple-versions"
+    ]
+  },
+  {
+    "slug": "google-chrome-vulnerability-affects-stable-channel-b3389395",
+    "title": "Google Chrome Vulnerability Affects Stable Channel Versions",
+    "summary": "Google Chrome users face a vulnerability affecting stable channel versions prior to 159.0.8154.112 on Windows and Mac, and 159.0.8154.112 on Linux. The flaw allows attackers to execute arbitrary code via a crafted web page, potentially compromising user data. Google has released patches for affected builds; administrators should update Chrome immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+    "publishedAt": "2026-12-18T18:43:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-chrome-vulnerability-affects-stable-channel",
+      "article-b3389395",
+      "b3389395",
+      "google-chrome-vulnerability-affects-stable-channel-170ca7",
+      "google-chrome-vulnerability-affects-stable-channel-versions"
     ]
   },
   {
@@ -882,6 +1013,25 @@ export const news: NewsBrief[] = [
       "article-bd18b854",
       "bd18b854",
       "microsoft-scan-unleashes-azure-storage-outage-46ff7e"
+    ]
+  },
+  {
+    "slug": "whatsapp-scam-hijacks-accounts-via-fake-voting-pag-09be38f0",
+    "title": "WhatsApp Scam Hijacks Accounts via Fake Voting Page",
+    "summary": "The Pointe Fisher phishing campaign lures WhatsApp users with a fake ballet contest voting page, tricking them into linking an attacker’s device to their account. Once linked, the attacker gains access to the victim’s messages and contact list, enabling further social engineering. Security teams should block the malicious URL, enforce two-factor authentication, and educate users about suspicious voting links.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/pointe-fisher/",
+    "publishedAt": "2026-12-18T12:52:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-scam-hijacks-accounts-via-fake-voting-pag",
+      "article-09be38f0",
+      "09be38f0",
+      "whatsapp-scam-hijacks-accounts-via-fake-voting-pag-501fc4",
+      "whatsapp-scam-hijacks-accounts-via-fake-voting-page"
     ]
   },
   {
@@ -1771,6 +1921,27 @@ export const news: NewsBrief[] = [
       "article-a2fab8d5",
       "a2fab8d5",
       "vendor-risk-controls-monitoring-contracts-access-244fb5"
+    ]
+  },
+  {
+    "slug": "zdi-26-1285-apache-pinot-create-deserialization-of-5facb8ae",
+    "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-138348.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+    "publishedAt": "2026-12-18T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-138348"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1285-apache-pinot-create-deserialization-of",
+      "article-5facb8ae",
+      "5facb8ae",
+      "zdi-26-1285-apache-pinot-create-deserialization-of-77f43f",
+      "zdi-26-1285-apache-pinot-create-deserialization-of-untrusted"
     ]
   },
   {
@@ -9534,179 +9705,6 @@ export const news: NewsBrief[] = [
       "article-d9a7f94d",
       "d9a7f94d",
       "ai-hackers-achieve-cloud-access-in-3-hours-64dd37"
-    ]
-  },
-  {
-    "slug": "usn-9815-1-dpkg-vulnerability-c256cbc6",
-    "title": "USN-9815-1: dpkg vulnerability",
-    "summary": "Thai Duong discovered that dpkg incorrectly handled the unpacking of 3.0 (quilt) source packages in certain circumstances. A malicious source package could exploit this issue to modify or remove arbitrary files through symlink traversal, leading to arbitrary file modification or removal.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9815-1",
-    "publishedAt": "2026-12-16T08:42:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9815-1-dpkg-vulnerability",
-      "article-c256cbc6",
-      "c256cbc6",
-      "usn-9815-1-dpkg-vulnerability-7e1878"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116485-moderate-cockpit-appstream-securi-b2cea521",
-    "title": "RHSA-2026:116485: Moderate: cockpit-appstream security update",
-    "summary": "An update for cockpit-appstream is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116485",
-    "publishedAt": "2026-12-16T08:34:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116485-moderate-cockpit-appstream-securi",
-      "article-b2cea521",
-      "b2cea521",
-      "rhsa-2026-116485-moderate-cockpit-appstream-securi-2ef14f",
-      "rhsa-2026-116485-moderate-cockpit-appstream-security-update"
-    ]
-  },
-  {
-    "slug": "cisa-warns-ransomware-actors-exploit-vmware-authen-c8ba0d3c",
-    "title": "CISA Warns Ransomware Actors Exploit VMware Authentication Flaw",
-    "summary": "Ransomware gangs are actively targeting an authentication bypass vulnerability within VMware Tools to compromise affected systems. The flaw enables threat actors to circumvent authentication mechanisms and establish unauthorized access during active attacks. CISA advises administrators to investigate networks for potential exploitation and implement recommended vendor mitigations immediately.",
-    "category": "Ransomware",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "publishedAt": "2026-12-16T08:29:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-warns-ransomware-actors-exploit-vmware-authen",
-      "article-c8ba0d3c",
-      "c8ba0d3c",
-      "cisa-warns-ransomware-actors-exploit-vmware-authen-1c1d12",
-      "cisa-warns-ransomware-actors-exploit-vmware-authentication-f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116486-important-nodejs22-security-updat-b94e359e",
-    "title": "RHSA-2026:116486: Important: nodejs22 security update",
-    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116486",
-    "publishedAt": "2026-12-16T08:27:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116486-important-nodejs22-security-updat",
-      "article-b94e359e",
-      "b94e359e",
-      "rhsa-2026-116486-important-nodejs22-security-updat-2ef14f",
-      "rhsa-2026-116486-important-nodejs22-security-update"
-    ]
-  },
-  {
-    "slug": "gitlab-patches-critical-image-processing-remote-co-24febe4c",
-    "title": "GitLab Patches Critical Image Processing Remote Code Execution",
-    "summary": "GitLab issued emergency updates addressing a critical remote code execution flaw in its Exiftool integration. Tracked as CVE-2026-151084, the vulnerability enables attackers to execute arbitrary code on vulnerable servers by submitting specially crafted malicious images. Administrators of self-managed Community Edition and Enterprise Edition installations should upgrade immediately to remediate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gitlab-exiftool-flaw/",
-    "publishedAt": "2026-12-16T08:20:45.000Z",
-    "cves": [
-      "CVE-2026-151084"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-patches-critical-image-processing-remote-co",
-      "article-24febe4c",
-      "24febe4c",
-      "gitlab-patches-critical-image-processing-remote-co-aa63e5",
-      "gitlab-patches-critical-image-processing-remote-code-executi"
-    ]
-  },
-  {
-    "slug": "vmware-vcenter-flaw-exploited-by-ai-assisted-actor-99edef33",
-    "title": "VMware vCenter Flaw Exploited by AI-Assisted Actors",
-    "summary": "A threat actor cloned a public PoC and exploited a VMware vCenter flaw on November 29, five days after disclosure. The flaw permits remote code execution via type-confusion in the vCenter web interface, with a public PoC indicating active exploitation. VMware issued an urgent patch on December 1; admins should apply it immediately and disable exposed vCenter services.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-    "publishedAt": "2026-12-16T08:18:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-vcenter-flaw-exploited-by-ai-assisted-actor",
-      "article-99edef33",
-      "99edef33",
-      "vmware-vcenter-flaw-exploited-by-ai-assisted-actor-6ae7fa",
-      "vmware-vcenter-flaw-exploited-by-ai-assisted-actors"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116481-important-mod-md-security-bug-fix-5941e5f3",
-    "title": "RHSA-2026:116481: Important: mod_md security, bug fix, and enhancement update",
-    "summary": "An update for mod_md is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116481",
-    "publishedAt": "2026-12-16T08:10:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116481-important-mod-md-security-bug-fix",
-      "article-5941e5f3",
-      "5941e5f3",
-      "rhsa-2026-116481-important-mod-md-security-bug-fix-2ef14f",
-      "rhsa-2026-116481-important-mod-md-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-webkitgtk4-security-update-2f2126a1",
-    "title": "Red Hat Releases WebKitGTK4 Security Update",
-    "summary": "Red Hat issued an important security update for the webkitgtk4 component on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses vulnerabilities, each with a CVSS base score listed in the referenced CVE links, and is rated as having an important security impact.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116482",
-    "publishedAt": "2026-12-16T08:06:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-webkitgtk4-security-update",
-      "article-2f2126a1",
-      "2f2126a1",
-      "red-hat-releases-webkitgtk4-security-update-2ef14f"
-    ]
-  },
-  {
-    "slug": "critical-fortiweb-flaw-lets-hackers-bypass-login-a-e2354238",
-    "title": "Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online",
-    "summary": "A critical flaw in Fortinet’s FortiWeb web application firewall can let remote attackers bypass the login screen and run requests as an administrator without credentials. Fortinet disclosed CVE-2026-142383 on December 9, 2026, and gave it a severity score of 9.8 out of 10.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/",
-    "publishedAt": "2026-12-16T08:04:18.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "critical-fortiweb-flaw-lets-hackers-bypass-login-a",
-      "article-e2354238",
-      "e2354238",
-      "critical-fortiweb-flaw-lets-hackers-bypass-login-a-4b49af",
-      "critical-fortiweb-flaw-lets-hackers-bypass-login-as-101-757-"
     ]
   }
 ];
