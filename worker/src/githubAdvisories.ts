@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-fv8q-rwj8-2c55",
+    "cveID": "GHSA-fv8q-rwj8-2c55",
+    "slug": "ghsa-fv8q-rwj8-2c55",
+    "vendor": "Java (Maven)",
+    "product": "io.openremote:openremote-manager",
+    "name": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "The SyslogResource REST endpoint at GET /api/{realm}/syslog/event uses the weaker READ_RULES_ROLE (read:rules) for access control instead of the READ_LOGS_ROLE used by the equivalent WebSocket subscription. More critically, the underlying SyslogService.getEvents() method (line 203) builds a JPA query with only time, level, and category filters — no realm filtering.",
+    "requiredAction": "Upgrade io.openremote:openremote-manager to version 1.26.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-5948-5q78-cvg6",
     "cveID": "GHSA-5948-5q78-cvg6",
     "slug": "ghsa-5948-5q78-cvg6",
@@ -1148,33 +1171,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77563"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77527",
-    "cveID": "CVE-2026-77527",
-    "slug": "cve-2026-77527",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Missing server-side validation of dependency-proxy \"Minimum release age\" allows silently disabling the cooldown supply-chain protection",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "The “Minimum release age” (cooldown period) of the dependency proxy / dependency firewall is a supply-chain protection: it blocks package versions that were published more recently than the configured number of hours, mitigating attacks that rely on freshly published malicious package versions. The value is range-checked only in the UI (min={0}) and is not validated server-side.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-479r-gv45-rqj9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77527"
       }
     ],
     "source": "GITHUB"
