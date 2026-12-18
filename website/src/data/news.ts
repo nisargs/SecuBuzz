@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1",
+    "title": "Pan-OS Issues OSS CVE Impact Assessment Bulletin",
+    "summary": "Pan-OS vendor releases informational bulletin assessing impact of open-source component CVEs on its platform. The bulletin reviews multiple OSS vulnerabilities, none of which are currently exploitable in PAN-OS, and provides risk ratings based on severity scores. No patch is required, but users should monitor for future updates and apply recommended mitigations if applicable.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+    "publishedAt": "2026-12-18T02:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pan-os-issues-oss-cve-impact-assessment-bulletin",
+      "article-3f9c8fc1",
+      "3f9c8fc1",
+      "pan-os-issues-oss-cve-impact-assessment-bulletin-101918"
+    ]
+  },
+  {
     "slug": "leadership-floods-teams-after-major-vulnerability-59f1451f",
     "title": "Leadership Floods Teams After Major Vulnerability News",
     "summary": "A major vulnerability in the public domain triggers a flood of leadership messages to incident response teams. The rapid influx of identical queries overwhelms inboxes and chat channels, delaying focused incident handling. Organizations should predefine concise, role-based communication templates, centralize updates, and enforce a single source of truth to maintain operational clarity.",
@@ -46,6 +64,24 @@ export const news: NewsBrief[] = [
       "7d008580",
       "node-js-issues-patch-for-json-parse-rce-vulnerabil-40e4a1",
       "node-js-issues-patch-for-json-parse-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "github-copilot-fusion-model-selection-explained-5be8aca7",
+    "title": "GitHub Copilot Fusion Model Selection Explained",
+    "summary": "GitHub explains how its Copilot Fusion feature selects underlying AI models for code generation. The post details the decision process, including model weighting, fine-tuning data, and cost-optimization strategies, and clarifies that users can influence model choice via configuration. No security implications are noted, but developers should review model updates and monitor for changes in behavior.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "publishedAt": "2026-12-17T23:34:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-copilot-fusion-model-selection-explained",
+      "article-5be8aca7",
+      "5be8aca7",
+      "github-copilot-fusion-model-selection-explained-4289f6"
     ]
   },
   {
@@ -578,6 +614,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-apicurio-registry-3-3-4-container-6deee958",
+    "title": "Red Hat Releases Apicurio Registry 3.3.4 Container Images",
+    "summary": "Red Hat publishes new container images for Apicurio Registry version 3.3.4, including OpenShift-ready builds. The release incorporates upstream updates, security patches, and performance improvements, and is available through Red Hat’s container registry. Users should pull the latest images and redeploy to benefit from the updated components, ensuring compatibility with existing registry deployments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118052",
+    "publishedAt": "2026-12-17T19:05:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-apicurio-registry-3-3-4-container",
+      "article-6deee958",
+      "6deee958",
+      "red-hat-releases-apicurio-registry-3-3-4-container-2ef228",
+      "red-hat-releases-apicurio-registry-3-3-4-container-images"
+    ]
+  },
+  {
     "slug": "red-hat-releases-openshift-4-14-81-security-update-5f4eac3f",
     "title": "Red Hat Releases OpenShift 4.14.81 Security Update",
     "summary": "Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.",
@@ -593,6 +648,24 @@ export const news: NewsBrief[] = [
       "article-5f4eac3f",
       "5f4eac3f",
       "red-hat-releases-openshift-4-14-81-security-update-2eeffd"
+    ]
+  },
+  {
+    "slug": "aof-based-attacks-incident-response-insights-1a7d1e9e",
+    "title": "AOF-Based Attacks: Incident Response Insights",
+    "summary": "The newsletter discusses the growing prevalence of AOF-based attacks and their impact on incident response teams. It outlines mitigation strategies, tooling recommendations, and best practices for detecting and neutralizing such attacks, emphasizing the need for updated playbooks. Responders are encouraged to review current defenses and maintain situational awareness to preserve operational stability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+    "publishedAt": "2026-12-17T19:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aof-based-attacks-incident-response-insights",
+      "article-1a7d1e9e",
+      "1a7d1e9e",
+      "aof-based-attacks-incident-response-insights-1777da"
     ]
   },
   {
@@ -3573,6 +3646,25 @@ export const news: NewsBrief[] = [
       "828a5aac",
       "hackers-compromise-two-redis-github-accounts-to-ta-5349ee",
       "hackers-compromise-two-redis-github-accounts-to-target-ci-cd"
+    ]
+  },
+  {
+    "slug": "isc-releases-thursday-17-dec-2026-stormcast-podcas-2445d595",
+    "title": "ISC Releases Thursday 17 Dec 2026 Stormcast Podcast",
+    "summary": "The SANS Internet Storm Center released its Thursday 17 December 2026 Stormcast podcast, summarizing recent cyber threat activity. The episode covers emerging malware trends, phishing campaigns, and notable vulnerability disclosures observed in the preceding week. Listeners can access the full recording and transcript via the ISC website, which also archives historical threat intelligence reports.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33634",
+    "publishedAt": "2026-12-17T02:55:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-releases-thursday-17-dec-2026-stormcast-podcas",
+      "article-2445d595",
+      "2445d595",
+      "isc-releases-thursday-17-dec-2026-stormcast-podcas-57dd85",
+      "isc-releases-thursday-17-dec-2026-stormcast-podcast"
     ]
   },
   {
@@ -8436,6 +8528,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-ios-27-4-beta-update-1afd26d8",
+    "title": "Apple Releases iOS 27.4 Beta Update",
+    "summary": "Apple released iOS 27.4 beta (24D5036h) as part of its regular update cycle. The beta includes performance improvements, bug fixes, minor UI glitch corrections, but no security vulnerabilities are reported. Users can download the beta from the official Apple website and should test it in controlled environments before deployment in a test lab.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215f/",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ios-27-4-beta-update",
+      "article-1afd26d8",
+      "1afd26d8",
+      "apple-releases-ios-27-4-beta-update-288a30"
+    ]
+  },
+  {
+    "slug": "apple-releases-macos-27-4-beta-a4aae71c",
+    "title": "Apple Releases macOS 27.4 Beta",
+    "summary": "Apple released macOS 27.4 beta (26D5036g) as part of its routine update schedule. The beta contains performance tweaks, bug fixes, and minor UI improvements, with no security flaws disclosed. Users may download the beta from Apple’s official site and should evaluate it in a controlled lab environment before production for testing.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215d/",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-macos-27-4-beta",
+      "article-a4aae71c",
+      "a4aae71c",
+      "apple-releases-macos-27-4-beta-288a30"
+    ]
+  },
+  {
     "slug": "tvos-27-4-beta-released-66356f52",
     "title": "tvOS 27.4 Beta Released",
     "summary": "Apple released the tvOS 27.4 beta (build 24K5531f) for developers and testers, providing early access to upcoming features. The beta includes new API enhancements, performance improvements, and minor security fixes that address previously reported issues. Users should download the beta from the Apple Developer portal, test compatibility, and report any regressions before deploying to production.",
@@ -9386,6 +9514,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-cve-2026-148063-animation-discrepancy-fixed-68a901d0",
+    "title": "Chrome CVE-2026-148063: Animation Discrepancy Fixed",
+    "summary": "Google Chrome assigned CVE-2026-148063 to an observable animation discrepancy that could affect rendering consistency. The flaw does not provide code execution or data exfiltration capabilities, but may impact user experience in certain contexts. Microsoft Edge (Chromium-based) incorporates the same Chromium patch; users should update to the latest release via the Chrome update channel.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-148063"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-148063-animation-discrepancy-fixed",
+      "article-68a901d0",
+      "68a901d0",
+      "chrome-cve-2026-148063-animation-discrepancy-fixed-1fbee0"
+    ]
+  },
+  {
+    "slug": "chromium-fixes-webrtc-state-validation-flaw-cve-20-81f19529",
+    "title": "Chromium Fixes WebRTC State Validation Flaw CVE-2026-147997",
+    "summary": "Chromium addresses CVE-2026-147997, an improper state validation flaw in WebRTC impacting Google Chrome and Microsoft Edge. The vulnerability could allow remote code execution or memory corruption via crafted WebRTC interactions, though no active exploitation or CVSS rating is disclosed. Microsoft Edge receives the fix through Chromium upstream integration; administrators should deploy the latest Chrome and Edge updates immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-147997"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-fixes-webrtc-state-validation-flaw-cve-20",
+      "article-81f19529",
+      "81f19529",
+      "chromium-fixes-webrtc-state-validation-flaw-cve-20-1fbf32",
+      "chromium-fixes-webrtc-state-validation-flaw-cve-2026-147997"
+    ]
+  },
+  {
     "slug": "chrome-uninitialized-variable-vulnerability-in-ang-aca6d791",
     "title": "Chrome Uninitialized Variable Vulnerability in ANGLE",
     "summary": "Chromium CVE-2026-147922 exposes an uninitialized variable in the ANGLE graphics layer of Google Chrome, potentially affecting all Chromium-based browsers. The flaw arises from improper memory initialization during rendering, but no active exploitation or public PoC has been reported. Microsoft Edge and Google Chrome have released patches in the latest update; users should install the update to mitigate the issue.",
@@ -9444,189 +9613,6 @@ export const news: NewsBrief[] = [
       "article-46ec879b",
       "46ec879b",
       "chrome-autofill-use-after-free-cve-2026-147921-1fbf33"
-    ]
-  },
-  {
-    "slug": "chrome-pdfium-use-after-free-cve-2026-147995-05e42e1c",
-    "title": "Chrome PDFium Use-After-Free CVE-2026-147995",
-    "summary": "A use-after-free vulnerability in Chrome’s PDFium renderer, CVE-2026-147995, can corrupt memory when parsing malicious PDFs. The flaw stems from improper handling of PDF objects, possibly allowing arbitrary code execution if a crafted document is opened; no exploit is known. Microsoft Edge, built on Chromium, includes the same patch in its latest update; users should update to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147995"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-pdfium-use-after-free-cve-2026-147995",
-      "article-05e42e1c",
-      "05e42e1c",
-      "chrome-pdfium-use-after-free-cve-2026-147995-1fbf32"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-147993-enables-unauthorized-pass-82e96894",
-    "title": "Chromium CVE-2026-147993 Enables Unauthorized Passkey Use",
-    "summary": "Chromium’s CVE-2026-147993 flaw allows unauthorized use of Web Authentication passkeys by bypassing authorization checks. The issue, affecting Google Chrome and inherited by Microsoft Edge, could let attackers authenticate as legitimate users without the physical key. Google has released a patch in the latest Chrome update; users should upgrade promptly to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147993"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-147993-enables-unauthorized-pass",
-      "article-82e96894",
-      "82e96894",
-      "chromium-cve-2026-147993-enables-unauthorized-pass-1fbf32",
-      "chromium-cve-2026-147993-enables-unauthorized-passkey-use"
-    ]
-  },
-  {
-    "slug": "copilot-fusion-cuts-coding-energy-by-41-b62dcc77",
-    "title": "Copilot Fusion Cuts Coding Energy by 41%",
-    "summary": "GitHub Copilot Fusion cuts energy usage for coding agent tasks by 41% versus the runner-up on Terminal-Bench 4.1, per a Microsoft AI for Good Lab analysis. The study highlights that computational demands translate to reduced carbon footprints for developers using AI-assisted coding. Organizations can adopt Copilot Fusion to improve sustainability metrics while maintaining productivity, though no security implications are noted.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "copilot-fusion-cuts-coding-energy-by-41",
-      "article-b62dcc77",
-      "b62dcc77",
-      "copilot-fusion-cuts-coding-energy-by-41-5abeda"
-    ]
-  },
-  {
-    "slug": "chrome-ozone-use-after-free-cve-2026-147855-fixed-927613b7",
-    "title": "Chrome Ozone Use-After-Free CVE-2026-147855 Fixed",
-    "summary": "A use-after-free flaw (CVE-2026-147855) in Chromium’s Ozone compositor was found in Google Chrome. The bug can corrupt memory during surface creation, potentially enabling arbitrary code execution if exploited in a privileged context. Microsoft Edge, which embeds Chromium, has applied the Chrome patch; users should update to the latest Edge release.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147855"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-ozone-use-after-free-cve-2026-147855-fixed",
-      "article-927613b7",
-      "927613b7",
-      "chrome-ozone-use-after-free-cve-2026-147855-fixed-1fbf36"
-    ]
-  },
-  {
-    "slug": "chrome-modularization-authorization-flaw-cve-2026-7107c851",
-    "title": "Chrome Modularization Authorization Flaw CVE-2026-147994 Fixed",
-    "summary": "An incorrect authorization flaw (CVE-2026-147994) in Chromium’s modularization component was identified in Google Chrome. The bug permits a local attacker to bypass module access controls, potentially allowing privilege escalation within the browser. Microsoft Edge, which incorporates Chromium, has applied the Chrome patch; users should update to the latest Edge release to mitigate the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147994"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-modularization-authorization-flaw-cve-2026",
-      "article-7107c851",
-      "7107c851",
-      "chrome-modularization-authorization-flaw-cve-2026-1fbf32",
-      "chrome-modularization-authorization-flaw-cve-2026-147994-fix"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-147854-improper-navigation-input-v-1613d9f0",
-    "title": "Chrome CVE-2026-147854 Improper Navigation Input Validation",
-    "summary": "Chrome’s navigation component contains an improper input validation flaw identified as CVE-2026-147854. The vulnerability permits attackers to supply crafted URLs that may trigger unexpected behavior or memory corruption, but no active exploitation has been reported. Microsoft Edge users should install the latest Chromium-based update, which incorporates the patch, and verify that navigation handling is unaffected.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147854"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-147854-improper-navigation-input-v",
-      "article-1613d9f0",
-      "1613d9f0",
-      "chrome-cve-2026-147854-improper-navigation-input-v-1fbf36",
-      "chrome-cve-2026-147854-improper-navigation-input-validation"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-148061-improper-worker-authorizati-61bd7fab",
-    "title": "Chrome CVE-2026-148061 Improper Worker Authorization",
-    "summary": "Chrome’s worker subsystem contains an improper authorization flaw identified as CVE-2026-148061. The defect allows a malicious script to elevate privileges within a worker context, potentially enabling cross-origin data access, though no public exploit has been disclosed. Edge users should apply the latest Chromium update that addresses the issue and review worker permissions in their applications.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-148061"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-148061-improper-worker-authorizati",
-      "article-61bd7fab",
-      "61bd7fab",
-      "chrome-cve-2026-148061-improper-worker-authorizati-1fbee0",
-      "chrome-cve-2026-148061-improper-worker-authorization"
-    ]
-  },
-  {
-    "slug": "microsoft-edge-inherits-chromium-fix-for-sync-vali-33977b63",
-    "title": "Microsoft Edge Inherits Chromium Fix for Sync Validation Flaw",
-    "summary": "Microsoft disclosed CVE-2026-147991, an improper input validation vulnerability in Google Chrome's Sync component affecting Chromium-based Microsoft Edge. The flaw stems from inadequate input handling within Sync, and Edge inherits exposure because it ingests Chromium code. Google addressed the vulnerability upstream, and Microsoft confirms Edge customers receive the fix through Chromium ingestion; users should update Edge to the latest release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147991"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-edge-inherits-chromium-fix-for-sync-vali",
-      "article-33977b63",
-      "33977b63",
-      "microsoft-edge-inherits-chromium-fix-for-sync-vali-1fbf32",
-      "microsoft-edge-inherits-chromium-fix-for-sync-validation-fla"
-    ]
-  },
-  {
-    "slug": "edge-absorbs-chromium-patch-for-save-to-drive-flaw-98e8973c",
-    "title": "Edge Absorbs Chromium Patch for Save to Drive Flaw",
-    "summary": "Microsoft published CVE-2026-147919, an improper input validation vulnerability in Google Chrome's Save to Drive component impacting Chromium-based Microsoft Edge. The root cause is insufficient validation of input processed by the Save to Drive functionality, with no active exploitation or public proof-of-concept indicated. Google resolved the flaw in Chromium, and Microsoft advises updating Edge to the current patched version.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147919"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "edge-absorbs-chromium-patch-for-save-to-drive-flaw",
-      "article-98e8973c",
-      "98e8973c",
-      "edge-absorbs-chromium-patch-for-save-to-drive-flaw-1fbf33"
     ]
   }
 ];

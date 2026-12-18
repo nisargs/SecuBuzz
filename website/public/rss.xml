@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:50:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:36:52 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pan-OS Issues OSS CVE Impact Assessment Bulletin</title>
+      <link>https://secubuzz.com/news/pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1</guid>
+      <description><![CDATA[Pan-OS vendor releases informational bulletin assessing impact of open-source component CVEs on its platform. The bulletin reviews multiple OSS vulnerabilities, none of which are currently exploitable in PAN-OS, and provides risk ratings based on severity scores. No patch is required, but users should monitor for future updates and apply recommended mitigations if applicable.]]></description>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/PAN-SA-2026-0006">Palo Alto Networks PSIRT</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Leadership Floods Teams After Major Vulnerability News</title>
       <link>https://secubuzz.com/news/leadership-floods-teams-after-major-vulnerability-59f1451f</link>
@@ -24,6 +33,15 @@
       <pubDate>Thu, 17 Dec 2026 23:34:57 GMT</pubDate>
       <source url="https://socket.dev/blog/nodejs-json-parse-rce">Socket.dev</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusion Model Selection Explained</title>
+      <link>https://secubuzz.com/news/github-copilot-fusion-model-selection-explained-5be8aca7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-copilot-fusion-model-selection-explained-5be8aca7</guid>
+      <description><![CDATA[GitHub explains how its Copilot Fusion feature selects underlying AI models for code generation. The post details the decision process, including model weighting, fine-tuning data, and cost-optimization strategies, and clarifies that users can influence model choice via configuration. No security implications are noted, but developers should review model updates and monitor for changes in behavior.]]></description>
+      <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">GitHub Security Blog</source>
+      <category>General</category>
     </item>
     <item>
       <title>PHP Foundation Security Releases - December 17, 2026</title>
@@ -269,6 +287,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Red Hat Releases Apicurio Registry 3.3.4 Container Images</title>
+      <link>https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-6deee958</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-6deee958</guid>
+      <description><![CDATA[Red Hat publishes new container images for Apicurio Registry version 3.3.4, including OpenShift-ready builds. The release incorporates upstream updates, security patches, and performance improvements, and is available through Red Hat’s container registry. Users should pull the latest images and redeploy to benefit from the updated components, ensuring compatibility with existing registry deployments.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:05:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118052">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases OpenShift 4.14.81 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</guid>
@@ -276,6 +303,15 @@
       <pubDate>Thu, 17 Dec 2026 19:01:41 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113725">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AOF-Based Attacks: Incident Response Insights</title>
+      <link>https://secubuzz.com/news/aof-based-attacks-incident-response-insights-1a7d1e9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aof-based-attacks-incident-response-insights-1a7d1e9e</guid>
+      <description><![CDATA[The newsletter discusses the growing prevalence of AOF-based attacks and their impact on incident response teams. It outlines mitigation strategies, tooling recommendations, and best practices for detecting and neutralizing such attacks, emphasizing the need for updated playbooks. Responders are encouraged to review current defenses and maintain situational awareness to preserve operational stability.]]></description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/">Cisco Talos</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Updates PostgreSQL-ODBC Driver</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.]]></description>
       <pubDate>Thu, 17 Dec 2026 16:38:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Malware Embedded in 16 VSX Extensions Steals Developer Credentials</title>
-      <link>https://secubuzz.com/news/malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d</guid>
-      <description><![CDATA[Hackers embedded malware in 16 Open VSX coding extensions masquerading as Solidity tools. The malicious code silently installed itself during code-analysis checks and could re-execute at login, compromising developer credentials and private source code. Security teams should audit VSX extensions, remove suspicious packages, and enforce strict code-review policies to mitigate credential theft.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:35:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/16-coding-extensions/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>PHP Vulnerabilities Affect Versions Up to 8.6.1</title>
-      <link>https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9</guid>
-      <description><![CDATA[The Canadian Centre for Cyber Security released advisory AV26-1278, indicating PHP versions before 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 contain undisclosed vulnerabilities. The flaws lack public proof of exploitation but could enable remote code execution or privilege escalation under specific conditions. Administrators should review the advisory links and apply forthcoming patches as soon as they become available.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:34:01 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>TA393 Targets Microsoft 365 and Signal for UAE, Saudi</title>
-      <link>https://secubuzz.com/news/ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459</guid>
-      <description><![CDATA[Suspected hackers-for-hire group TA393 targeted Microsoft 365 and Signal accounts of UAE and Saudi government ministries and energy firms. Attackers used credential theft and phishing to gain access, enabling surveillance of officials, though no breach reports exist. Security teams should enforce MFA, monitor anomalous logins, and apply latest Microsoft 365 updates to mitigate credential risks.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:33:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-for-hire/">Cyber Security News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118078: Important: php:8.2 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118078-important-php-8-2-security-update-b524954a</guid>
-      <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:28:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118078">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
