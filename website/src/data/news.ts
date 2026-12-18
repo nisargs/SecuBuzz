@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-reconstructs-shredded-documents-in-minutes-50612564",
+    "title": "AI Reconstructs Shredded Documents in Minutes",
+    "summary": "An AI model, 6.3 Astra, can reconstruct shredded documents from overhead scans, fully recovering four cross-cut shredded files in 20 minutes. The method disperses shreds in a clear box, captures thousands of strobe-light photos, and uses a neural network to assemble fragments without prior context.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+    "publishedAt": "2026-12-18T12:01:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-reconstructs-shredded-documents-in-minutes",
+      "article-50612564",
+      "50612564",
+      "ai-reconstructs-shredded-documents-in-minutes-97de6f"
+    ]
+  },
+  {
+    "slug": "pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6",
+    "title": "PingAM Self-Hosted Vulnerability Grants Elevated Access",
+    "summary": "Ping Identity’s self-hosted PingAM suffers an improper validation flaw that attackers exploit to gain elevated access. The vulnerability arises from default, unhardened configurations that bypass authentication checks, enabling privilege escalation to administrative roles. Administrators should harden PingAM settings, apply the latest security patch, and restrict default credentials immediately in production.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "publishedAt": "2026-12-18T11:41:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pingam-self-hosted-vulnerability-grants-elevated-a",
+      "article-a1464ef6",
+      "a1464ef6",
+      "pingam-self-hosted-vulnerability-grants-elevated-a-1931f0",
+      "pingam-self-hosted-vulnerability-grants-elevated-access"
+    ]
+  },
+  {
+    "slug": "suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "publishedAt": "2026-12-18T11:37:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "suspected-iranian-hackers-use-fake-atlantic-counci",
+      "article-ff23813f",
+      "ff23813f",
+      "suspected-iranian-hackers-use-fake-atlantic-counci-7e7b56",
+      "suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-"
+    ]
+  },
+  {
+    "slug": "barracuda-esg-command-injection-exploited-in-zero-1a12da58",
+    "title": "Barracuda ESG Command Injection Exploited in Zero-Day Attacks",
+    "summary": "Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "publishedAt": "2026-12-18T11:24:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-esg-command-injection-exploited-in-zero",
+      "article-1a12da58",
+      "1a12da58",
+      "barracuda-esg-command-injection-exploited-in-zero-1c4bd4",
+      "barracuda-esg-command-injection-exploited-in-zero-day-attack"
+    ]
+  },
+  {
     "slug": "persona-adds-voice-attestation-to-counter-phishing-95e4faf8",
     "title": "Persona Adds Voice Attestation to Counter Phishing",
     "summary": "Persona has launched automated Voice Attestation, a spoken authorization feature that builds on its existing identity verification and liveness detection. During a short video selfie, users recite randomized digits and confirm the action, allowing businesses to verify presence and intent before proceeding. This capability helps detect phishing and injection attempts, giving users a chance to spot scams before authorization.",
@@ -26,6 +101,64 @@ export const news: NewsBrief[] = [
       "article-95e4faf8",
       "95e4faf8",
       "persona-adds-voice-attestation-to-counter-phishing-12db63"
+    ]
+  },
+  {
+    "slug": "drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add",
+    "title": "Drupal JSON:API Data Leak Exploited via CVE-2026-154269",
+    "summary": "Drupal’s JSON:API module is compromised by CVE-2026-154269, enabling unauthenticated attackers to read restricted data. The flaw bypasses authentication checks, exposing sensitive content such as user profiles and configuration files without requiring credentials. Drupal maintainers have issued a patch; site administrators should update to the latest release and restrict API access.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "publishedAt": "2026-12-18T11:04:15.000Z",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "drupal-json-api-data-leak-exploited-via-cve-2026-1",
+      "article-e8883add",
+      "e8883add",
+      "drupal-json-api-data-leak-exploited-via-cve-2026-1-5fe9a8",
+      "drupal-json-api-data-leak-exploited-via-cve-2026-154269"
+    ]
+  },
+  {
+    "slug": "red-hat-offers-free-pqc-readiness-review-5f5d0430",
+    "title": "Red Hat Offers Free PQC Readiness Review",
+    "summary": "Red Hat offers a free global PQC Readiness Review to help enterprises evaluate their infrastructure for quantum-ready security. The engagement identifies PQC gaps, outlines a migration path, and addresses the “harvest-now, decrypt-later” threat that lets adversaries capture encrypted traffic for future decryption. Organizations should book the free review to plan quantum-resistant controls before quantum computers become operational.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
+    "publishedAt": "2026-12-18T10:56:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-offers-free-pqc-readiness-review",
+      "article-5f5d0430",
+      "5f5d0430",
+      "red-hat-offers-free-pqc-readiness-review-12c63d"
+    ]
+  },
+  {
+    "slug": "russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d",
+    "title": "Russian Cybercriminal Sentenced for SCADA Attack Funding",
+    "summary": "Artem Vladimirovich Revenskii, a Russian cybercriminal, paid a state-backed group to breach SCADA systems at oil and gas sites and attempted to sell the attack to buyers. He pleaded guilty in May to wire-fraud conspiracy and is serving a 100-month U.S. federal prison sentence. The case underscores legal risks for those enabling industrial sabotage and the need for supply-chain vigilance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+    "publishedAt": "2026-12-18T10:55:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-cybercriminal-sentenced-for-scada-attack-f",
+      "article-44c4857d",
+      "44c4857d",
+      "russian-cybercriminal-sentenced-for-scada-attack-f-5c3914",
+      "russian-cybercriminal-sentenced-for-scada-attack-funding"
     ]
   },
   {
@@ -105,6 +238,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3",
+    "title": "North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds",
+    "summary": "North Korean hackers used a fake blockchain company called CITA Lab to lure cryptocurrency employees into job interviews and turn coding tests into a route to corporate funds. The FBI attributed the campaign to TraderTraitor, a North Korean threat group that targeted development operations, or DevOps, staff at blockchain and cryptocurrency companies.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-job-interviews-2/",
+    "publishedAt": "2026-12-18T09:17:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "north-korean-hackers-use-fake-job-interviews-to-st",
+      "article-d8790ce3",
+      "d8790ce3",
+      "north-korean-hackers-use-fake-job-interviews-to-st-6f1eaf",
+      "north-korean-hackers-use-fake-job-interviews-to-steal-crypto"
+    ]
+  },
+  {
     "slug": "sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216",
     "title": "SonicWall Alerts to SMA1000 Authentication Bypass",
     "summary": "SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.",
@@ -162,6 +314,27 @@ export const news: NewsBrief[] = [
       "09f0b959",
       "sonicwall-releases-patch-for-sma1000-cve-2026-1526-60e035",
       "sonicwall-releases-patch-for-sma1000-cve-2026-152654"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155242-enables-remote-code-executi-7071d522",
+    "title": "Chrome CVE-2026-155242 Enables Remote Code Execution",
+    "summary": "Google Chrome versions older than 159.0.8154.112 are vulnerable to CVE-2026-155242, enabling remote code execution via crafted HTML. The flaw bypasses the browser’s sandbox by exploiting a memory corruption bug in the rendering engine, allowing arbitrary code execution outside the browser. Google rolled out the fix to Windows, macOS, and Linux on December 17; users should install the latest Chrome update.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/",
+    "publishedAt": "2026-12-18T08:57:13.000Z",
+    "cves": [
+      "CVE-2026-155242"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155242-enables-remote-code-executi",
+      "article-7071d522",
+      "7071d522",
+      "chrome-cve-2026-155242-enables-remote-code-executi-10d046",
+      "chrome-cve-2026-155242-enables-remote-code-execution"
     ]
   },
   {
@@ -9543,171 +9716,6 @@ export const news: NewsBrief[] = [
       "5ede5e69",
       "chinese-national-charged-for-supporting-myanmar-sc-3a5c27",
       "chinese-national-charged-for-supporting-myanmar-scam-operati"
-    ]
-  },
-  {
-    "slug": "kryptos-logic-supplied-zero-days-to-intellexa-pred-917f8045",
-    "title": "Kryptos Logic Supplied Zero-Days to Intellexa Predator Spyware",
-    "summary": "Amnesty International and Lighthouse Reports reveal that US security firm Kryptos Logic supplied iOS and Android zero-days that Intellexa Predator spyware exploited. The zero-days bypassed operating-system sandboxing, enabling remote code execution and persistent data exfiltration on compromised devices, with no authentication required. Affected vendors should release OS patches, and security teams must enforce device hardening and monitor for anomalous telemetry.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/kryptos-logic-intellexa-predator-spyware-zero-days",
-    "publishedAt": "2026-12-15T19:30:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kryptos-logic-supplied-zero-days-to-intellexa-pred",
-      "article-917f8045",
-      "917f8045",
-      "kryptos-logic-supplied-zero-days-to-intellexa-pred-3e4bf3",
-      "kryptos-logic-supplied-zero-days-to-intellexa-predator-spywa"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-10-95453c76",
-    "title": "Red Hat Issues Kernel Update for RHEL 10",
-    "summary": "Red Hat released a kernel update for RHEL 10 that addresses multiple security bugs and includes enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified kernel flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115622",
-    "publishedAt": "2026-12-15T19:28:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-10",
-      "article-95453c76",
-      "95453c76",
-      "red-hat-issues-kernel-update-for-rhel-10-2ef0e1"
-    ]
-  },
-  {
-    "slug": "microsoft-recognized-as-ai-spm-leader-by-kuppinger-abc9ffc8",
-    "title": "Microsoft Recognized as AI-SPM Leader by KuppingerCole",
-    "summary": "Microsoft was named an overall leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026, reflecting its role in guiding AI security risk management. The accolade highlights Microsoft’s integrated solutions for AI agents, identity protection, sensitive data safeguarding, and cloud environment security. Organizations can leverage Microsoft’s AI-SPM offerings to assess risk, enforce controls, and maintain compliance across AI deployments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-    "publishedAt": "2026-12-15T19:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-recognized-as-ai-spm-leader-by-kuppinger",
-      "article-abc9ffc8",
-      "abc9ffc8",
-      "microsoft-recognized-as-ai-spm-leader-by-kuppinger-6b80eb",
-      "microsoft-recognized-as-ai-spm-leader-by-kuppingercole"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-freeradius-update-for-rhel-9-4-63bfc4bc",
-    "title": "Red Hat Issues Freeradius Update for RHEL 9.4",
-    "summary": "Red Hat released a security update for freeradius on RHEL 9.4, addressing multiple vulnerabilities in the authentication server. The advisory rates the update as Important, with CVSS base scores linked to each CVE in the references. Administrators should apply the patch promptly to prevent exploitation of the identified freeradius flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115521",
-    "publishedAt": "2026-12-15T18:58:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-freeradius-update-for-rhel-9-4",
-      "article-63bfc4bc",
-      "63bfc4bc",
-      "red-hat-issues-freeradius-update-for-rhel-9-4-2ef0de"
-    ]
-  },
-  {
-    "slug": "mozilla-fixes-firefox-vulnerability-pre-162-0-1-4efeb439",
-    "title": "Mozilla Fixes Firefox Vulnerability Pre-162.0.1",
-    "summary": "Mozilla disclosed a vulnerability affecting Firefox versions before 162.0.1, which could allow attackers to compromise browser security. The flaw is addressed in Firefox 162.0.1, and users are urged to upgrade to the patched release. Security teams should verify the update and monitor for any exploitation attempts related to the advisory.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
-    "publishedAt": "2026-12-15T18:47:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mozilla-fixes-firefox-vulnerability-pre-162-0-1",
-      "article-4efeb439",
-      "4efeb439",
-      "mozilla-fixes-firefox-vulnerability-pre-162-0-1-5a38b9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-security-update-6f4840d1",
-    "title": "Red Hat Issues Kernel-RT Security Update",
-    "summary": "Red Hat released a kernel-rt update for Red Enterprise Linux 8 to address multiple security issues. The update contains several bug fixes and enhancements, each with a CVSS base score listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the update immediately; the patch is available through standard RHEL repositories.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115621",
-    "publishedAt": "2026-12-15T18:39:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-security-update",
-      "article-6f4840d1",
-      "6f4840d1",
-      "red-hat-issues-kernel-rt-security-update-2ef0e1"
-    ]
-  },
-  {
-    "slug": "freeradius-update-addresses-security-flaws-on-rhel-d9c6b1af",
-    "title": "Freeradius Update Addresses Security Flaws on RHEL 9.6",
-    "summary": "Red Hat released a security update for freeradius on RHEL 9.6 Extended Update Support, addressing multiple vulnerabilities identified in the product. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory’s links. Administrators should apply the RHSA-2026:115520 package immediately to mitigate the disclosed weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115520",
-    "publishedAt": "2026-12-15T18:33:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "freeradius-update-addresses-security-flaws-on-rhel",
-      "article-d9c6b1af",
-      "d9c6b1af",
-      "freeradius-update-addresses-security-flaws-on-rhel-2ef0de",
-      "freeradius-update-addresses-security-flaws-on-rhel-9-6"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115469-moderate-patch-security-update-35538349",
-    "title": "RHSA-2026:115469: Moderate: patch security update",
-    "summary": "An update for patch is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115469",
-    "publishedAt": "2026-12-15T18:32:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115469-moderate-patch-security-update",
-      "article-35538349",
-      "35538349",
-      "rhsa-2026-115469-moderate-patch-security-update-2ef0db"
-    ]
-  },
-  {
-    "slug": "122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4",
-    "title": "122GB ARTEX Backup Exposes AI Hacking Campaign",
-    "summary": "Investigators found a 122GB backup of a customized ARTEX installation, exposing an AI hacking campaign that stole gift card codes and accessed paid AI models. The archive also contained task histories and a database mapping the operator’s objectives. Teams must secure exposed storage, investigate compromised credentials, and monitor for unauthorized AI model usage to prevent further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/exposed-122gb-artex-backup/",
-    "publishedAt": "2026-12-15T18:31:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "122gb-artex-backup-exposes-ai-hacking-campaign",
-      "article-24d632b4",
-      "24d632b4",
-      "122gb-artex-backup-exposes-ai-hacking-campaign-170ac6"
     ]
   }
 ];

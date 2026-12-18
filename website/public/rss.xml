@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:45:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:48:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Reconstructs Shredded Documents in Minutes</title>
+      <link>https://secubuzz.com/news/ai-reconstructs-shredded-documents-in-minutes-50612564</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-reconstructs-shredded-documents-in-minutes-50612564</guid>
+      <description><![CDATA[An AI model, 6.3 Astra, can reconstruct shredded documents from overhead scans, fully recovering four cross-cut shredded files in 20 minutes. The method disperses shreds in a clear box, captures thousands of strobe-light photos, and uses a neural network to assemble fragments without prior context.]]></description>
+      <pubDate>Fri, 18 Dec 2026 12:01:55 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>PingAM Self-Hosted Vulnerability Grants Elevated Access</title>
+      <link>https://secubuzz.com/news/pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6</guid>
+      <description><![CDATA[Ping Identity’s self-hosted PingAM suffers an improper validation flaw that attackers exploit to gain elevated access. The vulnerability arises from default, unhardened configurations that bypass authentication checks, enabling privilege escalation to administrative roles. Administrators should harden PingAM settings, apply the latest security patch, and restrict default credentials immediately in production.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:41:57 GMT</pubDate>
+      <source url="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
+      <link>https://secubuzz.com/news/suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f</guid>
+      <description><![CDATA[A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:37:38 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Barracuda ESG Command Injection Exploited in Zero-Day Attacks</title>
+      <link>https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</guid>
+      <description><![CDATA[Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:24:48 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Persona Adds Voice Attestation to Counter Phishing</title>
       <link>https://secubuzz.com/news/persona-adds-voice-attestation-to-counter-phishing-95e4faf8</link>
@@ -14,6 +50,33 @@
       <description><![CDATA[Persona has launched automated Voice Attestation, a spoken authorization feature that builds on its existing identity verification and liveness detection. During a short video selfie, users recite randomized digits and confirm the action, allowing businesses to verify presence and intent before proceeding. This capability helps detect phishing and injection attempts, giving users a chance to spot scams before authorization.]]></description>
       <pubDate>Fri, 18 Dec 2026 11:05:52 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Drupal JSON:API Data Leak Exploited via CVE-2026-154269</title>
+      <link>https://secubuzz.com/news/drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add</guid>
+      <description><![CDATA[Drupal’s JSON:API module is compromised by CVE-2026-154269, enabling unauthenticated attackers to read restricted data. The flaw bypasses authentication checks, exposing sensitive content such as user profiles and configuration files without requiring credentials. Drupal maintainers have issued a patch; site administrators should update to the latest release and restrict API access.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:04:15 GMT</pubDate>
+      <source url="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Offers Free PQC Readiness Review</title>
+      <link>https://secubuzz.com/news/red-hat-offers-free-pqc-readiness-review-5f5d0430</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-offers-free-pqc-readiness-review-5f5d0430</guid>
+      <description><![CDATA[Red Hat offers a free global PQC Readiness Review to help enterprises evaluate their infrastructure for quantum-ready security. The engagement identifies PQC gaps, outlines a migration path, and addresses the “harvest-now, decrypt-later” threat that lets adversaries capture encrypted traffic for future decryption. Organizations should book the free review to plan quantum-resistant controls before quantum computers become operational.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:56:09 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Russian Cybercriminal Sentenced for SCADA Attack Funding</title>
+      <link>https://secubuzz.com/news/russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d</guid>
+      <description><![CDATA[Artem Vladimirovich Revenskii, a Russian cybercriminal, paid a state-backed group to breach SCADA systems at oil and gas sites and attempted to sell the attack to buyers. He pleaded guilty in May to wire-fraud conspiracy and is serving a 100-month U.S. federal prison sentence. The case underscores legal risks for those enabling industrial sabotage and the need for supply-chain vigilance.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:55:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/">Help Net Security</source>
       <category>General</category>
     </item>
     <item>
@@ -53,6 +116,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds</title>
+      <link>https://secubuzz.com/news/north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3</guid>
+      <description><![CDATA[North Korean hackers used a fake blockchain company called CITA Lab to lure cryptocurrency employees into job interviews and turn coding tests into a route to corporate funds. The FBI attributed the campaign to TraderTraitor, a North Korean threat group that targeted development operations, or DevOps, staff at blockchain and cryptocurrency companies.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:17:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-job-interviews-2/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>SonicWall Alerts to SMA1000 Authentication Bypass</title>
       <link>https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</link>
       <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</guid>
@@ -77,6 +149,15 @@
       <description><![CDATA[SonicWall issued a fix for the authentication bypass flaw in its SMA1000 appliance, identified as CVE-2026-152654. The vulnerability permits unauthenticated attackers to read configuration files and gain full operating system control, and was actively exploited in suspected attacks. SonicWall released the patch on Thursday; administrators should apply the update immediately and verify appliance security posture.]]></description>
       <pubDate>Fri, 18 Dec 2026 09:06:31 GMT</pubDate>
       <source url="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome CVE-2026-155242 Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/chrome-cve-2026-155242-enables-remote-code-executi-7071d522</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-cve-2026-155242-enables-remote-code-executi-7071d522</guid>
+      <description><![CDATA[Google Chrome versions older than 159.0.8154.112 are vulnerable to CVE-2026-155242, enabling remote code execution via crafted HTML. The flaw bypasses the browser’s sandbox by exploiting a memory corruption bug in the rendering engine, allowing arbitrary code execution outside the browser. Google rolled out the fix to Windows, macOS, and Linux on December 17; users should install the latest Chrome update.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:57:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/">Cyber Security News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 01:14:32 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9884-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Leadership Floods Teams After Major Vulnerability News</title>
-      <link>https://secubuzz.com/news/leadership-floods-teams-after-major-vulnerability-59f1451f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/leadership-floods-teams-after-major-vulnerability-59f1451f</guid>
-      <description><![CDATA[A major vulnerability in the public domain triggers a flood of leadership messages to incident response teams. The rapid influx of identical queries overwhelms inboxes and chat channels, delaying focused incident handling. Organizations should predefine concise, role-based communication templates, centralize updates, and enforce a single source of truth to maintain operational clarity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 01:04:20 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33636">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Britain Brands Hit by 10-Day Cyber Breach Wave</title>
-      <link>https://secubuzz.com/news/britain-brands-hit-by-10-day-cyber-breach-wave-f972a6ce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/britain-brands-hit-by-10-day-cyber-breach-wave-f972a6ce</guid>
-      <description><![CDATA[Over ten days, more than 22 British brands reported incidents exposing personal data like addresses and prescriptions. Many breaches originated from shared technology suppliers, revealing supply-chain weaknesses that enabled multi-client compromise. Affected firms must audit supplier access, tighten controls, and monitor for anomalies to reduce risk in the near term.]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Crypto Thefts Hit Record $10B, North Korea Leads</title>
-      <link>https://secubuzz.com/news/crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a</guid>
-      <description><![CDATA[In 2026, hackers stole over $10 billion in cryptocurrency, setting a new record for digital asset theft. Chainalysis research attributes the majority of losses to North Korean threat actors, who leveraged sophisticated phishing and malware campaigns to compromise wallets. Security teams should monitor wallet addresses, enforce multi-factor authentication, and apply timely security patches to mitigate future thefts.]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://therecord.media/crypto-thefts-hit-record-ten-billion">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Russian Hacker Sentenced for Energy Infrastructure Attacks</title>
-      <link>https://secubuzz.com/news/russian-hacker-sentenced-for-energy-infrastructure-383474cd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-hacker-sentenced-for-energy-infrastructure-383474cd</guid>
-      <description><![CDATA[A Russian national received a 100-month sentence after pleading guilty to cyberattacks on U.S. and European energy sites and hotels. The attacks used known vulnerabilities in industrial control and web interfaces to gain unauthorized access. Security teams should patch control systems, comprehensively monitor for anomalies, and enforce strict access controls.]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://therecord.media/russian-hacker-artem-revenskii-sentenced">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9883-1: OpenEXR vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9883-1-openexr-vulnerability-290043e1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9883-1-openexr-vulnerability-290043e1</guid>
-      <description><![CDATA[It was discovered that OpenEXR had an integer overflow when converting multi-part image files. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service.]]></description>
-      <pubDate>Thu, 17 Dec 2026 23:57:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9883-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Node.js Issues Patch for JSON.parse RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580</guid>
-      <description><![CDATA[A critical memory corruption flaw in V8’s JSON.parse() enabled remote code execution during routine JSON request processing in Node.js. The bug, discovered via AI-assisted research, lets attackers execute arbitrary code without authentication, posing a high exploitation risk for Node.js apps parsing JSON. Node.js issued an emergency patch in version 20.12.0; users should upgrade immediately and monitor for unpatched instances.]]></description>
-      <pubDate>Thu, 17 Dec 2026 23:34:57 GMT</pubDate>
-      <source url="https://socket.dev/blog/nodejs-json-parse-rce">Socket.dev</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusion Model Selection Explained</title>
-      <link>https://secubuzz.com/news/github-copilot-fusion-model-selection-explained-5be8aca7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-copilot-fusion-model-selection-explained-5be8aca7</guid>
-      <description><![CDATA[GitHub explains how its Copilot Fusion feature selects underlying AI models for code generation. The post details the decision process, including model weighting, fine-tuning data, and cost-optimization strategies, and clarifies that users can influence model choice via configuration. No security implications are noted, but developers should review model updates and monitor for changes in behavior.]]></description>
-      <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Qualys Highlights Ten Toxic Exploit Paths</title>
-      <link>https://secubuzz.com/news/qualys-highlights-ten-toxic-exploit-paths-b7a479f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/qualys-highlights-ten-toxic-exploit-paths-b7a479f9</guid>
-      <description><![CDATA[Qualys mapped ten toxic exploit paths on Dec 2026 Patch Tuesday, including NemesIIS, IIS2Bleed, Exchange auth certs, and Azure API secrets. These paths expose unpatched services that can enable privilege escalation or data exfiltration. Teams should review the report, rotate exposed credentials, and apply the latest patches to mitigate the threats.]]></description>
-      <pubDate>Thu, 17 Dec 2026 23:20:50 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/december-2026-patch-tuesday-10-toxic-combinations-defense">CyberNews AI</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PHP Foundation Security Releases - December 17, 2026</title>
-      <link>https://secubuzz.com/news/php-foundation-security-releases-december-17-2026-b9290546</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-foundation-security-releases-december-17-2026-b9290546</guid>
-      <description><![CDATA[Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:42:51 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/">AWS Security Bulletins</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
