@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:22:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:46:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases PHP Security Update for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-4-c4940716</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-4-c4940716</guid>
+      <description><![CDATA[Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory's links. Security teams should apply the patch immediately to mitigate the identified weaknesses and maintain system integrity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:17:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118811">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases PHP Security Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-8-ab466d84</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-8-ab466d84</guid>
+      <description><![CDATA[Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The advisory rates the update as Important, with CVE references and CVSS scores available in the links. Applying the patch promptly is recommended to close the identified security gaps and ensure system stability.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:16:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118808">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Govee Devices Vulnerable to Remote Takeover via Default Key</title>
+      <link>https://secubuzz.com/news/govee-devices-vulnerable-to-remote-takeover-via-de-9bf52ecb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/govee-devices-vulnerable-to-remote-takeover-via-de-9bf52ecb</guid>
+      <description><![CDATA[A hard-coded default key in Govee’s firmware allowed remote takeover of all 37.6 million devices, from smart lights to kettles. The flaw permits unauthenticated attackers to execute arbitrary commands, potentially compromising device control and user privacy, with a public PoC. Govee released a firmware update that removes the default key; users should upgrade immediately and disable remote management.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:10:47 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118809: Important: php security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118809-important-php-security-update-6def5194</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118809-important-php-security-update-6def5194</guid>
+      <description><![CDATA[An update for php is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:01:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118809">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome Dev Channel Updated to 162.0.8222.0</title>
+      <link>https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</guid>
+      <description><![CDATA[Google Chrome’s Dev channel received an update to version 162.0.8222.0 for Windows, macOS, and Linux platforms. The release includes various bug fixes and performance improvements, with a detailed change log available in the project’s Git repository. Users on the Dev channel should install the update promptly and report any new issues through the Chrome bug-tracking system or community forum.]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:58:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
     <item>
       <title>NemesIIS Exploits Single HTTP Request for SYSTEM Access</title>
       <link>https://secubuzz.com/news/nemesiis-exploits-single-http-request-for-system-a-1dcbb896</link>
@@ -35,6 +80,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Polish Energy Firms Face Cyberattacks and Data Breach</title>
+      <link>https://secubuzz.com/news/polish-energy-firms-face-cyberattacks-and-data-bre-fbd963e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-face-cyberattacks-and-data-bre-fbd963e3</guid>
+      <description><![CDATA[Polish energy giants Orlen and Tauron reported cyber incidents, with Orlen experiencing a disruptive attack and Tauron investigating a data breach. The attacks likely targeted operational infrastructure and potentially compromised sensitive data, though specific details and affected systems remain unconfirmed. Both companies are conducting forensic investigations and are expected to apply patches and strengthen security controls to mitigate further risk.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:21:00 GMT</pubDate>
+      <source url="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Booking.com Identity Provider Breach Exposes Passport Photos</title>
+      <link>https://secubuzz.com/news/booking-com-identity-provider-breach-exposes-passp-1d214aca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-identity-provider-breach-exposes-passp-1d214aca</guid>
+      <description><![CDATA[A breach at an identity verification provider used by Booking.com exposed customers’ identity documents and photos. The incident involved unauthorized database access, potentially leaking passport and ID images, but no credential theft or financial data compromise was reported. Booking.com and the provider should conduct forensic analysis, notify affected users, and enforce stricter access controls and encryption for stored documents.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:02:26 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Chatbots Pose Policy and Regulatory Risks</title>
       <link>https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</guid>
@@ -59,6 +122,15 @@
       <description><![CDATA[XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS).]]></description>
       <pubDate>Fri, 18 Dec 2026 14:57:05 GMT</pubDate>
       <source url="https://cybersecuritynews.com/self-spreading-xred-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Coding Agents Accelerate Attackers&apos; Head Start</title>
+      <link>https://secubuzz.com/news/ai-coding-agents-accelerate-attackers-head-start-1e607faf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-coding-agents-accelerate-attackers-head-start-1e607faf</guid>
+      <description><![CDATA[The discussion highlights how attackers leverage AI coding agents to gain a head start in exploiting software supply chains. The conversation explains that AI-driven code generation can accelerate vulnerability discovery and deployment, increasing risk for fast-moving startups. The speakers recommend integrating secure coding practices, continuous monitoring, and AI-aware threat modeling to mitigate these emerging risks.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:54:26 GMT</pubDate>
+      <source url="https://socket.dev/blog/vlad-kachur-securing-ai-development">Socket.dev</source>
       <category>General</category>
     </item>
     <item>
@@ -384,78 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 08:57:13 GMT</pubDate>
       <source url="https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/">Cyber Security News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>CISA Adds CVE-2026-133146 to KEV Catalog</title>
-      <link>https://secubuzz.com/news/cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e</guid>
-      <description><![CDATA[CISA added CVE-2026-133146, a CVSS 9.5 input validation flaw, to its KEV catalog for PingAM, Barracuda ESG, and Drupal. The flaw lets unauthenticated attackers bypass input checks, enabling remote code execution and full system compromise, and is actively exploited. Affected vendors should apply patches immediately; security teams must monitor for exploitation indicators and enforce strict input validation.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:56:08 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks</title>
-      <link>https://secubuzz.com/news/critical-sonicwall-authentication-bypass-vulnerabi-6c53a184</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-sonicwall-authentication-bypass-vulnerabi-6c53a184</guid>
-      <description><![CDATA[SonicWall has warned of suspected attempts to exploit a critical authentication bypass vulnerability in its Secure Mobile Access (SMA) 1000 Series appliances. The flaw, tracked as CVE-2026-152654, has a severity score of 9.8 out of 10. SonicWall has not confirmed that any customer systems were compromised, but it urges administrators to update affected appliances immediately.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:50:19 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI-Powered Hackers Break Into Banks to Manipulate Payment Systems and Steal Money</title>
-      <link>https://secubuzz.com/news/ai-powered-hackers-break-into-banks-to-manipulate-f8f580e6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-hackers-break-into-banks-to-manipulate-f8f580e6</guid>
-      <description><![CDATA[A cybercrime operation linked to Storm-3358 used an AI agent to break into financial systems and tamper with payouts at lenders and payment companies. The operators chose the targets and supplied the accounts that would receive the money.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:39:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-powered-hackers-2/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups</title>
-      <link>https://secubuzz.com/news/redis-development-systems-breached-exposing-intern-f94e03bc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/redis-development-systems-breached-exposing-intern-f94e03bc</guid>
-      <description><![CDATA[Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and found that the attacker did not modify, replace, or publish any Redis software.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:29:09 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/redis-development-systems-breached/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>1Password breach tied to fake job interview malware</title>
-      <link>https://secubuzz.com/news/1password-breach-tied-to-fake-job-interview-malwar-67c3e660</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-tied-to-fake-job-interview-malwar-67c3e660</guid>
-      <description><![CDATA[1Password disclosed attackers used a fake job interview to deliver malware to a developer's PC, accessing customer data from a November breach. The malware leveraged credential theft and lateral movement to exfiltrate sensitive user information, but no ongoing compromise was confirmed. 1Password urged affected users to review activity, reset passwords, and enabled extra security controls while investigating the incident.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:13:51 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat kernel update for RHEL 9.8 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9.8 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:00:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118674">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Broadcom Unveils 13 VMware Vulnerabilities, Three Critical Flaws</title>
-      <link>https://secubuzz.com/news/broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50</guid>
-      <description><![CDATA[Broadcom disclosed 13 VMware vulnerabilities, including three critical flaws that let an attacker with administrator privileges inside a virtual machine execute code on the host. VMSA-2026-0012 lists the flaws affecting ESX, vCenter, Workstation, Fusion, and Remote Console with CVSS up to 9.3. Broadcom has issued patches for all affected products; administrators should apply them promptly and verify host isolation controls.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:59:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-vmware-code-execution-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat kernel update for RHEL 9.6 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-eus-43161405</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-eus-43161405</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9.6 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:52:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118675">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

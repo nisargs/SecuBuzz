@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-php-security-update-for-rhel-9-4-c4940716",
+    "title": "Red Hat Releases PHP Security Update for RHEL 9.4",
+    "summary": "Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory's links. Security teams should apply the patch immediately to mitigate the identified weaknesses and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118811",
+    "publishedAt": "2026-12-18T17:17:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-php-security-update-for-rhel-9-4",
+      "article-c4940716",
+      "c4940716",
+      "red-hat-releases-php-security-update-for-rhel-9-4-2ef246"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-php-security-update-for-rhel-9-8-ab466d84",
+    "title": "Red Hat Releases PHP Security Update for RHEL 9.8",
+    "summary": "Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The advisory rates the update as Important, with CVE references and CVSS scores available in the links. Applying the patch promptly is recommended to close the identified security gaps and ensure system stability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118808",
+    "publishedAt": "2026-12-18T17:16:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-php-security-update-for-rhel-9-8",
+      "article-ab466d84",
+      "ab466d84",
+      "red-hat-releases-php-security-update-for-rhel-9-8-2ef246"
+    ]
+  },
+  {
+    "slug": "govee-devices-vulnerable-to-remote-takeover-via-de-9bf52ecb",
+    "title": "Govee Devices Vulnerable to Remote Takeover via Default Key",
+    "summary": "A hard-coded default key in Govee’s firmware allowed remote takeover of all 37.6 million devices, from smart lights to kettles. The flaw permits unauthenticated attackers to execute arbitrary commands, potentially compromising device control and user privacy, with a public PoC. Govee released a firmware update that removes the default key; users should upgrade immediately and disable remote management.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+    "publishedAt": "2026-12-18T17:10:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "govee-devices-vulnerable-to-remote-takeover-via-de",
+      "article-9bf52ecb",
+      "9bf52ecb",
+      "govee-devices-vulnerable-to-remote-takeover-via-de-768eed",
+      "govee-devices-vulnerable-to-remote-takeover-via-default-key"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118809-important-php-security-update-6def5194",
+    "title": "RHSA-2026:118809: Important: php security update",
+    "summary": "An update for php is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118809",
+    "publishedAt": "2026-12-18T17:01:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118809-important-php-security-update",
+      "article-6def5194",
+      "6def5194",
+      "rhsa-2026-118809-important-php-security-update-2ef246"
+    ]
+  },
+  {
+    "slug": "chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a",
+    "title": "Chrome Dev Channel Updated to 162.0.8222.0",
+    "summary": "Google Chrome’s Dev channel received an update to version 162.0.8222.0 for Windows, macOS, and Linux platforms. The release includes various bug fixes and performance improvements, with a detailed change log available in the project’s Git repository. Users on the Dev channel should install the update promptly and report any new issues through the Chrome bug-tracking system or community forum.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html",
+    "publishedAt": "2026-12-18T16:58:32.345Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-channel-updated-to-162-0-8222-0",
+      "article-6c06f90a",
+      "6c06f90a",
+      "chrome-dev-channel-updated-to-162-0-8222-0-6d7c9f"
+    ]
+  },
+  {
     "slug": "nemesiis-exploits-single-http-request-for-system-a-1dcbb896",
     "title": "NemesIIS Exploits Single HTTP Request for SYSTEM Access",
     "summary": "NemesIIS lets attackers inject ASP.NET code via a single unauthenticated HTTP request against vulnerable web servers. The flaw grants attackers access to machine keys, deploys web shells, and escalates privileges to SYSTEM, enabling full control over the compromised host. Administrators should patch affected IIS installations, restrict anonymous access, and monitor for anomalous code execution or unauthorized key usage.",
@@ -69,6 +160,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "polish-energy-firms-face-cyberattacks-and-data-bre-fbd963e3",
+    "title": "Polish Energy Firms Face Cyberattacks and Data Breach",
+    "summary": "Polish energy giants Orlen and Tauron reported cyber incidents, with Orlen experiencing a disruptive attack and Tauron investigating a data breach. The attacks likely targeted operational infrastructure and potentially compromised sensitive data, though specific details and affected systems remain unconfirmed. Both companies are conducting forensic investigations and are expected to apply patches and strengthen security controls to mitigate further risk.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "publishedAt": "2026-12-18T15:21:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-energy-firms-face-cyberattacks-and-data-bre",
+      "article-fbd963e3",
+      "fbd963e3",
+      "polish-energy-firms-face-cyberattacks-and-data-bre-8f8eb9",
+      "polish-energy-firms-face-cyberattacks-and-data-breach"
+    ]
+  },
+  {
+    "slug": "booking-com-identity-provider-breach-exposes-passp-1d214aca",
+    "title": "Booking.com Identity Provider Breach Exposes Passport Photos",
+    "summary": "A breach at an identity verification provider used by Booking.com exposed customers’ identity documents and photos. The incident involved unauthorized database access, potentially leaking passport and ID images, but no credential theft or financial data compromise was reported. Booking.com and the provider should conduct forensic analysis, notify affected users, and enforce stricter access controls and encryption for stored documents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+    "publishedAt": "2026-12-18T15:02:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "booking-com-identity-provider-breach-exposes-passp",
+      "article-1d214aca",
+      "1d214aca",
+      "booking-com-identity-provider-breach-exposes-passp-382863",
+      "booking-com-identity-provider-breach-exposes-passport-photos"
+    ]
+  },
+  {
     "slug": "chatbots-pose-policy-and-regulatory-risks-361251e4",
     "title": "Chatbots Pose Policy and Regulatory Risks",
     "summary": "AI chatbots can violate company policies, disclose sensitive data, and trigger regulatory risks in enterprise environments. The root cause is insufficient guardrails and automated security testing in production, leading to policy breaches and data leaks. Organizations should implement continuous guardrails and automated testing by security teams to mitigate these risks.",
@@ -122,6 +251,24 @@ export const news: NewsBrief[] = [
       "be269024",
       "self-spreading-xred-malware-targets-industrial-net-27dfdd",
       "self-spreading-xred-malware-targets-industrial-networks-rais"
+    ]
+  },
+  {
+    "slug": "ai-coding-agents-accelerate-attackers-head-start-1e607faf",
+    "title": "AI Coding Agents Accelerate Attackers' Head Start",
+    "summary": "The discussion highlights how attackers leverage AI coding agents to gain a head start in exploiting software supply chains. The conversation explains that AI-driven code generation can accelerate vulnerability discovery and deployment, increasing risk for fast-moving startups. The speakers recommend integrating secure coding practices, continuous monitoring, and AI-aware threat modeling to mitigate these emerging risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/vlad-kachur-securing-ai-development",
+    "publishedAt": "2026-12-18T14:54:26.900Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-coding-agents-accelerate-attackers-head-start",
+      "article-1e607faf",
+      "1e607faf",
+      "ai-coding-agents-accelerate-attackers-head-start-17e478"
     ]
   },
   {
@@ -9575,144 +9722,6 @@ export const news: NewsBrief[] = [
       "6e8acfd9",
       "ubuntu-fixes-multiple-wget-credential-and-resource-7e1887",
       "ubuntu-fixes-multiple-wget-credential-and-resource-abuse-bug"
-    ]
-  },
-  {
-    "slug": "mitel-releases-hardening-script-against-active-awv-2bf6edd8",
-    "title": "Mitel Releases Hardening Script Against Active AWV Exploits",
-    "summary": "Mitel MiCollab faced active AWV exploitation via the vcs_conf_schedule command, prompting defensive action. The flaw lets attackers execute arbitrary code by manipulating AWV configuration, and Lupovis confirmed attacks actively before zero-day patches. Mitel released a revised hardening script on December 10; users should apply it immediately to block the exploit in the wild.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/mitel-micollab-revised-hardening-lupovis-exploitation",
-    "publishedAt": "2026-12-16T00:15:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-releases-hardening-script-against-active-awv",
-      "article-2bf6edd8",
-      "2bf6edd8",
-      "mitel-releases-hardening-script-against-active-awv-4ce904",
-      "mitel-releases-hardening-script-against-active-awv-exploits"
-    ]
-  },
-  {
-    "slug": "holiday-decision-maker-availability-warning-665b08f7",
-    "title": "Holiday Decision-Maker Availability Warning",
-    "summary": "On December 16 UTC, a note highlights that by December 24 many decision-makers will be away for holidays. The piece lists family dinners, airports, and silent phones as typical distractions. Security teams should anticipate reduced availability of key personnel during the holiday period and plan incident-response coverage accordingly, and establish remote monitoring.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33628",
-    "publishedAt": "2026-12-16T00:11:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "holiday-decision-maker-availability-warning",
-      "article-665b08f7",
-      "665b08f7",
-      "holiday-decision-maker-availability-warning-57dd85"
-    ]
-  },
-  {
-    "slug": "microsoft-confirms-worm-exploits-nemesiis-vulnerab-cf278036",
-    "title": "Microsoft Confirms Worm Exploits NemesIIS Vulnerability",
-    "summary": "Microsoft confirmed that a self-spreading worm exploits the NemesIIS flaw (CVE-2026-142748) to propagate across vulnerable IIS servers. The worm leverages the critical vulnerability to achieve automated lateral movement, potentially compromising multiple web servers in a single infection. Microsoft urges administrators to apply the latest security updates for IIS and monitor for abnormal traffic; no workaround is available.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/nemesiis-autohunt",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-confirms-worm-exploits-nemesiis-vulnerab",
-      "article-cf278036",
-      "cf278036",
-      "microsoft-confirms-worm-exploits-nemesiis-vulnerab-68c762",
-      "microsoft-confirms-worm-exploits-nemesiis-vulnerability"
-    ]
-  },
-  {
-    "slug": "libreswan-update-for-rhel-9-2-sap-7084fb79",
-    "title": "Libreswan Update for RHEL 9.2 SAP",
-    "summary": "Red Hat released an important security update for libreswan on RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities that could affect VPN traffic handling. The flaws involve improper input validation in the IPsec implementation, potentially enabling attackers to disrupt connections or gain elevated privileges. The patch is available through the RHEL update channels; administrators should apply it promptly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116007",
-    "publishedAt": "2026-12-15T23:11:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libreswan-update-for-rhel-9-2-sap",
-      "article-7084fb79",
-      "7084fb79",
-      "libreswan-update-for-rhel-9-2-sap-2ef13f"
-    ]
-  },
-  {
-    "slug": "ghostscript-update-for-rhel-7-els-2262a44c",
-    "title": "Ghostscript Update for RHEL 7 ELS",
-    "summary": "Red Hat released an important security update for ghostscript on RHEL 7 Lifecycle Support, addressing multiple vulnerabilities that could affect PDF rendering and script execution. The flaws involve improper handling of certain document formats, potentially allowing attackers to execute arbitrary code or cause denial of service. The patch is available via the RHEL update channels; administrators should apply it promptly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115948",
-    "publishedAt": "2026-12-15T22:46:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghostscript-update-for-rhel-7-els",
-      "article-2262a44c",
-      "2262a44c",
-      "ghostscript-update-for-rhel-7-els-2ef0ed"
-    ]
-  },
-  {
-    "slug": "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-46e24eb6",
-    "title": "CISA Catalogs VMware vCenter and ONLYOFFICE Exploits",
-    "summary": "CISA added two exploited flaws to its KEV catalog: CVE-2026-123903 in VMware vCenter and CVE-2026-142119 in ONLYOFFICE Workspace, exposing infrastructure and document tools. Both vulnerabilities enable remote code execution through malformed configuration files, carry CVSS scores above 9.0, and have public proof-of-concept exploits. Security teams should apply vendor patches as soon as released and validate configuration integrity to prevent exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-vcenter-onlyoffice-dec15-exploits",
-    "publishedAt": "2026-12-15T22:45:40.000Z",
-    "cves": [
-      "CVE-2026-123903",
-      "CVE-2026-142119"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi",
-      "article-46e24eb6",
-      "46e24eb6",
-      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploi-7ac648",
-      "cisa-catalogs-vmware-vcenter-and-onlyoffice-exploits"
-    ]
-  },
-  {
-    "slug": "the-apple-security-update-review-for-december-2026-ef099252",
-    "title": "The Apple Security Update Review for December 2026",
-    "summary": "It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. The vulnerabilities are tracked as CVE-2026-132473, CVE-2026-145393, CVE-2026-132436.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Zero Day Initiative",
-    "sourceUrl": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026-7z6hl-5zg7j-p2fc4-p8982-j7mgb",
-    "publishedAt": "2026-12-15T22:38:34.000Z",
-    "cves": [
-      "CVE-2026-132473",
-      "CVE-2026-145393",
-      "CVE-2026-132436"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "the-apple-security-update-review-for-december-2026",
-      "article-ef099252",
-      "ef099252",
-      "the-apple-security-update-review-for-december-2026-3f3206"
     ]
   }
 ];

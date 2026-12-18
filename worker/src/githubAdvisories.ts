@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-5948-5q78-cvg6",
+    "cveID": "GHSA-5948-5q78-cvg6",
+    "slug": "ghsa-5948-5q78-cvg6",
+    "vendor": "Pip",
+    "product": "pretalx",
+    "name": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:",
+    "requiredAction": "Upgrade pretalx to version 2026.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-59872",
     "cveID": "CVE-2026-59872",
     "slug": "cve-2026-59872",
@@ -1152,33 +1175,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77527"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-95858",
-    "cveID": "CVE-2026-95858",
-    "slug": "cve-2026-95858",
-    "vendor": "npm",
-    "product": "@circleci/mcp-server-circleci",
-    "name": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9,
-    "severity": "Critical",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "@circleci/mcp-server-circleci's remote (Streamable HTTP/SSE) transport supports a shared-token deployment mode (REQUIRE_REQUEST_TOKEN=false) where the org's CircleCI Personal API Token lives on the server and callers don't present a credential. This mode is only safe if the port is reachable only from a trusted network — but nothing enforced that.",
-    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.19.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858"
       }
     ],
     "source": "GITHUB"
