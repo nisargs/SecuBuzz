@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "scam-invoice-mimics-legitimate-permit-documents-3cc09877",
+    "title": "Scam Invoice Mimics Legitimate Permit Documents",
+    "summary": "A fraudster targeted a family office by sending a fake permit invoice that replicated real municipal letterhead and addresses. The attacker likely harvested details from public networking profiles, business filings, permit records, and licensing directories to craft the convincing document. Security teams should verify invoice authenticity, cross-check vendor details, and educate staff on recognizing forged municipal documentation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+    "publishedAt": "2026-12-18T06:30:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scam-invoice-mimics-legitimate-permit-documents",
+      "article-3cc09877",
+      "3cc09877",
+      "scam-invoice-mimics-legitimate-permit-documents-415cf3"
+    ]
+  },
+  {
+    "slug": "vendor-risk-controls-monitoring-contracts-access-a2fab8d5",
+    "title": "Vendor Risk Controls: Monitoring, Contracts, Access",
+    "summary": "The article outlines three controls to mitigate third-party vendor risk, focusing on monitoring changes, contractual incident notice deadlines, and access management. It highlights that vendor questionnaires capture a single snapshot, while software evolves, underscoring the need for continuous oversight. Security teams should implement real-time monitoring, enforce contractual clauses, and restrict access to reduce exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+    "publishedAt": "2026-12-18T06:00:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vendor-risk-controls-monitoring-contracts-access",
+      "article-a2fab8d5",
+      "a2fab8d5",
+      "vendor-risk-controls-monitoring-contracts-access-244fb5"
+    ]
+  },
+  {
     "slug": "ot-vulnerabilities-remain-dangerous-for-years-87c5f709",
     "title": "OT Vulnerabilities Remain Dangerous for Years",
     "summary": "Industrial operators risk prolonged exposure as OT vulnerabilities can remain exploitable for years. Cyolo's review of U.S. data found new flaws exploited within days of disclosure, while others were flagged years later. The findings highlight the urgency of rapid patching and continuous monitoring to mitigate critical ongoing long-term exploitation risks.",
@@ -222,6 +258,24 @@ export const news: NewsBrief[] = [
       "article-3f9c8fc1",
       "3f9c8fc1",
       "pan-os-issues-oss-cve-impact-assessment-bulletin-101918"
+    ]
+  },
+  {
+    "slug": "chrome-159-released-for-android-3cff68ec",
+    "title": "Chrome 159 Released for Android",
+    "summary": "Google released Chrome 159 (159.0.8154.112) for Android, aligning with the same security fixes as the desktop releases. The update includes stability and performance improvements, with no new security vulnerabilities disclosed. Users can obtain the update via Google Play within the next few days, and any issues should be reported through the bug-reporting system.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
+    "publishedAt": "2026-12-18T01:40:52.958Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-159-released-for-android",
+      "article-3cff68ec",
+      "3cff68ec",
+      "chrome-159-released-for-android-477cf5"
     ]
   },
   {
@@ -488,6 +542,24 @@ export const news: NewsBrief[] = [
       "article-b2c489c7",
       "b2c489c7",
       "abbott-faces-14m-data-breach-and-device-recall-7d60d2"
+    ]
+  },
+  {
+    "slug": "cisa-adds-22-exploited-flaws-to-kev-7fe3cd13",
+    "title": "CISA Adds 22 Exploited Flaws to KEV",
+    "summary": "CISA incorporated 22 exploited vulnerabilities into the KEV list on December 16, 2026, covering Cisco ASA/FTD, SAP NetWeaver, FortiWeb, Microsoft IIS, Veeam, F5 BIG-IP, and Next.js. The addition signals confirmed exploitation, though specific CVE identifiers are not disclosed. Security teams should review vendor advisories, apply patches, and monitor for indicators of compromise related to these products.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-cisco-sap-fortiweb-veeam-22-exploits",
+    "publishedAt": "2026-12-17T22:25:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-22-exploited-flaws-to-kev",
+      "article-7fe3cd13",
+      "7fe3cd13",
+      "cisa-adds-22-exploited-flaws-to-kev-287c8e"
     ]
   },
   {
@@ -1417,6 +1489,48 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-m365-copilot-vulnerability-enables-infor-c8515d7a",
+    "title": "Microsoft M365 Copilot Vulnerability Enables Information Disclosure",
+    "summary": "A command injection flaw in Microsoft M365 Copilot permits unauthorized network information disclosure. The vulnerability stems from improper neutralization of special elements in command processing, lacking authentication checks, and could expose sensitive data; CVE-2026-124132 is assigned. Microsoft has released an out-of-band patch; users should apply the update immediately to mitigate the disclosure risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-124132"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-m365-copilot-vulnerability-enables-infor",
+      "article-c8515d7a",
+      "c8515d7a",
+      "microsoft-m365-copilot-vulnerability-enables-infor-1fdcdd",
+      "microsoft-m365-copilot-vulnerability-enables-information-dis"
+    ]
+  },
+  {
+    "slug": "azure-ai-foundry-vulnerability-enables-unauthorize-2c1179fa",
+    "title": "Azure AI Foundry Vulnerability Enables Unauthorized Disclosure",
+    "summary": "A missing authorization check in Azure AI Foundry permits unauthorized network information disclosure. The flaw allows attackers to read internal data without credentials, potentially exposing configuration and model metadata; CVE-2026-116716 identifies the issue. Microsoft has issued a patch; organizations should update Azure AI Foundry promptly to prevent data exposure immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-116716"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-ai-foundry-vulnerability-enables-unauthorize",
+      "article-2c1179fa",
+      "2c1179fa",
+      "azure-ai-foundry-vulnerability-enables-unauthorize-1fe9f5",
+      "azure-ai-foundry-vulnerability-enables-unauthorized-disclosu"
     ]
   },
   {
@@ -2670,6 +2784,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "lpd-max-lpd-503-vulnerability-exposes-network-conf-a2936a0c",
+    "title": "LPD-MAX LPD-503 Vulnerability Exposes Network Configurations",
+    "summary": "An unauthenticated attacker can view and modify LPD-MAX LPD-503 device network and Modbus settings via unprotected web interfaces. The flaw, identified as CVE-2026-123793, carries a CVSS score of 9.8 and lacks any vendor patch, exposing manufacturing and chemical infrastructure worldwide. CISA has issued a warning; operators must disable web interfaces or apply custom workarounds until a vendor fix is released.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-123793"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "lpd-max-lpd-503-vulnerability-exposes-network-conf",
+      "article-a2936a0c",
+      "a2936a0c",
+      "lpd-max-lpd-503-vulnerability-exposes-network-conf-4184a0",
+      "lpd-max-lpd-503-vulnerability-exposes-network-configurations"
+    ]
+  },
+  {
     "slug": "tycon-systems-tpdin-sc48-20-6ea018a9",
     "title": "Tycon Systems TPDIN-SC48-20",
     "summary": "Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
@@ -3469,6 +3604,24 @@ export const news: NewsBrief[] = [
       "10ca2ace",
       "barracuda-email-gateway-flaw-enables-root-access-l-32ff52",
       "barracuda-email-gateway-flaw-enables-root-access-log-erasure"
+    ]
+  },
+  {
+    "slug": "hack-for-hire-group-targets-gulf-strategic-sectors-1a87e63d",
+    "title": "Hack-for-Hire Group Targets Gulf Strategic Sectors",
+    "summary": "Researchers identified TA393, a hack-for-hire cluster, targeting government, investment, and energy entities in the UAE and Saudi Arabia with credential-phishing. Proofpoint observed the campaign from November 2025 to September 2026, using spear-phishing emails to harvest privileged credentials. Security teams should enforce MFA, monitor anomalous logins, and conduct phishing awareness training to mitigate the threat.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "publishedAt": "2026-12-17T08:30:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hack-for-hire-group-targets-gulf-strategic-sectors",
+      "article-1a87e63d",
+      "1a87e63d",
+      "hack-for-hire-group-targets-gulf-strategic-sectors-6fc328"
     ]
   },
   {
@@ -8024,24 +8177,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "chrome-159-released-for-android-95d36a0d",
-    "title": "Chrome 159 Released for Android",
-    "summary": "Chrome 159 (159.0.8154.107) has been released for Android, offering stability and performance improvements. This release aligns with desktop security fixes, ensuring that Android, Windows, Mac, and Linux receive identical patches unless explicitly noted. Users should install via Google Play within the next few days, and report any new issues through the Chrome bug tracker.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html",
-    "publishedAt": "2026-12-15T23:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-159-released-for-android",
-      "article-95d36a0d",
-      "95d36a0d",
-      "chrome-159-released-for-android-77ac59"
-    ]
-  },
-  {
     "slug": "ghostscript-update-for-rhel-7-els-2262a44c",
     "title": "Ghostscript Update for RHEL 7 ELS",
     "summary": "Red Hat released an important security update for ghostscript on RHEL 7 Lifecycle Support, addressing multiple vulnerabilities that could affect PDF rendering and script execution. The flaws involve improper handling of certain document formats, potentially allowing attackers to execute arbitrary code or cause denial of service. The patch is available via the RHEL update channels; administrators should apply it promptly.",
@@ -9554,157 +9689,6 @@ export const news: NewsBrief[] = [
       "f3cd62b1",
       "red-hat-releases-gstreamer1-security-update-for-rh-2ef079",
       "red-hat-releases-gstreamer1-security-update-for-rhel7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-77bcee98",
-    "title": "RHSA-2026:115026: Critical: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security, bug fix, and enhancement update",
-    "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115026",
-    "publishedAt": "2026-12-15T16:26:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553",
-      "article-77bcee98",
-      "77bcee98",
-      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-2ef0cb",
-      "rhsa-2026-115026-critical-kpatch-patch-4-18-0-553-109-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113670-critical-openshift-container-plat-1445d62e",
-    "title": "RHSA-2026:113670: Critical: OpenShift Container Platform 4.22.26 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.22.26 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113670",
-    "publishedAt": "2026-12-15T16:25:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113670-critical-openshift-container-plat",
-      "article-1445d62e",
-      "1445d62e",
-      "rhsa-2026-113670-critical-openshift-container-plat-2eeff9",
-      "rhsa-2026-113670-critical-openshift-container-platform-4-22-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115057-important-webkit2gtk3-security-up-b44b63a9",
-    "title": "RHSA-2026:115057: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115057",
-    "publishedAt": "2026-12-15T16:25:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115057-important-webkit2gtk3-security-up",
-      "article-b44b63a9",
-      "b44b63a9",
-      "rhsa-2026-115057-important-webkit2gtk3-security-up-2ef0cb",
-      "rhsa-2026-115057-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-b99b5c7d",
-    "title": "RHSA-2026:112665: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112665",
-    "publishedAt": "2026-12-15T16:25:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427",
-      "article-b99b5c7d",
-      "b99b5c7d",
-      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-2eef85",
-      "rhsa-2026-112665-critical-kpatch-patch-5-14-0-427-100-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-0f0dce38",
-    "title": "RHSA-2026:115062: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115062",
-    "publishedAt": "2026-12-15T16:24:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284",
-      "article-0f0dce38",
-      "0f0dce38",
-      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-2ef0cb",
-      "rhsa-2026-115062-critical-kpatch-patch-5-14-0-284-148-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115018-important-fontforge-security-upda-34930f27",
-    "title": "RHSA-2026:115018: Important: fontforge security update",
-    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115018",
-    "publishedAt": "2026-12-15T16:24:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115018-important-fontforge-security-upda",
-      "article-34930f27",
-      "34930f27",
-      "rhsa-2026-115018-important-fontforge-security-upda-2ef0cb",
-      "rhsa-2026-115018-important-fontforge-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115020-important-freerdp-security-update-f82cb078",
-    "title": "RHSA-2026:115020: Important: freerdp security update",
-    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115020",
-    "publishedAt": "2026-12-15T16:23:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115020-important-freerdp-security-update",
-      "article-f82cb078",
-      "f82cb078",
-      "rhsa-2026-115020-important-freerdp-security-update-2ef0cb"
-    ]
-  },
-  {
-    "slug": "bex-supply-chain-attack-exfiltrates-secrets-via-gi-94b20e38",
-    "title": "Bex Supply Chain Attack Exfiltrates Secrets via GitHub Logs",
-    "summary": "A supply-chain intrusion on bex-co/bex inserted credential-harvesting hooks into four CI scripts, exfiltrating secrets via GitHub Actions logs. Attackers modified the repo’s log-redaction logic, bypassing GitHub sanitization and exposing sensitive data publicly. Teams should audit CI configuration, remove malicious commits, and enforce stricter log-redaction or use private runners to stop leaks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "publishedAt": "2026-12-15T16:22:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bex-supply-chain-attack-exfiltrates-secrets-via-gi",
-      "article-94b20e38",
-      "94b20e38",
-      "bex-supply-chain-attack-exfiltrates-secrets-via-gi-223ae0",
-      "bex-supply-chain-attack-exfiltrates-secrets-via-github-logs"
     ]
   }
 ];

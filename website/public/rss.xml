@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:53:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:44:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scam Invoice Mimics Legitimate Permit Documents</title>
+      <link>https://secubuzz.com/news/scam-invoice-mimics-legitimate-permit-documents-3cc09877</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scam-invoice-mimics-legitimate-permit-documents-3cc09877</guid>
+      <description><![CDATA[A fraudster targeted a family office by sending a fake permit invoice that replicated real municipal letterhead and addresses. The attacker likely harvested details from public networking profiles, business filings, permit records, and licensing directories to craft the convincing document. Security teams should verify invoice authenticity, cross-check vendor details, and educate staff on recognizing forged municipal documentation.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:30:04 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Vendor Risk Controls: Monitoring, Contracts, Access</title>
+      <link>https://secubuzz.com/news/vendor-risk-controls-monitoring-contracts-access-a2fab8d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vendor-risk-controls-monitoring-contracts-access-a2fab8d5</guid>
+      <description><![CDATA[The article outlines three controls to mitigate third-party vendor risk, focusing on monitoring changes, contractual incident notice deadlines, and access management. It highlights that vendor questionnaires capture a single snapshot, while software evolves, underscoring the need for continuous oversight. Security teams should implement real-time monitoring, enforce contractual clauses, and restrict access to reduce exposure.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:00:16 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>OT Vulnerabilities Remain Dangerous for Years</title>
       <link>https://secubuzz.com/news/ot-vulnerabilities-remain-dangerous-for-years-87c5f709</link>
@@ -78,6 +96,15 @@
       <pubDate>Fri, 18 Dec 2026 02:00:00 GMT</pubDate>
       <source url="https://security.paloaltonetworks.com/PAN-SA-2026-0006">Palo Alto Networks PSIRT</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome 159 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-159-released-for-android-3cff68ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-released-for-android-3cff68ec</guid>
+      <description><![CDATA[Google released Chrome 159 (159.0.8154.112) for Android, aligning with the same security fixes as the desktop releases. The update includes stability and performance improvements, with no new security vulnerabilities disclosed. Users can obtain the update via Google Play within the next few days, and any issues should be reported through the bug-reporting system.]]></description>
+      <pubDate>Fri, 18 Dec 2026 01:40:52 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>USN-9884-1: Perl vulnerabilities</title>
@@ -195,6 +222,15 @@
       <pubDate>Thu, 17 Dec 2026 22:35:32 GMT</pubDate>
       <source url="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Dark Reading</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>CISA Adds 22 Exploited Flaws to KEV</title>
+      <link>https://secubuzz.com/news/cisa-adds-22-exploited-flaws-to-kev-7fe3cd13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-22-exploited-flaws-to-kev-7fe3cd13</guid>
+      <description><![CDATA[CISA incorporated 22 exploited vulnerabilities into the KEV list on December 16, 2026, covering Cisco ASA/FTD, SAP NetWeaver, FortiWeb, Microsoft IIS, Veeam, F5 BIG-IP, and Next.js. The addition signals confirmed exploitation, though specific CVE identifiers are not disclosed. Security teams should review vendor advisories, apply patches, and monitor for indicators of compromise related to these products.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:25:10 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-cisco-sap-fortiweb-veeam-22-exploits">CyberNews AI</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Satellite 6.19.7 Receives Important Security Update</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat issued a security update for the postgresql-odbc driver on Enterprise Linux 10. The update addresses vulnerabilities that could enable unauthorized access to database credentials, with CVSS scores linked via CVE references, though no exploitation has been reported. Deploy the new driver version to eliminate the identified risks immediately.]]></description>
       <pubDate>Thu, 17 Dec 2026 18:56:04 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118184">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ThreatsDay Highlights Rapid Account Hijacks and AI-Driven Bank Hacks</title>
-      <link>https://secubuzz.com/news/threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d</guid>
-      <description><![CDATA[ThreatsDay reports that attackers can hijack accounts in 18 seconds, leveraging AI to automate bank hacks and exploit over 100 critical flaws. The report emphasizes that many attacks rely on legacy vulnerabilities, with attackers using automated tools to identify and exploit weak servers. Security teams should prioritize patching known flaws, enable multi-factor authentication, and monitor for anomalous login activity.]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:55:47 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115811: Important: OpenShift Container Platform 4.18.64 packages and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115811-important-openshift-container-pla-33548aa5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115811-important-openshift-container-pla-33548aa5</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:55:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115811">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113726: Critical: OpenShift Container Platform 4.14.81 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113726-critical-openshift-container-plat-89f307ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113726-critical-openshift-container-plat-89f307ae</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.14.81 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:53:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113726">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PHP Releases Patch for Five Critical Code Execution Flaws</title>
-      <link>https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-releases-patch-for-five-critical-code-executio-072056f3</guid>
-      <description><![CDATA[The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:35:51 GMT</pubDate>
-      <source url="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/">SecurityWeek</source>
       <category>Vulnerability</category>
     </item>
   </channel>
