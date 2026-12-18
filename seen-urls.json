@@ -10612,5 +10612,9 @@
   "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
   "https://isc.sans.edu/diary/rss/33596",
   "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-  "https://ubuntu.com/security/notices/USN-9884-1"
+  "https://ubuntu.com/security/notices/USN-9884-1",
+  "https://www.cybernewsai.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass-patch",
+  "https://www.cybernewsai.com/blog/cve-2026-142383-fortiweb-auth-bypass-backdoor-admins",
+  "https://www.cybernewsai.com/blog/cve-2026-131524-cisco-asa-ftd-vpn-rce-patch",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115"
 ]

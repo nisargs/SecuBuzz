@@ -482,6 +482,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortiweb-path-traversal-enables-persistent-backdoo-d6f4c1eb",
+    "title": "FortiWeb Path-Traversal Enables Persistent Backdoor Admins",
+    "summary": "Attackers exploit CVE-2026-142383, a CVSS 9.8 path-traversal flaw in Fortinet FortiWeb, to create persistent backdoor administrators and exfiltrate configuration data. The vulnerability allows directory traversal beyond the web root, granting attackers to the admin interface and enabling credential theft. Fortinet has issued a patch; administrators should update FortiWeb firmware immediately and review admin account activity logs for signs of compromise.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-142383-fortiweb-auth-bypass-backdoor-admins",
+    "publishedAt": "2026-12-17T20:20:30.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortiweb-path-traversal-enables-persistent-backdoo",
+      "article-d6f4c1eb",
+      "d6f4c1eb",
+      "fortiweb-path-traversal-enables-persistent-backdoo-15b979",
+      "fortiweb-path-traversal-enables-persistent-backdoor-admins"
+    ]
+  },
+  {
     "slug": "booking-com-alerts-to-third-party-id-data-breach-31c9b8bb",
     "title": "Booking.com Alerts to Third-Party ID Data Breach",
     "summary": "Booking.com reported a breach at a third-party identity verification provider that exposed sensitive personal information, including identification documents. The incident potentially compromised millions of users’ ID data, raising concerns over privacy and regulatory compliance for the travel platform. Booking.com urged affected customers to monitor accounts and offered identity-monitoring services while the provider investigates the breach.",
@@ -736,6 +757,27 @@ export const news: NewsBrief[] = [
       "617402df",
       "vmware-advises-on-multiple-vulnerabilities-in-esxi-785300",
       "vmware-advises-on-multiple-vulnerabilities-in-esxi-workstati"
+    ]
+  },
+  {
+    "slug": "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-5fcfdd25",
+    "title": "Cisco ASA/FTD VPN RCE Exploited, 88,000 Hosts at Risk",
+    "summary": "Cisco reports exploitation of CVE-2026-131524, a CVSS 10.0 remote code execution flaw in ASA/FTD VPN, affecting up to 88,000 exposed hosts. The vulnerability permits unauthenticated attackers to execute arbitrary code on the VPN appliance, potentially compromising network traffic and internal resources. Cisco has released a patch; administrators should apply the update immediately and verify VPN configuration integrity to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-131524-cisco-asa-ftd-vpn-rce-patch",
+    "publishedAt": "2026-12-17T19:15:20.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri",
+      "article-5fcfdd25",
+      "5fcfdd25",
+      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-34f695",
+      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-risk"
     ]
   },
   {
@@ -1259,6 +1301,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "m365-copilot-info-disclosure-via-special-element-h-56d10b6b",
+    "title": "M365 Copilot Info Disclosure via Special Element Handling",
+    "summary": "Microsoft disclosed CVE-2026-124115, an information disclosure flaw in M365 Copilot caused by improper neutralization of special elements, enabling network data leaks. The vulnerability allows attackers to read sensitive content transmitted between Copilot and the backend, potentially exposing confidential documents and user queries. Microsoft has released a patch; users should update M365 Copilot and enforce strict input validation to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-124115"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "m365-copilot-info-disclosure-via-special-element-h",
+      "article-56d10b6b",
+      "56d10b6b",
+      "m365-copilot-info-disclosure-via-special-element-h-1fdcdd",
+      "m365-copilot-info-disclosure-via-special-element-handling"
+    ]
+  },
+  {
     "slug": "microsoft-dataverse-elevates-privileges-via-sql-in-eeacb2a0",
     "title": "Microsoft Dataverse Elevates Privileges via SQL Injection",
     "summary": "Microsoft Dataverse contains a CVE-2026-122186 flaw that permits unauthorized privilege escalation through improper neutralization of special elements in SQL commands. The vulnerability enables attackers to execute arbitrary SQL statements over the network, potentially granting them elevated access to data and services. Microsoft recommends applying the latest security patch and enforcing strict input validation to prevent exploitation.",
@@ -1427,9 +1490,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "hackers-exploit-sap-netweaver-cve-2026-120017-def57448",
-    "title": "Hackers Exploit SAP NetWeaver CVE-2026-120017",
-    "summary": "Attackers exploited SAP NetWeaver CVE-2026-120017, a critical flaw in the SAML 2.0 SSO component that allows passwordless administrator access under certain configurations. The flaw stems from improper SAML assertion validation, letting attackers impersonate privileged accounts like SAP* and DDIC; automated exploitation appeared in December. SAP released a patch on November 10, 2026; administrators must apply it and audit SAML settings.",
+    "slug": "sap-netweaver-saml-bypass-cve-2026-120017-enables-8c70e0d0",
+    "title": "SAP NetWeaver SAML Bypass CVE-2026-120017 Enables Privileged Access",
+    "summary": "In late 2026, attackers exploited SAP NetWeaver AS ABAP's SAML 2.0 component via CVE-2026-120017 to bypass authentication and impersonate privileged accounts such as DDIC and SAP*. The flaw lets attackers gain administrative rights, exfiltrate enterprise data, and maintain persistence without passwords. SAP released a patch on November 10, 2026; administrators must apply it immediately and audit SAML settings.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
@@ -1438,12 +1501,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-120017"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass-patch"
+      }
+    ],
     "aliases": [
-      "hackers-exploit-sap-netweaver-cve-2026-120017",
-      "article-def57448",
-      "def57448",
-      "hackers-exploit-sap-netweaver-cve-2026-120017-39e5de"
+      "sap-netweaver-saml-bypass-cve-2026-120017-enables",
+      "article-8c70e0d0",
+      "8c70e0d0",
+      "sap-netweaver-saml-bypass-cve-2026-120017-enables-39e5de",
+      "sap-netweaver-saml-bypass-cve-2026-120017-enables-privileged"
     ]
   },
   {
@@ -9612,61 +9681,6 @@ export const news: NewsBrief[] = [
       "e5a5bb72",
       "rhsa-2026-113675-critical-openshift-container-plat-2eeff9",
       "rhsa-2026-113675-critical-openshift-container-platform-5-0-5"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115235-moderate-gcc-security-update-6421feca",
-    "title": "RHSA-2026:115235: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115235",
-    "publishedAt": "2026-12-15T16:16:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115235-moderate-gcc-security-update",
-      "article-6421feca",
-      "6421feca",
-      "rhsa-2026-115235-moderate-gcc-security-update-2ef0d3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115170-important-mod-security-security-b-ada979d4",
-    "title": "RHSA-2026:115170: Important: mod_security security, bug fix, and enhancement update",
-    "summary": "An update for mod_security is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115170",
-    "publishedAt": "2026-12-15T16:15:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115170-important-mod-security-security-b",
-      "article-ada979d4",
-      "ada979d4",
-      "rhsa-2026-115170-important-mod-security-security-b-2ef0cf",
-      "rhsa-2026-115170-important-mod-security-security-bug-fix-and"
-    ]
-  },
-  {
-    "slug": "radnet-reports-three-ai-backed-breaches-89d46730",
-    "title": "RadNet Reports Three AI-Backed Breaches",
-    "summary": "RadNet, a healthcare imaging provider, disclosed three AI-backed cyber intrusions across multiple imaging centers in October, November, and December. The incidents, reported to the SEC, likely exposed patient data, raising concerns over privacy and regulatory compliance. The company is investigating the breaches and will notify affected patients and regulators as required.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-    "publishedAt": "2026-12-15T16:11:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "radnet-reports-three-ai-backed-breaches",
-      "article-89d46730",
-      "89d46730",
-      "radnet-reports-three-ai-backed-breaches-ac2fd7"
     ]
   }
 ];
