@@ -11,6 +11,107 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ot-vulnerabilities-remain-dangerous-for-years-87c5f709",
+    "title": "OT Vulnerabilities Remain Dangerous for Years",
+    "summary": "Industrial operators risk prolonged exposure as OT vulnerabilities can remain exploitable for years. Cyolo's review of U.S. data found new flaws exploited within days of disclosure, while others were flagged years later. The findings highlight the urgency of rapid patching and continuous monitoring to mitigate critical ongoing long-term exploitation risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+    "publishedAt": "2026-12-18T05:30:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ot-vulnerabilities-remain-dangerous-for-years",
+      "article-87c5f709",
+      "87c5f709",
+      "ot-vulnerabilities-remain-dangerous-for-years-6d27e4"
+    ]
+  },
+  {
+    "slug": "servicenow-fixes-ai-platform-sandbox-escape-flaw-97071cae",
+    "title": "ServiceNow Fixes AI Platform Sandbox Escape Flaw",
+    "summary": "ServiceNow disclosed a critical sandbox escape flaw, CVE-2026-138442, that lets unauthenticated users bypass script sandbox restrictions and run code. The flaw, rated CVSS 9.3, allows remote code execution on affected instances without authentication, posing a high-impact threat. ServiceNow released patches for the three flaws; administrators should apply them immediately to stop exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "publishedAt": "2026-12-18T05:21:43.000Z",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "servicenow-fixes-ai-platform-sandbox-escape-flaw",
+      "article-97071cae",
+      "97071cae",
+      "servicenow-fixes-ai-platform-sandbox-escape-flaw-5bc84f"
+    ]
+  },
+  {
+    "slug": "sonicwall-issues-patch-for-sma-1000-authentication-37656c66",
+    "title": "SonicWall Issues Patch for SMA 1000 Authentication Bypass",
+    "summary": "SonicWall reported suspected exploitation attempts against a critical authentication bypass in the SMA 1000 Series management API, identified as CVE-2026-152654. The flaw, rated CVSS 9.8, allows unauthenticated attackers to bypass API credentials, potentially granting full administrative control over the appliance. SonicWall has issued security fixes; administrators should apply the patch immediately to eliminate the bypass risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "publishedAt": "2026-12-18T05:21:26.000Z",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-issues-patch-for-sma-1000-authentication",
+      "article-37656c66",
+      "37656c66",
+      "sonicwall-issues-patch-for-sma-1000-authentication-15e0b3",
+      "sonicwall-issues-patch-for-sma-1000-authentication-bypass"
+    ]
+  },
+  {
+    "slug": "hackers-exploit-critical-drupal-flaw-to-expose-pri-b58b5cc9",
+    "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+    "summary": "A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE-2026-154269, affects Drupal sites with the core JSON: API module installed.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-drupal-flaw-expose/",
+    "publishedAt": "2026-12-18T04:15:15.000Z",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-critical-drupal-flaw-to-expose-pri",
+      "article-b58b5cc9",
+      "b58b5cc9",
+      "hackers-exploit-critical-drupal-flaw-to-expose-pri-4023d0",
+      "hackers-exploit-critical-drupal-flaw-to-expose-private-websi"
+    ]
+  },
+  {
+    "slug": "node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb",
+    "title": "Node.js Issues Patch for JSON.parse Memory Corruption",
+    "summary": "Node.js disclosed a critical memory corruption flaw in JSON.parse(), CVE-2026-143945, enabling unauthenticated attackers to crash or execute code. The issue affects all Node.js 26.x releases up to 26.15.0, exposing servers to potential remote code execution. Upgrade to 26.15.1 or later; apply the patch immediately to eliminate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/",
+    "publishedAt": "2026-12-18T03:00:53.000Z",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-issues-patch-for-json-parse-memory-corrupt",
+      "article-8b91f9cb",
+      "8b91f9cb",
+      "node-js-issues-patch-for-json-parse-memory-corrupt-3fcf82",
+      "node-js-issues-patch-for-json-parse-memory-corruption"
+    ]
+  },
+  {
     "slug": "usn-9886-1-curl-vulnerabilities-a5cea942",
     "title": "USN-9886-1: curl vulnerabilities",
     "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-8926) Daniel Wade discovered that libcurl could access freed memory when an application paused or resumed a transfer from its write callback. An attacker could possibly use this issue to crash an application that managed transfers through the libcurl multi interface.",
@@ -170,6 +271,24 @@ export const news: NewsBrief[] = [
       "59f1451f",
       "leadership-floods-teams-after-major-vulnerability-57dd85",
       "leadership-floods-teams-after-major-vulnerability-news"
+    ]
+  },
+  {
+    "slug": "usn-9883-1-openexr-vulnerability-290043e1",
+    "title": "USN-9883-1: OpenEXR vulnerability",
+    "summary": "It was discovered that OpenEXR had an integer overflow when converting multi-part image files. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9883-1",
+    "publishedAt": "2026-12-17T23:57:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9883-1-openexr-vulnerability",
+      "article-290043e1",
+      "290043e1",
+      "usn-9883-1-openexr-vulnerability-7e1551"
     ]
   },
   {
@@ -9586,101 +9705,6 @@ export const news: NewsBrief[] = [
       "94b20e38",
       "bex-supply-chain-attack-exfiltrates-secrets-via-gi-223ae0",
       "bex-supply-chain-attack-exfiltrates-secrets-via-github-logs"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113686-critical-openshift-container-plat-c579e44e",
-    "title": "RHSA-2026:113686: Critical: OpenShift Container Platform 4.20.50 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.20.50 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113686",
-    "publishedAt": "2026-12-15T16:21:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113686-critical-openshift-container-plat",
-      "article-c579e44e",
-      "c579e44e",
-      "rhsa-2026-113686-critical-openshift-container-plat-2eeff9",
-      "rhsa-2026-113686-critical-openshift-container-platform-4-20-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113700-critical-openshift-container-plat-649fc4fa",
-    "title": "RHSA-2026:113700: Critical: OpenShift Container Platform 4.19.59 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.19.59 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113700",
-    "publishedAt": "2026-12-15T16:21:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113700-critical-openshift-container-plat",
-      "article-649fc4fa",
-      "649fc4fa",
-      "rhsa-2026-113700-critical-openshift-container-plat-2eeffc",
-      "rhsa-2026-113700-critical-openshift-container-platform-4-19-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e",
-    "title": "RHSA-2026:113695: Critical: OpenShift Container Platform 4.21.46 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113695",
-    "publishedAt": "2026-12-15T16:19:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113695-critical-openshift-container-plat",
-      "article-5ba76d8e",
-      "5ba76d8e",
-      "rhsa-2026-113695-critical-openshift-container-plat-2eeffa",
-      "rhsa-2026-113695-critical-openshift-container-platform-4-21-"
-    ]
-  },
-  {
-    "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-5d09d009",
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-    "publishedAt": "2026-12-15T16:18:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-kit-hijacks-2-800-microsoft-365-accounts",
-      "article-5d09d009",
-      "5d09d009",
-      "phishing-kit-hijacks-2-800-microsoft-365-accounts-5bc291",
-      "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72",
-    "title": "RHSA-2026:113675: Critical: OpenShift Container Platform 5.0.5 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113675",
-    "publishedAt": "2026-12-15T16:16:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113675-critical-openshift-container-plat",
-      "article-e5a5bb72",
-      "e5a5bb72",
-      "rhsa-2026-113675-critical-openshift-container-plat-2eeff9",
-      "rhsa-2026-113675-critical-openshift-container-platform-5-0-5"
     ]
   }
 ];
