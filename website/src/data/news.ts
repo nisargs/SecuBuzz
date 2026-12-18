@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ironscales-blocks-prompt-injection-attacks-before-b64efe29",
+    "title": "Ironscales blocks prompt injection attacks before AI assistants read emails",
+    "summary": "Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/",
+    "publishedAt": "2026-12-18T10:29:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ironscales-blocks-prompt-injection-attacks-before",
+      "article-b64efe29",
+      "b64efe29",
+      "ironscales-blocks-prompt-injection-attacks-before-407a9d",
+      "ironscales-blocks-prompt-injection-attacks-before-ai-assista"
+    ]
+  },
+  {
+    "slug": "deloitte-exposes-payroll-data-of-390-000-employees-3156699d",
+    "title": "Deloitte Exposes Payroll Data of 390,000 Employees",
+    "summary": "In September, attackers breached Deloitte’s systems, exfiltrating payroll data of nearly 390,000 employees. The breach leveraged undisclosed vulnerabilities in Deloitte’s internal access controls, exposing sensitive personal and financial information; no evidence of credential theft was reported. Deloitte has notified affected staff and is conducting a forensic investigation, urging employees to monitor accounts and change passwords.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "publishedAt": "2026-12-18T10:20:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deloitte-exposes-payroll-data-of-390-000-employees",
+      "article-3156699d",
+      "3156699d",
+      "deloitte-exposes-payroll-data-of-390-000-employees-67c1d3"
+    ]
+  },
+  {
+    "slug": "booking-com-exposes-customer-id-verification-data-3dd1d9b5",
+    "title": "Booking.com Exposes Customer ID Verification Data",
+    "summary": "Booking.com customers’ identity verification data may have been accessed by unauthorized third parties through an independent verification service provider. The breach’s origin remains unclear, with Booking.com not disclosing the provider’s identity, the access timeline, or the attack vector. Affected customers are advised to monitor accounts, review personal data, and consider additional identity protection measures.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+    "publishedAt": "2026-12-18T09:46:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "booking-com-exposes-customer-id-verification-data",
+      "article-3dd1d9b5",
+      "3dd1d9b5",
+      "booking-com-exposes-customer-id-verification-data-86d439"
+    ]
+  },
+  {
+    "slug": "cisa-warns-of-three-actively-exploited-flaws-affec-e5154707",
+    "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. The flaw is tracked as CVE-2026-133146.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+    "publishedAt": "2026-12-18T09:36:40.000Z",
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-warns-of-three-actively-exploited-flaws-affec",
+      "article-e5154707",
+      "e5154707",
+      "cisa-warns-of-three-actively-exploited-flaws-affec-7da3e3",
+      "cisa-warns-of-three-actively-exploited-flaws-affecting-barra"
+    ]
+  },
+  {
     "slug": "sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216",
     "title": "SonicWall Alerts to SMA1000 Authentication Bypass",
     "summary": "SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.",
@@ -88,6 +164,46 @@ export const news: NewsBrief[] = [
       "article-20b6220e",
       "20b6220e",
       "cisa-adds-cve-2026-133146-to-kev-catalog-7957a9"
+    ]
+  },
+  {
+    "slug": "critical-sonicwall-authentication-bypass-vulnerabi-6c53a184",
+    "title": "Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks",
+    "summary": "SonicWall has warned of suspected attempts to exploit a critical authentication bypass vulnerability in its Secure Mobile Access (SMA) 1000 Series appliances. The flaw, tracked as CVE-2026-152654, has a severity score of 9.8 out of 10. SonicWall has not confirmed that any customer systems were compromised, but it urges administrators to update affected appliances immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/",
+    "publishedAt": "2026-12-18T08:50:19.000Z",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-sonicwall-authentication-bypass-vulnerabi",
+      "article-6c53a184",
+      "6c53a184",
+      "critical-sonicwall-authentication-bypass-vulnerabi-4e9756",
+      "critical-sonicwall-authentication-bypass-vulnerability-activ"
+    ]
+  },
+  {
+    "slug": "redis-development-systems-breached-exposing-intern-f94e03bc",
+    "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
+    "summary": "Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and found that the attacker did not modify, replace, or publish any Redis software.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/redis-development-systems-breached/",
+    "publishedAt": "2026-12-18T08:29:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redis-development-systems-breached-exposing-intern",
+      "article-f94e03bc",
+      "f94e03bc",
+      "redis-development-systems-breached-exposing-intern-6e5cc4",
+      "redis-development-systems-breached-exposing-internal-credent"
     ]
   },
   {
@@ -311,6 +427,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "1password-breach-via-stolen-developer-token-7dc600e7",
+    "title": "1Password Breach via Stolen Developer Token",
+    "summary": "An attacker used a stolen 1Password developer token to inject unreviewed code into a production service and exfiltrate customer account records. The breach did not compromise encrypted vaults or their keys, and no vault data was accessed. 1Password rolled back the service, disclosed the theft, and is tightening code-review and token-management controls.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "publishedAt": "2026-12-18T06:04:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-breach-via-stolen-developer-token",
+      "article-7dc600e7",
+      "7dc600e7",
+      "1password-breach-via-stolen-developer-token-5fad8d"
+    ]
+  },
+  {
     "slug": "acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70",
     "title": "Acronis Backup Flaws Exploited in cPanel Attacks",
     "summary": "Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM, targeting Linux hosting servers. The vulnerabilities allow attackers to elevate privileges and potentially gain full control over affected systems, requiring only existing low-privileged access. Acronis released a fixed build, 1.9.3.1039, and administrators should upgrade the plugin immediately to mitigate the risk.",
@@ -484,6 +618,24 @@ export const news: NewsBrief[] = [
       "cd88774f",
       "broadcom-unveils-critical-kubernetes-flaw-exposing-31c1ce",
       "broadcom-unveils-critical-kubernetes-flaw-exposing-data"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-podcast-released-for-december-18-a1624657",
+    "title": "ISC Stormcast Podcast Released for December 18",
+    "summary": "The SANS Internet Storm Center released its Stormcast podcast episode for December 18, 2026, covering the latest threat intelligence. The episode discusses emerging malware trends, nation-state activity, and defensive tactics, and is available for streaming or download via the ISC website. Listeners can access the audio file through the provided link and incorporate the insights into their security operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33640",
+    "publishedAt": "2026-12-18T03:05:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-released-for-december-18",
+      "article-a1624657",
+      "a1624657",
+      "isc-stormcast-podcast-released-for-december-18-57dd85"
     ]
   },
   {
@@ -2030,6 +2182,48 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-online-spoofing-vulnerability-c-9e57a8c4",
+    "title": "Microsoft Exchange Online Spoofing Vulnerability CVE-2026-139928",
+    "summary": "Microsoft Exchange Online suffers a spoofing flaw (CVE-2026-139928) that permits attackers to forge authenticated messages over the network. The vulnerability stems from insufficient data authenticity checks during message handling, enabling spoofed emails to appear legitimate to recipients. Microsoft has released a patch; administrators should apply the update immediately and verify message authentication settings.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139928"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-online-spoofing-vulnerability-c",
+      "article-9e57a8c4",
+      "9e57a8c4",
+      "microsoft-exchange-online-spoofing-vulnerability-c-1fcc62",
+      "microsoft-exchange-online-spoofing-vulnerability-cve-2026-13"
+    ]
+  },
+  {
+    "slug": "azure-synapse-spoofing-vulnerability-cve-2026-1365-7224e132",
+    "title": "Azure Synapse Spoofing Vulnerability CVE-2026-136560",
+    "summary": "Azure Synapse contains a spoofing flaw (CVE-2026-136560) caused by improper input neutralization during web page generation, enabling attackers to forge network messages. The flaw is a cross-site scripting (XSS) issue that allows spoofed content to be injected into legitimate pages, deceiving users. Microsoft has issued a patch; users should update Azure Synapse and review input sanitization controls to mitigate spoofing.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-136560"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-synapse-spoofing-vulnerability-cve-2026-1365",
+      "article-7224e132",
+      "7224e132",
+      "azure-synapse-spoofing-vulnerability-cve-2026-1365-1fcdcd",
+      "azure-synapse-spoofing-vulnerability-cve-2026-136560"
     ]
   },
   {
@@ -8506,6 +8700,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "isc-stormcast-podcast-released-for-december-16-9f82dd36",
+    "title": "ISC Stormcast Podcast Released for December 16",
+    "summary": "The SANS Internet Storm Center released its Stormcast podcast episode for December 16, 2026, summarizing recent cyber-threat developments. The episode highlights emerging malware, nation-state campaigns, and defensive recommendations, and is available for streaming or download via the ISC website. Security teams can listen to the audio file through the provided link and apply the discussed tactics to their operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33630",
+    "publishedAt": "2026-12-16T04:25:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-released-for-december-16",
+      "article-9f82dd36",
+      "9f82dd36",
+      "isc-stormcast-podcast-released-for-december-16-57dd85"
+    ]
+  },
+  {
     "slug": "uriparser-vulnerability-causes-data-integrity-issu-237e780b",
     "title": "uriparser Vulnerability Causes Data Integrity Issues",
     "summary": "A flaw in uriparser miscalculates lengths when parsing very large URI data, potentially leading to incorrect application results. The vulnerability could be exploited by sending a specially crafted URI to cause data integrity issues in affected software. Updating to the latest uriparser release or applying the vendor’s patch mitigates the risk and restores correct length handling.",
@@ -9492,212 +9704,6 @@ export const news: NewsBrief[] = [
       "4e669f00",
       "metlife-reports-employee-benefits-portal-data-brea-775f2d",
       "metlife-reports-employee-benefits-portal-data-breach"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115637-critical-red-hat-single-sign-on-7-75275018",
-    "title": "RHSA-2026:115637: Critical: Red Hat Single Sign-On 7.6.15 security update on RHEL 9",
-    "summary": "New Red Hat Single Sign-On 7.6.15 packages are now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of none. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115637",
-    "publishedAt": "2026-12-15T18:25:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115637-critical-red-hat-single-sign-on-7",
-      "article-75275018",
-      "75275018",
-      "rhsa-2026-115637-critical-red-hat-single-sign-on-7-2ef0e2",
-      "rhsa-2026-115637-critical-red-hat-single-sign-on-7-6-15-secu"
-    ]
-  },
-  {
-    "slug": "red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4",
-    "title": "Red Hat Single Sign-On 7.6.15 Update for RHEL 7",
-    "summary": "Red Hat released Single Sign-On 7.6.15 packages for RHEL 7, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115635",
-    "publishedAt": "2026-12-15T18:24:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-single-sign-on-7-6-15-update-for-rhel-7",
-      "article-faffaee4",
-      "faffaee4",
-      "red-hat-single-sign-on-7-6-15-update-for-rhel-7-2ef0e2"
-    ]
-  },
-  {
-    "slug": "red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc",
-    "title": "Red Hat Single Sign-On 7.6.15 Update for RHEL 8",
-    "summary": "Red Hat released Single Sign-On 7.6.15 packages for RHEL 8, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115636",
-    "publishedAt": "2026-12-15T18:23:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-single-sign-on-7-6-15-update-for-rhel-8",
-      "article-ba35c9bc",
-      "ba35c9bc",
-      "red-hat-single-sign-on-7-6-15-update-for-rhel-8-2ef0e2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115517-important-postgresql-12-security-999e2914",
-    "title": "RHSA-2026:115517: Important: postgresql:12 security update",
-    "summary": "An update for the postgresql:12 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115517",
-    "publishedAt": "2026-12-15T18:22:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115517-important-postgresql-12-security",
-      "article-999e2914",
-      "999e2914",
-      "rhsa-2026-115517-important-postgresql-12-security-2ef0de",
-      "rhsa-2026-115517-important-postgresql-12-security-update"
-    ]
-  },
-  {
-    "slug": "19-firefox-add-ons-steal-banco-do-brasil-credentia-7b87ab8e",
-    "title": "19 Firefox Add-ons Steal Banco do Brasil Credentials",
-    "summary": "Nineteen malicious Firefox add-ons posed as Banco do Brasil support tools, targeting corporate banking customers to harvest login credentials. Listed on Mozilla’s official marketplace, the extensions captured passwords, session cookies, and one-time codes by abusing the browser’s privileged API. Users should uninstall the add-ons, enable two-factor authentication, and monitor accounts; Mozilla has removed the malicious extensions.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/firefox-add-ons/",
-    "publishedAt": "2026-12-15T18:21:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "19-firefox-add-ons-steal-banco-do-brasil-credentia",
-      "article-7b87ab8e",
-      "7b87ab8e",
-      "19-firefox-add-ons-steal-banco-do-brasil-credentia-4555b8",
-      "19-firefox-add-ons-steal-banco-do-brasil-credentials"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115522-important-freeradius-security-upd-4cf54e4e",
-    "title": "RHSA-2026:115522: Important: freeradius security update",
-    "summary": "An update for freeradius is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115522",
-    "publishedAt": "2026-12-15T18:17:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115522-important-freeradius-security-upd",
-      "article-4cf54e4e",
-      "4cf54e4e",
-      "rhsa-2026-115522-important-freeradius-security-upd-2ef0de",
-      "rhsa-2026-115522-important-freeradius-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-sso-7-6-update-addresses-multiple-vulnerab-c6d7ca40",
-    "title": "Red Hat SSO 7.6 Update Addresses Multiple Vulnerabilities",
-    "summary": "Red Hat released a security update for Single Sign-On 7.6, addressing multiple vulnerabilities that could impact authentication services. The update is rated Important, but no CVE identifiers are disclosed, and no exploitation evidence is reported. Red Hat recommends applying the patch via the Customer Portal to mitigate potential authentication risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115640",
-    "publishedAt": "2026-12-15T18:17:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-sso-7-6-update-addresses-multiple-vulnerab",
-      "article-c6d7ca40",
-      "c6d7ca40",
-      "red-hat-sso-7-6-update-addresses-multiple-vulnerab-2ef0e2",
-      "red-hat-sso-7-6-update-addresses-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "postgresql-15-update-fixes-multiple-vulnerabilitie-49fc214f",
-    "title": "PostgreSQL 15 Update Fixes Multiple Vulnerabilities",
-    "summary": "Red Enterprise Linux 9.8 Extended Update Support now offers a PostgreSQL 15 patch that fixes multiple security issues. The update is rated Important, with no CVE identifiers listed, and no active exploitation has been reported. Users should apply the update through the standard package manager to maintain database integrity regularly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115030",
-    "publishedAt": "2026-12-15T18:15:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "postgresql-15-update-fixes-multiple-vulnerabilitie",
-      "article-49fc214f",
-      "49fc214f",
-      "postgresql-15-update-fixes-multiple-vulnerabilitie-2ef0cb",
-      "postgresql-15-update-fixes-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-keycloak-26-4-19-critical-update-c6d80ce3",
-    "title": "Red Hat Keycloak 26.4.19 Critical Update",
-    "summary": "Red Hat released a critical security update for its Keycloak 26.4.19 images and Operator on OpenShift. The update fixes an undisclosed flaw that could enable unauthorized access to Keycloak services if unpatched images are used. Red Hat advises pulling the latest images and redeploying the Operator immediately; no workaround exists until the patch is applied.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115616",
-    "publishedAt": "2026-12-15T18:15:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-keycloak-26-4-19-critical-update",
-      "article-c6d80ce3",
-      "c6d80ce3",
-      "red-hat-keycloak-26-4-19-critical-update-2ef0e1"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-86554c2b",
-    "title": "RHSA-2026:115082: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 security update",
-    "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115082",
-    "publishedAt": "2026-12-15T18:15:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211",
-      "article-86554c2b",
-      "86554c2b",
-      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-2ef0cc",
-      "rhsa-2026-115082-critical-kpatch-patch-6-12-0-211-16-1-kpatc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115519-important-libfontenc-security-upd-2f92bae8",
-    "title": "RHSA-2026:115519: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115519",
-    "publishedAt": "2026-12-15T18:10:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115519-important-libfontenc-security-upd",
-      "article-2f92bae8",
-      "2f92bae8",
-      "rhsa-2026-115519-important-libfontenc-security-upd-2ef0de",
-      "rhsa-2026-115519-important-libfontenc-security-update"
     ]
   }
 ];

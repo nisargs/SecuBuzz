@@ -9793,5 +9793,17 @@
   "https://access.redhat.com/errata/RHSA-2026:118120",
   "https://access.redhat.com/errata/RHSA-2026:118124",
   "https://access.redhat.com/errata/RHSA-2026:118122",
-  "https://access.redhat.com/errata/RHSA-2026:118125"
+  "https://access.redhat.com/errata/RHSA-2026:118125",
+  "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+  "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/",
+  "https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "https://developer.apple.com/news/releases/release-20261215a/",
+  "https://isc.sans.edu/diary/rss/33640",
+  "https://isc.sans.edu/diary/rss/33630",
+  "https://cybersecuritynews.com/redis-development-systems-breached/"
 ]

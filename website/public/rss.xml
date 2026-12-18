@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:46:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ironscales blocks prompt injection attacks before AI assistants read emails</title>
+      <link>https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</guid>
+      <description><![CDATA[Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:29:51 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Deloitte Exposes Payroll Data of 390,000 Employees</title>
+      <link>https://secubuzz.com/news/deloitte-exposes-payroll-data-of-390-000-employees-3156699d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-exposes-payroll-data-of-390-000-employees-3156699d</guid>
+      <description><![CDATA[In September, attackers breached Deloitte’s systems, exfiltrating payroll data of nearly 390,000 employees. The breach leveraged undisclosed vulnerabilities in Deloitte’s internal access controls, exposing sensitive personal and financial information; no evidence of credential theft was reported. Deloitte has notified affected staff and is conducting a forensic investigation, urging employees to monitor accounts and change passwords.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:20:40 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Booking.com Exposes Customer ID Verification Data</title>
+      <link>https://secubuzz.com/news/booking-com-exposes-customer-id-verification-data-3dd1d9b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-exposes-customer-id-verification-data-3dd1d9b5</guid>
+      <description><![CDATA[Booking.com customers’ identity verification data may have been accessed by unauthorized third parties through an independent verification service provider. The breach’s origin remains unclear, with Booking.com not disclosing the provider’s identity, the access timeline, or the attack vector. Affected customers are advised to monitor accounts, review personal data, and consider additional identity protection measures.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:46:05 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal</title>
+      <link>https://secubuzz.com/news/cisa-warns-of-three-actively-exploited-flaws-affec-e5154707</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-of-three-actively-exploited-flaws-affec-e5154707</guid>
+      <description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. The flaw is tracked as CVE-2026-133146.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:36:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>SonicWall Alerts to SMA1000 Authentication Bypass</title>
       <link>https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</link>
@@ -42,6 +78,24 @@
       <pubDate>Fri, 18 Dec 2026 08:56:08 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks</title>
+      <link>https://secubuzz.com/news/critical-sonicwall-authentication-bypass-vulnerabi-6c53a184</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-sonicwall-authentication-bypass-vulnerabi-6c53a184</guid>
+      <description><![CDATA[SonicWall has warned of suspected attempts to exploit a critical authentication bypass vulnerability in its Secure Mobile Access (SMA) 1000 Series appliances. The flaw, tracked as CVE-2026-152654, has a severity score of 9.8 out of 10. SonicWall has not confirmed that any customer systems were compromised, but it urges administrators to update affected appliances immediately.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:50:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups</title>
+      <link>https://secubuzz.com/news/redis-development-systems-breached-exposing-intern-f94e03bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/redis-development-systems-breached-exposing-intern-f94e03bc</guid>
+      <description><![CDATA[Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and found that the attacker did not modify, replace, or publish any Redis software.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:29:09 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/redis-development-systems-breached/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>1Password breach tied to fake job interview malware</title>
@@ -152,6 +206,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>1Password Breach via Stolen Developer Token</title>
+      <link>https://secubuzz.com/news/1password-breach-via-stolen-developer-token-7dc600e7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-via-stolen-developer-token-7dc600e7</guid>
+      <description><![CDATA[An attacker used a stolen 1Password developer token to inject unreviewed code into a production service and exfiltrate customer account records. The breach did not compromise encrypted vaults or their keys, and no vault data was accessed. 1Password rolled back the service, disclosed the theft, and is tightening code-review and token-management controls.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:04:58 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Acronis Backup Flaws Exploited in cPanel Attacks</title>
       <link>https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</link>
       <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</guid>
@@ -231,6 +294,15 @@
       <pubDate>Fri, 18 Dec 2026 03:54:25 GMT</pubDate>
       <source url="https://cybersecuritynews.com/vmware-kubernetes-flaw/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>ISC Stormcast Podcast Released for December 18</title>
+      <link>https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-18-a1624657</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-18-a1624657</guid>
+      <description><![CDATA[The SANS Internet Storm Center released its Stormcast podcast episode for December 18, 2026, covering the latest threat intelligence. The episode discusses emerging malware trends, nation-state activity, and defensive tactics, and is available for streaming or download via the ISC website. Listeners can access the audio file through the provided link and incorporate the insights into their security operations.]]></description>
+      <pubDate>Fri, 18 Dec 2026 03:05:10 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33640">SANS Internet Storm Center</source>
+      <category>General</category>
     </item>
     <item>
       <title>Node.js Issues Patch for JSON.parse Memory Corruption</title>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 22:42:23 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>AWS Smithy HTTP Server Vulnerability Enables DoS</title>
-      <link>https://secubuzz.com/news/aws-smithy-http-server-vulnerability-enables-dos-c38eb010</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-smithy-http-server-vulnerability-enables-dos-c38eb010</guid>
-      <description><![CDATA[A resource exhaustion flaw in aws-smithy-http-server and aws-smithy-legacy-http-server lets unauthenticated actors exhaust connections, causing the server to stop accepting new requests. The vulnerability, identified as CVE-2026-152764, impacts availability only and does not disclose or modify data, but can disrupt service for affected applications. AWS recommends upgrading to aws-smithy-http-server 0.69.0 or later and aws-smithy-legacy-http-server 0.68.0 to mitigate the issue.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:42:06 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AWS CDK Bundling Allows OS Command Injection</title>
-      <link>https://secubuzz.com/news/aws-cdk-bundling-allows-os-command-injection-e7318b05</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-cdk-bundling-allows-os-command-injection-e7318b05</guid>
-      <description><![CDATA[CVE-2026-151627 and CVE-2026-151628 allow OS command injection in AWS CDK’s GoFunction and PythonFunction constructs, enabling arbitrary host command execution. The flaw exists in CDK before 2.269.0-alpha.0 for Go and 2.267.0-alpha.0 for Python, affecting deployment packages. Upgrade to the latest CDK releases and validate construct property inputs to mitigate the risk.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:41:55 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Amazon RDS for Oracle Receives Critical CVE Patch Update</title>
-      <link>https://secubuzz.com/news/amazon-rds-for-oracle-receives-critical-cve-patch-ec07ce58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/amazon-rds-for-oracle-receives-critical-cve-patch-ec07ce58</guid>
-      <description><![CDATA[Amazon RDS for Oracle is affected by three critical vulnerabilities (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508) disclosed in December 2026. The flaws enable unauthenticated remote code execution via malformed SQL commands, potentially compromising database integrity and confidentiality or any connected services. Oracle recommends upgrading to the latest engine version immediately; AWS will release remaining patches shortly.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:41:44 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Abbott Faces 14M+ Data Breach and Device Recall</title>
-      <link>https://secubuzz.com/news/abbott-faces-14m-data-breach-and-device-recall-b2c489c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/abbott-faces-14m-data-breach-and-device-recall-b2c489c7</guid>
-      <description><![CDATA[Abbott disclosed a breach affecting over 14 million records across two divisions, coinciding with a Class 1 device recall. The breach exposed sensitive patient information and internal corporate data, potentially compromising privacy and regulatory compliance for affected stakeholders. Abbott urged customers to monitor accounts, change credentials, and follow its security team guidance during the recall.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:35:32 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Dark Reading</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CISA Adds 22 Exploited Flaws to KEV</title>
-      <link>https://secubuzz.com/news/cisa-adds-22-exploited-flaws-to-kev-7fe3cd13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-22-exploited-flaws-to-kev-7fe3cd13</guid>
-      <description><![CDATA[CISA incorporated 22 exploited vulnerabilities into the KEV list on December 16, 2026, covering Cisco ASA/FTD, SAP NetWeaver, FortiWeb, Microsoft IIS, Veeam, F5 BIG-IP, and Next.js. The addition signals confirmed exploitation, though specific CVE identifiers are not disclosed. Security teams should review vendor advisories, apply patches, and monitor for indicators of compromise related to these products.]]></description>
-      <pubDate>Thu, 17 Dec 2026 22:25:10 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-cisco-sap-fortiweb-veeam-22-exploits">CyberNews AI</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Satellite 6.19.7 Receives Important Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f</guid>
-      <description><![CDATA[Red Hat Satellite 6.19.7 receives an important security update addressing multiple vulnerabilities. The update contains fixes for unspecified CVEs, each with a CVSS base score available in the references, and is rated as Important by Red Hat Product Security. Users should apply the Satellite 6.19.7 patch immediately to mitigate the identified weaknesses.]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:42:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118348">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chinese Code Detected in Air Force Platform One</title>
-      <link>https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-code-detected-in-air-force-platform-one-c96170aa</guid>
-      <description><![CDATA[Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:30:07 GMT</pubDate>
-      <source url="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ldb Vulnerability Enables Samba Denial of Service</title>
-      <link>https://secubuzz.com/news/ldb-vulnerability-enables-samba-denial-of-service-f9c4092d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ldb-vulnerability-enables-samba-denial-of-service-f9c4092d</guid>
-      <description><![CDATA[A flaw in ldb fails to verify request timeouts during search filter evaluation, affecting Samba deployments. The oversight allows attackers to bypass MaxQueryDuration enforcement in AD DC configurations, exhausting server resources and causing a denial of service. Administrators should apply the latest Samba patch, enforce MaxQueryDuration limits, and monitor query performance to mitigate the impact.]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:25:54 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9882-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
