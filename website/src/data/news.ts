@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "leadership-floods-teams-after-major-vulnerability-59f1451f",
+    "title": "Leadership Floods Teams After Major Vulnerability News",
+    "summary": "A major vulnerability in the public domain triggers a flood of leadership messages to incident response teams. The rapid influx of identical queries overwhelms inboxes and chat channels, delaying focused incident handling. Organizations should predefine concise, role-based communication templates, centralize updates, and enforce a single source of truth to maintain operational clarity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33636",
+    "publishedAt": "2026-12-18T01:04:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "leadership-floods-teams-after-major-vulnerability",
+      "article-59f1451f",
+      "59f1451f",
+      "leadership-floods-teams-after-major-vulnerability-57dd85",
+      "leadership-floods-teams-after-major-vulnerability-news"
+    ]
+  },
+  {
     "slug": "node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580",
     "title": "Node.js Issues Patch for JSON.parse RCE Vulnerability",
     "summary": "A critical memory corruption flaw in V8’s JSON.parse() enabled remote code execution during routine JSON request processing in Node.js. The bug, discovered via AI-assisted research, lets attackers execute arbitrary code without authentication, posing a high exploitation risk for Node.js apps parsing JSON. Node.js issued an emergency patch in version 20.12.0; users should upgrade immediately and monitor for unpatched instances.",
@@ -27,6 +46,24 @@ export const news: NewsBrief[] = [
       "7d008580",
       "node-js-issues-patch-for-json-parse-rce-vulnerabil-40e4a1",
       "node-js-issues-patch-for-json-parse-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "php-foundation-security-releases-december-17-2026-b9290546",
+    "title": "PHP Foundation Security Releases - December 17, 2026",
+    "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+    "publishedAt": "2026-12-17T22:42:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-foundation-security-releases-december-17-2026",
+      "article-b9290546",
+      "b9290546",
+      "php-foundation-security-releases-december-17-2026-4bee01"
     ]
   },
   {
@@ -48,6 +85,25 @@ export const news: NewsBrief[] = [
       "799a4010",
       "cve-2026-154223-type-confusion-in-the-mqtt5-client-4a3929",
       "cve-2026-154223-type-confusion-in-the-mqtt5-client-acknowled"
+    ]
+  },
+  {
+    "slug": "issues-with-loom-for-aws-authorization-resource-gr-2f26bdc4",
+    "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+    "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+    "publishedAt": "2026-12-17T22:42:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "issues-with-loom-for-aws-authorization-resource-gr",
+      "article-2f26bdc4",
+      "2f26bdc4",
+      "issues-with-loom-for-aws-authorization-resource-gr-488450",
+      "issues-with-loom-for-aws-authorization-resource-group-isolat"
     ]
   },
   {
@@ -114,6 +170,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "amazon-rds-for-oracle-receives-critical-cve-patch-ec07ce58",
+    "title": "Amazon RDS for Oracle Receives Critical CVE Patch Update",
+    "summary": "Amazon RDS for Oracle is affected by three critical vulnerabilities (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508) disclosed in December 2026. The flaws enable unauthenticated remote code execution via malformed SQL commands, potentially compromising database integrity and confidentiality or any connected services. Oracle recommends upgrading to the latest engine version immediately; AWS will release remaining patches shortly.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+    "publishedAt": "2026-12-17T22:41:44.000Z",
+    "cves": [
+      "CVE-2026-127507",
+      "CVE-2026-127506",
+      "CVE-2026-127508"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "amazon-rds-for-oracle-receives-critical-cve-patch",
+      "article-ec07ce58",
+      "ec07ce58",
+      "amazon-rds-for-oracle-receives-critical-cve-patch-1c2650",
+      "amazon-rds-for-oracle-receives-critical-cve-patch-update"
+    ]
+  },
+  {
     "slug": "abbott-faces-14m-data-breach-and-device-recall-b2c489c7",
     "title": "Abbott Faces 14M+ Data Breach and Device Recall",
     "summary": "Abbott disclosed a breach affecting over 14 million records across two divisions, coinciding with a Class 1 device recall. The breach exposed sensitive patient information and internal corporate data, potentially compromising privacy and regulatory compliance for affected stakeholders. Abbott urged customers to monitor accounts, change credentials, and follow its security team guidance during the recall.",
@@ -166,6 +245,24 @@ export const news: NewsBrief[] = [
       "article-c96170aa",
       "c96170aa",
       "chinese-code-detected-in-air-force-platform-one-1454cb"
+    ]
+  },
+  {
+    "slug": "ldb-vulnerability-enables-samba-denial-of-service-f9c4092d",
+    "title": "ldb Vulnerability Enables Samba Denial of Service",
+    "summary": "A flaw in ldb fails to verify request timeouts during search filter evaluation, affecting Samba deployments. The oversight allows attackers to bypass MaxQueryDuration enforcement in AD DC configurations, exhausting server resources and causing a denial of service. Administrators should apply the latest Samba patch, enforce MaxQueryDuration limits, and monitor query performance to mitigate the impact.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9882-1",
+    "publishedAt": "2026-12-17T21:25:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ldb-vulnerability-enables-samba-denial-of-service",
+      "article-f9c4092d",
+      "f9c4092d",
+      "ldb-vulnerability-enables-samba-denial-of-service-7e1555"
     ]
   },
   {
@@ -928,6 +1025,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-dataverse-elevates-privileges-via-sql-in-eeacb2a0",
+    "title": "Microsoft Dataverse Elevates Privileges via SQL Injection",
+    "summary": "Microsoft Dataverse contains a CVE-2026-122186 flaw that permits unauthorized privilege escalation through improper neutralization of special elements in SQL commands. The vulnerability enables attackers to execute arbitrary SQL statements over the network, potentially granting them elevated access to data and services. Microsoft recommends applying the latest security patch and enforcing strict input validation to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122186"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-dataverse-elevates-privileges-via-sql-in",
+      "article-eeacb2a0",
+      "eeacb2a0",
+      "microsoft-dataverse-elevates-privileges-via-sql-in-1fddc5",
+      "microsoft-dataverse-elevates-privileges-via-sql-injection"
+    ]
+  },
+  {
     "slug": "microsoft-entra-id-cve-2026-109489-elevates-privil-1268e5e6",
     "title": "Microsoft Entra ID CVE-2026-109489 Elevates Privileges",
     "summary": "Microsoft Entra ID contains a CVE-2026-109489 elevation of privilege flaw that allows an authorized attacker to gain higher privileges over a network. The vulnerability stems from untrusted input being used in a security decision, enabling privilege escalation without additional authentication. Microsoft has released a patch; administrators should update Entra ID to the latest version to eliminate the privilege escalation risk.",
@@ -1324,6 +1442,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "huntress-identifies-everyday-pests-threats-1d157d3e",
+    "title": "Huntress Identifies Everyday Pests Threats",
+    "summary": "Huntress reports that exposed edge devices, ClickFix malware, and malicious attachments occupy the Everyday Pests quadrant of its threat taxonomy. These low-impact threats lack a single technical flaw but collectively increase attack surface by enabling credential theft and lateral movement. Security teams should apply timely firmware updates, enforce strict device hardening, and monitor for suspicious attachments to mitigate exposure.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-identifies-everyday-pests-threats",
+      "article-1d157d3e",
+      "1d157d3e",
+      "huntress-identifies-everyday-pests-threats-173ad7"
+    ]
+  },
+  {
+    "slug": "house-approves-section-702-reauthorization-fb945551",
+    "title": "House Approves Section 702 Reauthorization",
+    "summary": "The U.S. House of Representatives passed a six-month reauthorization of Section 702 of FISA with a 333-88 vote, extending the law’s surveillance powers. The extension grants intelligence agencies expanded data-collection authority, raising concerns about privacy and civil-liberties oversight. Senate opposition now threatens a delayed or modified reauthorization, prompting lawmakers to negotiate safeguards before next year’s vote.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+    "publishedAt": "2026-12-17T14:59:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "house-approves-section-702-reauthorization",
+      "article-fb945551",
+      "fb945551",
+      "house-approves-section-702-reauthorization-75dc13"
+    ]
+  },
+  {
     "slug": "php-patches-five-critical-flaws-including-two-deca-baca948b",
     "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
     "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.",
@@ -1420,6 +1574,25 @@ export const news: NewsBrief[] = [
       "8656f162",
       "ai-agents-enable-supply-chain-delivery-to-fortune-4a7cd2",
       "ai-agents-enable-supply-chain-delivery-to-fortune-500"
+    ]
+  },
+  {
+    "slug": "redis-development-systems-breach-exposes-customer-f8256979",
+    "title": "Redis Development Systems Breach Exposes Customer Data",
+    "summary": "A threat actor compromised Redis credentials and used them to inject malicious workflows into internal and public repositories of the Redis Development Systems. The breach allowed unauthorized code execution and potential exfiltration of sensitive customer data stored in those repositories. Redis released a security advisory, recommending credential rotation, stricter repository access controls, and the latest patch to prevent further compromise.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "publishedAt": "2026-12-17T14:41:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redis-development-systems-breach-exposes-customer",
+      "article-f8256979",
+      "f8256979",
+      "redis-development-systems-breach-exposes-customer-31e81b",
+      "redis-development-systems-breach-exposes-customer-data"
     ]
   },
   {
@@ -1560,6 +1733,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-generated-ecc-attack-remains-impractical-35686537",
+    "title": "AI-Generated ECC Attack Remains Impractical",
+    "summary": "A new algorithm claims to break elliptic curve cryptography used by Bitcoin and Ethereum, but the author says it is AI-generated and unverified. The author estimates the method cannot crack a real key faster than attacks, which are themselves far beyond practical reach. Ethereum developers remain cautious, and no immediate patches are required, though monitoring for future exploitation is advised.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "publishedAt": "2026-12-17T14:24:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-generated-ecc-attack-remains-impractical",
+      "article-35686537",
+      "35686537",
+      "ai-generated-ecc-attack-remains-impractical-61bb1c"
+    ]
+  },
+  {
     "slug": "italian-fashion-houses-probe-ransomware-attacks-f2786088",
     "title": "Italian Fashion Houses Probe Ransomware Attacks",
     "summary": "Brunello Cucinelli and Loro Piana are probing ransomware attacks after a group claimed to have stolen data from four fashion houses and demanded $1.55 million. The incidents reportedly targeted corporate networks, but no confirmed compromise or data exfiltration has been verified by the companies.",
@@ -1668,6 +1859,24 @@ export const news: NewsBrief[] = [
       "article-d95e695c",
       "d95e695c",
       "rhsa-2026-118034-important-vim-security-update-2ef228"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118036-important-vim-security-update-b7d120dc",
+    "title": "RHSA-2026:118036: Important: vim security update",
+    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118036",
+    "publishedAt": "2026-12-17T13:46:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118036-important-vim-security-update",
+      "article-b7d120dc",
+      "b7d120dc",
+      "rhsa-2026-118036-important-vim-security-update-2ef228"
     ]
   },
   {
@@ -9418,232 +9627,6 @@ export const news: NewsBrief[] = [
       "article-98e8973c",
       "98e8973c",
       "edge-absorbs-chromium-patch-for-save-to-drive-flaw-1fbf33"
-    ]
-  },
-  {
-    "slug": "chromium-type-confusion-vulnerability-cve-2026-148-8e4f6fad",
-    "title": "Chromium Type Confusion Vulnerability CVE-2026-148060",
-    "summary": "A type-confusion flaw in the V8 engine, identified as CVE-2026-148060, was discovered in Chromium and can affect Google Chrome. Microsoft Edge, built on Chromium, incorporates the same V8 code and mitigates the flaw via the same update path. Users should install the latest Chrome or Edge releases, as noted in Google Chrome release notes, to apply the fix.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-148060"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-type-confusion-vulnerability-cve-2026-148",
-      "article-8e4f6fad",
-      "8e4f6fad",
-      "chromium-type-confusion-vulnerability-cve-2026-148-1fbee0",
-      "chromium-type-confusion-vulnerability-cve-2026-148060"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-147990-missing-enterprise-authoriz-2e8f4f18",
-    "title": "Chrome CVE-2026-147990 Missing Enterprise Authorization",
-    "summary": "Google Chrome CVE-2026-147990 exposes missing authorization in the Enterprise feature, allowing privileged actions without proper checks. The flaw permits unauthorized users to modify enterprise settings, potentially escalating privileges within the browser environment. Microsoft Edge (Chromium-based) incorporates the fix; users should update to the latest Chrome or Edge release to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147990"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-147990-missing-enterprise-authoriz",
-      "article-2e8f4f18",
-      "2e8f4f18",
-      "chrome-cve-2026-147990-missing-enterprise-authoriz-1fbf32",
-      "chrome-cve-2026-147990-missing-enterprise-authorization"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-147853-incorrect-paint-authorizati-ba7474d8",
-    "title": "Chrome CVE-2026-147853 Incorrect Paint Authorization",
-    "summary": "Google Chrome CVE-2026-147853 reveals incorrect authorization in the Paint component, enabling unauthorized manipulation of canvas data. The vulnerability allows attackers to inject malicious scripts into paint operations, potentially leading to privilege escalation or data exfiltration. Microsoft Edge (Chromium-based) includes the patch; users should update Chrome or Edge to the latest release to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147853"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-147853-incorrect-paint-authorizati",
-      "article-ba7474d8",
-      "ba7474d8",
-      "chrome-cve-2026-147853-incorrect-paint-authorizati-1fbf36",
-      "chrome-cve-2026-147853-incorrect-paint-authorization"
-    ]
-  },
-  {
-    "slug": "chrome-confused-deputy-vulnerability-cve-2026-1479-0f8f18bd",
-    "title": "Chrome Confused Deputy Vulnerability CVE-2026-147917",
-    "summary": "A confused deputy flaw in Google Chrome’s Network module (CVE-2026-147917) allows unauthorized data access via manipulated requests. The flaw stems from improper privilege delegation, enabling attackers to read or alter traffic intended for privileged contexts. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest Edge release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147917"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-confused-deputy-vulnerability-cve-2026-1479",
-      "article-0f8f18bd",
-      "0f8f18bd",
-      "chrome-confused-deputy-vulnerability-cve-2026-1479-1fbf33",
-      "chrome-confused-deputy-vulnerability-cve-2026-147917"
-    ]
-  },
-  {
-    "slug": "chrome-filesystem-input-validation-flaw-cve-2026-1-7d9acbde",
-    "title": "Chrome FileSystem Input Validation Flaw CVE-2026-147852",
-    "summary": "An improper input validation flaw in Google Chrome’s FileSystem API (CVE-2026-147852) permits attackers to supply malformed paths. The vulnerability arises from unchecked path handling, potentially allowing directory traversal or unauthorized file access. Microsoft Edge, based on Chromium, incorporates the same patch; users should upgrade to the recent latest Edge version.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147852"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-filesystem-input-validation-flaw-cve-2026-1",
-      "article-7d9acbde",
-      "7d9acbde",
-      "chrome-filesystem-input-validation-flaw-cve-2026-1-1fbf36",
-      "chrome-filesystem-input-validation-flaw-cve-2026-147852"
-    ]
-  },
-  {
-    "slug": "microsoft-edge-resolves-upstream-chromium-flaw-cve-d03977c7",
-    "title": "Microsoft Edge Resolves Upstream Chromium Flaw CVE-2026-147988",
-    "summary": "Microsoft Edge and Google Chrome are affected by a security flaw in the Desktop component identified as CVE-2026-147988. Assigned originally by Chrome, the vulnerability compromises the desktop browser interface, though specific root cause details remain unarticulated in initial advisories. Security teams should update Chromium-based browsers including Microsoft Edge to the latest build to apply upstream fixes.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147988"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-edge-resolves-upstream-chromium-flaw-cve",
-      "article-d03977c7",
-      "d03977c7",
-      "microsoft-edge-resolves-upstream-chromium-flaw-cve-1fbf32",
-      "microsoft-edge-resolves-upstream-chromium-flaw-cve-2026-1479"
-    ]
-  },
-  {
-    "slug": "microsoft-edge-fixes-chromium-ui-misrepresentation-eb33355e",
-    "title": "Microsoft Edge Fixes Chromium UI Misrepresentation Bug CVE-2026-147918",
-    "summary": "Microsoft Edge and Google Chrome contain a UI misrepresentation vulnerability tracked as CVE-2026-147918 within the browser component. The security flaw originates in upstream Chromium code, creating potential opportunities for visual spoofing attacks against desktop end users. Defensive teams must deploy updated Microsoft Edge builds that ingest the underlying Google Chrome patch to resolve the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147918"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-edge-fixes-chromium-ui-misrepresentation",
-      "article-eb33355e",
-      "eb33355e",
-      "microsoft-edge-fixes-chromium-ui-misrepresentation-1fbf33",
-      "microsoft-edge-fixes-chromium-ui-misrepresentation-bug-cve-2"
-    ]
-  },
-  {
-    "slug": "chromium-out-of-bounds-write-cve-2026-147965-de914a27",
-    "title": "Chromium Out-of-Bounds Write CVE-2026-147965",
-    "summary": "An out-of-bounds write flaw in Chromium's Tint component on Windows allows memory corruption during image processing. Identified as CVE-2026-147965, the vulnerability could enable arbitrary code execution if an attacker supplies crafted image data, though no public exploit has been disclosed.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147965"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-out-of-bounds-write-cve-2026-147965",
-      "article-de914a27",
-      "de914a27",
-      "chromium-out-of-bounds-write-cve-2026-147965-1fbf33"
-    ]
-  },
-  {
-    "slug": "windows-workstation-service-security-feature-bypas-81cbeb6e",
-    "title": "Windows Workstation Service Security Feature Bypass CVE-2026-142720",
-    "summary": "CVE-2026-142720 exposes a security feature bypass in Windows Workstation Service, potentially allowing privilege escalation. Microsoft has issued an informational update acknowledging the flaw, with no active exploitation reported. Users should apply the latest Windows updates to mitigate the bypass, though no immediate patch is required; monitoring for anomalous privilege changes is advised.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-142720"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-workstation-service-security-feature-bypas",
-      "article-81cbeb6e",
-      "81cbeb6e",
-      "windows-workstation-service-security-feature-bypas-1fc180",
-      "windows-workstation-service-security-feature-bypass-cve-2026"
-    ]
-  },
-  {
-    "slug": "oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b",
-    "title": "Oracle Releases VirtualBox 7.2.24 With Security Fixes",
-    "summary": "Oracle published VirtualBox 7.2.24 on December 15, 2026, marking a maintenance update that includes unspecified security-related fixes. The release notes do not disclose affected components or vulnerability details, leaving the specific risks uncharacterized. Users should download the new build and Extension Pack from Oracle’s archive and apply the update to mitigate potential weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
-    "publishedAt": "2026-12-15T15:58:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-releases-virtualbox-7-2-24-with-security-fi",
-      "article-9c15fc8b",
-      "9c15fc8b",
-      "oracle-releases-virtualbox-7-2-24-with-security-fi-522be6",
-      "oracle-releases-virtualbox-7-2-24-with-security-fixes"
-    ]
-  },
-  {
-    "slug": "apple-issues-security-advisory-for-multiple-os-ver-0163c9ab",
-    "title": "Apple Issues Security Advisory for Multiple OS Versions",
-    "summary": "Apple released advisory AV26-1266, noting vulnerabilities in iOS, iPadOS, MacOS (Golden Gate, Tahoe, Sequoia), Safari, tvOS, visionOS, watchOS, and XcodeOS. The advisory does not provide CVE identifiers or exploitation details, but recommends applying updates as they become available. Administrators should monitor Apple Support for patch releases and update affected devices promptly to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
-    "publishedAt": "2026-12-15T15:55:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-issues-security-advisory-for-multiple-os-ver",
-      "article-0163c9ab",
-      "0163c9ab",
-      "apple-issues-security-advisory-for-multiple-os-ver-337e94",
-      "apple-issues-security-advisory-for-multiple-os-versions"
     ]
   }
 ];
