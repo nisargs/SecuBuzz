@@ -1684,6 +1684,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118120-important-php-8-4-security-update-f5a4c388",
+    "title": "RHSA-2026:118120: Important: php:8.4 security update",
+    "summary": "An update for the php:8.4 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118120",
+    "publishedAt": "2026-12-17T17:54:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118120-important-php-8-4-security-update",
+      "article-f5a4c388",
+      "f5a4c388",
+      "rhsa-2026-118120-important-php-8-4-security-update-2ef22c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118124-important-php-security-update-27f12be4",
+    "title": "RHSA-2026:118124: Important: php security update",
+    "summary": "An update for php is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118124",
+    "publishedAt": "2026-12-17T17:54:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118124-important-php-security-update",
+      "article-27f12be4",
+      "27f12be4",
+      "rhsa-2026-118124-important-php-security-update-2ef22c"
+    ]
+  },
+  {
     "slug": "alberta-data-breach-exposes-five-million-residents-2366339a",
     "title": "Alberta Data Breach Exposes Five Million Residents",
     "summary": "A cyberattack on Alberta’s local government exposed personal information of more than five million residents. The breach compromised sensitive data, including names, addresses, and possibly financial identifiers, raising significant privacy concerns. Alberta authorities urged residents to monitor accounts, change passwords, and report suspicious activity immediately while publicly investigating the incident.",
@@ -1699,6 +1735,42 @@ export const news: NewsBrief[] = [
       "article-2366339a",
       "2366339a",
       "alberta-data-breach-exposes-five-million-residents-5f0ec6"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118125-important-php-7-4-security-update-3e35afad",
+    "title": "RHSA-2026:118125: Important: php:7.4 security update",
+    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118125",
+    "publishedAt": "2026-12-17T17:42:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118125-important-php-7-4-security-update",
+      "article-3e35afad",
+      "3e35afad",
+      "rhsa-2026-118125-important-php-7-4-security-update-2ef22c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118122-important-php-8-2-security-update-9fa1398a",
+    "title": "RHSA-2026:118122: Important: php:8.2 security update",
+    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118122",
+    "publishedAt": "2026-12-17T17:41:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118122-important-php-8-2-security-update",
+      "article-9fa1398a",
+      "9fa1398a",
+      "rhsa-2026-118122-important-php-8-2-security-update-2ef22c"
     ]
   },
   {
@@ -9626,79 +9698,6 @@ export const news: NewsBrief[] = [
       "2f92bae8",
       "rhsa-2026-115519-important-libfontenc-security-upd-2ef0de",
       "rhsa-2026-115519-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-postgresql-security-update-released-0f420a5f",
-    "title": "Red Hat PostgreSQL Security Update Released",
-    "summary": "Red Hat released a security update for PostgreSQL on Enterprise Linux 8.4 and 9.8 to address multiple vulnerabilities. The advisory lists several CVEs with CVSS scores indicating important impact, but no exploitation evidence has been reported. Red Hat recommends applying the update immediately; users can download the packages from the official repositories or use the RHSA-2026-115439 advisory for guidance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115439",
-    "publishedAt": "2026-12-15T18:09:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-postgresql-security-update-released",
-      "article-0f420a5f",
-      "0f420a5f",
-      "red-hat-postgresql-security-update-released-2ef0da"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115443-important-libreswan-security-upda-0e29717c",
-    "title": "RHSA-2026:115443: Important: libreswan security update",
-    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115443",
-    "publishedAt": "2026-12-15T18:09:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115443-important-libreswan-security-upda",
-      "article-0e29717c",
-      "0e29717c",
-      "rhsa-2026-115443-important-libreswan-security-upda-2ef0da",
-      "rhsa-2026-115443-important-libreswan-security-update"
-    ]
-  },
-  {
-    "slug": "apple-releases-ios-27-4-beta-update-1afd26d8",
-    "title": "Apple Releases iOS 27.4 Beta Update",
-    "summary": "Apple released iOS 27.4 beta (24D5036h) as part of its regular update cycle. The beta includes performance improvements, bug fixes, minor UI glitch corrections, but no security vulnerabilities are reported. Users can download the beta from the official Apple website and should test it in controlled environments before deployment in a test lab.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215f/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ios-27-4-beta-update",
-      "article-1afd26d8",
-      "1afd26d8",
-      "apple-releases-ios-27-4-beta-update-288a30"
-    ]
-  },
-  {
-    "slug": "apple-releases-macos-27-4-beta-a4aae71c",
-    "title": "Apple Releases macOS 27.4 Beta",
-    "summary": "Apple released macOS 27.4 beta (26D5036g) as part of its routine update schedule. The beta contains performance tweaks, bug fixes, and minor UI improvements, with no security flaws disclosed. Users may download the beta from Apple’s official site and should evaluate it in a controlled lab environment before production for testing.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215d/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-macos-27-4-beta",
-      "article-a4aae71c",
-      "a4aae71c",
-      "apple-releases-macos-27-4-beta-288a30"
     ]
   }
 ];

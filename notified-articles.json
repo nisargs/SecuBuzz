@@ -9789,5 +9789,9 @@
   "https://access.redhat.com/errata/RHSA-2026:118121",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
   "https://access.redhat.com/errata/RHSA-2026:118126",
-  "https://access.redhat.com/errata/RHSA-2026:118123"
+  "https://access.redhat.com/errata/RHSA-2026:118123",
+  "https://access.redhat.com/errata/RHSA-2026:118120",
+  "https://access.redhat.com/errata/RHSA-2026:118124",
+  "https://access.redhat.com/errata/RHSA-2026:118122",
+  "https://access.redhat.com/errata/RHSA-2026:118125"
 ]
