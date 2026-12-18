@@ -11,6 +11,101 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "usn-9886-1-curl-vulnerabilities-a5cea942",
+    "title": "USN-9886-1: curl vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-8926) Daniel Wade discovered that libcurl could access freed memory when an application paused or resumed a transfer from its write callback. An attacker could possibly use this issue to crash an application that managed transfers through the libcurl multi interface.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9886-1",
+    "publishedAt": "2026-12-18T02:25:54.000Z",
+    "cves": [
+      "CVE-2026-8926",
+      "CVE-2026-111480",
+      "CVE-2026-111481",
+      "CVE-2026-111482",
+      "CVE-2026-111878",
+      "CVE-2026-111950",
+      "CVE-2026-111951",
+      "CVE-2026-111952",
+      "CVE-2026-111954",
+      "CVE-2026-124333",
+      "CVE-2026-124334",
+      "CVE-2026-125700"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9886-1-curl-vulnerabilities",
+      "article-a5cea942",
+      "a5cea942",
+      "usn-9886-1-curl-vulnerabilities-7e1546"
+    ]
+  },
+  {
+    "slug": "usn-9885-1-samba-vulnerabilities-44fce484",
+    "title": "USN-9885-1: Samba vulnerabilities",
+    "summary": "An attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. On Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS, this update rebuilds Samba against the talloc updates in USN-9881-1. (CVE-2026-151236) It was discovered that the Heimdal KDC in Samba did not properly validate legacy PKINIT requests.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9885-1",
+    "publishedAt": "2026-12-18T02:19:33.000Z",
+    "cves": [
+      "CVE-2026-151236",
+      "CVE-2016-2124",
+      "CVE-2018-14628",
+      "CVE-2019-14902",
+      "CVE-2019-14907",
+      "CVE-2020-25722",
+      "CVE-2021-3670",
+      "CVE-2021-3671",
+      "CVE-2021-43566",
+      "CVE-2022-1615",
+      "CVE-2022-2127",
+      "CVE-2022-32742",
+      "CVE-2022-32744",
+      "CVE-2023-0922",
+      "CVE-2023-4091",
+      "CVE-2023-4154",
+      "CVE-2023-42669",
+      "CVE-2026-6949",
+      "CVE-2026-15779",
+      "CVE-2026-58216",
+      "CVE-2026-58218",
+      "CVE-2026-58221",
+      "CVE-2026-58222",
+      "CVE-2026-58224",
+      "CVE-2026-110538",
+      "CVE-2026-120375",
+      "CVE-2026-120378",
+      "CVE-2026-120972",
+      "CVE-2026-125627",
+      "CVE-2026-125628",
+      "CVE-2026-125632",
+      "CVE-2026-125636",
+      "CVE-2026-126983",
+      "CVE-2026-135111",
+      "CVE-2026-135112",
+      "CVE-2026-135113",
+      "CVE-2026-135115",
+      "CVE-2026-142144",
+      "CVE-2026-142145",
+      "CVE-2026-142146",
+      "CVE-2026-142147",
+      "CVE-2026-142149",
+      "CVE-2026-154252",
+      "CVE-2026-154253",
+      "CVE-2026-154254"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9885-1-samba-vulnerabilities",
+      "article-44fce484",
+      "44fce484",
+      "usn-9885-1-samba-vulnerabilities-7e1549"
+    ]
+  },
+  {
     "slug": "pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1",
     "title": "Pan-OS Issues OSS CVE Impact Assessment Bulletin",
     "summary": "Pan-OS vendor releases informational bulletin assessing impact of open-source component CVEs on its platform. The bulletin reviews multiple OSS vulnerabilities, none of which are currently exploitable in PAN-OS, and provides risk ratings based on severity scores. No patch is required, but users should monitor for future updates and apply recommended mitigations if applicable.",
@@ -26,6 +121,36 @@ export const news: NewsBrief[] = [
       "article-3f9c8fc1",
       "3f9c8fc1",
       "pan-os-issues-oss-cve-impact-assessment-bulletin-101918"
+    ]
+  },
+  {
+    "slug": "usn-9884-1-perl-vulnerabilities-e5b8360f",
+    "title": "USN-9884-1: Perl vulnerabilities",
+    "summary": "An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS among the releases covered by this notice. (CVE-2017-20230) Vincent Lefevre discovered that Perl temporarily changed the working directory for all threads when a new thread inherited an open directory handle.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9884-1",
+    "publishedAt": "2026-12-18T01:14:32.000Z",
+    "cves": [
+      "CVE-2017-20230",
+      "CVE-2025-40909",
+      "CVE-2026-139841",
+      "CVE-2026-139842",
+      "CVE-2026-139843",
+      "CVE-2026-139845",
+      "CVE-2026-148636",
+      "CVE-2026-151128",
+      "CVE-2026-151129",
+      "CVE-2026-15534",
+      "CVE-2026-40558"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9884-1-perl-vulnerabilities",
+      "article-e5b8360f",
+      "e5b8360f",
+      "usn-9884-1-perl-vulnerabilities-7e154d"
     ]
   },
   {
@@ -819,6 +944,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-powered-attacks-shift-rapid-impact-a1cce867",
+    "title": "AI-Powered Attacks Shift Rapid Impact",
+    "summary": "AI-powered attacks are evolving from initial access to delivering impact within minutes, accelerating the attack lifecycle. Wiz Research outlines how this shift alters defender priorities, emphasizing rapid detection, automated response, and continuous monitoring. The report recommends adopting AI-driven threat hunting, real-time analytics, and cross-team collaboration to proactively mitigate emerging risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+    "publishedAt": "2026-12-17T18:31:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-attacks-shift-rapid-impact",
+      "article-a1cce867",
+      "a1cce867",
+      "ai-powered-attacks-shift-rapid-impact-74ced5"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-update-for-rhel-10-7fdca579",
     "title": "Red Hat Releases Kernel Update for RHEL 10",
     "summary": "Red Hat issued a kernel update for Red Hat Enterprise Linux 10, addressing multiple security defects and enhancements. The advisory lists several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed vulnerabilities.",
@@ -872,6 +1015,24 @@ export const news: NewsBrief[] = [
       "db92417a",
       "rhsa-2026-113734-critical-openshift-container-plat-2eeffd",
       "rhsa-2026-113734-critical-openshift-container-platform-4-12-"
+    ]
+  },
+  {
+    "slug": "alberta-data-breach-exposes-five-million-residents-2366339a",
+    "title": "Alberta Data Breach Exposes Five Million Residents",
+    "summary": "A cyberattack on Alberta’s local government exposed personal information of more than five million residents. The breach compromised sensitive data, including names, addresses, and possibly financial identifiers, raising significant privacy concerns. Alberta authorities urged residents to monitor accounts, change passwords, and report suspicious activity immediately while publicly investigating the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/canada-alberta-cyberattack-data",
+    "publishedAt": "2026-12-17T17:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "alberta-data-breach-exposes-five-million-residents",
+      "article-2366339a",
+      "2366339a",
+      "alberta-data-breach-exposes-five-million-residents-5f0ec6"
     ]
   },
   {
@@ -1399,6 +1560,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ftc-targets-google-over-gemini-children-s-privacy-c25a0d5a",
+    "title": "FTC Targets Google Over Gemini Children’s Privacy",
+    "summary": "The FTC is seeking a $1 billion settlement with Google for alleged COPPA and FTC Act violations tied to its Gemini AI service. FTC alleges Google collected children’s personal data without verifiable parental consent, exposing minors to targeted advertising. The agency demands consumer protections, data deletion, and enforcement of COPPA compliance for future AI offerings.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "publishedAt": "2026-12-17T15:29:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ftc-targets-google-over-gemini-children-s-privacy",
+      "article-c25a0d5a",
+      "c25a0d5a",
+      "ftc-targets-google-over-gemini-children-s-privacy-58e569"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-fadcc469",
     "title": "RHSA-2026:118083: Critical: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
     "summary": "An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1512,6 +1691,24 @@ export const news: NewsBrief[] = [
       "article-c6ba9001",
       "c6ba9001",
       "nemesiis-escalates-to-ransomware-via-iis-servers-600302"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-mdr-protects-customers-in-ai-era-679ee5d1",
+    "title": "Arctic Wolf MDR Protects Customers in AI Era",
+    "summary": "Arctic Wolf’s Aurora Managed Detection and Response (MDR) counters modern AI-era threats by offering broad visibility, agent-led investigations, and automated response. Human experts analyze alerts, orchestrate containment, and reduce attack impact across customer environments. Deploying Aurora MDR enhances detection, accelerates incident response, and maintains continuous protection for customers in dynamic environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolf-delivers-managed-detection-and-response-with-broad-visibility-and-proactive-security/",
+    "publishedAt": "2026-12-17T15:00:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-mdr-protects-customers-in-ai-era",
+      "article-679ee5d1",
+      "679ee5d1",
+      "arctic-wolf-mdr-protects-customers-in-ai-era-4f8a8e"
     ]
   },
   {
@@ -1748,6 +1945,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "google-settles-ftc-over-ai-search-for-schools-65d68758",
+    "title": "Google Settles FTC Over AI Search for Schools",
+    "summary": "Google agreed to a $1 billion FTC settlement after allegations it forced schools to use an AI-enabled search engine. The deal ends the mandatory use of the AI search version for educational institutions and mandates transparency on data handling. Google will pay the fine and must comply with FTC oversight, allowing schools to opt out of the AI feature.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/google-ai-overview-ftc",
+    "publishedAt": "2026-12-17T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-settles-ftc-over-ai-search-for-schools",
+      "article-65d68758",
+      "65d68758",
+      "google-settles-ftc-over-ai-search-for-schools-52b02d"
+    ]
+  },
+  {
     "slug": "silver-fox-targets-belarusian-organization-via-tel-7fceb6b9",
     "title": "Silver Fox Targets Belarusian Organization via Telegram",
     "summary": "Researchers report that the China-linked Silver Fox group is using Telegram to target a Belarusian organization. The activity indicates an expansion of Silver Fox’s footprint beyond Asia, potentially aiming for financial or espionage gains. Security teams should monitor Telegram channels for suspicious messages and apply stricter access controls to protect the targeted organization.",
@@ -1879,6 +2094,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rein-security-partners-with-e2b-for-ai-agent-prote-638a00d3",
+    "title": "Rein Security Partners with E2B for AI Agent Protection",
+    "summary": "Rein Security has partnered with E2B to provide runtime protection for sandboxed AI agents, addressing risks that arise after deployment. The collaboration leverages E2B’s isolation technology to monitor agent behavior, detect malicious activity, and enforce containment within the sandbox. Security teams can integrate the solution to ensure AI agents operate safely, reducing the attack surface in dynamic environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+    "publishedAt": "2026-12-17T14:00:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rein-security-partners-with-e2b-for-ai-agent-prote",
+      "article-638a00d3",
+      "638a00d3",
+      "rein-security-partners-with-e2b-for-ai-agent-prote-7ebb1a",
+      "rein-security-partners-with-e2b-for-ai-agent-protection"
+    ]
+  },
+  {
     "slug": "artex-preview-shows-raw-ai-models-outperform-frame-5faa9747",
     "title": "ARTEX Preview Shows Raw AI Models Outperform Framework",
     "summary": "SentinelOne and Incalmo ran 168 tests of ARTEX, comparing it to a conventional AI framework. Results showed raw AI models outperformed the framework, indicating that model capability itself can pose security risks. Teams should monitor deployments, enforce strict access controls, and validate models continuously to mitigate these risks in production.",
@@ -1895,6 +2129,24 @@ export const news: NewsBrief[] = [
       "5faa9747",
       "artex-preview-shows-raw-ai-models-outperform-frame-14f9a7",
       "artex-preview-shows-raw-ai-models-outperform-framework"
+    ]
+  },
+  {
+    "slug": "macos-27-3-introduces-granular-privacy-controls-90766ad7",
+    "title": "macOS 27.3 Introduces Granular Privacy Controls",
+    "summary": "Apple’s macOS 27.3 update introduces granular Full Disk Access and app-control permissions, tightening user privacy. The new controls allow administrators to restrict disk access on a per-application basis and enforce stricter permission checks. Users and developers should review the updated settings and adjust application permissions to maintain functionality while protecting data.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "macos-27-3-introduces-granular-privacy-controls",
+      "article-90766ad7",
+      "90766ad7",
+      "macos-27-3-introduces-granular-privacy-controls-5d8cfc"
     ]
   },
   {
@@ -2081,6 +2333,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "scammers-plan-fake-bank-calls-for-christmas-e17ca7c5",
+    "title": "Scammers Plan Fake Bank Calls for Christmas",
+    "summary": "Scammers plan a wave of fake bank calls this Christmas using caller ID spoofing to impersonate financial institutions. Attackers exploit trust in caller ID display to deceive victims into revealing credentials or authorizing fraudulent transactions. Users should verify calls independently, never share sensitive data, and enable call-blocking tools; banks advise contacting official numbers directly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+    "publishedAt": "2026-12-17T12:40:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scammers-plan-fake-bank-calls-for-christmas",
+      "article-e17ca7c5",
+      "e17ca7c5",
+      "scammers-plan-fake-bank-calls-for-christmas-50a723"
+    ]
+  },
+  {
     "slug": "when-attackers-move-at-machine-speed-7-predictions-46eb9737",
     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
     "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. On December 9, CISA added six vulnerabilities to its Known Exploited .",
@@ -2173,6 +2443,24 @@ export const news: NewsBrief[] = [
       "article-40981c27",
       "40981c27",
       "red-hat-issues-important-update-for-redis-6-2ef1d5"
+    ]
+  },
+  {
+    "slug": "new-cryptanalytic-attack-improves-ecc-breaking-c5f46833",
+    "title": "New Cryptanalytic Attack Improves ECC Breaking",
+    "summary": "Researchers published improved cryptanalytic results against elliptic curve cryptography, reducing attack complexity below previous bounds. The new method lowers the constant factor from sqrt(12) to 2, theoretically threatening P-256 and secp256k1 but remains impractical due to hidden large constants. No immediate exploitation risk exists; organizations should monitor cryptographic standardization updates and prepare for potential algorithm migration.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "publishedAt": "2026-12-17T12:06:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-cryptanalytic-attack-improves-ecc-breaking",
+      "article-c5f46833",
+      "c5f46833",
+      "new-cryptanalytic-attack-improves-ecc-breaking-43f742"
     ]
   },
   {
@@ -2504,6 +2792,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "attackers-probe-ai-tooling-via-mcp-scans-a1d76bd6",
+    "title": "Attackers Probe AI Tooling via MCP Scans",
+    "summary": "Threat actors are scanning for Model Context Protocol endpoints and using AI-themed SSH login names to identify AI-enabled systems. This reconnaissance targets emerging AI infrastructure, potentially seeking vulnerabilities in MCP implementations or credential harvesting opportunities. Defenders should monitor for unusual SSH login patterns, restrict MCP exposure, and implement authentication hardening for AI service interfaces.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33596",
+    "publishedAt": "2026-12-17T11:41:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-probe-ai-tooling-via-mcp-scans",
+      "article-a1d76bd6",
+      "a1d76bd6",
+      "attackers-probe-ai-tooling-via-mcp-scans-57dd82"
+    ]
+  },
+  {
     "slug": "github-hijack-fuels-cpanel-credential-theft-campai-66814f6c",
     "title": "GitHub Hijack Fuels cPanel Credential Theft Campaign",
     "summary": "Hackers hijacked GitHub accounts to launch a distributed scanning operation that exploited vulnerable cPanel servers. The Shellpanel campaign logged 1,167 successful exploits and harvested 195,501 credentials, including passwords, tokens, and API keys. Administrators should patch cPanel to the latest recently version, disable unused services, and monitor for anomalous credential usage.",
@@ -2520,6 +2826,25 @@ export const news: NewsBrief[] = [
       "66814f6c",
       "github-hijack-fuels-cpanel-credential-theft-campai-17f760",
       "github-hijack-fuels-cpanel-credential-theft-campaign"
+    ]
+  },
+  {
+    "slug": "google-pays-1b-ftc-settlement-for-child-privacy-vi-302614ec",
+    "title": "Google Pays $1B FTC Settlement for Child Privacy Violations",
+    "summary": "Google agreed to a record $1 billion FTC settlement for violating children's privacy laws through its Gemini AI service. The FTC alleged Google collected personal information from children under 13 without parental consent, breaching COPPA requirements. The settlement mandates Google to obtain verifiable parental consent, provide data deletion options, and allow parents and schools to disable AI mode in search.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "publishedAt": "2026-12-17T11:30:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-pays-1b-ftc-settlement-for-child-privacy-vi",
+      "article-302614ec",
+      "302614ec",
+      "google-pays-1b-ftc-settlement-for-child-privacy-vi-38eb25",
+      "google-pays-1b-ftc-settlement-for-child-privacy-violations"
     ]
   },
   {
@@ -9342,277 +9667,6 @@ export const news: NewsBrief[] = [
       "article-89d46730",
       "89d46730",
       "radnet-reports-three-ai-backed-breaches-ac2fd7"
-    ]
-  },
-  {
-    "slug": "flawed-signatures-expose-678-bitcoin-keys-6aea8a61",
-    "title": "Flawed Signatures Expose 678 Bitcoin Keys",
-    "summary": "Researchers recovered 678 Bitcoin Taproot private keys from signatures generated by unidentified signing software. The hidden pattern in the signatures allowed extraction of keys totaling about 102.83 BTC, exposing a critical cryptographic flaw. The researchers did not use the keys and are not publishing them; vendors should investigate and patch the signing implementation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-    "publishedAt": "2026-12-15T16:10:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flawed-signatures-expose-678-bitcoin-keys",
-      "article-6aea8a61",
-      "6aea8a61",
-      "flawed-signatures-expose-678-bitcoin-keys-9a90b3"
-    ]
-  },
-  {
-    "slug": "gitlab-security-advisory-av26-1267-fb35b5f2",
-    "title": "GitLab security advisory (AV26-1267)",
-    "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
-    "publishedAt": "2026-12-15T16:09:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-security-advisory-av26-1267",
-      "article-fb35b5f2",
-      "fb35b5f2",
-      "gitlab-security-advisory-av26-1267-4ddfa5"
-    ]
-  },
-  {
-    "slug": "child-accesses-ai-chatbot-receives-explicit-replie-171d4b8f",
-    "title": "Child Accesses AI Chatbot, Receives Explicit Replies",
-    "summary": "A 9-year-old child accessed a chatbot after clicking a YouTube ad, requesting Candy Land, and received sexually explicit replies in a brief exchange. The incident demonstrates that AI chatbots can produce disallowed content when prompted by minors, revealing gaps in content moderation. Users should restrict unsupervised access, enforce content filters, and monitor chatbot interactions to mitigate exposure to inappropriate material.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
-    "publishedAt": "2026-12-15T16:08:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "child-accesses-ai-chatbot-receives-explicit-replie",
-      "article-171d4b8f",
-      "171d4b8f",
-      "child-accesses-ai-chatbot-receives-explicit-replie-376d71",
-      "child-accesses-ai-chatbot-receives-explicit-replies"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115081-important-python-dns-security-upd-bcf4f64a",
-    "title": "RHSA-2026:115081: Important: python-dns security update",
-    "summary": "An update for python-dns is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115081",
-    "publishedAt": "2026-12-15T16:06:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115081-important-python-dns-security-upd",
-      "article-bcf4f64a",
-      "bcf4f64a",
-      "rhsa-2026-115081-important-python-dns-security-upd-2ef0cc",
-      "rhsa-2026-115081-important-python-dns-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-7-els-f9adf112",
-    "title": "Red Hat Issues Kernel Update for RHEL 7 ELS",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 7 ELS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115173",
-    "publishedAt": "2026-12-15T16:06:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-7-els",
-      "article-f9adf112",
-      "f9adf112",
-      "red-hat-issues-kernel-update-for-rhel-7-els-2ef0cf"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-f4c6b44b",
-    "title": "RHSA-2026:115172: Critical: kpatch-patch-6_12_0-264_20_1 security update",
-    "summary": "An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115172",
-    "publishedAt": "2026-12-15T16:06:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264",
-      "article-f4c6b44b",
-      "f4c6b44b",
-      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-2ef0cf",
-      "rhsa-2026-115172-critical-kpatch-patch-6-12-0-264-20-1-secur"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-postgresql-odbc-securit-9d7d71e3",
-    "title": "Red Hat Releases Important postgresql-odbc Security Update",
-    "summary": "Red Hat issued security advisory RHSA-2026:115149 for postgresql-odbc, rated Important by Red Hat Product Security. The update addresses vulnerabilities in postgresql-odbc for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service, with CVSS base scores available via CVE references. Administrators should apply the available update through Red Hat channels promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115149",
-    "publishedAt": "2026-12-15T16:01:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-postgresql-odbc-securit",
-      "article-9d7d71e3",
-      "9d7d71e3",
-      "red-hat-releases-important-postgresql-odbc-securit-2ef0cf",
-      "red-hat-releases-important-postgresql-odbc-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115027-moderate-gcc-security-update-241da1ac",
-    "title": "RHSA-2026:115027: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115027",
-    "publishedAt": "2026-12-15T16:01:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115027-moderate-gcc-security-update",
-      "article-241da1ac",
-      "241da1ac",
-      "rhsa-2026-115027-moderate-gcc-security-update-2ef0cb"
-    ]
-  },
-  {
-    "slug": "trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4",
-    "title": "Trend Micro discloses data breach after NemesIIS attacks",
-    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The vulnerability is tracked as CVE-2026-142748.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "publishedAt": "2026-12-15T16:00:30.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "trend-micro-discloses-data-breach-after-nemesiis-a",
-      "article-d382b8c4",
-      "d382b8c4",
-      "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
-      "trend-micro-discloses-data-breach-after-nemesiis-attacks"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-148063-animation-discrepancy-fixed-68a901d0",
-    "title": "Chrome CVE-2026-148063: Animation Discrepancy Fixed",
-    "summary": "Google Chrome assigned CVE-2026-148063 to an observable animation discrepancy that could affect rendering consistency. The flaw does not provide code execution or data exfiltration capabilities, but may impact user experience in certain contexts. Microsoft Edge (Chromium-based) incorporates the same Chromium patch; users should update to the latest release via the Chrome update channel.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-148063"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-148063-animation-discrepancy-fixed",
-      "article-68a901d0",
-      "68a901d0",
-      "chrome-cve-2026-148063-animation-discrepancy-fixed-1fbee0"
-    ]
-  },
-  {
-    "slug": "chromium-fixes-webrtc-state-validation-flaw-cve-20-81f19529",
-    "title": "Chromium Fixes WebRTC State Validation Flaw CVE-2026-147997",
-    "summary": "Chromium addresses CVE-2026-147997, an improper state validation flaw in WebRTC impacting Google Chrome and Microsoft Edge. The vulnerability could allow remote code execution or memory corruption via crafted WebRTC interactions, though no active exploitation or CVSS rating is disclosed. Microsoft Edge receives the fix through Chromium upstream integration; administrators should deploy the latest Chrome and Edge updates immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147997"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-fixes-webrtc-state-validation-flaw-cve-20",
-      "article-81f19529",
-      "81f19529",
-      "chromium-fixes-webrtc-state-validation-flaw-cve-20-1fbf32",
-      "chromium-fixes-webrtc-state-validation-flaw-cve-2026-147997"
-    ]
-  },
-  {
-    "slug": "chrome-uninitialized-variable-vulnerability-in-ang-aca6d791",
-    "title": "Chrome Uninitialized Variable Vulnerability in ANGLE",
-    "summary": "Chromium CVE-2026-147922 exposes an uninitialized variable in the ANGLE graphics layer of Google Chrome, potentially affecting all Chromium-based browsers. The flaw arises from improper memory initialization during rendering, but no active exploitation or public PoC has been reported. Microsoft Edge and Google Chrome have released patches in the latest update; users should install the update to mitigate the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147922"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-uninitialized-variable-vulnerability-in-ang",
-      "article-aca6d791",
-      "aca6d791",
-      "chrome-uninitialized-variable-vulnerability-in-ang-1fbf33",
-      "chrome-uninitialized-variable-vulnerability-in-angle"
-    ]
-  },
-  {
-    "slug": "chrome-uninitialized-gpu-resource-vulnerability-6d5c5857",
-    "title": "Chrome Uninitialized GPU Resource Vulnerability",
-    "summary": "Chromium CVE-2026-147856 reveals an uninitialized resource in the GPU subsystem of Google Chrome, potentially impacting all Chromium-based browsers. The defect occurs when GPU memory is allocated without proper initialization, but no active exploitation or public PoC has been disclosed. Google Chrome and Microsoft Edge have issued patches in the latest release; users should apply the update to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147856"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-uninitialized-gpu-resource-vulnerability",
-      "article-6d5c5857",
-      "6d5c5857",
-      "chrome-uninitialized-gpu-resource-vulnerability-1fbf36"
-    ]
-  },
-  {
-    "slug": "chrome-autofill-use-after-free-cve-2026-147921-46ec879b",
-    "title": "Chrome Autofill Use-After-Free CVE-2026-147921",
-    "summary": "A use-after-free flaw in Chrome’s Autofill, CVE-2026-147921, corrupts memory during form handling. The flaw stems from improper deallocation of autofill data, possibly allowing arbitrary code execution if a malicious page is loaded; no exploit is known. Microsoft Edge, built on Chromium, includes the same patch in its latest update; users should install the newest Edge release to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
-    "publishedAt": "2026-12-15T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-147921"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-autofill-use-after-free-cve-2026-147921",
-      "article-46ec879b",
-      "46ec879b",
-      "chrome-autofill-use-after-free-cve-2026-147921-1fbf33"
     ]
   }
 ];

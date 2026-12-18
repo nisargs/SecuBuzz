@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:36:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:47:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>USN-9886-1: curl vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9886-1-curl-vulnerabilities-a5cea942</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9886-1-curl-vulnerabilities-a5cea942</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-8926) Daniel Wade discovered that libcurl could access freed memory when an application paused or resumed a transfer from its write callback. An attacker could possibly use this issue to crash an application that managed transfers through the libcurl multi interface.]]></description>
+      <pubDate>Fri, 18 Dec 2026 02:25:54 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9886-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9885-1: Samba vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9885-1-samba-vulnerabilities-44fce484</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9885-1-samba-vulnerabilities-44fce484</guid>
+      <description><![CDATA[An attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. On Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS, this update rebuilds Samba against the talloc updates in USN-9881-1. (CVE-2026-151236) It was discovered that the Heimdal KDC in Samba did not properly validate legacy PKINIT requests.]]></description>
+      <pubDate>Fri, 18 Dec 2026 02:19:33 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9885-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Pan-OS Issues OSS CVE Impact Assessment Bulletin</title>
       <link>https://secubuzz.com/news/pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1</link>
@@ -15,6 +33,15 @@
       <pubDate>Fri, 18 Dec 2026 02:00:00 GMT</pubDate>
       <source url="https://security.paloaltonetworks.com/PAN-SA-2026-0006">Palo Alto Networks PSIRT</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9884-1: Perl vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9884-1-perl-vulnerabilities-e5b8360f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9884-1-perl-vulnerabilities-e5b8360f</guid>
+      <description><![CDATA[An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS among the releases covered by this notice. (CVE-2017-20230) Vincent Lefevre discovered that Perl temporarily changed the working directory for all threads when a new thread inherited an open directory handle.]]></description>
+      <pubDate>Fri, 18 Dec 2026 01:14:32 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9884-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Leadership Floods Teams After Major Vulnerability News</title>
@@ -386,6 +413,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>AI-Powered Attacks Shift Rapid Impact</title>
+      <link>https://secubuzz.com/news/ai-powered-attacks-shift-rapid-impact-a1cce867</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-shift-rapid-impact-a1cce867</guid>
+      <description><![CDATA[AI-powered attacks are evolving from initial access to delivering impact within minutes, accelerating the attack lifecycle. Wiz Research outlines how this shift alters defender priorities, emphasizing rapid detection, automated response, and continuous monitoring. The report recommends adopting AI-driven threat hunting, real-time analytics, and cross-team collaboration to proactively mitigate emerging risks.]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:31:22 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/defending-against-ai-powered-attacks">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases Kernel Update for RHEL 10</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-7fdca579</guid>
@@ -413,49 +449,13 @@
       <category>General</category>
     </item>
     <item>
-      <title>Germany sends Android device alerts to Keenadu malware victims</title>
-      <link>https://secubuzz.com/news/germany-sends-android-device-alerts-to-keenadu-mal-d7cff391</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/germany-sends-android-device-alerts-to-keenadu-mal-d7cff391</guid>
-      <description><![CDATA[Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.]]></description>
-      <pubDate>Thu, 17 Dec 2026 17:32:37 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9881-1: talloc vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9881-1-talloc-vulnerability-c2a76c37</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9881-1-talloc-vulnerability-c2a76c37</guid>
-      <description><![CDATA[Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested. An attacker could possibly use this issue to cause a program using talloc to crash, resulting in a denial of service, or possibly execute arbitrary code.]]></description>
-      <pubDate>Thu, 17 Dec 2026 17:10:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9881-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118164: Important: curl security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118164-important-curl-security-update-e6cd10fe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118164-important-curl-security-update-e6cd10fe</guid>
-      <description><![CDATA[An update for curl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 17 Dec 2026 17:10:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118164">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Socket Shield Launches Partner Program with 15 Strategic Partners</title>
-      <link>https://secubuzz.com/news/socket-shield-launches-partner-program-with-15-str-479171ce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-shield-launches-partner-program-with-15-str-479171ce</guid>
-      <description><![CDATA[Socket Shield introduces a partner program targeting security vendors, adding 15 strategic partners including GuidePoint Security across three tiers of commercial and technical benefits. The program offers structured collaboration, tiered access to resources, and joint marketing opportunities, aiming to expand the Shield ecosystem. Partners enroll via the portal, receive defined benefits, and Socket Shield monitors compliance and benefit distribution.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:56:19 GMT</pubDate>
-      <source url="https://socket.dev/blog/socket-shield-partner-program">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PHP Issues Patches for Two Critical Apache RCE Flaws</title>
-      <link>https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-issues-patches-for-two-critical-apache-rce-fla-342399ae</guid>
-      <description><![CDATA[PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:38:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer</source>
-      <category>Vulnerability</category>
+      <title>Alberta Data Breach Exposes Five Million Residents</title>
+      <link>https://secubuzz.com/news/alberta-data-breach-exposes-five-million-residents-2366339a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/alberta-data-breach-exposes-five-million-residents-2366339a</guid>
+      <description><![CDATA[A cyberattack on Alberta’s local government exposed personal information of more than five million residents. The breach compromised sensitive data, including names, addresses, and possibly financial identifiers, raising significant privacy concerns. Alberta authorities urged residents to monitor accounts, change passwords, and report suspicious activity immediately while publicly investigating the incident.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:45:00 GMT</pubDate>
+      <source url="https://therecord.media/canada-alberta-cyberattack-data">The Record</source>
+      <category>Breach</category>
     </item>
   </channel>
 </rss>
