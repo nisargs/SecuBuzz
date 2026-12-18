@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-91860",
+    "cveID": "CVE-2026-91860",
+    "slug": "cve-2026-91860",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to every object in the running application.",
+    "requiredAction": "Upgrade com.vaadin:vaadin to version 23.6.14 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91860"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-93547",
     "cveID": "CVE-2026-93547",
     "slug": "cve-2026-93547",
@@ -1144,33 +1171,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-135352",
-    "cveID": "CVE-2026-135352",
-    "slug": "cve-2026-135352",
-    "vendor": ".NET (NuGet)",
-    "product": "microsoft.native.quic.msquic.schannel",
-    "name": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-416",
-    "ransomware": false,
-    "description": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
-    "requiredAction": "Upgrade microsoft.native.quic.msquic.schannel to version 2.5.14 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
       }
     ],
     "source": "GITHUB"

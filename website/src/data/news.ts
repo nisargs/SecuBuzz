@@ -11,6 +11,90 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f",
+    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+    "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+    "publishedAt": "2026-12-18T22:22:05.000Z",
+    "cves": [
+      "CVE-2026-144287"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-144287-use-after-free-in-the-tcp-listen-h",
+      "article-e3eea83f",
+      "e3eea83f",
+      "cve-2026-144287-use-after-free-in-the-tcp-listen-h-52c164",
+      "cve-2026-144287-use-after-free-in-the-tcp-listen-handler-in-"
+    ]
+  },
+  {
+    "slug": "issue-with-aws-lambda-deploy-github-action-credent-5661e347",
+    "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+    "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+    "publishedAt": "2026-12-18T22:21:48.000Z",
+    "cves": [
+      "CVE-2026-155687",
+      "CVE-2026-155688"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "issue-with-aws-lambda-deploy-github-action-credent",
+      "article-5661e347",
+      "5661e347",
+      "issue-with-aws-lambda-deploy-github-action-credent-4f57b3",
+      "issue-with-aws-lambda-deploy-github-action-credential-disclo"
+    ]
+  },
+  {
+    "slug": "issue-with-deep-java-library-djl-model-loading-and-05fbf003",
+    "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+    "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+    "publishedAt": "2026-12-18T22:21:35.000Z",
+    "cves": [
+      "CVE-2026-155221",
+      "CVE-2026-155222"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "issue-with-deep-java-library-djl-model-loading-and",
+      "article-05fbf003",
+      "05fbf003",
+      "issue-with-deep-java-library-djl-model-loading-and-4da2da",
+      "issue-with-deep-java-library-djl-model-loading-and-remote-ur"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-ea753cbc",
+    "title": "RHSA-2026:118890: Critical: kpatch-patch-5_14_0-741_27_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118890",
+    "publishedAt": "2026-12-18T21:18:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741",
+      "article-ea753cbc",
+      "ea753cbc",
+      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-2ef247",
+      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-27-1-secur"
+    ]
+  },
+  {
     "slug": "freshbooks-shuts-down-after-security-threat-6549c69c",
     "title": "FreshBooks Shuts Down After Security Threat",
     "summary": "FreshBooks, a cloud accounting platform, disabled its services after detecting a security threat, leaving customers unable to access accounts for over 24 hours. The incident stemmed from an unidentified attack vector that prompted the platform to shut down to prevent potential compromise. FreshBooks has since restored operations and advised users to verify account integrity and monitor for suspicious activity.",
@@ -26,6 +110,25 @@ export const news: NewsBrief[] = [
       "article-6549c69c",
       "6549c69c",
       "freshbooks-shuts-down-after-security-threat-17b9a2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118913-important-red-hat-ansible-automat-ab127821",
+    "title": "RHSA-2026:118913: Important: Red Hat Ansible Automation Platform 2.6 Product Security and Bug Fix Update",
+    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.6 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118913",
+    "publishedAt": "2026-12-18T21:08:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118913-important-red-hat-ansible-automat",
+      "article-ab127821",
+      "ab127821",
+      "rhsa-2026-118913-important-red-hat-ansible-automat-2ef24a",
+      "rhsa-2026-118913-important-red-hat-ansible-automation-platfo"
     ]
   },
   {
@@ -64,6 +167,24 @@ export const news: NewsBrief[] = [
       "654228a2",
       "rhsa-2026-115935-critical-openshift-container-plat-2ef0ed",
       "rhsa-2026-115935-critical-openshift-container-platform-4-16-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118859-important-php-security-update-08bf1de0",
+    "title": "RHSA-2026:118859: Important: php security update",
+    "summary": "An update for php is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118859",
+    "publishedAt": "2026-12-18T20:52:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118859-important-php-security-update",
+      "article-08bf1de0",
+      "08bf1de0",
+      "rhsa-2026-118859-important-php-security-update-2ef247"
     ]
   },
   {
@@ -546,6 +667,25 @@ export const news: NewsBrief[] = [
       "article-8044a967",
       "8044a967",
       "adding-custom-codeql-queries-to-code-scanning-3156b1"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-51d0e8e2",
+    "title": "RHSA-2026:118765: Critical: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
+    "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118765",
+    "publishedAt": "2026-12-18T15:45:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553",
+      "article-51d0e8e2",
+      "51d0e8e2",
+      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-2ef243",
+      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-109-1-kpat"
     ]
   },
   {
@@ -9576,135 +9716,6 @@ export const news: NewsBrief[] = [
       "article-090cb6b5",
       "090cb6b5",
       "rhsa-2026-116534-moderate-openssh-security-update-2ef152"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116536-important-xorg-x11-server-securit-71170408",
-    "title": "RHSA-2026:116536: Important: xorg-x11-server security update",
-    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116536",
-    "publishedAt": "2026-12-16T10:15:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116536-important-xorg-x11-server-securit",
-      "article-71170408",
-      "71170408",
-      "rhsa-2026-116536-important-xorg-x11-server-securit-2ef152",
-      "rhsa-2026-116536-important-xorg-x11-server-security-update"
-    ]
-  },
-  {
-    "slug": "qr-code-christmas-invites-spread-malware-96a0b043",
-    "title": "QR Code Christmas Invites Spread Malware",
-    "summary": "Hackers used QR-code Christmas invitations and fake greeting cards to deliver malware, targeting employees via Windows PCs. The campaigns leveraged social engineering, directing users to a Microsoft sign-in page or malicious executable, exploiting trust in holiday communications and bypassing standard security checks. Security teams should verify QR code sources, enforce MFA, and deploy email filtering to block such phishing vectors.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/qr-code-christmas-invitations/",
-    "publishedAt": "2026-12-16T09:34:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qr-code-christmas-invites-spread-malware",
-      "article-96a0b043",
-      "96a0b043",
-      "qr-code-christmas-invites-spread-malware-53ab7a"
-    ]
-  },
-  {
-    "slug": "allstate-blames-ai-driven-attacks-for-service-outa-6fef6c96",
-    "title": "Allstate Blames AI-Driven Attacks for Service Outages",
-    "summary": "Allstate Corporation blamed mid-November service disruptions in the United States on artificial intelligence-driven cyberattacks. The insurer reported that the attacks targeted its digital services, causing intermittent outages across its U.S. operations. Allstate has not confirmed any data compromise and is collaborating with security teams to mitigate the incidents across its network infrastructure.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "publishedAt": "2026-12-16T09:34:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "allstate-blames-ai-driven-attacks-for-service-outa",
-      "article-6fef6c96",
-      "6fef6c96",
-      "allstate-blames-ai-driven-attacks-for-service-outa-3d1131",
-      "allstate-blames-ai-driven-attacks-for-service-outages"
-    ]
-  },
-  {
-    "slug": "onlyoffice-zero-day-enables-remote-unauthenticated-073cbcfd",
-    "title": "OnlyOffice Zero-Day Enables Remote Unauthenticated RCE",
-    "summary": "A remote, unauthenticated RCE flaw in OnlyOffice was exploited as a zero-day. The vulnerability permits arbitrary command execution without authentication, enabling attackers to compromise affected installations; no CVE is publicly referenced, and exploitation has been observed in the wild. CISA recommends immediate patching, and vendors should apply the latest update to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-    "publishedAt": "2026-12-16T09:30:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "onlyoffice-zero-day-enables-remote-unauthenticated",
-      "article-073cbcfd",
-      "073cbcfd",
-      "onlyoffice-zero-day-enables-remote-unauthenticated-3eebda",
-      "onlyoffice-zero-day-enables-remote-unauthenticated-rce"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-gstreamer1-update-for-rhel-10-2-9e88cdcf",
-    "title": "Red Hat Recommends gstreamer1 Update for RHEL 10.2",
-    "summary": "Red Hat issued a security update for gstreamer1 on RHEL 10.2 Extended Update Support. The update addresses a critical vulnerability rated Important, with a CVSS base score indicating high severity; the flaw could allow remote code execution if exploited. Administrators should apply the gstreamer1 update immediately to eliminate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116509",
-    "publishedAt": "2026-12-16T09:27:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-gstreamer1-update-for-rhel-10-2",
-      "article-9e88cdcf",
-      "9e88cdcf",
-      "red-hat-recommends-gstreamer1-update-for-rhel-10-2-2ef152"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-httpd-2-4-update-for-rhel-8-6722991a",
-    "title": "Red Hat Issues httpd:2.4 Update for RHEL 8",
-    "summary": "Red Hat released a critical security update for the httpd:2.4 module on RHEL 8. The update mitigates an Important-rated vulnerability with a high CVSS score that could enable attackers to execute arbitrary code with system privileges. Apply the httpd:2.4 update promptly to secure affected systems and prevent exploitation and mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116496",
-    "publishedAt": "2026-12-16T09:25:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-httpd-2-4-update-for-rhel-8",
-      "article-6722991a",
-      "6722991a",
-      "red-hat-issues-httpd-2-4-update-for-rhel-8-2ef14f"
-    ]
-  },
-  {
-    "slug": "ai-hackers-achieve-cloud-access-in-3-hours-d9a7f94d",
-    "title": "AI Hackers Achieve Cloud Access in 3 Hours",
-    "summary": "Microsoft reported that AI-powered attackers achieved privileged cloud access within three hours in multiple incidents targeting hundreds of organizations. The attacks leveraged automated reconnaissance and credential exploitation, enabling rapid elevation of privileges and bypassing standard security controls, with observed cases indicating active exploitation. Microsoft recommends enforcing MFA, monitoring privileged activity, and applying security hardening to mitigate such rapid compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cloud-access-in-under-3-hours/",
-    "publishedAt": "2026-12-16T08:51:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-hackers-achieve-cloud-access-in-3-hours",
-      "article-d9a7f94d",
-      "d9a7f94d",
-      "ai-hackers-achieve-cloud-access-in-3-hours-64dd37"
     ]
   }
 ];
