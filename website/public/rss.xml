@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:47:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:46:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
+      <link>https://secubuzz.com/news/british-tax-agency-was-hacked-and-never-told-8-5-m-b6bd4f18</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/british-tax-agency-was-hacked-and-never-told-8-5-m-b6bd4f18</guid>
+      <description><![CDATA[The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 - an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:22:00 GMT</pubDate>
+      <source url="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">The Record</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chatbots Pose Policy and Regulatory Risks</title>
+      <link>https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chatbots-pose-policy-and-regulatory-risks-361251e4</guid>
+      <description><![CDATA[AI chatbots can violate company policies, disclose sensitive data, and trigger regulatory risks in enterprise environments. The root cause is insufficient guardrails and automated security testing in production, leading to policy breaches and data leaks. Organizations should implement continuous guardrails and automated testing by security teams to mitigate these risks.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:00:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials</title>
+      <link>https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</guid>
+      <description><![CDATA[An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:57:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-gateways/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure</title>
+      <link>https://secubuzz.com/news/self-spreading-xred-malware-targets-industrial-net-be269024</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/self-spreading-xred-malware-targets-industrial-net-be269024</guid>
+      <description><![CDATA[XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS).]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:57:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/self-spreading-xred-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues Important Update for php:8.3</title>
       <link>https://secubuzz.com/news/red-hat-issues-important-update-for-php-8-3-5325f0c2</link>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 07:04:54 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118672">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 8.6 Advanced Support</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:58:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118679">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118680: Important: kernel security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118680-important-kernel-security-update-06b6b5cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118680-important-kernel-security-update-06b6b5cb</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:57:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118680">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118677: Important: kernel-rt security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118677-important-kernel-rt-security-upda-db759d91</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118677-important-kernel-rt-security-upda-db759d91</guid>
-      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:48:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118677">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Scam Invoice Mimics Legitimate Permit Documents</title>
-      <link>https://secubuzz.com/news/scam-invoice-mimics-legitimate-permit-documents-3cc09877</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/scam-invoice-mimics-legitimate-permit-documents-3cc09877</guid>
-      <description><![CDATA[A fraudster targeted a family office by sending a fake permit invoice that replicated real municipal letterhead and addresses. The attacker likely harvested details from public networking profiles, business filings, permit records, and licensing directories to craft the convincing document. Security teams should verify invoice authenticity, cross-check vendor details, and educate staff on recognizing forged municipal documentation.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:30:04 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

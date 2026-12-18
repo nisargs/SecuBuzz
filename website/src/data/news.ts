@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "british-tax-agency-was-hacked-and-never-told-8-5-m-b6bd4f18",
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 - an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "publishedAt": "2026-12-18T15:22:00.000Z",
+    "cves": [
+      "CVE-2017-10271"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "british-tax-agency-was-hacked-and-never-told-8-5-m",
+      "article-b6bd4f18",
+      "b6bd4f18",
+      "british-tax-agency-was-hacked-and-never-told-8-5-m-440d99",
+      "british-tax-agency-was-hacked-and-never-told-8-5-million-peo"
+    ]
+  },
+  {
+    "slug": "chatbots-pose-policy-and-regulatory-risks-361251e4",
+    "title": "Chatbots Pose Policy and Regulatory Risks",
+    "summary": "AI chatbots can violate company policies, disclose sensitive data, and trigger regulatory risks in enterprise environments. The root cause is insufficient guardrails and automated security testing in production, leading to policy breaches and data leaks. Organizations should implement continuous guardrails and automated testing by security teams to mitigate these risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "publishedAt": "2026-12-18T15:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chatbots-pose-policy-and-regulatory-risks",
+      "article-361251e4",
+      "361251e4",
+      "chatbots-pose-policy-and-regulatory-risks-7ee875"
+    ]
+  },
+  {
+    "slug": "hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011",
+    "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+    "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-gateways/",
+    "publishedAt": "2026-12-18T14:57:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-target-ai-gateways-to-steal-openai-api-key",
+      "article-4aa32011",
+      "4aa32011",
+      "hackers-target-ai-gateways-to-steal-openai-api-key-4eadf1",
+      "hackers-target-ai-gateways-to-steal-openai-api-keys-and-aws-"
+    ]
+  },
+  {
+    "slug": "self-spreading-xred-malware-targets-industrial-net-be269024",
+    "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+    "summary": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS).",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/self-spreading-xred-malware/",
+    "publishedAt": "2026-12-18T14:57:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "self-spreading-xred-malware-targets-industrial-net",
+      "article-be269024",
+      "be269024",
+      "self-spreading-xred-malware-targets-industrial-net-27dfdd",
+      "self-spreading-xred-malware-targets-industrial-networks-rais"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-update-for-php-8-3-5325f0c2",
     "title": "Red Hat Issues Important Update for php:8.3",
     "summary": "Red Hat released an Important security update for the php:8.3 module on Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several high-severity flaws, each with a CVSS base score documented in the referenced CVE links, but no active exploitation has been reported. Customers should apply the RHSA-2026:118750 update immediately to ensure protection against the identified weaknesses.",
@@ -9635,96 +9712,6 @@ export const news: NewsBrief[] = [
       "article-aea18a2e",
       "aea18a2e",
       "artex-like-framework-drives-rapid-credential-theft-4ae875"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115933-important-kernel-security-update-335f9d73",
-    "title": "RHSA-2026:115933: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115933",
-    "publishedAt": "2026-12-15T22:06:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115933-important-kernel-security-update",
-      "article-335f9d73",
-      "335f9d73",
-      "rhsa-2026-115933-important-kernel-security-update-2ef0ed"
-    ]
-  },
-  {
-    "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-3a2a6c24",
-    "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
-    "summary": "On Tuesday, 8 December 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/",
-    "publishedAt": "2026-12-15T21:56:41.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "matching-machine-speed-the-arctic-wolf-agentic-soc",
-      "article-3a2a6c24",
-      "3a2a6c24",
-      "matching-machine-speed-the-arctic-wolf-agentic-soc-36f59e",
-      "matching-machine-speed-the-arctic-wolf-agentic-soc-response-"
-    ]
-  },
-  {
-    "slug": "chrome-extended-stable-update-addresses-critical-c-939a9225",
-    "title": "Chrome Extended Stable Update Addresses Critical CVE-2026-121035",
-    "summary": "Google Chrome’s Extended Stable channel released 156.0.8078.157 for Windows and Mac, fixing critical CVE-2026-121035 that could allow remote code execution via malformed rendering data. The update also patches eight high-severity bugs (CVE-2026-121052, CVE-2026-121083, CVE-2026-121118, CVE-2026-147884, CVE-2026-147895, CVE-2026-148009, CVE-2026-148081, CVE-2026-147986) involving memory corruption and privilege escalation. Users should install the update via the standard channel; no workarounds are needed.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
-    "publishedAt": "2026-12-15T21:49:57.637Z",
-    "cves": [
-      "CVE-2026-121035",
-      "CVE-2026-121052",
-      "CVE-2026-121083",
-      "CVE-2026-121118",
-      "CVE-2026-147884",
-      "CVE-2026-147895",
-      "CVE-2026-148009",
-      "CVE-2026-148081",
-      "CVE-2026-147986"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-extended-stable-update-addresses-critical-c",
-      "article-939a9225",
-      "939a9225",
-      "chrome-extended-stable-update-addresses-critical-c-6effb6",
-      "chrome-extended-stable-update-addresses-critical-cve-2026-12"
-    ]
-  },
-  {
-    "slug": "chrome-stable-channel-updated-with-236-security-fi-14c2cea0",
-    "title": "Chrome Stable Channel Updated with 236 Security Fixes",
-    "summary": "Google Chrome released a 159.0.8154.107/108 update for Windows, Mac, and Linux, adding 236 security fixes. The update patches critical use-after-free flaws in the Tint rendering engine, CVE-2026-153134 and CVE-2026-153207, which could enable memory corruption and remote code execution. Users should install the new release immediately; no additional workarounds are required.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
-    "publishedAt": "2026-12-15T21:49:52.454Z",
-    "cves": [
-      "CVE-2026-153134",
-      "CVE-2026-153207"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-stable-channel-updated-with-236-security-fi",
-      "article-14c2cea0",
-      "14c2cea0",
-      "chrome-stable-channel-updated-with-236-security-fi-2ef1ac",
-      "chrome-stable-channel-updated-with-236-security-fixes"
     ]
   }
 ];
