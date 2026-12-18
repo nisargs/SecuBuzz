@@ -11,6 +11,86 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216",
+    "title": "SonicWall Alerts to SMA1000 Authentication Bypass",
+    "summary": "SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "publishedAt": "2026-12-18T09:16:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-alerts-to-sma1000-authentication-bypass",
+      "article-dc4db216",
+      "dc4db216",
+      "sonicwall-alerts-to-sma1000-authentication-bypass-684e43"
+    ]
+  },
+  {
+    "slug": "barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4",
+    "title": "Barracuda ESG Exploit CVE-2026-151754 Enables Root Access",
+    "summary": "Barracuda issued a warning after attackers leveraged CVE-2026-151754 to gain root access on its ESG appliances. The flaw allows attackers to delete audit logs and install persistent files, undermining system integrity and facilitating further compromise. Barracuda released a patch; users should apply the update promptly and monitor for unauthorized file changes.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "publishedAt": "2026-12-18T09:12:30.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-esg-exploit-cve-2026-151754-enables-root",
+      "article-1173c5a4",
+      "1173c5a4",
+      "barracuda-esg-exploit-cve-2026-151754-enables-root-94be40",
+      "barracuda-esg-exploit-cve-2026-151754-enables-root-access"
+    ]
+  },
+  {
+    "slug": "sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959",
+    "title": "SonicWall Releases Patch for SMA1000 CVE-2026-152654",
+    "summary": "SonicWall issued a fix for the authentication bypass flaw in its SMA1000 appliance, identified as CVE-2026-152654. The vulnerability permits unauthenticated attackers to read configuration files and gain full operating system control, and was actively exploited in suspected attacks. SonicWall released the patch on Thursday; administrators should apply the update immediately and verify appliance security posture.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "publishedAt": "2026-12-18T09:06:31.000Z",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-releases-patch-for-sma1000-cve-2026-1526",
+      "article-09f0b959",
+      "09f0b959",
+      "sonicwall-releases-patch-for-sma1000-cve-2026-1526-60e035",
+      "sonicwall-releases-patch-for-sma1000-cve-2026-152654"
+    ]
+  },
+  {
+    "slug": "cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e",
+    "title": "CISA Adds CVE-2026-133146 to KEV Catalog",
+    "summary": "CISA added CVE-2026-133146, a CVSS 9.5 input validation flaw, to its KEV catalog for PingAM, Barracuda ESG, and Drupal. The flaw lets unauthenticated attackers bypass input checks, enabling remote code execution and full system compromise, and is actively exploited. Affected vendors should apply patches immediately; security teams must monitor for exploitation indicators and enforce strict input validation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "publishedAt": "2026-12-18T08:56:08.000Z",
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-cve-2026-133146-to-kev-catalog",
+      "article-20b6220e",
+      "20b6220e",
+      "cisa-adds-cve-2026-133146-to-kev-catalog-7957a9"
+    ]
+  },
+  {
     "slug": "1password-breach-tied-to-fake-job-interview-malwar-67c3e660",
     "title": "1Password breach tied to fake job interview malware",
     "summary": "1Password disclosed attackers used a fake job interview to deliver malware to a developer's PC, accessing customer data from a November breach. The malware leveraged credential theft and lateral movement to exfiltrate sensitive user information, but no ongoing compromise was confirmed. 1Password urged affected users to review activity, reset passwords, and enabled extra security controls while investigating the incident.",
@@ -136,6 +216,24 @@ export const news: NewsBrief[] = [
       "article-7fea1555",
       "7fea1555",
       "red-hat-issues-kernel-update-for-rhel-8-8-sap-2ef23f"
+    ]
+  },
+  {
+    "slug": "red-helm-releases-php-update-for-rhel7-els-0e57422c",
+    "title": "Red Helm Releases PHP Update for RHEL7 ELS",
+    "summary": "Red Helm released a PHP security update for RHEL7 Extended Lifecycle Support, fixing multiple vulnerabilities that could enable remote code execution or privilege escalation. The advisory cites multiple CVEs with CVSS scores, but no single CVE ID is highlighted. Apply the patch immediately and restart PHP services per Red Helm guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118672",
+    "publishedAt": "2026-12-18T07:04:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-helm-releases-php-update-for-rhel7-els",
+      "article-0e57422c",
+      "0e57422c",
+      "red-helm-releases-php-update-for-rhel7-els-2ef23f"
     ]
   },
   {
@@ -368,6 +466,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f",
+    "title": "Broadcom Unveils Critical Kubernetes Flaw Exposing Data",
+    "summary": "Broadcom disclosed a critical Kubernetes vulnerability (CVE-2026-126533) that lets attackers with limited permissions read sensitive data across VMware clusters. The flaw, rated CVSS 9.9, exploits a misconfiguration in the cluster’s access control, enabling unauthorized data disclosure without requiring elevated privileges. Broadcom recommends applying the available patch or following the workarounds in advisory VMSA-2026-0013 to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
+    "publishedAt": "2026-12-18T03:54:25.000Z",
+    "cves": [
+      "CVE-2026-126533"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "broadcom-unveils-critical-kubernetes-flaw-exposing",
+      "article-cd88774f",
+      "cd88774f",
+      "broadcom-unveils-critical-kubernetes-flaw-exposing-31c1ce",
+      "broadcom-unveils-critical-kubernetes-flaw-exposing-data"
+    ]
+  },
+  {
     "slug": "node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb",
     "title": "Node.js Issues Patch for JSON.parse Memory Corruption",
     "summary": "Node.js disclosed a critical memory corruption flaw in JSON.parse(), CVE-2026-143945, enabling unauthenticated attackers to crash or execute code. The issue affects all Node.js 26.x releases up to 26.15.0, exposing servers to potential remote code execution. Upgrade to 26.15.1 or later; apply the patch immediately to eliminate the risk.",
@@ -566,6 +685,43 @@ export const news: NewsBrief[] = [
       "59f1451f",
       "leadership-floods-teams-after-major-vulnerability-57dd85",
       "leadership-floods-teams-after-major-vulnerability-news"
+    ]
+  },
+  {
+    "slug": "crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a",
+    "title": "Crypto Thefts Hit Record $10B, North Korea Leads",
+    "summary": "In 2026, hackers stole over $10 billion in cryptocurrency, setting a new record for digital asset theft. Chainalysis research attributes the majority of losses to North Korean threat actors, who leveraged sophisticated phishing and malware campaigns to compromise wallets. Security teams should monitor wallet addresses, enforce multi-factor authentication, and apply timely security patches to mitigate future thefts.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crypto-thefts-hit-record-10b-north-korea-leads",
+      "article-7727ce2a",
+      "7727ce2a",
+      "crypto-thefts-hit-record-10b-north-korea-leads-42de91"
+    ]
+  },
+  {
+    "slug": "russian-hacker-sentenced-for-energy-infrastructure-383474cd",
+    "title": "Russian Hacker Sentenced for Energy Infrastructure Attacks",
+    "summary": "A Russian national received a 100-month sentence after pleading guilty to cyberattacks on U.S. and European energy sites and hotels. The attacks used known vulnerabilities in industrial control and web interfaces to gain unauthorized access. Security teams should patch control systems, comprehensively monitor for anomalies, and enforce strict access controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-hacker-sentenced-for-energy-infrastructure",
+      "article-383474cd",
+      "383474cd",
+      "russian-hacker-sentenced-for-energy-infrastructure-33b10e",
+      "russian-hacker-sentenced-for-energy-infrastructure-attacks"
     ]
   },
   {
@@ -1361,6 +1517,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-php-8-3-security-update-1fff4500",
+    "title": "Red Hat Releases php:8.3 Security Update",
+    "summary": "Red Hat released a security update for php:8.3 on RHEL9, fixing vulnerabilities that could enable remote code execution. The update is rated Important, with CVSS scores linked via CVE references, indicating moderate to high risk. Apply the patch immediately through standard RHEL9 repositories; no workarounds are available for all users.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118121",
+    "publishedAt": "2026-12-17T18:42:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-php-8-3-security-update",
+      "article-1fff4500",
+      "1fff4500",
+      "red-hat-releases-php-8-3-security-update-2ef22c"
+    ]
+  },
+  {
     "slug": "php-releases-patch-for-five-critical-code-executio-072056f3",
     "title": "PHP Releases Patch for Five Critical Code Execution Flaws",
     "summary": "The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.",
@@ -1583,6 +1757,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118123-important-php-security-update-7aeffef8",
+    "title": "RHSA-2026:118123: Important: php security update",
+    "summary": "An update for php is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118123",
+    "publishedAt": "2026-12-17T17:07:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118123-important-php-security-update",
+      "article-7aeffef8",
+      "7aeffef8",
+      "rhsa-2026-118123-important-php-security-update-2ef22c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118126-important-php8-4-security-update-e4183b69",
+    "title": "RHSA-2026:118126: Important: php8.4 security update",
+    "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118126",
+    "publishedAt": "2026-12-17T17:07:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118126-important-php8-4-security-update",
+      "article-e4183b69",
+      "e4183b69",
+      "rhsa-2026-118126-important-php8-4-security-update-2ef22c"
+    ]
+  },
+  {
     "slug": "socket-shield-launches-partner-program-with-15-str-479171ce",
     "title": "Socket Shield Launches Partner Program with 15 Strategic Partners",
     "summary": "Socket Shield introduces a partner program targeting security vendors, adding 15 strategic partners including GuidePoint Security across three tiers of commercial and technical benefits. The program offers structured collaboration, tiered access to resources, and joint marketing opportunities, aiming to expand the Shield ecosystem. Partners enroll via the portal, receive defined benefits, and Socket Shield monitors compliance and benefit distribution.",
@@ -1748,6 +1958,27 @@ export const news: NewsBrief[] = [
       "9fad1eab",
       "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
       "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
+    ]
+  },
+  {
+    "slug": "microsoft-publishes-cve-2026-125457-for-m365-copil-573fcb4e",
+    "title": "Microsoft Publishes CVE-2026-125457 for M365 Copilot",
+    "summary": "Microsoft disclosed CVE-2026-125457, an information-disclosure flaw in M365 Copilot that allows unauthorized actors to retrieve sensitive data over the network. The flaw stems from inadequate input validation in the Copilot API, enabling data leakage without authentication and compromising confidentiality. Microsoft advises installing the latest M365 Copilot update via the Microsoft 365 admin center; no workaround exists.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-125457"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-cve-2026-125457-for-m365-copil",
+      "article-573fcb4e",
+      "573fcb4e",
+      "microsoft-publishes-cve-2026-125457-for-m365-copil-1fdc5d",
+      "microsoft-publishes-cve-2026-125457-for-m365-copilot"
     ]
   },
   {
@@ -9468,227 +9699,6 @@ export const news: NewsBrief[] = [
       "article-a4aae71c",
       "a4aae71c",
       "apple-releases-macos-27-4-beta-288a30"
-    ]
-  },
-  {
-    "slug": "tvos-27-4-beta-released-66356f52",
-    "title": "tvOS 27.4 Beta Released",
-    "summary": "Apple released the tvOS 27.4 beta (build 24K5531f) for developers and testers, providing early access to upcoming features. The beta includes new API enhancements, performance improvements, and minor security fixes that address previously reported issues. Users should download the beta from the Apple Developer portal, test compatibility, and report any regressions before deploying to production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215c/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tvos-27-4-beta-released",
-      "article-66356f52",
-      "66356f52",
-      "tvos-27-4-beta-released-288a30"
-    ]
-  },
-  {
-    "slug": "visionos-27-4-beta-released-d9d69249",
-    "title": "visionOS 27.4 Beta Released",
-    "summary": "Apple released the visionOS 27.4 beta (build 24N5531g) to provide early access to new features for developers. The beta introduces updated ARKit APIs, performance optimizations, and minor security patches addressing known vulnerabilities. Developers should download the beta from the Apple Developer portal, test compatibility, and report any issues before production release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215b/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "visionos-27-4-beta-released",
-      "article-d9d69249",
-      "d9d69249",
-      "visionos-27-4-beta-released-288a30"
-    ]
-  },
-  {
-    "slug": "apple-releases-ipados-27-4-beta-dcfc7986",
-    "title": "Apple Releases iPadOS 27.4 Beta",
-    "summary": "Apple released iPadOS 27.4 beta (24D5036h) for testing via the Apple Developer portal. The update contains multiple bug fixes, performance improvements, updated UI elements, and compatibility adjustments for newer hardware, as outlined in the release notes. Users and developers should download the beta to evaluate new features and report any issues.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261215e/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ipados-27-4-beta",
-      "article-dcfc7986",
-      "dcfc7986",
-      "apple-releases-ipados-27-4-beta-288a30"
-    ]
-  },
-  {
-    "slug": "nemesiis-worm-accelerates-exploitation-of-microsof-e9e348b4",
-    "title": "NemesIIS Worm Accelerates Exploitation of Microsoft .NET Flaw",
-    "summary": "The self-spreading NemesIIS worm propagates across Windows servers, targeting machines vulnerable to a critical Microsoft .NET flaw already widely exploited. It automates lateral movement, accelerating exploit deployment and expanding the attack surface while shortening compromise time. Patch the .NET flaw, monitor for anomalous processes, and isolate infected hosts to contain the worm.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-    "publishedAt": "2026-12-15T17:46:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-worm-accelerates-exploitation-of-microsof",
-      "article-e9e348b4",
-      "e9e348b4",
-      "nemesiis-worm-accelerates-exploitation-of-microsof-6703ee",
-      "nemesiis-worm-accelerates-exploitation-of-microsoft-net-flaw"
-    ]
-  },
-  {
-    "slug": "171-fake-github-repos-spread-clickfix-password-ste-486fb0b7",
-    "title": "171 Fake GitHub Repos Spread ClickFix Password Stealer",
-    "summary": "Hackers created 171 fake GitHub repositories advertising cheats and cracked software to lure users into downloading a password stealer. The repositories contained no promised software; download links redirected to compromised sites that hosted ClickFix, a trick that captures credentials via a malicious installer.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/171-fake-github-repositories/",
-    "publishedAt": "2026-12-15T17:44:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "171-fake-github-repos-spread-clickfix-password-ste",
-      "article-486fb0b7",
-      "486fb0b7",
-      "171-fake-github-repos-spread-clickfix-password-ste-3e5ca9",
-      "171-fake-github-repos-spread-clickfix-password-stealer"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115442-important-mod-md-security-update-d36a24b6",
-    "title": "RHSA-2026:115442: Important: mod_md security update",
-    "summary": "An update for mod_md is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115442",
-    "publishedAt": "2026-12-15T17:43:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115442-important-mod-md-security-update",
-      "article-d36a24b6",
-      "d36a24b6",
-      "rhsa-2026-115442-important-mod-md-security-update-2ef0da"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-node-js-22-security-patch-7109a18c",
-    "title": "Red Hat Issues Node.js 22 Security Patch",
-    "summary": "Red Hat issued a security update for nodejs:22 on RHEL 9.6 EUS, fixing several critical bugs that could enable remote code execution. The advisory references CVE IDs and CVSS scores, all rated high, yet no active exploitation has been reported. Apply the nodejs:22 update promptly and confirm application compatibility, as the patch changes core runtime behavior.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115437",
-    "publishedAt": "2026-12-15T17:42:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-node-js-22-security-patch",
-      "article-7109a18c",
-      "7109a18c",
-      "red-hat-issues-node-js-22-security-patch-2ef0da"
-    ]
-  },
-  {
-    "slug": "nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e",
-    "title": "NemesIIS CVE Enables Remote Code Execution on IIS",
-    "summary": "NemesIIS (CVE-2026-142748) lets attackers run arbitrary code on IIS servers with a single unauthenticated request. The vulnerability stems from a missing authentication check in IIS’s request handler, enabling remote code execution without credentials. Microsoft has issued a patch; teams should apply it and deploy Aurora Endpoint Defense to detect exposed servers and block exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-aurora-endpoint-defense-discovers-defends-and-remediates-nemesiis/",
-    "publishedAt": "2026-12-15T17:34:24.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-cve-enables-remote-code-execution-on-iis",
-      "article-1b7e269e",
-      "1b7e269e",
-      "nemesiis-cve-enables-remote-code-execution-on-iis-7a17b5"
-    ]
-  },
-  {
-    "slug": "doppel-secures-150m-series-d-funding-ec94cb4e",
-    "title": "Doppel Secures $150M Series D Funding",
-    "summary": "Doppel announced a $150 million Series D funding round, raising its valuation to $1.25 billion. The company’s platform defends organizations and individuals against AI-generated impersonation, deception, phishing, and fraud attacks. Investors include major venture firms, and the new capital will support product expansion and threat-intelligence research.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-    "publishedAt": "2026-12-15T17:26:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doppel-secures-150m-series-d-funding",
-      "article-ec94cb4e",
-      "ec94cb4e",
-      "doppel-secures-150m-series-d-funding-314533"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-fontforge-security-update-b740f101",
-    "title": "Red Hat Releases FontForge Security Update",
-    "summary": "Red Hat released a security update for the fontforge package on RHEL 9, addressing multiple vulnerabilities that could lead to privilege escalation. The advisory cites CVE identifiers and CVSS scores, all rated high, but no exploitation evidence has been disclosed. Install the latest fontforge update immediately and verify that dependent graphics tools remain functional, as the patch modifies rendering logic.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115009",
-    "publishedAt": "2026-12-15T17:26:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-fontforge-security-update",
-      "article-b740f101",
-      "b740f101",
-      "red-hat-releases-fontforge-security-update-2ef0cb"
-    ]
-  },
-  {
-    "slug": "red-hat-postgresql-12-update-issued-4c8bb573",
-    "title": "Red Hat PostgreSQL 12 Update Issued",
-    "summary": "Red Hat issued a security update for the PostgreSQL 12 module on Enterprise Linux 8.4 to remediate several critical flaws. The advisory references multiple CVEs with CVSS scores in the important range, yet no active exploitation has been documented. Users should apply the update from the official Red Hat repositories or follow the RHSA-2026-115441 guidance to ensure protection.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115441",
-    "publishedAt": "2026-12-15T17:25:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-postgresql-12-update-issued",
-      "article-4c8bb573",
-      "4c8bb573",
-      "red-hat-postgresql-12-update-issued-2ef0da"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-bd673dfb",
-    "title": "RHSA-2026:115236: Moderate: gcc security, bug fix, and enhancement update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115236",
-    "publishedAt": "2026-12-15T17:09:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and",
-      "article-bd673dfb",
-      "bd673dfb",
-      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-2ef0d3",
-      "rhsa-2026-115236-moderate-gcc-security-bug-fix-and-enhanceme"
     ]
   }
 ];

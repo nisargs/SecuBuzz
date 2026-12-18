@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:49:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SonicWall Alerts to SMA1000 Authentication Bypass</title>
+      <link>https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216</guid>
+      <description><![CDATA[SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:16:32 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Barracuda ESG Exploit CVE-2026-151754 Enables Root Access</title>
+      <link>https://secubuzz.com/news/barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4</guid>
+      <description><![CDATA[Barracuda issued a warning after attackers leveraged CVE-2026-151754 to gain root access on its ESG appliances. The flaw allows attackers to delete audit logs and install persistent files, undermining system integrity and facilitating further compromise. Barracuda released a patch; users should apply the update promptly and monitor for unauthorized file changes.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:12:30 GMT</pubDate>
+      <source url="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>SonicWall Releases Patch for SMA1000 CVE-2026-152654</title>
+      <link>https://secubuzz.com/news/sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959</guid>
+      <description><![CDATA[SonicWall issued a fix for the authentication bypass flaw in its SMA1000 appliance, identified as CVE-2026-152654. The vulnerability permits unauthenticated attackers to read configuration files and gain full operating system control, and was actively exploited in suspected attacks. SonicWall released the patch on Thursday; administrators should apply the update immediately and verify appliance security posture.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:06:31 GMT</pubDate>
+      <source url="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CISA Adds CVE-2026-133146 to KEV Catalog</title>
+      <link>https://secubuzz.com/news/cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e</guid>
+      <description><![CDATA[CISA added CVE-2026-133146, a CVSS 9.5 input validation flaw, to its KEV catalog for PingAM, Barracuda ESG, and Drupal. The flaw lets unauthenticated attackers bypass input checks, enabling remote code execution and full system compromise, and is actively exploited. Affected vendors should apply patches immediately; security teams must monitor for exploitation indicators and enforce strict input validation.]]></description>
+      <pubDate>Fri, 18 Dec 2026 08:56:08 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>1Password breach tied to fake job interview malware</title>
       <link>https://secubuzz.com/news/1password-breach-tied-to-fake-job-interview-malwar-67c3e660</link>
@@ -68,6 +104,15 @@
       <description><![CDATA[Red Hat released a kernel security update for RHEL 8.8 Update Services for SAP Solutions and Telecommunications, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could enable local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
       <pubDate>Fri, 18 Dec 2026 07:05:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118678">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Helm Releases PHP Update for RHEL7 ELS</title>
+      <link>https://secubuzz.com/news/red-helm-releases-php-update-for-rhel7-els-0e57422c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-helm-releases-php-update-for-rhel7-els-0e57422c</guid>
+      <description><![CDATA[Red Helm released a PHP security update for RHEL7 Extended Lifecycle Support, fixing multiple vulnerabilities that could enable remote code execution or privilege escalation. The advisory cites multiple CVEs with CVSS scores, but no single CVE ID is highlighted. Apply the patch immediately and restart PHP services per Red Helm guidance.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:04:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118672">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -179,6 +224,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Broadcom Unveils Critical Kubernetes Flaw Exposing Data</title>
+      <link>https://secubuzz.com/news/broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f</guid>
+      <description><![CDATA[Broadcom disclosed a critical Kubernetes vulnerability (CVE-2026-126533) that lets attackers with limited permissions read sensitive data across VMware clusters. The flaw, rated CVSS 9.9, exploits a misconfiguration in the cluster’s access control, enabling unauthorized data disclosure without requiring elevated privileges. Broadcom recommends applying the available patch or following the workarounds in advisory VMSA-2026-0013 to mitigate the risk.]]></description>
+      <pubDate>Fri, 18 Dec 2026 03:54:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/vmware-kubernetes-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Node.js Issues Patch for JSON.parse Memory Corruption</title>
       <link>https://secubuzz.com/news/node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb</guid>
@@ -239,6 +293,24 @@
       <description><![CDATA[A major vulnerability in the public domain triggers a flood of leadership messages to incident response teams. The rapid influx of identical queries overwhelms inboxes and chat channels, delaying focused incident handling. Organizations should predefine concise, role-based communication templates, centralize updates, and enforce a single source of truth to maintain operational clarity.]]></description>
       <pubDate>Fri, 18 Dec 2026 01:04:20 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33636">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Crypto Thefts Hit Record $10B, North Korea Leads</title>
+      <link>https://secubuzz.com/news/crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a</guid>
+      <description><![CDATA[In 2026, hackers stole over $10 billion in cryptocurrency, setting a new record for digital asset theft. Chainalysis research attributes the majority of losses to North Korean threat actors, who leveraged sophisticated phishing and malware campaigns to compromise wallets. Security teams should monitor wallet addresses, enforce multi-factor authentication, and apply timely security patches to mitigate future thefts.]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/crypto-thefts-hit-record-ten-billion">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Russian Hacker Sentenced for Energy Infrastructure Attacks</title>
+      <link>https://secubuzz.com/news/russian-hacker-sentenced-for-energy-infrastructure-383474cd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-hacker-sentenced-for-energy-infrastructure-383474cd</guid>
+      <description><![CDATA[A Russian national received a 100-month sentence after pleading guilty to cyberattacks on U.S. and European energy sites and hotels. The attacks used known vulnerabilities in industrial control and web interfaces to gain unauthorized access. Security teams should patch control systems, comprehensively monitor for anomalies, and enforce strict access controls.]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/russian-hacker-artem-revenskii-sentenced">The Record</source>
       <category>General</category>
     </item>
     <item>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 21:25:54 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9882-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Finds Use-After-Free in Linux SMB Server</title>
-      <link>https://secubuzz.com/news/microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142</guid>
-      <description><![CDATA[Microsoft researchers identified a use-after-free flaw in the Linux kernel’s SMB server ksmbd using Project Hyenas. The missing reference can corrupt memory and may allow remote code execution if the SMB service is triggered, though no exploitation has been observed. Apply the latest kernel patch that fixes ksmbd reference counting, and monitor SMB traffic for anomalies.]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:07:16 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">Microsoft Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Signed Drivers Still Vulnerable to BYOVD Attacks</title>
-      <link>https://secubuzz.com/news/signed-drivers-still-vulnerable-to-byovd-attacks-3549b612</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/signed-drivers-still-vulnerable-to-byovd-attacks-3549b612</guid>
-      <description><![CDATA[Attackers can bypass endpoint security by leveraging signed drivers in BYOVD attacks, exploiting the trust Windows places in vendor signatures. The vulnerability arises because a signed driver performs legitimate functions, but attackers can modify its behavior to execute malicious code. Defenders should enforce driver integrity checks, monitor for anomalous driver behavior, and apply least-privilege policies to mitigate BYOVD risks.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:26:01 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Tenable Security Center Vulnerabilities Prompt Patch</title>
-      <link>https://secubuzz.com/news/tenable-security-center-vulnerabilities-prompt-pat-505e2d29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tenable-security-center-vulnerabilities-prompt-pat-505e2d29</guid>
-      <description><![CDATA[Tenable Security Center versions prior to 6.8.0, 6.9.1, and 6.10.0 contain undisclosed vulnerabilities that could allow privileged attackers to compromise the platform. The advisory references a stand-alone patch SC-202612.1, but does not disclose CVSS scores or exploit evidence, indicating a moderate risk level. Administrators should download and apply SC-202612.1 to affected Security Center installations immediately to mitigate potential exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:24:07 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FortiWeb Path-Traversal Enables Persistent Backdoor Admins</title>
-      <link>https://secubuzz.com/news/fortiweb-path-traversal-enables-persistent-backdoo-d6f4c1eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortiweb-path-traversal-enables-persistent-backdoo-d6f4c1eb</guid>
-      <description><![CDATA[Attackers exploit CVE-2026-142383, a CVSS 9.8 path-traversal flaw in Fortinet FortiWeb, to create persistent backdoor administrators and exfiltrate configuration data. The vulnerability allows directory traversal beyond the web root, granting attackers to the admin interface and enabling credential theft. Fortinet has issued a patch; administrators should update FortiWeb firmware immediately and review admin account activity logs for signs of compromise.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:20:30 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cve-2026-142383-fortiweb-auth-bypass-backdoor-admins">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Booking.com Alerts to Third-Party ID Data Breach</title>
-      <link>https://secubuzz.com/news/booking-com-alerts-to-third-party-id-data-breach-31c9b8bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/booking-com-alerts-to-third-party-id-data-breach-31c9b8bb</guid>
-      <description><![CDATA[Booking.com reported a breach at a third-party identity verification provider that exposed sensitive personal information, including identification documents. The incident potentially compromised millions of users’ ID data, raising concerns over privacy and regulatory compliance for the travel platform. Booking.com urged affected customers to monitor accounts and offered identity-monitoring services while the provider investigates the breach.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:19:23 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Zimbra security advisory (AV26-1282)</title>
-      <link>https://secubuzz.com/news/zimbra-security-advisory-av26-1282-90490d22</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zimbra-security-advisory-av26-1282-90490d22</guid>
-      <description><![CDATA[Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:14:29 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Acronis Backup Vulnerabilities Exploited in Wild</title>
-      <link>https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4</guid>
-      <description><![CDATA[Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:09:01 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SageMaker SDK Default S3 Bucket Ownership Flaw</title>
-      <link>https://secubuzz.com/news/sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d</guid>
-      <description><![CDATA[The SageMaker Python SDK’s training workflows use a predictable default S3 bucket name without verifying ownership, letting a remote actor create that bucket and access customer training data before first use. CVE-2026-149929 permits data exfiltration and model artifact tampering, threatening downstream workflows and model integrity. AWS advises upgrading to SDK 3.1.0+ and enabling bucket ownership checks to mitigate the risk.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:55:24 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
