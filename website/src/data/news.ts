@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
+    "summary": "Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118676",
+    "publishedAt": "2026-12-18T07:26:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-9-2-sap",
+      "article-d932821e",
+      "d932821e",
+      "red-hat-issues-kernel-update-for-rhel-9-2-sap-2ef23f"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555",
+    "title": "Red Hat Issues Kernel Update for RHEL 8.8 SAP",
+    "summary": "Red Hat released a kernel security update for RHEL 8.8 Update Services for SAP Solutions and Telecommunications, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could enable local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118678",
+    "publishedAt": "2026-12-18T07:05:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8-8-sap",
+      "article-7fea1555",
+      "7fea1555",
+      "red-hat-issues-kernel-update-for-rhel-8-8-sap-2ef23f"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842",
+    "title": "Red Hat Issues Kernel Update for RHEL 8.6 Advanced Support",
+    "summary": "Red Hat released a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118679",
+    "publishedAt": "2026-12-18T06:58:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8-6-advanced",
+      "article-34bad842",
+      "34bad842",
+      "red-hat-issues-kernel-update-for-rhel-8-6-advanced-2ef23f",
+      "red-hat-issues-kernel-update-for-rhel-8-6-advanced-support"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118677-important-kernel-rt-security-upda-db759d91",
+    "title": "RHSA-2026:118677: Important: kernel-rt security update",
+    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118677",
+    "publishedAt": "2026-12-18T06:48:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118677-important-kernel-rt-security-upda",
+      "article-db759d91",
+      "db759d91",
+      "rhsa-2026-118677-important-kernel-rt-security-upda-2ef23f",
+      "rhsa-2026-118677-important-kernel-rt-security-update"
+    ]
+  },
+  {
     "slug": "scam-invoice-mimics-legitimate-permit-documents-3cc09877",
     "title": "Scam Invoice Mimics Legitimate Permit Documents",
     "summary": "A fraudster targeted a family office by sending a fake permit invoice that replicated real municipal letterhead and addresses. The attacker likely harvested details from public networking profiles, business filings, permit records, and licensing directories to craft the convincing document. Security teams should verify invoice authenticity, cross-check vendor details, and educate staff on recognizing forged municipal documentation.",
@@ -26,6 +100,24 @@ export const news: NewsBrief[] = [
       "article-3cc09877",
       "3cc09877",
       "scam-invoice-mimics-legitimate-permit-documents-415cf3"
+    ]
+  },
+  {
+    "slug": "acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70",
+    "title": "Acronis Backup Flaws Exploited in cPanel Attacks",
+    "summary": "Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM, targeting Linux hosting servers. The vulnerabilities allow attackers to elevate privileges and potentially gain full control over affected systems, requiring only existing low-privileged access. Acronis released a fixed build, 1.9.3.1039, and administrators should upgrade the plugin immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "publishedAt": "2026-12-18T06:00:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "acronis-backup-flaws-exploited-in-cpanel-attacks",
+      "article-e9f97d70",
+      "e9f97d70",
+      "acronis-backup-flaws-exploited-in-cpanel-attacks-454b0e"
     ]
   },
   {
@@ -9597,98 +9689,6 @@ export const news: NewsBrief[] = [
       "1b8249f1",
       "rhsa-2026-113674-important-openshift-container-pla-2eeff9",
       "rhsa-2026-113674-important-openshift-container-platform-5-0-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113694-important-openshift-container-pla-a0838fdd",
-    "title": "RHSA-2026:113694: Important: OpenShift Container Platform 4.21.46 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113694",
-    "publishedAt": "2026-12-15T16:35:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113694-important-openshift-container-pla",
-      "article-a0838fdd",
-      "a0838fdd",
-      "rhsa-2026-113694-important-openshift-container-pla-2eeffa",
-      "rhsa-2026-113694-important-openshift-container-platform-4-21"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115024-moderate-curl-security-update-ade1fb69",
-    "title": "RHSA-2026:115024: Moderate: curl security update",
-    "summary": "An update for curl is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115024",
-    "publishedAt": "2026-12-15T16:34:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115024-moderate-curl-security-update",
-      "article-ade1fb69",
-      "ade1fb69",
-      "rhsa-2026-115024-moderate-curl-security-update-2ef0cb"
-    ]
-  },
-  {
-    "slug": "aurascape-secures-55m-series-b-funding-84d2202f",
-    "title": "Aurascape Secures $55M Series B Funding",
-    "summary": "Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-    "publishedAt": "2026-12-15T16:32:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aurascape-secures-55m-series-b-funding",
-      "article-84d2202f",
-      "84d2202f",
-      "aurascape-secures-55m-series-b-funding-2b68fe"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115016-important-expat-security-update-1f182546",
-    "title": "RHSA-2026:115016: Important: expat security update",
-    "summary": "An update for expat is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115016",
-    "publishedAt": "2026-12-15T16:29:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115016-important-expat-security-update",
-      "article-1f182546",
-      "1f182546",
-      "rhsa-2026-115016-important-expat-security-update-2ef0cb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-security-update-for-rh-f3cd62b1",
-    "title": "Red Hat Releases gstreamer1 Security Update for RHEL7",
-    "summary": "Red Hat released a gstreamer1 update for RHEL 7 ELS, fixing vulnerabilities that could allow local privilege escalation. The advisory cites CVEs with moderate CVSS scores, but no active exploitation has been observed in the wild. Apply the gstreamer1 patch via yum or dnf immediately in your environment to mitigate risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114985",
-    "publishedAt": "2026-12-15T16:26:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-security-update-for-rh",
-      "article-f3cd62b1",
-      "f3cd62b1",
-      "red-hat-releases-gstreamer1-security-update-for-rh-2ef079",
-      "red-hat-releases-gstreamer1-security-update-for-rhel7"
     ]
   }
 ];

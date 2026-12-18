@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:44:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:44:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:26:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118676">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 8.8 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.8 Update Services for SAP Solutions and Telecommunications, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could enable local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:05:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118678">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 8.6 Advanced Support</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:58:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118679">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118677: Important: kernel-rt security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118677-important-kernel-rt-security-upda-db759d91</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118677-important-kernel-rt-security-upda-db759d91</guid>
+      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:48:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118677">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Scam Invoice Mimics Legitimate Permit Documents</title>
       <link>https://secubuzz.com/news/scam-invoice-mimics-legitimate-permit-documents-3cc09877</link>
@@ -15,6 +51,15 @@
       <pubDate>Fri, 18 Dec 2026 06:30:04 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Acronis Backup Flaws Exploited in cPanel Attacks</title>
+      <link>https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</guid>
+      <description><![CDATA[Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM, targeting Linux hosting servers. The vulnerabilities allow attackers to elevate privileges and potentially gain full control over affected systems, requiring only existing low-privileged access. Acronis released a fixed build, 1.9.3.1039, and administrators should upgrade the plugin immediately to mitigate the risk.]]></description>
+      <pubDate>Fri, 18 Dec 2026 06:00:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Vendor Risk Controls: Monitoring, Contracts, Access</title>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 17 Dec 2026 19:22:43 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Cisco ASA/FTD VPN RCE Exploited, 88,000 Hosts at Risk</title>
-      <link>https://secubuzz.com/news/cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-5fcfdd25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-5fcfdd25</guid>
-      <description><![CDATA[Cisco reports exploitation of CVE-2026-131524, a CVSS 10.0 remote code execution flaw in ASA/FTD VPN, affecting up to 88,000 exposed hosts. The vulnerability permits unauthenticated attackers to execute arbitrary code on the VPN appliance, potentially compromising network traffic and internal resources. Cisco has released a patch; administrators should apply the update immediately and verify VPN configuration integrity to mitigate exploitation.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:15:20 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cve-2026-131524-cisco-asa-ftd-vpn-rce-patch">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Apicurio Registry 3.3.4 Container Images</title>
-      <link>https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-6deee958</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-6deee958</guid>
-      <description><![CDATA[Red Hat publishes new container images for Apicurio Registry version 3.3.4, including OpenShift-ready builds. The release incorporates upstream updates, security patches, and performance improvements, and is available through Red Hat’s container registry. Users should pull the latest images and redeploy to benefit from the updated components, ensuring compatibility with existing registry deployments.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:05:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118052">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases OpenShift 4.14.81 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-14-81-security-update-5f4eac3f</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:01:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113725">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AOF-Based Attacks: Incident Response Insights</title>
-      <link>https://secubuzz.com/news/aof-based-attacks-incident-response-insights-1a7d1e9e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aof-based-attacks-incident-response-insights-1a7d1e9e</guid>
-      <description><![CDATA[The newsletter discusses the growing prevalence of AOF-based attacks and their impact on incident response teams. It outlines mitigation strategies, tooling recommendations, and best practices for detecting and neutralizing such attacks, emphasizing the need for updated playbooks. Responders are encouraged to review current defenses and maintain situational awareness to preserve operational stability.]]></description>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/">Cisco Talos</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Updates PostgreSQL-ODBC Driver</title>
-      <link>https://secubuzz.com/news/red-hat-updates-postgresql-odbc-driver-b2aada21</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-postgresql-odbc-driver-b2aada21</guid>
-      <description><![CDATA[Red Hat issued a security update for the postgresql-odbc driver on Enterprise Linux 10. The update addresses vulnerabilities that could enable unauthorized access to database credentials, with CVSS scores linked via CVE references, though no exploitation has been reported. Deploy the new driver version to eliminate the identified risks immediately.]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:56:04 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118184">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
