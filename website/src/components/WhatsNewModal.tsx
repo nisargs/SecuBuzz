@@ -19,9 +19,20 @@ interface ReleaseItem {
 
 const RELEASES: ReleaseItem[] = [
   {
-    version: 'v1.2.0',
+    version: 'Analyst Toolkit',
     date: 'December 2026',
     badge: 'LATEST',
+    tagline: 'Client-Side IOC Defanger & Extractor at /toolkit',
+    highlights: [
+      {
+        title: 'IOC Defanger & Extractor',
+        desc: 'Extract, deduplicate, and defang/refang IPv4, IPv6, CIDR, domains, URLs, emails, hashes, MACs, filenames, and CVEs 100% in-browser with zero network transmission.',
+      },
+    ],
+  },
+  {
+    version: 'v1.2.0',
+    date: 'December 2026',
     tagline: 'Android Home Screen Widget (SecuBuzz Threat Radar)',
     highlights: [
       {

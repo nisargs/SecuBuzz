@@ -804,3 +804,23 @@ As of November 30, 2026 (Release v1.2.0), the SecuBuzz web companion (`https://s
     - **Fixes**: (1) Removed the `slugClean.length >= 15` fallback in `isKnownSpaRoute()` (`worker/src/index.ts`) so non-existent `/news/<slug>` URLs not in active feed or D1 return `HTTP 404` instead of soft-`200`. (2) Added `no downtime|zero downtime|without downtime` to `NON_CYBER_FILTER` in `website/src/utils/digestEngine.ts` so `"No Downtime Expected"` forecasts are excluded from outage impacts.
 
 
+
+
+## Analyst Toolkit Architecture & Conventions (Added Dec 17, 2026)
+
+- **Product Identity:** SecuBuzz is a cybersecurity intelligence product for security professionals and practitioners. The **Analyst Toolkit** (`/toolkit`, nav label `Analyst Toolkit`, page title `SecuBuzz Analyst Toolkit`, no tagline) is a collection of practical browser-based security utilities; the **IOC Defanger & Extractor** is its first utility. (`/ir` redirects to `/toolkit` preserving query/hash.)
+- **Privacy-First Architecture:**
+  - User-pasted indicators, logs, and investigation data must remain client-side by default.
+  - Never upload company data, logs, alerts, telemetry, or IOCs to SecuBuzz servers.
+  - No user-data transmission to analytics, tracking services, or third-party APIs.
+  - Do not introduce cloud storage, accounts, or backend persistence for these utilities without explicit approval.
+  - Clearly distinguish verified privacy guarantees from assumptions.
+- **Engineering Principles:**
+  - Prefer deterministic, transparent processing over AI-generated results.
+  - Treat all user input as untrusted data; safely render user-provided content as text.
+  - Protect against XSS, CSV injection, ReDoS, and resource exhaustion.
+  - Never automatically navigate to pasted URLs.
+  - Validate all extracted indicators, preserve original values when defanging/refanging, avoid false-positive classifications, and add regression tests when changing extraction logic.
+- **Infrastructure & Cost:** Maintain the `$0/month` operating-cost objective; do not introduce paid APIs, temporary credits, or services with future billing dependencies; reuse existing infrastructure wherever practical.
+- **Product & UI Consistency:** Follow SecuBuzz's existing dark visual language, keep interfaces practical/compact/professional, avoid unnecessary descriptions or promotional filler, and do not add features just for the sake of expanding the toolkit.
+- **Implementation Discipline & Production Protection:** Inspect existing code before changing it, preserve working functionality, avoid unrelated refactoring, and keep local development/testing strictly separate from production (never deploy, publish, OTA, commit, or push without explicit approval).

@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
@@ -8,6 +8,7 @@ import { NewsArticle } from './pages/NewsArticle';
 import { Advisories } from './pages/Advisories';
 import { AdvisoryDetail } from './pages/AdvisoryDetail';
 import { Digest } from './pages/Digest';
+import { IncidentScratchpad } from './pages/IncidentScratchpad';
 import { Download } from './pages/Download';
 import { Publishers } from './pages/Publishers';
 import { Sources } from './pages/Sources';
@@ -23,6 +24,11 @@ function ExternalFileRedirect({ to }: { to: string }) {
     window.location.replace(to);
   }, [to]);
   return null;
+}
+
+function IrRedirect() {
+  const location = useLocation();
+  return <Navigate to={`/toolkit${location.search}${location.hash}`} replace />;
 }
 
 export function App() {
@@ -44,6 +50,8 @@ export function App() {
             <Route path="/advisories/:slug" element={<AdvisoryDetail />} />
             <Route path="/digest" element={<Digest />} />
             <Route path="/digest/:weekId" element={<Digest />} />
+            <Route path="/toolkit" element={<IncidentScratchpad />} />
+            <Route path="/ir" element={<IrRedirect />} />
             <Route path="/download" element={<Download />} />
             <Route path="/publishers" element={<Publishers />} />
             <Route path="/sources" element={<Sources />} />

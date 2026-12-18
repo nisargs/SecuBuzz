@@ -7,6 +7,7 @@ export const mainNav = [
   { label: 'News', to: '/news' },
   { label: 'Advisories', to: '/advisories' },
   { label: 'Digest', to: '/digest' },
+  { label: 'Analyst Toolkit', to: '/toolkit' },
   { label: 'For Publishers', to: '/publishers' },
   { label: 'About', to: '/about' },
 ];
