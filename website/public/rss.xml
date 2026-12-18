@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:44:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:44:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP</title>
@@ -62,6 +62,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:118891: Critical: kpatch-patch-6_12_0-264_20_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1</guid>
+      <description><![CDATA[An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:07:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118891">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115812: Critical: OpenShift Container Platform 4.18.64 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115812-critical-openshift-container-plat-b4d89bde</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115812-critical-openshift-container-plat-b4d89bde</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:04:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115812">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:116565: Critical: OpenShift Container Platform 4.17.62 bug fix and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-116565-critical-openshift-container-plat-752b6bca</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116565-critical-openshift-container-plat-752b6bca</guid>
@@ -78,6 +96,24 @@
       <pubDate>Fri, 18 Dec 2026 21:03:16 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115935">Red Hat Security Advisories</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3</guid>
+      <description><![CDATA[An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:01:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118892">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118889: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 20:58:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118889">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:118859: Important: php security update</title>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 14:40:06 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118750">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Deloitte Breach, Gemini Titanium, Crypto Theft, and More</title>
-      <link>https://secubuzz.com/news/deloitte-breach-gemini-titanium-crypto-theft-and-m-bbf8687b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-breach-gemini-titanium-crypto-theft-and-m-bbf8687b</guid>
-      <description><![CDATA[Highlights include a Deloitte breach affecting 390,000 users, a Google Gemini Titanium rollout, and a record-setting crypto theft. Reports also cover the NemesIIS worm, a Barnes & Noble incident, and a critical VMware Kubernetes flaw enabling remote code execution. Teams should patch the Kubernetes flaw, monitor for Deloitte credential compromise, and review Gemini Titanium security settings.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:36:17 GMT</pubDate>
-      <source url="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>1Password Breach via Stolen GitHub Token</title>
-      <link>https://secubuzz.com/news/1password-breach-via-stolen-github-token-820ab298</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-via-stolen-github-token-820ab298</guid>
-      <description><![CDATA[A threat actor exploited a stolen GitHub CLI OAuth token belonging to a 1Password developer to access the company's internal repository. The attacker downloaded sensitive data and injected malicious code, compromising the integrity of 1Password’s codebase and potentially exposing user credentials. 1Password should revoke the compromised token, conduct a full code audit, and enforce multi-factor authentication for all developer accounts.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:31:09 GMT</pubDate>
-      <source url="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Fake Atlantic Council Portal Delivers Backdoors to Mac, Windows</title>
-      <link>https://secubuzz.com/news/fake-atlantic-council-portal-delivers-backdoors-to-406dddd1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-atlantic-council-portal-delivers-backdoors-to-406dddd1</guid>
-      <description><![CDATA[Hackers deployed a counterfeit Atlantic Council meeting portal to deliver malicious backdoors to Mac and Windows systems. The operation, named RandApp, also spoofed a CBS News site with a fake guest invitation form, using social engineering to prompt malware downloads. Security teams should verify meeting URLs, block malicious domains, and run anti-malware scans to detect and remove the backdoors.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:26:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-atlantic-council-meetings/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Warns of CITA Used by North Korean APT</title>
-      <link>https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</guid>
-      <description><![CDATA[The FBI warned that North Korean group TraderTraitor uses a front called CITA to lure victims into fake job interviews and code-review tests. These staged interactions covertly install malware, enabling the group to conduct blockchain attacks and exfiltrate cryptocurrency. Security teams should verify employment offers, scrutinize code-review requests, and deploy endpoint detection to block the payload.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:20:00 GMT</pubDate>
-      <source url="https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front">The Record</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,113 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-136173",
+    "cveID": "CVE-2026-136173",
+    "slug": "cve-2026-136173",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 2.3,
+    "severity": "Low",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, setSrc) reaches the same sink. Full advisory and mitigation:",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136173"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-120350",
+    "cveID": "CVE-2026-120350",
+    "slug": "cve-2026-120350",
+    "vendor": "npm",
+    "product": "@vaadin/rich-text-editor",
+    "name": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 5.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.",
+    "requiredAction": "Upgrade @vaadin/rich-text-editor to version 25.2.17 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120350"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-110737",
+    "cveID": "CVE-2026-110737",
+    "slug": "cve-2026-110737",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Vaadin Flow push endpoint permits cross-origin reads",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 2.3,
+    "severity": "Low",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes whatever Origin the request carries.",
+    "requiredAction": "Upgrade com.vaadin:vaadin to version 14.14.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110737"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-34583",
+    "cveID": "CVE-2026-34583",
+    "slug": "cve-2026-34583",
+    "vendor": "npm",
+    "product": "terriajs-server",
+    "name": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces. The current blacklist includes common private ranges but omits several important blocks.",
+    "requiredAction": "Upgrade terriajs-server to version 5.0.0-alpha.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34583"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-91860",
     "cveID": "CVE-2026-91860",
     "slug": "cve-2026-91860",
@@ -1079,98 +1187,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-8fq9-3c25-x53p",
-    "cveID": "GHSA-8fq9-3c25-x53p",
-    "slug": "ghsa-8fq9-3c25-x53p",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "AuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k is validated against a rule nested k levels deep and validating N items costs O(N²). A batch of 2,000 small items keeps one database connection for about 70 seconds instead of 6.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-8882-8vh7-g5jc",
-    "cveID": "GHSA-8882-8vh7-g5jc",
-    "slug": "ghsa-8882-8vh7-g5jc",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-706",
-    "ransomware": false,
-    "description": "Public registration resolves existing accounts with a case-normalized email comparison, but it builds the email verification token and selects the email recipient from the address exactly as submitted in the request.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-x9gr-mm2r-m58r",
-    "cveID": "GHSA-x9gr-mm2r-m58r",
-    "slug": "ghsa-x9gr-mm2r-m58r",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "POST /users/invite re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking invite_url against USER_INVITE_URL_ALLOW_LIST. Any caller, unauthenticated included, who knows the email of a pending invitee and the UUID of its role can have a fresh invitation mailed to the invitee, with a link to a URL they control.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-xgmw-vgg5-rr4v",
-    "cveID": "GHSA-xgmw-vgg5-rr4v",
-    "slug": "ghsa-xgmw-vgg5-rr4v",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
-    "name": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-416",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. A vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC support on Windows.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
       }
     ],
     "source": "GITHUB"

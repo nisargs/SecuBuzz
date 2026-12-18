@@ -132,6 +132,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1",
+    "title": "RHSA-2026:118891: Critical: kpatch-patch-6_12_0-264_20_1 security update",
+    "summary": "An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118891",
+    "publishedAt": "2026-12-18T21:07:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264",
+      "article-b0dbe1a1",
+      "b0dbe1a1",
+      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-2ef247",
+      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-20-1-secur"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115812-critical-openshift-container-plat-b4d89bde",
+    "title": "RHSA-2026:115812: Critical: OpenShift Container Platform 4.18.64 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115812",
+    "publishedAt": "2026-12-18T21:04:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115812-critical-openshift-container-plat",
+      "article-b4d89bde",
+      "b4d89bde",
+      "rhsa-2026-115812-critical-openshift-container-plat-2ef0e9",
+      "rhsa-2026-115812-critical-openshift-container-platform-4-18-"
+    ]
+  },
+  {
     "slug": "rhsa-2026-116565-critical-openshift-container-plat-752b6bca",
     "title": "RHSA-2026:116565: Critical: OpenShift Container Platform 4.17.62 bug fix and security update",
     "summary": "Red Hat OpenShift Container Platform release 4.17.62 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.17. Red Hat Product Security has rated this update as having a security impact of Critical.",
@@ -167,6 +205,44 @@ export const news: NewsBrief[] = [
       "654228a2",
       "rhsa-2026-115935-critical-openshift-container-plat-2ef0ed",
       "rhsa-2026-115935-critical-openshift-container-platform-4-16-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3",
+    "title": "RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
+    "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118892",
+    "publishedAt": "2026-12-18T21:01:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211",
+      "article-baabe6d3",
+      "baabe6d3",
+      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-2ef247",
+      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-16-1-kpatc"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd",
+    "title": "RHSA-2026:118889: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118889",
+    "publishedAt": "2026-12-18T20:58:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687",
+      "article-00fb1bfd",
+      "00fb1bfd",
+      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-2ef247",
+      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-10-1-kpatc"
     ]
   },
   {
@@ -9640,82 +9716,6 @@ export const news: NewsBrief[] = [
       "634d3eb2",
       "healthcare-firewall-rankings-highlight-perimeter-d-29f58f",
       "healthcare-firewall-rankings-highlight-perimeter-defense-cha"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-71b34460",
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "publishedAt": "2026-12-16T10:24:02.000Z",
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta",
-      "article-71b34460",
-      "71b34460",
-      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-ta-6b61b0",
-      "hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privi"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-xorg-x11-server-security-update-e4e1d199",
-    "title": "Red Hat Issues Xorg-x11-Server Security Update",
-    "summary": "Red Hat released a security update for the Xorg X11 server on RHEL 8.8 SAP and Telecommunications Update Services, addressing multiple vulnerabilities identified by CVE references. The flaws involve privilege escalation and denial of service, with CVSS scores indicating high severity, and a buffer overflow. Red Hat recommends applying the update immediately to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116537",
-    "publishedAt": "2026-12-16T10:23:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-xorg-x11-server-security-update",
-      "article-e4e1d199",
-      "e4e1d199",
-      "red-hat-issues-xorg-x11-server-security-update-2ef152"
-    ]
-  },
-  {
-    "slug": "startup-firewall-guide-ranks-ten-scalable-2027-opt-78906a28",
-    "title": "Startup Firewall Guide Ranks Ten Scalable 2027 Options",
-    "summary": "A Cyber Security News guide ranks ten leading firewall options for startups in 2027. The analysis notes startups often defer firewall selection until enterprise customer security questionnaires or SOC 2 audits force the issue, and identifies key requirements including low entry cost, simple management without dedicated network engineers, and scalability across growing headcount and offices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-for-startups-2027/",
-    "publishedAt": "2026-12-16T10:22:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "startup-firewall-guide-ranks-ten-scalable-2027-opt",
-      "article-78906a28",
-      "78906a28",
-      "startup-firewall-guide-ranks-ten-scalable-2027-opt-941466",
-      "startup-firewall-guide-ranks-ten-scalable-2027-options"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116534-moderate-openssh-security-update-090cb6b5",
-    "title": "RHSA-2026:116534: Moderate: openssh security update",
-    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116534",
-    "publishedAt": "2026-12-16T10:20:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116534-moderate-openssh-security-update",
-      "article-090cb6b5",
-      "090cb6b5",
-      "rhsa-2026-116534-moderate-openssh-security-update-2ef152"
     ]
   }
 ];
