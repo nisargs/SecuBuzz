@@ -11,6 +11,96 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-important-update-for-php-8-3-5325f0c2",
+    "title": "Red Hat Issues Important Update for php:8.3",
+    "summary": "Red Hat released an Important security update for the php:8.3 module on Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several high-severity flaws, each with a CVSS base score documented in the referenced CVE links, but no active exploitation has been reported. Customers should apply the RHSA-2026:118750 update immediately to ensure protection against the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118750",
+    "publishedAt": "2026-12-18T14:40:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-php-8-3",
+      "article-5325f0c2",
+      "5325f0c2",
+      "red-hat-issues-important-update-for-php-8-3-2ef243"
+    ]
+  },
+  {
+    "slug": "1password-breach-via-stolen-github-token-820ab298",
+    "title": "1Password Breach via Stolen GitHub Token",
+    "summary": "A threat actor exploited a stolen GitHub CLI OAuth token belonging to a 1Password developer to access the company's internal repository. The attacker downloaded sensitive data and injected malicious code, compromising the integrity of 1Password’s codebase and potentially exposing user credentials. 1Password should revoke the compromised token, conduct a full code audit, and enforce multi-factor authentication for all developer accounts.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "publishedAt": "2026-12-18T14:31:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-breach-via-stolen-github-token",
+      "article-820ab298",
+      "820ab298",
+      "1password-breach-via-stolen-github-token-2d4a62"
+    ]
+  },
+  {
+    "slug": "fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c",
+    "title": "FBI Warns of CITA Used by North Korean APT",
+    "summary": "The FBI warned that North Korean group TraderTraitor uses a front called CITA to lure victims into fake job interviews and code-review tests. These staged interactions covertly install malware, enabling the group to conduct blockchain attacks and exfiltrate cryptocurrency. Security teams should verify employment offers, scrutinize code-review requests, and deploy endpoint detection to block the payload.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+    "publishedAt": "2026-12-18T14:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-warns-of-cita-used-by-north-korean-apt",
+      "article-28a6e15c",
+      "28a6e15c",
+      "fbi-warns-of-cita-used-by-north-korean-apt-46847e"
+    ]
+  },
+  {
+    "slug": "deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4",
+    "title": "Deloitte Payroll Breach Exposes SSNs and Bank Data",
+    "summary": "An breach of Deloitte LLP’s payroll system exposed data for 389,450 individuals, including names, Social Security numbers, dates of birth, and bank account details. The incident, reported in a December 15 Texas attorney general filing, indicates a data leakage that could enable identity theft and financial fraud. Persons should monitor accounts, change passwords, and consider credit monitoring services.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
+    "publishedAt": "2026-12-18T14:01:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deloitte-payroll-breach-exposes-ssns-and-bank-data",
+      "article-6d1fe3d4",
+      "6d1fe3d4",
+      "deloitte-payroll-breach-exposes-ssns-and-bank-data-2a4484"
+    ]
+  },
+  {
+    "slug": "g7-urges-more-support-for-smes-amid-rising-attacks-07f1598b",
+    "title": "G7 Urges More Support for SMEs Amid Rising Attacks",
+    "summary": "The G7 Working Group on Cybersecurity highlighted that escalating attacks on small and midsize enterprises threaten supply chains and the broader economy. The advisory notes that SMEs lack sufficient defensive resources, increasing their vulnerability to credential theft, ransomware, and supply-chain compromise. The group recommends expanded federal funding, shared threat intelligence, and targeted training to bolster SME resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "g7-urges-more-support-for-smes-amid-rising-attacks",
+      "article-07f1598b",
+      "07f1598b",
+      "g7-urges-more-support-for-smes-amid-rising-attacks-58efdf"
+    ]
+  },
+  {
     "slug": "servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372",
     "title": "ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches",
     "summary": "ServiceNow AI Platform is affected by multiple undisclosed vulnerabilities across several patch versions, as detailed in advisory AV26-1285. The advisory lists affected releases for Australia, Brazil, and Zurich patches, but does not disclose CVE identifiers or exploit details. Administrators should review the provided links and apply any available updates as soon as they are released.",
@@ -9635,89 +9725,6 @@ export const news: NewsBrief[] = [
       "14c2cea0",
       "chrome-stable-channel-updated-with-236-security-fi-2ef1ac",
       "chrome-stable-channel-updated-with-236-security-fixes"
-    ]
-  },
-  {
-    "slug": "cve-2026-151629-uncontrolled-search-path-element-i-6a45cc3d",
-    "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
-    "summary": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
-    "publishedAt": "2026-12-15T21:25:43.000Z",
-    "cves": [
-      "CVE-2026-151629"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-151629-uncontrolled-search-path-element-i",
-      "article-6a45cc3d",
-      "6a45cc3d",
-      "cve-2026-151629-uncontrolled-search-path-element-i-139e15",
-      "cve-2026-151629-uncontrolled-search-path-element-in-the-upda"
-    ]
-  },
-  {
-    "slug": "cve-2026-151630-improper-preservation-of-per-user-312150b9",
-    "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
-    "summary": "Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-    "publishedAt": "2026-12-15T21:25:30.000Z",
-    "cves": [
-      "CVE-2026-151630"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-151630-improper-preservation-of-per-user",
-      "article-312150b9",
-      "312150b9",
-      "cve-2026-151630-improper-preservation-of-per-user-11ec88",
-      "cve-2026-151630-improper-preservation-of-per-user-storage-pe"
-    ]
-  },
-  {
-    "slug": "loom-for-aws-nine-authorization-and-ssrf-flaws-0aff1b03",
-    "title": "Loom for AWS: Nine Authorization and SSRF Flaws",
-    "summary": "Loom for AWS had nine authorization, authentication, and SSRF flaws that could let attackers bypass access controls and redirect internal requests. The flaws arise from inadequate input validation in request routing, enabling privilege escalation and potential data exfiltration; no public exploit exists. AWS advises upgrading to Loom 1.10.3 or later, which contains the fixes, and reviewing IAM policies for least-privilege.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-    "publishedAt": "2026-12-15T21:25:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "loom-for-aws-nine-authorization-and-ssrf-flaws",
-      "article-0aff1b03",
-      "0aff1b03",
-      "loom-for-aws-nine-authorization-and-ssrf-flaws-13a160"
-    ]
-  },
-  {
-    "slug": "aws-media-resource-manager-auth-bypass-vulnerabili-c8cc61b8",
-    "title": "AWS Media Resource Manager Auth Bypass Vulnerabilities Exposed",
-    "summary": "AWS flagged privilege-escalation flaws in Media Resource Manager pre-1.0.4. CVE-2026-151562 lets authenticated users change profile attributes to gain admin rights, CVE-2026-152803 allows unauthenticated actors to forge Cognito tokens for admin access, and CVE-2026-152804 reveals missing checks in API handlers that could expose workstations. Upgrade to Media Resource Manager 1.0.4 or later and apply patches; no workarounds are documented.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
-    "publishedAt": "2026-12-15T21:24:53.000Z",
-    "cves": [
-      "CVE-2026-151562",
-      "CVE-2026-152803",
-      "CVE-2026-152804"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-media-resource-manager-auth-bypass-vulnerabili",
-      "article-c8cc61b8",
-      "c8cc61b8",
-      "aws-media-resource-manager-auth-bypass-vulnerabili-155639",
-      "aws-media-resource-manager-auth-bypass-vulnerabilities-expos"
     ]
   }
 ];

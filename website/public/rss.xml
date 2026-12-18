@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:47:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Important Update for php:8.3</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-php-8-3-5325f0c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-php-8-3-5325f0c2</guid>
+      <description><![CDATA[Red Hat released an Important security update for the php:8.3 module on Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several high-severity flaws, each with a CVSS base score documented in the referenced CVE links, but no active exploitation has been reported. Customers should apply the RHSA-2026:118750 update immediately to ensure protection against the identified weaknesses.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:40:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118750">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>1Password Breach via Stolen GitHub Token</title>
+      <link>https://secubuzz.com/news/1password-breach-via-stolen-github-token-820ab298</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-via-stolen-github-token-820ab298</guid>
+      <description><![CDATA[A threat actor exploited a stolen GitHub CLI OAuth token belonging to a 1Password developer to access the company's internal repository. The attacker downloaded sensitive data and injected malicious code, compromising the integrity of 1Password’s codebase and potentially exposing user credentials. 1Password should revoke the compromised token, conduct a full code audit, and enforce multi-factor authentication for all developer accounts.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:31:09 GMT</pubDate>
+      <source url="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>FBI Warns of CITA Used by North Korean APT</title>
+      <link>https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</guid>
+      <description><![CDATA[The FBI warned that North Korean group TraderTraitor uses a front called CITA to lure victims into fake job interviews and code-review tests. These staged interactions covertly install malware, enabling the group to conduct blockchain attacks and exfiltrate cryptocurrency. Security teams should verify employment offers, scrutinize code-review requests, and deploy endpoint detection to block the payload.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:20:00 GMT</pubDate>
+      <source url="https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front">The Record</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Deloitte Payroll Breach Exposes SSNs and Bank Data</title>
+      <link>https://secubuzz.com/news/deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4</guid>
+      <description><![CDATA[An breach of Deloitte LLP’s payroll system exposed data for 389,450 individuals, including names, Social Security numbers, dates of birth, and bank account details. The incident, reported in a December 15 Texas attorney general filing, indicates a data leakage that could enable identity theft and financial fraud. Persons should monitor accounts, change passwords, and consider credit monitoring services.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:01:53 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/deloitte-payroll-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>G7 Urges More Support for SMEs Amid Rising Attacks</title>
+      <link>https://secubuzz.com/news/g7-urges-more-support-for-smes-amid-rising-attacks-07f1598b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/g7-urges-more-support-for-smes-amid-rising-attacks-07f1598b</guid>
+      <description><![CDATA[The G7 Working Group on Cybersecurity highlighted that escalating attacks on small and midsize enterprises threaten supply chains and the broader economy. The advisory notes that SMEs lack sufficient defensive resources, increasing their vulnerability to credential theft, ransomware, and supply-chain compromise. The group recommends expanded federal funding, shared threat intelligence, and targeted training to bolster SME resilience.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches</title>
       <link>https://secubuzz.com/news/servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372</link>
@@ -411,51 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 06:30:04 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>1Password Breach via Stolen Developer Token</title>
-      <link>https://secubuzz.com/news/1password-breach-via-stolen-developer-token-7dc600e7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-via-stolen-developer-token-7dc600e7</guid>
-      <description><![CDATA[An attacker used a stolen 1Password developer token to inject unreviewed code into a production service and exfiltrate customer account records. The breach did not compromise encrypted vaults or their keys, and no vault data was accessed. 1Password rolled back the service, disclosed the theft, and is tightening code-review and token-management controls.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:04:58 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Acronis Backup Flaws Exploited in cPanel Attacks</title>
-      <link>https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70</guid>
-      <description><![CDATA[Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM, targeting Linux hosting servers. The vulnerabilities allow attackers to elevate privileges and potentially gain full control over affected systems, requiring only existing low-privileged access. Acronis released a fixed build, 1.9.3.1039, and administrators should upgrade the plugin immediately to mitigate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:00:54 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vendor Risk Controls: Monitoring, Contracts, Access</title>
-      <link>https://secubuzz.com/news/vendor-risk-controls-monitoring-contracts-access-a2fab8d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vendor-risk-controls-monitoring-contracts-access-a2fab8d5</guid>
-      <description><![CDATA[The article outlines three controls to mitigate third-party vendor risk, focusing on monitoring changes, contractual incident notice deadlines, and access management. It highlights that vendor questionnaires capture a single snapshot, while software evolves, underscoring the need for continuous oversight. Security teams should implement real-time monitoring, enforce contractual clauses, and restrict access to reduce exposure.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:00:16 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OT Vulnerabilities Remain Dangerous for Years</title>
-      <link>https://secubuzz.com/news/ot-vulnerabilities-remain-dangerous-for-years-87c5f709</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ot-vulnerabilities-remain-dangerous-for-years-87c5f709</guid>
-      <description><![CDATA[Industrial operators risk prolonged exposure as OT vulnerabilities can remain exploitable for years. Cyolo's review of U.S. data found new flaws exploited within days of disclosure, while others were flagged years later. The findings highlight the urgency of rapid patching and continuous monitoring to mitigate critical ongoing long-term exploitation risks.]]></description>
-      <pubDate>Fri, 18 Dec 2026 05:30:07 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ServiceNow Issues Patch for CVE-2026-138442, Unauthenticated RCE in AI Platform</title>
-      <link>https://secubuzz.com/news/servicenow-issues-patch-for-cve-2026-138442-unauth-a1a3e5d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-issues-patch-for-cve-2026-138442-unauth-a1a3e5d3</guid>
-      <description><![CDATA[ServiceNow disclosed CVE-2026-138442, a flaw in its AI Platform that allows unauthenticated attackers to execute arbitrary code on affected instances. The vulnerability, rated CVSS 9.3, bypasses authentication checks and sandbox restrictions, enabling remote code execution without credentials. ServiceNow released patches for hosted, partner, and self-hosted instances; administrators must apply them immediately to mitigate exploitation.]]></description>
-      <pubDate>Fri, 18 Dec 2026 05:21:43 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
