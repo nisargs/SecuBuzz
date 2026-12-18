@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:46:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:22:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS Exploits Single HTTP Request for SYSTEM Access</title>
+      <link>https://secubuzz.com/news/nemesiis-exploits-single-http-request-for-system-a-1dcbb896</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-single-http-request-for-system-a-1dcbb896</guid>
+      <description><![CDATA[NemesIIS lets attackers inject ASP.NET code via a single unauthenticated HTTP request against vulnerable web servers. The flaw grants attackers access to machine keys, deploys web shells, and escalates privileges to SYSTEM, enabling full control over the compromised host. Administrators should patch affected IIS installations, restrict anonymous access, and monitor for anomalous code execution or unauthorized key usage.]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:08:45 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/">SentinelOne</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Adding Custom CodeQL Queries to Code Scanning</title>
+      <link>https://secubuzz.com/news/adding-custom-codeql-queries-to-code-scanning-8044a967</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adding-custom-codeql-queries-to-code-scanning-8044a967</guid>
+      <description><![CDATA[GitHub provides instructions for configuring advanced settings to incorporate custom CodeQL queries into its code scanning workflow. The guide covers selecting query packs, modifying query parameters, and validating results to enhance security analysis coverage. Developers should follow the steps to extend scanning capabilities, ensuring custom queries are properly integrated and maintained.]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
     <item>
       <title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
       <link>https://secubuzz.com/news/british-tax-agency-was-hacked-and-never-told-8-5-m-b6bd4f18</link>
@@ -62,6 +80,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Fake Atlantic Council Portal Delivers Backdoors to Mac, Windows</title>
+      <link>https://secubuzz.com/news/fake-atlantic-council-portal-delivers-backdoors-to-406dddd1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-atlantic-council-portal-delivers-backdoors-to-406dddd1</guid>
+      <description><![CDATA[Hackers deployed a counterfeit Atlantic Council meeting portal to deliver malicious backdoors to Mac and Windows systems. The operation, named RandApp, also spoofed a CBS News site with a fake guest invitation form, using social engineering to prompt malware downloads. Security teams should verify meeting URLs, block malicious domains, and run anti-malware scans to detect and remove the backdoors.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:26:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-atlantic-council-meetings/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>FBI Warns of CITA Used by North Korean APT</title>
       <link>https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c</guid>
@@ -87,6 +114,15 @@
       <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Node.js Vulnerability in JSON.parse Fixed in 26.15.1</title>
+      <link>https://secubuzz.com/news/node-js-vulnerability-in-json-parse-fixed-in-26-15-8bcb1191</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/node-js-vulnerability-in-json-parse-fixed-in-26-15-8bcb1191</guid>
+      <description><![CDATA[Node.js versions prior to 26.15.1 and 27.0.0-alpha.0.4.0 contain a critical vulnerability affecting JSON.parse functionality. The flaw allows attackers to execute arbitrary code during JSON parsing, potentially leading to remote code execution on affected servers. Users should upgrade to Node.js 26.15.1 or later, and apply any additional patches released by the Node.js security team.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:56:34 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat released a kernel update for RHEL 9.6 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
       <pubDate>Fri, 18 Dec 2026 07:52:27 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118675">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat kernel update for RHEL 10.0 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 10.0 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:48:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118673">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:26:34 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118676">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 8.8 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.8 Update Services for SAP Solutions and Telecommunications, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could enable local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:05:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118678">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Helm Releases PHP Update for RHEL7 ELS</title>
-      <link>https://secubuzz.com/news/red-helm-releases-php-update-for-rhel7-els-0e57422c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-helm-releases-php-update-for-rhel7-els-0e57422c</guid>
-      <description><![CDATA[Red Helm released a PHP security update for RHEL7 Extended Lifecycle Support, fixing multiple vulnerabilities that could enable remote code execution or privilege escalation. The advisory cites multiple CVEs with CVSS scores, but no single CVE ID is highlighted. Apply the patch immediately and restart PHP services per Red Helm guidance.]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:04:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118672">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

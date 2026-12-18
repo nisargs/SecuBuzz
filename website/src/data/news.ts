@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-exploits-single-http-request-for-system-a-1dcbb896",
+    "title": "NemesIIS Exploits Single HTTP Request for SYSTEM Access",
+    "summary": "NemesIIS lets attackers inject ASP.NET code via a single unauthenticated HTTP request against vulnerable web servers. The flaw grants attackers access to machine keys, deploys web shells, and escalates privileges to SYSTEM, enabling full control over the compromised host. Administrators should patch affected IIS installations, restrict anonymous access, and monitor for anomalous code execution or unauthorized key usage.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
+    "publishedAt": "2026-12-18T16:08:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploits-single-http-request-for-system-a",
+      "article-1dcbb896",
+      "1dcbb896",
+      "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
+      "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "adding-custom-codeql-queries-to-code-scanning-8044a967",
+    "title": "Adding Custom CodeQL Queries to Code Scanning",
+    "summary": "GitHub provides instructions for configuring advanced settings to incorporate custom CodeQL queries into its code scanning workflow. The guide covers selecting query packs, modifying query parameters, and validating results to enhance security analysis coverage. Developers should follow the steps to extend scanning capabilities, ensuring custom queries are properly integrated and maintained.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adding-custom-codeql-queries-to-code-scanning",
+      "article-8044a967",
+      "8044a967",
+      "adding-custom-codeql-queries-to-code-scanning-3156b1"
+    ]
+  },
+  {
     "slug": "british-tax-agency-was-hacked-and-never-told-8-5-m-b6bd4f18",
     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
     "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 - an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
@@ -124,6 +161,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fake-atlantic-council-portal-delivers-backdoors-to-406dddd1",
+    "title": "Fake Atlantic Council Portal Delivers Backdoors to Mac, Windows",
+    "summary": "Hackers deployed a counterfeit Atlantic Council meeting portal to deliver malicious backdoors to Mac and Windows systems. The operation, named RandApp, also spoofed a CBS News site with a fake guest invitation form, using social engineering to prompt malware downloads. Security teams should verify meeting URLs, block malicious domains, and run anti-malware scans to detect and remove the backdoors.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
+    "publishedAt": "2026-12-18T14:26:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-atlantic-council-portal-delivers-backdoors-to",
+      "article-406dddd1",
+      "406dddd1",
+      "fake-atlantic-council-portal-delivers-backdoors-to-aa0ae9",
+      "fake-atlantic-council-portal-delivers-backdoors-to-mac-windo"
+    ]
+  },
+  {
     "slug": "fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c",
     "title": "FBI Warns of CITA Used by North Korean APT",
     "summary": "The FBI warned that North Korean group TraderTraitor uses a front called CITA to lure victims into fake job interviews and code-review tests. These staged interactions covertly install malware, enabling the group to conduct blockchain attacks and exfiltrate cryptocurrency. Security teams should verify employment offers, scrutinize code-review requests, and deploy endpoint detection to block the payload.",
@@ -175,6 +231,25 @@ export const news: NewsBrief[] = [
       "article-07f1598b",
       "07f1598b",
       "g7-urges-more-support-for-smes-amid-rising-attacks-58efdf"
+    ]
+  },
+  {
+    "slug": "node-js-vulnerability-in-json-parse-fixed-in-26-15-8bcb1191",
+    "title": "Node.js Vulnerability in JSON.parse Fixed in 26.15.1",
+    "summary": "Node.js versions prior to 26.15.1 and 27.0.0-alpha.0.4.0 contain a critical vulnerability affecting JSON.parse functionality. The flaw allows attackers to execute arbitrary code during JSON parsing, potentially leading to remote code execution on affected servers. Users should upgrade to Node.js 26.15.1 or later, and apply any additional patches released by the Node.js security team.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+    "publishedAt": "2026-12-18T13:56:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-vulnerability-in-json-parse-fixed-in-26-15",
+      "article-8bcb1191",
+      "8bcb1191",
+      "node-js-vulnerability-in-json-parse-fixed-in-26-15-0bdd0f",
+      "node-js-vulnerability-in-json-parse-fixed-in-26-15-1"
     ]
   },
   {
@@ -9638,80 +9713,6 @@ export const news: NewsBrief[] = [
       "article-ef099252",
       "ef099252",
       "the-apple-security-update-review-for-december-2026-3f3206"
-    ]
-  },
-  {
-    "slug": "kryptos-logic-linked-to-intellexa-spyware-be660520",
-    "title": "Kryptos Logic Linked to Intellexa Spyware",
-    "summary": "New research shows Kryptos Logic, the firm that helped curb WannaCry, developed several spyware exploits such as DarkSword, and has ties to Intellexa, expanding a covert spyware ecosystem. The exploits target Windows and Linux systems, leveraging zero-day vulnerabilities to install persistent monitoring tools. Security teams should monitor for DarkSword signatures and apply vendor patches for affected components.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-    "publishedAt": "2026-12-15T22:27:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kryptos-logic-linked-to-intellexa-spyware",
-      "article-be660520",
-      "be660520",
-      "kryptos-logic-linked-to-intellexa-spyware-177b37"
-    ]
-  },
-  {
-    "slug": "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea-aa721b85",
-    "title": "IBM Accelerates PQC Roadmap Amid AI-Discovered Weaknesses",
-    "summary": "IBM has revised its post-quantum cryptography migration plan after AI-driven analyses uncovered weaknesses in current PQC algorithms. The update prioritizes accelerated development of identity, digital signature, and public/private key solutions to mitigate the identified cryptographic gaps. IBM recommends reviewing its PQC roadmap and implementing interim mitigations until new standards are finalized.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-    "publishedAt": "2026-12-15T22:23:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea",
-      "article-aa721b85",
-      "aa721b85",
-      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-wea-cf93fd",
-      "ibm-accelerates-pqc-roadmap-amid-ai-discovered-weaknesses"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115963-important-red-hat-ansible-automat-6ab2d1bd",
-    "title": "RHSA-2026:115963: Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update",
-    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.7 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115963",
-    "publishedAt": "2026-12-15T22:12:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115963-important-red-hat-ansible-automat",
-      "article-6ab2d1bd",
-      "6ab2d1bd",
-      "rhsa-2026-115963-important-red-hat-ansible-automat-2ef0ed",
-      "rhsa-2026-115963-important-red-hat-ansible-automation-platfo"
-    ]
-  },
-  {
-    "slug": "artex-like-framework-drives-rapid-credential-theft-aea18a2e",
-    "title": "Artex-Like Framework Drives Rapid Credential Theft",
-    "summary": "Attackers leveraged an Artex-like offensive framework to rapidly inject credential-stealing malware into German engine diagnostics supply chains. The malware was revised and redistributed seven times in under two hours, compromising credentials across hundreds of organizations. Immediate patching of affected diagnostics software and credential rotation are required to mitigate further compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-    "publishedAt": "2026-12-15T22:06:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-like-framework-drives-rapid-credential-theft",
-      "article-aea18a2e",
-      "aea18a2e",
-      "artex-like-framework-drives-rapid-credential-theft-4ae875"
     ]
   }
 ];
