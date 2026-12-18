@@ -10731,5 +10731,11 @@
   "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
   "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
   "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-  "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+  "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+  "https://access.redhat.com/errata/RHSA-2026:118854",
+  "https://access.redhat.com/errata/RHSA-2026:118855",
+  "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+  "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+  "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html",
+  "https://www.huntress.com/blog/2026-rapid-response-rewind"
 ]

@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-61657",
+    "cveID": "CVE-2026-61657",
+    "slug": "cve-2026-61657",
+    "vendor": "Java (Maven)",
+    "product": "io.github.ndsev:zserio-runtime",
+    "name": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+    "dateAdded": "2026-12-18",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-789",
+    "ransomware": false,
+    "description": "The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in Array.read() is gated on arrayTraits.isBitSizeOfConstant(), which returns false for variable-size element types including strings and complex structs.",
+    "requiredAction": "Upgrade io.github.ndsev:zserio-runtime to version 2.18.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61657"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-w2xj-4v44-6rqr",
     "cveID": "GHSA-w2xj-4v44-6rqr",
     "slug": "ghsa-w2xj-4v44-6rqr",
@@ -168,6 +195,33 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59872"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-143945",
+    "cveID": "CVE-2026-143945",
+    "slug": "cve-2026-143945",
+    "vendor": "npm",
+    "product": "node",
+    "name": "Node.js: V8's JSON parser has a use-after-free",
+    "dateAdded": "2026-12-17",
+    "dueDate": "",
+    "cvss": 9.8,
+    "severity": "Critical",
+    "cwe": "CWE-416",
+    "ransomware": false,
+    "description": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory.",
+    "requiredAction": "Upgrade node to version 26.15.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
       }
     ],
     "source": "GITHUB"
@@ -1819,56 +1873,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149199"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-g5c8-w9fp-h5vm",
-    "cveID": "GHSA-g5c8-w9fp-h5vm",
-    "slug": "ghsa-g5c8-w9fp-h5vm",
-    "vendor": "npm",
-    "product": "convex-helpers",
-    "name": "convex-helpers stream and paginator cursors can bypass index range constraints",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "In convex-helpers before 0.1.127, the paginate() method of the stream helper (convex-helpers/server/stream) and the paginator helper (convex-helpers/server/pagination) may not validate the cursor / endCursor it receives against the index range the query was declared with.",
-    "requiredAction": "Upgrade convex-helpers to version 0.1.127 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77566",
-    "cveID": "CVE-2026-77566",
-    "slug": "cve-2026-77566",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-285",
-    "ransomware": false,
-    "description": "The webhook update and delete operations resolve the target webhook integration solely by its identifier and never verify that it belongs to the organization in the request path. An authenticated user who is only an administrator of their own organization can therefore modify or delete webhook integrations belonging to any other organization, given knowledge of the target webhook's UUID.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77566"
       }
     ],
     "source": "GITHUB"

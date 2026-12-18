@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed",
+    "title": "RHSA-2026:118854: Important: php:7.4 security update",
+    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118854",
+    "publishedAt": "2026-12-18T19:33:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118854-important-php-7-4-security-update",
+      "article-db3fe8ed",
+      "db3fe8ed",
+      "rhsa-2026-118854-important-php-7-4-security-update-2ef246"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1",
+    "title": "RHSA-2026:118855: Important: php:7.4 security update",
+    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118855",
+    "publishedAt": "2026-12-18T19:33:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118855-important-php-7-4-security-update",
+      "article-4ecc75b1",
+      "4ecc75b1",
+      "rhsa-2026-118855-important-php-7-4-security-update-2ef246"
+    ]
+  },
+  {
+    "slug": "spring-components-vulnerability-affects-multiple-v-e905a724",
+    "title": "Spring Components Vulnerability Affects Multiple Versions",
+    "summary": "A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+    "publishedAt": "2026-12-18T18:53:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "spring-components-vulnerability-affects-multiple-v",
+      "article-e905a724",
+      "e905a724",
+      "spring-components-vulnerability-affects-multiple-v-7742fa",
+      "spring-components-vulnerability-affects-multiple-versions"
+    ]
+  },
+  {
     "slug": "italy-bans-social-media-for-children-under-13-34148ff4",
     "title": "Italy Bans Social Media for Children Under 13",
     "summary": "Italy enacted a law banning social media access for users under 13, aligning with Turkey, Australia, Indonesia, and Malaysia. The regulation prohibits platforms from allowing minors to create accounts or view content, requiring age verification and parental consent. Tech firms must update their age-verification processes and adjust terms of service to comply with the new law.",
@@ -404,6 +459,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ownership-time-metric-delays-risk-reduction-2b99dd82",
+    "title": "Ownership Time Metric Delays Risk Reduction",
+    "summary": "An article discusses how lack of reporting time to ownership delays risk reduction across teams. The piece emphasizes building a metric to track ownership time, enabling clearer accountability. It recommends that organizations implement processes to capture, analyze, and act on ownership timelines, thereby accelerating risk mitigation and reducing delays across projects.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ownership-time-metric-delays-risk-reduction",
+      "article-2b99dd82",
+      "2b99dd82",
+      "ownership-time-metric-delays-risk-reduction-2b6ef0"
+    ]
+  },
+  {
     "slug": "hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011",
     "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
     "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents.",
@@ -552,6 +625,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-dev-162-released-for-android-12334a11",
+    "title": "Chrome Dev 162 Released for Android",
+    "summary": "Google released Chrome Dev 162 (162.0.8222.0) for Android, now available on Google Play. The update includes new features and changes listed in the Git log, with details on web platform updates provided via the Chromium blog. Users are encouraged to file bugs if issues arise, and the release notes are accessible through the Chrome Release Team's documentation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html",
+    "publishedAt": "2026-12-18T14:13:32.110Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-162-released-for-android",
+      "article-12334a11",
+      "12334a11",
+      "chrome-dev-162-released-for-android-319dfc"
+    ]
+  },
+  {
     "slug": "deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4",
     "title": "Deloitte Payroll Breach Exposes SSNs and Bank Data",
     "summary": "An breach of Deloitte LLP’s payroll system exposed data for 389,450 individuals, including names, Social Security numbers, dates of birth, and bank account details. The incident, reported in a December 15 Texas attorney general filing, indicates a data leakage that could enable identity theft and financial fraud. Persons should monitor accounts, change passwords, and consider credit monitoring services.",
@@ -567,6 +658,24 @@ export const news: NewsBrief[] = [
       "article-6d1fe3d4",
       "6d1fe3d4",
       "deloitte-payroll-breach-exposes-ssns-and-bank-data-2a4484"
+    ]
+  },
+  {
+    "slug": "huntress-2026-rapid-response-recap-2a1c2d5b",
+    "title": "Huntress 2026 Rapid Response Recap",
+    "summary": "Huntress publishes a recap of its 2026 Rapid Response operations, highlighting the year's most significant incidents. The article outlines the response methodology, lessons learned, and strategic predictions for 2027, offering insights into evolving threat landscapes. It serves as a knowledge base for security teams to refine incident handling and preparedness strategies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-2026-rapid-response-recap",
+      "article-2a1c2d5b",
+      "2a1c2d5b",
+      "huntress-2026-rapid-response-recap-fca7d8"
     ]
   },
   {
@@ -9599,126 +9708,6 @@ export const news: NewsBrief[] = [
       "article-c57f91d1",
       "c57f91d1",
       "red-hat-releases-postgresql16-security-update-2ef14f"
-    ]
-  },
-  {
-    "slug": "24-year-old-oracle24shell-database-flaw-lets-attac-046fec69",
-    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-    "publishedAt": "2026-12-16T06:26:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "24-year-old-oracle24shell-database-flaw-lets-attac",
-      "article-046fec69",
-      "046fec69",
-      "24-year-old-oracle24shell-database-flaw-lets-attac-5f3022",
-      "24-year-old-oracle24shell-database-flaw-lets-attackers-run-s"
-    ]
-  },
-  {
-    "slug": "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-30794728",
-    "title": "OpenAI GPT-6 Executes RCE on NGINX HTTP/2 Vulnerability",
-    "summary": "OpenAI’s GPT-6 Cyber model achieved remote code execution against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. The flaw evaded a conventional exploit under identical conditions, revealing a zero-day-like vulnerability that could enable arbitrary code execution. No patch is yet available; defenders should update NGINX to the latest release or apply interim mitigations.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/",
-    "publishedAt": "2026-12-16T06:14:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab",
-      "article-30794728",
-      "30794728",
-      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerab-4fc881",
-      "openai-gpt-6-executes-rce-on-nginx-http-2-vulnerability"
-    ]
-  },
-  {
-    "slug": "cisa-flags-vmware-vcenter-onlyoffice-exploits-748019d4",
-    "title": "CISA Flags VMware vCenter, ONLYOFFICE Exploits",
-    "summary": "CISA added VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The vCenter flaw (CVE-2026-123903, CVSS 9.8) permits improper authentication, enabling attackers to gain unauthorized administrative access. VMware has released a patch; administrators should apply the update immediately and verify authentication controls and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "publishedAt": "2026-12-16T05:46:48.000Z",
-    "cves": [
-      "CVE-2026-123903"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-flags-vmware-vcenter-onlyoffice-exploits",
-      "article-748019d4",
-      "748019d4",
-      "cisa-flags-vmware-vcenter-onlyoffice-exploits-6f589b"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141717-use-after-free-vulnerabil-276e61ab",
-    "title": "Chromium CVE-2026-141717 Use-After-Free Vulnerability",
-    "summary": "Chromium's rendering engine contains a use-after-free flaw, identified as CVE-2026-141717, that could allow attackers to execute arbitrary code. The vulnerability arises when memory is freed before all references are cleared, potentially leading to memory corruption. Microsoft has not released a patch yet; users should monitor Chromium updates and apply any future security releases promptly.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
-    "publishedAt": "2026-12-16T05:34:54.000Z",
-    "cves": [
-      "CVE-2026-141717"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141717-use-after-free-vulnerabil",
-      "article-276e61ab",
-      "276e61ab",
-      "chromium-cve-2026-141717-use-after-free-vulnerabil-1fc1f5",
-      "chromium-cve-2026-141717-use-after-free-vulnerability"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141685-use-after-free-vulnerabil-e7b1680f",
-    "title": "Chromium CVE-2026-141685 Use-After-Free Vulnerability",
-    "summary": "Chromium's rendering engine includes a use-after-free flaw, CVE-2026-141685, that may enable arbitrary code execution in the wild. The defect occurs when a freed memory block is accessed again, leading to potential memory corruption. No patch has been released; users should keep Chromium up to date and apply forthcoming security updates.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
-    "publishedAt": "2026-12-16T05:34:48.000Z",
-    "cves": [
-      "CVE-2026-141685"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141685-use-after-free-vulnerabil",
-      "article-e7b1680f",
-      "e7b1680f",
-      "chromium-cve-2026-141685-use-after-free-vulnerabil-1fc1f8",
-      "chromium-cve-2026-141685-use-after-free-vulnerability"
-    ]
-  },
-  {
-    "slug": "chromium-use-after-free-cve-2026-141683-85715470",
-    "title": "Chromium Use-After-Free CVE-2026-141683",
-    "summary": "A use-after-free flaw in Chromium enables memory corruption during rendering of malicious content. The vulnerability, identified as CVE-2026-141683, could lead to arbitrary code execution if exploited, though no public proof-of-concept has been released. Microsoft Edge and Google Chrome have issued patches; users should update to the latest release or apply the vendor's advisory.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
-    "publishedAt": "2026-12-16T05:34:43.000Z",
-    "cves": [
-      "CVE-2026-141683"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-use-after-free-cve-2026-141683",
-      "article-85715470",
-      "85715470",
-      "chromium-use-after-free-cve-2026-141683-1fc1f8"
     ]
   }
 ];

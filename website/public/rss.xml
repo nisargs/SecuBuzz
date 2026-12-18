@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:45:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:45:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:118854: Important: php:7.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed</guid>
+      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:33:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118854">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118855: Important: php:7.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1</guid>
+      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:33:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118855">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Spring Components Vulnerability Affects Multiple Versions</title>
+      <link>https://secubuzz.com/news/spring-components-vulnerability-affects-multiple-v-e905a724</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/spring-components-vulnerability-affects-multiple-v-e905a724</guid>
+      <description><![CDATA[A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:53:07 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Italy Bans Social Media for Children Under 13</title>
       <link>https://secubuzz.com/news/italy-bans-social-media-for-children-under-13-34148ff4</link>
@@ -197,6 +224,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Ownership Time Metric Delays Risk Reduction</title>
+      <link>https://secubuzz.com/news/ownership-time-metric-delays-risk-reduction-2b99dd82</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ownership-time-metric-delays-risk-reduction-2b99dd82</guid>
+      <description><![CDATA[An article discusses how lack of reporting time to ownership delays risk reduction across teams. The piece emphasizes building a metric to track ownership time, enabling clearer accountability. It recommends that organizations implement processes to capture, analyze, and act on ownership timelines, thereby accelerating risk mitigation and reducing delays across projects.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials</title>
       <link>https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</guid>
@@ -269,6 +305,15 @@
       <category>Nation State</category>
     </item>
     <item>
+      <title>Chrome Dev 162 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-dev-162-released-for-android-12334a11</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-162-released-for-android-12334a11</guid>
+      <description><![CDATA[Google released Chrome Dev 162 (162.0.8222.0) for Android, now available on Google Play. The update includes new features and changes listed in the Git log, with details on web platform updates provided via the Chromium blog. Users are encouraged to file bugs if issues arise, and the release notes are accessible through the Chrome Release Team's documentation.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:13:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Deloitte Payroll Breach Exposes SSNs and Bank Data</title>
       <link>https://secubuzz.com/news/deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4</guid>
@@ -276,6 +321,15 @@
       <pubDate>Fri, 18 Dec 2026 14:01:53 GMT</pubDate>
       <source url="https://cybersecuritynews.com/deloitte-payroll-data-breach/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Huntress 2026 Rapid Response Recap</title>
+      <link>https://secubuzz.com/news/huntress-2026-rapid-response-recap-2a1c2d5b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-2026-rapid-response-recap-2a1c2d5b</guid>
+      <description><![CDATA[Huntress publishes a recap of its 2026 Rapid Response operations, highlighting the year's most significant incidents. The article outlines the response methodology, lessons learned, and strategic predictions for 2027, offering insights into evolving threat landscapes. It serves as a knowledge base for security teams to refine incident handling and preparedness strategies.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/2026-rapid-response-rewind">Huntress</source>
+      <category>General</category>
     </item>
     <item>
       <title>G7 Urges More Support for SMEs Amid Rising Attacks</title>
@@ -402,60 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 11:13:35 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Persona Adds Voice Attestation to Counter Phishing</title>
-      <link>https://secubuzz.com/news/persona-adds-voice-attestation-to-counter-phishing-95e4faf8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/persona-adds-voice-attestation-to-counter-phishing-95e4faf8</guid>
-      <description><![CDATA[Persona has launched automated Voice Attestation, a spoken authorization feature that builds on its existing identity verification and liveness detection. During a short video selfie, users recite randomized digits and confirm the action, allowing businesses to verify presence and intent before proceeding. This capability helps detect phishing and injection attempts, giving users a chance to spot scams before authorization.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:05:52 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Drupal JSON:API Data Leak Exploited via CVE-2026-154269</title>
-      <link>https://secubuzz.com/news/drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add</guid>
-      <description><![CDATA[Drupal’s JSON:API module is compromised by CVE-2026-154269, enabling unauthenticated attackers to read restricted data. The flaw bypasses authentication checks, exposing sensitive content such as user profiles and configuration files without requiring credentials. Drupal maintainers have issued a patch; site administrators should update to the latest release and restrict API access.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:04:15 GMT</pubDate>
-      <source url="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Offers Free PQC Readiness Review</title>
-      <link>https://secubuzz.com/news/red-hat-offers-free-pqc-readiness-review-5f5d0430</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-offers-free-pqc-readiness-review-5f5d0430</guid>
-      <description><![CDATA[Red Hat offers a free global PQC Readiness Review to help enterprises evaluate their infrastructure for quantum-ready security. The engagement identifies PQC gaps, outlines a migration path, and addresses the “harvest-now, decrypt-later” threat that lets adversaries capture encrypted traffic for future decryption. Organizations should book the free review to plan quantum-resistant controls before quantum computers become operational.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:56:09 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Russian Cybercriminal Sentenced for SCADA Attack Funding</title>
-      <link>https://secubuzz.com/news/russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d</guid>
-      <description><![CDATA[Artem Vladimirovich Revenskii, a Russian cybercriminal, paid a state-backed group to breach SCADA systems at oil and gas sites and attempted to sell the attack to buyers. He pleaded guilty in May to wire-fraud conspiracy and is serving a 100-month U.S. federal prison sentence. The case underscores legal risks for those enabling industrial sabotage and the need for supply-chain vigilance.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:55:29 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fiorano Launches AI Shield to Block Malicious Requests</title>
-      <link>https://secubuzz.com/news/fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324</guid>
-      <description><![CDATA[Fiorano Software announced Fiorano AI Shield, an on-premise AI cybersecurity product that sits beside API gateways, AI agents, and applications. It blocks prompt injection, jailbreaks, data leakage, suspicious logins, and covers the full OWASP Top 10, including injection and XSS. Deploying the shield alongside existing gateways adds a defensive layer that stops malicious requests before they reach critical business systems.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:49:58 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ironscales blocks prompt injection attacks before AI assistants read emails</title>
-      <link>https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</guid>
-      <description><![CDATA[Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:29:51 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
