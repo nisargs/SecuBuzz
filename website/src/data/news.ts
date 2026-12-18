@@ -11,6 +11,120 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372",
+    "title": "ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches",
+    "summary": "ServiceNow AI Platform is affected by multiple undisclosed vulnerabilities across several patch versions, as detailed in advisory AV26-1285. The advisory lists affected releases for Australia, Brazil, and Zurich patches, but does not disclose CVE identifiers or exploit details. Administrators should review the provided links and apply any available updates as soon as they are released.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+    "publishedAt": "2026-12-18T13:21:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "servicenow-ai-platform-vulnerabilities-pushed-in-m",
+      "article-db025372",
+      "db025372",
+      "servicenow-ai-platform-vulnerabilities-pushed-in-m-6496ee",
+      "servicenow-ai-platform-vulnerabilities-pushed-in-multiple-pa"
+    ]
+  },
+  {
+    "slug": "progress-flowmon-vulnerability-cve-2026-142106-pus-f49108a3",
+    "title": "Progress Flowmon Vulnerability CVE-2026-142106 Pushed in Advisory",
+    "summary": "Progress Software Flowmon is impacted by CVE-2026-142106, as noted in advisory AV26-1284. The vulnerability affects Flowmon versions prior to 12.5.12, 13.0.17, and 13.1.6, but the advisory does not disclose a CVSS score or exploit status. Users should review the provided links and apply any available updates to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+    "publishedAt": "2026-12-18T13:17:59.000Z",
+    "cves": [
+      "CVE-2026-142106"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "progress-flowmon-vulnerability-cve-2026-142106-pus",
+      "article-f49108a3",
+      "f49108a3",
+      "progress-flowmon-vulnerability-cve-2026-142106-pus-1ddd48",
+      "progress-flowmon-vulnerability-cve-2026-142106-pushed-in-adv"
+    ]
+  },
+  {
+    "slug": "barracuda-esg-root-access-exploit-cve-2026-151754-832a8881",
+    "title": "Barracuda ESG Root Access Exploit (CVE-2026-151754)",
+    "summary": "Unauthenticated attackers exploited CVE-2026-151754 to execute commands on Barracuda Email Security Gateway appliances via log file manipulation. The flaw, rated CVSS 9.2, allows full root takeover and log deletion, and has been actively used in the wild on a limited number of devices. Barracuda released a patch on Wednesday; administrators should apply the update immediately to prevent further exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+    "publishedAt": "2026-12-18T13:02:58.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-esg-root-access-exploit-cve-2026-151754",
+      "article-832a8881",
+      "832a8881",
+      "barracuda-esg-root-access-exploit-cve-2026-151754-60d82f"
+    ]
+  },
+  {
+    "slug": "microsoft-scan-unleashes-azure-storage-outage-bd18b854",
+    "title": "Microsoft Scan Unleashes Azure Storage Outage",
+    "summary": "An internal Microsoft security scan triggered a dormant Host Agent bug that disabled Azure Storage servers across multiple regions. The flaw allowed unauthorized manipulation of storage service configuration, leading to a denial of service that persisted until the bug was patched. Microsoft released an emergency patch and advised customers to apply the update immediately to restore service availability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "publishedAt": "2026-12-18T12:53:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-scan-unleashes-azure-storage-outage",
+      "article-bd18b854",
+      "bd18b854",
+      "microsoft-scan-unleashes-azure-storage-outage-46ff7e"
+    ]
+  },
+  {
+    "slug": "palo-alto-secures-clutch-deal-for-ai-protection-f956a512",
+    "title": "Palo Alto Secures Clutch Deal for AI Protection",
+    "summary": "Palo Alto Networks announced the acquisition of Clutch Security, integrating its AI agent discovery and identity protection into the Prisma AIRS and Idira platforms. The deal, valued at approximately $500 million, aims to enhance automated threat detection across cloud and on-premises environments. Palo Alto will roll out the combined capabilities in the coming months, with no immediate security impact reported.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+    "publishedAt": "2026-12-18T12:20:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-secures-clutch-deal-for-ai-protection",
+      "article-f956a512",
+      "f956a512",
+      "palo-alto-secures-clutch-deal-for-ai-protection-314e34"
+    ]
+  },
+  {
+    "slug": "litellm-proxy-flaws-permit-admin-takeover-946ee5ce",
+    "title": "LiteLLM Proxy Flaws Permit Admin Takeover",
+    "summary": "Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets. The vulnerabilities enable attackers to steal AI provider API keys and the gateway’s master key, potentially compromising downstream services. Maintain developers should apply the latest patch, disable unused administrative interfaces, and rotate all exposed keys immediately.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "publishedAt": "2026-12-18T12:02:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "litellm-proxy-flaws-permit-admin-takeover",
+      "article-946ee5ce",
+      "946ee5ce",
+      "litellm-proxy-flaws-permit-admin-takeover-2758cc"
+    ]
+  },
+  {
     "slug": "ai-reconstructs-shredded-documents-in-minutes-50612564",
     "title": "AI Reconstructs Shredded Documents in Minutes",
     "summary": "An AI model, 6.3 Astra, can reconstruct shredded documents from overhead scans, fully recovering four cross-cut shredded files in 20 minutes. The method disperses shreds in a clear box, captures thousands of strobe-light photos, and uses a neural network to assemble fragments without prior context.",
@@ -67,6 +181,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "validate-ai-guardrails-with-real-prompt-injection-19d5bd09",
+    "title": "Validate AI Guardrails with Real Prompt Injection Tests",
+    "summary": "Security teams test firewalls, EDR, and email gateways on a schedule, but AI application controls often remain unverified. Many AI guardrails are configured but not exercised against real prompt injection or jailbreak attacks, leaving gaps in protection. Regularly validate AI guardrails by simulating real attacks to ensure controls effectively block malicious prompts and prevent data leakage.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "publishedAt": "2026-12-18T11:25:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "validate-ai-guardrails-with-real-prompt-injection",
+      "article-19d5bd09",
+      "19d5bd09",
+      "validate-ai-guardrails-with-real-prompt-injection-48141d",
+      "validate-ai-guardrails-with-real-prompt-injection-tests"
+    ]
+  },
+  {
     "slug": "barracuda-esg-command-injection-exploited-in-zero-1a12da58",
     "title": "Barracuda ESG Command Injection Exploited in Zero-Day Attacks",
     "summary": "Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.",
@@ -83,6 +216,24 @@ export const news: NewsBrief[] = [
       "1a12da58",
       "barracuda-esg-command-injection-exploited-in-zero-1c4bd4",
       "barracuda-esg-command-injection-exploited-in-zero-day-attack"
+    ]
+  },
+  {
+    "slug": "apache-traffic-server-receives-39-security-patches-7963e492",
+    "title": "Apache Traffic Server Receives 39 Security Patches",
+    "summary": "Apache Software Foundation released patches for 39 vulnerabilities in Apache Traffic Server, including two critical flaws with CVSS 10.0. The high-severity bugs allow attackers to bypass proxy request filtering and, in some 10.2.x configurations, evade IP-based access controls. Administrators should upgrade to versions 9.2.17 or 10.2.2 to eliminate the vulnerabilities and disable any legacy proxy features.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "publishedAt": "2026-12-18T11:13:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-traffic-server-receives-39-security-patches",
+      "article-7963e492",
+      "7963e492",
+      "apache-traffic-server-receives-39-security-patches-75bb3a"
     ]
   },
   {
@@ -162,6 +313,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324",
+    "title": "Fiorano Launches AI Shield to Block Malicious Requests",
+    "summary": "Fiorano Software announced Fiorano AI Shield, an on-premise AI cybersecurity product that sits beside API gateways, AI agents, and applications. It blocks prompt injection, jailbreaks, data leakage, suspicious logins, and covers the full OWASP Top 10, including injection and XSS. Deploying the shield alongside existing gateways adds a defensive layer that stops malicious requests before they reach critical business systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
+    "publishedAt": "2026-12-18T10:49:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fiorano-launches-ai-shield-to-block-malicious-requ",
+      "article-aaebd324",
+      "aaebd324",
+      "fiorano-launches-ai-shield-to-block-malicious-requ-697ec2",
+      "fiorano-launches-ai-shield-to-block-malicious-requests"
+    ]
+  },
+  {
     "slug": "ironscales-blocks-prompt-injection-attacks-before-b64efe29",
     "title": "Ironscales blocks prompt injection attacks before AI assistants read emails",
     "summary": "Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.",
@@ -181,6 +351,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306",
+    "title": "Windows 11 Update Fails at 99 %, Reinstall May Be Needed",
+    "summary": "Microsoft Windows 11 PCs fail to install the December 2026 security update, reaching 99 % progress. The failure triggers error 0x800f081f; affected PCs initiate automatic repair via Windows Update, but some may require a full reinstall. Microsoft recommends automatic repair, and if unsuccessful, reinstalling the current Windows 11 to resolve the update failure; KB5135566 notes the issue.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/windows-11-update-fails/",
+    "publishedAt": "2026-12-18T10:29:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-11-update-fails-at-99-reinstall-may-be-nee",
+      "article-73f87306",
+      "73f87306",
+      "windows-11-update-fails-at-99-reinstall-may-be-nee-25f398",
+      "windows-11-update-fails-at-99-reinstall-may-be-needed"
+    ]
+  },
+  {
     "slug": "deloitte-exposes-payroll-data-of-390-000-employees-3156699d",
     "title": "Deloitte Exposes Payroll Data of 390,000 Employees",
     "summary": "In September, attackers breached Deloitte’s systems, exfiltrating payroll data of nearly 390,000 employees. The breach leveraged undisclosed vulnerabilities in Deloitte’s internal access controls, exposing sensitive personal and financial information; no evidence of credential theft was reported. Deloitte has notified affected staff and is conducting a forensic investigation, urging employees to monitor accounts and change passwords.",
@@ -196,6 +385,25 @@ export const news: NewsBrief[] = [
       "article-3156699d",
       "3156699d",
       "deloitte-exposes-payroll-data-of-390-000-employees-67c1d3"
+    ]
+  },
+  {
+    "slug": "upwind-integrates-ai-security-amid-market-consolid-22c80fe9",
+    "title": "Upwind Integrates AI Security Amid Market Consolidation",
+    "summary": "Upwind is building AI security into its cloud security platform amid AI security vendor consolidation. While tech firms acquire specialized vendors, Upwind integrates AI protection to keep pace with rapid AI development and meet CISOs' demand for unified defense. Enterprises should evaluate Upwind's integrated solution for AI threat detection and include it in their cloud security strategy.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+    "publishedAt": "2026-12-18T09:50:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "upwind-integrates-ai-security-amid-market-consolid",
+      "article-22c80fe9",
+      "22c80fe9",
+      "upwind-integrates-ai-security-amid-market-consolid-5c9c09",
+      "upwind-integrates-ai-security-amid-market-consolidation"
     ]
   },
   {
@@ -293,6 +501,25 @@ export const news: NewsBrief[] = [
       "1173c5a4",
       "barracuda-esg-exploit-cve-2026-151754-enables-root-94be40",
       "barracuda-esg-exploit-cve-2026-151754-enables-root-access"
+    ]
+  },
+  {
+    "slug": "abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453",
+    "title": "Abbott Cancer Diagnostics Breach Affects 14.5 Million",
+    "summary": "A data breach at Abbott’s Cancer Diagnostics, formerly Exact Sciences, exposed personal and health data of nearly 14.5 million individuals. Unauthorized access to files containing identifiers, medical records, and demographic data occurred, though no credential theft was reported. Abbott notified affected persons on December 11, 2026, and urged users to monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/",
+    "publishedAt": "2026-12-18T09:12:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "abbott-cancer-diagnostics-breach-affects-14-5-mill",
+      "article-c5f85453",
+      "c5f85453",
+      "abbott-cancer-diagnostics-breach-affects-14-5-mill-7b2670",
+      "abbott-cancer-diagnostics-breach-affects-14-5-million"
     ]
   },
   {
@@ -9491,231 +9718,6 @@ export const news: NewsBrief[] = [
       "c8cc61b8",
       "aws-media-resource-manager-auth-bypass-vulnerabili-155639",
       "aws-media-resource-manager-auth-bypass-vulnerabilities-expos"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-iis-cve-2026-142748-for-worms-28fb3291",
-    "title": "NemesIIS Exploits IIS CVE-2026-142748 for Worms",
-    "summary": "NemesIIS Autohunt exploits IIS flaw CVE-2026-142748 to launch self-spreading worms and deliver ransomware to Mallox, Weaxor, and Sorry. The flaw allows remote code execution via malformed HTTP requests, enabling attackers to install backdoors and encrypt victim data without authentication. Microsoft advises applying the IIS patch and tightening firewall rules to block exploit traffic, while teams should monitor for outbound connections.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/nemesiis-autohunt-worm-cve-2026-142748-iis-ransomware",
-    "publishedAt": "2026-12-15T21:15:30.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploits-iis-cve-2026-142748-for-worms",
-      "article-28fb3291",
-      "28fb3291",
-      "nemesiis-exploits-iis-cve-2026-142748-for-worms-76a577"
-    ]
-  },
-  {
-    "slug": "softseal-exploit-enables-mass-email-spoofing-via-m-24bc9955",
-    "title": "SoftSeal Exploit Enables Mass Email Spoofing via Microsoft 365",
-    "summary": "A flaw in Microsoft 365, dubbed SoftSeal, lets attackers chain four native features to forge emails from over 100 brands. The flaw allows creation of legitimate-looking messages that bypass authentication checks, potentially delivering phishing or malware to millions. Microsoft has issued a patch and recommends users enable multi-factor authentication and monitor outbound mail flows for anomalous activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-    "publishedAt": "2026-12-15T21:06:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "softseal-exploit-enables-mass-email-spoofing-via-m",
-      "article-24bc9955",
-      "24bc9955",
-      "softseal-exploit-enables-mass-email-spoofing-via-m-204e6d",
-      "softseal-exploit-enables-mass-email-spoofing-via-microsoft-3"
-    ]
-  },
-  {
-    "slug": "redsys-payment-gateway-breach-exposes-500-000-card-912fd036",
-    "title": "Redsys Payment Gateway Breach Exposes 500,000 Cards",
-    "summary": "Hackers breached a segment of Redsys's e-commerce payment gateway, exposing data for 500,000 credit cards. The attack leveraged a misconfigured API endpoint that allowed unauthorized retrieval of cardholder information, but no evidence of card number theft was reported. Redsys issued a security advisory and urged affected merchants to update credentials and monitor for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "publishedAt": "2026-12-15T20:53:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redsys-payment-gateway-breach-exposes-500-000-card",
-      "article-912fd036",
-      "912fd036",
-      "redsys-payment-gateway-breach-exposes-500-000-card-24a3f7",
-      "redsys-payment-gateway-breach-exposes-500-000-cards"
-    ]
-  },
-  {
-    "slug": "usn-8685-2-bzip2-vulnerability-5b2ea6f5",
-    "title": "USN-8685-2: bzip2 vulnerability",
-    "summary": "USN-8685-1 fixed a vulnerability in bzip2. This update provides the corresponding fix for Ubuntu 26.10. An attacker could possibly use this issue to cause a crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8685-2",
-    "publishedAt": "2026-12-15T20:20:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-8685-2-bzip2-vulnerability",
-      "article-5b2ea6f5",
-      "5b2ea6f5",
-      "usn-8685-2-bzip2-vulnerability-7fe651"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac",
-    "title": "NemesIIS Exploitation Found on 6,000 IIS Servers",
-    "summary": "Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
-    "publishedAt": "2026-12-15T20:19:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploitation-found-on-6-000-iis-servers",
-      "article-07ecf2ac",
-      "07ecf2ac",
-      "nemesiis-exploitation-found-on-6-000-iis-servers-4e82f6"
-    ]
-  },
-  {
-    "slug": "chrome-160-stable-for-ios-d164ec9e",
-    "title": "Chrome 160 Stable for iOS",
-    "summary": "Chrome Stable 160 (160.0.8195.43) has been released for iOS, delivering stability and performance improvements. The update follows the same pattern as desktop releases, ensuring consistent security fixes across all platforms. Users should download the update from the App Store within hours, and file any new issues via the Chrome bug tracker.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update_01243705994.html",
-    "publishedAt": "2026-12-15T20:13:32.614Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-160-stable-for-ios",
-      "article-d164ec9e",
-      "d164ec9e",
-      "chrome-160-stable-for-ios-39e7ec"
-    ]
-  },
-  {
-    "slug": "deutz-serdia-update-supply-chain-attack-deploys-in-b54d07a2",
-    "title": "DEUTZ SerDia Update Supply Chain Attack Deploys Infostealer",
-    "summary": "An AI-driven supply chain attack hijacked DEUTZ's SerDia update infrastructure, injecting infostealer malware into the diagnostic software. The hijacked update mechanism delivered malicious payloads to hundreds of organizations without user interaction, though no data exfiltration was reported. DEUTZ issued a security advisory, urging users to verify update signatures and apply the latest patch.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "publishedAt": "2026-12-15T20:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deutz-serdia-update-supply-chain-attack-deploys-in",
-      "article-b54d07a2",
-      "b54d07a2",
-      "deutz-serdia-update-supply-chain-attack-deploys-in-356b63",
-      "deutz-serdia-update-supply-chain-attack-deploys-infostealer"
-    ]
-  },
-  {
-    "slug": "usn-9810-1-gnu-patch-vulnerability-bdd3d0a7",
-    "title": "USN-9810-1: GNU patch vulnerability",
-    "summary": "It was discovered that GNU patch did not properly check file names when reverse-applying a patch that deletes a file. If a user or automated system were tricked into applying a specially crafted patch file, an attacker could possibly use this issue to create files outside of the intended working directory.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9810-1",
-    "publishedAt": "2026-12-15T19:58:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9810-1-gnu-patch-vulnerability",
-      "article-bdd3d0a7",
-      "bdd3d0a7",
-      "usn-9810-1-gnu-patch-vulnerability-7e188b"
-    ]
-  },
-  {
-    "slug": "varnish-regression-causes-install-failure-on-ubunt-fcbeca45",
-    "title": "Varnish Regression Causes Install Failure on Ubuntu 24.04",
-    "summary": "A regression in Varnish caused the 24.04 LTS update to ship duplicate systemd service files, preventing installation on merged-/usr systems. The original advisory cited CVE-2022-23959, where Varnish failed to close HTTP/1 connections, enabling potential request smuggling attacks. Ubuntu released USN-9709-2 to correct the service file duplication and address the CVE, restoring proper installation and mitigating the smuggling risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9709-2",
-    "publishedAt": "2026-12-15T19:42:06.000Z",
-    "cves": [
-      "CVE-2022-23959"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "varnish-regression-causes-install-failure-on-ubunt",
-      "article-fcbeca45",
-      "fcbeca45",
-      "varnish-regression-causes-install-failure-on-ubunt-7e26f5",
-      "varnish-regression-causes-install-failure-on-ubuntu-24-04"
-    ]
-  },
-  {
-    "slug": "ubuntu-updates-certbot-default-key-to-p-384-ec132148",
-    "title": "Ubuntu Updates Certbot Default Key to P-384",
-    "summary": "Ubuntu issued USN-9809-1 updating Certbot, which previously generated P-256 keys by default for certificate issuance workflows. P-256 keys are no longer recommended and will be distrusted in the near future, creating compatibility and trust risks for deployments relying on the prior default. The update changes Certbot's default key generation from P-256 to P-384 for newly generated keys.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9809-1",
-    "publishedAt": "2026-12-15T19:40:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-updates-certbot-default-key-to-p-384",
-      "article-ec132148",
-      "ec132148",
-      "ubuntu-updates-certbot-default-key-to-p-384-7e18dd"
-    ]
-  },
-  {
-    "slug": "usn-9808-1-libbpf-vulnerability-14675cb3",
-    "title": "USN-9808-1: LibBPF vulnerability",
-    "summary": "It was discovered that LibBPF incorrectly handled certain malformed BPF object files. An attacker could possibly use this issue to cause LibBPF to crash, resulting in a denial of service, or possibly execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9808-1",
-    "publishedAt": "2026-12-15T19:32:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9808-1-libbpf-vulnerability",
-      "article-14675cb3",
-      "14675cb3",
-      "usn-9808-1-libbpf-vulnerability-7e18e1"
-    ]
-  },
-  {
-    "slug": "chinese-national-charged-for-supporting-myanmar-sc-5ede5e69",
-    "title": "Chinese National Charged for Supporting Myanmar Scam Operations",
-    "summary": "U.S. prosecutors charged Chinese national Wu Huagang for operating Laos Mobile, a firm that supplied internet access and proxy services to scam centers in Myanmar. The service enabled scam operators to conceal their traffic and facilitate fraudulent activities across the region. The indictment underscores U.S. enforcement efforts against cross-border cybercrime infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-    "publishedAt": "2026-12-15T19:31:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-national-charged-for-supporting-myanmar-sc",
-      "article-5ede5e69",
-      "5ede5e69",
-      "chinese-national-charged-for-supporting-myanmar-sc-3a5c27",
-      "chinese-national-charged-for-supporting-myanmar-scam-operati"
     ]
   }
 ];

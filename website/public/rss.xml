@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:48:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:45:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches</title>
+      <link>https://secubuzz.com/news/servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372</guid>
+      <description><![CDATA[ServiceNow AI Platform is affected by multiple undisclosed vulnerabilities across several patch versions, as detailed in advisory AV26-1285. The advisory lists affected releases for Australia, Brazil, and Zurich patches, but does not disclose CVE identifiers or exploit details. Administrators should review the provided links and apply any available updates as soon as they are released.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:21:53 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Progress Flowmon Vulnerability CVE-2026-142106 Pushed in Advisory</title>
+      <link>https://secubuzz.com/news/progress-flowmon-vulnerability-cve-2026-142106-pus-f49108a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/progress-flowmon-vulnerability-cve-2026-142106-pus-f49108a3</guid>
+      <description><![CDATA[Progress Software Flowmon is impacted by CVE-2026-142106, as noted in advisory AV26-1284. The vulnerability affects Flowmon versions prior to 12.5.12, 13.0.17, and 13.1.6, but the advisory does not disclose a CVSS score or exploit status. Users should review the provided links and apply any available updates to mitigate the risk.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:17:59 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Barracuda ESG Root Access Exploit (CVE-2026-151754)</title>
+      <link>https://secubuzz.com/news/barracuda-esg-root-access-exploit-cve-2026-151754-832a8881</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-root-access-exploit-cve-2026-151754-832a8881</guid>
+      <description><![CDATA[Unauthenticated attackers exploited CVE-2026-151754 to execute commands on Barracuda Email Security Gateway appliances via log file manipulation. The flaw, rated CVSS 9.2, allows full root takeover and log deletion, and has been actively used in the wild on a limited number of devices. Barracuda released a patch on Wednesday; administrators should apply the update immediately to prevent further exploitation.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:02:58 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Scan Unleashes Azure Storage Outage</title>
+      <link>https://secubuzz.com/news/microsoft-scan-unleashes-azure-storage-outage-bd18b854</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-scan-unleashes-azure-storage-outage-bd18b854</guid>
+      <description><![CDATA[An internal Microsoft security scan triggered a dormant Host Agent bug that disabled Azure Storage servers across multiple regions. The flaw allowed unauthorized manipulation of storage service configuration, leading to a denial of service that persisted until the bug was patched. Microsoft released an emergency patch and advised customers to apply the update immediately to restore service availability.]]></description>
+      <pubDate>Fri, 18 Dec 2026 12:53:57 GMT</pubDate>
+      <source url="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Palo Alto Secures Clutch Deal for AI Protection</title>
+      <link>https://secubuzz.com/news/palo-alto-secures-clutch-deal-for-ai-protection-f956a512</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-secures-clutch-deal-for-ai-protection-f956a512</guid>
+      <description><![CDATA[Palo Alto Networks announced the acquisition of Clutch Security, integrating its AI agent discovery and identity protection into the Prisma AIRS and Idira platforms. The deal, valued at approximately $500 million, aims to enhance automated threat detection across cloud and on-premises environments. Palo Alto will roll out the combined capabilities in the coming months, with no immediate security impact reported.]]></description>
+      <pubDate>Fri, 18 Dec 2026 12:20:42 GMT</pubDate>
+      <source url="https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>LiteLLM Proxy Flaws Permit Admin Takeover</title>
+      <link>https://secubuzz.com/news/litellm-proxy-flaws-permit-admin-takeover-946ee5ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/litellm-proxy-flaws-permit-admin-takeover-946ee5ce</guid>
+      <description><![CDATA[Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets. The vulnerabilities enable attackers to steal AI provider API keys and the gateway’s master key, potentially compromising downstream services. Maintain developers should apply the latest patch, disable unused administrative interfaces, and rotate all exposed keys immediately.]]></description>
+      <pubDate>Fri, 18 Dec 2026 12:02:23 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>AI Reconstructs Shredded Documents in Minutes</title>
       <link>https://secubuzz.com/news/ai-reconstructs-shredded-documents-in-minutes-50612564</link>
@@ -35,12 +89,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Validate AI Guardrails with Real Prompt Injection Tests</title>
+      <link>https://secubuzz.com/news/validate-ai-guardrails-with-real-prompt-injection-19d5bd09</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/validate-ai-guardrails-with-real-prompt-injection-19d5bd09</guid>
+      <description><![CDATA[Security teams test firewalls, EDR, and email gateways on a schedule, but AI application controls often remain unverified. Many AI guardrails are configured but not exercised against real prompt injection or jailbreak attacks, leaving gaps in protection. Regularly validate AI guardrails by simulating real attacks to ensure controls effectively block malicious prompts and prevent data leakage.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:25:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Barracuda ESG Command Injection Exploited in Zero-Day Attacks</title>
       <link>https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</link>
       <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</guid>
       <description><![CDATA[Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.]]></description>
       <pubDate>Fri, 18 Dec 2026 11:24:48 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apache Traffic Server Receives 39 Security Patches</title>
+      <link>https://secubuzz.com/news/apache-traffic-server-receives-39-security-patches-7963e492</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-traffic-server-receives-39-security-patches-7963e492</guid>
+      <description><![CDATA[Apache Software Foundation released patches for 39 vulnerabilities in Apache Traffic Server, including two critical flaws with CVSS 10.0. The high-severity bugs allow attackers to bypass proxy request filtering and, in some 10.2.x configurations, evade IP-based access controls. Administrators should upgrade to versions 9.2.17 or 10.2.2 to eliminate the vulnerabilities and disable any legacy proxy features.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:13:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -80,12 +152,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Fiorano Launches AI Shield to Block Malicious Requests</title>
+      <link>https://secubuzz.com/news/fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324</guid>
+      <description><![CDATA[Fiorano Software announced Fiorano AI Shield, an on-premise AI cybersecurity product that sits beside API gateways, AI agents, and applications. It blocks prompt injection, jailbreaks, data leakage, suspicious logins, and covers the full OWASP Top 10, including injection and XSS. Deploying the shield alongside existing gateways adds a defensive layer that stops malicious requests before they reach critical business systems.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:49:58 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Ironscales blocks prompt injection attacks before AI assistants read emails</title>
       <link>https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ironscales-blocks-prompt-injection-attacks-before-b64efe29</guid>
       <description><![CDATA[Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.]]></description>
       <pubDate>Fri, 18 Dec 2026 10:29:51 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Windows 11 Update Fails at 99 %, Reinstall May Be Needed</title>
+      <link>https://secubuzz.com/news/windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306</guid>
+      <description><![CDATA[Microsoft Windows 11 PCs fail to install the December 2026 security update, reaching 99 % progress. The failure triggers error 0x800f081f; affected PCs initiate automatic repair via Windows Update, but some may require a full reinstall. Microsoft recommends automatic repair, and if unsuccessful, reinstalling the current Windows 11 to resolve the update failure; KB5135566 notes the issue.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:29:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/windows-11-update-fails/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -96,6 +186,15 @@
       <pubDate>Fri, 18 Dec 2026 10:20:40 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Upwind Integrates AI Security Amid Market Consolidation</title>
+      <link>https://secubuzz.com/news/upwind-integrates-ai-security-amid-market-consolid-22c80fe9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/upwind-integrates-ai-security-amid-market-consolid-22c80fe9</guid>
+      <description><![CDATA[Upwind is building AI security into its cloud security platform amid AI security vendor consolidation. While tech firms acquire specialized vendors, Upwind integrates AI protection to keep pace with rapid AI development and meet CISOs' demand for unified defense. Enterprises should evaluate Upwind's integrated solution for AI threat detection and include it in their cloud security strategy.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:50:34 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>Booking.com Exposes Customer ID Verification Data</title>
@@ -141,6 +240,15 @@
       <pubDate>Fri, 18 Dec 2026 09:12:30 GMT</pubDate>
       <source url="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/">SecurityWeek</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Abbott Cancer Diagnostics Breach Affects 14.5 Million</title>
+      <link>https://secubuzz.com/news/abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453</guid>
+      <description><![CDATA[A data breach at Abbott’s Cancer Diagnostics, formerly Exact Sciences, exposed personal and health data of nearly 14.5 million individuals. Unauthorized access to files containing identifiers, medical records, and demographic data occurred, though no credential theft was reported. Abbott notified affected persons on December 11, 2026, and urged users to monitor for suspicious activity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 09:12:18 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>SonicWall Releases Patch for SMA1000 CVE-2026-152654</title>
@@ -347,114 +455,6 @@
       <description><![CDATA[ServiceNow disclosed CVE-2026-138442, a flaw in its AI Platform that allows unauthenticated attackers to execute arbitrary code on affected instances. The vulnerability, rated CVSS 9.3, bypasses authentication checks and sandbox restrictions, enabling remote code execution without credentials. ServiceNow released patches for hosted, partner, and self-hosted instances; administrators must apply them immediately to mitigate exploitation.]]></description>
       <pubDate>Fri, 18 Dec 2026 05:21:43 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SonicWall Issues Patch for SMA 1000 Authentication Bypass</title>
-      <link>https://secubuzz.com/news/sonicwall-issues-patch-for-sma-1000-authentication-37656c66</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-issues-patch-for-sma-1000-authentication-37656c66</guid>
-      <description><![CDATA[SonicWall reported suspected exploitation attempts against a critical authentication bypass in the SMA 1000 Series management API, identified as CVE-2026-152654. The flaw, rated CVSS 9.8, allows unauthenticated attackers to bypass API credentials, potentially granting full administrative control over the appliance. SonicWall has issued security fixes; administrators should apply the patch immediately to eliminate the bypass risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 05:21:26 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Broadcom Issues Patches for Four Critical VMware Flaws</title>
-      <link>https://secubuzz.com/news/broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5</guid>
-      <description><![CDATA[Broadcom issued updates for 13 VMware vulnerabilities, including four critical flaws that could enable VM escape and host code execution. One identified flaw, CVE-2026-149556, is a heap out-of-bounds memory access in the SVGA device with a CVSS score of 9.3. Broadcom released patches for all affected products; administrators should apply them promptly to mitigate risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 05:18:19 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Fake Interview Exposes 1Password Customer Data</title>
-      <link>https://secubuzz.com/news/fake-interview-exposes-1password-customer-data-59538fd7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-interview-exposes-1password-customer-data-59538fd7</guid>
-      <description><![CDATA[Fake LinkedIn interview granted attacker access to 1Password’s development environment, stealing customer names, emails, and account details. No vault or password data was accessed, but exposed metadata could aid credential-stuffing or phishing. Affected users should review activity, enable two-factor authentication, and monitor for suspicious logins while 1Password enhances development monitoring.]]></description>
-      <pubDate>Fri, 18 Dec 2026 04:40:41 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/1password-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login</title>
-      <link>https://secubuzz.com/news/hackers-exploit-critical-drupal-flaw-to-expose-pri-b58b5cc9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-critical-drupal-flaw-to-expose-pri-b58b5cc9</guid>
-      <description><![CDATA[A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE-2026-154269, affects Drupal sites with the core JSON: API module installed.]]></description>
-      <pubDate>Fri, 18 Dec 2026 04:15:15 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-drupal-flaw-expose/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Broadcom Unveils Critical Kubernetes Flaw Exposing Data</title>
-      <link>https://secubuzz.com/news/broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f</guid>
-      <description><![CDATA[Broadcom disclosed a critical Kubernetes vulnerability (CVE-2026-126533) that lets attackers with limited permissions read sensitive data across VMware clusters. The flaw, rated CVSS 9.9, exploits a misconfiguration in the cluster’s access control, enabling unauthorized data disclosure without requiring elevated privileges. Broadcom recommends applying the available patch or following the workarounds in advisory VMSA-2026-0013 to mitigate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 03:54:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/vmware-kubernetes-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Podcast Released for December 18</title>
-      <link>https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-18-a1624657</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-18-a1624657</guid>
-      <description><![CDATA[The SANS Internet Storm Center released its Stormcast podcast episode for December 18, 2026, covering the latest threat intelligence. The episode discusses emerging malware trends, nation-state activity, and defensive tactics, and is available for streaming or download via the ISC website. Listeners can access the audio file through the provided link and incorporate the insights into their security operations.]]></description>
-      <pubDate>Fri, 18 Dec 2026 03:05:10 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33640">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Node.js Issues Patch for JSON.parse Memory Corruption</title>
-      <link>https://secubuzz.com/news/node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb</guid>
-      <description><![CDATA[Node.js disclosed a critical memory corruption flaw in JSON.parse(), CVE-2026-143945, enabling unauthenticated attackers to crash or execute code. The issue affects all Node.js 26.x releases up to 26.15.0, exposing servers to potential remote code execution. Upgrade to 26.15.1 or later; apply the patch immediately to eliminate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 03:00:53 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9886-1: curl vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9886-1-curl-vulnerabilities-a5cea942</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9886-1-curl-vulnerabilities-a5cea942</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-8926) Daniel Wade discovered that libcurl could access freed memory when an application paused or resumed a transfer from its write callback. An attacker could possibly use this issue to crash an application that managed transfers through the libcurl multi interface.]]></description>
-      <pubDate>Fri, 18 Dec 2026 02:25:54 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9886-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9885-1: Samba vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9885-1-samba-vulnerabilities-44fce484</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9885-1-samba-vulnerabilities-44fce484</guid>
-      <description><![CDATA[An attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. On Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS, this update rebuilds Samba against the talloc updates in USN-9881-1. (CVE-2026-151236) It was discovered that the Heimdal KDC in Samba did not properly validate legacy PKINIT requests.]]></description>
-      <pubDate>Fri, 18 Dec 2026 02:19:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9885-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Pan-OS Issues OSS CVE Impact Assessment Bulletin</title>
-      <link>https://secubuzz.com/news/pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1</guid>
-      <description><![CDATA[Pan-OS vendor releases informational bulletin assessing impact of open-source component CVEs on its platform. The bulletin reviews multiple OSS vulnerabilities, none of which are currently exploitable in PAN-OS, and provides risk ratings based on severity scores. No patch is required, but users should monitor for future updates and apply recommended mitigations if applicable.]]></description>
-      <pubDate>Fri, 18 Dec 2026 02:00:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/PAN-SA-2026-0006">Palo Alto Networks PSIRT</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome 159 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-159-released-for-android-3cff68ec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-released-for-android-3cff68ec</guid>
-      <description><![CDATA[Google released Chrome 159 (159.0.8154.112) for Android, aligning with the same security fixes as the desktop releases. The update includes stability and performance improvements, with no new security vulnerabilities disclosed. Users can obtain the update via Google Play within the next few days, and any issues should be reported through the bug-reporting system.]]></description>
-      <pubDate>Fri, 18 Dec 2026 01:40:52 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9884-1: Perl vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9884-1-perl-vulnerabilities-e5b8360f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9884-1-perl-vulnerabilities-e5b8360f</guid>
-      <description><![CDATA[An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS among the releases covered by this notice. (CVE-2017-20230) Vincent Lefevre discovered that Perl temporarily changed the working directory for all threads when a new thread inherited an open directory handle.]]></description>
-      <pubDate>Fri, 18 Dec 2026 01:14:32 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9884-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
   </channel>
