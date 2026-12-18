@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "persona-adds-voice-attestation-to-counter-phishing-95e4faf8",
+    "title": "Persona Adds Voice Attestation to Counter Phishing",
+    "summary": "Persona has launched automated Voice Attestation, a spoken authorization feature that builds on its existing identity verification and liveness detection. During a short video selfie, users recite randomized digits and confirm the action, allowing businesses to verify presence and intent before proceeding. This capability helps detect phishing and injection attempts, giving users a chance to spot scams before authorization.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+    "publishedAt": "2026-12-18T11:05:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "persona-adds-voice-attestation-to-counter-phishing",
+      "article-95e4faf8",
+      "95e4faf8",
+      "persona-adds-voice-attestation-to-counter-phishing-12db63"
+    ]
+  },
+  {
     "slug": "ironscales-blocks-prompt-injection-attacks-before-b64efe29",
     "title": "Ironscales blocks prompt injection attacks before AI assistants read emails",
     "summary": "Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.",
@@ -185,6 +203,25 @@ export const news: NewsBrief[] = [
       "6c53a184",
       "critical-sonicwall-authentication-bypass-vulnerabi-4e9756",
       "critical-sonicwall-authentication-bypass-vulnerability-activ"
+    ]
+  },
+  {
+    "slug": "ai-powered-hackers-break-into-banks-to-manipulate-f8f580e6",
+    "title": "AI-Powered Hackers Break Into Banks to Manipulate Payment Systems and Steal Money",
+    "summary": "A cybercrime operation linked to Storm-3358 used an AI agent to break into financial systems and tamper with payouts at lenders and payment companies. The operators chose the targets and supplied the accounts that would receive the money.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-powered-hackers-2/",
+    "publishedAt": "2026-12-18T08:39:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-hackers-break-into-banks-to-manipulate",
+      "article-f8f580e6",
+      "f8f580e6",
+      "ai-powered-hackers-break-into-banks-to-manipulate-78c7e6",
+      "ai-powered-hackers-break-into-banks-to-manipulate-payment-sy"
     ]
   },
   {
@@ -499,9 +536,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "servicenow-fixes-ai-platform-sandbox-escape-flaw-97071cae",
-    "title": "ServiceNow Fixes AI Platform Sandbox Escape Flaw",
-    "summary": "ServiceNow disclosed a critical sandbox escape flaw, CVE-2026-138442, that lets unauthenticated users bypass script sandbox restrictions and run code. The flaw, rated CVSS 9.3, allows remote code execution on affected instances without authentication, posing a high-impact threat. ServiceNow released patches for the three flaws; administrators should apply them immediately to stop exploitation.",
+    "slug": "servicenow-issues-patch-for-cve-2026-138442-unauth-a1a3e5d3",
+    "title": "ServiceNow Issues Patch for CVE-2026-138442, Unauthenticated RCE in AI Platform",
+    "summary": "ServiceNow disclosed CVE-2026-138442, a flaw in its AI Platform that allows unauthenticated attackers to execute arbitrary code on affected instances. The vulnerability, rated CVSS 9.3, bypasses authentication checks and sandbox restrictions, enabling remote code execution without credentials. ServiceNow released patches for hosted, partner, and self-hosted instances; administrators must apply them immediately to mitigate exploitation.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -510,12 +547,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-138442"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
+      }
+    ],
     "aliases": [
-      "servicenow-fixes-ai-platform-sandbox-escape-flaw",
-      "article-97071cae",
-      "97071cae",
-      "servicenow-fixes-ai-platform-sandbox-escape-flaw-5bc84f"
+      "servicenow-issues-patch-for-cve-2026-138442-unauth",
+      "article-a1a3e5d3",
+      "a1a3e5d3",
+      "servicenow-issues-patch-for-cve-2026-138442-unauth-5bc84f",
+      "servicenow-issues-patch-for-cve-2026-138442-unauthenticated-"
     ]
   },
   {
@@ -837,6 +880,24 @@ export const news: NewsBrief[] = [
       "59f1451f",
       "leadership-floods-teams-after-major-vulnerability-57dd85",
       "leadership-floods-teams-after-major-vulnerability-news"
+    ]
+  },
+  {
+    "slug": "britain-brands-hit-by-10-day-cyber-breach-wave-f972a6ce",
+    "title": "Britain Brands Hit by 10-Day Cyber Breach Wave",
+    "summary": "Over ten days, more than 22 British brands reported incidents exposing personal data like addresses and prescriptions. Many breaches originated from shared technology suppliers, revealing supply-chain weaknesses that enabled multi-client compromise. Affected firms must audit supplier access, tighten controls, and monitor for anomalies to reduce risk in the near term.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "britain-brands-hit-by-10-day-cyber-breach-wave",
+      "article-f972a6ce",
+      "f972a6ce",
+      "britain-brands-hit-by-10-day-cyber-breach-wave-142c80"
     ]
   },
   {
@@ -9647,63 +9708,6 @@ export const news: NewsBrief[] = [
       "article-24d632b4",
       "24d632b4",
       "122gb-artex-backup-exposes-ai-hacking-campaign-170ac6"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-sso-7-6-15-security-upda-cc958fa5",
-    "title": "Red Hat Releases Critical SSO 7.6.15 Security Update",
-    "summary": "Red Hat has issued a critical security update for Single Sign-On 7.6.15, addressing vulnerabilities affecting OpenShift Container Platform 3.10, 3.11, and 4.3. The update delivers a new container image that incorporates patched authentication modules and mitigates potential privilege escalation paths. Administrators should pull the updated image and redeploy SSO services to ensure compliance with the latest security baseline.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115641",
-    "publishedAt": "2026-12-15T18:29:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-sso-7-6-15-security-upda",
-      "article-cc958fa5",
-      "cc958fa5",
-      "red-hat-releases-critical-sso-7-6-15-security-upda-2ef0e2",
-      "red-hat-releases-critical-sso-7-6-15-security-update"
-    ]
-  },
-  {
-    "slug": "use-threat-informed-exposure-strategy-to-anticipat-01f4396e",
-    "title": "Use Threat-Informed Exposure Strategy to Anticipate Adversaries",
-    "summary": "The risk landscape, dubbed a vulnerability apocalypse, includes rogue AI and widespread misconfigurations that can trigger cascading disruptions. Attack surface tools surface thousands of findings, exposing hidden weaknesses attackers could exploit if unaddressed. Teams should adopt a threat-informed exposure strategy, using these tools to prioritize remediation and shrink the attack surface.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/",
-    "publishedAt": "2026-12-15T18:29:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "use-threat-informed-exposure-strategy-to-anticipat",
-      "article-01f4396e",
-      "01f4396e",
-      "use-threat-informed-exposure-strategy-to-anticipat-6d0f03",
-      "use-threat-informed-exposure-strategy-to-anticipate-adversar"
-    ]
-  },
-  {
-    "slug": "metlife-reports-employee-benefits-portal-data-brea-4e669f00",
-    "title": "MetLife Reports Employee Benefits Portal Data Breach",
-    "summary": "MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-    "publishedAt": "2026-12-15T18:26:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "metlife-reports-employee-benefits-portal-data-brea",
-      "article-4e669f00",
-      "4e669f00",
-      "metlife-reports-employee-benefits-portal-data-brea-775f2d",
-      "metlife-reports-employee-benefits-portal-data-breach"
     ]
   }
 ];
