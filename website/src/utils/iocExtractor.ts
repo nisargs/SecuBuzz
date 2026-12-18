@@ -24,8 +24,8 @@ export interface ExtractionResult {
 }
 
 const FILE_EXTS = new Set([
-  'exe', 'dll', 'ps1', 'bat', 'sh', 'vbs', 'js', 'msi', 'zip', 'rar', '7z',
-  'pdf', 'doc', 'docx', 'xls', 'xlsx', 'txt', 'csv', 'json', 'xml', 'log', 'html', 'png', 'jpg',
+  'exe', 'dll', 'ps1', 'bat', 'sh', 'vbs', 'js', 'msi', 'hta', 'lnk', 'iso', 'img', 'zip', 'rar', '7z',
+  'pdf', 'doc', 'docx', 'docm', 'xls', 'xlsx', 'xlsm', 'pptm', 'txt', 'csv', 'json', 'xml', 'log', 'html', 'png', 'jpg',
 ]);
 
 export function defangValue(val: string, type: IocType): string {
