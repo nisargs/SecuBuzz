@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:45:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:118858: Important: php8.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118858-important-php8-4-security-update-175942f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118858-important-php8-4-security-update-175942f5</guid>
+      <description><![CDATA[An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 20:29:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118858">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:118854: Important: php:7.4 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed</link>
@@ -26,12 +35,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>SonicWall SMA 1000 API Authentication Bypass</title>
+      <link>https://secubuzz.com/news/sonicwall-sma-1000-api-authentication-bypass-a248c89f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma-1000-api-authentication-bypass-a248c89f</guid>
+      <description><![CDATA[SonicWall SMA 1000 Series (6210, 7210, 8200v) has an authentication bypass in its management API, letting attackers gain privileged access without credentials. The flaw stems from missing credential checks, letting remote attackers run privileged commands; no public exploit yet, but lateral movement possible. SonicWall advises applying the 12.4.3-04052 hot-fix or newer firmware and reviewing the advisory for patch details.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:01:14 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Spring Components Vulnerability Affects Multiple Versions</title>
       <link>https://secubuzz.com/news/spring-components-vulnerability-affects-multiple-v-e905a724</link>
       <guid isPermaLink="true">https://secubuzz.com/news/spring-components-vulnerability-affects-multiple-v-e905a724</guid>
       <description><![CDATA[A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.]]></description>
       <pubDate>Fri, 18 Dec 2026 18:53:07 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cisco, Barracuda Edge Devices Targeted by Exploited Flaws</title>
+      <link>https://secubuzz.com/news/cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1</guid>
+      <description><![CDATA[Cisco and Barracuda edge devices are currently exploited through multiple high-severity vulnerabilities listed in CISA’s Known Exploited Vulnerabilities catalog. The flaws allow attackers to bypass authentication or run arbitrary code, potentially compromising traffic and device configuration; no CVE IDs are disclosed. Administrators should immediately apply vendor patches or replace affected devices, following CISA guidance and monitoring for related exploit activity.]]></description>
+      <pubDate>Fri, 18 Dec 2026 18:38:26 GMT</pubDate>
+      <source url="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack">Dark Reading</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -350,6 +377,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>DSPM Tool Rankings for 2027</title>
+      <link>https://secubuzz.com/news/dspm-tool-rankings-for-2027-628d2705</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dspm-tool-rankings-for-2027-628d2705</guid>
+      <description><![CDATA[The article ranks top DSPM solutions for 2027, showing how they locate hidden sensitive data, classify it, and flag exposure risks. Wiz leads, Cyera excels in classification depth, and the piece maps vendor integrations. These rankings help organizations pick DSPM tools that match their data discovery, classification, and exposure mitigation needs.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:31:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-dspm-tools/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Attacks Threaten US Banks, Likely State Actors</title>
+      <link>https://secubuzz.com/news/ai-attacks-threaten-us-banks-likely-state-actors-4cca0351</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-attacks-threaten-us-banks-likely-state-actors-4cca0351</guid>
+      <description><![CDATA[AI-powered cyberattacks targeting major US banks have escalated, with executives noting the speed and sophistication of the attempts. Analysts attribute a significant portion of the activity to China and other state actors, indicating a potential nation-state campaign. Security teams should monitor AI-driven threat indicators, enforce strict access controls, and prepare incident response plans for potential disruptions.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:22:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/">Cyber Security News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
       <title>ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches</title>
       <link>https://secubuzz.com/news/servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372</link>
       <guid isPermaLink="true">https://secubuzz.com/news/servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372</guid>
@@ -411,51 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 12:01:55 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html">Schneier on Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>PingAM Self-Hosted Vulnerability Grants Elevated Access</title>
-      <link>https://secubuzz.com/news/pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6</guid>
-      <description><![CDATA[Ping Identity’s self-hosted PingAM suffers an improper validation flaw that attackers exploit to gain elevated access. The vulnerability arises from default, unhardened configurations that bypass authentication checks, enabling privilege escalation to administrative roles. Administrators should harden PingAM settings, apply the latest security patch, and restrict default credentials immediately in production.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:41:57 GMT</pubDate>
-      <source url="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
-      <link>https://secubuzz.com/news/suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f</guid>
-      <description><![CDATA[A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:37:38 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Validate AI Guardrails with Real Prompt Injection Tests</title>
-      <link>https://secubuzz.com/news/validate-ai-guardrails-with-real-prompt-injection-19d5bd09</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/validate-ai-guardrails-with-real-prompt-injection-19d5bd09</guid>
-      <description><![CDATA[Security teams test firewalls, EDR, and email gateways on a schedule, but AI application controls often remain unverified. Many AI guardrails are configured but not exercised against real prompt injection or jailbreak attacks, leaving gaps in protection. Regularly validate AI guardrails by simulating real attacks to ensure controls effectively block malicious prompts and prevent data leakage.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:25:19 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Barracuda ESG Command Injection Exploited in Zero-Day Attacks</title>
-      <link>https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-command-injection-exploited-in-zero-1a12da58</guid>
-      <description><![CDATA[Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:24:48 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apache Traffic Server Receives 39 Security Patches</title>
-      <link>https://secubuzz.com/news/apache-traffic-server-receives-39-security-patches-7963e492</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-traffic-server-receives-39-security-patches-7963e492</guid>
-      <description><![CDATA[Apache Software Foundation released patches for 39 vulnerabilities in Apache Traffic Server, including two critical flaws with CVSS 10.0. The high-severity bugs allow attackers to bypass proxy request filtering and, in some 10.2.x configurations, evade IP-based access controls. Administrators should upgrade to versions 9.2.17 or 10.2.2 to eliminate the vulnerabilities and disable any legacy proxy features.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:13:35 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

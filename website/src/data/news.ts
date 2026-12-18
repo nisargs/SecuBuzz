@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-118858-important-php8-4-security-update-175942f5",
+    "title": "RHSA-2026:118858: Important: php8.4 security update",
+    "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118858",
+    "publishedAt": "2026-12-18T20:29:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118858-important-php8-4-security-update",
+      "article-175942f5",
+      "175942f5",
+      "rhsa-2026-118858-important-php8-4-security-update-2ef247"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed",
     "title": "RHSA-2026:118854: Important: php:7.4 security update",
     "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -47,6 +65,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "sonicwall-sma-1000-api-authentication-bypass-a248c89f",
+    "title": "SonicWall SMA 1000 API Authentication Bypass",
+    "summary": "SonicWall SMA 1000 Series (6210, 7210, 8200v) has an authentication bypass in its management API, letting attackers gain privileged access without credentials. The flaw stems from missing credential checks, letting remote attackers run privileged commands; no public exploit yet, but lateral movement possible. SonicWall advises applying the 12.4.3-04052 hot-fix or newer firmware and reviewing the advisory for patch details.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+    "publishedAt": "2026-12-18T19:01:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-sma-1000-api-authentication-bypass",
+      "article-a248c89f",
+      "a248c89f",
+      "sonicwall-sma-1000-api-authentication-bypass-4a3d75"
+    ]
+  },
+  {
     "slug": "spring-components-vulnerability-affects-multiple-v-e905a724",
     "title": "Spring Components Vulnerability Affects Multiple Versions",
     "summary": "A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.",
@@ -63,6 +99,25 @@ export const news: NewsBrief[] = [
       "e905a724",
       "spring-components-vulnerability-affects-multiple-v-7742fa",
       "spring-components-vulnerability-affects-multiple-versions"
+    ]
+  },
+  {
+    "slug": "cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1",
+    "title": "Cisco, Barracuda Edge Devices Targeted by Exploited Flaws",
+    "summary": "Cisco and Barracuda edge devices are currently exploited through multiple high-severity vulnerabilities listed in CISA’s Known Exploited Vulnerabilities catalog. The flaws allow attackers to bypass authentication or run arbitrary code, potentially compromising traffic and device configuration; no CVE IDs are disclosed. Administrators should immediately apply vendor patches or replace affected devices, following CISA guidance and monitoring for related exploit activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+    "publishedAt": "2026-12-18T18:38:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-barracuda-edge-devices-targeted-by-exploited",
+      "article-6d9c2fc1",
+      "6d9c2fc1",
+      "cisco-barracuda-edge-devices-targeted-by-exploited-3fede1",
+      "cisco-barracuda-edge-devices-targeted-by-exploited-flaws"
     ]
   },
   {
@@ -716,6 +771,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "dspm-tool-rankings-for-2027-628d2705",
+    "title": "DSPM Tool Rankings for 2027",
+    "summary": "The article ranks top DSPM solutions for 2027, showing how they locate hidden sensitive data, classify it, and flag exposure risks. Wiz leads, Cyera excels in classification depth, and the piece maps vendor integrations. These rankings help organizations pick DSPM tools that match their data discovery, classification, and exposure mitigation needs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-dspm-tools/",
+    "publishedAt": "2026-12-18T13:31:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dspm-tool-rankings-for-2027",
+      "article-628d2705",
+      "628d2705",
+      "dspm-tool-rankings-for-2027-759ff7"
+    ]
+  },
+  {
+    "slug": "ai-attacks-threaten-us-banks-likely-state-actors-4cca0351",
+    "title": "AI Attacks Threaten US Banks, Likely State Actors",
+    "summary": "AI-powered cyberattacks targeting major US banks have escalated, with executives noting the speed and sophistication of the attempts. Analysts attribute a significant portion of the activity to China and other state actors, indicating a potential nation-state campaign. Security teams should monitor AI-driven threat indicators, enforce strict access controls, and prepare incident response plans for potential disruptions.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
+    "publishedAt": "2026-12-18T13:22:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-attacks-threaten-us-banks-likely-state-actors",
+      "article-4cca0351",
+      "4cca0351",
+      "ai-attacks-threaten-us-banks-likely-state-actors-5322c1"
+    ]
+  },
+  {
     "slug": "servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372",
     "title": "ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches",
     "summary": "ServiceNow AI Platform is affected by multiple undisclosed vulnerabilities across several patch versions, as detailed in advisory AV26-1285. The advisory lists affected releases for Australia, Brazil, and Zurich patches, but does not disclose CVE identifiers or exploit details. Administrators should review the provided links and apply any available updates as soon as they are released.",
@@ -845,6 +936,27 @@ export const news: NewsBrief[] = [
       "article-50612564",
       "50612564",
       "ai-reconstructs-shredded-documents-in-minutes-97de6f"
+    ]
+  },
+  {
+    "slug": "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit-13b819c6",
+    "title": "CISA Adds Ten Exploited Mitel, Acronis Vulnerabilities",
+    "summary": "CISA expanded its Known Exploited Vulnerabilities catalog by adding ten new CVEs affecting Mitel MiCollab and Acronis Backup. The list includes CVE-2026-146857, a Mitel MiCollab SQL injection that permits unauthenticated attackers to execute arbitrary SQL commands and exfiltrate data. Affected vendors should deploy the latest patches, and security teams must monitor for exploitation attempts against these vulnerabilities.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-146857"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit",
+      "article-13b819c6",
+      "13b819c6",
+      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit-3505be",
+      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilities"
     ]
   },
   {
@@ -1034,6 +1146,24 @@ export const news: NewsBrief[] = [
       "aaebd324",
       "fiorano-launches-ai-shield-to-block-malicious-requ-697ec2",
       "fiorano-launches-ai-shield-to-block-malicious-requests"
+    ]
+  },
+  {
+    "slug": "gitlab-19-7-adds-agent-development-safeguards-2ceb5b7c",
+    "title": "GitLab 19.7 Adds Agent Development Safeguards",
+    "summary": "GitLab 19.7 introduces over 270 new capabilities to secure agent-driven software development at scale. New features govern agent coding skills, detect breaking changes before merges, uncover leaked secrets with a detection engine, and control daily agent spend. Teams should enable these safeguards, enforce code reviews, and monitor agent usage to maintain security and cost efficiency.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+    "publishedAt": "2026-12-18T10:40:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-19-7-adds-agent-development-safeguards",
+      "article-2ceb5b7c",
+      "2ceb5b7c",
+      "gitlab-19-7-adds-agent-development-safeguards-20491a"
     ]
   },
   {
@@ -9577,137 +9707,6 @@ export const news: NewsBrief[] = [
       "e2354238",
       "critical-fortiweb-flaw-lets-hackers-bypass-login-a-4b49af",
       "critical-fortiweb-flaw-lets-hackers-bypass-login-as-101-757-"
-    ]
-  },
-  {
-    "slug": "oracle-patches-critical-legacy-flaw-enabling-unaut-cddd4432",
-    "title": "Oracle Patches Critical Legacy Flaw Enabling Unauthenticated Code Execution",
-    "summary": "Oracle released a security patch for a critical vulnerability in Oracle Database allowing remote attackers to execute arbitrary operating system commands. Dubbed Oracle24Shell by Xint researchers, the flaw traces back to version 9.2.0.1 and enables unauthenticated remote code execution without database login credentials. Database administrators must immediately apply official Oracle updates across affected Linux deployments to mitigate remote exploitation risks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/",
-    "publishedAt": "2026-12-16T07:55:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-patches-critical-legacy-flaw-enabling-unaut",
-      "article-cddd4432",
-      "cddd4432",
-      "oracle-patches-critical-legacy-flaw-enabling-unaut-42054a",
-      "oracle-patches-critical-legacy-flaw-enabling-unauthenticated"
-    ]
-  },
-  {
-    "slug": "fake-captcha-attacks-deploy-snappyclient-malware-t-a58c6f64",
-    "title": "Fake CAPTCHA Attacks Deploy SnappyClient Malware to Steal Credentials",
-    "summary": "Threat actors are using fake CAPTCHA prompts on compromised websites to trick Windows users into executing malicious administrative terminal commands. The attack installs SnappyClient malware, which immediately exfiltrates saved browser credentials and session cookies within minutes of execution. Security teams should educate users on social engineering tactics and restrict administrative terminal execution permissions across corporate endpoints.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-captcha-tricks-windows/",
-    "publishedAt": "2026-12-16T07:34:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-captcha-attacks-deploy-snappyclient-malware-t",
-      "article-a58c6f64",
-      "a58c6f64",
-      "fake-captcha-attacks-deploy-snappyclient-malware-t-1d8bc2",
-      "fake-captcha-attacks-deploy-snappyclient-malware-to-steal-cr"
-    ]
-  },
-  {
-    "slug": "metlife-breach-hits-group-benefits-portals-5d9c80e9",
-    "title": "MetLife Breach Hits Group Benefits Portals",
-    "summary": "MetLife confirmed a breach of its US group benefits portals, forcing partial system shutdown. The incident exposed portal authentication weaknesses, enabling unauthorized access to employee benefit data. MetLife applied temporary access controls, is investigating, and advises affected users to monitor account activity, report suspicious activity to security team for further investigation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-    "publishedAt": "2026-12-16T07:19:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "metlife-breach-hits-group-benefits-portals",
-      "article-5d9c80e9",
-      "5d9c80e9",
-      "metlife-breach-hits-group-benefits-portals-5f05c2"
-    ]
-  },
-  {
-    "slug": "new-rust-backdoor-hides-from-security-scans-while-ef65397e",
-    "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
-    "summary": "A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-rust-backdoor/",
-    "publishedAt": "2026-12-16T07:15:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-rust-backdoor-hides-from-security-scans-while",
-      "article-ef65397e",
-      "ef65397e",
-      "new-rust-backdoor-hides-from-security-scans-while-2e25ee",
-      "new-rust-backdoor-hides-from-security-scans-while-giving-hac"
-    ]
-  },
-  {
-    "slug": "iran-aligned-group-deploys-uefi-wiper-on-israeli-f-1bade2eb",
-    "title": "Iran-Aligned Group Deploys UEFI Wiper on Israeli Firm",
-    "summary": "An Iran-aligned threat group deployed the Rust-based UEFI wiper RandReaper against an Israeli defense-linked construction and device manufacturing company. The wiper overwrites firmware and disk sectors, rendering systems inoperable, and demonstrates a targeted firmware-level sabotage capability. Security teams should apply firmware integrity checks, maintain signed firmware updates, and isolate affected devices from the network to mitigate future attacks.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-    "publishedAt": "2026-12-16T07:14:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iran-aligned-group-deploys-uefi-wiper-on-israeli-f",
-      "article-1bade2eb",
-      "1bade2eb",
-      "iran-aligned-group-deploys-uefi-wiper-on-israeli-f-5ca5ad",
-      "iran-aligned-group-deploys-uefi-wiper-on-israeli-firm"
-    ]
-  },
-  {
-    "slug": "randreaper-wipes-data-at-israeli-military-tied-com-c05230eb",
-    "title": "RandReaper Wipes Data at Israeli Military-Tied Company",
-    "summary": "Hackers deployed the undocumented RandReaper data-wiping malware across multiple computers at an Israeli company with military ties, per ESET research. RandReaper erases files without encryption, rendering systems unusable and requiring full restoration from backups, indicating a destructive attack. Teams should isolate affected machines, conduct forensics, and apply the latest ESET anti-malware updates while restoring data from verified backups.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-    "publishedAt": "2026-12-16T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "randreaper-wipes-data-at-israeli-military-tied-com",
-      "article-c05230eb",
-      "c05230eb",
-      "randreaper-wipes-data-at-israeli-military-tied-com-5ee6b5",
-      "randreaper-wipes-data-at-israeli-military-tied-company"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-postgresql16-security-update-c57f91d1",
-    "title": "Red Hat Releases PostgreSQL16 Security Update",
-    "summary": "Red Hat released a security update for PostgreSQL16 on RHEL 10.0 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available for each referenced CVE. Administrators should apply the update promptly to mitigate the identified weaknesses and maintain system integrity in the near term.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116469",
-    "publishedAt": "2026-12-16T06:32:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-postgresql16-security-update",
-      "article-c57f91d1",
-      "c57f91d1",
-      "red-hat-releases-postgresql16-security-update-2ef14f"
     ]
   }
 ];
