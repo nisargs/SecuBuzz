@@ -568,6 +568,7 @@ export function generateSitemapXml(
     { loc: 'https://secubuzz.com/news', priority: '0.9', changefreq: 'hourly' },
     { loc: 'https://secubuzz.com/advisories', priority: '0.9', changefreq: 'daily' },
     { loc: 'https://secubuzz.com/digest', priority: '0.9', changefreq: 'weekly' },
+    { loc: 'https://secubuzz.com/toolkit', priority: '0.9', changefreq: 'weekly' },
     { loc: 'https://secubuzz.com/download', priority: '0.9', changefreq: 'monthly' },
     { loc: 'https://secubuzz.com/publishers', priority: '0.8', changefreq: 'monthly' },
     { loc: 'https://secubuzz.com/sources', priority: '0.8', changefreq: 'weekly' },
