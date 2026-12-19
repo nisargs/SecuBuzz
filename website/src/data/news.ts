@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-zealand-issues-household-cyberattack-advisory-3a2acf22",
+    "title": "New Zealand Issues Household Cyberattack Advisory",
+    "summary": "New Zealand’s National Emergency Management Agency issued a household advisory warning of potential cyber disruptions that could interrupt banking, shopping, and communications. The guidance urges residents to stockpile at least three days of food, water, and essential supplies to mitigate service outages. Compliance with the advisory is voluntary, but authorities recommend immediate preparation to reduce impact.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+    "publishedAt": "2026-12-19T02:40:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-zealand-issues-household-cyberattack-advisory",
+      "article-3a2acf22",
+      "3a2acf22",
+      "new-zealand-issues-household-cyberattack-advisory-2db8a2"
+    ]
+  },
+  {
     "slug": "rhsa-2026-119021-important-php-security-update-9a11f770",
     "title": "RHSA-2026:119021: Important: php security update",
     "summary": "An update for php is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -26,6 +44,26 @@ export const news: NewsBrief[] = [
       "article-9a11f770",
       "9a11f770",
       "rhsa-2026-119021-important-php-security-update-2ef29c"
+    ]
+  },
+  {
+    "slug": "mitel-flaws-exploited-cve-2026-146888-patch-urgent-ab599a04",
+    "title": "Mitel Flaws Exploited; CVE-2026-146888 Patch Urgent",
+    "summary": "Mitel confirmed active exploitation of eight MiCollab and MiVB SVI flaws, with CVSS scores reaching 9.9, identified under MISA-2026-0015. The associated CVE-2026-146888 indicates a use-after-free or type-confusion vulnerability that could allow remote code execution if exploited. Users should upgrade to Mitel 10.3 HF1 or R2.1.0.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/mitel-misa-2026-0015-8-exploited-micollab-mivb-flaws",
+    "publishedAt": "2026-12-19T00:35:35.000Z",
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mitel-flaws-exploited-cve-2026-146888-patch-urgent",
+      "article-ab599a04",
+      "ab599a04",
+      "mitel-flaws-exploited-cve-2026-146888-patch-urgent-71e721"
     ]
   },
   {
@@ -822,6 +860,47 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chromium-v8-type-confusion-cve-2026-153096-fixed-00317bca",
+    "title": "Chromium V8 Type Confusion CVE-2026-153096 Fixed",
+    "summary": "A type-confusion flaw in Chromium’s V8 engine, CVE-2026-153096, was found in Google Chrome. The bug could allow memory manipulation leading to arbitrary code execution, though no public PoC exists. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest release per Google’s advisory in the current update.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153096"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-v8-type-confusion-cve-2026-153096-fixed",
+      "article-00317bca",
+      "00317bca",
+      "chromium-v8-type-confusion-cve-2026-153096-fixed-1fb30e"
+    ]
+  },
+  {
+    "slug": "chromium-ui-use-after-free-cve-2026-153097-address-7384c1f0",
+    "title": "Chromium UI Use-After-Free CVE-2026-153097 Addressed",
+    "summary": "A use-after-free flaw in Chromium’s UI layer, CVE-2026-153097, was identified in Google Chrome. The defect permits an attacker to trigger a memory corruption that could lead to arbitrary code execution, but no active exploitation has been reported. Microsoft Edge, built on Chromium, incorporates the same patch; users should apply the latest update as advised by Google.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153097"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-ui-use-after-free-cve-2026-153097-address",
+      "article-7384c1f0",
+      "7384c1f0",
+      "chromium-ui-use-after-free-cve-2026-153097-address-1fb30e",
+      "chromium-ui-use-after-free-cve-2026-153097-addressed"
     ]
   },
   {
@@ -1727,6 +1806,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "phishing-kit-targets-40-banks-via-live-vishing-0dd610cd",
+    "title": "Phishing Kit Targets 40 Banks via Live Vishing",
+    "summary": "An phishing kit targets customers of 40 US and UK banks, including Chase and Wells Fargo, by delivering spoofed pages only after a human operator approves the visitor. The kit impersonates banks and is designed for vishing calls, exploiting social engineering to harvest credentials. Security teams should verify caller authenticity, enable MFA, and educate users to avoid such calls.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+    "publishedAt": "2026-12-18T10:12:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-kit-targets-40-banks-via-live-vishing",
+      "article-0dd610cd",
+      "0dd610cd",
+      "phishing-kit-targets-40-banks-via-live-vishing-7cebcb"
+    ]
+  },
+  {
+    "slug": "nist-seeks-deepfake-evidence-to-survive-court-9fb4e4ab",
+    "title": "NIST Seeks Deepfake Evidence to Survive Court",
+    "summary": "NIST announced the Guardians of Forensic Evidence initiative to address growing concerns over the authenticity of digital evidence, focusing on deepfake detection. The project will develop an evaluation framework and best-practice guidelines for identifying manipulated images, videos, and audio recordings used in forensic investigations. Forensic examiners and law-enforcement agencies are encouraged to adopt the framework to enhance evidence admissibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+    "publishedAt": "2026-12-18T10:01:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nist-seeks-deepfake-evidence-to-survive-court",
+      "article-9fb4e4ab",
+      "9fb4e4ab",
+      "nist-seeks-deepfake-evidence-to-survive-court-18dbab"
+    ]
+  },
+  {
     "slug": "upwind-integrates-ai-security-amid-market-consolid-22c80fe9",
     "title": "Upwind Integrates AI Security Amid Market Consolidation",
     "summary": "Upwind is building AI security into its cloud security platform amid AI security vendor consolidation. While tech firms acquire specialized vendors, Upwind integrates AI protection to keep pace with rapid AI development and meet CISOs' demand for unified defense. Enterprises should evaluate Upwind's integrated solution for AI threat detection and include it in their cloud security strategy.",
@@ -2275,6 +2390,25 @@ export const news: NewsBrief[] = [
       "article-a2fab8d5",
       "a2fab8d5",
       "vendor-risk-controls-monitoring-contracts-access-244fb5"
+    ]
+  },
+  {
+    "slug": "crowdstrike-launches-falcon-guardian-ai-threat-too-cecd1fb8",
+    "title": "CrowdStrike Launches Falcon Guardian AI Threat Tool",
+    "summary": "CrowdStrike unveiled Falcon Guardian and the CrowdStrike MCP to help security teams investigate emerging AI-based threats. The solution integrates advanced threat detection, behavioral analytics, and machine-learning models to identify malicious AI activity across endpoints and cloud environments. Organizations should deploy Falcon Guardian and MCP to enhance visibility and response to AI-driven attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+    "publishedAt": "2026-12-18T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-launches-falcon-guardian-ai-threat-too",
+      "article-cecd1fb8",
+      "cecd1fb8",
+      "crowdstrike-launches-falcon-guardian-ai-threat-too-5d4227",
+      "crowdstrike-launches-falcon-guardian-ai-threat-tool"
     ]
   },
   {
@@ -9577,141 +9711,6 @@ export const news: NewsBrief[] = [
       "18153077",
       "frontier-access-faces-accelerating-vulnerability-s-446d30",
       "frontier-access-faces-accelerating-vulnerability-surge"
-    ]
-  },
-  {
-    "slug": "two-more-acronis-backup-plugin-vulnerabilities-exp-968ac4ad",
-    "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
-    "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
-    "publishedAt": "2026-12-16T11:40:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "two-more-acronis-backup-plugin-vulnerabilities-exp",
-      "article-968ac4ad",
-      "968ac4ad",
-      "two-more-acronis-backup-plugin-vulnerabilities-exp-1e3fe6",
-      "two-more-acronis-backup-plugin-vulnerabilities-exploited-in-"
-    ]
-  },
-  {
-    "slug": "us-insurers-report-data-breaches-amid-cyberattack-939926d7",
-    "title": "US Insurers Report Data Breaches Amid Cyberattack Wave",
-    "summary": "Three major US insurers-MetLife, Athene, and Allstate-reported intrusions this week, exposing customer data and attributing attacks to AI-driven tactics. The breaches involved unauthorized access to policyholder records, potentially compromising personal information and financial details. Insurers urged customers to monitor accounts, change passwords, and enable multi-factor authentication while deploying vendor-issued security patches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-    "publishedAt": "2026-12-16T11:31:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-insurers-report-data-breaches-amid-cyberattack",
-      "article-939926d7",
-      "939926d7",
-      "us-insurers-report-data-breaches-amid-cyberattack-4508c9",
-      "us-insurers-report-data-breaches-amid-cyberattack-wave"
-    ]
-  },
-  {
-    "slug": "gitlab-fixes-exiftool-code-execution-flaw-3ed27afe",
-    "title": "GitLab Fixes ExifTool Code Execution Flaw",
-    "summary": "GitLab patched a critical flaw in Image::ExifTool that could let attackers execute arbitrary Perl code via crafted image files. CVE-2026-151084 arises from unsafe EXIF metadata handling and may enable remote code execution in GitLab Community and Enterprise Editions. Apply the released patch for CE and EE versions 13.20-13.67 immediately to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "publishedAt": "2026-12-16T11:24:34.000Z",
-    "cves": [
-      "CVE-2026-151084"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-fixes-exiftool-code-execution-flaw",
-      "article-3ed27afe",
-      "3ed27afe",
-      "gitlab-fixes-exiftool-code-execution-flaw-7dd5ac"
-    ]
-  },
-  {
-    "slug": "sap-netweaver-vulnerability-allows-unauthenticated-5a0149aa",
-    "title": "SAP NetWeaver Vulnerability Allows Unauthenticated Compromise",
-    "summary": "A missing authentication flaw in SAP NetWeaver, CVE-2026-120017, permits unauthenticated attackers to fully compromise affected systems. The flaw, rated max severity, has been actively exploited, allowing attackers to bypass authentication and seize full control. SAP released a patch; security teams should apply it immediately and verify authentication controls to block exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-    "publishedAt": "2026-12-16T11:18:31.000Z",
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sap-netweaver-vulnerability-allows-unauthenticated",
-      "article-5a0149aa",
-      "5a0149aa",
-      "sap-netweaver-vulnerability-allows-unauthenticated-11eb3e",
-      "sap-netweaver-vulnerability-allows-unauthenticated-compromis"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116552-critical-389-ds-base-security-bug-931a7eee",
-    "title": "RHSA-2026:116552: Critical: 389-ds-base security, bug fix, and enhancement update",
-    "summary": "An update for 389-ds-base is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116552",
-    "publishedAt": "2026-12-16T11:08:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116552-critical-389-ds-base-security-bug",
-      "article-931a7eee",
-      "931a7eee",
-      "rhsa-2026-116552-critical-389-ds-base-security-bug-2ef152",
-      "rhsa-2026-116552-critical-389-ds-base-security-bug-fix-and-e"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-update-for-389-ds-base-d2d551bb",
-    "title": "Red Hat Issues Critical Update for 389-ds-base",
-    "summary": "Red Hat released a critical update for 389-ds-base on RHEL 10.2 EUS, fixing multiple security flaws. The patch addresses high-severity CVEs with CVSS scores up to 9.0, preventing remote code execution and privilege escalation. Red Hat advises installing RHSA-2026:116551 immediately via standard update channels to mitigate risk; no workarounds are available.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116551",
-    "publishedAt": "2026-12-16T11:08:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-update-for-389-ds-base",
-      "article-d2d551bb",
-      "d2d551bb",
-      "red-hat-issues-critical-update-for-389-ds-base-2ef152"
-    ]
-  },
-  {
-    "slug": "missouri-virginia-governors-respond-to-unemploymen-a8326b35",
-    "title": "Missouri, Virginia Governors Respond to Unemployment Portal Cyberattacks",
-    "summary": "Cyberattacks have targeted unemployment insurance portals across several US states, prompting gubernatorial intervention. The governors of Missouri and Virginia announced responsive actions addressing the attacks on their states' unemployment systems, though specific intrusion details and threat vectors remain undisclosed. Security teams administering state benefits platforms should monitor official advisories and apply recommended protective measures.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-    "publishedAt": "2026-12-16T11:08:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "missouri-virginia-governors-respond-to-unemploymen",
-      "article-a8326b35",
-      "a8326b35",
-      "missouri-virginia-governors-respond-to-unemploymen-139204",
-      "missouri-virginia-governors-respond-to-unemployment-portal-c"
     ]
   }
 ];
