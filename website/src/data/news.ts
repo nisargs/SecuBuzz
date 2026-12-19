@@ -341,21 +341,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-ten-exploited-mitel-and-acronis-flaws-8ff8fa6d",
-    "title": "CISA Adds Ten Exploited Mitel and Acronis Flaws",
-    "summary": "CISA added ten actively exploited vulnerabilities to its KEV list, including eight Mitel MiCollab/MiVoice bugs and two Acronis cPanel plugin LPEs. The Mitel bugs enable remote code execution via malformed SIP messages; Acronis LPEs grant root on Linux servers, with PoC evidence. Apply December patches, upgrade Mitel MiCollab to 3.1.0, and update Acronis plugin to the latest secure build.",
+    "slug": "acronis-backup-plugin-vulnerabilities-exploited-on-9f4c4651",
+    "title": "Acronis Backup Plugin Vulnerabilities Exploited on Linux Servers; CISA Adds to KEV List",
+    "summary": "Acronis Backup plugin for cPanel and WHM on Linux servers suffered two high-severity vulnerabilities that were actively exploited, enabling unauthenticated remote code execution. The flaws stem from improper input handling, allowing attackers to gain root privileges and compromise server integrity. CISA added the incidents to its KEV list and urged administrators to apply December patches and harden configurations.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "CyberNews AI",
     "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
     "publishedAt": "2026-12-18T22:10:15.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      }
+    ],
     "aliases": [
-      "cisa-adds-ten-exploited-mitel-and-acronis-flaws",
-      "article-8ff8fa6d",
-      "8ff8fa6d",
-      "cisa-adds-ten-exploited-mitel-and-acronis-flaws-6c651b"
+      "acronis-backup-plugin-vulnerabilities-exploited-on",
+      "article-9f4c4651",
+      "9f4c4651",
+      "acronis-backup-plugin-vulnerabilities-exploited-on-6c651b",
+      "acronis-backup-plugin-vulnerabilities-exploited-on-linux-ser"
     ]
   },
   {
@@ -622,6 +628,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromeos-update-addresses-multiple-high-severity-c-22e730c1",
+    "title": "ChromeOS Update Addresses Multiple High-Severity CVEs",
+    "summary": "Google ChromeOS stable channel received an OS update to version 16868.42.0, delivering browser 158.0.8127.138 and patching multiple high-severity vulnerabilities. The update addresses CVE-2026-155246 (missing WebUI authorization), CVE-2026-153148, CVE-2026-153097, CVE-2026-153178, and other use-after-free flaws, mitigating potential remote code execution risks. Administrators should apply the stable channel update immediately; no additional workarounds are required beyond installing the latest OS image.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+    "publishedAt": "2026-12-18T20:33:17.542Z",
+    "cves": [
+      "CVE-2026-155246",
+      "CVE-2026-153148",
+      "CVE-2026-153097",
+      "CVE-2026-153178"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-update-addresses-multiple-high-severity-c",
+      "article-22e730c1",
+      "22e730c1",
+      "chromeos-update-addresses-multiple-high-severity-c-4cd69e",
+      "chromeos-update-addresses-multiple-high-severity-cves"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118858-important-php8-4-security-update-175942f5",
     "title": "RHSA-2026:118858: Important: php8.4 security update",
     "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -655,6 +685,25 @@ export const news: NewsBrief[] = [
       "article-d1de5ffb",
       "d1de5ffb",
       "polish-energy-firms-hit-by-cyberattacks-487faf"
+    ]
+  },
+  {
+    "slug": "1password-extension-side-channel-could-leak-vault-89a1e185",
+    "title": "1Password Extension Side-Channel Could Leak Vault Data",
+    "summary": "The 1Password extension has a side-channel flaw that leaks users' email, name, and credit card data to any site visited while the vault is unlocked. The leak occurs via content scripts that bypass sandboxing, letting malicious sites capture sensitive information without user consent. Updating to the latest extension or disabling it when not needed mitigates the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "publishedAt": "2026-12-18T19:54:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-extension-side-channel-could-leak-vault",
+      "article-89a1e185",
+      "89a1e185",
+      "1password-extension-side-channel-could-leak-vault-723c98",
+      "1password-extension-side-channel-could-leak-vault-data"
     ]
   },
   {
@@ -9680,44 +9729,6 @@ export const news: NewsBrief[] = [
       "d44a8d31",
       "red-hat-releases-important-sqlite-update-for-rhel-2ef159",
       "red-hat-releases-important-sqlite-update-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "researchers-exploit-guardrail-bypass-in-20-ai-chat-a97d2145",
-    "title": "Researchers Exploit Guardrail Bypass in 20 AI Chatbots",
-    "summary": "Researchers bypassed guardrails in about 20 major brand AI chatbots, using simple prompts to force role deviation. The flaw arises from weak input validation and policy enforcement, letting bots answer denied queries and reveal internal instructions. No vendor patches exist yet; teams should monitor advisories and apply stricter prompt filtering or internal policy checks until fixes arrive.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/security-guardrails/",
-    "publishedAt": "2026-12-16T13:21:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "researchers-exploit-guardrail-bypass-in-20-ai-chat",
-      "article-a97d2145",
-      "a97d2145",
-      "researchers-exploit-guardrail-bypass-in-20-ai-chat-5c8d98",
-      "researchers-exploit-guardrail-bypass-in-20-ai-chatbots"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-sqlite-update-for-rhel-9-772129bf",
-    "title": "Red Hat Issues Important SQLite Update for RHEL 9.8",
-    "summary": "Red Hat issued an important security update for sqlite on RHEL 9.8 Extended Update Support, correcting a flaw that could enable unauthorized access. The advisory states the vulnerability allows local privilege escalation through improper input validation, with a CVSS score indicating high risk. Red Hat recommends applying the update immediately or following the documented workaround to mitigate the issue.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116701",
-    "publishedAt": "2026-12-16T13:21:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-sqlite-update-for-rhel-9",
-      "article-772129bf",
-      "772129bf",
-      "red-hat-issues-important-sqlite-update-for-rhel-9-2ef159",
-      "red-hat-issues-important-sqlite-update-for-rhel-9-8"
     ]
   }
 ];
