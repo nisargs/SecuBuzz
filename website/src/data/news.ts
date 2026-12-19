@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e",
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "publishedAt": "2026-12-19T15:26:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-fixes-in-openai-codex-claude-code-bug-repor",
+      "article-ddcceb4e",
+      "ddcceb4e",
+      "github-fixes-in-openai-codex-claude-code-bug-repor-61b98e",
+      "github-fixes-in-openai-codex-claude-code-bug-reports-push-ma"
+    ]
+  },
+  {
+    "slug": "russian-hacker-jailed-in-us-for-sector16-operation-9f58befe",
+    "title": "Russian Hacker Jailed in US for Sector16 Operations",
+    "summary": "Artem Revenskii, a member of Russian government-sponsored Sector16, was arrested in the United States for attacks on industrial control and SCADA systems. Sector16 used credential theft and remote code execution to compromise critical infrastructure, but no large-scale data breach was reported. U.S. authorities charged Revenskii, highlighting the importance of monitoring supply-chain and industrial control system security.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "publishedAt": "2026-12-19T12:24:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-hacker-jailed-in-us-for-sector16-operation",
+      "article-9f58befe",
+      "9f58befe",
+      "russian-hacker-jailed-in-us-for-sector16-operation-2de2e2",
+      "russian-hacker-jailed-in-us-for-sector16-operations"
+    ]
+  },
+  {
     "slug": "rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5",
     "title": "RHSA-2026:119053: Important: php:7.4 security update",
     "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -1094,6 +1132,69 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-use-after-free-cve-2026-153215-fixed-in-edg-18013b5a",
+    "title": "Chrome Use-After-Free CVE-2026-153215 Fixed in Edge",
+    "summary": "A use-after-free flaw (CVE-2026-153215) in Google Chrome's Grid component allows memory corruption. The vulnerability permits arbitrary code execution if an attacker can supply crafted input, though no public exploit has been reported. Microsoft Edge, which incorporates Chromium, has applied the patch; users should update to the latest Edge or Chrome release per Google Chrome Releases.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153215"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-use-after-free-cve-2026-153215-fixed-in-edg",
+      "article-18013b5a",
+      "18013b5a",
+      "chrome-use-after-free-cve-2026-153215-fixed-in-edg-1fb307",
+      "chrome-use-after-free-cve-2026-153215-fixed-in-edge"
+    ]
+  },
+  {
+    "slug": "chrome-android-translate-use-after-free-cve-2026-1-3c688e92",
+    "title": "Chrome Android Translate Use-After-Free CVE-2026-153221 Fixed",
+    "summary": "A use-after-free flaw (CVE-2026-153221) in Google Chrome's Translate component on Android can corrupt memory. The vulnerability enables arbitrary code execution if an attacker can supply malicious translation data, though no public exploit has been disclosed. Microsoft Edge, which incorporates Chromium, has applied the patch; users should update to the latest Edge or Chrome Android release per Google Chrome Releases.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153221"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-android-translate-use-after-free-cve-2026-1",
+      "article-3c688e92",
+      "3c688e92",
+      "chrome-android-translate-use-after-free-cve-2026-1-1fb307",
+      "chrome-android-translate-use-after-free-cve-2026-153221-fixe"
+    ]
+  },
+  {
+    "slug": "chrome-workers-type-confusion-cve-2026-153222-fixe-0937d883",
+    "title": "Chrome Workers Type Confusion CVE-2026-153222 Fixed",
+    "summary": "A type-confusion flaw (CVE-2026-153222) in Google Chrome's Workers module can lead to memory corruption. The bug allows an attacker to trigger arbitrary code execution via crafted worker scripts, but no active exploitation has been reported. Microsoft Edge, which incorporates Chromium, has released the patch; users should upgrade to the latest Edge or Chrome version per Google Chrome Releases.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153222"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-workers-type-confusion-cve-2026-153222-fixe",
+      "article-0937d883",
+      "0937d883",
+      "chrome-workers-type-confusion-cve-2026-153222-fixe-1fb307",
+      "chrome-workers-type-confusion-cve-2026-153222-fixed"
     ]
   },
   {
@@ -9619,99 +9720,6 @@ export const news: NewsBrief[] = [
       "c05dec31",
       "broadcom-enhances-truesource-with-risk-based-vulne-7a3b2d",
       "broadcom-enhances-truesource-with-risk-based-vulnerability-m"
-    ]
-  },
-  {
-    "slug": "fortiweb-admin-compromise-via-cve-2026-142383-expl-e71b525a",
-    "title": "FortiWeb Admin Compromise via CVE-2026-142383 Exploit",
-    "summary": "Hackers exploit CVE-2026-142383 in FortiWeb to plant admin accounts, steal TLS keys, and pivot internally. The flaw allows authenticated remote code execution via malformed configuration files, enabling privilege escalation and credential theft. Fortinet released a patch in the same update; administrators should apply the latest firmware and enforce least-privilege access controls.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-    "publishedAt": "2026-12-16T14:22:28.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortiweb-admin-compromise-via-cve-2026-142383-expl",
-      "article-e71b525a",
-      "e71b525a",
-      "fortiweb-admin-compromise-via-cve-2026-142383-expl-32fafe",
-      "fortiweb-admin-compromise-via-cve-2026-142383-exploit"
-    ]
-  },
-  {
-    "slug": "chrome-beta-161-released-for-ios-3ab2df39",
-    "title": "Chrome Beta 161 Released for iOS",
-    "summary": "Google Chrome released Beta 161 (161.0.8219.5) for iOS, expanding the beta channel for mobile users. The update includes a partial list of changes available in the Git log, with bug reporting encouraged through the filing system. Users should install the new beta via the App Store when it becomes available and report any issues to maintain stability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01702610621.html",
-    "publishedAt": "2026-12-16T14:13:32.478Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-161-released-for-ios",
-      "article-3ab2df39",
-      "3ab2df39",
-      "chrome-beta-161-released-for-ios-564bf6"
-    ]
-  },
-  {
-    "slug": "managing-agent-deployment-via-arctic-wolf-portal-ce3b7e7f",
-    "title": "Managing Agent Deployment via Arctic Wolf Portal",
-    "summary": "Arctic Wolf published a walkthrough on managing agent deployment through its portal, focusing on self-service telemetry and integration features. The demo demonstrates how to provision, configure, and monitor agents, as well as link them to existing security information and event management systems. Security teams can use the portal’s dashboards to track agent health and apply configuration updates without manual intervention.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-to-manage-agent-deployment-with-arctic-wolf/",
-    "publishedAt": "2026-12-16T14:02:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "managing-agent-deployment-via-arctic-wolf-portal",
-      "article-ce3b7e7f",
-      "ce3b7e7f",
-      "managing-agent-deployment-via-arctic-wolf-portal-519fda"
-    ]
-  },
-  {
-    "slug": "cloudflare-radar-highlights-2026-traffic-trends-b8666552",
-    "title": "Cloudflare Radar Highlights 2026 Traffic Trends",
-    "summary": "Cloudflare Radar recorded 2026 traffic shifts, with bots dominating HTML requests, a World Cup final redirecting global traffic, and Starlink expanding reach to remote regions, increasing overall traffic volume. Security events rose, showing tighter defensive posture across the Internet, especially in DDoS mitigation. Insights help teams refine bot mitigation, routing, and resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-    "publishedAt": "2026-12-16T14:01:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-radar-highlights-2026-traffic-trends",
-      "article-b8666552",
-      "b8666552",
-      "cloudflare-radar-highlights-2026-traffic-trends-5ddfcc"
-    ]
-  },
-  {
-    "slug": "reducing-wasteful-web-crawling-with-smart-requests-e81b1221",
-    "title": "Reducing Wasteful Web Crawling with Smart Requests",
-    "summary": "Cloudflare examined the inefficiency of web crawlers, noting that roughly one in three requests retrieves content the crawler already possesses. The study measured request patterns, identified causes such as stale cache headers, and quantified the wasted bandwidth and processing resources. Recommendations include implementing conditional GETs, leveraging ETag validation, and configuring crawler schedules to trigger only on content changes, reducing traffic.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
-    "publishedAt": "2026-12-16T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "reducing-wasteful-web-crawling-with-smart-requests",
-      "article-e81b1221",
-      "e81b1221",
-      "reducing-wasteful-web-crawling-with-smart-requests-64d624"
     ]
   }
 ];

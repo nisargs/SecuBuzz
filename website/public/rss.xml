@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:44:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub &apos;fixes&apos; in OpenAI Codex, Claude Code bug reports push malware</title>
+      <link>https://secubuzz.com/news/github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e</guid>
+      <description><![CDATA[Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.]]></description>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Russian Hacker Jailed in US for Sector16 Operations</title>
+      <link>https://secubuzz.com/news/russian-hacker-jailed-in-us-for-sector16-operation-9f58befe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-hacker-jailed-in-us-for-sector16-operation-9f58befe</guid>
+      <description><![CDATA[Artem Revenskii, a member of Russian government-sponsored Sector16, was arrested in the United States for attacks on industrial control and SCADA systems. Sector16 used credential theft and remote code execution to compromise critical infrastructure, but no large-scale data breach was reported. U.S. authorities charged Revenskii, highlighting the importance of monitoring supply-chain and industrial control system security.]]></description>
+      <pubDate>Sat, 19 Dec 2026 12:24:27 GMT</pubDate>
+      <source url="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">SecurityWeek</source>
+      <category>Nation State</category>
+    </item>
     <item>
       <title>RHSA-2026:119053: Important: php:7.4 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 17:44:35 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases PHP Security Update for RHEL 9.4</title>
-      <link>https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-4-c4940716</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-4-c4940716</guid>
-      <description><![CDATA[Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory's links. Security teams should apply the patch immediately to mitigate the identified weaknesses and maintain system integrity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:17:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118811">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases PHP Security Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-8-ab466d84</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-php-security-update-for-rhel-9-8-ab466d84</guid>
-      <description><![CDATA[Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The advisory rates the update as Important, with CVE references and CVSS scores available in the links. Applying the patch promptly is recommended to close the identified security gaps and ensure system stability.]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:16:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118808">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
