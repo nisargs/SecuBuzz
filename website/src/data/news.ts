@@ -1158,6 +1158,86 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-safebrowsing-use-after-free-vulnerability-f621cb48",
+    "title": "Chromium Safebrowsing Use-After-Free Vulnerability",
+    "summary": "A use-after-free flaw (CVE-2026-153228) in Chromium’s Safebrowsing component can corrupt memory during URL validation. Improper reference counting when a cached URL is freed could let an attacker trigger a crash or arbitrary code execution. Microsoft Edge incorporates the same patch; users should update to the latest Chrome or Edge release to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153228"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-safebrowsing-use-after-free-vulnerability",
+      "article-f621cb48",
+      "f621cb48",
+      "chromium-safebrowsing-use-after-free-vulnerability-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-webgl-use-after-free-vulnerability-bd7bc97c",
+    "title": "Chromium WebGL Use-After-Free Vulnerability",
+    "summary": "A use-after-free flaw (CVE-2026-153229) in Chromium’s WebGL implementation can corrupt memory during graphics rendering. The issue arises when a freed WebGL buffer is accessed, potentially enabling an attacker to crash the browser or execute arbitrary code. Microsoft Edge incorporates the same patch; users should install the Chrome or Edge update via the Google Chrome Releases page to protect against exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153229"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-webgl-use-after-free-vulnerability",
+      "article-bd7bc97c",
+      "bd7bc97c",
+      "chromium-webgl-use-after-free-vulnerability-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-blink-use-after-free-vulnerability-ae3ab29b",
+    "title": "Chromium Blink Use-After-Free Vulnerability",
+    "summary": "A use-after-free flaw (CVE-2026-153230) in Chromium’s Blink rendering engine can corrupt memory during DOM processing. The vulnerability occurs when a freed DOM node is accessed, which could allow an attacker to crash the browser or execute arbitrary code.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153230"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-blink-use-after-free-vulnerability",
+      "article-ae3ab29b",
+      "ae3ab29b",
+      "chromium-blink-use-after-free-vulnerability-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-tint-buffer-overflow-vulnerability-76174c26",
+    "title": "Chromium Tint Buffer Overflow Vulnerability",
+    "summary": "A buffer overflow flaw (CVE-2026-153232) in Chromium’s Tint color management can corrupt memory during image processing. The bug is triggered when an oversized color profile is parsed, potentially allowing an attacker to crash the browser or execute arbitrary code. Microsoft Edge incorporates the same patch; users should install the latest Chrome or Edge update via the Google Chrome Releases page.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153232"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-tint-buffer-overflow-vulnerability",
+      "article-76174c26",
+      "76174c26",
+      "chromium-tint-buffer-overflow-vulnerability-1fb307"
+    ]
+  },
+  {
     "slug": "chrome-xml-type-confusion-vulnerability-cve-2026-1-ba389253",
     "title": "Chrome XML Type Confusion Vulnerability CVE-2026-153231",
     "summary": "A type-confusion flaw in Chromium’s XML parser (CVE-2026-153231) lets malicious XML be processed by Google Chrome and Microsoft Edge. The flaw arises from improper type handling during XML node creation, enabling unauthenticated code execution in the renderer and compromising data. Microsoft and Google released patches in Chrome update; users should install Chromium or Edge to mitigate risk.",
@@ -9661,82 +9741,6 @@ export const news: NewsBrief[] = [
       "408ce8a6",
       "oracle-issues-vulnerability-advisory-for-multiple-490b0b",
       "oracle-issues-vulnerability-advisory-for-multiple-products"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116825-important-libfontenc-security-upd-a36ba208",
-    "title": "RHSA-2026:116825: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116825",
-    "publishedAt": "2026-12-16T15:06:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116825-important-libfontenc-security-upd",
-      "article-a36ba208",
-      "a36ba208",
-      "rhsa-2026-116825-important-libfontenc-security-upd-2ef15d",
-      "rhsa-2026-116825-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "sap-netweaver-saml-bypass-grants-superuser-access-b88b6fd3",
-    "title": "SAP NetWeaver SAML Bypass Grants Superuser Access",
-    "summary": "The CVE-2026-120017 SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP allows remote unauthenticated attackers to forge authentication responses. Exploitation enables attackers to assume any user identity, including SAP system super user and DDIC super user, granting full platform control. SAP has not yet released a patch; administrators should disable SAML authentication or apply vendor updates as soon as available.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
-    "publishedAt": "2026-12-16T15:05:35.000Z",
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sap-netweaver-saml-bypass-grants-superuser-access",
-      "article-b88b6fd3",
-      "b88b6fd3",
-      "sap-netweaver-saml-bypass-grants-superuser-access-24a695"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116828-important-squid-4-security-update-d34ad77b",
-    "title": "RHSA-2026:116828: Important: squid:4 security update",
-    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116828",
-    "publishedAt": "2026-12-16T15:01:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116828-important-squid-4-security-update",
-      "article-d34ad77b",
-      "d34ad77b",
-      "rhsa-2026-116828-important-squid-4-security-update-2ef15d"
-    ]
-  },
-  {
-    "slug": "assessing-exposure-amid-growing-cisa-vulnerability-bad657e1",
-    "title": "Assessing Exposure Amid Growing CISA Vulnerability Catalog",
-    "summary": "Security teams confront a growing CISA Known Exploited Vulnerabilities catalog, increasing pressure to assess actual exposure today. RapidFort outlines that runtime visibility, continuous vulnerability intelligence, and container hardening enable prioritization of remediation efforts. Adopting these practices helps organizations identify which vulnerabilities affect their environments and proactively focus patching resources accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "publishedAt": "2026-12-16T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "assessing-exposure-amid-growing-cisa-vulnerability",
-      "article-bad657e1",
-      "bad657e1",
-      "assessing-exposure-amid-growing-cisa-vulnerability-4d40ac",
-      "assessing-exposure-amid-growing-cisa-vulnerability-catalog"
     ]
   }
 ];
