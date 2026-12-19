@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:45:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:44:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quest Diagnostics Breach Exposes 2.45M Patient Records</title>
+      <link>https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893</guid>
+      <description><![CDATA[Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:41:27 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP</title>
       <link>https://secubuzz.com/news/cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f</link>
@@ -14,6 +23,15 @@
       <description><![CDATA[Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.]]></description>
       <pubDate>Fri, 18 Dec 2026 22:22:05 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>AWS FreeRTOS-Plus-TCP CVEs Threaten Network Stability</title>
+      <link>https://secubuzz.com/news/aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703</guid>
+      <description><![CDATA[AWS Security Bulletin reports three CVE-2026-154233, CVE-2026-154234, and CVE-2026-154235 affecting FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. CVE-2026-154233 allows a remote unauthenticated actor to corrupt heap memory adjacent to a network buffer via crafted IPv6 TCP segments, potentially halting the device’s networking task. AWS recommends upgrading to the latest FreeRTOS-Plus-TCP release or applying the vendor-issued patch to restore normal operation.]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:21:56 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
     </item>
     <item>
@@ -33,6 +51,15 @@
       <pubDate>Fri, 18 Dec 2026 22:21:35 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Polish Energy Firms Hit by Disruptive Hackers</title>
+      <link>https://secubuzz.com/news/polish-energy-firms-hit-by-disruptive-hackers-6db320d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-hit-by-disruptive-hackers-6db320d4</guid>
+      <description><![CDATA[Hackers targeted two Polish energy companies, disrupting operations and causing service interruptions. The attacks leveraged compromised credentials and malicious scripts to disable key network components, but no data exfiltration was reported. Polish authorities are investigating the incident, and operators are advised to review access controls and apply the latest firmware updates.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:36:22 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption">Dark Reading</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:118890: Critical: kpatch-patch-5_14_0-741_27_1 security update</title>
@@ -428,33 +455,6 @@
       <description><![CDATA[An article discusses how lack of reporting time to ownership delays risk reduction across teams. The piece emphasizes building a metric to track ownership time, enabling clearer accountability. It recommends that organizations implement processes to capture, analyze, and act on ownership timelines, thereby accelerating risk mitigation and reducing delays across projects.]]></description>
       <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
       <source url="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials</title>
-      <link>https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011</guid>
-      <description><![CDATA[An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:57:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-gateways/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure</title>
-      <link>https://secubuzz.com/news/self-spreading-xred-malware-targets-industrial-net-be269024</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/self-spreading-xred-malware-targets-industrial-net-be269024</guid>
-      <description><![CDATA[XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS).]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:57:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/self-spreading-xred-malware/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Coding Agents Accelerate Attackers&apos; Head Start</title>
-      <link>https://secubuzz.com/news/ai-coding-agents-accelerate-attackers-head-start-1e607faf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-coding-agents-accelerate-attackers-head-start-1e607faf</guid>
-      <description><![CDATA[The discussion highlights how attackers leverage AI coding agents to gain a head start in exploiting software supply chains. The conversation explains that AI-driven code generation can accelerate vulnerability discovery and deployment, increasing risk for fast-moving startups. The speakers recommend integrating secure coding practices, continuous monitoring, and AI-aware threat modeling to mitigate these emerging risks.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:54:26 GMT</pubDate>
-      <source url="https://socket.dev/blog/vlad-kachur-securing-ai-development">Socket.dev</source>
       <category>General</category>
     </item>
   </channel>

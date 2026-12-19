@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893",
+    "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
+    "summary": "Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "publishedAt": "2026-12-18T22:41:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quest-diagnostics-breach-exposes-2-45m-patient-rec",
+      "article-ba797893",
+      "ba797893",
+      "quest-diagnostics-breach-exposes-2-45m-patient-rec-2de158",
+      "quest-diagnostics-breach-exposes-2-45m-patient-records"
+    ]
+  },
+  {
     "slug": "cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f",
     "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
     "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.",
@@ -29,6 +48,29 @@ export const news: NewsBrief[] = [
       "e3eea83f",
       "cve-2026-144287-use-after-free-in-the-tcp-listen-h-52c164",
       "cve-2026-144287-use-after-free-in-the-tcp-listen-handler-in-"
+    ]
+  },
+  {
+    "slug": "aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703",
+    "title": "AWS FreeRTOS-Plus-TCP CVEs Threaten Network Stability",
+    "summary": "AWS Security Bulletin reports three CVE-2026-154233, CVE-2026-154234, and CVE-2026-154235 affecting FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. CVE-2026-154233 allows a remote unauthenticated actor to corrupt heap memory adjacent to a network buffer via crafted IPv6 TCP segments, potentially halting the device’s networking task. AWS recommends upgrading to the latest FreeRTOS-Plus-TCP release or applying the vendor-issued patch to restore normal operation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+    "publishedAt": "2026-12-18T22:21:56.000Z",
+    "cves": [
+      "CVE-2026-154233",
+      "CVE-2026-154234",
+      "CVE-2026-154235"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-freertos-plus-tcp-cves-threaten-network-stabil",
+      "article-53524703",
+      "53524703",
+      "aws-freertos-plus-tcp-cves-threaten-network-stabil-510c8b",
+      "aws-freertos-plus-tcp-cves-threaten-network-stability"
     ]
   },
   {
@@ -73,6 +115,24 @@ export const news: NewsBrief[] = [
       "05fbf003",
       "issue-with-deep-java-library-djl-model-loading-and-4da2da",
       "issue-with-deep-java-library-djl-model-loading-and-remote-ur"
+    ]
+  },
+  {
+    "slug": "polish-energy-firms-hit-by-disruptive-hackers-6db320d4",
+    "title": "Polish Energy Firms Hit by Disruptive Hackers",
+    "summary": "Hackers targeted two Polish energy companies, disrupting operations and causing service interruptions. The attacks leveraged compromised credentials and malicious scripts to disable key network components, but no data exfiltration was reported. Polish authorities are investigating the incident, and operators are advised to review access controls and apply the latest firmware updates.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "publishedAt": "2026-12-18T21:36:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-energy-firms-hit-by-disruptive-hackers",
+      "article-6db320d4",
+      "6db320d4",
+      "polish-energy-firms-hit-by-disruptive-hackers-64c1fb"
     ]
   },
   {
@@ -9661,61 +9721,6 @@ export const news: NewsBrief[] = [
       "3955d6d2",
       "pr-manager-explores-cybersecurity-research-partner-11d67e",
       "pr-manager-explores-cybersecurity-research-partnerships"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-edge-manager-flaws-in-version-1-3-1fa3121b",
-    "title": "Red Hat Patches Edge Manager Flaws in Version 1.3.3",
-    "summary": "Red Hat issued security advisory RHSA-2026:116560, an Important-rated update for Red Hat Edge Manager version 1.3.3. The advisory remediates security flaws in the edge infrastructure management platform, though specific vulnerability identifiers and technical details were not disclosed in the announcement. Administrators should update affected Edge Manager deployments to version 1.3.3 and verify fixes through Red Hat's official advisory channels.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116560",
-    "publishedAt": "2026-12-16T10:57:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-edge-manager-flaws-in-version-1-3",
-      "article-1fa3121b",
-      "1fa3121b",
-      "red-hat-patches-edge-manager-flaws-in-version-1-3-2ef153",
-      "red-hat-patches-edge-manager-flaws-in-version-1-3-3"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-windows-hello-sign-in-issues-c53311e1",
-    "title": "Microsoft Fixes Windows Hello Sign-In Issues",
-    "summary": "Microsoft resolved Windows Hello sign-in issues triggered by December 2026 security updates. The flaw caused authentication failures due to incorrect credential validation logic, affecting users attempting biometric logins. Microsoft released a patch in the subsequent update cycle; users should immediately install the latest cumulative update to restore Windows Hello functionality.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "publishedAt": "2026-12-16T10:54:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-windows-hello-sign-in-issues",
-      "article-c53311e1",
-      "c53311e1",
-      "microsoft-fixes-windows-hello-sign-in-issues-1091e6"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openssh-security-update-5e9c93f8",
-    "title": "Red Hat Releases Openssh Security Update",
-    "summary": "Red Hat released a security update for OpenSSH on RHEL 10.2 EUS, addressing multiple vulnerabilities identified by CVE references. The flaws involve authentication bypass and privilege escalation, with CVSS scores indicating high severity, and include a buffer overflow in SSH protocol handling. Red Hat recommends applying the update immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116535",
-    "publishedAt": "2026-12-16T10:35:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-openssh-security-update",
-      "article-5e9c93f8",
-      "5e9c93f8",
-      "red-hat-releases-openssh-security-update-2ef152"
     ]
   }
 ];
