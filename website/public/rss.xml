@@ -5,16 +5,16 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:43:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:17:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>GitHub &apos;fixes&apos; in OpenAI Codex, Claude Code bug reports push malware</title>
-      <link>https://secubuzz.com/news/github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e</guid>
-      <description><![CDATA[Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.]]></description>
+      <title>Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code</title>
+      <link>https://secubuzz.com/news/threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9</guid>
+      <description><![CDATA[Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.]]></description>
       <pubDate>Sat, 19 Dec 2026 15:26:32 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
-      <category>General</category>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Konami Breach Affects 2.24 Million Accounts</title>

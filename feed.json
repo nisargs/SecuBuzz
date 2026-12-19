@@ -2,18 +2,23 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-    "headline": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
+    "title": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
+    "headline": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
+    "summary": "Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
     "source": "BleepingComputer",
     "publishedAt": "2026-12-19T15:26:32.000Z",
     "ingestedAt": "2026-12-19T15:43:49.612Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -998,6 +1003,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+    "title": "Chrome XML Type Confusion Vulnerability CVE-2026-153231",
+    "headline": "Chrome XML Type Confusion Vulnerability CVE-2026-153231",
+    "summary": "A type-confusion flaw in Chromium’s XML parser (CVE-2026-153231) lets malicious XML be processed by Google Chrome and Microsoft Edge. The flaw arises from improper type handling during XML node creation, enabling unauthenticated code execution in the renderer and compromising data. Microsoft and Google released patches in Chrome update; users should install Chromium or Edge to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "ingestedAt": "2026-12-19T17:17:07.970Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
     "additionalSources": []
   },
   {
@@ -8356,22 +8377,5 @@
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:116832",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116832",
-    "title": "RHSA-2026:116832: Important: squid:4 security update",
-    "headline": "RHSA-2026:116832: Important: squid:4 security update",
-    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T14:57:34.000Z",
-    "ingestedAt": "2026-12-17T07:44:46.280Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

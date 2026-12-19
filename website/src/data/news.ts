@@ -11,22 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "github-fixes-in-openai-codex-claude-code-bug-repor-ddcceb4e",
-    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-    "category": "General",
-    "severity": "MEDIUM",
+    "slug": "threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9",
+    "title": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
+    "summary": "Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
     "publishedAt": "2026-12-19T15:26:32.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      }
+    ],
     "aliases": [
-      "github-fixes-in-openai-codex-claude-code-bug-repor",
-      "article-ddcceb4e",
-      "ddcceb4e",
-      "github-fixes-in-openai-codex-claude-code-bug-repor-61b98e",
-      "github-fixes-in-openai-codex-claude-code-bug-reports-push-ma"
+      "threat-actors-post-fake-github-fixes-to-push-malwa",
+      "article-2e088dd9",
+      "2e088dd9",
+      "threat-actors-post-fake-github-fixes-to-push-malwa-61b98e",
+      "threat-actors-post-fake-github-fixes-to-push-malware-in-open"
     ]
   },
   {
@@ -1150,6 +1155,27 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-xml-type-confusion-vulnerability-cve-2026-1-ba389253",
+    "title": "Chrome XML Type Confusion Vulnerability CVE-2026-153231",
+    "summary": "A type-confusion flaw in Chromium’s XML parser (CVE-2026-153231) lets malicious XML be processed by Google Chrome and Microsoft Edge. The flaw arises from improper type handling during XML node creation, enabling unauthenticated code execution in the renderer and compromising data. Microsoft and Google released patches in Chrome update; users should install Chromium or Edge to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153231"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-xml-type-confusion-vulnerability-cve-2026-1",
+      "article-ba389253",
+      "ba389253",
+      "chrome-xml-type-confusion-vulnerability-cve-2026-1-1fb307",
+      "chrome-xml-type-confusion-vulnerability-cve-2026-153231"
     ]
   },
   {
@@ -9711,24 +9737,6 @@ export const news: NewsBrief[] = [
       "bad657e1",
       "assessing-exposure-amid-growing-cisa-vulnerability-4d40ac",
       "assessing-exposure-amid-growing-cisa-vulnerability-catalog"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116832-important-squid-4-security-update-3b22295f",
-    "title": "RHSA-2026:116832: Important: squid:4 security update",
-    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116832",
-    "publishedAt": "2026-12-16T14:57:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116832-important-squid-4-security-update",
-      "article-3b22295f",
-      "3b22295f",
-      "rhsa-2026-116832-important-squid-4-security-update-2ef15d"
     ]
   }
 ];
