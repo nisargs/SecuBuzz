@@ -295,6 +295,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "jws-operator-v2-3-5-released-for-openshift-28d1a26d",
+    "title": "JWS Operator v2.3.5 Released for OpenShift",
+    "summary": "Red Hat Security Advisory RHSA-2026:118609 announces the availability of the jboss-webserver/jws-rhel9-operator:2.3.5 container image for OpenShift. The update includes security fixes and performance improvements, ensuring compatibility with the latest OpenShift releases. Users should pull the new image and redeploy their JWS Operator to benefit from the enhancements in their production clusters.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118609",
+    "publishedAt": "2026-12-18T22:59:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jws-operator-v2-3-5-released-for-openshift",
+      "article-28d1a26d",
+      "28d1a26d",
+      "jws-operator-v2-3-5-released-for-openshift-2ef23e"
+    ]
+  },
+  {
     "slug": "quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893",
     "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
     "summary": "Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.",
@@ -1155,6 +1173,89 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chromium-buffer-overflow-cve-2026-153239-in-chrome-8ce85037",
+    "title": "Chromium Buffer Overflow CVE-2026-153239 in Chrome Device",
+    "summary": "CVE-2026-153239 is a buffer overflow in Google Chrome’s Device component. The flaw permits memory corruption that could enable arbitrary code execution, though no public exploit is known. Microsoft Edge inherits the Chromium fix; users should update to the latest Chrome or Edge releases via the Chrome Releases page to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153239",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153239"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-buffer-overflow-cve-2026-153239-in-chrome",
+      "article-8ce85037",
+      "8ce85037",
+      "chromium-buffer-overflow-cve-2026-153239-in-chrome-1fb307",
+      "chromium-buffer-overflow-cve-2026-153239-in-chrome-device"
+    ]
+  },
+  {
+    "slug": "chromium-incomplete-cleanup-cve-2026-153240-in-chr-891e88ec",
+    "title": "Chromium Incomplete Cleanup CVE-2026-153240 in Chrome Simple",
+    "summary": "CVE-2026-153240 describes an incomplete cleanup bug in the Simple component of Google Chrome. The defect can leave residual data in memory, possibly enabling information leakage, though no public exploit has been reported. Microsoft Edge, built on Chromium, incorporates the same fix; users should update to the latest Chrome or Edge releases via the Chrome Releases page to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153240"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-incomplete-cleanup-cve-2026-153240-in-chr",
+      "article-891e88ec",
+      "891e88ec",
+      "chromium-incomplete-cleanup-cve-2026-153240-in-chr-1fb307",
+      "chromium-incomplete-cleanup-cve-2026-153240-in-chrome-simple"
+    ]
+  },
+  {
+    "slug": "chromium-use-after-free-cve-2026-153242-in-chrome-0309d82d",
+    "title": "Chromium Use After Free CVE-2026-153242 in Chrome Layout",
+    "summary": "CVE-2026-153242 is a use-after-free flaw in Google Chrome’s Layout component. The vulnerability can corrupt memory and potentially allow arbitrary code execution, though no public exploit has been disclosed. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest Chrome or Edge releases via the Chrome Releases page to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153242",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153242"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-cve-2026-153242-in-chrome",
+      "article-0309d82d",
+      "0309d82d",
+      "chromium-use-after-free-cve-2026-153242-in-chrome-1fb307",
+      "chromium-use-after-free-cve-2026-153242-in-chrome-layout"
+    ]
+  },
+  {
+    "slug": "chromium-use-after-free-in-chrome-permissions-d2edf9d3",
+    "title": "Chromium Use-After-Free in Chrome Permissions",
+    "summary": "A use-after-free flaw in Chrome’s Permissions API, CVE-2026-153243, targets Google Chrome and Microsoft Edge (Chromium-based). The flaw stems from a use-after-free in Permissions handling, potentially enabling arbitrary code execution if exploited, though no active exploitation has been seen. Microsoft Edge incorporates the Chromium patch; users should update to the latest Edge or Chrome releases to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153243"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-in-chrome-permissions",
+      "article-d2edf9d3",
+      "d2edf9d3",
+      "chromium-use-after-free-in-chrome-permissions-1fb307"
     ]
   },
   {
@@ -9645,108 +9746,6 @@ export const news: NewsBrief[] = [
       "98b05d28",
       "openshift-4-21-47-releases-bug-fixes-and-security-2ef0cb",
       "openshift-4-21-47-releases-bug-fixes-and-security-update"
-    ]
-  },
-  {
-    "slug": "usn-8101-2-vim-regression-c256145b",
-    "title": "USN-8101-2: Vim regression",
-    "summary": "USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417 introduced a regression in netrw that caused it to reject valid hostnames when reading or writing files on remote hosts. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-25749) It was discovered that Vim did not correctly handle processing certain specialKey commands.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8101-2",
-    "publishedAt": "2026-12-16T15:26:57.000Z",
-    "cves": [
-      "CVE-2026-28417",
-      "CVE-2026-25749",
-      "CVE-2026-26269",
-      "CVE-2026-28418",
-      "CVE-2026-28419",
-      "CVE-2026-28420",
-      "CVE-2026-28421",
-      "CVE-2026-28422"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-8101-2-vim-regression",
-      "article-c256145b",
-      "c256145b",
-      "usn-8101-2-vim-regression-7fcf86"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115013-important-openshift-container-pla-5d88ca09",
-    "title": "RHSA-2026:115013: Important: OpenShift Container Platform 4.22.27 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.22.27 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115013",
-    "publishedAt": "2026-12-16T15:23:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115013-important-openshift-container-pla",
-      "article-5d88ca09",
-      "5d88ca09",
-      "rhsa-2026-115013-important-openshift-container-pla-2ef0cb",
-      "rhsa-2026-115013-important-openshift-container-platform-4-22"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115074-important-openshift-container-pla-1b956e39",
-    "title": "RHSA-2026:115074: Important: OpenShift Container Platform 5.0.6 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 5.0.6 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115074",
-    "publishedAt": "2026-12-16T15:23:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115074-important-openshift-container-pla",
-      "article-1b956e39",
-      "1b956e39",
-      "rhsa-2026-115074-important-openshift-container-pla-2ef0cc",
-      "rhsa-2026-115074-important-openshift-container-platform-5-0-"
-    ]
-  },
-  {
-    "slug": "iphone-hotd0g-flaw-enables-app-data-leakage-8dc7d7a2",
-    "title": "iPhone Hotd0g Flaw Enables App Data Leakage",
-    "summary": "A researcher disclosed the Hotd0g flaw, allowing malicious iPhone and iPad apps to read private data from other applications. The vulnerability exploits a privilege escalation in the iOS sandbox, bypassing inter-app isolation and exposing sensitive user information. Apple has not yet released a patch; users should avoid installing untrusted apps and monitor for future updates.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
-    "publishedAt": "2026-12-16T15:20:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iphone-hotd0g-flaw-enables-app-data-leakage",
-      "article-8dc7d7a2",
-      "8dc7d7a2",
-      "iphone-hotd0g-flaw-enables-app-data-leakage-451c06"
-    ]
-  },
-  {
-    "slug": "ios-exploit-kits-delivered-via-hijacked-optimizely-01b972f1",
-    "title": "iOS Exploit Kits Delivered via Hijacked Optimizely on Pages",
-    "summary": "ADEX uncovered that two brand advertising landing pages were serving iOS exploit code through a compromised Optimizely A/B testing script. The injected code targets known iOS vulnerabilities, enabling remote code execution without user interaction when a visitor opens the page. Security teams should block the malicious Optimizely script, update iOS devices, and monitor for anomalous network activity to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
-    "publishedAt": "2026-12-16T15:16:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ios-exploit-kits-delivered-via-hijacked-optimizely",
-      "article-01b972f1",
-      "01b972f1",
-      "ios-exploit-kits-delivered-via-hijacked-optimizely-1a4ffd",
-      "ios-exploit-kits-delivered-via-hijacked-optimizely-on-pages"
     ]
   }
 ];
