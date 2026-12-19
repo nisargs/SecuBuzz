@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:44:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:45:08 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP</title>
@@ -96,6 +96,15 @@
       <pubDate>Fri, 18 Dec 2026 21:03:16 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115935">Red Hat Security Advisories</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:118888: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:01:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:118888">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update</title>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 14:54:26 GMT</pubDate>
       <source url="https://socket.dev/blog/vlad-kachur-securing-ai-development">Socket.dev</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for php:8.3</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-php-8-3-5325f0c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-php-8-3-5325f0c2</guid>
-      <description><![CDATA[Red Hat released an Important security update for the php:8.3 module on Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several high-severity flaws, each with a CVSS base score documented in the referenced CVE links, but no active exploitation has been reported. Customers should apply the RHSA-2026:118750 update immediately to ensure protection against the identified weaknesses.]]></description>
-      <pubDate>Fri, 18 Dec 2026 14:40:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118750">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

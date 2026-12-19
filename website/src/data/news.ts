@@ -208,6 +208,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28",
+    "title": "RHSA-2026:118888: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118888",
+    "publishedAt": "2026-12-18T21:01:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570",
+      "article-1f102a28",
+      "1f102a28",
+      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-2ef247",
+      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-116-1-kpat"
+    ]
+  },
+  {
     "slug": "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3",
     "title": "RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
     "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -9697,25 +9716,6 @@ export const news: NewsBrief[] = [
       "article-5e9c93f8",
       "5e9c93f8",
       "red-hat-releases-openssh-security-update-2ef152"
-    ]
-  },
-  {
-    "slug": "healthcare-firewall-rankings-highlight-perimeter-d-634d3eb2",
-    "title": "Healthcare Firewall Rankings Highlight Perimeter Defense Challenges",
-    "summary": "A Cyber Security News ranking evaluates ten leading firewall solutions for healthcare networks heading into 2027. Healthcare perimeters face distinct challenges, mixing clinical systems, unpatchable legacy medical devices, IoT sensors, and sprawling campus and remote-care networks carrying HIPAA-protected data that attackers target. The analysis emphasizes network segmentation capabilities to contain threats around vulnerable medical equipment when selecting firewall platforms.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
-    "publishedAt": "2026-12-16T10:24:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "healthcare-firewall-rankings-highlight-perimeter-d",
-      "article-634d3eb2",
-      "634d3eb2",
-      "healthcare-firewall-rankings-highlight-perimeter-d-29f58f",
-      "healthcare-firewall-rankings-highlight-perimeter-defense-cha"
     ]
   }
 ];
