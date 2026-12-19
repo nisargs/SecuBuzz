@@ -10803,5 +10803,9 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
   "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
   "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
-  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213"
 ]

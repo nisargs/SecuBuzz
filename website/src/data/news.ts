@@ -1097,6 +1097,90 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-canvas-api-authorization-flaw-cve-2026-1532-82d1db0c",
+    "title": "Chrome Canvas API Authorization Flaw CVE-2026-153210",
+    "summary": "CVE-2026-153210 in Google Chrome’s Canvas API allows incorrect authorization, potentially enabling privilege escalation. The flaw arises from a missing access check that could be abused by malicious web content, but no public exploit exists, leaving it unconfirmed. Microsoft Edge, which incorporates Chromium, has applied the fix in its latest release; users should update to the newest Edge version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153210"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-canvas-api-authorization-flaw-cve-2026-1532",
+      "article-82d1db0c",
+      "82d1db0c",
+      "chrome-canvas-api-authorization-flaw-cve-2026-1532-1fb307",
+      "chrome-canvas-api-authorization-flaw-cve-2026-153210"
+    ]
+  },
+  {
+    "slug": "chrome-viewtransitions-use-after-free-cve-2026-153-49282816",
+    "title": "Chrome ViewTransitions Use-After-Free CVE-2026-153211",
+    "summary": "CVE-2026-153211 in Google Chrome’s ViewTransitions triggers a use-after-free, potentially allowing memory corruption within the browser. The vulnerability stems from improper deallocation of transition objects, but no public exploit has been disclosed, leaving it unconfirmed in the wild. Microsoft Edge, which incorporates Chromium, has applied the fix in its latest release; users should update to the newest Edge version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153211"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-viewtransitions-use-after-free-cve-2026-153",
+      "article-49282816",
+      "49282816",
+      "chrome-viewtransitions-use-after-free-cve-2026-153-1fb307",
+      "chrome-viewtransitions-use-after-free-cve-2026-153211"
+    ]
+  },
+  {
+    "slug": "chrome-serviceworker-uninitialized-resource-cve-20-5fdd2022",
+    "title": "Chrome ServiceWorker Uninitialized Resource CVE-2026-153212",
+    "summary": "CVE-2026-153212 in Google Chrome’s ServiceWorker allows use of uninitialized resources, potentially exposing sensitive data. The flaw originates from a missing initialization check during worker creation; no public exploit is known, leaving it unconfirmed in the wild. Microsoft Edge, which incorporates Chromium, has applied the fix in its latest release; users should update to the newest Edge version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153212"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-serviceworker-uninitialized-resource-cve-20",
+      "article-5fdd2022",
+      "5fdd2022",
+      "chrome-serviceworker-uninitialized-resource-cve-20-1fb307",
+      "chrome-serviceworker-uninitialized-resource-cve-2026-153212"
+    ]
+  },
+  {
+    "slug": "chrome-simple-improper-initialization-cve-2026-153-92524d09",
+    "title": "Chrome Simple Improper Initialization CVE-2026-153213",
+    "summary": "CVE-2026-153213 in Google Chrome’s Simple component causes improper initialization, potentially leading to undefined behavior. The issue arises from a missing zero-initialization of internal buffers; no public exploit has been reported, leaving it unconfirmed in the wild. Microsoft Edge, which incorporates Chromium, has applied the fix in its latest release; users should update to the newest Edge version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153213"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-simple-improper-initialization-cve-2026-153",
+      "article-92524d09",
+      "92524d09",
+      "chrome-simple-improper-initialization-cve-2026-153-1fb307",
+      "chrome-simple-improper-initialization-cve-2026-153213"
+    ]
+  },
+  {
     "slug": "chrome-ruby-use-after-free-cve-2026-153200-1482a621",
     "title": "Chrome Ruby Use-After-Free CVE-2026-153200",
     "summary": "A use-after-free flaw (CVE-2026-153200) in Google Chrome’s Ruby component lets attackers corrupt memory via crafted input. The flaw stems from improper Ruby object deallocation, which could enable arbitrary code execution if exploited, though no public PoC is available. Edge users should apply the latest Chromium update that includes the Chrome patch and confirm the browser is current.",
@@ -9654,81 +9738,6 @@ export const news: NewsBrief[] = [
       "51a875ea",
       "rhsa-2026-116728-moderate-cockpit-machines-securit-2ef15a",
       "rhsa-2026-116728-moderate-cockpit-machines-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116719-important-iperf3-security-update-657ce5b9",
-    "title": "RHSA-2026:116719: Important: iperf3 security update",
-    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116719",
-    "publishedAt": "2026-12-16T13:50:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116719-important-iperf3-security-update",
-      "article-657ce5b9",
-      "657ce5b9",
-      "rhsa-2026-116719-important-iperf3-security-update-2ef15a"
-    ]
-  },
-  {
-    "slug": "telemancon-targets-russian-defense-with-android-sp-d4bb33b7",
-    "title": "Telemancon Targets Russian Defense with Android Spyware",
-    "summary": "Telemancon deployed a Windows backdoor against Russian defense suppliers while distributing Android spyware and a fake aid-hub website to soldiers. The campaign used procurement records as bait, profiled visitor devices, and extracted GPS data to surveil personnel. Defenders should block the malicious domains, update endpoint protection, and monitor for unusual outbound GPS telemetry from Android devices.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
-    "publishedAt": "2026-12-16T13:45:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "telemancon-targets-russian-defense-with-android-sp",
-      "article-d4bb33b7",
-      "d4bb33b7",
-      "telemancon-targets-russian-defense-with-android-sp-3f232d",
-      "telemancon-targets-russian-defense-with-android-spyware"
-    ]
-  },
-  {
-    "slug": "scottish-health-board-breach-exposes-two-decades-o-ab1f3105",
-    "title": "Scottish Health Board Breach Exposes Two Decades of Data",
-    "summary": "A ransomware attack on a Scottish health board in 2024 exposed hundreds of thousands of personal records, including children’s mental health data. Repeated warnings from the UK regulator highlighted the board’s inadequate security controls, enabling mass data exfiltration. The regulator fined the board and demanded stronger encryption, access controls, and incident response to prevent future breaches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-    "publishedAt": "2026-12-16T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "scottish-health-board-breach-exposes-two-decades-o",
-      "article-ab1f3105",
-      "ab1f3105",
-      "scottish-health-board-breach-exposes-two-decades-o-566bdb",
-      "scottish-health-board-breach-exposes-two-decades-of-data"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-sqlite-update-for-rhel-d44a8d31",
-    "title": "Red Hat Releases Important SQLite Update for RHEL 10.2",
-    "summary": "Red Hat released an important security update for sqlite on RHEL 10.2 Extended Update Support, fixing a flaw that could allow unauthorized access. The advisory notes that the vulnerability permits local privilege escalation via improper input validation, with a CVSS score indicating high risk. Red Hat advises applying the update immediately or using the documented workaround to mitigate the issue.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116703",
-    "publishedAt": "2026-12-16T13:28:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-sqlite-update-for-rhel",
-      "article-d44a8d31",
-      "d44a8d31",
-      "red-hat-releases-important-sqlite-update-for-rhel-2ef159",
-      "red-hat-releases-important-sqlite-update-for-rhel-10-2"
     ]
   }
 ];
