@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:43:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:28:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:119028: Important: php:8.2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119028-important-php-8-2-security-update-b2699caa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119028-important-php-8-2-security-update-b2699caa</guid>
+      <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Sat, 19 Dec 2026 04:34:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119028">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:119027: Important: php:8.2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119027-important-php-8-2-security-update-134fd91e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119027-important-php-8-2-security-update-134fd91e</guid>
+      <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Sat, 19 Dec 2026 04:02:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119027">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>New Zealand Issues Household Cyberattack Advisory</title>
       <link>https://secubuzz.com/news/new-zealand-issues-household-cyberattack-advisory-3a2acf22</link>
@@ -422,40 +440,22 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Chromium V8 Type Confusion CVE-2026-153096 Fixed</title>
-      <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-153096-fixed-00317bca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-153096-fixed-00317bca</guid>
-      <description><![CDATA[A type-confusion flaw in Chromium’s V8 engine, CVE-2026-153096, was found in Google Chrome. The bug could allow memory manipulation leading to arbitrary code execution, though no public PoC exists. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest release per Google’s advisory in the current update.]]></description>
+      <title>Chrome Loader Use-After-Free CVE-2026-153203</title>
+      <link>https://secubuzz.com/news/chrome-loader-use-after-free-cve-2026-153203-502301c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-loader-use-after-free-cve-2026-153203-502301c8</guid>
+      <description><![CDATA[A use-after-free flaw in Chrome’s Loader component (CVE-2026-153203) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.]]></description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096">Microsoft MSRC</source>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
-      <title>Chromium UI Use-After-Free CVE-2026-153097 Addressed</title>
-      <link>https://secubuzz.com/news/chromium-ui-use-after-free-cve-2026-153097-address-7384c1f0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-ui-use-after-free-cve-2026-153097-address-7384c1f0</guid>
-      <description><![CDATA[A use-after-free flaw in Chromium’s UI layer, CVE-2026-153097, was identified in Google Chrome. The defect permits an attacker to trigger a memory corruption that could lead to arbitrary code execution, but no active exploitation has been reported. Microsoft Edge, built on Chromium, incorporates the same patch; users should apply the latest update as advised by Google.]]></description>
+      <title>Chrome Geometry Use-After-Free CVE-2026-153204</title>
+      <link>https://secubuzz.com/news/chrome-geometry-use-after-free-cve-2026-153204-491b670d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-geometry-use-after-free-cve-2026-153204-491b670d</guid>
+      <description><![CDATA[A use-after-free flaw in Chrome’s Geometry component (CVE-2026-153204) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.]]></description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097">Microsoft MSRC</source>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome DOM Use-After-Free CVE-2026-153202 Fixed</title>
-      <link>https://secubuzz.com/news/chrome-dom-use-after-free-cve-2026-153202-fixed-4f879aba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dom-use-after-free-cve-2026-153202-fixed-4f879aba</guid>
-      <description><![CDATA[CVE-2026-153202 is a use-after-free flaw in Chrome’s DOM handling that can corrupt memory during page rendering. The vulnerability, rated medium severity, does not provide direct code execution but may lead to denial of service or information disclosure. Microsoft Edge incorporates the Chromium patch; users should install the latest update to eliminate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adding Custom CodeQL Queries to Code Scanning</title>
-      <link>https://secubuzz.com/news/adding-custom-codeql-queries-to-code-scanning-8044a967</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adding-custom-codeql-queries-to-code-scanning-8044a967</guid>
-      <description><![CDATA[GitHub provides instructions for configuring advanced settings to incorporate custom CodeQL queries into its code scanning workflow. The guide covers selecting query packs, modifying query parameters, and validating results to enhance security analysis coverage. Developers should follow the steps to extend scanning capabilities, ensuring custom queries are properly integrated and maintained.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/">GitHub Security Blog</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

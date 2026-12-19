@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-119028-important-php-8-2-security-update-b2699caa",
+    "title": "RHSA-2026:119028: Important: php:8.2 security update",
+    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119028",
+    "publishedAt": "2026-12-19T04:34:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119028-important-php-8-2-security-update",
+      "article-b2699caa",
+      "b2699caa",
+      "rhsa-2026-119028-important-php-8-2-security-update-2ef29c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119027-important-php-8-2-security-update-134fd91e",
+    "title": "RHSA-2026:119027: Important: php:8.2 security update",
+    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119027",
+    "publishedAt": "2026-12-19T04:02:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119027-important-php-8-2-security-update",
+      "article-134fd91e",
+      "134fd91e",
+      "rhsa-2026-119027-important-php-8-2-security-update-2ef29c"
+    ]
+  },
+  {
     "slug": "new-zealand-issues-household-cyberattack-advisory-3a2acf22",
     "title": "New Zealand Issues Household Cyberattack Advisory",
     "summary": "New Zealand’s National Emergency Management Agency issued a household advisory warning of potential cyber disruptions that could interrupt banking, shopping, and communications. The guidance urges residents to stockpile at least three days of food, water, and essential supplies to mitigate service outages. Compliance with the advisory is voluntary, but authorities recommend immediate preparation to reduce impact.",
@@ -881,6 +917,46 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-loader-use-after-free-cve-2026-153203-502301c8",
+    "title": "Chrome Loader Use-After-Free CVE-2026-153203",
+    "summary": "A use-after-free flaw in Chrome’s Loader component (CVE-2026-153203) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153203"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-loader-use-after-free-cve-2026-153203",
+      "article-502301c8",
+      "502301c8",
+      "chrome-loader-use-after-free-cve-2026-153203-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-geometry-use-after-free-cve-2026-153204-491b670d",
+    "title": "Chrome Geometry Use-After-Free CVE-2026-153204",
+    "summary": "A use-after-free flaw in Chrome’s Geometry component (CVE-2026-153204) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153204"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-geometry-use-after-free-cve-2026-153204",
+      "article-491b670d",
+      "491b670d",
+      "chrome-geometry-use-after-free-cve-2026-153204-1fb307"
     ]
   },
   {
@@ -9639,84 +9715,6 @@ export const news: NewsBrief[] = [
       "article-163ce414",
       "163ce414",
       "red-hat-issues-mod-security-update-for-rhel9-2ef153"
-    ]
-  },
-  {
-    "slug": "ai-finds-tax-loopholes-in-202-countries-2f1d4f0a",
-    "title": "AI Finds Tax Loopholes in 202 Countries",
-    "summary": "An AI system has identified potential loopholes in the U.S. tax code and in the tax laws of 202 countries. Using a LEAN proof framework, the AI generates candidate loopholes that are then verified by attorneys and accountants. The technique demonstrates how AI can aid legal analysis, potentially allowing large institutions to exploit regulatory gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-    "publishedAt": "2026-12-16T12:02:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-finds-tax-loopholes-in-202-countries",
-      "article-2f1d4f0a",
-      "2f1d4f0a",
-      "ai-finds-tax-loopholes-in-202-countries-1ad06b"
-    ]
-  },
-  {
-    "slug": "cisa-expands-known-exploited-vulnerabilities-catal-c646a911",
-    "title": "CISA Expands Known Exploited Vulnerabilities Catalog",
-    "summary": "CISA added 22 new vulnerabilities to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation across multiple vendors. The catalog lists CVE-2024-3157 in Google Chromium, CVE-2024-25608 in Liferay Portal, and CVE-2024-38474 in Argo CD, highlighting authentication, out-of-bounds writes, and encoding flaws. Security teams should review vendor advisories, apply available patches, and monitor for exploitation indicators to mitigate potential compromise.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-16T12:00:00.000Z",
-    "cves": [
-      "CVE-2024-3157",
-      "CVE-2024-25608",
-      "CVE-2024-38474"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-expands-known-exploited-vulnerabilities-catal",
-      "article-c646a911",
-      "c646a911",
-      "cisa-expands-known-exploited-vulnerabilities-catal-489730",
-      "cisa-expands-known-exploited-vulnerabilities-catalog"
-    ]
-  },
-  {
-    "slug": "chrome-update-addresses-236-security-flaws-138a5722",
-    "title": "Chrome Update Addresses 236 Security Flaws",
-    "summary": "Google released a Chrome update that fixes 236 security flaws, including 22 critical ones that could let attackers run malicious code from compromised sites. The patch covers memory corruption, privilege escalation, and other vulnerabilities that advanced threat actors could exploit. Users should update Chrome immediately to mitigate known exploitation attempts.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
-    "publishedAt": "2026-12-16T11:53:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-update-addresses-236-security-flaws",
-      "article-138a5722",
-      "138a5722",
-      "chrome-update-addresses-236-security-flaws-2d9989"
-    ]
-  },
-  {
-    "slug": "aurascape-launches-zero-bypass-ai-security-platfor-276bef40",
-    "title": "Aurascape Launches Zero Bypass AI Security Platform",
-    "summary": "Aurascape unveiled its Zero Bypass AI Security Platform, designed to prevent any user or AI agent from evading enterprise AI security policies. The platform secures AI applications and agents, and Aurascape announced a $55 million Series B round led by Seligman Ventures. Total funding now exceeds $55 million, with continued investment from Mayfield, Menlo Ventures, Celesta, and CrossPoint Capital.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
-    "publishedAt": "2026-12-16T11:46:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aurascape-launches-zero-bypass-ai-security-platfor",
-      "article-276bef40",
-      "276bef40",
-      "aurascape-launches-zero-bypass-ai-security-platfor-34afbb",
-      "aurascape-launches-zero-bypass-ai-security-platform"
     ]
   }
 ];
