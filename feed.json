@@ -952,6 +952,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+    "title": "Chromium Vulnerability: Use-After-Free in Chrome DOMStorage",
+    "headline": "Chromium Vulnerability: Use-After-Free in Chrome DOMStorage",
+    "summary": "A use-after-free flaw in Chrome’s DOMStorage component (CVE-2026-153217) allows memory corruption when web content manipulates storage APIs. The vulnerability could enable arbitrary code execution or privilege escalation within the browser process, potentially compromising user data and session integrity. Google released a patch in the latest Chrome update, and Microsoft Edge users should install the Chromium-based update to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "ingestedAt": "2026-12-19T12:43:42.365Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+    "additionalSources": []
+  },
+  {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
     "title": "Chrome Canvas API Authorization Flaw CVE-2026-153210",
@@ -8386,23 +8402,6 @@
       "CVE-2026-70464",
       "CVE-2026-119741"
     ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:116728",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116728",
-    "title": "RHSA-2026:116728: Moderate: cockpit-machines security update",
-    "headline": "RHSA-2026:116728: Moderate: cockpit-machines security update",
-    "summary": "An update for cockpit-machines is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T13:50:30.000Z",
-    "ingestedAt": "2026-12-17T06:34:06.724Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
     "additionalSources": [],
     "isFallback": true
   }

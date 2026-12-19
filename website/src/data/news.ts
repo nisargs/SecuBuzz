@@ -1097,6 +1097,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-vulnerability-use-after-free-in-chrome-do-5143c3d6",
+    "title": "Chromium Vulnerability: Use-After-Free in Chrome DOMStorage",
+    "summary": "A use-after-free flaw in Chrome’s DOMStorage component (CVE-2026-153217) allows memory corruption when web content manipulates storage APIs. The vulnerability could enable arbitrary code execution or privilege escalation within the browser process, potentially compromising user data and session integrity. Google released a patch in the latest Chrome update, and Microsoft Edge users should install the Chromium-based update to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153217"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-vulnerability-use-after-free-in-chrome-do",
+      "article-5143c3d6",
+      "5143c3d6",
+      "chromium-vulnerability-use-after-free-in-chrome-do-1fb307",
+      "chromium-vulnerability-use-after-free-in-chrome-domstorage"
+    ]
+  },
+  {
     "slug": "chrome-canvas-api-authorization-flaw-cve-2026-1532-82d1db0c",
     "title": "Chrome Canvas API Authorization Flaw CVE-2026-153210",
     "summary": "CVE-2026-153210 in Google Chrome’s Canvas API allows incorrect authorization, potentially enabling privilege escalation. The flaw arises from a missing access check that could be abused by malicious web content, but no public exploit exists, leaving it unconfirmed. Microsoft Edge, which incorporates Chromium, has applied the fix in its latest release; users should update to the newest Edge version.",
@@ -9719,25 +9740,6 @@ export const news: NewsBrief[] = [
       "article-eedb3752",
       "eedb3752",
       "usn-9222-2-rsync-regression-7e6c9c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116728-moderate-cockpit-machines-securit-51a875ea",
-    "title": "RHSA-2026:116728: Moderate: cockpit-machines security update",
-    "summary": "An update for cockpit-machines is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116728",
-    "publishedAt": "2026-12-16T13:50:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116728-moderate-cockpit-machines-securit",
-      "article-51a875ea",
-      "51a875ea",
-      "rhsa-2026-116728-moderate-cockpit-machines-securit-2ef15a",
-      "rhsa-2026-116728-moderate-cockpit-machines-security-update"
     ]
   }
 ];
