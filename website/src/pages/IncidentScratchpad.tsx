@@ -26,7 +26,13 @@ export function IncidentScratchpad() {
     setTimeout(() => setCopiedKey((prev) => (prev === key ? null : prev)), 1500);
   };
 
-  const { iocs, unrecognized } = useMemo(() => extractIocs(rawInput), [rawInput]);
+  const { iocs, derived, unrecognized } = useMemo(() => extractIocs(rawInput), [rawInput]);
+  const iocById = useMemo(() => new Map(iocs.map((i) => [i.id, i])), [iocs]);
+  const visibleDerived = useMemo(() => derived.filter((d) => !d.alsoObserved), [derived]);
+  const derivedCountByKey = useMemo(
+    () => new Map(derived.map((d) => [`${d.type}:${d.value.toLowerCase()}`, d.sourceIocIds.length])),
+    [derived]
+  );
 
   const grouped = useMemo(() => {
     const map: Partial<Record<IocType, ExtractedIoc[]>> = {};
@@ -108,7 +114,7 @@ export function IncidentScratchpad() {
         </div>
       </div>
 
-      <div className="mb-4 flex items-center gap-2 rounded border border-emerald-500/30 bg-emerald-500/5 px-3 py-2 text-xs text-emerald-300">
+      <div className="mb-4 flex items-center gap-2 rounded border border-emerald-500/30 bg-emerald-500/5 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
         <ShieldCheck className="h-4 w-4 shrink-0" />
         <span>Processed locally in browser memory. Pasted indicators are never stored or transmitted.</span>
       </div>
@@ -122,7 +128,7 @@ export function IncidentScratchpad() {
           value={rawInput}
           onChange={(e) => setRawInput(e.target.value)}
           placeholder="Paste IPv4/IPv6, CIDRs, domains, URLs, emails, MD5/SHA1/SHA256, filenames, MACs, or CVEs..."
-          className="w-full rounded border border-line bg-[#0B0F14] p-3 font-mono text-xs text-ink placeholder:text-subtle/60 focus:border-accent focus:outline-none"
+          className="w-full rounded border border-line bg-bg p-3 font-mono text-xs text-ink placeholder:text-subtle/60 focus:border-accent focus:outline-none"
         />
       </div>
 
@@ -165,9 +171,17 @@ export function IncidentScratchpad() {
                   <div className="divide-y divide-line border-t border-line">
                     {items.map((item) => {
                       const displayVal = defanged ? defangValue(item.value, item.type) : item.value;
+                      const derivedSources = derivedCountByKey.get(`${item.type}:${item.value.toLowerCase()}`);
                       return (
                         <div key={item.id} className="flex items-center justify-between gap-2 px-3 py-2">
-                          <span className="truncate font-mono text-xs text-ink">{displayVal}</span>
+                          <div className="flex min-w-0 flex-1 items-center gap-2">
+                            <span className="truncate font-mono text-xs text-ink">{displayVal}</span>
+                            {derivedSources && derivedSources > 0 ? (
+                              <span className="shrink-0 rounded border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-700 dark:text-emerald-300">
+                                Also in {derivedSources} {derivedSources === 1 ? 'indicator' : 'indicators'}
+                              </span>
+                            ) : null}
+                          </div>
                           <button
                             onClick={() => triggerCopy(item.id, displayVal)}
                             className="shrink-0 text-subtle hover:text-accent"
@@ -187,6 +201,79 @@ export function IncidentScratchpad() {
               </div>
             );
           })}
+          {visibleDerived.length > 0 && (
+            <div className="rounded border border-line bg-surface">
+              <div className="flex items-center justify-between px-3 py-2 text-xs font-semibold">
+                <button
+                  onClick={() => setCollapsedGroups((p) => ({ ...p, __derived: !p.__derived }))}
+                  className="flex items-center gap-1.5 text-ink hover:text-accent"
+                >
+                  {collapsedGroups.__derived ? <ChevronRight className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
+                  <span>Derived Components</span>
+                  <span className="text-accent">{visibleDerived.length}</span>
+                </button>
+                <button
+                  onClick={() => {
+                    const text = visibleDerived
+                      .map((d) => (defanged ? defangValue(d.value, d.type) : d.value))
+                      .join('\n');
+                    triggerCopy('group-derived', text);
+                  }}
+                  className="flex items-center gap-1 text-[11px] font-normal text-subtle hover:text-accent"
+                >
+                  {copiedKey === 'group-derived' ? (
+                    <Check className="h-3.5 w-3.5 text-emerald-400" />
+                  ) : (
+                    <Copy className="h-3 w-3" />
+                  )}
+                  {copiedKey === 'group-derived' ? 'Copied!' : 'Copy Derived'}
+                </button>
+              </div>
+              {!collapsedGroups.__derived && (
+                <div className="divide-y divide-line border-t border-line">
+                  {visibleDerived.map((comp) => {
+                    const displayVal = defanged ? defangValue(comp.value, comp.type) : comp.value;
+                    const parentLabels = comp.sourceIocIds
+                      .map((id) => iocById.get(id))
+                      .filter(Boolean)
+                      .map((p) => (defanged ? defangValue(p!.value, p!.type) : p!.value));
+                    return (
+                      <div key={comp.id} className="flex items-center justify-between gap-2 px-3 py-2">
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="rounded border border-line px-1.5 py-0.5 text-[10px] font-semibold text-accent">
+                              {comp.type}
+                            </span>
+                            <span className="truncate font-mono text-xs text-ink">{displayVal}</span>
+                            {comp.alsoObserved && (
+                              <span className="rounded border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-700 dark:text-emerald-300">
+                                Also observed
+                              </span>
+                            )}
+                          </div>
+                          <div className="mt-1 truncate text-[11px] text-subtle">
+                            From: {parentLabels.join(', ')}
+                          </div>
+                        </div>
+                        <button
+                          onClick={() => triggerCopy(comp.id, displayVal)}
+                          className="shrink-0 text-subtle hover:text-accent"
+                          title="Copy"
+                        >
+                          {copiedKey === comp.id ? (
+                            <Check className="h-3.5 w-3.5 text-emerald-400" />
+                          ) : (
+                            <Copy className="h-3.5 w-3.5" />
+                          )}
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+
           {unrecognized.length > 0 && (
             <div className="rounded border border-amber-500/30 bg-amber-500/5">
               <div className="flex items-center gap-1.5 border-b border-amber-500/20 px-3 py-2 text-xs font-semibold text-amber-300">

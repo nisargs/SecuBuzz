@@ -18,8 +18,17 @@ export interface ExtractedIoc {
   value: string;
 }
 
+export interface DerivedComponent {
+  id: string;
+  type: 'DOMAIN' | 'IPv4' | 'IPv6' | 'FILENAME';
+  value: string;
+  sourceIocIds: string[];
+  alsoObserved: boolean;
+}
+
 export interface ExtractionResult {
   iocs: ExtractedIoc[];
+  derived: DerivedComponent[];
   unrecognized: string[];
 }
 
@@ -134,18 +143,35 @@ export function extractIocs(raw: string): ExtractionResult {
     .filter(Boolean);
 
   const iocs: ExtractedIoc[] = [];
+  const derivedMap = new Map<string, DerivedComponent>();
   const unrecognized: string[] = [];
   const seen = new Set<string>();
   const seenUnrec = new Set<string>();
 
-  const push = (type: IocType, value: string) => {
+  const push = (type: IocType, value: string): string | null => {
     const key = `${type}:${value.toLowerCase()}`;
-    if (seen.has(key)) return;
+    if (seen.has(key)) return null;
     seen.add(key);
-    iocs.push({
-      id: `${type}-${iocs.length}-${value.slice(0, 8)}`,
+    const id = `${type}-${iocs.length}-${value.slice(0, 8)}`;
+    iocs.push({ id, type, value });
+    return id;
+  };
+
+  const addDerived = (type: DerivedComponent['type'], value: string, sourceIocId: string) => {
+    const key = `${type}:${value.toLowerCase()}`;
+    const existing = derivedMap.get(key);
+    if (existing) {
+      if (!existing.sourceIocIds.includes(sourceIocId)) {
+        existing.sourceIocIds.push(sourceIocId);
+      }
+      return;
+    }
+    derivedMap.set(key, {
+      id: `derived-${type}-${derivedMap.size}-${value.slice(0, 8)}`,
       type,
       value,
+      sourceIocIds: [sourceIocId],
+      alsoObserved: false,
     });
   };
 
@@ -160,7 +186,34 @@ export function extractIocs(raw: string): ExtractionResult {
       try {
         const parsed = new URL(token);
         if (parsed.hostname) {
-          push('URL', token);
+          const urlId = push('URL', token);
+          if (urlId) {
+            const host = parsed.hostname.replace(/^\[|\]$/g, '');
+            if (isValidIPv4(host)) {
+              addDerived('IPv4', host, urlId);
+            } else if (isValidIPv6(host)) {
+              addDerived('IPv6', host.toLowerCase(), urlId);
+            } else if (isValidDomain(host)) {
+              addDerived('DOMAIN', host.toLowerCase(), urlId);
+            }
+
+            const lastSeg = parsed.pathname.split('/').filter(Boolean).pop() || '';
+            if (lastSeg) {
+              let decodedSeg = lastSeg;
+              try {
+                decodedSeg = decodeURIComponent(lastSeg);
+              } catch {
+                // Keep raw segment if percent-encoding is malformed
+              }
+              const trimmedSeg = decodedSeg.trim();
+              if (/^[a-zA-Z0-9._ -]+\.[a-zA-Z0-9]{1,10}$/.test(trimmedSeg)) {
+                const ext = trimmedSeg.split('.').pop()?.toLowerCase() || '';
+                if (FILE_EXTS.has(ext)) {
+                  addDerived('FILENAME', trimmedSeg, urlId);
+                }
+              }
+            }
+          }
           continue;
         }
       } catch {
@@ -210,7 +263,11 @@ export function extractIocs(raw: string): ExtractionResult {
     }
     if (token.includes('@')) {
       if (isValidEmail(token)) {
-        push('EMAIL', token.toLowerCase());
+        const emailId = push('EMAIL', token.toLowerCase());
+        if (emailId) {
+          const domain = token.split('@')[1].toLowerCase();
+          addDerived('DOMAIN', domain, emailId);
+        }
       } else if (!seenUnrec.has(original)) {
         seenUnrec.add(original);
         unrecognized.push(original);
@@ -232,5 +289,10 @@ export function extractIocs(raw: string): ExtractionResult {
     }
   }
 
-  return { iocs, unrecognized };
+  const derived = Array.from(derivedMap.values()).map((comp) => ({
+    ...comp,
+    alsoObserved: seen.has(`${comp.type}:${comp.value.toLowerCase()}`),
+  }));
+
+  return { iocs, derived, unrecognized };
 }
