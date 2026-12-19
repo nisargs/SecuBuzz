@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "publishedAt": "2026-12-19T06:57:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "five-fake-meta-muse-apps-on-apple-s-app-store-hija",
+      "article-61bb95ae",
+      "61bb95ae",
+      "five-fake-meta-muse-apps-on-apple-s-app-store-hija-21ff5c",
+      "five-fake-meta-muse-apps-on-apple-s-app-store-hijack-faceboo"
+    ]
+  },
+  {
     "slug": "rhsa-2026-119028-important-php-8-2-security-update-b2699caa",
     "title": "RHSA-2026:119028: Important: php:8.2 security update",
     "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -228,6 +247,24 @@ export const news: NewsBrief[] = [
       "05fbf003",
       "issue-with-deep-java-library-djl-model-loading-and-4da2da",
       "issue-with-deep-java-library-djl-model-loading-and-remote-ur"
+    ]
+  },
+  {
+    "slug": "cisa-adds-ten-exploited-mitel-and-acronis-flaws-8ff8fa6d",
+    "title": "CISA Adds Ten Exploited Mitel and Acronis Flaws",
+    "summary": "CISA added ten actively exploited vulnerabilities to its KEV list, including eight Mitel MiCollab/MiVoice bugs and two Acronis cPanel plugin LPEs. The Mitel bugs enable remote code execution via malformed SIP messages; Acronis LPEs grant root on Linux servers, with PoC evidence. Apply December patches, upgrade Mitel MiCollab to 3.1.0, and update Acronis plugin to the latest secure build.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
+    "publishedAt": "2026-12-18T22:10:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-ten-exploited-mitel-and-acronis-flaws",
+      "article-8ff8fa6d",
+      "8ff8fa6d",
+      "cisa-adds-ten-exploited-mitel-and-acronis-flaws-6c651b"
     ]
   },
   {
@@ -9678,43 +9715,6 @@ export const news: NewsBrief[] = [
       "e4667cbd",
       "randreaper-wiper-targets-israeli-defense-linked-fi-731b0a",
       "randreaper-wiper-targets-israeli-defense-linked-firm"
-    ]
-  },
-  {
-    "slug": "apache-tomcat-webdav-flaws-enable-bypass-and-crash-a79f8eba",
-    "title": "Apache Tomcat WebDAV Flaws Enable Bypass and Crashes",
-    "summary": "Apache disclosed vulnerabilities in Tomcat 9.0, 10.1, and 11.0 that let attackers bypass WebDAV controls, expose files, and crash Java applications. The flaws stem from improper WebDAV request validation and error handling, enabling unauthorized disclosure and denial-of-service. Apache recommends applying security updates, disabling WebDAV if unused, and monitoring for abnormal activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
-    "publishedAt": "2026-12-16T12:26:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apache-tomcat-webdav-flaws-enable-bypass-and-crash",
-      "article-a79f8eba",
-      "a79f8eba",
-      "apache-tomcat-webdav-flaws-enable-bypass-and-crash-2ce08b",
-      "apache-tomcat-webdav-flaws-enable-bypass-and-crashes"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-mod-security-update-for-rhel9-163ce414",
-    "title": "Red Hat Issues mod_security Update for RHEL9",
-    "summary": "Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116583",
-    "publishedAt": "2026-12-16T12:15:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-mod-security-update-for-rhel9",
-      "article-163ce414",
-      "163ce414",
-      "red-hat-issues-mod-security-update-for-rhel9-2ef153"
     ]
   }
 ];

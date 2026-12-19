@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "headline": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-19T06:57:04.000Z",
+    "ingestedAt": "2026-12-19T07:43:42.539Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:119028",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119028",
     "title": "RHSA-2026:119028: Important: php:8.2 security update",
@@ -188,6 +205,22 @@
     ],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
+    "title": "CISA Adds Ten Exploited Mitel and Acronis Flaws",
+    "headline": "CISA Adds Ten Exploited Mitel and Acronis Flaws",
+    "summary": "CISA added ten actively exploited vulnerabilities to its KEV list, including eight Mitel MiCollab/MiVoice bugs and two Acronis cPanel plugin LPEs. The Mitel bugs enable remote code execution via malformed SIP messages; Acronis LPEs grant root on Linux servers, with PoC evidence. Apply December patches, upgrade Mitel MiCollab to 3.1.0, and update Acronis plugin to the latest secure build.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-18T22:10:15.000Z",
+    "ingestedAt": "2026-12-19T07:43:22.321Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
+    "additionalSources": []
   },
   {
     "id": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
@@ -8365,38 +8398,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
-    "sourceUrl": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
-    "title": "Apache Tomcat WebDAV Flaws Enable Bypass and Crashes",
-    "headline": "Apache Tomcat WebDAV Flaws Enable Bypass and Crashes",
-    "summary": "Apache disclosed vulnerabilities in Tomcat 9.0, 10.1, and 11.0 that let attackers bypass WebDAV controls, expose files, and crash Java applications. The flaws stem from improper WebDAV request validation and error handling, enabling unauthorized disclosure and denial-of-service. Apache recommends applying security updates, disabling WebDAV if unused, and monitoring for abnormal activity.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-16T12:26:43.000Z",
-    "ingestedAt": "2026-12-16T16:43:21.735Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:116583",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116583",
-    "title": "Red Hat Issues mod_security Update for RHEL9",
-    "headline": "Red Hat Issues mod_security Update for RHEL9",
-    "summary": "Red Hat has issued an Important update for the mod_security module on Red Enterprise Linux 9. The patch addresses multiple security flaws, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation has been reported. Systems running RHEL9 should apply the update promptly to mitigate the identified vulnerabilities.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T12:15:21.000Z",
-    "ingestedAt": "2026-12-16T12:43:10.692Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:116583",
     "additionalSources": []
   }
 ]

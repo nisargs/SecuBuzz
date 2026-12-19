@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:44:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Five Fake Meta Muse Apps on Apple&apos;s App Store Hijack Facebook Accounts Despite 2FA</title>
+      <link>https://secubuzz.com/news/five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae</guid>
+      <description><![CDATA[Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.]]></description>
+      <pubDate>Sat, 19 Dec 2026 06:57:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:119028: Important: php:8.2 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-119028-important-php-8-2-security-update-b2699caa</link>
@@ -105,6 +114,15 @@
       <pubDate>Fri, 18 Dec 2026 22:21:35 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>CISA Adds Ten Exploited Mitel and Acronis Flaws</title>
+      <link>https://secubuzz.com/news/cisa-adds-ten-exploited-mitel-and-acronis-flaws-8ff8fa6d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-ten-exploited-mitel-and-acronis-flaws-8ff8fa6d</guid>
+      <description><![CDATA[CISA added ten actively exploited vulnerabilities to its KEV list, including eight Mitel MiCollab/MiVoice bugs and two Acronis cPanel plugin LPEs. The Mitel bugs enable remote code execution via malformed SIP messages; Acronis LPEs grant root on Linux servers, with PoC evidence. Apply December patches, upgrade Mitel MiCollab to 3.1.0, and update Acronis plugin to the latest secure build.]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:10:15 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits">CyberNews AI</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Polish Energy Firms Hit by Disruptive Hackers</title>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 16:08:45 GMT</pubDate>
       <source url="https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/">SentinelOne</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome Loader Use-After-Free CVE-2026-153203</title>
-      <link>https://secubuzz.com/news/chrome-loader-use-after-free-cve-2026-153203-502301c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-loader-use-after-free-cve-2026-153203-502301c8</guid>
-      <description><![CDATA[A use-after-free flaw in Chrome’s Loader component (CVE-2026-153203) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Geometry Use-After-Free CVE-2026-153204</title>
-      <link>https://secubuzz.com/news/chrome-geometry-use-after-free-cve-2026-153204-491b670d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-geometry-use-after-free-cve-2026-153204-491b670d</guid>
-      <description><![CDATA[A use-after-free flaw in Chrome’s Geometry component (CVE-2026-153204) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204">Microsoft MSRC</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
