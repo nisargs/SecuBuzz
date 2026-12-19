@@ -1097,6 +1097,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-use-after-free-in-web-authentication-9f7ec65f",
+    "title": "Chromium Use-After-Free in Web Authentication",
+    "summary": "A use-after-free flaw in Chromium’s Web Authentication lets attackers manipulate passkey handling in Google Chrome, potentially enabling code execution. CVE-2026-153216 arises from improper memory deallocation during credential verification, and no public exploit has been reported. Microsoft Edge, which incorporates Chromium, has applied the fix; users should update to the latest Chrome or Edge release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153216"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-in-web-authentication",
+      "article-9f7ec65f",
+      "9f7ec65f",
+      "chromium-use-after-free-in-web-authentication-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-websql-data-transformation-flaw-18ba6528",
+    "title": "Chromium WebSQL Data Transformation Flaw",
+    "summary": "A data transformation flaw in Chromium’s WebSQL module lets attackers cause non-equivalent data handling in Google Chrome, potentially corrupting data. CVE-2026-153218 arises from improper data serialization during query execution, and no public exploit has been reported. Microsoft Edge, which incorporates Chromium, has applied the fix; users should update to the latest Chrome or Edge release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153218"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-websql-data-transformation-flaw",
+      "article-18ba6528",
+      "18ba6528",
+      "chromium-websql-data-transformation-flaw-1fb307"
+    ]
+  },
+  {
     "slug": "chromium-vulnerability-use-after-free-in-chrome-do-5143c3d6",
     "title": "Chromium Vulnerability: Use-After-Free in Chrome DOMStorage",
     "summary": "A use-after-free flaw in Chrome’s DOMStorage component (CVE-2026-153217) allows memory corruption when web content manipulates storage APIs. The vulnerability could enable arbitrary code execution or privilege escalation within the browser process, potentially compromising user data and session integrity. Google released a patch in the latest Chrome update, and Microsoft Edge users should install the Chromium-based update to mitigate the risk.",
@@ -9669,77 +9709,6 @@ export const news: NewsBrief[] = [
       "article-e8764539",
       "e8764539",
       "inside-the-lorem-ipsum-loader-malware-technique-2a752f"
-    ]
-  },
-  {
-    "slug": "chrome-beta-161-released-for-android-d023c9a1",
-    "title": "Chrome Beta 161 Released for Android",
-    "summary": "Google released Chrome Beta 161 (161.0.8219.7) for Android, now available on Google Play. The update includes new features and web platform improvements, detailed in the Chromium blog and Git log, and support for new Android APIs. Users are encouraged to report bugs via the Chrome Release Team channels to refine the beta build.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_01979352354.html",
-    "publishedAt": "2026-12-16T13:58:32.320Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-161-released-for-android",
-      "article-d023c9a1",
-      "d023c9a1",
-      "chrome-beta-161-released-for-android-2c6cad"
-    ]
-  },
-  {
-    "slug": "usn-9222-2-rsync-regression-eedb3752",
-    "title": "USN-9222-2: rsync regression",
-    "summary": "USN-9222-1 fixed vulnerabilities in rsync. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9222-2",
-    "publishedAt": "2026-12-16T13:55:47.000Z",
-    "cves": [
-      "CVE-2026-53783",
-      "CVE-2026-53789",
-      "CVE-2026-53784",
-      "CVE-2026-53785",
-      "CVE-2026-53786",
-      "CVE-2026-53788",
-      "CVE-2026-53790",
-      "CVE-2026-53791",
-      "CVE-2026-53792",
-      "CVE-2026-53793",
-      "CVE-2026-53794",
-      "CVE-2026-53795",
-      "CVE-2026-53796",
-      "CVE-2026-53797",
-      "CVE-2026-53798",
-      "CVE-2026-53799",
-      "CVE-2026-53800",
-      "CVE-2026-53801",
-      "CVE-2026-53802",
-      "CVE-2026-53803",
-      "CVE-2026-70452",
-      "CVE-2026-70453",
-      "CVE-2026-70454",
-      "CVE-2026-70455",
-      "CVE-2026-70456",
-      "CVE-2026-70457",
-      "CVE-2026-70458",
-      "CVE-2026-70459",
-      "CVE-2026-70460",
-      "CVE-2026-70461",
-      "CVE-2026-70462",
-      "CVE-2026-70463",
-      "CVE-2026-70464",
-      "CVE-2026-119741"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9222-2-rsync-regression",
-      "article-eedb3752",
-      "eedb3752",
-      "usn-9222-2-rsync-regression-7e6c9c"
     ]
   }
 ];
