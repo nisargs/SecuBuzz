@@ -108,6 +108,11 @@ export function IncidentScratchpad() {
         </div>
       </div>
 
+      <div className="mb-4 flex items-center gap-2 rounded border border-emerald-500/30 bg-emerald-500/5 px-3 py-2 text-xs text-emerald-300">
+        <ShieldCheck className="h-4 w-4 shrink-0" />
+        <span>Processed locally in browser memory. Pasted indicators are never stored or transmitted.</span>
+      </div>
+
       <div className="mb-6 rounded border border-line bg-surface p-4">
         <label className="mb-2 block text-xs font-semibold uppercase tracking-wider text-subtle">
           Paste Indicators
