@@ -67,6 +67,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "barracuda-esg-cve-enables-root-access-and-log-dele-6981479f",
+    "title": "Barracuda ESG CVE Enables Root Access and Log Deletion",
+    "summary": "Barracuda confirmed active exploitation of ESG flaw CVE-2026-151754 (CVSS 9.2), delivering root access and log deletion, while a critical Cisco edge firewall RCE was also observed. The CVE exploits a privilege-escalation flaw in ESG’s web interface, enabling arbitrary system commands. Apply the latest Barracuda ESG patch and Cisco firmware update, and enforce strict logging of privileged actions.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense",
+    "publishedAt": "2026-12-18T23:20:25.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "barracuda-esg-cve-enables-root-access-and-log-dele",
+      "article-6981479f",
+      "6981479f",
+      "barracuda-esg-cve-enables-root-access-and-log-dele-1f8e21",
+      "barracuda-esg-cve-enables-root-access-and-log-deletion"
+    ]
+  },
+  {
     "slug": "quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893",
     "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
     "summary": "Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.",
@@ -1879,10 +1900,10 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-warns-of-three-actively-exploited-flaws-affec-e5154707",
-    "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. The flaw is tracked as CVE-2026-133146.",
-    "category": "Vulnerability",
+    "slug": "cisa-adds-pingam-barracuda-drupal-flaws-to-kev-91af5961",
+    "title": "CISA Adds PingAM, Barracuda, Drupal Flaws to KEV",
+    "summary": "CISA added the PingAM CVE-2026-133146, Barracuda Email Security Gateway, and Drupal core vulnerabilities to its Known Exploited Vulnerabilities catalog. The PingAM flaw permits unauthenticated remote code execution via a buffer overflow, while Barracuda and Drupal flaws enable privilege escalation and data exfiltration. Federal civilian agencies must remediate all three flaws by December 20, 2026, following CISA’s guidance.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
@@ -1890,13 +1911,17 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-133146"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-pingam-barracuda-esg-drupal-ai-tooling"
+      }
+    ],
     "aliases": [
-      "cisa-warns-of-three-actively-exploited-flaws-affec",
-      "article-e5154707",
-      "e5154707",
-      "cisa-warns-of-three-actively-exploited-flaws-affec-7da3e3",
-      "cisa-warns-of-three-actively-exploited-flaws-affecting-barra"
+      "cisa-adds-pingam-barracuda-drupal-flaws-to-kev",
+      "article-91af5961",
+      "91af5961",
+      "cisa-adds-pingam-barracuda-drupal-flaws-to-kev-7da3e3"
     ]
   },
   {
@@ -9692,25 +9717,6 @@ export const news: NewsBrief[] = [
       "276bef40",
       "aurascape-launches-zero-bypass-ai-security-platfor-34afbb",
       "aurascape-launches-zero-bypass-ai-security-platform"
-    ]
-  },
-  {
-    "slug": "frontier-access-faces-accelerating-vulnerability-s-18153077",
-    "title": "Frontier Access Faces Accelerating Vulnerability Surge",
-    "summary": "The author reflects on a year of accelerating vulnerability discovery in frontier-access environments, noting a mismatch between discovery rates and upstream remediation capacity. The commentary highlights that many organizations face a growing wall of severe flaws that exceed current patching workflows. The piece calls for improved coordination and faster upstream fixes to mitigate the escalating risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "publishedAt": "2026-12-16T11:46:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "frontier-access-faces-accelerating-vulnerability-s",
-      "article-18153077",
-      "18153077",
-      "frontier-access-faces-accelerating-vulnerability-s-446d30",
-      "frontier-access-faces-accelerating-vulnerability-surge"
     ]
   }
 ];

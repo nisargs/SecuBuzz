@@ -49,6 +49,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense",
+    "title": "Barracuda ESG CVE Enables Root Access and Log Deletion",
+    "headline": "Barracuda ESG CVE Enables Root Access and Log Deletion",
+    "summary": "Barracuda confirmed active exploitation of ESG flaw CVE-2026-151754 (CVSS 9.2), delivering root access and log deletion, while a critical Cisco edge firewall RCE was also observed. The CVE exploits a privilege-escalation flaw in ESG’s web interface, enabling arbitrary system commands. Apply the latest Barracuda ESG patch and Cisco firmware update, and enforce strict logging of privileged actions.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-18T23:20:25.000Z",
+    "ingestedAt": "2026-12-19T04:43:30.229Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
@@ -1622,10 +1638,10 @@
   {
     "id": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
     "sourceUrl": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
-    "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
-    "headline": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. The flaw is tracked as CVE-2026-133146.",
-    "category": "VULNERABILITY",
+    "title": "CISA Adds PingAM, Barracuda, Drupal Flaws to KEV",
+    "headline": "CISA Adds PingAM, Barracuda, Drupal Flaws to KEV",
+    "summary": "CISA added the PingAM CVE-2026-133146, Barracuda Email Security Gateway, and Drupal core vulnerabilities to its Known Exploited Vulnerabilities catalog. The PingAM flaw permits unauthenticated remote code execution via a buffer overflow, while Barracuda and Drupal flaws enable privilege escalation and data exfiltration. Federal civilian agencies must remediate all three flaws by December 20, 2026, following CISA’s guidance.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-18T09:36:40.000Z",
@@ -1635,7 +1651,12 @@
     "cves": [
       "CVE-2026-133146"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-pingam-barracuda-esg-drupal-ai-tooling"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -8374,22 +8395,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "title": "Frontier Access Faces Accelerating Vulnerability Surge",
-    "headline": "Frontier Access Faces Accelerating Vulnerability Surge",
-    "summary": "The author reflects on a year of accelerating vulnerability discovery in frontier-access environments, noting a mismatch between discovery rates and upstream remediation capacity. The commentary highlights that many organizations face a growing wall of severe flaws that exceed current patching workflows. The piece calls for improved coordination and faster upstream fixes to mitigate the escalating risk.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-16T11:46:04.000Z",
-    "ingestedAt": "2026-12-16T18:04:07.770Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
     "additionalSources": []
   }
 ]
