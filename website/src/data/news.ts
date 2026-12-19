@@ -1158,6 +1158,88 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-video-decoder-out-of-bounds-read-cve-2026-1-e8bf31cc",
+    "title": "Chrome Video Decoder Out-of-Bounds Read CVE-2026-153234",
+    "summary": "An out-of-bounds read flaw (CVE-2026-153234) in Google Chrome’s video decoder lets attackers read arbitrary memory during media playback. The bug stems from unchecked bounds checks in the video parser, creating an information-leak vector without remote code execution. Microsoft Edge includes the fix; users should update to Edge or apply the Chrome patch referenced in the Google Chrome Releases blog.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153234",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153234"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-video-decoder-out-of-bounds-read-cve-2026-1",
+      "article-e8bf31cc",
+      "e8bf31cc",
+      "chrome-video-decoder-out-of-bounds-read-cve-2026-1-1fb307",
+      "chrome-video-decoder-out-of-bounds-read-cve-2026-153234"
+    ]
+  },
+  {
+    "slug": "chrome-dom-use-after-free-cve-2026-153235-70598fad",
+    "title": "Chrome DOM Use-After-Free CVE-2026-153235",
+    "summary": "A use-after-free flaw (CVE-2026-153235) in Chrome’s DOM handling can corrupt memory during page rendering. The flaw stems from improper reference counting in the DOM tree, enabling attackers to crash or possibly execute arbitrary code. Microsoft Edge incorporates the same patch; users should upgrade to the latest Edge or apply the Chrome update listed in the Google Chrome Releases blog.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153235",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153235"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dom-use-after-free-cve-2026-153235",
+      "article-70598fad",
+      "70598fad",
+      "chrome-dom-use-after-free-cve-2026-153235-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-safe-browsing-use-after-free-cve-2026-15323-39126730",
+    "title": "Chrome Safe Browsing Use-After-Free CVE-2026-153236",
+    "summary": "A use-after-free flaw (CVE-2026-153236) in Chrome’s Safe Browsing can corrupt memory during threat list processing. The vulnerability results from unsafe deallocation of threat list entries, potentially allowing attackers to crash the browser or execute code. Microsoft Edge includes the same patch; users should update to the latest Edge or apply the Chrome update referenced in the Google Chrome Releases blog.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153236",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153236"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-safe-browsing-use-after-free-cve-2026-15323",
+      "article-39126730",
+      "39126730",
+      "chrome-safe-browsing-use-after-free-cve-2026-15323-1fb307",
+      "chrome-safe-browsing-use-after-free-cve-2026-153236"
+    ]
+  },
+  {
+    "slug": "chrome-paint-use-after-free-cve-2026-153238-31a38d2d",
+    "title": "Chrome Paint Use-After-Free CVE-2026-153238",
+    "summary": "A use-after-free flaw (CVE-2026-153238) in Chrome’s Paint module can corrupt memory during image rendering. The vulnerability results from improper cleanup of paint resources, potentially allowing attackers to crash the browser or execute code. Microsoft Edge incorporates the same patch; users should upgrade to the latest Edge or apply the Chrome update listed in the Google Chrome Releases blog.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153238",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153238"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-paint-use-after-free-cve-2026-153238",
+      "article-31a38d2d",
+      "31a38d2d",
+      "chrome-paint-use-after-free-cve-2026-153238-1fb307"
+    ]
+  },
+  {
     "slug": "chromium-safebrowsing-use-after-free-vulnerability-f621cb48",
     "title": "Chromium Safebrowsing Use-After-Free Vulnerability",
     "summary": "A use-after-free flaw (CVE-2026-153228) in Chromium’s Safebrowsing component can corrupt memory during URL validation. Improper reference counting when a cached URL is freed could let an attacker trigger a crash or arbitrary code execution. Microsoft Edge incorporates the same patch; users should update to the latest Chrome or Edge release to mitigate the risk.",
@@ -9665,82 +9747,6 @@ export const news: NewsBrief[] = [
       "01b972f1",
       "ios-exploit-kits-delivered-via-hijacked-optimizely-1a4ffd",
       "ios-exploit-kits-delivered-via-hijacked-optimizely-on-pages"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116973-important-kernel-rt-security-bug-e1ec64f1",
-    "title": "RHSA-2026:116973: Important: kernel-rt security, bug fix, and enhancement update",
-    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116973",
-    "publishedAt": "2026-12-16T15:16:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116973-important-kernel-rt-security-bug",
-      "article-e1ec64f1",
-      "e1ec64f1",
-      "rhsa-2026-116973-important-kernel-rt-security-bug-2ef162",
-      "rhsa-2026-116973-important-kernel-rt-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "new-pendlock-rust-backdoor-runs-only-on-attacker-a-abb8c7c6",
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "publishedAt": "2026-12-16T15:16:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-pendlock-rust-backdoor-runs-only-on-attacker-a",
-      "article-abb8c7c6",
-      "abb8c7c6",
-      "new-pendlock-rust-backdoor-runs-only-on-attacker-a-658730",
-      "new-pendlock-rust-backdoor-runs-only-on-attacker-approved-co"
-    ]
-  },
-  {
-    "slug": "google-advises-patching-chrome-desktop-vulnerabili-a7cd2aca",
-    "title": "Google Advises Patching Chrome Desktop Vulnerabilities",
-    "summary": "Google flagged weaknesses in Chrome Stable Channel Desktop before 159.0.8154.107/.108 on Windows/Mac and before 159.0.8154.107 on Linux, which could allow arbitrary code execution. The issues arise from improper sandbox process handling, enabling privilege escalation within the browser. Users should install the latest Chrome update or apply the patch, and administrators must review the advisory for remediation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
-    "publishedAt": "2026-12-16T15:14:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-advises-patching-chrome-desktop-vulnerabili",
-      "article-a7cd2aca",
-      "a7cd2aca",
-      "google-advises-patching-chrome-desktop-vulnerabili-170ca7",
-      "google-advises-patching-chrome-desktop-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "oracle-issues-vulnerability-advisory-for-multiple-408ce8a6",
-    "title": "Oracle Issues Vulnerability Advisory for Multiple Products",
-    "summary": "Oracle disclosed vulnerabilities in Helidon, JD Edwards EnterpriseOne, Oracle AI Database, and other products, exposing potential exploitation across its cloud and on-premises offerings. The flaws lack a CVE ID but appear to arise from insufficient input validation and privilege escalation paths, potentially enabling unauthorized code execution. Oracle advises applying the latest patches and following vendor guidance to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
-    "publishedAt": "2026-12-16T15:07:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-issues-vulnerability-advisory-for-multiple",
-      "article-408ce8a6",
-      "408ce8a6",
-      "oracle-issues-vulnerability-advisory-for-multiple-490b0b",
-      "oracle-issues-vulnerability-advisory-for-multiple-products"
     ]
   }
 ];
