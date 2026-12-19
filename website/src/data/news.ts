@@ -1176,6 +1176,89 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-buffer-overflow-in-v8-cve-2026-153244-c70c649f",
+    "title": "Chromium Buffer Overflow in V8 (CVE-2026-153244)",
+    "summary": "A buffer overflow in Chrome's V8 engine (CVE-2026-153244) permits arbitrary code execution via crafted input. The flaw stems from unchecked bounds during string concatenation, enabling memory corruption that could lead to remote code execution. Microsoft Edge (Chromium-based) includes the same patch; users should update to the latest Edge or Chrome release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153244"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-buffer-overflow-in-v8-cve-2026-153244",
+      "article-c70c649f",
+      "c70c649f",
+      "chromium-buffer-overflow-in-v8-cve-2026-153244-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-use-after-free-in-navigation-cve-2026-153-0653cc64",
+    "title": "Chromium Use-After-Free in Navigation (CVE-2026-153119)",
+    "summary": "A use-after-free vulnerability in Chrome's navigation module (CVE-2026-153119) allows attackers to execute arbitrary code via crafted URLs. The flaw occurs when a freed navigation handle is accessed, leading to memory corruption that could enable remote code execution. Microsoft Edge (Chromium-based) incorporates the patch; users should update to the latest Edge or Chrome release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153119"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-in-navigation-cve-2026-153",
+      "article-0653cc64",
+      "0653cc64",
+      "chromium-use-after-free-in-navigation-cve-2026-153-1fb30b",
+      "chromium-use-after-free-in-navigation-cve-2026-153119"
+    ]
+  },
+  {
+    "slug": "chromium-use-after-free-in-downloads-cve-2026-1531-b8bf30c0",
+    "title": "Chromium Use-After-Free in Downloads (CVE-2026-153120)",
+    "summary": "A use-after-free flaw in Chrome's download manager (CVE-2026-153120) permits arbitrary code execution through malicious download metadata. The vulnerability arises when a freed download object is accessed during file processing, enabling memory corruption and potential remote code execution. Microsoft Edge (Chromium-based) applies the same fix; users should update to the latest Edge or Chrome release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153120"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-in-downloads-cve-2026-1531",
+      "article-b8bf30c0",
+      "b8bf30c0",
+      "chromium-use-after-free-in-downloads-cve-2026-1531-1fb30b",
+      "chromium-use-after-free-in-downloads-cve-2026-153120"
+    ]
+  },
+  {
+    "slug": "chromium-improper-input-validation-in-webview-cve-9c9ea1a9",
+    "title": "Chromium Improper Input Validation in WebView (CVE-2026-153121)",
+    "summary": "An improper input validation flaw in Chrome's WebView component (CVE-2026-153121) allows attackers to execute arbitrary code via crafted web content. The issue occurs when untrusted input bypasses sanitization, leading to memory corruption that could result in remote code execution. Microsoft Edge (Chromium-based) includes the patch; users should update to the latest Edge or Chrome release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153121",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153121"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-improper-input-validation-in-webview-cve",
+      "article-9c9ea1a9",
+      "9c9ea1a9",
+      "chromium-improper-input-validation-in-webview-cve-1fb30b",
+      "chromium-improper-input-validation-in-webview-cve-2026-15312"
+    ]
+  },
+  {
     "slug": "chromium-buffer-overflow-cve-2026-153239-in-chrome-8ce85037",
     "title": "Chromium Buffer Overflow CVE-2026-153239 in Chrome Device",
     "summary": "CVE-2026-153239 is a buffer overflow in Google Chrome’s Device component. The flaw permits memory corruption that could enable arbitrary code execution, though no public exploit is known. Microsoft Edge inherits the Chromium fix; users should update to the latest Chrome or Edge releases via the Chrome Releases page to mitigate risk.",
@@ -9663,89 +9746,6 @@ export const news: NewsBrief[] = [
       "bc6e54c0",
       "linux-kernel-vulnerability-affects-bluetooth-subsy-7e1710",
       "linux-kernel-vulnerability-affects-bluetooth-subsystem"
-    ]
-  },
-  {
-    "slug": "thunderbird-update-addresses-multiple-security-fla-40f09ef7",
-    "title": "Thunderbird Update Addresses Multiple Security Flaws",
-    "summary": "Red Hat released a security update for Thunderbird on Enterprise Linux 8, correcting multiple vulnerabilities that could affect the email client. The patch addresses unspecified flaws with a CVSS base score listed in the CVE references, and no active exploitation has been observed. Administrators should install the update promptly, following Red Hat’s guidance, to maintain secure email operations.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116833",
-    "publishedAt": "2026-12-16T15:29:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thunderbird-update-addresses-multiple-security-fla",
-      "article-40f09ef7",
-      "40f09ef7",
-      "thunderbird-update-addresses-multiple-security-fla-2ef15e",
-      "thunderbird-update-addresses-multiple-security-flaws"
-    ]
-  },
-  {
-    "slug": "linux-kernel-file-lock-vulnerability-enables-local-0dab97cc",
-    "title": "Linux Kernel File Lock Vulnerability Enables Local DoS",
-    "summary": "A flaw in Linux kernel’s POSIX file lock handling (CVE-2022-0480) allows local attackers to trigger memory exhaustion and denial of service. Other kernel issues (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320) affect IOMMU, NVME, BTRFS, and Ethernet bridge subsystems, potentially enabling further compromise. Ubuntu has issued updates correcting all listed flaws; administrators should apply patches promptly to prevent DoS and mitigate exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9847-1",
-    "publishedAt": "2026-12-16T15:29:23.000Z",
-    "cves": [
-      "CVE-2022-0480",
-      "CVE-2022-50300",
-      "CVE-2025-38676",
-      "CVE-2026-53266",
-      "CVE-2026-64320"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-file-lock-vulnerability-enables-local",
-      "article-0dab97cc",
-      "0dab97cc",
-      "linux-kernel-file-lock-vulnerability-enables-local-7e1713",
-      "linux-kernel-file-lock-vulnerability-enables-local-dos"
-    ]
-  },
-  {
-    "slug": "cisa-alerts-vmware-vcenter-server-exploitation-885ff0f7",
-    "title": "CISA Alerts VMware vCenter Server Exploitation",
-    "summary": "CISA reports attackers exploiting a critical CVE-2026-123903 vulnerability in VMware vCenter Server, enabling unauthenticated remote code execution. The flaw allows attackers to run arbitrary commands on the vCenter host, potentially compromising virtual infrastructure and data. VMware has issued an emergency patch; administrators must apply the update immediately and verify the fix via the advisory.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "publishedAt": "2026-12-16T15:28:51.000Z",
-    "cves": [
-      "CVE-2026-123903"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-alerts-vmware-vcenter-server-exploitation",
-      "article-885ff0f7",
-      "885ff0f7",
-      "cisa-alerts-vmware-vcenter-server-exploitation-70e4b3"
-    ]
-  },
-  {
-    "slug": "openshift-4-21-47-releases-bug-fixes-and-security-98b05d28",
-    "title": "OpenShift 4.21.47 Releases Bug Fixes and Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.21.47, addressing multiple bugs and security issues affecting container orchestration services. The update mitigates unspecified vulnerabilities with a CVSS base score listed in the CVE references, but no public exploit has been reported. Security teams should apply the 4.21.47 update immediately, following Red Hat’s installation guidance, to ensure container workloads remain protected.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115044",
-    "publishedAt": "2026-12-16T15:27:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openshift-4-21-47-releases-bug-fixes-and-security",
-      "article-98b05d28",
-      "98b05d28",
-      "openshift-4-21-47-releases-bug-fixes-and-security-2ef0cb",
-      "openshift-4-21-47-releases-bug-fixes-and-security-update"
     ]
   }
 ];

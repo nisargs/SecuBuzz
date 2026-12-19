@@ -10838,5 +10838,9 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
   "https://access.redhat.com/errata/RHSA-2026:118609",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153242",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153121"
 ]
