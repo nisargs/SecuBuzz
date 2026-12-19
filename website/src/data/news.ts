@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-119052-important-php-8-3-security-update-c5f166ed",
+    "title": "RHSA-2026:119052: Important: php:8.3 security update",
+    "summary": "An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119052",
+    "publishedAt": "2026-12-19T08:11:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119052-important-php-8-3-security-update",
+      "article-c5f166ed",
+      "c5f166ed",
+      "rhsa-2026-119052-important-php-8-3-security-update-2ef29d"
+    ]
+  },
+  {
+    "slug": "google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "publishedAt": "2026-12-19T07:23:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-finds-new-way-to-trigger-critical-linux-ker",
+      "article-3ac42a82",
+      "3ac42a82",
+      "google-finds-new-way-to-trigger-critical-linux-ker-540051",
+      "google-finds-new-way-to-trigger-critical-linux-kernel-flaw-w"
+    ]
+  },
+  {
     "slug": "five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae",
     "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
     "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
@@ -27,6 +64,24 @@ export const news: NewsBrief[] = [
       "61bb95ae",
       "five-fake-meta-muse-apps-on-apple-s-app-store-hija-21ff5c",
       "five-fake-meta-muse-apps-on-apple-s-app-store-hijack-faceboo"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119046-important-php-8-2-security-update-b9587d3a",
+    "title": "RHSA-2026:119046: Important: php:8.2 security update",
+    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119046",
+    "publishedAt": "2026-12-19T06:46:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119046-important-php-8-2-security-update",
+      "article-b9587d3a",
+      "b9587d3a",
+      "rhsa-2026-119046-important-php-8-2-security-update-2ef29d"
     ]
   },
   {
@@ -63,6 +118,24 @@ export const news: NewsBrief[] = [
       "article-134fd91e",
       "134fd91e",
       "rhsa-2026-119027-important-php-8-2-security-update-2ef29c"
+    ]
+  },
+  {
+    "slug": "microsoft-scan-causes-azure-storage-outage-e8168b46",
+    "title": "Microsoft Scan Causes Azure Storage Outage",
+    "summary": "A Microsoft-authorized security scan on December 13-14, 2026 triggered a widespread Azure Storage outage that disrupted virtual machines, databases, and other services across multiple public regions. The defect caused certain storage servers to stop handling requests, leading to cascading failures. Microsoft released a patch and is deploying a firmware upgrade, urging customers to apply the fix promptly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+    "publishedAt": "2026-12-19T02:49:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-scan-causes-azure-storage-outage",
+      "article-e8168b46",
+      "e8168b46",
+      "microsoft-scan-causes-azure-storage-outage-4a3a2a"
     ]
   },
   {
@@ -954,6 +1027,47 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-153205-worker-authorization-flaw-e5e6b948",
+    "title": "Chrome CVE-2026-153205: Worker Authorization Flaw",
+    "summary": "CVE-2026-153205 identifies an incorrect authorization check in Chrome workers that could allow malicious scripts to access privileged resources. The flaw arises from a missing permission validation during worker initialization, potentially enabling privilege escalation within the browser context. Google Chrome and Microsoft Edge have released updates that patch the authorization logic; users should install the latest browser version immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153205"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-153205-worker-authorization-flaw",
+      "article-e5e6b948",
+      "e5e6b948",
+      "chrome-cve-2026-153205-worker-authorization-flaw-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-153206-filesystem-authorization-fl-d076e88f",
+    "title": "Chrome CVE-2026-153206: FileSystem Authorization Flaw",
+    "summary": "CVE-2026-153206 exposes an incorrect authorization check in Chrome's FileSystem API that could permit scripts to access restricted files. The vulnerability stems from a missing permission gate during file system operations, allowing privilege escalation within the browser sandbox. Google Chrome and Microsoft Edge have issued patches that correct the authorization logic; users should update to the latest browser release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153206"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-153206-filesystem-authorization-fl",
+      "article-d076e88f",
+      "d076e88f",
+      "chrome-cve-2026-153206-filesystem-authorization-fl-1fb307",
+      "chrome-cve-2026-153206-filesystem-authorization-flaw"
     ]
   },
   {
@@ -9598,123 +9712,6 @@ export const news: NewsBrief[] = [
       "d610d285",
       "wiz-introduces-ai-driven-workflow-remediation-feat-44afdf",
       "wiz-introduces-ai-driven-workflow-remediation-features"
-    ]
-  },
-  {
-    "slug": "wiz-maps-ai-powered-identity-chains-to-stop-attack-deb404b7",
-    "title": "Wiz Maps AI-Powered Identity Chains to Stop Attacks",
-    "summary": "Wiz Research unveiled a tool that visualizes identity paths used by attackers to move across people, service accounts, and AI agents. The solution tracks credential reuse, enabling teams to close vulnerable paths before attackers exploit them and to detect paths already in use. Security teams should deploy the tool to proactively block credential-based lateral movement and reduce AI-driven attack surface.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/break-the-identity-chain",
-    "publishedAt": "2026-12-16T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-maps-ai-powered-identity-chains-to-stop-attack",
-      "article-deb404b7",
-      "deb404b7",
-      "wiz-maps-ai-powered-identity-chains-to-stop-attack-41b138",
-      "wiz-maps-ai-powered-identity-chains-to-stop-attacks"
-    ]
-  },
-  {
-    "slug": "nspm-19-urges-rapid-inventory-of-internet-exposed-906b74d5",
-    "title": "NSPM-19 Urges Rapid Inventory of Internet-Exposed Systems",
-    "summary": "NSPM-19 mandates federal security and IT leaders to quickly inventory internet-exposed systems and remediate risk for high-value assets. The guidance emphasizes prioritizing remediation based on system context and comprehensive risk assessment rather than blanket hardening. Wiz offers automation for resource discovery and risk prioritization, helping organizations comply with NSPM-19 requirements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
-    "publishedAt": "2026-12-16T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nspm-19-urges-rapid-inventory-of-internet-exposed",
-      "article-906b74d5",
-      "906b74d5",
-      "nspm-19-urges-rapid-inventory-of-internet-exposed-3f411f",
-      "nspm-19-urges-rapid-inventory-of-internet-exposed-systems"
-    ]
-  },
-  {
-    "slug": "two-redis-engineers-github-accounts-hijacked-in-at-a85ef8f4",
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "publishedAt": "2026-12-16T12:54:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "two-redis-engineers-github-accounts-hijacked-in-at",
-      "article-a85ef8f4",
-      "a85ef8f4",
-      "two-redis-engineers-github-accounts-hijacked-in-at-74d8ba",
-      "two-redis-engineers-github-accounts-hijacked-in-attack-targe"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116654-important-postgresql18-security-u-744453c3",
-    "title": "RHSA-2026:116654: Important: postgresql18 security update",
-    "summary": "An update for postgresql18 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116654",
-    "publishedAt": "2026-12-16T12:51:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116654-important-postgresql18-security-u",
-      "article-744453c3",
-      "744453c3",
-      "rhsa-2026-116654-important-postgresql18-security-u-2ef156",
-      "rhsa-2026-116654-important-postgresql18-security-update"
-    ]
-  },
-  {
-    "slug": "hplip-regression-fix-addresses-cve-2026-91097-9109-69b596c9",
-    "title": "HPLIP Regression Fix Addresses CVE-2026-91097/91098",
-    "summary": "Incident & Target: A regression in HPLIP caused by the USN-9037-3 update exposed vulnerabilities in the driver. Technical Flaw & Impact: The flaws included out-of-bounds writes and heap-based buffer overflows (CVE-2026-91097, CVE-2026-91098) that could lead to denial of service, data exposure, or arbitrary code execution. Action & Remediation: Apply the USN-9037-3 patch to resolve the regression and secure HPLIP.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9037-3",
-    "publishedAt": "2026-12-16T12:48:39.000Z",
-    "cves": [
-      "CVE-2026-91097",
-      "CVE-2026-91098"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hplip-regression-fix-addresses-cve-2026-91097-9109",
-      "article-69b596c9",
-      "69b596c9",
-      "hplip-regression-fix-addresses-cve-2026-91097-9109-7e8844",
-      "hplip-regression-fix-addresses-cve-2026-91097-91098"
-    ]
-  },
-  {
-    "slug": "randreaper-wiper-targets-israeli-defense-linked-fi-e4667cbd",
-    "title": "RandReaper Wiper Targets Israeli Defense-Linked Firm",
-    "summary": "Hackers deployed RandReaper, a Rust-written UEFI wiper, against an Israeli construction and device manufacturer linked to defense. The malware overwrites storage before Windows boots, rendering affected systems inoperable and causing irreversible data loss. Security teams should isolate infected machines, restore from backups, and update UEFI firmware to prevent future execution of similar wipers.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
-    "publishedAt": "2026-12-16T12:36:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "randreaper-wiper-targets-israeli-defense-linked-fi",
-      "article-e4667cbd",
-      "e4667cbd",
-      "randreaper-wiper-targets-israeli-defense-linked-fi-731b0a",
-      "randreaper-wiper-targets-israeli-defense-linked-firm"
     ]
   }
 ];

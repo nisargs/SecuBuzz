@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:46:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:119052: Important: php:8.3 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119052-important-php-8-3-security-update-c5f166ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119052-important-php-8-3-security-update-c5f166ed</guid>
+      <description><![CDATA[An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Sat, 19 Dec 2026 08:11:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119052">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+      <link>https://secubuzz.com/news/google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82</guid>
+      <description><![CDATA[A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.]]></description>
+      <pubDate>Sat, 19 Dec 2026 07:23:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Five Fake Meta Muse Apps on Apple&apos;s App Store Hijack Facebook Accounts Despite 2FA</title>
       <link>https://secubuzz.com/news/five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae</link>
@@ -15,6 +33,15 @@
       <pubDate>Sat, 19 Dec 2026 06:57:04 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:119046: Important: php:8.2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119046-important-php-8-2-security-update-b9587d3a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119046-important-php-8-2-security-update-b9587d3a</guid>
+      <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Sat, 19 Dec 2026 06:46:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119046">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:119028: Important: php:8.2 security update</title>
@@ -32,6 +59,15 @@
       <description><![CDATA[An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Sat, 19 Dec 2026 04:02:39 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119027">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Scan Causes Azure Storage Outage</title>
+      <link>https://secubuzz.com/news/microsoft-scan-causes-azure-storage-outage-e8168b46</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-scan-causes-azure-storage-outage-e8168b46</guid>
+      <description><![CDATA[A Microsoft-authorized security scan on December 13-14, 2026 triggered a widespread Azure Storage outage that disrupted virtual machines, databases, and other services across multiple public regions. The defect caused certain storage servers to stop handling requests, leading to cascading failures. Microsoft released a patch and is deploying a firmware upgrade, urging customers to apply the fix promptly.]]></description>
+      <pubDate>Sat, 19 Dec 2026 02:49:03 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Microsoft Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>MDASH Detects Cryptographic Weaknesses in Source Code</title>
-      <link>https://secubuzz.com/news/mdash-detects-cryptographic-weaknesses-in-source-c-151da717</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mdash-detects-cryptographic-weaknesses-in-source-c-151da717</guid>
-      <description><![CDATA[Microsoft introduces MDASH, a static analysis tool that scans source code for cryptographic primitives and flags insecure or deprecated algorithms. The engine flags legacy ciphers, weak key lengths, and quantum-resistant gaps, offering a security impact assessment. Users can apply remediation steps, update to PQC-ready libraries, and integrate MDASH into CI pipelines to maintain cryptographic hygiene.]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Dev Channel Updated to 162.0.8222.0</title>
-      <link>https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a</guid>
-      <description><![CDATA[Google Chrome’s Dev channel received an update to version 162.0.8222.0 for Windows, macOS, and Linux platforms. The release includes various bug fixes and performance improvements, with a detailed change log available in the project’s Git repository. Users on the Dev channel should install the update promptly and report any new issues through the Chrome bug-tracking system or community forum.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:58:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RPKI Trust Anchor Outage Affects BGP Routing</title>
-      <link>https://secubuzz.com/news/rpki-trust-anchor-outage-affects-bgp-routing-eaa250b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rpki-trust-anchor-outage-affects-bgp-routing-eaa250b1</guid>
-      <description><![CDATA[On November 18, 2026, a renewed RPKI Trust Anchor from RIPE NCC caused an outage that disrupted validation for several networks, destabilizing BGP. The incident exposed the fragility of a single trust anchor and showed how missing ROAs can lead to route hijacks. The article recommends deploying multiple trust anchors, fallback validation, and RPKI status monitoring to mitigate future outages.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/bgp-during-rpki-outage/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploits Single HTTP Request for SYSTEM Access</title>
-      <link>https://secubuzz.com/news/nemesiis-exploits-single-http-request-for-system-a-1dcbb896</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-single-http-request-for-system-a-1dcbb896</guid>
-      <description><![CDATA[NemesIIS lets attackers inject ASP.NET code via a single unauthenticated HTTP request against vulnerable web servers. The flaw grants attackers access to machine keys, deploys web shells, and escalates privileges to SYSTEM, enabling full control over the compromised host. Administrators should patch affected IIS installations, restrict anonymous access, and monitor for anomalous code execution or unauthorized key usage.]]></description>
-      <pubDate>Fri, 18 Dec 2026 16:08:45 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/">SentinelOne</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
