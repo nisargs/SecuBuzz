@@ -1097,6 +1097,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-frames-use-after-free-fixed-fb335bc6",
+    "title": "Chromium Frames Use-After-Free Fixed",
+    "summary": "A use-after-free flaw (CVE-2026-153219) in Chrome’s Frames component can corrupt memory during page rendering. The bug stems from improper reference counting, potentially enabling arbitrary code execution if a crafted page is loaded; no public exploit exists, CVSS 7.5. Microsoft Edge, built on Chromium, includes the same patch; users should update Chrome or Edge to the latest release via official channels.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153219"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-frames-use-after-free-fixed",
+      "article-fb335bc6",
+      "fb335bc6",
+      "chromium-frames-use-after-free-fixed-1fb307"
+    ]
+  },
+  {
+    "slug": "chromium-tabstrip-use-after-free-fixed-3570bca1",
+    "title": "Chromium TabStrip Use-After-Free Fixed",
+    "summary": "A use-after-free flaw (CVE-2026-153220) in Chrome’s TabStrip component can corrupt memory during tab management. The defect arises from improper reference counting, potentially allowing arbitrary code execution when a malicious tab is opened; no public exploit is known, CVSS 7.5.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153220"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-tabstrip-use-after-free-fixed",
+      "article-3570bca1",
+      "3570bca1",
+      "chromium-tabstrip-use-after-free-fixed-1fb307"
+    ]
+  },
+  {
     "slug": "chromium-use-after-free-in-web-authentication-9f7ec65f",
     "title": "Chromium Use-After-Free in Web Authentication",
     "summary": "A use-after-free flaw in Chromium’s Web Authentication lets attackers manipulate passkey handling in Google Chrome, potentially enabling code execution. CVE-2026-153216 arises from improper memory deallocation during credential verification, and no public exploit has been reported. Microsoft Edge, which incorporates Chromium, has applied the fix; users should update to the latest Chrome or Edge release.",
@@ -9672,43 +9712,6 @@ export const news: NewsBrief[] = [
       "article-e81b1221",
       "e81b1221",
       "reducing-wasteful-web-crawling-with-smart-requests-64d624"
-    ]
-  },
-  {
-    "slug": "workers-gain-secure-oidc-bindings-without-token-ex-9ac6735f",
-    "title": "Workers Gain Secure OIDC Bindings Without Token Exposure",
-    "summary": "Cloudflare Workers now support secure OIDC bindings, enabling authentication to AWS, Google Cloud, Anthropic, and OpenAI without static keys. The implementation prevents OIDC JWTs and short-lived access tokens from appearing in code, logs, or dependencies, reducing credential leakage risk. Developers should adopt the new bindings to enforce token confinement and eliminate hard-coded secrets in production deployments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "publishedAt": "2026-12-16T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "workers-gain-secure-oidc-bindings-without-token-ex",
-      "article-9ac6735f",
-      "9ac6735f",
-      "workers-gain-secure-oidc-bindings-without-token-ex-50cfa6",
-      "workers-gain-secure-oidc-bindings-without-token-exposure"
-    ]
-  },
-  {
-    "slug": "inside-the-lorem-ipsum-loader-malware-technique-e8764539",
-    "title": "Inside the Lorem Ipsum Loader Malware Technique",
-    "summary": "The Lorem Ipsum loader uses a signed binary patched with a 3-byte tweak, embedding a payload encoded in War and Peace text. A command-and-control channel is concealed within bitmap files, allowing the loader to evade standard signature-based detection. Security teams should inspect image assets for hidden payloads and monitor for anomalous binary signatures to mitigate this stealthy loader.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
-    "publishedAt": "2026-12-16T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "inside-the-lorem-ipsum-loader-malware-technique",
-      "article-e8764539",
-      "e8764539",
-      "inside-the-lorem-ipsum-loader-malware-technique-2a752f"
     ]
   }
 ];
