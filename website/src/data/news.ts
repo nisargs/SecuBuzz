@@ -30,6 +30,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "konami-breach-affects-2-24-million-accounts-03101db2",
+    "title": "Konami Breach Affects 2.24 Million Accounts",
+    "summary": "Konami disclosed a breach exposing account data for up to 2.24 million users, including records from 2003. Unauthorized access to the Konami Style online store database leaked usernames, passwords, and personal information; exploitation details remain unknown. Konami urges users to change passwords immediately, monitors affected accounts for suspicious activity, and recommends enforcing multi-factor authentication.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "publishedAt": "2026-12-19T15:17:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "konami-breach-affects-2-24-million-accounts",
+      "article-03101db2",
+      "03101db2",
+      "konami-breach-affects-2-24-million-accounts-5e9b59"
+    ]
+  },
+  {
     "slug": "russian-hacker-jailed-in-us-for-sector16-operation-9f58befe",
     "title": "Russian Hacker Jailed in US for Sector16 Operations",
     "summary": "Artem Revenskii, a member of Russian government-sponsored Sector16, was arrested in the United States for attacks on industrial control and SCADA systems. Sector16 used credential theft and remote code execution to compromise critical infrastructure, but no large-scale data breach was reported. U.S. authorities charged Revenskii, highlighting the importance of monitoring supply-chain and industrial control system security.",
@@ -1132,6 +1150,86 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-binding-authorization-flaw-cve-2026-153214-fc691f95",
+    "title": "Chrome Binding Authorization Flaw CVE-2026-153214",
+    "summary": "A Chrome binding authorization flaw, identified as CVE-2026-153214, allows improper access to browser bindings. The vulnerability could enable attackers to execute privileged code within the browser context if exploited; no public PoC is reported. Microsoft Edge users should install the latest Chromium-based update, which incorporates the fix, and verify that the browser is up to date.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153214"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-binding-authorization-flaw-cve-2026-153214",
+      "article-fc691f95",
+      "fc691f95",
+      "chrome-binding-authorization-flaw-cve-2026-153214-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-pdf-authorization-flaw-cve-2026-153223-f8f1b024",
+    "title": "Chrome PDF Authorization Flaw CVE-2026-153223",
+    "summary": "CVE-2026-153223 exposes a missing authorization check in Chrome's PDF handling, potentially allowing unauthorized access to PDF content. If exploited, attackers could read or modify PDF files without proper permissions; no public exploit has been disclosed. Edge users should apply the latest Chromium update that includes the fix and verify that PDF processing is secured.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153223"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-pdf-authorization-flaw-cve-2026-153223",
+      "article-f8f1b024",
+      "f8f1b024",
+      "chrome-pdf-authorization-flaw-cve-2026-153223-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-race-condition-in-turbolev-fixed-739befa5",
+    "title": "Chrome Race Condition in Turbolev Fixed",
+    "summary": "A race condition in Chromium’s Turbolev component allows concurrent access to shared data during rendering, potentially corrupting memory in Chrome. The flaw, CVE-2026-153224, could lead to memory corruption but lacks a public exploit and is not active in the wild. Microsoft Edge, built on Chromium, includes the fix; users should update to the latest Chrome or Edge release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153224"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-race-condition-in-turbolev-fixed",
+      "article-739befa5",
+      "739befa5",
+      "chrome-race-condition-in-turbolev-fixed-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-use-after-free-in-media-fixed-931ad829",
+    "title": "Chrome Use-After-Free in Media Fixed",
+    "summary": "A use-after-free flaw in Chromium’s Media component can corrupt memory during media decoding in Google Chrome. Identified as CVE-2026-153225, the vulnerability lacks a public exploit and is not currently active in the wild. Microsoft Edge, built on Chromium, incorporates the same patch; users should update to the latest Chrome or Edge release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153225"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-use-after-free-in-media-fixed",
+      "article-931ad829",
+      "931ad829",
+      "chrome-use-after-free-in-media-fixed-1fb307"
     ]
   },
   {
@@ -3043,21 +3141,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "acronis-backup-flaws-exploited-in-cpanel-attacks-e9f97d70",
-    "title": "Acronis Backup Flaws Exploited in cPanel Attacks",
-    "summary": "Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM, targeting Linux hosting servers. The vulnerabilities allow attackers to elevate privileges and potentially gain full control over affected systems, requiring only existing low-privileged access. Acronis released a fixed build, 1.9.3.1039, and administrators should upgrade the plugin immediately to mitigate the risk.",
+    "slug": "acronis-cpanel-backup-plugin-vulnerabilities-explo-1f06f7f9",
+    "title": "Acronis cPanel Backup Plugin Vulnerabilities Exploited, Fixed Build Released",
+    "summary": "Attackers targeted Linux hosting servers running the Acronis Backup plugin for cPanel and WHM, exploiting two high-severity local privilege escalation flaws. The flaws allow attackers to elevate privileges to root, granting full system control and enabling complete compromise of affected servers. Acronis released a patched build (1.9.3.1039) and urged administrators to upgrade immediately to mitigate the risk.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
     "publishedAt": "2026-12-18T06:00:54.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+      }
+    ],
     "aliases": [
-      "acronis-backup-flaws-exploited-in-cpanel-attacks",
-      "article-e9f97d70",
-      "e9f97d70",
-      "acronis-backup-flaws-exploited-in-cpanel-attacks-454b0e"
+      "acronis-cpanel-backup-plugin-vulnerabilities-explo",
+      "article-1f06f7f9",
+      "1f06f7f9",
+      "acronis-cpanel-backup-plugin-vulnerabilities-explo-454b0e",
+      "acronis-cpanel-backup-plugin-vulnerabilities-exploited-fixed"
     ]
   },
   {
@@ -9625,101 +9729,6 @@ export const news: NewsBrief[] = [
       "article-3b22295f",
       "3b22295f",
       "rhsa-2026-116832-important-squid-4-security-update-2ef15d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116829-important-squid-4-security-update-a7bb468f",
-    "title": "RHSA-2026:116829: Important: squid:4 security update",
-    "summary": "An update for the squid:4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116829",
-    "publishedAt": "2026-12-16T14:56:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116829-important-squid-4-security-update",
-      "article-a7bb468f",
-      "a7bb468f",
-      "rhsa-2026-116829-important-squid-4-security-update-2ef15d"
-    ]
-  },
-  {
-    "slug": "solarwinds-observability-cve-2026-127241-informati-26290abe",
-    "title": "SolarWinds Observability CVE-2026-127241 Information Disclosure",
-    "summary": "SolarWinds disclosed an information-disclosure flaw in Observability Kubernetes Collector versions up to 5.3.0, identified as CVE-2026-127241, allowing attackers to retrieve sensitive data. The vulnerability stems from inadequate authentication checks on the collector’s API endpoints, enabling unauthenticated read access to configuration and telemetry information. SolarWinds recommends applying the patch, disabling the exposed endpoints, and following vendor guidance to secure the environment.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
-    "publishedAt": "2026-12-16T14:55:15.000Z",
-    "cves": [
-      "CVE-2026-127241"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "solarwinds-observability-cve-2026-127241-informati",
-      "article-26290abe",
-      "26290abe",
-      "solarwinds-observability-cve-2026-127241-informati-6ef0c7",
-      "solarwinds-observability-cve-2026-127241-information-disclos"
-    ]
-  },
-  {
-    "slug": "nist-updates-privacy-framework-amid-ai-adoption-df5110d8",
-    "title": "NIST Updates Privacy Framework Amid AI Adoption",
-    "summary": "NIST has revised its privacy framework to address risks introduced by rapid AI adoption. The update expands guidance on data handling, model transparency, and user consent to mitigate emerging privacy threats. Organizations should review the new framework and align internal policies to comply with the updated standards, ensuring audit readiness.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-    "publishedAt": "2026-12-16T14:46:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nist-updates-privacy-framework-amid-ai-adoption",
-      "article-df5110d8",
-      "df5110d8",
-      "nist-updates-privacy-framework-amid-ai-adoption-790f87"
-    ]
-  },
-  {
-    "slug": "czech-pm-blames-security-failures-for-ministry-bre-2e87d906",
-    "title": "Czech PM Blames Security Failures for Ministry Breach",
-    "summary": "The Czech Prime Minister attributed a recent cyberattack on the Interior Ministry to systemic security failures that had persisted for years. The attack, which occurred last week, potentially exposed sensitive internal data, disrupted governmental operations, and highlighted critical infrastructure vulnerabilities. Investigations are underway to assess the breach scope, identify exploited weaknesses, and implement remedial security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/czech-republic-cyberattack-babis",
-    "publishedAt": "2026-12-16T14:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "czech-pm-blames-security-failures-for-ministry-bre",
-      "article-2e87d906",
-      "2e87d906",
-      "czech-pm-blames-security-failures-for-ministry-bre-3cf986",
-      "czech-pm-blames-security-failures-for-ministry-breach"
-    ]
-  },
-  {
-    "slug": "broadcom-enhances-truesource-with-risk-based-vulne-c05dec31",
-    "title": "Broadcom Enhances TrueSource with Risk-Based Vulnerability Management",
-    "summary": "Broadcom announced new continuous security capabilities for TrueSource Data Services, covering Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ. The enhancements provide real-time risk scoring, automated patch prioritization, and 24×7 engineer support to reduce exposure to open-source vulnerabilities. Security teams should integrate TrueSource’s risk engine into their CI/CD pipelines and monitor alerts for critical open-source components.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
-    "publishedAt": "2026-12-16T14:33:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "broadcom-enhances-truesource-with-risk-based-vulne",
-      "article-c05dec31",
-      "c05dec31",
-      "broadcom-enhances-truesource-with-risk-based-vulne-7a3b2d",
-      "broadcom-enhances-truesource-with-risk-based-vulnerability-m"
     ]
   }
 ];
