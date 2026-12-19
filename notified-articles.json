@@ -9902,5 +9902,9 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
   "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
-  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "https://access.redhat.com/errata/RHSA-2026:119021",
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202"
 ]

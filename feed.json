@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:119021",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119021",
+    "title": "RHSA-2026:119021: Important: php security update",
+    "headline": "RHSA-2026:119021: Important: php security update",
+    "summary": "An update for php is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-19T02:27:50.000Z",
+    "ingestedAt": "2026-12-19T02:43:43.873Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
@@ -699,6 +716,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+    "title": "Chrome DOM Use-After-Free CVE-2026-153202 Fixed",
+    "headline": "Chrome DOM Use-After-Free CVE-2026-153202 Fixed",
+    "summary": "CVE-2026-153202 is a use-after-free flaw in Chrome’s DOM handling that can corrupt memory during page rendering. The vulnerability, rated medium severity, does not provide direct code execution but may lead to denial of service or information disclosure. Microsoft Edge incorporates the Chromium patch; users should install the latest update to eliminate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "ingestedAt": "2026-12-19T02:44:58.695Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+    "additionalSources": []
+  },
+  {
     "id": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
     "sourceUrl": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
     "title": "Adding Custom CodeQL Queries to Code Scanning",
@@ -812,6 +845,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
+    "title": "Chrome History Validation Flaw CVE-2026-153288 Patches",
+    "headline": "Chrome History Validation Flaw CVE-2026-153288 Patches",
+    "summary": "CVE-2026-153288 in Chrome’s History component permits improper state validation, allowing attackers to alter browser history. The medium-severity flaw does not enable remote code execution but could aid phishing or credential theft through history manipulation. Microsoft Edge automatically applies the Chromium patch; users should update to the latest release to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "ingestedAt": "2026-12-19T02:44:58.695Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
     "additionalSources": []
   },
   {
@@ -2372,6 +2421,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.cybernewsai.com/blog/december-2026-patch-tuesday-10-toxic-combinations-defense",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "title": "LG Attacks Shut 15 Battery Plants, Investigation Launched",
+    "headline": "LG Attacks Shut 15 Battery Plants, Investigation Launched",
+    "summary": "Three cyber attacks on LG affiliates in South Korea shut down 15 battery plants, halting production. The attacks exploited undisclosed weaknesses in LG’s industrial control systems, disrupting critical processes without reported data theft. South Korean authorities and investigative agencies have launched a probe, and LG is reviewing its cyber defense posture.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-17T22:55:02.000Z",
+    "ingestedAt": "2026-12-19T02:44:58.695Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
     "additionalSources": []
   },
   {
@@ -8327,84 +8392,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:116558",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116558",
-    "title": "RHSA-2026:116558: Important: fontforge security update",
-    "headline": "RHSA-2026:116558: Important: fontforge security update",
-    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T11:05:25.000Z",
-    "ingestedAt": "2026-12-16T12:43:45.602Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-    "title": "Trend Micro Partner Portal Breached via NemesIIS Vulnerability (CVE-2026-142748)",
-    "headline": "Trend Micro Partner Portal Breached via NemesIIS Vulnerability (CVE-2026-142748)",
-    "summary": "Trend Micro’s partner portal was breached when attackers exploited the NemesIIS vulnerability (CVE-2026-142748) on an IIS server, harvesting usernames, passwords, and personal data. The flaw permits unauthenticated remote exploitation that bypasses authentication controls, exposing credential information and contact details to attackers. Trend Micro urged immediate patching of NemesIIS, disabling the vulnerable service, and continuous monitoring to mitigate further credential theft.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-16T11:04:57.000Z",
-    "ingestedAt": "2026-12-16T11:43:45.909Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-    "additionalSources": [
-      {
-        "source": "The Record",
-        "sourceUrl": "https://therecord.media/trend-micro-nemesiis-breach"
-      },
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-      }
-    ],
-    "cves": [
-      "CVE-2026-142748"
-    ]
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:116550",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116550",
-    "title": "RHSA-2026:116550: Important: libreswan security update",
-    "headline": "RHSA-2026:116550: Important: libreswan security update",
-    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T11:04:25.000Z",
-    "ingestedAt": "2026-12-16T15:43:45.351Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-    "sourceUrl": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-    "title": "PR Manager Explores Cybersecurity Research Partnerships",
-    "headline": "PR Manager Explores Cybersecurity Research Partnerships",
-    "summary": "Blake Thompson Heuer, Cisco Talos PR manager, discusses the growing partnership between cybersecurity researchers and public-relations professionals. The dialogue emphasizes translating technical findings into accessible narratives to broaden public understanding of security threats. By aligning research outputs with media outreach, the initiative aims to improve incident awareness and foster proactive defense adoption.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "publishedAt": "2026-12-16T11:00:00.000Z",
-    "ingestedAt": "2026-12-16T14:45:13.794Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
     "additionalSources": []
   }
 ]
