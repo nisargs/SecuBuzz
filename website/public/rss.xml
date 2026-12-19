@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:46:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:47:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:119053: Important: php:7.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5</guid>
+      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Sat, 19 Dec 2026 08:56:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119053">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:119052: Important: php:8.3 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-119052-important-php-8-3-security-update-c5f166ed</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 17:01:45 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118809">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Accelerates Post-Quantum Cryptography Transition</title>
-      <link>https://secubuzz.com/news/microsoft-accelerates-post-quantum-cryptography-tr-e70b8ab2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-accelerates-post-quantum-cryptography-tr-e70b8ab2</guid>
-      <description><![CDATA[Microsoft outlines a strategy to accelerate the industry’s shift toward post-quantum cryptography, addressing the impending threat of quantum-enabled attacks. The article explains the technical challenges of replacing legacy asymmetric algorithms with quantum-resistant primitives, noting performance trade-offs and interoperability constraints. It recommends phased adoption, standardization participation, and ongoing monitoring of emerging PQC algorithms to ensure secure deployment.]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Microsoft Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

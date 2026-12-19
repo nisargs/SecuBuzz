@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5",
+    "title": "RHSA-2026:119053: Important: php:7.4 security update",
+    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119053",
+    "publishedAt": "2026-12-19T08:56:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119053-important-php-7-4-security-update",
+      "article-8aeb78a5",
+      "8aeb78a5",
+      "rhsa-2026-119053-important-php-7-4-security-update-2ef29d"
+    ]
+  },
+  {
     "slug": "rhsa-2026-119052-important-php-8-3-security-update-c5f166ed",
     "title": "RHSA-2026:119052: Important: php:8.3 security update",
     "summary": "An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1027,6 +1045,87 @@ export const news: NewsBrief[] = [
       "1dcbb896",
       "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
       "nemesiis-exploits-single-http-request-for-system-access"
+    ]
+  },
+  {
+    "slug": "chrome-ruby-use-after-free-cve-2026-153200-1482a621",
+    "title": "Chrome Ruby Use-After-Free CVE-2026-153200",
+    "summary": "A use-after-free flaw (CVE-2026-153200) in Google Chrome’s Ruby component lets attackers corrupt memory via crafted input. The flaw stems from improper Ruby object deallocation, which could enable arbitrary code execution if exploited, though no public PoC is available. Edge users should apply the latest Chromium update that includes the Chrome patch and confirm the browser is current.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153200"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-ruby-use-after-free-cve-2026-153200",
+      "article-1482a621",
+      "1482a621",
+      "chrome-ruby-use-after-free-cve-2026-153200-1fb308"
+    ]
+  },
+  {
+    "slug": "chrome-core-authorization-flaw-cve-2026-153201-560d70d3",
+    "title": "Chrome Core Authorization Flaw CVE-2026-153201",
+    "summary": "An incorrect authorization flaw (CVE-2026-153201) in Chrome’s Core module lets attackers bypass access controls via crafted requests. The flaw stems from missing privilege validation, which could enable privilege escalation or unauthorized data access, though no public exploit is known. Edge users should apply the latest Chromium update that includes the Chrome patch and confirm the browser is current.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153201"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-core-authorization-flaw-cve-2026-153201",
+      "article-560d70d3",
+      "560d70d3",
+      "chrome-core-authorization-flaw-cve-2026-153201-1fb308"
+    ]
+  },
+  {
+    "slug": "chrome-fullscreen-use-after-free-cve-2026-153208-1ef4008e",
+    "title": "Chrome Fullscreen Use-After-Free CVE-2026-153208",
+    "summary": "A use-after-free flaw (CVE-2026-153208) in Chrome’s Fullscreen API can corrupt memory when processing malicious fullscreen requests. The defect originates from improper handling of fullscreen state transitions, potentially allowing arbitrary code execution if exploited, though no public PoC exists. Edge users should install the latest Chromium update that incorporates the Chrome patch and ensure the browser is up to date.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153208"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-fullscreen-use-after-free-cve-2026-153208",
+      "article-1ef4008e",
+      "1ef4008e",
+      "chrome-fullscreen-use-after-free-cve-2026-153208-1fb307"
+    ]
+  },
+  {
+    "slug": "chrome-mediacapture-authorization-flaw-cve-2026-15-62d03d96",
+    "title": "Chrome MediaCapture Authorization Flaw CVE-2026-153209",
+    "summary": "A missing authorization flaw (CVE-2026-153209) in Chrome’s MediaCapture module permits attackers to capture media without user consent. The vulnerability results from insufficient permission checks, enabling unauthorized media capture, though no public exploit has been reported. Edge users should apply the latest Chromium update that includes the Chrome patch and verify the browser is current.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153209"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-mediacapture-authorization-flaw-cve-2026-15",
+      "article-62d03d96",
+      "62d03d96",
+      "chrome-mediacapture-authorization-flaw-cve-2026-15-1fb307",
+      "chrome-mediacapture-authorization-flaw-cve-2026-153209"
     ]
   },
   {
@@ -9619,99 +9718,6 @@ export const news: NewsBrief[] = [
       "772129bf",
       "red-hat-issues-important-sqlite-update-for-rhel-9-2ef159",
       "red-hat-issues-important-sqlite-update-for-rhel-9-8"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-python-dns-7f2ee90e",
-    "title": "Red Hat Issues Important Update for python-dns",
-    "summary": "Red Hat released an important security update for python-dns on RHEL 10, addressing a critical vulnerability. The flaw permits remote code execution via malformed DNS queries, potentially allowing attackers to gain system privileges. Administrators should apply the RHSA-2026:116704 patch immediately and verify that python-dns is updated to the latest version.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116704",
-    "publishedAt": "2026-12-16T13:19:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-python-dns",
-      "article-7f2ee90e",
-      "7f2ee90e",
-      "red-hat-issues-important-update-for-python-dns-2ef159"
-    ]
-  },
-  {
-    "slug": "vendict-gains-gartner-recognition-expands-ai-risk-d60f049b",
-    "title": "Vendict Gains Gartner Recognition, Expands AI Risk Tools",
-    "summary": "Vendict announced its 2026 year-end achievements, including Gartner Coolest Vendor recognition and IDC MarketScape acknowledgment, while expanding its AI-driven evidence analysis capabilities. The company also launched a trust center and SaaS configuration monitoring platform to support enterprise third-party risk management teams. These enhancements aim to improve risk visibility and automate evidence collection, positioning Vendict as a leading AI-enabled TPRM solution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
-    "publishedAt": "2026-12-16T13:17:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vendict-gains-gartner-recognition-expands-ai-risk",
-      "article-d60f049b",
-      "d60f049b",
-      "vendict-gains-gartner-recognition-expands-ai-risk-4da048",
-      "vendict-gains-gartner-recognition-expands-ai-risk-tools"
-    ]
-  },
-  {
-    "slug": "oracle-issues-797-patches-including-24-year-old-or-d8af8a81",
-    "title": "Oracle Issues 797 Patches, Including 24-Year-Old Oracle24Shell",
-    "summary": "Oracle released a December 2026 CSPU containing 797 patches, addressing vulnerabilities across its products. The update includes a fix for Oracle24Shell, a 24-year-old critical database flaw that could allow unauthenticated code execution. Apply the CSPU promptly, verify deployment, review database configurations, and monitor logs for anomalous activity to mitigate residual risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "publishedAt": "2026-12-16T13:05:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-issues-797-patches-including-24-year-old-or",
-      "article-d8af8a81",
-      "d8af8a81",
-      "oracle-issues-797-patches-including-24-year-old-or-39502f",
-      "oracle-issues-797-patches-including-24-year-old-oracle24shel"
-    ]
-  },
-  {
-    "slug": "cyera-raises-1b-valuation-hits-20b-c5148c01",
-    "title": "Cyera Raises $1B, Valuation Hits $20B",
-    "summary": "Cyera announced a $1 billion funding round that raised its valuation to $20 billion. The data-security firm has already secured $2.4 billion this year and plans to accelerate expansion in AI agent security across its product lines. The capital positions Cyera to scale its threat-intelligence platform and broaden market reach globally in the cybersecurity market.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "publishedAt": "2026-12-16T13:00:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyera-raises-1b-valuation-hits-20b",
-      "article-c5148c01",
-      "c5148c01",
-      "cyera-raises-1b-valuation-hits-20b-78d85c"
-    ]
-  },
-  {
-    "slug": "wiz-introduces-ai-driven-workflow-remediation-feat-d610d285",
-    "title": "Wiz Introduces AI-Driven Workflow Remediation Features",
-    "summary": "Wiz Research released updates to its Workflows platform, adding governed AI remediation templates, deeper context, and full run visibility. The enhancements include Atlassian MCP context integration, Action Templates, and comprehensive run history, enabling teams to track AI-driven threat remediation steps. Security teams should adopt the new templates and visibility features to maintain pace with evolving AI threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-workflows-security-automation",
-    "publishedAt": "2026-12-16T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-introduces-ai-driven-workflow-remediation-feat",
-      "article-d610d285",
-      "d610d285",
-      "wiz-introduces-ai-driven-workflow-remediation-feat-44afdf",
-      "wiz-introduces-ai-driven-workflow-remediation-features"
     ]
   }
 ];

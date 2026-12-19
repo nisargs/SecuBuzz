@@ -10795,5 +10795,10 @@
   "https://access.redhat.com/errata/RHSA-2026:119046",
   "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
+  "https://access.redhat.com/errata/RHSA-2026:119053",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209"
 ]
