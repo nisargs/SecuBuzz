@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:44:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Congress Adjourns Without Confirming National Cyber Director Nominee</title>
+      <link>https://secubuzz.com/news/congress-adjourns-without-confirming-national-cybe-532a0b95</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/congress-adjourns-without-confirming-national-cybe-532a0b95</guid>
+      <description><![CDATA[Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:22:00 GMT</pubDate>
+      <source url="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Hacker Sentenced for Russian-Backed Energy Sector Attacks</title>
       <link>https://secubuzz.com/news/hacker-sentenced-for-russian-backed-energy-sector-21a8392b</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 18:38:26 GMT</pubDate>
       <source url="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack">Dark Reading</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Italy Bans Social Media for Children Under 13</title>
-      <link>https://secubuzz.com/news/italy-bans-social-media-for-children-under-13-34148ff4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/italy-bans-social-media-for-children-under-13-34148ff4</guid>
-      <description><![CDATA[Italy enacted a law banning social media access for users under 13, aligning with Turkey, Australia, Indonesia, and Malaysia. The regulation prohibits platforms from allowing minors to create accounts or view content, requiring age verification and parental consent. Tech firms must update their age-verification processes and adjust terms of service to comply with the new law.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:32:00 GMT</pubDate>
-      <source url="https://therecord.media/italy-social-media-ban-children">The Record</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "sourceUrl": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
+    "headline": "Congress Adjourns Without Confirming National Cyber Director Nominee",
+    "summary": "Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Record",
+    "publishedAt": "2026-12-20T16:22:00.000Z",
+    "ingestedAt": "2026-12-20T16:43:55.560Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
     "title": "Hacker Sentenced for Russian-Backed Energy Sector Attacks",
@@ -8354,22 +8370,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://isc.sans.edu/diary/rss/33632",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9851-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9851-1",
-    "title": "Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1",
-    "headline": "Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1",
-    "summary": "Ubuntu released security notice USN-9851-1 fixing vulnerabilities in Python's configparser, http.client, tarfile, and imaplib modules. CVE-2026-0864 enables configuration key injection via mishandled carriage returns in multi-line values, CVE-2026-103995 causes HTTP response misinterpretation through unvalidated Content-Length and chunk sizes, and CVE-2026-114583 permits writing files outside tar extraction destinations. Administrators should apply the updated Python packages immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-16T15:37:48.000Z",
-    "ingestedAt": "2026-12-17T00:17:37.629Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9851-1",
     "additionalSources": []
   }
 ]

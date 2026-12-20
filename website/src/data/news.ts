@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "congress-adjourns-without-confirming-national-cybe-532a0b95",
+    "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
+    "summary": "Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "publishedAt": "2026-12-20T16:22:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "congress-adjourns-without-confirming-national-cybe",
+      "article-532a0b95",
+      "532a0b95",
+      "congress-adjourns-without-confirming-national-cybe-218b8c",
+      "congress-adjourns-without-confirming-national-cyber-director"
+    ]
+  },
+  {
     "slug": "hacker-sentenced-for-russian-backed-energy-sector-21a8392b",
     "title": "Hacker Sentenced for Russian-Backed Energy Sector Attacks",
     "summary": "A hacker received a 100-month sentence for working with a Russian state-sponsored group that breached and disrupted U.S. oil and gas infrastructure systems. The attacks leveraged privileged credentials to gain unauthorized control over SCADA and operational technology networks, causing service outages and exposing sensitive data. Enforce strict access controls and apply vendor patches to mitigate.",
@@ -9735,29 +9754,6 @@ export const news: NewsBrief[] = [
       "article-44ee9101",
       "44ee9101",
       "sans-retires-dean-johannes-ullrich-57dd85"
-    ]
-  },
-  {
-    "slug": "ubuntu-fixes-multiple-python-module-vulnerabilitie-a35a5910",
-    "title": "Ubuntu Fixes Multiple Python Module Vulnerabilities in USN-9851-1",
-    "summary": "Ubuntu released security notice USN-9851-1 fixing vulnerabilities in Python's configparser, http.client, tarfile, and imaplib modules. CVE-2026-0864 enables configuration key injection via mishandled carriage returns in multi-line values, CVE-2026-103995 causes HTTP response misinterpretation through unvalidated Content-Length and chunk sizes, and CVE-2026-114583 permits writing files outside tar extraction destinations. Administrators should apply the updated Python packages immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9851-1",
-    "publishedAt": "2026-12-16T15:37:48.000Z",
-    "cves": [
-      "CVE-2026-0864",
-      "CVE-2026-103995",
-      "CVE-2026-114583"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-fixes-multiple-python-module-vulnerabilitie",
-      "article-a35a5910",
-      "a35a5910",
-      "ubuntu-fixes-multiple-python-module-vulnerabilitie-7e16b6",
-      "ubuntu-fixes-multiple-python-module-vulnerabilities-in-usn-9"
     ]
   }
 ];
