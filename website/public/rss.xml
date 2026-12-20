@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:31:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:43:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vite Flaw Used to Steal OpenAI Credentials</title>
+      <link>https://secubuzz.com/news/vite-flaw-used-to-steal-openai-credentials-b917908c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vite-flaw-used-to-steal-openai-credentials-b917908c</guid>
+      <description><![CDATA[A flaw in Vite’s development server is exploited to deploy a backdoor targeting OpenAI’s Claude Code, Codex, and cloud credentials. The flaw permits code injection into the server process, enabling credential harvesting; attackers released multiple attack-kit versions within hours of detection. No patch has yet been issued; teams should disable Vite servers, enforce segmentation, and monitor for suspicious credential requests.]]></description>
+      <pubDate>Sun, 20 Dec 2026 06:07:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-vite-flaw-exploited/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code</title>
       <link>https://secubuzz.com/news/threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 18:21:55 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118837">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Police Disrupt Akira, TA393 Phishes Gulf Targets, DoJ Breached</title>
-      <link>https://secubuzz.com/news/police-disrupt-akira-ta393-phishes-gulf-targets-do-a9e0d6e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/police-disrupt-akira-ta393-phishes-gulf-targets-do-a9e0d6e4</guid>
-      <description><![CDATA[Police disrupted Akira's infrastructure, TA393 built rapport with Gulf targets before phishing, and AI-assisted attackers breached the DoJ via NemesIIS. The NemesIIS worm exploits a zero-day IIS flaw, enabling remote code execution and credential theft, while phishing emails deliver malicious attachments. Law enforcement dismantled Akira's command-and-control servers; the DoJ should apply Microsoft patches, enable MFA, and monitor outbound traffic.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:06:17 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/">SentinelOne</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

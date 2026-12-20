@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vite-flaw-used-to-steal-openai-credentials-b917908c",
+    "title": "Vite Flaw Used to Steal OpenAI Credentials",
+    "summary": "A flaw in Vite’s development server is exploited to deploy a backdoor targeting OpenAI’s Claude Code, Codex, and cloud credentials. The flaw permits code injection into the server process, enabling credential harvesting; attackers released multiple attack-kit versions within hours of detection. No patch has yet been issued; teams should disable Vite servers, enforce segmentation, and monitor for suspicious credential requests.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+    "publishedAt": "2026-12-20T06:07:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vite-flaw-used-to-steal-openai-credentials",
+      "article-b917908c",
+      "b917908c",
+      "vite-flaw-used-to-steal-openai-credentials-615883"
+    ]
+  },
+  {
     "slug": "threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9",
     "title": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
     "summary": "Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.",
@@ -9730,25 +9748,6 @@ export const news: NewsBrief[] = [
       "94b41add",
       "rhsa-2026-115060-important-openshift-container-pla-2ef0cb",
       "rhsa-2026-115060-important-openshift-container-platform-4-19"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115054-important-openshift-container-pla-c3c415f5",
-    "title": "RHSA-2026:115054: Important: OpenShift Container Platform 4.20.51 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.20.51 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115054",
-    "publishedAt": "2026-12-16T15:34:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115054-important-openshift-container-pla",
-      "article-c3c415f5",
-      "c3c415f5",
-      "rhsa-2026-115054-important-openshift-container-pla-2ef0cb",
-      "rhsa-2026-115054-important-openshift-container-platform-4-20"
     ]
   }
 ];
