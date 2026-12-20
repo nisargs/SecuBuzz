@@ -2443,22 +2443,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "deloitte-breach-gemini-titanium-crypto-theft-and-m-bbf8687b",
-    "title": "Deloitte Breach, Gemini Titanium, Crypto Theft, and More",
-    "summary": "Highlights include a Deloitte breach affecting 390,000 users, a Google Gemini Titanium rollout, and a record-setting crypto theft. Reports also cover the NemesIIS worm, a Barnes & Noble incident, and a critical VMware Kubernetes flaw enabling remote code execution. Teams should patch the Kubernetes flaw, monitor for Deloitte credential compromise, and review Gemini Titanium security settings.",
+    "slug": "deloitte-data-breach-exposes-390-000-employees-nem-a2ac3b7f",
+    "title": "Deloitte Data Breach Exposes 390,000 Employees; NemesIIS Worm Drives Ransomware Attack",
+    "summary": "A Deloitte data breach exposed personal information of approximately 390,000 employees, compromising sensitive staff records. The breach was triggered by the NemesIIS worm, a malicious IIS exploit that escalated to ransomware, allowing attackers to encrypt corporate servers. Immediate remediation requires applying IIS security patches, monitoring for credential anomalies, and enforcing strict controls on digital identity wallets to prevent further exploitation.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "SecurityWeek",
     "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
     "publishedAt": "2026-12-18T14:36:17.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/"
+      }
+    ],
     "aliases": [
-      "deloitte-breach-gemini-titanium-crypto-theft-and-m",
-      "article-bbf8687b",
-      "bbf8687b",
-      "deloitte-breach-gemini-titanium-crypto-theft-and-m-54aa22",
-      "deloitte-breach-gemini-titanium-crypto-theft-and-more"
+      "deloitte-data-breach-exposes-390-000-employees-nem",
+      "article-a2ac3b7f",
+      "a2ac3b7f",
+      "deloitte-data-breach-exposes-390-000-employees-nem-54aa22",
+      "deloitte-data-breach-exposes-390-000-employees-nemesiis-worm"
     ]
   },
   {
