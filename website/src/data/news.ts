@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-limits-claude-research-to-prevent-cybera-718eaa4f",
+    "title": "Anthropic Limits Claude Research to Prevent Cyberattack Models",
+    "summary": "Anthropic restricts research on its upcoming Claude Opus model to curb potential misuse by preventing pretraining of high-capability systems. The decision stems from concerns that unguarded pretraining could enable adversaries to construct powerful LLMs that facilitate cyberattacks, potentially bypassing existing safeguards. Anthropic will block specific pretraining research avenues, limiting model capabilities until safeguards are implemented, and will monitor for compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
+    "publishedAt": "2026-12-20T07:30:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-limits-claude-research-to-prevent-cybera",
+      "article-718eaa4f",
+      "718eaa4f",
+      "anthropic-limits-claude-research-to-prevent-cybera-f5eab2",
+      "anthropic-limits-claude-research-to-prevent-cyberattack-mode"
+    ]
+  },
+  {
     "slug": "vite-flaw-used-to-steal-openai-credentials-b917908c",
     "title": "Vite Flaw Used to Steal OpenAI Credentials",
     "summary": "A flaw in Vite’s development server is exploited to deploy a backdoor targeting OpenAI’s Claude Code, Codex, and cloud credentials. The flaw permits code injection into the server process, enabling credential harvesting; attackers released multiple attack-kit versions within hours of detection. No patch has yet been issued; teams should disable Vite servers, enforce segmentation, and monitor for suspicious credential requests.",
@@ -9729,25 +9748,6 @@ export const news: NewsBrief[] = [
       "15a43971",
       "rhsa-2026-116921-important-freerdp-security-bug-fi-2ef161",
       "rhsa-2026-116921-important-freerdp-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115060-important-openshift-container-pla-94b41add",
-    "title": "RHSA-2026:115060: Important: OpenShift Container Platform 4.19.60 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.19.60 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115060",
-    "publishedAt": "2026-12-16T15:34:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115060-important-openshift-container-pla",
-      "article-94b41add",
-      "94b41add",
-      "rhsa-2026-115060-important-openshift-container-pla-2ef0cb",
-      "rhsa-2026-115060-important-openshift-container-platform-4-19"
     ]
   }
 ];

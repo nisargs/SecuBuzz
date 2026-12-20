@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:43:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:43:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Limits Claude Research to Prevent Cyberattack Models</title>
+      <link>https://secubuzz.com/news/anthropic-limits-claude-research-to-prevent-cybera-718eaa4f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-limits-claude-research-to-prevent-cybera-718eaa4f</guid>
+      <description><![CDATA[Anthropic restricts research on its upcoming Claude Opus model to curb potential misuse by preventing pretraining of high-capability systems. The decision stems from concerns that unguarded pretraining could enable adversaries to construct powerful LLMs that facilitate cyberattacks, potentially bypassing existing safeguards. Anthropic will block specific pretraining research avenues, limiting model capabilities until safeguards are implemented, and will monitor for compliance.]]></description>
+      <pubDate>Sun, 20 Dec 2026 07:30:11 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Vite Flaw Used to Steal OpenAI Credentials</title>
       <link>https://secubuzz.com/news/vite-flaw-used-to-steal-openai-credentials-b917908c</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Red Hat released a PHP security update for Red Hat Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws with varying CVSS scores, though specific identifiers are listed in the advisory references. Customers should apply the update immediately to maintain system security and comply with Red Hat’s extended support policy.]]></description>
       <pubDate>Fri, 18 Dec 2026 18:23:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118840">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Shadow-Utils Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-shadow-utils-security-update-812a7817</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-shadow-utils-security-update-812a7817</guid>
-      <description><![CDATA[Red Hat released a security update for shadow-utils on Red Hat Enterprise Linux 10, addressing multiple critical vulnerabilities. The patch fixes several CVE-identified issues with varying CVSS scores, detailed in the advisory references. Users should apply the update promptly to ensure system integrity and comply with Red Hat’s support guidelines.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:21:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118837">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
