@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+    "sourceUrl": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+    "title": "Wireshark 5.0.1 Fixes 17 Vulnerabilities, Including Code Execution",
+    "headline": "Wireshark 5.0.1 Fixes 17 Vulnerabilities, Including Code Execution",
+    "summary": "Wireshark 5.0.1 addresses 17 vulnerabilities, including one that permits untrusted code execution and another that leaks Windows NTLM credentials. The code execution flaw arises from insufficient input sanitization during packet parsing, while the NTLM leak results from improper authentication header handling. Users of Wireshark 5.0.0 or earlier should upgrade to 5.0.1 and restrict packet capture permissions to mitigate exposure.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-20T16:42:57.000Z",
+    "ingestedAt": "2026-12-20T18:33:27.151Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+    "additionalSources": []
+  },
+  {
     "id": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
     "sourceUrl": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
     "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
@@ -3965,18 +3981,23 @@
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-    "title": "Acronis Backup Vulnerabilities Exploited in Wild",
-    "headline": "Acronis Backup Vulnerabilities Exploited in Wild",
-    "summary": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.",
+    "title": "Acronis cPanel Backup Plugin Privilege Escalation Flaws CVE-2026-152070 and CVE-2026-152079 Exploited in the Wild",
+    "headline": "Acronis cPanel Backup Plugin Privilege Escalation Flaws CVE-2026-152070 and CVE-2026-152079 Exploited in the Wild",
+    "summary": "Acronis disclosed two high-severity vulnerabilities, CVE-2026-152070 and CVE-2026-152079, in its Backup plugin for cPanel & WHM, actively exploited in the wild. The flaws enable unauthorized system log collection and OS command injection via improper input validation, granting attackers unauthenticated root privileges on affected servers. Acronis urges administrators to upgrade to version 1.9.3.1039 or later and restrict SSH access to cPanel servers.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Canadian Centre for Cyber Security",
     "publishedAt": "2026-12-17T20:09:01.000Z",
     "ingestedAt": "2026-12-17T20:43:18.360Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
+      }
+    ]
   },
   {
     "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
@@ -8354,22 +8375,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9852-1",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-8549-2",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8549-2",
-    "title": "idna Oversized Input Denial-of-Service Fix",
-    "headline": "idna Oversized Input Denial-of-Service Fix",
-    "summary": "Ubuntu patched an idna flaw that failed to reject oversized inputs, allowing attackers to trigger resource exhaustion and denial-of-service conditions on DNS resolution services. The vulnerability could cause significant CPU and memory consumption, impacting service availability on affected systems. Users should apply the USN-8549-2 update to mitigate the denial-of-service risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-16T15:53:44.000Z",
-    "ingestedAt": "2026-12-16T18:03:58.469Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-8549-2",
     "additionalSources": []
   }
 ]

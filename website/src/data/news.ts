@@ -29,6 +29,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "wireshark-5-0-1-fixes-17-vulnerabilities-including-e8e907de",
+    "title": "Wireshark 5.0.1 Fixes 17 Vulnerabilities, Including Code Execution",
+    "summary": "Wireshark 5.0.1 addresses 17 vulnerabilities, including one that permits untrusted code execution and another that leaks Windows NTLM credentials. The code execution flaw arises from insufficient input sanitization during packet parsing, while the NTLM leak results from improper authentication header handling. Users of Wireshark 5.0.0 or earlier should upgrade to 5.0.1 and restrict packet capture permissions to mitigate exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+    "publishedAt": "2026-12-20T16:42:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-5-0-1-fixes-17-vulnerabilities-including",
+      "article-e8e907de",
+      "e8e907de",
+      "wireshark-5-0-1-fixes-17-vulnerabilities-including-fd2f4e",
+      "wireshark-5-0-1-fixes-17-vulnerabilities-including-code-exec"
+    ]
+  },
+  {
     "slug": "congress-adjourns-without-confirming-national-cybe-532a0b95",
     "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
     "summary": "Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.",
@@ -4659,11 +4678,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "acronis-backup-vulnerabilities-exploited-in-wild-fb6c9be4",
-    "title": "Acronis Backup Vulnerabilities Exploited in Wild",
-    "summary": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039 has two local privilege escalation flaws, CVE-2026-152070 and CVE-2026-152079, exploited in the wild. The first flaw allows unauthorized system log collection; the second permits OS command injection, both granting root privileges without authentication. Apply the latest 1.9.3.1039 update or later and review the advisory for patch details.",
+    "slug": "acronis-cpanel-backup-plugin-privilege-escalation-c108d287",
+    "title": "Acronis cPanel Backup Plugin Privilege Escalation Flaws CVE-2026-152070 and CVE-2026-152079 Exploited in the Wild",
+    "summary": "Acronis disclosed two high-severity vulnerabilities, CVE-2026-152070 and CVE-2026-152079, in its Backup plugin for cPanel & WHM, actively exploited in the wild. The flaws enable unauthorized system log collection and OS command injection via improper input validation, granting attackers unauthenticated root privileges on affected servers. Acronis urges administrators to upgrade to version 1.9.3.1039 or later and restrict SSH access to cPanel servers.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Canadian Centre for Cyber Security",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
     "publishedAt": "2026-12-17T20:09:01.000Z",
@@ -4671,12 +4690,18 @@ export const news: NewsBrief[] = [
       "CVE-2026-152070",
       "CVE-2026-152079"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
+      }
+    ],
     "aliases": [
-      "acronis-backup-vulnerabilities-exploited-in-wild",
-      "article-fb6c9be4",
-      "fb6c9be4",
-      "acronis-backup-vulnerabilities-exploited-in-wild-3a0375"
+      "acronis-cpanel-backup-plugin-privilege-escalation",
+      "article-c108d287",
+      "c108d287",
+      "acronis-cpanel-backup-plugin-privilege-escalation-3a0375",
+      "acronis-cpanel-backup-plugin-privilege-escalation-flaws-cve-"
     ]
   },
   {
@@ -9735,24 +9760,6 @@ export const news: NewsBrief[] = [
       "article-6f0b53ec",
       "6f0b53ec",
       "pip-vulnerabilities-affect-ubuntu-lts-releases-7e16b2"
-    ]
-  },
-  {
-    "slug": "idna-oversized-input-denial-of-service-fix-d27790bd",
-    "title": "idna Oversized Input Denial-of-Service Fix",
-    "summary": "Ubuntu patched an idna flaw that failed to reject oversized inputs, allowing attackers to trigger resource exhaustion and denial-of-service conditions on DNS resolution services. The vulnerability could cause significant CPU and memory consumption, impacting service availability on affected systems. Users should apply the USN-8549-2 update to mitigate the denial-of-service risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8549-2",
-    "publishedAt": "2026-12-16T15:53:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "idna-oversized-input-denial-of-service-fix",
-      "article-d27790bd",
-      "d27790bd",
-      "idna-oversized-input-denial-of-service-fix-7ff62b"
     ]
   }
 ];
