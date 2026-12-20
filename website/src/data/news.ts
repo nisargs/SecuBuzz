@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47",
+    "title": "Red Hat Releases Updated HawtIO 4.4.2 Container Images",
+    "summary": "Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119602",
+    "publishedAt": "2026-12-20T19:44:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-updated-hawtio-4-4-2-container-im",
+      "article-4781ab47",
+      "4781ab47",
+      "red-hat-releases-updated-hawtio-4-4-2-container-im-2ef2b3",
+      "red-hat-releases-updated-hawtio-4-4-2-container-images"
+    ]
+  },
+  {
     "slug": "senate-reauthorizes-fisa-section-702-f60d281f",
     "title": "Senate Reauthorizes FISA Section 702",
     "summary": "The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.",
@@ -9739,27 +9758,6 @@ export const news: NewsBrief[] = [
       "article-d20e908d",
       "d20e908d",
       "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-1ef76a"
-    ]
-  },
-  {
-    "slug": "pip-vulnerabilities-affect-ubuntu-lts-releases-6f0b53ec",
-    "title": "pip Vulnerabilities Affect Ubuntu LTS Releases",
-    "summary": "Ubuntu identified multiple pip vulnerabilities that allow attackers to write files outside the intended download directory on LTS releases. CVE-2019-20916 and CVE-2025-8869 enable arbitrary file creation via unsanitized filenames, symbolic links, and wheel archives, potentially compromising system integrity. Ubuntu recommends applying the latest pip updates or installing the security patches released in USN-9852-1 to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9852-1",
-    "publishedAt": "2026-12-16T15:54:47.000Z",
-    "cves": [
-      "CVE-2019-20916",
-      "CVE-2025-8869"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pip-vulnerabilities-affect-ubuntu-lts-releases",
-      "article-6f0b53ec",
-      "6f0b53ec",
-      "pip-vulnerabilities-affect-ubuntu-lts-releases-7e16b2"
     ]
   }
 ];

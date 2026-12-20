@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:119602",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119602",
+    "title": "Red Hat Releases Updated HawtIO 4.4.2 Container Images",
+    "headline": "Red Hat Releases Updated HawtIO 4.4.2 Container Images",
+    "summary": "Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-20T19:44:16.000Z",
+    "ingestedAt": "2026-12-20T20:43:12.499Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:119602",
+    "additionalSources": []
+  },
+  {
     "id": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
     "sourceUrl": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
     "title": "Senate Reauthorizes FISA Section 702",
@@ -8359,22 +8375,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9852-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9852-1",
-    "title": "pip Vulnerabilities Affect Ubuntu LTS Releases",
-    "headline": "pip Vulnerabilities Affect Ubuntu LTS Releases",
-    "summary": "Ubuntu identified multiple pip vulnerabilities that allow attackers to write files outside the intended download directory on LTS releases. CVE-2019-20916 and CVE-2025-8869 enable arbitrary file creation via unsanitized filenames, symbolic links, and wheel archives, potentially compromising system integrity. Ubuntu recommends applying the latest pip updates or installing the security patches released in USN-9852-1 to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-16T15:54:47.000Z",
-    "ingestedAt": "2026-12-16T18:03:58.469Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9852-1",
     "additionalSources": []
   }
 ]

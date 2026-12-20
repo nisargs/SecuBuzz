@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:43:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:44:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Updated HawtIO 4.4.2 Container Images</title>
+      <link>https://secubuzz.com/news/red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47</guid>
+      <description><![CDATA[Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:44:16 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119602">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Senate Reauthorizes FISA Section 702</title>
       <link>https://secubuzz.com/news/senate-reauthorizes-fisa-section-702-f60d281f</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 19:33:24 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118855">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>SonicWall SMA 1000 API Authentication Bypass</title>
-      <link>https://secubuzz.com/news/sonicwall-sma-1000-api-authentication-bypass-a248c89f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma-1000-api-authentication-bypass-a248c89f</guid>
-      <description><![CDATA[SonicWall SMA 1000 Series (6210, 7210, 8200v) has an authentication bypass in its management API, letting attackers gain privileged access without credentials. The flaw stems from missing credential checks, letting remote attackers run privileged commands; no public exploit yet, but lateral movement possible. SonicWall advises applying the 12.4.3-04052 hot-fix or newer firmware and reviewing the advisory for patch details.]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:01:14 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
