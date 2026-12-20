@@ -9,9 +9,32 @@ import { mainNav } from '../data/site';
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const [showToolkitHighlight, setShowToolkitHighlight] = useState(() => {
+    try {
+      if (Date.now() >= Date.parse('2027-01-02T05:00:00Z') || location.pathname === '/toolkit') {
+        return false;
+      }
+      if (!sessionStorage.getItem('secubuzz_toolkit_hl_done')) {
+        sessionStorage.setItem('secubuzz_toolkit_hl_done', '1');
+        return true;
+      }
+      return false;
+    } catch {
+      return false;
+    }
+  });
+
+  useEffect(() => {
+    if (!showToolkitHighlight) return;
+    const timer = setTimeout(() => setShowToolkitHighlight(false), 15000);
+    return () => clearTimeout(timer);
+  }, [showToolkitHighlight]);
 
   useEffect(() => {
     setOpen(false);
+    if (location.pathname === '/toolkit') {
+      setShowToolkitHighlight(false);
+    }
   }, [location.pathname]);
 
   const linkClass = ({ isActive }: { isActive: boolean }) =>
@@ -26,21 +49,26 @@ export function SiteHeader() {
         <div className="flex items-center gap-10">
           <Logo />
           <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
-            {mainNav.map((item) =>
-            <NavLink key={item.to} to={item.to} className={linkClass}>
-                <span className="inline-flex items-center gap-1.5">
-                  {item.label}
-                  {item.to === '/toolkit' &&
-                    location.pathname === '/' &&
-                    Date.now() < Date.parse('2026-12-28T00:00:00Z') && (
-                    <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
-                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-                      <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
+            {mainNav.map((item) => {
+              const highlight = item.to === '/toolkit' && showToolkitHighlight;
+              return (
+                <NavLink key={item.to} to={item.to} className={linkClass}>
+                  {highlight ? (
+                    <span className="relative inline-flex items-center rounded-full p-[1px] overflow-hidden">
+                      <span
+                        aria-hidden="true"
+                        className="absolute inset-[-100%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_0deg,transparent_0_240deg,#38bdf8_300deg,#3b82f6_340deg,transparent_360deg)]"
+                      />
+                      <span className="relative rounded-full bg-bg px-3 py-1 text-ink">
+                        {item.label}
+                      </span>
                     </span>
+                  ) : (
+                    item.label
                   )}
-                </span>
-              </NavLink>
-            )}
+                </NavLink>
+              );
+            })}
           </nav>
         </div>
         <div className="flex items-center gap-3">
