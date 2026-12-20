@@ -1176,6 +1176,90 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-cve-2026-153122-use-after-free-in-chrome-e581dd0b",
+    "title": "Chromium CVE-2026-153122: Use After Free in Chrome Scroll",
+    "summary": "A use-after-free flaw (CVE-2026-153122) in Chrome’s Scroll component can corrupt memory during complex page rendering. The bug stems from improper reference counting when deallocating scroll buffers, potentially enabling arbitrary code execution. Google released a patch in Chrome 2026.12.1; Microsoft Edge users should update to the latest Chromium-based build to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153122",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153122"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-153122-use-after-free-in-chrome",
+      "article-e581dd0b",
+      "e581dd0b",
+      "chromium-cve-2026-153122-use-after-free-in-chrome-1fb30b",
+      "chromium-cve-2026-153122-use-after-free-in-chrome-scroll"
+    ]
+  },
+  {
+    "slug": "chromium-cve-2026-153123-use-after-free-in-chrome-7f9c1a8d",
+    "title": "Chromium CVE-2026-153123: Use After Free in Chrome WebAppInstalls",
+    "summary": "A use-after-free flaw (CVE-2026-153123) in Chrome’s WebAppInstalls module can corrupt memory when installing web applications. The vulnerability arises from unsafe handling of installation callbacks, allowing attackers to trigger arbitrary code execution. Google patched the issue in Chrome 2026.12.1; Microsoft Edge users should install the latest Chromium-based update to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153123",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153123"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-153123-use-after-free-in-chrome",
+      "article-7f9c1a8d",
+      "7f9c1a8d",
+      "chromium-cve-2026-153123-use-after-free-in-chrome-1fb30b",
+      "chromium-cve-2026-153123-use-after-free-in-chrome-webappinst"
+    ]
+  },
+  {
+    "slug": "chromium-cve-2026-153293-incomplete-cleanup-in-gue-dd59796c",
+    "title": "Chromium CVE-2026-153293: Incomplete Cleanup in GuestView",
+    "summary": "An incomplete cleanup flaw (CVE-2026-153293) in Chrome’s GuestView component can leave residual data after a guest session ends. The bug results from missing deallocation of shared memory buffers, potentially exposing sensitive information to subsequent users. Google released a patch in Chrome 2026.12.1; Microsoft Edge users should update to the latest Chromium-based build to prevent data leakage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153293",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153293"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-153293-incomplete-cleanup-in-gue",
+      "article-dd59796c",
+      "dd59796c",
+      "chromium-cve-2026-153293-incomplete-cleanup-in-gue-1fb306",
+      "chromium-cve-2026-153293-incomplete-cleanup-in-guestview"
+    ]
+  },
+  {
+    "slug": "chromium-cve-2026-153294-memory-corruption-in-shap-21635883",
+    "title": "Chromium CVE-2026-153294: Memory Corruption in ShapeDetection",
+    "summary": "A memory corruption flaw (CVE-2026-153294) in Chrome’s ShapeDetection module can corrupt internal buffers during image analysis. The issue stems from unchecked bounds checks on shape data arrays, allowing attackers to trigger arbitrary code execution. Google patched the vulnerability in Chrome 2026.12.1; Microsoft Edge users should install the latest Chromium-based update to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153294",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-153294"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-cve-2026-153294-memory-corruption-in-shap",
+      "article-21635883",
+      "21635883",
+      "chromium-cve-2026-153294-memory-corruption-in-shap-1fb306",
+      "chromium-cve-2026-153294-memory-corruption-in-shapedetection"
+    ]
+  },
+  {
     "slug": "chromium-buffer-overflow-in-v8-cve-2026-153244-c70c649f",
     "title": "Chromium Buffer Overflow in V8 (CVE-2026-153244)",
     "summary": "A buffer overflow in Chrome's V8 engine (CVE-2026-153244) permits arbitrary code execution via crafted input. The flaw stems from unchecked bounds during string concatenation, enabling memory corruption that could lead to remote code execution. Microsoft Edge (Chromium-based) includes the same patch; users should update to the latest Edge or Chrome release.",
@@ -9665,87 +9749,6 @@ export const news: NewsBrief[] = [
       "c3c415f5",
       "rhsa-2026-115054-important-openshift-container-pla-2ef0cb",
       "rhsa-2026-115054-important-openshift-container-platform-4-20"
-    ]
-  },
-  {
-    "slug": "jetbrains-advises-patching-bazel-hub-vulnerabiliti-7010bcf7",
-    "title": "JetBrains Advises Patching Bazel, Hub Vulnerabilities",
-    "summary": "JetBrains disclosed weaknesses in its Bazel plugin before 2026.3.2 and Hub before 1.6.2, exposing users to potential code execution. The flaws arise from inadequate input validation in plugin configuration, allowing malicious build scripts to compromise build environments. JetBrains recommends installing the latest 2026.3.2 and 1.6.2 releases or applying patches, and administrators should review advisory links for remediation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
-    "publishedAt": "2026-12-16T15:31:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jetbrains-advises-patching-bazel-hub-vulnerabiliti",
-      "article-7010bcf7",
-      "7010bcf7",
-      "jetbrains-advises-patching-bazel-hub-vulnerabiliti-531897",
-      "jetbrains-advises-patching-bazel-hub-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "linux-kernel-patch-addresses-multiple-cves-76ac17d2",
-    "title": "Linux Kernel Patch Addresses Multiple CVEs",
-    "summary": "Linux kernel vulnerabilities in IPv4, IPv6, Ethernet bridge, Netfilter, and XFRM subsystems were discovered, potentially allowing attackers to compromise affected systems. The flaws, identified as CVE-2026-80844 and CVE-2026-99999, lack confirmed exploitation but could enable remote code execution if leveraged. Ubuntu released USN-9850-1 to patch the affected subsystems; administrators should apply the update immediately to mitigate risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9850-1",
-    "publishedAt": "2026-12-16T15:30:51.000Z",
-    "cves": [
-      "CVE-2026-80844",
-      "CVE-2026-99999"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-patch-addresses-multiple-cves",
-      "article-76ac17d2",
-      "76ac17d2",
-      "linux-kernel-patch-addresses-multiple-cves-7e16b9"
-    ]
-  },
-  {
-    "slug": "linux-kernel-patch-fixes-network-driver-and-hfs-cv-56d60d28",
-    "title": "Linux Kernel Patch Fixes Network Driver and HFS+ CVEs",
-    "summary": "Linux kernel vulnerabilities affecting network drivers and the HFS+ file system were identified, potentially enabling attackers to compromise affected systems. The issues, catalogued as CVE-2022-49519 and CVE-2025-38714, have not been confirmed exploited but could allow remote code execution if exploited. Ubuntu's USN-9849-1 patch addresses the affected subsystems; users should install the update promptly to close the security gaps.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9849-1",
-    "publishedAt": "2026-12-16T15:30:26.000Z",
-    "cves": [
-      "CVE-2022-49519",
-      "CVE-2025-38714"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-patch-fixes-network-driver-and-hfs-cv",
-      "article-56d60d28",
-      "56d60d28",
-      "linux-kernel-patch-fixes-network-driver-and-hfs-cv-7e170c",
-      "linux-kernel-patch-fixes-network-driver-and-hfs-cves"
-    ]
-  },
-  {
-    "slug": "linux-kernel-vulnerability-affects-bluetooth-subsy-bc6e54c0",
-    "title": "Linux Kernel Vulnerability Affects Bluetooth Subsystem",
-    "summary": "A kernel flaw in the Linux Bluetooth subsystem could allow attackers to compromise affected systems. The vulnerability lacks a public exploit but may enable privilege escalation or denial of service if leveraged by a local attacker. Ubuntu has released an update correcting the flaw; administrators should apply the patch promptly to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9848-1",
-    "publishedAt": "2026-12-16T15:29:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-vulnerability-affects-bluetooth-subsy",
-      "article-bc6e54c0",
-      "bc6e54c0",
-      "linux-kernel-vulnerability-affects-bluetooth-subsy-7e1710",
-      "linux-kernel-vulnerability-affects-bluetooth-subsystem"
     ]
   }
 ];
