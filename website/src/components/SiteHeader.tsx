@@ -28,7 +28,17 @@ export function SiteHeader() {
           <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
             {mainNav.map((item) =>
             <NavLink key={item.to} to={item.to} className={linkClass}>
-                {item.label}
+                <span className="inline-flex items-center gap-1.5">
+                  {item.label}
+                  {item.to === '/toolkit' &&
+                    location.pathname === '/' &&
+                    Date.now() < Date.parse('2026-12-28T00:00:00Z') && (
+                    <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
+                      <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
+                    </span>
+                  )}
+                </span>
               </NavLink>
             )}
           </nav>
