@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:43:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:44:26 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hacker Sentenced for Russian-Backed Energy Sector Attacks</title>
+      <link>https://secubuzz.com/news/hacker-sentenced-for-russian-backed-energy-sector-21a8392b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hacker-sentenced-for-russian-backed-energy-sector-21a8392b</guid>
+      <description><![CDATA[A hacker received a 100-month sentence for working with a Russian state-sponsored group that breached and disrupted U.S. oil and gas infrastructure systems. The attacks leveraged privileged credentials to gain unauthorized control over SCADA and operational technology networks, causing service outages and exposing sensitive data. Enforce strict access controls and apply vendor patches to mitigate.]]></description>
+      <pubDate>Sun, 20 Dec 2026 15:26:44 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Anthropic Limits Claude Research to Prevent Cyberattack Models</title>
       <link>https://secubuzz.com/news/anthropic-limits-claude-research-to-prevent-cybera-718eaa4f</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 18:32:00 GMT</pubDate>
       <source url="https://therecord.media/italy-social-media-ban-children">The Record</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues PHP Security Update for RHEL 9.6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-php-security-update-for-rhel-9-6-68d28b34</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-php-security-update-for-rhel-9-6-68d28b34</guid>
-      <description><![CDATA[Red Hat released a PHP security update for Red Hat Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws with varying CVSS scores, though specific identifiers are listed in the advisory references. Customers should apply the update immediately to maintain system security and comply with Red Hat’s extended support policy.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:23:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118840">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

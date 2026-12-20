@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hacker-sentenced-for-russian-backed-energy-sector-21a8392b",
+    "title": "Hacker Sentenced for Russian-Backed Energy Sector Attacks",
+    "summary": "A hacker received a 100-month sentence for working with a Russian state-sponsored group that breached and disrupted U.S. oil and gas infrastructure systems. The attacks leveraged privileged credentials to gain unauthorized control over SCADA and operational technology networks, causing service outages and exposing sensitive data. Enforce strict access controls and apply vendor patches to mitigate.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "publishedAt": "2026-12-20T15:26:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hacker-sentenced-for-russian-backed-energy-sector",
+      "article-21a8392b",
+      "21a8392b",
+      "hacker-sentenced-for-russian-backed-energy-sector-388e58",
+      "hacker-sentenced-for-russian-backed-energy-sector-attacks"
+    ]
+  },
+  {
     "slug": "anthropic-limits-claude-research-to-prevent-cybera-718eaa4f",
     "title": "Anthropic Limits Claude Research to Prevent Cyberattack Models",
     "summary": "Anthropic restricts research on its upcoming Claude Opus model to curb potential misuse by preventing pretraining of high-capability systems. The decision stems from concerns that unguarded pretraining could enable adversaries to construct powerful LLMs that facilitate cyberattacks, potentially bypassing existing safeguards. Anthropic will block specific pretraining research avenues, limiting model capabilities until safeguards are implemented, and will monitor for compliance.",
@@ -9739,25 +9758,6 @@ export const news: NewsBrief[] = [
       "a35a5910",
       "ubuntu-fixes-multiple-python-module-vulnerabilitie-7e16b6",
       "ubuntu-fixes-multiple-python-module-vulnerabilities-in-usn-9"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116921-important-freerdp-security-bug-fi-15a43971",
-    "title": "RHSA-2026:116921: Important: freerdp security, bug fix, and enhancement update",
-    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116921",
-    "publishedAt": "2026-12-16T15:37:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116921-important-freerdp-security-bug-fi",
-      "article-15a43971",
-      "15a43971",
-      "rhsa-2026-116921-important-freerdp-security-bug-fi-2ef161",
-      "rhsa-2026-116921-important-freerdp-security-bug-fix-and-enha"
     ]
   }
 ];
