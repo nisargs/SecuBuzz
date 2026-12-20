@@ -1028,7 +1028,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "mitel-micollab-vulnerabilities-exploited-including-b48d5e90",
     "title": "Mitel MiCollab Vulnerabilities Exploited, Including CVE-2026-146888 RCE",
-    "summary": "Hackers exploit eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, targeting audio and web components. CVE-2026-146888, a command injection with CVSS 9.0, permits unauthenticated remote code execution, letting attackers run arbitrary commands. Mitel issued a hardening script; users must apply it and install the latest patch immediately.",
+    "summary": "Mitel's MiCollab collaboration platform was compromised by attackers exploiting eight vulnerabilities, including CVE-2026-146888, targeting both audio and web components. The CVE-2026-146888 flaw allows unauthenticated remote code execution, enabling attackers to run arbitrary commands and potentially disrupt communications. Mitel issued a hardening script and patch, urging users to apply it immediately and monitor for anomalous activity.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -1037,7 +1037,12 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-146888"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+      }
+    ],
     "aliases": [
       "mitel-micollab-vulnerabilities-exploited-including",
       "article-b48d5e90",
