@@ -46,18 +46,27 @@
         } catch (e) {}
       })();
     </script>
-    <!-- Google Analytics (GA4) — excluded on /toolkit and /ir -->
+    <!-- Google Analytics (GA4) — consent-gated, excluded on /toolkit and /ir -->
     <script>
-      if (window.location.pathname !== '/toolkit' && window.location.pathname !== '/ir') {
+      window.__enableSecuBuzzAnalytics = function () {
+        if (window.__gaLoaded) return;
+        if (window.location.pathname === '/toolkit' || window.location.pathname === '/ir') return;
+        window.__gaLoaded = true;
         var s = document.createElement('script');
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Y6CQE1QZ9M';
         document.head.appendChild(s);
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
         gtag('js', new Date());
         gtag('config', 'G-Y6CQE1QZ9M');
-      }
+      };
+      try {
+        if (localStorage.getItem('secubuzz_cookie_consent') === 'accepted') {
+          window.__enableSecuBuzzAnalytics();
+        }
+      } catch (e) {}
     </script>
   </head>
   <body>

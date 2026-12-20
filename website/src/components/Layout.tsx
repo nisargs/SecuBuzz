@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { SiteHeader } from './SiteHeader';
 import { SiteFooter } from './SiteFooter';
+import { CookieConsentBanner } from './CookieConsentBanner';
 import { ErrorBoundary } from './ErrorBoundary';
 import { SmartAppBanner } from './SmartAppBanner';
 import { BottomFeedbackCard } from './BottomFeedbackCard';
@@ -32,6 +33,7 @@ export function Layout() {
         </ErrorBoundary>
       </main>
       <SiteFooter />
+      <CookieConsentBanner />
       {/* Bottom Left Corner Stack: CyberTreat Merch on top, Feedback Pill stacked below */}
       <aside
         aria-label="Bottom actions and dispatches"
