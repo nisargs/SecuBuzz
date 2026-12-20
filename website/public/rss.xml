@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:30:03 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Senate Reauthorizes FISA Section 702</title>
+      <link>https://secubuzz.com/news/senate-reauthorizes-fisa-section-702-f60d281f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/senate-reauthorizes-fisa-section-702-f60d281f</guid>
+      <description><![CDATA[The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:43:00 GMT</pubDate>
+      <source url="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Congress Adjourns Without Confirming National Cyber Director Nominee</title>
       <link>https://secubuzz.com/news/congress-adjourns-without-confirming-national-cybe-532a0b95</link>
@@ -395,6 +404,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>CISOs Accelerate Post-Quantum Migration</title>
+      <link>https://secubuzz.com/news/cisos-accelerate-post-quantum-migration-ceac80c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisos-accelerate-post-quantum-migration-ceac80c6</guid>
+      <description><![CDATA[Security leaders are speeding up post-quantum cryptography migration plans amid warnings of cryptographic weaknesses. The shift addresses potential quantum-era vulnerabilities in current asymmetric algorithms, which could enable attackers to break encryption if quantum computers mature. CISOs must balance rapid deployment with operational stability, adopting hybrid schemes and phased rollouts to mitigate disruption.]]></description>
+      <pubDate>Fri, 18 Dec 2026 20:11:56 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>1Password Extension Side-Channel Could Leak Vault Data</title>
       <link>https://secubuzz.com/news/1password-extension-side-channel-could-leak-vault-89a1e185</link>
       <guid isPermaLink="true">https://secubuzz.com/news/1password-extension-side-channel-could-leak-vault-89a1e185</guid>
@@ -437,24 +455,6 @@
       <description><![CDATA[A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.]]></description>
       <pubDate>Fri, 18 Dec 2026 18:53:07 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Chrome Vulnerability Affects Stable Channel Versions</title>
-      <link>https://secubuzz.com/news/google-chrome-vulnerability-affects-stable-channel-b3389395</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-chrome-vulnerability-affects-stable-channel-b3389395</guid>
-      <description><![CDATA[Google Chrome users face a vulnerability affecting stable channel versions prior to 159.0.8154.112 on Windows and Mac, and 159.0.8154.112 on Linux. The flaw allows attackers to execute arbitrary code via a crafted web page, potentially compromising user data. Google has released patches for affected builds; administrators should update Chrome immediately to mitigate the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:43:28 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco, Barracuda Edge Devices Targeted by Exploited Flaws</title>
-      <link>https://secubuzz.com/news/cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1</guid>
-      <description><![CDATA[Cisco and Barracuda edge devices are currently exploited through multiple high-severity vulnerabilities listed in CISA’s Known Exploited Vulnerabilities catalog. The flaws allow attackers to bypass authentication or run arbitrary code, potentially compromising traffic and device configuration; no CVE IDs are disclosed. Administrators should immediately apply vendor patches or replace affected devices, following CISA guidance and monitoring for related exploit activity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 18:38:26 GMT</pubDate>
-      <source url="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack">Dark Reading</source>
       <category>Vulnerability</category>
     </item>
   </channel>

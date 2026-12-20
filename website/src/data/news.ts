@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "senate-reauthorizes-fisa-section-702-f60d281f",
+    "title": "Senate Reauthorizes FISA Section 702",
+    "summary": "The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "publishedAt": "2026-12-20T16:43:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "senate-reauthorizes-fisa-section-702",
+      "article-f60d281f",
+      "f60d281f",
+      "senate-reauthorizes-fisa-section-702-1293b7"
+    ]
+  },
+  {
     "slug": "congress-adjourns-without-confirming-national-cybe-532a0b95",
     "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
     "summary": "Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.",
@@ -839,6 +857,24 @@ export const news: NewsBrief[] = [
       "article-d1de5ffb",
       "d1de5ffb",
       "polish-energy-firms-hit-by-cyberattacks-487faf"
+    ]
+  },
+  {
+    "slug": "cisos-accelerate-post-quantum-migration-ceac80c6",
+    "title": "CISOs Accelerate Post-Quantum Migration",
+    "summary": "Security leaders are speeding up post-quantum cryptography migration plans amid warnings of cryptographic weaknesses. The shift addresses potential quantum-era vulnerabilities in current asymmetric algorithms, which could enable attackers to break encryption if quantum computers mature. CISOs must balance rapid deployment with operational stability, adopting hybrid schemes and phased rollouts to mitigate disruption.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "publishedAt": "2026-12-18T20:11:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisos-accelerate-post-quantum-migration",
+      "article-ceac80c6",
+      "ceac80c6",
+      "cisos-accelerate-post-quantum-migration-2e5f1e"
     ]
   },
   {
@@ -9717,43 +9753,6 @@ export const news: NewsBrief[] = [
       "article-d27790bd",
       "d27790bd",
       "idna-oversized-input-denial-of-service-fix-7ff62b"
-    ]
-  },
-  {
-    "slug": "operation-fake-badge-phishes-israelis-with-fake-po-fa93c8f7",
-    "title": "Operation Fake Badge Phishes Israelis with Fake Police Lures",
-    "summary": "The \"Operation Fake Badge\" phishing campaign targets Israeli users, employing fake police lures and a legitimate Remote Management Tool as payload. The attack blends with typical enterprise operations, using social engineering to deliver the RMM tool and potentially enable remote system takeover. Security teams should verify RMM tool authenticity, enforce least privilege, and monitor for suspicious remote sessions.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-    "publishedAt": "2026-12-16T15:48:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "operation-fake-badge-phishes-israelis-with-fake-po",
-      "article-fa93c8f7",
-      "fa93c8f7",
-      "operation-fake-badge-phishes-israelis-with-fake-po-7a4565",
-      "operation-fake-badge-phishes-israelis-with-fake-police-lures"
-    ]
-  },
-  {
-    "slug": "sans-retires-dean-johannes-ullrich-44ee9101",
-    "title": "SANS Retires Dean Johannes Ullrich",
-    "summary": "SANS Internet Storm Center announced the retirement of Dean Johannes Ullrich, marking the end of his 25-year leadership tenure within the organization. The announcement followed a brief handler-duty return by a former ISC handler, underscoring the community’s gratitude for his contributions. No security patches, vulnerabilities, or operational impacts are associated with this event; it is purely a ceremonial farewell.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33632",
-    "publishedAt": "2026-12-16T15:38:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sans-retires-dean-johannes-ullrich",
-      "article-44ee9101",
-      "44ee9101",
-      "sans-retires-dean-johannes-ullrich-57dd85"
     ]
   }
 ];

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "sourceUrl": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "title": "Senate Reauthorizes FISA Section 702",
+    "headline": "Senate Reauthorizes FISA Section 702",
+    "summary": "The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Record",
+    "publishedAt": "2026-12-20T16:43:00.000Z",
+    "ingestedAt": "2026-12-20T17:29:55.514Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "additionalSources": []
+  },
+  {
     "id": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
     "sourceUrl": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
     "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
@@ -728,6 +744,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "title": "CISOs Accelerate Post-Quantum Migration",
+    "headline": "CISOs Accelerate Post-Quantum Migration",
+    "summary": "Security leaders are speeding up post-quantum cryptography migration plans amid warnings of cryptographic weaknesses. The shift addresses potential quantum-era vulnerabilities in current asymmetric algorithms, which could enable attackers to break encryption if quantum computers mature. CISOs must balance rapid deployment with operational stability, adopting hybrid schemes and phased rollouts to mitigate disruption.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-18T20:11:56.000Z",
+    "ingestedAt": "2026-12-20T17:29:55.515Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
     "additionalSources": []
   },
   {
@@ -8338,38 +8370,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-8549-2",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-    "title": "Operation Fake Badge Phishes Israelis with Fake Police Lures",
-    "headline": "Operation Fake Badge Phishes Israelis with Fake Police Lures",
-    "summary": "The \"Operation Fake Badge\" phishing campaign targets Israeli users, employing fake police lures and a legitimate Remote Management Tool as payload. The attack blends with typical enterprise operations, using social engineering to deliver the RMM tool and potentially enable remote system takeover. Security teams should verify RMM tool authenticity, enforce least privilege, and monitor for suspicious remote sessions.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "publishedAt": "2026-12-16T15:48:55.000Z",
-    "ingestedAt": "2026-12-16T22:43:40.466Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-    "additionalSources": []
-  },
-  {
-    "id": "https://isc.sans.edu/diary/rss/33632",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33632",
-    "title": "SANS Retires Dean Johannes Ullrich",
-    "headline": "SANS Retires Dean Johannes Ullrich",
-    "summary": "SANS Internet Storm Center announced the retirement of Dean Johannes Ullrich, marking the end of his 25-year leadership tenure within the organization. The announcement followed a brief handler-duty return by a former ISC handler, underscoring the community’s gratitude for his contributions. No security patches, vulnerabilities, or operational impacts are associated with this event; it is purely a ceremonial farewell.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "publishedAt": "2026-12-16T15:38:20.000Z",
-    "ingestedAt": "2026-12-16T15:44:08.742Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://isc.sans.edu/diary/rss/33632",
     "additionalSources": []
   }
 ]
