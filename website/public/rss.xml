@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:43:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:45:59 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues gdm Security Update for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35</guid>
+      <description><![CDATA[Red Hat released a gdm update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.]]></description>
+      <pubDate>Mon, 21 Dec 2026 01:30:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119825">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues gdm Security Update for RHEL 9.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454</guid>
+      <description><![CDATA[Red Hat released a gdm update for RHEL 9.2 Update Services for SAP Solutions, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.]]></description>
+      <pubDate>Mon, 21 Dec 2026 01:29:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119827">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Moderate Libreswan Update for RHEL 9</title>
       <link>https://secubuzz.com/news/red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 20:12:09 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>CISOs Accelerate Post-Quantum Migration</title>
-      <link>https://secubuzz.com/news/cisos-accelerate-post-quantum-migration-ceac80c6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisos-accelerate-post-quantum-migration-ceac80c6</guid>
-      <description><![CDATA[Security leaders are speeding up post-quantum cryptography migration plans amid warnings of cryptographic weaknesses. The shift addresses potential quantum-era vulnerabilities in current asymmetric algorithms, which could enable attackers to break encryption if quantum computers mature. CISOs must balance rapid deployment with operational stability, adopting hybrid schemes and phased rollouts to mitigate disruption.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:11:56 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>1Password Extension Side-Channel Could Leak Vault Data</title>
-      <link>https://secubuzz.com/news/1password-extension-side-channel-could-leak-vault-89a1e185</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-extension-side-channel-could-leak-vault-89a1e185</guid>
-      <description><![CDATA[The 1Password extension has a side-channel flaw that leaks users' email, name, and credit card data to any site visited while the vault is unlocked. The leak occurs via content scripts that bypass sandboxing, letting malicious sites capture sensitive information without user consent. Updating to the latest extension or disabling it when not needed mitigates the risk.]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:54:51 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

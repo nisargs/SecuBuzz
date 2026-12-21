@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35",
+    "title": "Red Hat Issues gdm Security Update for RHEL 8.6",
+    "summary": "Red Hat released a gdm update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119825",
+    "publishedAt": "2026-12-21T01:30:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-security-update-for-rhel-8-6",
+      "article-9ce7ce35",
+      "9ce7ce35",
+      "red-hat-issues-gdm-security-update-for-rhel-8-6-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454",
+    "title": "Red Hat Issues gdm Security Update for RHEL 9.2",
+    "summary": "Red Hat released a gdm update for RHEL 9.2 Update Services for SAP Solutions, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119827",
+    "publishedAt": "2026-12-21T01:29:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-security-update-for-rhel-9-2",
+      "article-385d2454",
+      "385d2454",
+      "red-hat-issues-gdm-security-update-for-rhel-9-2-2ef2bb"
+    ]
+  },
+  {
     "slug": "red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff",
     "title": "Red Hat Issues Moderate Libreswan Update for RHEL 9",
     "summary": "Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.",
@@ -9717,48 +9753,6 @@ export const news: NewsBrief[] = [
       "article-7634b4fc",
       "7634b4fc",
       "wiz-partners-with-deepmind-on-gemini-titanium-8ca507"
-    ]
-  },
-  {
-    "slug": "microsoft-edge-addresses-chromium-cve-2026-134401-f5bde6f0",
-    "title": "Microsoft Edge Addresses Chromium CVE-2026-134401 Input Validation",
-    "summary": "Microsoft Edge incorporated a patch for Chromium CVE-2026-134401, an improper input validation flaw. The flaw could allow attackers to supply malformed input that bypasses validation, potentially leading to unexpected behavior or denial of service, though no active exploitation has been reported. Users should update to the latest Microsoft Edge release or apply the corresponding Chromium patch to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134401"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-edge-addresses-chromium-cve-2026-134401",
-      "article-f5bde6f0",
-      "f5bde6f0",
-      "microsoft-edge-addresses-chromium-cve-2026-134401-1fcebb",
-      "microsoft-edge-addresses-chromium-cve-2026-134401-input-vali"
-    ]
-  },
-  {
-    "slug": "microsoft-edge-fixes-chromium-cve-2026-126882-info-43fd11a2",
-    "title": "Microsoft Edge Fixes Chromium CVE-2026-126882 Information Leak",
-    "summary": "Microsoft Edge incorporated a fix for Chromium CVE-2026-126882, an information-leak vulnerability. The flaw could expose sensitive data through improper handling of internal state, potentially revealing user information, though no active exploitation has been observed. Users should update to the latest Microsoft Edge version or apply the Chromium patch to eliminate the data exposure risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-126882"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-edge-fixes-chromium-cve-2026-126882-info",
-      "article-43fd11a2",
-      "43fd11a2",
-      "microsoft-edge-fixes-chromium-cve-2026-126882-info-1fdbd9",
-      "microsoft-edge-fixes-chromium-cve-2026-126882-information-le"
     ]
   }
 ];
