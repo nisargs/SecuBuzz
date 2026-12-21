@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:45:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:15:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Dovecot Patch for Security Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e</guid>
+      <description><![CDATA[A dovecot security update for Red Hat Enterprise Linux 9.6 EUS fixes a vulnerability that could allow unauthorized mail server access. Multiple CVE references list a CVSS base score indicating an Important impact, though no active exploitation has been reported. Red Hat has released the patch; administrators should apply it immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:11:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120675">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Haproxy Patch for Security Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a</guid>
+      <description><![CDATA[A haproxy security update for Red Hat Enterprise Linux 9.4 SAP Solutions addresses a vulnerability that could enable unauthorized access to load balancer functions. Multiple CVE references provide a CVSS base score indicating an Important impact, with no active exploitation reported. Red Hat has released the patch; administrators should apply it promptly to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:07:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120677">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ARTEX Framework Targets US Chipmakers, Federal Agencies</title>
+      <link>https://secubuzz.com/news/artex-framework-targets-us-chipmakers-federal-agen-05f55a00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-framework-targets-us-chipmakers-federal-agen-05f55a00</guid>
+      <description><![CDATA[The ARTEX offensive framework, believed to serve China, has been used to target U.S. semiconductor manufacturers, federal agencies, and media entities. The attacks employ AI-driven techniques to craft spear-phishing emails, deliver malicious payloads, and exfiltrate sensitive data, with no public exploit disclosed. Security teams should implement email filtering, user training, and endpoint detection to mitigate ARTEX-based phishing campaigns.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:02:59 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/">BleepingComputer</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Ivanti Suspends ITSM After Credential Theft Accessing Microsoft 365</title>
+      <link>https://secubuzz.com/news/ivanti-suspends-itsm-after-credential-theft-access-084b8a06</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-itsm-after-credential-theft-access-084b8a06</guid>
+      <description><![CDATA[Ivanti shut down its cloud-hosted ITSM after attackers accessed a customer credential database, using the stolen credentials to compromise Microsoft 365 accounts. The breach affected only a few customer environments, and Nomios UK confirmed limited use of the credentials. Ivanti advises revoking compromised credentials, enabling MFA, and monitoring Microsoft 365 for anomalous activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:53:31 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ShinyHunters Suspect Plotting to Kill Former Google Researcher</title>
+      <link>https://secubuzz.com/news/shinyhunters-suspect-plotting-to-kill-former-googl-4ae11927</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/shinyhunters-suspect-plotting-to-kill-former-googl-4ae11927</guid>
+      <description><![CDATA[A suspect linked to ShinyHunters allegedly plotted to murder former Google researcher Austin Larsen and a former group member, Dutch prosecutors say. The targets were named publicly at the suspect's first hearing in Rotterdam, the first disclosure of the intended victims. No evidence of an actual attack has been reported, and authorities are investigating the alleged plot.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:33:29 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ChromeOS Dev Channel Updated to OS 16921.7.0</title>
       <link>https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16921-7-0-fb6df5a9</link>
@@ -15,6 +60,24 @@
       <pubDate>Mon, 21 Dec 2026 18:20:26 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01370688671.html">Google Chrome Releases</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Google Messages Zero-Click RCS Attachment Exploit</title>
+      <link>https://secubuzz.com/news/google-messages-zero-click-rcs-attachment-exploit-dae2dabe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-messages-zero-click-rcs-attachment-exploit-dae2dabe</guid>
+      <description><![CDATA[A flaw in Google Messages allows attackers to execute code on Android devices via RCS messages without user interaction. The vulnerability chains a bug in attachment handling with additional weaknesses, enabling zero-click code execution, and Google has patched the flaw in newer releases. Security teams should update Google Messages to the latest version to mitigate the zero-click exploitation risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:09:44 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT</title>
+      <link>https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</guid>
+      <description><![CDATA[Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:56:57 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html">The Hacker News</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>Kernel-rt Update for RHEL 7 ELS</title>
@@ -59,6 +122,15 @@
       <description><![CDATA[Meta plans to complete its cryptographic upgrades by the end of 2027, while Microsoft has accelerated its own post-quantum migration timeline. Both companies are moving to quantum-resistant algorithms to safeguard data integrity against future quantum attacks, following industry pressure and emerging threats. Stakeholders should monitor vendor roadmaps, adopt interim hybrid schemes, and prepare for eventual algorithmic transitions.]]></description>
       <pubDate>Mon, 21 Dec 2026 16:59:49 GMT</pubDate>
       <source url="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CyberStrikeAI Enables Rapid Agentic Intrusion Techniques</title>
+      <link>https://secubuzz.com/news/cyberstrikeai-enables-rapid-agentic-intrusion-tech-89aaf636</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyberstrikeai-enables-rapid-agentic-intrusion-tech-89aaf636</guid>
+      <description><![CDATA[Microsoft reports that CyberStrikeAI enables threat actors to execute intrusion techniques with agentic speed, targeting enterprise networks. The framework uses phishing, credential dumping, and lateral movement to scale attacks without custom malware, increasing impact. Microsoft advises monitoring for anomalous agentic activity, enforcing least-privilege access, and applying existing mitigations to limit exposure.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:48:41 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Microsoft Security</source>
       <category>General</category>
     </item>
     <item>
@@ -384,78 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 12:56:24 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>FrontMCP Token Reuse Vulnerability Exposed</title>
-      <link>https://secubuzz.com/news/frontmcp-token-reuse-vulnerability-exposed-d68529fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/frontmcp-token-reuse-vulnerability-exposed-d68529fd</guid>
-      <description><![CDATA[A high-severity flaw (CVE-2026-67532) in FrontMCP lets attackers reuse valid access tokens from other applications to reach protected AI tools. The vulnerability targets deployments using transparent authentication mode to verify tokens from an external identity provider, enabling unauthorized access. FrontMCP maintainers released version 1.5.4 that patches the flaw; teams should upgrade immediately and review token validation logic.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:48:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/frontmcp-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers</title>
-      <link>https://secubuzz.com/news/mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f</guid>
-      <description><![CDATA[A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam images or microphone audio where macOS permissions allow.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:48:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mac-malware/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update for RHEL 9.8 Addresses Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-vulne-40ace613</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-vulne-40ace613</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple kernel vulnerabilities. The update is rated Important, with CVSS base scores provided for each vulnerability via the CVE links in the references. Security teams should apply the patch immediately to mitigate potential exploitation of the kernel flaws.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:37:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120197">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fake AI Skills Spread Windows Infostealer via skills.sh</title>
-      <link>https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</guid>
-      <description><![CDATA[Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:29:54 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Malicious Code Injected via Unmerged Pull Requests</title>
-      <link>https://secubuzz.com/news/malicious-code-injected-via-unmerged-pull-requests-0cdde2b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malicious-code-injected-via-unmerged-pull-requests-0cdde2b4</guid>
-      <description><![CDATA[Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:21:36 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>WordPress Admin Accounts Persist Post-Malware Removal</title>
-      <link>https://secubuzz.com/news/wordpress-admin-accounts-persist-post-malware-remo-46334443</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wordpress-admin-accounts-persist-post-malware-remo-46334443</guid>
-      <description><![CDATA[A WordPress site can pass a malware scan yet still allow attackers to re-enter via hidden admin accounts in the database. The flaw occurs because the CMS does not delete privileged accounts when infected files are removed, enabling credential-based re-authentication. Site owners should audit user tables after cleanup, delete orphaned admin entries, and enforce least-privilege policies to block unauthorized access.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:09:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/wordpress-admin-accounts/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Script Converts Honeypot Events to Attack Observations</title>
-      <link>https://secubuzz.com/news/script-converts-honeypot-events-to-attack-observat-f7568b3f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/script-converts-honeypot-events-to-attack-observat-f7568b3f</guid>
-      <description><![CDATA[Alain Jesulus describes how a single script transformed thousands of honeypot events into actionable attack observations. The script aggregates raw honeypot logs, normalizes data, and correlates events to identify patterns, enabling faster threat detection. The approach demonstrates the value of automated data processing for security analysts and can be adapted to other honeypot deployments.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:07:47 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33644">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Meta Introduces &apos;Interests&apos; Data Sharing Feature</title>
-      <link>https://secubuzz.com/news/meta-introduces-interests-data-sharing-feature-bd2aebec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-introduces-interests-data-sharing-feature-bd2aebec</guid>
-      <description><![CDATA[Meta introduces 'Interests' connector enabling Muse to share user interests with Meta apps. This data sharing expands advertising targeting, potentially exposing Muse conversation content to Instagram and Facebook, with default on for new users and hidden controls. Users should review privacy settings and disable 'Interests' to limit data sharing; Meta provides optional toggle.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:02:10 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Schneier on Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

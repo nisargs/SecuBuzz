@@ -11,6 +11,101 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e",
+    "title": "Red Hat Releases Dovecot Patch for Security Vulnerability",
+    "summary": "A dovecot security update for Red Hat Enterprise Linux 9.6 EUS fixes a vulnerability that could allow unauthorized mail server access. Multiple CVE references list a CVSS base score indicating an Important impact, though no active exploitation has been reported. Red Hat has released the patch; administrators should apply it immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120675",
+    "publishedAt": "2026-12-21T19:11:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-dovecot-patch-for-security-vulner",
+      "article-d1263a4e",
+      "d1263a4e",
+      "red-hat-releases-dovecot-patch-for-security-vulner-2efcb4",
+      "red-hat-releases-dovecot-patch-for-security-vulnerability"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a",
+    "title": "Red Hat Issues Haproxy Patch for Security Vulnerability",
+    "summary": "A haproxy security update for Red Hat Enterprise Linux 9.4 SAP Solutions addresses a vulnerability that could enable unauthorized access to load balancer functions. Multiple CVE references provide a CVSS base score indicating an Important impact, with no active exploitation reported. Red Hat has released the patch; administrators should apply it promptly to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120677",
+    "publishedAt": "2026-12-21T19:07:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-haproxy-patch-for-security-vulnerab",
+      "article-c207a18a",
+      "c207a18a",
+      "red-hat-issues-haproxy-patch-for-security-vulnerab-2efcb4",
+      "red-hat-issues-haproxy-patch-for-security-vulnerability"
+    ]
+  },
+  {
+    "slug": "artex-framework-targets-us-chipmakers-federal-agen-05f55a00",
+    "title": "ARTEX Framework Targets US Chipmakers, Federal Agencies",
+    "summary": "The ARTEX offensive framework, believed to serve China, has been used to target U.S. semiconductor manufacturers, federal agencies, and media entities. The attacks employ AI-driven techniques to craft spear-phishing emails, deliver malicious payloads, and exfiltrate sensitive data, with no public exploit disclosed. Security teams should implement email filtering, user training, and endpoint detection to mitigate ARTEX-based phishing campaigns.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "publishedAt": "2026-12-21T19:02:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-framework-targets-us-chipmakers-federal-agen",
+      "article-05f55a00",
+      "05f55a00",
+      "artex-framework-targets-us-chipmakers-federal-agen-7c88cb",
+      "artex-framework-targets-us-chipmakers-federal-agencies"
+    ]
+  },
+  {
+    "slug": "ivanti-suspends-itsm-after-credential-theft-access-084b8a06",
+    "title": "Ivanti Suspends ITSM After Credential Theft Accessing Microsoft 365",
+    "summary": "Ivanti shut down its cloud-hosted ITSM after attackers accessed a customer credential database, using the stolen credentials to compromise Microsoft 365 accounts. The breach affected only a few customer environments, and Nomios UK confirmed limited use of the credentials. Ivanti advises revoking compromised credentials, enabling MFA, and monitoring Microsoft 365 for anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "publishedAt": "2026-12-21T18:53:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-suspends-itsm-after-credential-theft-access",
+      "article-084b8a06",
+      "084b8a06",
+      "ivanti-suspends-itsm-after-credential-theft-access-41b19d",
+      "ivanti-suspends-itsm-after-credential-theft-accessing-micros"
+    ]
+  },
+  {
+    "slug": "shinyhunters-suspect-plotting-to-kill-former-googl-4ae11927",
+    "title": "ShinyHunters Suspect Plotting to Kill Former Google Researcher",
+    "summary": "A suspect linked to ShinyHunters allegedly plotted to murder former Google researcher Austin Larsen and a former group member, Dutch prosecutors say. The targets were named publicly at the suspect's first hearing in Rotterdam, the first disclosure of the intended victims. No evidence of an actual attack has been reported, and authorities are investigating the alleged plot.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "publishedAt": "2026-12-21T18:33:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "shinyhunters-suspect-plotting-to-kill-former-googl",
+      "article-4ae11927",
+      "4ae11927",
+      "shinyhunters-suspect-plotting-to-kill-former-googl-64ad52",
+      "shinyhunters-suspect-plotting-to-kill-former-google-research"
+    ]
+  },
+  {
     "slug": "chromeos-dev-channel-updated-to-os-16921-7-0-fb6df5a9",
     "title": "ChromeOS Dev Channel Updated to OS 16921.7.0",
     "summary": "Google released a dev channel update for ChromeOS and ChromeOS Flex, bumping the OS to version 16921.7.0 and the browser to 161.0.8219.10. The update includes routine bug fixes and performance improvements, with no security advisories or critical patches disclosed.",
@@ -26,6 +121,43 @@ export const news: NewsBrief[] = [
       "article-fb6df5a9",
       "fb6df5a9",
       "chromeos-dev-channel-updated-to-os-16921-7-0-140bcd"
+    ]
+  },
+  {
+    "slug": "google-messages-zero-click-rcs-attachment-exploit-dae2dabe",
+    "title": "Google Messages Zero-Click RCS Attachment Exploit",
+    "summary": "A flaw in Google Messages allows attackers to execute code on Android devices via RCS messages without user interaction. The vulnerability chains a bug in attachment handling with additional weaknesses, enabling zero-click code execution, and Google has patched the flaw in newer releases. Security teams should update Google Messages to the latest version to mitigate the zero-click exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "publishedAt": "2026-12-21T18:09:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-messages-zero-click-rcs-attachment-exploit",
+      "article-dae2dabe",
+      "dae2dabe",
+      "google-messages-zero-click-rcs-attachment-exploit-3959ac"
+    ]
+  },
+  {
+    "slug": "silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9",
+    "title": "Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT",
+    "summary": "Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "publishedAt": "2026-12-21T17:56:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "silver-fox-targets-belarus-via-telegram-phishing-w",
+      "article-5ec43ab9",
+      "5ec43ab9",
+      "silver-fox-targets-belarus-via-telegram-phishing-w-77e2b0",
+      "silver-fox-targets-belarus-via-telegram-phishing-with-valley"
     ]
   },
   {
@@ -116,6 +248,25 @@ export const news: NewsBrief[] = [
       "article-180aad58",
       "180aad58",
       "meta-microsoft-accelerate-post-quantum-migration-22bbc5"
+    ]
+  },
+  {
+    "slug": "cyberstrikeai-enables-rapid-agentic-intrusion-tech-89aaf636",
+    "title": "CyberStrikeAI Enables Rapid Agentic Intrusion Techniques",
+    "summary": "Microsoft reports that CyberStrikeAI enables threat actors to execute intrusion techniques with agentic speed, targeting enterprise networks. The framework uses phishing, credential dumping, and lateral movement to scale attacks without custom malware, increasing impact. Microsoft advises monitoring for anomalous agentic activity, enforcing least-privilege access, and applying existing mitigations to limit exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+    "publishedAt": "2026-12-21T16:48:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyberstrikeai-enables-rapid-agentic-intrusion-tech",
+      "article-89aaf636",
+      "89aaf636",
+      "cyberstrikeai-enables-rapid-agentic-intrusion-tech-7bdcd6",
+      "cyberstrikeai-enables-rapid-agentic-intrusion-techniques"
     ]
   },
   {
@@ -1228,6 +1379,44 @@ export const news: NewsBrief[] = [
       "965bd00d",
       "hackers-hide-password-stealing-malware-in-fake-ai-12e566",
       "hackers-hide-password-stealing-malware-in-fake-ai-coding-ski"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-thunderbird-update-for-enterprise-l-3f75f03c",
+    "title": "Red Hat Issues thunderbird Update for Enterprise Linux 9",
+    "summary": "Red Hat released a thunderbird security update for Enterprise Linux 9, addressing a vulnerability that could be exploited by attackers. The advisory indicates an Important security impact and provides CVE references, though no public exploit has been reported. Apply the thunderbird update promptly and confirm all affected packages are patched to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119883",
+    "publishedAt": "2026-12-21T10:15:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-thunderbird-update-for-enterprise-l",
+      "article-3f75f03c",
+      "3f75f03c",
+      "red-hat-issues-thunderbird-update-for-enterprise-l-2ef2bb",
+      "red-hat-issues-thunderbird-update-for-enterprise-linux-9"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-update-for-enterprise-79dfc207",
+    "title": "Red Hat Releases gstreamer1 Update for Enterprise Linux 9",
+    "summary": "Red Hat issued a gstreamer1 security update for Enterprise Linux 9, addressing a vulnerability that could be exploited by attackers. The advisory notes an Important security impact and references CVE identifiers in the documentation, but no public exploit has been disclosed. Security teams should apply the gstreamer1 update immediately and verify that all affected packages are patched to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119865",
+    "publishedAt": "2026-12-21T10:12:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-update-for-enterprise",
+      "article-79dfc207",
+      "79dfc207",
+      "red-hat-releases-gstreamer1-update-for-enterprise-2ef2bb",
+      "red-hat-releases-gstreamer1-update-for-enterprise-linux-9"
     ]
   },
   {
@@ -9470,193 +9659,6 @@ export const news: NewsBrief[] = [
       "article-9a214ca0",
       "9a214ca0",
       "rhsa-2026-118035-important-vim-security-update-2ef228"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118033-important-fontforge-security-upda-3c6eebeb",
-    "title": "RHSA-2026:118033: Important: fontforge security update",
-    "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118033",
-    "publishedAt": "2026-12-17T13:29:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118033-important-fontforge-security-upda",
-      "article-3c6eebeb",
-      "3c6eebeb",
-      "rhsa-2026-118033-important-fontforge-security-upda-2ef228",
-      "rhsa-2026-118033-important-fontforge-security-update"
-    ]
-  },
-  {
-    "slug": "tiktok-faces-1-91-billion-fine-for-addictive-desig-1d25398c",
-    "title": "TikTok Faces €1.91 Billion Fine for Addictive Design",
-    "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act by failing to mitigate its addictive design's effect on user well-being. The penalty signals regulators' demand that platforms proactively protect users from manipulative engagement loops that harm mental health.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-    "publishedAt": "2026-12-17T13:24:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tiktok-faces-1-91-billion-fine-for-addictive-desig",
-      "article-1d25398c",
-      "1d25398c",
-      "tiktok-faces-1-91-billion-fine-for-addictive-desig-680727",
-      "tiktok-faces-1-91-billion-fine-for-addictive-design"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-4-sap-76326cf8",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
-    "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The patch covers several kernel flaws with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the kernel patch immediately via standard RHEL update channels to mitigate the referenced CVEs.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118023",
-    "publishedAt": "2026-12-17T13:19:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-4-sap",
-      "article-76326cf8",
-      "76326cf8",
-      "red-hat-issues-kernel-update-for-rhel-9-4-sap-2ef228"
-    ]
-  },
-  {
-    "slug": "germany-seizes-android-malware-c-c-to-warn-users-ba5be789",
-    "title": "Germany Seizes Android Malware C&C to Warn Users",
-    "summary": "Germany’s cybersecurity agency commandeered the command-and-control servers of a pre-installed Android malware strain that targets inexpensive tablets. The operation repurposes the compromised infrastructure to deliver pop-up warnings to device owners, informing them of the infection. This defensive tactic demonstrates proactive threat mitigation and may reduce user exposure to the malware’s persistence mechanisms.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/germany-android-malware-infection",
-    "publishedAt": "2026-12-17T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "germany-seizes-android-malware-c-c-to-warn-users",
-      "article-ba5be789",
-      "ba5be789",
-      "germany-seizes-android-malware-c-c-to-warn-users-7cf381"
-    ]
-  },
-  {
-    "slug": "jsdelivr-cdn-used-for-webrtc-card-skimmers-27912c60",
-    "title": "jsDelivr CDN Used for WebRTC Card Skimmers",
-    "summary": "Researchers uncovered a WebRTC-based skimmer that leveraged the legitimate jsDelivr CDN to serve malicious JavaScript on eight compromised sites. The loader opens a WebRTC data channel on UDP port 40000, executing received code via eval, enabling real-time card data exfiltration. Security teams should block traffic to the CDN’s malicious endpoints, update site scripts, and monitor for unauthorized WebRTC connections.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-    "publishedAt": "2026-12-17T12:57:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jsdelivr-cdn-used-for-webrtc-card-skimmers",
-      "article-27912c60",
-      "27912c60",
-      "jsdelivr-cdn-used-for-webrtc-card-skimmers-5aeb6b"
-    ]
-  },
-  {
-    "slug": "scammers-plan-fake-bank-calls-for-christmas-e17ca7c5",
-    "title": "Scammers Plan Fake Bank Calls for Christmas",
-    "summary": "Scammers plan a wave of fake bank calls this Christmas using caller ID spoofing to impersonate financial institutions. Attackers exploit trust in caller ID display to deceive victims into revealing credentials or authorizing fraudulent transactions. Users should verify calls independently, never share sensitive data, and enable call-blocking tools; banks advise contacting official numbers directly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
-    "publishedAt": "2026-12-17T12:40:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "scammers-plan-fake-bank-calls-for-christmas",
-      "article-e17ca7c5",
-      "e17ca7c5",
-      "scammers-plan-fake-bank-calls-for-christmas-50a723"
-    ]
-  },
-  {
-    "slug": "when-attackers-move-at-machine-speed-7-predictions-46eb9737",
-    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. On December 9, CISA added six vulnerabilities to its Known Exploited .",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-    "publishedAt": "2026-12-17T12:40:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "when-attackers-move-at-machine-speed-7-predictions",
-      "article-46eb9737",
-      "46eb9737",
-      "when-attackers-move-at-machine-speed-7-predictions-5258d1",
-      "when-attackers-move-at-machine-speed-7-predictions-for-cyber"
-    ]
-  },
-  {
-    "slug": "doj-breached-via-nemesiis-exploit-databases-stolen-153743f5",
-    "title": "DOJ Breached via NemesIIS Exploit, Databases Stolen",
-    "summary": "Hackers exploited the NemesIIS vulnerability to breach the U.S. Justice Department’s crisis communications system and exfiltrate backups of eight databases. The incident demonstrates the vulnerability’s ability to bypass authentication and provide remote code execution, enabling attackers to access sensitive data. Security teams should patch NemesIIS immediately, enforce strict access controls, and audit logs for unauthorized activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-    "publishedAt": "2026-12-17T12:34:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doj-breached-via-nemesiis-exploit-databases-stolen",
-      "article-153743f5",
-      "153743f5",
-      "doj-breached-via-nemesiis-exploit-databases-stolen-2846f0"
-    ]
-  },
-  {
-    "slug": "cisco-firewalls-face-active-rce-exploitation-cve-2-ecae1471",
-    "title": "Cisco Firewalls Face Active RCE Exploitation CVE-2026-131524",
-    "summary": "Attackers exploit CVE-2026-131524, a remote code execution flaw in Cisco Secure Firewall ASA and FTD VPN web servers via crafted HTTP requests. The flaw arises from improper internal buffer handling, allowing crashes that can deny service; it is actively exploited in the wild. Cisco issued an urgent patch; apply the latest firmware update immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-    "publishedAt": "2026-12-17T12:30:04.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-firewalls-face-active-rce-exploitation-cve-2",
-      "article-ecae1471",
-      "ecae1471",
-      "cisco-firewalls-face-active-rce-exploitation-cve-2-323e0c",
-      "cisco-firewalls-face-active-rce-exploitation-cve-2026-131524"
-    ]
-  },
-  {
-    "slug": "windows-reinstall-may-resolve-december-update-fail-115fbae5",
-    "title": "Windows Reinstall May Resolve December Update Failure",
-    "summary": "Microsoft warned that a known issue can cause failures when installing the December 2026 security update, potentially requiring users to reinstall Windows. The issue arises from a conflict in the update process that disrupts system components during patching. Users should apply the latest cumulative update, verify installation logs, and perform a clean reinstall if the update fails to install correctly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-    "publishedAt": "2026-12-17T12:21:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-reinstall-may-resolve-december-update-fail",
-      "article-115fbae5",
-      "115fbae5",
-      "windows-reinstall-may-resolve-december-update-fail-7e72fa",
-      "windows-reinstall-may-resolve-december-update-failure"
     ]
   }
 ];
