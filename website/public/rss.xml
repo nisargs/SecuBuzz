@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:47:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:17:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues PostgreSQL-ODBC Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-patch-18afd804</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-patch-18afd804</guid>
+      <description><![CDATA[Red Hat released a security update for the postgresql-odbc driver on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution via malformed ODBC strings. The update addresses several CVE-linked flaws, each rated with a CVSS base score, though no active exploitation has been reported.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:12:41 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119888">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GPUScope Reveals Cross-Tab GPU Side-Channel Leak</title>
+      <link>https://secubuzz.com/news/gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d</guid>
+      <description><![CDATA[Researchers unveiled GPUScope, a JavaScript side-channel that lets a page deduce other tabs’ content by monitoring shared GPU activity. The attack leverages cross-tab GPU resource sharing, allowing identification of visited sites or videos without elevated privileges. Google, Mozilla, and Apple acknowledged the issue and are prioritizing other fixes, but users should update browsers and consider disabling GPU acceleration.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Real Account Hijacking Surpasses Synthetic Identity Fraud</title>
+      <link>https://secubuzz.com/news/real-account-hijacking-surpasses-synthetic-identit-74f5b5e5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/real-account-hijacking-surpasses-synthetic-identit-74f5b5e5</guid>
+      <description><![CDATA[Fraudsters are increasingly breaking into real customers’ accounts or persuading owners to transfer money, per a recent Alloy Harris Poll. The poll surveyed 508 decision-makers across banks, credit unions and fintechs, ranking account hijacking as the top fraud type, while synthetic identity fraud fell to fifth. These results imply institutions should reinforce authentication and monitoring to stop real account takeover.]]></description>
+      <pubDate>Mon, 21 Dec 2026 05:30:52 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Grub2 Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-grub2-security-patch-d6e9f098</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-grub2-security-patch-d6e9f098</guid>
+      <description><![CDATA[Red Hat released a security update for the GRUB2 bootloader on RHEL 10, addressing multiple vulnerabilities that could allow privilege escalation during system boot. The fixes cover several CVE-linked flaws, each assigned a CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately to prevent potential boot-time compromise and maintain system integrity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 05:29:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119878">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sensitive Data Appears in Workplace AI Prompts</title>
+      <link>https://secubuzz.com/news/sensitive-data-appears-in-workplace-ai-prompts-a311aba6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sensitive-data-appears-in-workplace-ai-prompts-a311aba6</guid>
+      <description><![CDATA[Employees upload a quarter of workplace AI files to free or personal accounts, exposing sensitive data. NROC Security analyzed 280,000 AI interactions and found less than one in 20 uploads met effective usage standards, indicating a widespread leakage risk. Teams should enforce enterprise AI policies, restrict uploads to vetted platforms, and monitor interactions to prevent accidental data exposure.]]></description>
+      <pubDate>Mon, 21 Dec 2026 05:00:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Rolex Australia Reports Data Breach, Warns of Phishing</title>
+      <link>https://secubuzz.com/news/rolex-australia-reports-data-breach-warns-of-phish-7da2adae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rolex-australia-reports-data-breach-warns-of-phish-7da2adae</guid>
+      <description><![CDATA[Rolex Australia announced that an unknown third party accessed Rolex SA systems, extracting personal data including names, phone numbers, addresses, and emails. No passwords or banking data were reported compromised, but the breach could facilitate targeted phishing against affected customers. Customers should monitor accounts, change passwords, and watch for suspicious messages while Rolex investigates the incident.]]></description>
+      <pubDate>Mon, 21 Dec 2026 04:15:02 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/rolex-australia-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Keycloak Authentication Bypass Exploited for Account Hijack</title>
       <link>https://secubuzz.com/news/keycloak-authentication-bypass-exploited-for-accou-2d9373b2</link>
@@ -17,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>GPT-6.3 Astra Claims BitLocker Unlock Without Key</title>
+      <link>https://secubuzz.com/news/gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d</guid>
+      <description><![CDATA[A report claims GPT-6.3 Astra can unlock a BitLocker-protected ASUS laptop without the recovery key by resetting the BIOS. The claim lacks disclosed technical details and does not show the tool exploits a Microsoft encryption flaw or a zero-day vulnerability. Until verification or a patch is released, teams should treat the claim as unverified and keep standard BitLocker protections.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:46:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>GitHub AI Scan Flags Weak Cryptography by Default</title>
       <link>https://secubuzz.com/news/github-ai-scan-flags-weak-cryptography-by-default-71c533b8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/github-ai-scan-flags-weak-cryptography-by-default-71c533b8</guid>
@@ -24,6 +87,24 @@
       <pubDate>Mon, 21 Dec 2026 03:34:26 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important Update for GStreamer1-Plugins-Good</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-update-for-gstreamer1-p-f4079a15</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-update-for-gstreamer1-p-f4079a15</guid>
+      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-good on RHEL 9.8, fixing vulnerabilities that could allow remote code execution. The advisory rates the update as Important, with CVSS scores up to 8.5 for the referenced CVEs, indicating high-severity flaws exploitable without authentication. Red Hat recommends applying the patch via standard RHEL update channels; no workarounds are needed.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:31:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119845">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Cockpit Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-cockpit-security-update-94690d38</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-cockpit-security-update-94690d38</guid>
+      <description><![CDATA[Red Hat released an Important security update for cockpit on RHEL 10.0 Extended Update Support, addressing vulnerabilities identified in the product. The update carries a CVSS base score, with each vulnerability linked to a CVE reference in the advisory’s references section. Security teams should apply the cockpit update promptly to mitigate the identified risks and maintain system integrity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:14:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119851">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases gstreamer1-plugins-bad-free Security Patch</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[An update for php is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Sat, 19 Dec 2026 02:27:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119021">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Mitel Flaws Exploited; CVE-2026-146888 Patch Urgent</title>
-      <link>https://secubuzz.com/news/mitel-flaws-exploited-cve-2026-146888-patch-urgent-ab599a04</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mitel-flaws-exploited-cve-2026-146888-patch-urgent-ab599a04</guid>
-      <description><![CDATA[Mitel confirmed active exploitation of eight MiCollab and MiVB SVI flaws, with CVSS scores reaching 9.9, identified under MISA-2026-0015. The associated CVE-2026-146888 indicates a use-after-free or type-confusion vulnerability that could allow remote code execution if exploited. Users should upgrade to Mitel 10.3 HF1 or R2.1.0.]]></description>
-      <pubDate>Sat, 19 Dec 2026 00:35:35 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/mitel-misa-2026-0015-8-exploited-micollab-mivb-flaws">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Barracuda ESG CVE Enables Root Access and Log Deletion</title>
-      <link>https://secubuzz.com/news/barracuda-esg-cve-enables-root-access-and-log-dele-6981479f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/barracuda-esg-cve-enables-root-access-and-log-dele-6981479f</guid>
-      <description><![CDATA[Barracuda confirmed active exploitation of ESG flaw CVE-2026-151754 (CVSS 9.2), delivering root access and log deletion, while a critical Cisco edge firewall RCE was also observed. The CVE exploits a privilege-escalation flaw in ESG’s web interface, enabling arbitrary system commands. Apply the latest Barracuda ESG patch and Cisco firmware update, and enforce strict logging of privileged actions.]]></description>
-      <pubDate>Fri, 18 Dec 2026 23:20:25 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>JWS Operator v2.3.5 Released for OpenShift</title>
-      <link>https://secubuzz.com/news/jws-operator-v2-3-5-released-for-openshift-28d1a26d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jws-operator-v2-3-5-released-for-openshift-28d1a26d</guid>
-      <description><![CDATA[Red Hat Security Advisory RHSA-2026:118609 announces the availability of the jboss-webserver/jws-rhel9-operator:2.3.5 container image for OpenShift. The update includes security fixes and performance improvements, ensuring compatibility with the latest OpenShift releases. Users should pull the new image and redeploy their JWS Operator to benefit from the enhancements in their production clusters.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:59:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118609">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Quest Diagnostics Breach Exposes 2.45M Patient Records</title>
-      <link>https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893</guid>
-      <description><![CDATA[Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:41:27 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP</title>
-      <link>https://secubuzz.com/news/cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f</guid>
-      <description><![CDATA[Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:22:05 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AWS FreeRTOS-Plus-TCP CVEs Threaten Network Stability</title>
-      <link>https://secubuzz.com/news/aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703</guid>
-      <description><![CDATA[AWS Security Bulletin reports three CVE-2026-154233, CVE-2026-154234, and CVE-2026-154235 affecting FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. CVE-2026-154233 allows a remote unauthenticated actor to corrupt heap memory adjacent to a network buffer via crafted IPv6 TCP segments, potentially halting the device’s networking task. AWS recommends upgrading to the latest FreeRTOS-Plus-TCP release or applying the vendor-issued patch to restore normal operation.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:21:56 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)</title>
-      <link>https://secubuzz.com/news/issue-with-aws-lambda-deploy-github-action-credent-5661e347</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/issue-with-aws-lambda-deploy-github-action-credent-5661e347</guid>
-      <description><![CDATA[Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:21:48 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)</title>
-      <link>https://secubuzz.com/news/issue-with-deep-java-library-djl-model-loading-and-05fbf003</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/issue-with-deep-java-library-djl-model-loading-and-05fbf003</guid>
-      <description><![CDATA[Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:21:35 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Acronis Backup Plugin Vulnerabilities Exploited on Linux Servers; CISA Adds to KEV List</title>
-      <link>https://secubuzz.com/news/acronis-backup-plugin-vulnerabilities-exploited-on-9f4c4651</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-plugin-vulnerabilities-exploited-on-9f4c4651</guid>
-      <description><![CDATA[Acronis Backup plugin for cPanel and WHM on Linux servers suffered two high-severity vulnerabilities that were actively exploited, enabling unauthenticated remote code execution. The flaws stem from improper input handling, allowing attackers to gain root privileges and compromise server integrity. CISA added the incidents to its KEV list and urged administrators to apply December patches and harden configurations.]]></description>
-      <pubDate>Fri, 18 Dec 2026 22:10:15 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits">CyberNews AI</source>
       <category>Vulnerability</category>
     </item>
   </channel>

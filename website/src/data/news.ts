@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-postgresql-odbc-security-patch-18afd804",
+    "title": "Red Hat Issues PostgreSQL-ODBC Security Patch",
+    "summary": "Red Hat released a security update for the postgresql-odbc driver on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution via malformed ODBC strings. The update addresses several CVE-linked flaws, each rated with a CVSS base score, though no active exploitation has been reported.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119888",
+    "publishedAt": "2026-12-21T06:12:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-postgresql-odbc-security-patch",
+      "article-18afd804",
+      "18afd804",
+      "red-hat-issues-postgresql-odbc-security-patch-2ef2bb"
+    ]
+  },
+  {
+    "slug": "gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d",
+    "title": "GPUScope Reveals Cross-Tab GPU Side-Channel Leak",
+    "summary": "Researchers unveiled GPUScope, a JavaScript side-channel that lets a page deduce other tabs’ content by monitoring shared GPU activity. The attack leverages cross-tab GPU resource sharing, allowing identification of visited sites or videos without elevated privileges. Google, Mozilla, and Apple acknowledged the issue and are prioritizing other fixes, but users should update browsers and consider disabling GPU acceleration.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+    "publishedAt": "2026-12-21T06:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gpuscope-reveals-cross-tab-gpu-side-channel-leak",
+      "article-7d6efb3d",
+      "7d6efb3d",
+      "gpuscope-reveals-cross-tab-gpu-side-channel-leak-929924"
+    ]
+  },
+  {
+    "slug": "real-account-hijacking-surpasses-synthetic-identit-74f5b5e5",
+    "title": "Real Account Hijacking Surpasses Synthetic Identity Fraud",
+    "summary": "Fraudsters are increasingly breaking into real customers’ accounts or persuading owners to transfer money, per a recent Alloy Harris Poll. The poll surveyed 508 decision-makers across banks, credit unions and fintechs, ranking account hijacking as the top fraud type, while synthetic identity fraud fell to fifth. These results imply institutions should reinforce authentication and monitoring to stop real account takeover.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+    "publishedAt": "2026-12-21T05:30:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "real-account-hijacking-surpasses-synthetic-identit",
+      "article-74f5b5e5",
+      "74f5b5e5",
+      "real-account-hijacking-surpasses-synthetic-identit-64cbbf",
+      "real-account-hijacking-surpasses-synthetic-identity-fraud"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-grub2-security-patch-d6e9f098",
+    "title": "Red Hat Issues Grub2 Security Patch",
+    "summary": "Red Hat released a security update for the GRUB2 bootloader on RHEL 10, addressing multiple vulnerabilities that could allow privilege escalation during system boot. The fixes cover several CVE-linked flaws, each assigned a CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately to prevent potential boot-time compromise and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119878",
+    "publishedAt": "2026-12-21T05:29:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-grub2-security-patch",
+      "article-d6e9f098",
+      "d6e9f098",
+      "red-hat-issues-grub2-security-patch-2ef2bb"
+    ]
+  },
+  {
+    "slug": "sensitive-data-appears-in-workplace-ai-prompts-a311aba6",
+    "title": "Sensitive Data Appears in Workplace AI Prompts",
+    "summary": "Employees upload a quarter of workplace AI files to free or personal accounts, exposing sensitive data. NROC Security analyzed 280,000 AI interactions and found less than one in 20 uploads met effective usage standards, indicating a widespread leakage risk. Teams should enforce enterprise AI policies, restrict uploads to vetted platforms, and monitor interactions to prevent accidental data exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+    "publishedAt": "2026-12-21T05:00:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sensitive-data-appears-in-workplace-ai-prompts",
+      "article-a311aba6",
+      "a311aba6",
+      "sensitive-data-appears-in-workplace-ai-prompts-5a98b2"
+    ]
+  },
+  {
+    "slug": "rolex-australia-reports-data-breach-warns-of-phish-7da2adae",
+    "title": "Rolex Australia Reports Data Breach, Warns of Phishing",
+    "summary": "Rolex Australia announced that an unknown third party accessed Rolex SA systems, extracting personal data including names, phone numbers, addresses, and emails. No passwords or banking data were reported compromised, but the breach could facilitate targeted phishing against affected customers. Customers should monitor accounts, change passwords, and watch for suspicious messages while Rolex investigates the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+    "publishedAt": "2026-12-21T04:15:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rolex-australia-reports-data-breach-warns-of-phish",
+      "article-7da2adae",
+      "7da2adae",
+      "rolex-australia-reports-data-breach-warns-of-phish-3da75c",
+      "rolex-australia-reports-data-breach-warns-of-phishing"
+    ]
+  },
+  {
     "slug": "keycloak-authentication-bypass-exploited-for-accou-2d9373b2",
     "title": "Keycloak Authentication Bypass Exploited for Account Hijack",
     "summary": "A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.",
@@ -30,6 +140,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d",
+    "title": "GPT-6.3 Astra Claims BitLocker Unlock Without Key",
+    "summary": "A report claims GPT-6.3 Astra can unlock a BitLocker-protected ASUS laptop without the recovery key by resetting the BIOS. The claim lacks disclosed technical details and does not show the tool exploits a Microsoft encryption flaw or a zero-day vulnerability. Until verification or a patch is released, teams should treat the claim as unverified and keep standard BitLocker protections.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/",
+    "publishedAt": "2026-12-21T03:46:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gpt-6-3-astra-claims-bitlocker-unlock-without-key",
+      "article-d2d4497d",
+      "d2d4497d",
+      "gpt-6-3-astra-claims-bitlocker-unlock-without-key-1990dd"
+    ]
+  },
+  {
     "slug": "github-ai-scan-flags-weak-cryptography-by-default-71c533b8",
     "title": "GitHub AI Scan Flags Weak Cryptography by Default",
     "summary": "GitHub has enabled AI Scan to flag weak and classical cryptography by default in repositories that already use the feature. Each alert identifies the code or configuration, explains the vulnerability reason, and recommends remediation actions. A search across repositories lists algorithm occurrences, but does not determine if the code employs them for secure connections or signatures.",
@@ -45,6 +173,43 @@ export const news: NewsBrief[] = [
       "article-71c533b8",
       "71c533b8",
       "github-ai-scan-flags-weak-cryptography-by-default-53932b"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-update-for-gstreamer1-p-f4079a15",
+    "title": "Red Hat Releases Important Update for GStreamer1-Plugins-Good",
+    "summary": "Red Hat released a security update for gstreamer1-plugins-good on RHEL 9.8, fixing vulnerabilities that could allow remote code execution. The advisory rates the update as Important, with CVSS scores up to 8.5 for the referenced CVEs, indicating high-severity flaws exploitable without authentication. Red Hat recommends applying the patch via standard RHEL update channels; no workarounds are needed.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119845",
+    "publishedAt": "2026-12-21T03:31:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-update-for-gstreamer1-p",
+      "article-f4079a15",
+      "f4079a15",
+      "red-hat-releases-important-update-for-gstreamer1-p-2ef2bb",
+      "red-hat-releases-important-update-for-gstreamer1-plugins-goo"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-cockpit-security-update-94690d38",
+    "title": "Red Hat Issues Important Cockpit Security Update",
+    "summary": "Red Hat released an Important security update for cockpit on RHEL 10.0 Extended Update Support, addressing vulnerabilities identified in the product. The update carries a CVSS base score, with each vulnerability linked to a CVE reference in the advisory’s references section. Security teams should apply the cockpit update promptly to mitigate the identified risks and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119851",
+    "publishedAt": "2026-12-21T03:14:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-cockpit-security-update",
+      "article-94690d38",
+      "94690d38",
+      "red-hat-issues-important-cockpit-security-update-2ef2bb"
     ]
   },
   {
@@ -9581,173 +9746,6 @@ export const news: NewsBrief[] = [
       "article-ab729059",
       "ab729059",
       "chrome-early-stable-update-released-for-desktop-4f14fd"
-    ]
-  },
-  {
-    "slug": "cisco-discloses-actively-exploited-cvss-10-0-vpn-r-b44da8bb",
-    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-    "publishedAt": "2026-12-16T18:49:03.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-discloses-actively-exploited-cvss-10-0-vpn-r",
-      "article-b44da8bb",
-      "b44da8bb",
-      "cisco-discloses-actively-exploited-cvss-10-0-vpn-r-2aeeb9",
-      "cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in"
-    ]
-  },
-  {
-    "slug": "usn-9854-1-rrdtool-vulnerability-871d1bd8",
-    "title": "USN-9854-1: RRDtool vulnerability",
-    "summary": "It was discovered that RRDtool's rrdcached daemon did not properly validate the size of CREATE requests. A local attacker with access to a rrdcached socket could possibly use this issue to cause rrdcached to crash, resulting in a denial of service, or execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9854-1",
-    "publishedAt": "2026-12-16T18:33:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9854-1-rrdtool-vulnerability",
-      "article-871d1bd8",
-      "871d1bd8",
-      "usn-9854-1-rrdtool-vulnerability-7e16aa"
-    ]
-  },
-  {
-    "slug": "socket-names-rhys-arkins-as-product-head-54b3cc85",
-    "title": "Socket Names Rhys Arkins as Product Head",
-    "summary": "Socket announced the hiring of Rhys Arkins, creator of Renovate, as its new Head of Product. The move signals a focus on autonomous remediation and AI-driven dependency management, though no specific vulnerability is addressed. No security patches or mitigations are required; the announcement reflects a strategic shift in product development.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/rhys-arkins-joins-socket",
-    "publishedAt": "2026-12-16T18:18:14.970Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-names-rhys-arkins-as-product-head",
-      "article-54b3cc85",
-      "54b3cc85",
-      "socket-names-rhys-arkins-as-product-head-372caf"
-    ]
-  },
-  {
-    "slug": "oracle-database-pre-auth-rce-exposes-system-privil-264a3d58",
-    "title": "Oracle Database Pre-Auth RCE Exposes System Privileges",
-    "summary": "A 24-year-old Oracle Database flaw, dubbed Oracle24Shell, permits remote attackers to execute arbitrary commands without authentication. The vulnerability resides in the default configuration, enabling system-level code execution and representing a critical pre-auth RCE that could be leveraged for full compromise. Oracle has issued a patch; administrators should apply the update immediately and verify default settings to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "publishedAt": "2026-12-16T18:15:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-database-pre-auth-rce-exposes-system-privil",
-      "article-264a3d58",
-      "264a3d58",
-      "oracle-database-pre-auth-rce-exposes-system-privil-51334c",
-      "oracle-database-pre-auth-rce-exposes-system-privileges"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-libreswan-update-for-rhel-8-32bc56d0",
-    "title": "Red Hat Recommends Libreswan Update for RHEL 8",
-    "summary": "Red Hat released a libreswan update for Enterprise Linux 8, fixing a moderate-severity flaw. The advisory, rated Moderate, does not list a CVE ID but warns of potential privilege escalation in the VPN service. Administrators should apply the RHSA-2026:117143 update and review libreswan settings to ensure secure operation regularly in production.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117143",
-    "publishedAt": "2026-12-16T18:13:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-libreswan-update-for-rhel-8",
-      "article-32bc56d0",
-      "32bc56d0",
-      "red-hat-recommends-libreswan-update-for-rhel-8-2ef1b8"
-    ]
-  },
-  {
-    "slug": "chrome-161-promoted-to-beta-channel-56808e71",
-    "title": "Chrome 161 Promoted to Beta Channel",
-    "summary": "Google Chrome promoted version 161.0.8219.4 to the Beta channel for Windows, macOS, and Linux, offering early access to new features. The update delivers performance and stability tweaks and introduces several new capabilities, with no security vulnerabilities reported. Users may switch to Beta via Chrome settings, file bugs on Chromium's tracker, or seek help on the community forum.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_01783658602.html",
-    "publishedAt": "2026-12-16T17:58:32.892Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-161-promoted-to-beta-channel",
-      "article-56808e71",
-      "56808e71",
-      "chrome-161-promoted-to-beta-channel-3207e0"
-    ]
-  },
-  {
-    "slug": "apple-december-2026-security-update-overview-62af21b3",
-    "title": "Apple December 2026 Security Update Overview",
-    "summary": "Apple released a December 2026 security update that addressed 347 distinct CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, and Xcode. The vulnerabilities span authentication, privilege escalation, and denial-of-service flaws, with no public exploit evidence or CVSS scores disclosed. Apple recommends installing the update immediately; NVD and CISA will assign scores later, but the patch mitigates all identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Zero Day Initiative",
-    "sourceUrl": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
-    "publishedAt": "2026-12-16T17:43:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-december-2026-security-update-overview",
-      "article-62af21b3",
-      "62af21b3",
-      "apple-december-2026-security-update-overview-4736c5"
-    ]
-  },
-  {
-    "slug": "5-9-million-sandbox-analyses-reveal-5-threat-trend-97b2c480",
-    "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
-    "summary": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
-    "publishedAt": "2026-12-16T17:40:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "5-9-million-sandbox-analyses-reveal-5-threat-trend",
-      "article-97b2c480",
-      "97b2c480",
-      "5-9-million-sandbox-analyses-reveal-5-threat-trend-42166c",
-      "5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-can"
-    ]
-  },
-  {
-    "slug": "using-evals-to-boost-github-copilot-effectiveness-62bac41a",
-    "title": "Using Evals to Boost GitHub Copilot Effectiveness",
-    "summary": "GitHub released a guide on leveraging evals to enhance the effectiveness of GitHub Copilot, targeting developers seeking improved code generation. The tutorial explains how to construct evaluation prompts, run automated tests, and analyze model outputs to iteratively refine Copilot’s suggestions. Developers can apply these evals within the GitHub Copilot Labs environment, enabling continuous performance monitoring without requiring code changes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "publishedAt": "2026-12-16T17:31:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "using-evals-to-boost-github-copilot-effectiveness",
-      "article-62bac41a",
-      "62bac41a",
-      "using-evals-to-boost-github-copilot-effectiveness-5ef5a8"
     ]
   }
 ];
