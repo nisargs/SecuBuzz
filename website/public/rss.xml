@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:46:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:45:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ChromeOS Dev Channel Updated to OS 16921.7.0</title>
+      <link>https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16921-7-0-fb6df5a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16921-7-0-fb6df5a9</guid>
+      <description><![CDATA[Google released a dev channel update for ChromeOS and ChromeOS Flex, bumping the OS to version 16921.7.0 and the browser to 161.0.8219.10. The update includes routine bug fixes and performance improvements, with no security advisories or critical patches disclosed.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:20:26 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01370688671.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Kernel-rt Update for RHEL 7 ELS</title>
+      <link>https://secubuzz.com/news/kernel-rt-update-for-rhel-7-els-be18b7fa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-rt-update-for-rhel-7-els-be18b7fa</guid>
+      <description><![CDATA[Red Hat issued a kernel-rt update for RHEL 7 ELS, fixing several kernel vulnerabilities. Each flaw has a CVSS base score, though no CVE IDs are disclosed, implying varied severity. The patch is available via standard RHEL update channels and should be applied promptly and immediately to mitigate all kernel-rt weaknesses.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:35:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120665">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Git 2.98 Enhances Push Performance and Alternates</title>
       <link>https://secubuzz.com/news/git-2-98-enhances-push-performance-and-alternates-6cc72351</link>
@@ -23,6 +41,15 @@
       <description><![CDATA[AI-backed attacks disrupted 17 state unemployment systems, prompting the U.S. Social Security Administration to suspend digital connections to state agencies. The incidents leveraged automated exploitation techniques to compromise system integrity, aiming to interfere with applicant identity verification processes. Administrators should isolate affected systems, apply vendor patches, and monitor for further intrusion attempts.]]></description>
       <pubDate>Mon, 21 Dec 2026 17:23:50 GMT</pubDate>
       <source url="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/">Check Point Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Ivanti Suspends Cloud ITSM After Security Incident</title>
+      <link>https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-security-incident-b5111a90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-security-incident-b5111a90</guid>
+      <description><![CDATA[Ivanti halted its cloud IT Service Management service on December 21 to contain an undisclosed security incident. The company issued a status page notice at 03:22 UTC, repeating containment updates throughout the day without specifying data access or restoration timelines. Security teams should monitor Ivanti’s communications, verify service availability, and assess potential impact on customer data before resuming operations.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:06:00 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -62,6 +89,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>ConnectWise Backup Agents Vulnerability</title>
+      <link>https://secubuzz.com/news/connectwise-backup-agents-vulnerability-2abe0127</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/connectwise-backup-agents-vulnerability-2abe0127</guid>
+      <description><![CDATA[ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:07:23 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>LastPass Alerts to Phishing Targeting Master Passwords</title>
       <link>https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</guid>
@@ -89,6 +125,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Kernel Update for RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-126b6fa9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-126b6fa9</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 EUS, addressing multiple kernel bugs and adding enhancements. The advisory states each vulnerability has a CVSS base score, but no CVE identifiers are provided, indicating a range of severities. Red Hat recommends installing the update through the standard RHEL update channels to mitigate all identified kernel flaws.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:45:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120511">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Coinbase data breach exposes customer KYC verification information</title>
       <link>https://secubuzz.com/news/coinbase-data-breach-exposes-customer-kyc-verifica-b9243535</link>
       <guid isPermaLink="true">https://secubuzz.com/news/coinbase-data-breach-exposes-customer-kyc-verifica-b9243535</guid>
@@ -96,6 +141,15 @@
       <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Kernel Update for RHEL 6 ELS Extension</title>
+      <link>https://secubuzz.com/news/kernel-update-for-rhel-6-els-extension-92407396</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-6-els-extension-92407396</guid>
+      <description><![CDATA[Red Hat issued a kernel security update for RHEL 6 ELS Extension, fixing several kernel vulnerabilities. Each flaw is assigned a CVSS base score, though no CVE IDs are listed, suggesting varying severity levels. The patch is available via standard RHEL update channels and should be applied promptly to mitigate all kernel weaknesses.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:19:44 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120564">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
@@ -132,6 +186,15 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <source url="https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Hackers Flood skills.sh With 4,000 Malicious AI Skills</title>
+      <link>https://secubuzz.com/news/hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df</guid>
+      <description><![CDATA[Hackers injected over 4,000 malicious AI skills into JFrog’s skills.sh repository, using the Hot leaderboard to promote infostealer add-ons. The attack exploits the open-source skill model, embedding credential-stealing payloads that harvest Windows usernames, passwords, and system data. Security teams should audit skills.sh, remove malicious entries, and apply JFrog’s monitoring controls to block future exploitation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:54:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/skills-sh-malicious-ai-skills/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Ubuntu Fixes Multiple jq Vulnerabilities</title>
@@ -393,69 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 12:02:10 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Schneier on Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Eurostar Confirms Customer Data Breach</title>
-      <link>https://secubuzz.com/news/eurostar-confirms-customer-data-breach-623766f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eurostar-confirms-customer-data-breach-623766f6</guid>
-      <description><![CDATA[Eurostar, operator of Western Europe's largest high-speed rail network, confirmed a data breach after attackers exfiltrated customer data. The breach affected an undisclosed number of customers, potentially exposing names, travel details, and contact information, though no financial theft was reported. Eurostar notified affected users and is collaborating with security teams to investigate the incident and enhance its data protection measures.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:38:02 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents</title>
-      <link>https://secubuzz.com/news/microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c</guid>
-      <description><![CDATA[Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:34:19 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OT Air Gaps No Longer Effective</title>
-      <link>https://secubuzz.com/news/ot-air-gaps-no-longer-effective-5761d143</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ot-air-gaps-no-longer-effective-5761d143</guid>
-      <description><![CDATA[Hollie Hennessy of Omdia argues that traditional air-gapping fails to secure operational technology environments. She attributes the erosion of OT defenses to AI-driven attacks, limited visibility, and slow identity-management adoption, which collectively widen attack surfaces. The article recommends modernizing OT security with enhanced monitoring, AI-enabled threat detection, and accelerated identity-management deployment.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:30:35 GMT</pubDate>
-      <source url="https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AuroraEx Distributes GhostBroker and DarkSwordBroker Malware</title>
-      <link>https://secubuzz.com/news/auroraex-distributes-ghostbroker-and-darkswordbrok-28e05011</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/auroraex-distributes-ghostbroker-and-darkswordbrok-28e05011</guid>
-      <description><![CDATA[AuroraEx, a fraudulent investment platform, distributes GhostBroker for Android and DarkSwordBroker for iOS, targeting over 150 crypto wallet apps. The malware abuses app permissions to root Android devices and gain privileged iOS access, potentially exfiltrating wallet credentials, though no confirmed exploitation reports exist. Users should block AuroraEx domains, update wallet apps, and monitor devices for unauthorized rooting or credential theft.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:30:25 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NIST, Chrome Set Earlier Post-Quantum Deadlines</title>
-      <link>https://secubuzz.com/news/nist-chrome-set-earlier-post-quantum-deadlines-342da32a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nist-chrome-set-earlier-post-quantum-deadlines-342da32a</guid>
-      <description><![CDATA[Post-quantum migration deadlines shift earlier as NIST and Chrome set new dates, with Chrome March 15 2027. Anthropic's theoretical quantum attack on ML-KEM and ML-DSA math does not compromise the standards, and NIST remains confident. Security teams should monitor NIST updates and plan migration before the new deadlines, ensuring compliance with updated cryptographic requirements globally.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:30:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Quantum CatDV Zero-Day Creates Unauthorized Admin Accounts</title>
-      <link>https://secubuzz.com/news/quantum-catdv-zero-day-creates-unauthorized-admin-c93b84cd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quantum-catdv-zero-day-creates-unauthorized-admin-c93b84cd</guid>
-      <description><![CDATA[A zero-day flaw in Quantum CatDV Server 10.8.0 enabled attackers to create hidden administrator accounts, granting full control over the media management system. The vulnerability stems from insufficient validation of privileged user creation requests, allowing unauthenticated account escalation and potential data exfiltration. Quantum recommends upgrading to version 10.8.1 or later and auditing existing accounts for unauthorized additions.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:29:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Tightens Driver Certification Rules</title>
-      <link>https://secubuzz.com/news/microsoft-tightens-driver-certification-rules-dd56824d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-tightens-driver-certification-rules-dd56824d</guid>
-      <description><![CDATA[Microsoft warned that untested Windows drivers bypassing certification are reaching consumer PCs via non-Windows Update channels. The flaw lets drivers that skip HLK tests and lack WHCP signing introduce malicious code, risking device integrity. Microsoft now mandates HLK testing and WHCP signing for all retail drivers from the second half of the year, urging users to verify signatures before installation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:27:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

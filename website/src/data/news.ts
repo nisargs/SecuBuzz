@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chromeos-dev-channel-updated-to-os-16921-7-0-fb6df5a9",
+    "title": "ChromeOS Dev Channel Updated to OS 16921.7.0",
+    "summary": "Google released a dev channel update for ChromeOS and ChromeOS Flex, bumping the OS to version 16921.7.0 and the browser to 161.0.8219.10. The update includes routine bug fixes and performance improvements, with no security advisories or critical patches disclosed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01370688671.html",
+    "publishedAt": "2026-12-21T18:20:26.253Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-dev-channel-updated-to-os-16921-7-0",
+      "article-fb6df5a9",
+      "fb6df5a9",
+      "chromeos-dev-channel-updated-to-os-16921-7-0-140bcd"
+    ]
+  },
+  {
+    "slug": "kernel-rt-update-for-rhel-7-els-be18b7fa",
+    "title": "Kernel-rt Update for RHEL 7 ELS",
+    "summary": "Red Hat issued a kernel-rt update for RHEL 7 ELS, fixing several kernel vulnerabilities. Each flaw has a CVSS base score, though no CVE IDs are disclosed, implying varied severity. The patch is available via standard RHEL update channels and should be applied promptly and immediately to mitigate all kernel-rt weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120665",
+    "publishedAt": "2026-12-21T17:35:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-rt-update-for-rhel-7-els",
+      "article-be18b7fa",
+      "be18b7fa",
+      "kernel-rt-update-for-rhel-7-els-2efcb4"
+    ]
+  },
+  {
     "slug": "git-2-98-enhances-push-performance-and-alternates-6cc72351",
     "title": "Git 2.98 Enhances Push Performance and Alternates",
     "summary": "Git 2.98 introduces performance enhancements for large repository pushes and improves object sharing via alternates. The update reduces transfer times and memory usage, benefiting teams managing extensive codebases, and includes minor bug fixes and documentation updates. Users should upgrade to Git 2.98 or later to leverage these efficiencies; no security patches are required.",
@@ -44,6 +80,24 @@ export const news: NewsBrief[] = [
       "article-0bf1711f",
       "0bf1711f",
       "ai-attacks-disrupt-17-state-unemployment-systems-60c478"
+    ]
+  },
+  {
+    "slug": "ivanti-suspends-cloud-itsm-after-security-incident-b5111a90",
+    "title": "Ivanti Suspends Cloud ITSM After Security Incident",
+    "summary": "Ivanti halted its cloud IT Service Management service on December 21 to contain an undisclosed security incident. The company issued a status page notice at 03:22 UTC, repeating containment updates throughout the day without specifying data access or restoration timelines. Security teams should monitor Ivanti’s communications, verify service availability, and assess potential impact on customer data before resuming operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
+    "publishedAt": "2026-12-21T17:06:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-suspends-cloud-itsm-after-security-incident",
+      "article-b5111a90",
+      "b5111a90",
+      "ivanti-suspends-cloud-itsm-after-security-incident-617553"
     ]
   },
   {
@@ -123,6 +177,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "connectwise-backup-agents-vulnerability-2abe0127",
+    "title": "ConnectWise Backup Agents Vulnerability",
+    "summary": "ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+    "publishedAt": "2026-12-21T16:07:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "connectwise-backup-agents-vulnerability",
+      "article-2abe0127",
+      "2abe0127",
+      "connectwise-backup-agents-vulnerability-28de59"
+    ]
+  },
+  {
     "slug": "lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b",
     "title": "LastPass Alerts to Phishing Targeting Master Passwords",
     "summary": "LastPass warned users of a phishing campaign that impersonates security notifications to steal master passwords and MFA codes. The attackers send deceptive messages that appear legitimate, tricking users into revealing credentials and bypassing multi-factor authentication. Users should verify email authenticity, enable email-based MFA, and report suspicious messages to LastPass support to mitigate risk.",
@@ -185,6 +257,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "kernel-update-for-rhel-10-2-eus-126b6fa9",
+    "title": "Kernel Update for RHEL 10.2 EUS",
+    "summary": "Red Hat released a kernel security update for RHEL 10.2 EUS, addressing multiple kernel bugs and adding enhancements. The advisory states each vulnerability has a CVSS base score, but no CVE identifiers are provided, indicating a range of severities. Red Hat recommends installing the update through the standard RHEL update channels to mitigate all identified kernel flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120511",
+    "publishedAt": "2026-12-21T15:45:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-10-2-eus",
+      "article-126b6fa9",
+      "126b6fa9",
+      "kernel-update-for-rhel-10-2-eus-2efcaf"
+    ]
+  },
+  {
     "slug": "coinbase-data-breach-exposes-customer-kyc-verifica-b9243535",
     "title": "Coinbase data breach exposes customer KYC verification information",
     "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
@@ -201,6 +291,24 @@ export const news: NewsBrief[] = [
       "b9243535",
       "coinbase-data-breach-exposes-customer-kyc-verifica-184e0d",
       "coinbase-data-breach-exposes-customer-kyc-verification-infor"
+    ]
+  },
+  {
+    "slug": "kernel-update-for-rhel-6-els-extension-92407396",
+    "title": "Kernel Update for RHEL 6 ELS Extension",
+    "summary": "Red Hat issued a kernel security update for RHEL 6 ELS Extension, fixing several kernel vulnerabilities. Each flaw is assigned a CVSS base score, though no CVE IDs are listed, suggesting varying severity levels. The patch is available via standard RHEL update channels and should be applied promptly to mitigate all kernel weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120564",
+    "publishedAt": "2026-12-21T15:19:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-6-els-extension",
+      "article-92407396",
+      "92407396",
+      "kernel-update-for-rhel-6-els-extension-2efcb0"
     ]
   },
   {
@@ -276,6 +384,25 @@ export const news: NewsBrief[] = [
       "9459d98a",
       "libyan-telecom-targeted-government-services-disrup-6c0244",
       "libyan-telecom-targeted-government-services-disrupted"
+    ]
+  },
+  {
+    "slug": "hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df",
+    "title": "Hackers Flood skills.sh With 4,000 Malicious AI Skills",
+    "summary": "Hackers injected over 4,000 malicious AI skills into JFrog’s skills.sh repository, using the Hot leaderboard to promote infostealer add-ons. The attack exploits the open-source skill model, embedding credential-stealing payloads that harvest Windows usernames, passwords, and system data. Security teams should audit skills.sh, remove malicious entries, and apply JFrog’s monitoring controls to block future exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
+    "publishedAt": "2026-12-21T14:54:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-flood-skills-sh-with-4-000-malicious-ai-sk",
+      "article-b9daf6df",
+      "b9daf6df",
+      "hackers-flood-skills-sh-with-4-000-malicious-ai-sk-52cef0",
+      "hackers-flood-skills-sh-with-4-000-malicious-ai-skills"
     ]
   },
   {
@@ -1139,6 +1266,25 @@ export const news: NewsBrief[] = [
       "3f133499",
       "open-source-firewall-rankings-for-2027-highlight-t-54bcc7",
       "open-source-firewall-rankings-for-2027-highlight-transparenc"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-microshift-4-20-50-security-updat-113ab33a",
+    "title": "Red Hat Releases MicroShift 4.20.50 Security Update",
+    "summary": "Red Hat released a security update for its MicroShift 4.20.50 build, addressing multiple vulnerabilities that could allow privilege escalation or code execution. The update carries an Important impact rating, with CVSS base scores available for each CVE referenced in the advisory’s links.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114143",
+    "publishedAt": "2026-12-21T09:58:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-microshift-4-20-50-security-updat",
+      "article-113ab33a",
+      "113ab33a",
+      "red-hat-releases-microshift-4-20-50-security-updat-2ef05b",
+      "red-hat-releases-microshift-4-20-50-security-update"
     ]
   },
   {
@@ -9511,168 +9657,6 @@ export const news: NewsBrief[] = [
       "115fbae5",
       "windows-reinstall-may-resolve-december-update-fail-7e72fa",
       "windows-reinstall-may-resolve-december-update-failure"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-redis-6-40981c27",
-    "title": "Red Hat Issues Important Update for redis:6",
-    "summary": "Red Hat released a security update for redis:6 on RHEL8, fixing vulnerabilities that could let attackers exploit the in-memory store. The update references CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:6 exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117913",
-    "publishedAt": "2026-12-17T12:09:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-redis-6",
-      "article-40981c27",
-      "40981c27",
-      "red-hat-issues-important-update-for-redis-6-2ef1d5"
-    ]
-  },
-  {
-    "slug": "new-cryptanalytic-attack-improves-ecc-breaking-c5f46833",
-    "title": "New Cryptanalytic Attack Improves ECC Breaking",
-    "summary": "Researchers published improved cryptanalytic results against elliptic curve cryptography, reducing attack complexity below previous bounds. The new method lowers the constant factor from sqrt(12) to 2, theoretically threatening P-256 and secp256k1 but remains impractical due to hidden large constants. No immediate exploitation risk exists; organizations should monitor cryptographic standardization updates and prepare for potential algorithm migration.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-    "publishedAt": "2026-12-17T12:06:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-cryptanalytic-attack-improves-ecc-breaking",
-      "article-c5f46833",
-      "c5f46833",
-      "new-cryptanalytic-attack-improves-ecc-breaking-43f742"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-redis-7-3d7a3da5",
-    "title": "Red Hat Issues Important Update for redis:7",
-    "summary": "Red Hat released a security update for redis:7 on RHEL9, fixing vulnerabilities that could let attackers exploit the in-memory store. The update cites CVE IDs and CVSS scores, but no public exploit is known, indicating remote code execution or privilege escalation risks. Apply the patch immediately following Red Hat’s guidance to mitigate potential redis:7 exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117914",
-    "publishedAt": "2026-12-17T12:03:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-redis-7",
-      "article-3d7a3da5",
-      "3d7a3da5",
-      "red-hat-issues-important-update-for-redis-7-2ef1d5"
-    ]
-  },
-  {
-    "slug": "lpd-max-lpd-503-vulnerability-exposes-network-conf-a2936a0c",
-    "title": "LPD-MAX LPD-503 Vulnerability Exposes Network Configurations",
-    "summary": "An unauthenticated attacker can view and modify LPD-MAX LPD-503 device network and Modbus settings via unprotected web interfaces. The flaw, identified as CVE-2026-123793, carries a CVSS score of 9.8 and lacks any vendor patch, exposing manufacturing and chemical infrastructure worldwide. CISA has issued a warning; operators must disable web interfaces or apply custom workarounds until a vendor fix is released.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-123793"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "lpd-max-lpd-503-vulnerability-exposes-network-conf",
-      "article-a2936a0c",
-      "a2936a0c",
-      "lpd-max-lpd-503-vulnerability-exposes-network-conf-4184a0",
-      "lpd-max-lpd-503-vulnerability-exposes-network-configurations"
-    ]
-  },
-  {
-    "slug": "tycon-systems-tpdin-sc48-20-6ea018a9",
-    "title": "Tycon Systems TPDIN-SC48-20",
-    "summary": "Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-149932",
-      "CVE-2026-149933",
-      "CVE-2026-149934",
-      "CVE-2026-149935",
-      "CVE-2026-149936",
-      "CVE-2026-149937"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "tycon-systems-tpdin-sc48-20",
-      "article-6ea018a9",
-      "6ea018a9",
-      "tycon-systems-tpdin-sc48-20-4184a0"
-    ]
-  },
-  {
-    "slug": "netis-systems-mw5360-ae691b23",
-    "title": "Netis Systems MW5360",
-    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality. The flaw is tracked as CVE-2026-144285.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-144285"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "netis-systems-mw5360",
-      "article-ae691b23",
-      "ae691b23",
-      "netis-systems-mw5360-4184a0"
-    ]
-  },
-  {
-    "slug": "crebri-erp-password-reset-exploit-enables-account-8d43b4af",
-    "title": "Crebri ERP Password Reset Exploit Enables Account Takeover",
-    "summary": "A vulnerability in Crebri Technologies ERP allows unauthenticated attackers to take over user accounts via weak password recovery. The flaw, CVE-2026-147536, permits attackers to access any user’s password reset token, enabling account takeover; CVSS 9.8 signals severe risk. No vendor patch is available; organizations should disable password reset functionality or enforce multi-factor authentication until a fix is released.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-147536"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "crebri-erp-password-reset-exploit-enables-account",
-      "article-8d43b4af",
-      "8d43b4af",
-      "crebri-erp-password-reset-exploit-enables-account-4184a0",
-      "crebri-erp-password-reset-exploit-enables-account-takeover"
-    ]
-  },
-  {
-    "slug": "tozed-router-os-command-injection-enables-remote-c-726b3b47",
-    "title": "Tozed Router OS Command Injection Enables Remote Code Execution",
-    "summary": "Tozed Kangwei ZLT X300 5G CPE routers contain an OS command injection flaw in the TR-069/CWMP client daemon. CVE-2026-147761 lets attackers using a rogue LTE base station inject unsanitized parameters, enabling code execution; CVSS 8.8 signals high risk. No patch exists; operators should block TR-069 or apply firmware updates once a fix is released.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-147761"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "tozed-router-os-command-injection-enables-remote-c",
-      "article-726b3b47",
-      "726b3b47",
-      "tozed-router-os-command-injection-enables-remote-c-4184a0",
-      "tozed-router-os-command-injection-enables-remote-code-execut"
     ]
   }
 ];
