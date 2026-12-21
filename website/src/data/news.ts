@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-kernel-update-for-rhel-8-6-e7611c37",
+    "title": "Red Hat Releases Kernel Update for RHEL 8.6",
+    "summary": "Red Hat issued a kernel security update for Red Enterprise Linux 8.6 Advanced Mission Critical and Extended Update Support Long-Life Add-On platforms. The update addresses multiple kernel vulnerabilities rated as Important, with CVSS base scores available via CVE links in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119993",
+    "publishedAt": "2026-12-21T07:37:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-update-for-rhel-8-6",
+      "article-e7611c37",
+      "e7611c37",
+      "red-hat-releases-kernel-update-for-rhel-8-6-2ef2bf"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-4-97d2d3c9",
+    "title": "Red Hat Issues Kernel Update for RHEL 8.4",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 8.4 Advanced Mission Critical and Extended Update Support Long-Life Add-On editions. The advisory lists several kernel flaws rated as Important, with CVSS base scores linked to CVE references for detailed severity. Applying the patch is recommended to prevent exploitation of the identified vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119951",
+    "publishedAt": "2026-12-21T07:32:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8-4",
+      "article-97d2d3c9",
+      "97d2d3c9",
+      "red-hat-issues-kernel-update-for-rhel-8-4-2ef2bf"
+    ]
+  },
+  {
+    "slug": "detecting-compromised-ai-agents-ae308e59",
+    "title": "Detecting Compromised AI Agents",
+    "summary": "Akto CEO Ankita Gupta explains how teams can spot attacks by compromised AI agents that appear normal. She notes that human habits disappear, dwell time alone is insufficient, and logs must capture agent identity and system changes. Practitioners should enforce unique identities per agent, monitor detailed logs, and map actions to affected systems to detect malicious activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+    "publishedAt": "2026-12-21T07:00:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "detecting-compromised-ai-agents",
+      "article-ae308e59",
+      "ae308e59",
+      "detecting-compromised-ai-agents-4bd1d9"
+    ]
+  },
+  {
+    "slug": "redamon-ai-powered-pen-testing-framework-5dbc3698",
+    "title": "RedAmon AI-Powered Pen Testing Framework",
+    "summary": "RedAmon is an open-source AI-driven penetration testing framework that automatically identifies weaknesses, attempts exploitation, and suggests remediation code. The tool is distributed under the MIT license, runs in Docker containers, and allows users to select local AI models for scanning. Security teams can deploy RedAmon to automate vulnerability discovery and generate patch recommendations without manual analysis.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+    "publishedAt": "2026-12-21T06:30:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redamon-ai-powered-pen-testing-framework",
+      "article-5dbc3698",
+      "5dbc3698",
+      "redamon-ai-powered-pen-testing-framework-6d285d"
+    ]
+  },
+  {
     "slug": "red-hat-issues-postgresql-odbc-security-patch-18afd804",
     "title": "Red Hat Issues PostgreSQL-ODBC Security Patch",
     "summary": "Red Hat released a security update for the postgresql-odbc driver on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution via malformed ODBC strings. The update addresses several CVE-linked flaws, each rated with a CVSS base score, though no active exploitation has been reported.",
@@ -155,6 +227,43 @@ export const news: NewsBrief[] = [
       "article-d2d4497d",
       "d2d4497d",
       "gpt-6-3-astra-claims-bitlocker-unlock-without-key-1990dd"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gdm-security-update-621074ef",
+    "title": "Red Hat Issues GDM Security Update",
+    "summary": "Red Enterprise Linux 9.6 Extended Update Support users face vulnerabilities in gdm, potentially enabling unauthorized graphical session access. The flaws involve improper privilege checks in gdm's session handling, with CVSS scores up to 7.2, but no confirmed exploitation. Red Hat released a patch; administrators should apply it promptly or upgrade to the latest gdm version.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119861",
+    "publishedAt": "2026-12-21T03:40:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-security-update",
+      "article-621074ef",
+      "621074ef",
+      "red-hat-issues-gdm-security-update-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-gstreamer1-bad-free-vulnerabilitie-3d995f4f",
+    "title": "Red Hat Patches Gstreamer1-Bad-Free Vulnerabilities",
+    "summary": "Red Enterprise Linux 9.2 Update Services for SAP Solutions users face vulnerabilities in gstreamer1-plugins-bad-free, exposing media handling components to exploitation. The flaws arise from improper input validation, with CVSS scores up to 7.5, indicating high-severity risks but no confirmed in-the-wild exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119839",
+    "publishedAt": "2026-12-21T03:37:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-gstreamer1-bad-free-vulnerabilitie",
+      "article-3d995f4f",
+      "3d995f4f",
+      "red-hat-patches-gstreamer1-bad-free-vulnerabilitie-2ef2bb",
+      "red-hat-patches-gstreamer1-bad-free-vulnerabilities"
     ]
   },
   {
@@ -9632,120 +9741,6 @@ export const news: NewsBrief[] = [
       "92e2ec99",
       "new-linux-dirty-wrap-exploit-lets-unprivileged-use-4545ac",
       "new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-ro"
-    ]
-  },
-  {
-    "slug": "cve-2026-152905-incomplete-list-of-approval-requir-9f02d4e9",
-    "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
-    "summary": "Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
-    "publishedAt": "2026-12-16T19:17:15.000Z",
-    "cves": [
-      "CVE-2026-152905"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-152905-incomplete-list-of-approval-requir",
-      "article-9f02d4e9",
-      "9f02d4e9",
-      "cve-2026-152905-incomplete-list-of-approval-requir-1552ee",
-      "cve-2026-152905-incomplete-list-of-approval-required-options"
-    ]
-  },
-  {
-    "slug": "chrome-for-android-update-58fe68b6",
-    "title": "Chrome for Android Update",
-    "summary": "We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html",
-    "publishedAt": "2026-12-16T19:12:47.420Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-for-android-update",
-      "article-58fe68b6",
-      "58fe68b6",
-      "chrome-for-android-update-632431"
-    ]
-  },
-  {
-    "slug": "f5-releases-multiple-product-security-updates-1f75bc13",
-    "title": "F5 Releases Multiple Product Security Updates",
-    "summary": "F5 Networks released advisory AV26-461, updating BIG-IP and Next CNF modules to fix multiple security issues. The patch set covers versions of BIG-IP APM, Advanced WAF/ASM, DDoS Hybrid Defender, Next CNF, and Next SPK, but no CVE IDs are listed. Administrators should install the latest firmware releases and verify configuration settings to mitigate potential vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
-    "publishedAt": "2026-12-16T19:09:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "f5-releases-multiple-product-security-updates",
-      "article-1f75bc13",
-      "1f75bc13",
-      "f5-releases-multiple-product-security-updates-610e90"
-    ]
-  },
-  {
-    "slug": "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-8cfcd189",
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. The vulnerability is tracked as CVE-2026-131524.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "publishedAt": "2026-12-16T19:04:36.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw",
-      "article-8cfcd189",
-      "8cfcd189",
-      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-624a34",
-      "cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-"
-    ]
-  },
-  {
-    "slug": "states-sue-ai-firms-to-halt-new-model-development-d68248f9",
-    "title": "States Sue AI Firms to Halt New Model Development",
-    "summary": "Rhode Island, New Mexico, Kentucky, and New Mexico attorneys general filed a 110-page lawsuit accusing OpenAI and Anthropic of ignoring executive warnings about AI dangers. The suit aims to stop the firms from developing new AI models, citing risks to public safety and national security. No regulatory action is pending, but the case could shape future AI oversight.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-    "publishedAt": "2026-12-16T18:54:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "states-sue-ai-firms-to-halt-new-model-development",
-      "article-d68248f9",
-      "d68248f9",
-      "states-sue-ai-firms-to-halt-new-model-development-29b182"
-    ]
-  },
-  {
-    "slug": "chrome-early-stable-update-released-for-desktop-ab729059",
-    "title": "Chrome Early Stable Update Released for Desktop",
-    "summary": "Google Chrome released an early stable update, version 160.0.8195.44/.45, for Windows and Mac desktop users in globally. The update contains routine changes and does not address any known security for vulnerability. Chrome users may switch release channels or report issues via the bug tracker; no immediate action required now today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html",
-    "publishedAt": "2026-12-16T18:51:41.946Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-early-stable-update-released-for-desktop",
-      "article-ab729059",
-      "ab729059",
-      "chrome-early-stable-update-released-for-desktop-4f14fd"
     ]
   }
 ];
