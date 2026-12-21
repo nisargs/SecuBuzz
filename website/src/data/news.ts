@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "meta-introduces-interests-data-sharing-feature-bd2aebec",
+    "title": "Meta Introduces 'Interests' Data Sharing Feature",
+    "summary": "Meta introduces 'Interests' connector enabling Muse to share user interests with Meta apps. This data sharing expands advertising targeting, potentially exposing Muse conversation content to Instagram and Facebook, with default on for new users and hidden controls. Users should review privacy settings and disable 'Interests' to limit data sharing; Meta provides optional toggle.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "publishedAt": "2026-12-21T12:02:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-introduces-interests-data-sharing-feature",
+      "article-bd2aebec",
+      "bd2aebec",
+      "meta-introduces-interests-data-sharing-feature-570f6c"
+    ]
+  },
+  {
     "slug": "eurostar-confirms-customer-data-breach-623766f6",
     "title": "Eurostar Confirms Customer Data Breach",
     "summary": "Eurostar, operator of Western Europe's largest high-speed rail network, confirmed a data breach after attackers exfiltrated customer data. The breach affected an undisclosed number of customers, potentially exposing names, travel details, and contact information, though no financial theft was reported. Eurostar notified affected users and is collaborating with security teams to investigate the incident and enhance its data protection measures.",
@@ -44,6 +62,43 @@ export const news: NewsBrief[] = [
       "article-5761d143",
       "5761d143",
       "ot-air-gaps-no-longer-effective-b9e0bb"
+    ]
+  },
+  {
+    "slug": "auroraex-distributes-ghostbroker-and-darkswordbrok-28e05011",
+    "title": "AuroraEx Distributes GhostBroker and DarkSwordBroker Malware",
+    "summary": "AuroraEx, a fraudulent investment platform, distributes GhostBroker for Android and DarkSwordBroker for iOS, targeting over 150 crypto wallet apps. The malware abuses app permissions to root Android devices and gain privileged iOS access, potentially exfiltrating wallet credentials, though no confirmed exploitation reports exist. Users should block AuroraEx domains, update wallet apps, and monitor devices for unauthorized rooting or credential theft.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "publishedAt": "2026-12-21T11:30:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "auroraex-distributes-ghostbroker-and-darkswordbrok",
+      "article-28e05011",
+      "28e05011",
+      "auroraex-distributes-ghostbroker-and-darkswordbrok-40e31f",
+      "auroraex-distributes-ghostbroker-and-darkswordbroker-malware"
+    ]
+  },
+  {
+    "slug": "nist-chrome-set-earlier-post-quantum-deadlines-342da32a",
+    "title": "NIST, Chrome Set Earlier Post-Quantum Deadlines",
+    "summary": "Post-quantum migration deadlines shift earlier as NIST and Chrome set new dates, with Chrome March 15 2027. Anthropic's theoretical quantum attack on ML-KEM and ML-DSA math does not compromise the standards, and NIST remains confident. Security teams should monitor NIST updates and plan migration before the new deadlines, ensuring compliance with updated cryptographic requirements globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "publishedAt": "2026-12-21T11:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nist-chrome-set-earlier-post-quantum-deadlines",
+      "article-342da32a",
+      "342da32a",
+      "nist-chrome-set-earlier-post-quantum-deadlines-64be61"
     ]
   },
   {
@@ -419,6 +474,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "huntress-calls-for-human-oversight-of-ai-agents-6ce6b7f3",
+    "title": "Huntress Calls for Human Oversight of AI Agents",
+    "summary": "Huntress highlights the lack of human oversight in AI agent deployments, stressing the need for clear limits, audit trails, and intervention points. The absence of defined governance can lead to uncontrolled AI behavior, potentially bypassing security controls and exposing organizations to unintended actions. Huntress recommends a governance test framework for organizations to establish audit trails and human intervention safeguards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+    "publishedAt": "2026-12-21T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-calls-for-human-oversight-of-ai-agents",
+      "article-6ce6b7f3",
+      "6ce6b7f3",
+      "huntress-calls-for-human-oversight-of-ai-agents-7cb081"
+    ]
+  },
+  {
     "slug": "red-hat-updates-gstreamer-bad-free-plugins-fcc51d01",
     "title": "Red Hat Updates GStreamer Bad-Free Plugins",
     "summary": "Red Hat released a security update for the gstreamer1-plugins-bad-free package on RHEL 7 Extended Lifecycle Support. The update addresses one or more critical flaws in the bad-free plugin set; specific CVE identifiers are linked in the advisory, and the vulnerabilities carry a CVSS score indicating high risk. Administrators should apply the RHSA-2026:119996 update immediately to mitigate potential exploitation.",
@@ -452,6 +525,24 @@ export const news: NewsBrief[] = [
       "article-94c4b1c3",
       "94c4b1c3",
       "red-hat-issues-postgresql-security-update-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-cockpit-security-update-3297fa1f",
+    "title": "Red Hat Releases Moderate Cockpit Security Update",
+    "summary": "Red Hat issued a security update for the Cockpit web console on RHEL 10, addressing a moderate-impact vulnerability. The flaw allows authenticated users to elevate privileges within the Cockpit interface, potentially compromising system integrity, though no public exploit has been reported. Administrators should apply the update immediately and verify that Cockpit access is restricted to trusted users.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119897",
+    "publishedAt": "2026-12-21T07:39:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-cockpit-security-update",
+      "article-3297fa1f",
+      "3297fa1f",
+      "red-hat-releases-moderate-cockpit-security-update-2ef2bb"
     ]
   },
   {
@@ -489,6 +580,25 @@ export const news: NewsBrief[] = [
       "article-e7611c37",
       "e7611c37",
       "red-hat-releases-kernel-update-for-rhel-8-6-2ef2bf"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-thunderbird-security-upda-6495159e",
+    "title": "Red Hat Issues Important Thunderbird Security Update",
+    "summary": "Red Hat released a security update for Thunderbird on RHEL 10, addressing an important-impact vulnerability. The flaw permits authenticated users to execute arbitrary code within Thunderbird, potentially leading to system compromise, and a public PoC has been demonstrated. Users should install the update promptly and restrict Thunderbird usage to trusted accounts.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119881",
+    "publishedAt": "2026-12-21T07:33:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-thunderbird-security-upda",
+      "article-6495159e",
+      "6495159e",
+      "red-hat-issues-important-thunderbird-security-upda-2ef2bb",
+      "red-hat-issues-important-thunderbird-security-update"
     ]
   },
   {
@@ -653,6 +763,43 @@ export const news: NewsBrief[] = [
       "article-a311aba6",
       "a311aba6",
       "sensitive-data-appears-in-workplace-ai-prompts-5a98b2"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-openssh-security-patch-7b0eae85",
+    "title": "Red Hat Releases Openssh Security Patch",
+    "summary": "Red Hat issued an important security update for OpenSSH on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution or privilege escalation. The CVSS base scores for the affected CVEs are listed in the advisory, reflecting moderate severity. System administrators should install RHSA-2026:119837 promptly to secure OpenSSH services.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119837",
+    "publishedAt": "2026-12-21T04:20:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-openssh-security-patch",
+      "article-7b0eae85",
+      "7b0eae85",
+      "red-hat-releases-openssh-security-patch-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-security-update-for-gstreamer-plugi-80b9bdd7",
+    "title": "Red Hat Issues Security Update for Gstreamer Plugins",
+    "summary": "Red Hat released an important security update for gstreamer1-plugins-bad-free on RHEL 9.8 EUS, addressing one or more vulnerabilities that could enable remote code execution or privilege escalation. The update’s CVSS base scores are available via the referenced CVE links, indicating moderate to high severity. Administrators should apply RHSA-2026:119854 immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119854",
+    "publishedAt": "2026-12-21T04:18:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-security-update-for-gstreamer-plugi",
+      "article-80b9bdd7",
+      "80b9bdd7",
+      "red-hat-issues-security-update-for-gstreamer-plugi-2ef2bb",
+      "red-hat-issues-security-update-for-gstreamer-plugins"
     ]
   },
   {
@@ -1736,14 +1883,19 @@ export const news: NewsBrief[] = [
   {
     "slug": "quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893",
     "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
-    "summary": "Quest Diagnostics confirmed a data breach that exposed personal and medical information of approximately 2.45 million patients. The incident involved unauthorized access to the laboratory’s secure database, compromising sensitive identifiers such as names, dates of birth, and test results. Quest has notified affected individuals, engaged forensic investigators, and is applying additional security controls to prevent recurrence.",
+    "summary": "Quest Diagnostics disclosed a data breach affecting 2.45 million patient records, including lab results, Social Security numbers, and health insurance information. The incident involved unauthorized access to the company’s secure database, though the specific vulnerability remains unspecified, compromising sensitive identifiers. Quest has notified affected patients, engaged forensic investigators, and is implementing additional security controls to prevent recurrence.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "publishedAt": "2026-12-18T22:41:27.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Malwarebytes Labs",
+        "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified"
+      }
+    ],
     "aliases": [
       "quest-diagnostics-breach-exposes-2-45m-patient-rec",
       "article-ba797893",
@@ -9556,163 +9708,6 @@ export const news: NewsBrief[] = [
       "0793cd39",
       "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-77f43b",
       "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-parsing-ou"
-    ]
-  },
-  {
-    "slug": "siemens-sicam-rce-vulnerability-cve-2026-121879-806bb18d",
-    "title": "Siemens SICAM RCE Vulnerability CVE-2026-121879",
-    "summary": "Siemens SICAM FCM Configurator is affected by CVE-2026-121879, a directory traversal flaw that allows unauthenticated remote code execution. The vulnerability permits attackers to read arbitrary files and execute arbitrary binaries on the host, potentially compromising the entire control system. Siemens recommends applying the patch or upgrading to the firmware version, and administrators should restrict network access to the configurator.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-121879"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-sicam-rce-vulnerability-cve-2026-121879",
-      "article-806bb18d",
-      "806bb18d",
-      "siemens-sicam-rce-vulnerability-cve-2026-121879-77f438"
-    ]
-  },
-  {
-    "slug": "hackers-target-uae-saudi-institutions-for-data-har-191e2601",
-    "title": "Hackers Target UAE, Saudi Institutions for Data Harvest",
-    "summary": "A covert threat group, acting on behalf of unidentified clients, has begun targeting institutions in the UAE and Saudi Arabia. The group is collecting policy documents and investment strategy data, potentially enabling strategic intelligence or future targeted attacks. Security teams should monitor for anomalous data exfiltration and consider tightening access controls to sensitive policy repositories.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-target-uae-saudi-institutions-for-data-har",
-      "article-191e2601",
-      "191e2601",
-      "hackers-target-uae-saudi-institutions-for-data-har-5d9015",
-      "hackers-target-uae-saudi-institutions-for-data-harvest"
-    ]
-  },
-  {
-    "slug": "irregular-bags-raises-200m-at-1-5b-valuation-fdc125ce",
-    "title": "Irregular Bags Raises $200M at $1.5B Valuation",
-    "summary": "Venture firm Irregular Bags has secured $200 million, valuing the company at $1.5 billion. The capital will expand research and engineering personnel and upgrade compute and training infrastructure. Stakeholders should track product releases for security implications of accelerated development, ensuring new features undergo rigorous testing before deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-    "publishedAt": "2026-12-17T05:31:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "irregular-bags-raises-200m-at-1-5b-valuation",
-      "article-fdc125ce",
-      "fdc125ce",
-      "irregular-bags-raises-200m-at-1-5b-valuation-24a1d7"
-    ]
-  },
-  {
-    "slug": "security-advisories-aren-t-always-the-starting-gun-8de0cf77",
-    "title": "Security advisories aren’t always the starting gun for exploitation",
-    "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
-    "publishedAt": "2026-12-17T05:30:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "security-advisories-aren-t-always-the-starting-gun",
-      "article-8de0cf77",
-      "8de0cf77",
-      "security-advisories-aren-t-always-the-starting-gun-5b1a2f",
-      "security-advisories-aren-t-always-the-starting-gun-for-explo"
-    ]
-  },
-  {
-    "slug": "fortiweb-exploited-cve-2026-142383-enables-admin-b-f391b83c",
-    "title": "FortiWeb Exploited: CVE-2026-142383 Enables Admin Backdoors",
-    "summary": "Fortinet FortiWeb faces active exploitation of CVE-2026-142383, a path traversal flaw that lets unauthenticated attackers bypass authentication and act as administrator. The CVSS 9.8 vulnerability permits planting of persistent admin backdoors that survive standard patching, threatening web application firewall integrity. Fortinet has issued patches; administrators must apply them promptly and audit for unauthorized admin accounts.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "publishedAt": "2026-12-17T05:16:22.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortiweb-exploited-cve-2026-142383-enables-admin-b",
-      "article-f391b83c",
-      "f391b83c",
-      "fortiweb-exploited-cve-2026-142383-enables-admin-b-2f274b",
-      "fortiweb-exploited-cve-2026-142383-enables-admin-backdoors"
-    ]
-  },
-  {
-    "slug": "small-businesses-pass-hack-costs-to-customers-a2eef92d",
-    "title": "Small Businesses Pass Hack Costs to Customers",
-    "summary": "Small businesses that suffer data breaches often transfer part of the cost to customers, with 44% raising prices. The Identity Theft Resource Center calls this a 'cyber tax,' noting that seven in ten surveyed owners of firms under 500 employees experienced it. The trend highlights the financial impact of cyber incidents on small enterprises and the need for security measures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
-    "publishedAt": "2026-12-17T05:00:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "small-businesses-pass-hack-costs-to-customers",
-      "article-a2eef92d",
-      "a2eef92d",
-      "small-businesses-pass-hack-costs-to-customers-5a0163"
-    ]
-  },
-  {
-    "slug": "cisco-asa-ftd-vulnerability-cve-2026-131524-enable-63fd686e",
-    "title": "Cisco ASA/FTD Vulnerability (CVE-2026-131524) Enables Root Exploits",
-    "summary": "Cisco Secure Firewall ASA and FTD are actively exploited via CVE-2026-131524, a critical VPN flaw that lets remote attackers run code with root privileges without a VPN account. The flaw bypasses authentication, granting attackers full system control and risking network infrastructure compromise. Cisco has issued patches; administrators must apply them promptly and monitor for unauthorized root activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/",
-    "publishedAt": "2026-12-17T04:48:00.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-asa-ftd-vulnerability-cve-2026-131524-enable",
-      "article-63fd686e",
-      "63fd686e",
-      "cisco-asa-ftd-vulnerability-cve-2026-131524-enable-51c87f",
-      "cisco-asa-ftd-vulnerability-cve-2026-131524-enables-root-exp"
-    ]
-  },
-  {
-    "slug": "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-dbdaa551",
-    "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
-    "summary": "A Linux kernel vulnerability called Dirty Wrap lets an unprivileged user gain root access on affected systems by changing a protected file in memory without touching the copy on disk. Disclosed on December 16, 2026, CVE-2026-145930 traces back to Linux 4.20, released in 2018.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/",
-    "publishedAt": "2026-12-17T04:18:03.000Z",
-    "cves": [
-      "CVE-2026-145930"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users",
-      "article-dbdaa551",
-      "dbdaa551",
-      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-5da300",
-      "8-year-old-dirty-wrap-linux-kernel-flaw-let-users-gain-root-"
     ]
   }
 ];
