@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-microshift-4-18-64-security-updat-1b4f984d",
+    "title": "Red Hat Releases MicroShift 4.18.64 Security Update",
+    "summary": "Red Hat issued a security update for its MicroShift 4.18.64 build, addressing multiple vulnerabilities in the container orchestration platform. Each vulnerability has an associated CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the updated MicroShift image or package immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116865",
+    "publishedAt": "2026-12-21T09:00:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-microshift-4-18-64-security-updat",
+      "article-1b4f984d",
+      "1b4f984d",
+      "red-hat-releases-microshift-4-18-64-security-updat-2ef15e",
+      "red-hat-releases-microshift-4-18-64-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120003",
+    "publishedAt": "2026-12-21T08:52:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-9-2-sap",
+      "article-387842a5",
+      "387842a5",
+      "red-hat-issues-kernel-update-for-rhel-9-2-sap-2efc9c"
+    ]
+  },
+  {
+    "slug": "google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297",
+    "title": "Google Gemini Fixes Privacy Leak Exposing Chat Titles",
+    "summary": "Google patched a privacy flaw in Gemini that let unauthenticated users view private chat titles from other accounts. The issue arose because live task notifications transmitted conversation titles across accounts, sometimes before task completion, without user interaction. Users should update to the latest Gemini release and disable live task notifications to eliminate the exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/",
+    "publishedAt": "2026-12-21T08:45:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-gemini-fixes-privacy-leak-exposing-chat-tit",
+      "article-51f10297",
+      "51f10297",
+      "google-gemini-fixes-privacy-leak-exposing-chat-tit-77f78d",
+      "google-gemini-fixes-privacy-leak-exposing-chat-titles"
+    ]
+  },
+  {
     "slug": "congress-tightens-ai-export-controls-after-nvidia-ef11b59a",
     "title": "Congress Tightens AI Export Controls After Nvidia Leak",
     "summary": "Congress has accelerated AI export controls after investigations revealed Nvidia technology was transferred to China. The move addresses national security concerns over advanced GPU and AI model components that could enhance adversary capabilities. The legislation expands the Commerce Department’s jurisdiction, imposes stricter licensing requirements, and mandates reporting of suspicious transfers.",
@@ -48,6 +104,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "braodo-stealer-targets-browser-credentials-via-git-7a82e9e0",
+    "title": "Braodo Stealer Targets Browser Credentials via GitHub",
+    "summary": "Braodo Stealer deploys GitHub-hosted Python malware to harvest browser passwords and credit card data from Windows PCs. The payload bundles its own Python runtime, collects saved passwords, session cookies, credit cards, and checks for Meta accounts, exfiltrating data via Telegram. Defenders should block the malicious GitHub archives, monitor for Python execution, and enforce privilege on Windows to curb credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/braodo-stealer/",
+    "publishedAt": "2026-12-21T08:27:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "braodo-stealer-targets-browser-credentials-via-git",
+      "article-7a82e9e0",
+      "7a82e9e0",
+      "braodo-stealer-targets-browser-credentials-via-git-4c5094",
+      "braodo-stealer-targets-browser-credentials-via-github"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-buildah-security-update-4d21c0eb",
     "title": "Red Hat Issues Important Buildah Security Update",
     "summary": "Red Hat released an Important security update for buildah on Red Enterprise Linux 10. The update addresses vulnerabilities whose CVSS base scores are listed in the CVE references, indicating high-severity flaws that could allow remote code execution. Administrators should apply the buildah update immediately to mitigate potential exploitation of the identified weaknesses.",
@@ -66,6 +141,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "samba-issues-15-vulnerability-fixes-for-domain-tak-ce2dba21",
+    "title": "Samba Issues 15 Vulnerability Fixes for Domain Takeover",
+    "summary": "Samba released updates on December 17, 2026, patching 15 vulnerabilities that could allow Active Directory domain takeover, root-level remote code execution, or credential theft from server memory. Fixes are included in Samba 4.25.4, 4.24.11, and 4.23.15; earlier releases such as 4.25.3 remain vulnerable. Administrators should upgrade to the latest Samba versions immediately to prevent domain compromise and unauthorized code execution.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+    "publishedAt": "2026-12-21T08:17:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "samba-issues-15-vulnerability-fixes-for-domain-tak",
+      "article-ce2dba21",
+      "ce2dba21",
+      "samba-issues-15-vulnerability-fixes-for-domain-tak-729eb5",
+      "samba-issues-15-vulnerability-fixes-for-domain-takeover"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-gstreamer-bad-free-update-23e8b6d4",
     "title": "Red Hat Issues Important GStreamer Bad-Free Update",
     "summary": "Red Hat released an Important security update for gstreamer1-plugins-bad-free on Red Enterprise Linux 9.6 EUS. The update patches vulnerabilities with CVSS base scores listed in the CVE references, signifying high-severity weaknesses that could enable remote code execution. System administrators should apply the gstreamer1-plugins-bad-free update promptly to prevent exploitation of the identified flaws.",
@@ -81,6 +175,25 @@ export const news: NewsBrief[] = [
       "article-23e8b6d4",
       "23e8b6d4",
       "red-hat-issues-important-gstreamer-bad-free-update-2ef2bf"
+    ]
+  },
+  {
+    "slug": "microsoft-accelerates-quantum-safe-encryption-roll-8be70fc4",
+    "title": "Microsoft Accelerates Quantum-Safe Encryption Rollout",
+    "summary": "Microsoft accelerated its quantum-safe encryption roadmap, citing rapid quantum-computing advances and AI’s potential to expose weaknesses in current cryptographic schemes. The update warns that AI-driven analysis could speed discovery of cryptographic flaws, threatening legacy protocols across enterprises. Microsoft advises organizations to test quantum-safe features in Windows 11 and adopt forthcoming guidance to mitigate future risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
+    "publishedAt": "2026-12-21T07:39:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-accelerates-quantum-safe-encryption-roll",
+      "article-8be70fc4",
+      "8be70fc4",
+      "microsoft-accelerates-quantum-safe-encryption-roll-63d629",
+      "microsoft-accelerates-quantum-safe-encryption-rollout"
     ]
   },
   {
@@ -301,6 +414,44 @@ export const news: NewsBrief[] = [
       "2d9373b2",
       "keycloak-authentication-bypass-exploited-for-accou-7118a7",
       "keycloak-authentication-bypass-exploited-for-account-hijack"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-container-tools-rhel8-security-pa-14392c20",
+    "title": "Red Hat Releases container-tools:rhel8 Security Patch",
+    "summary": "A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's container-tools:rhel8 module. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected module; administrators should apply the update via the standard update channels to ensure protection.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119832",
+    "publishedAt": "2026-12-21T03:49:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-container-tools-rhel8-security-pa",
+      "article-14392c20",
+      "14392c20",
+      "red-hat-releases-container-tools-rhel8-security-pa-2ef2bb",
+      "red-hat-releases-container-tools-rhel8-security-patch"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-plugins-good-security-2206ab0c",
+    "title": "Red Hat Releases gstreamer1-plugins-good Security Patch",
+    "summary": "A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's gstreamer1-plugins-good package. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected modules; administrators should apply the update via the standard update channels to ensure protection.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119848",
+    "publishedAt": "2026-12-21T03:47:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-plugins-good-security",
+      "article-2206ab0c",
+      "2206ab0c",
+      "red-hat-releases-gstreamer1-plugins-good-security-2ef2bb",
+      "red-hat-releases-gstreamer1-plugins-good-security-patch"
     ]
   },
   {
@@ -4406,24 +4557,6 @@ export const news: NewsBrief[] = [
       "article-f927e3d9",
       "f927e3d9",
       "red-hat-kernel-update-for-rhel-10-0-eus-2ef23f"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-d932821e",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
-    "summary": "Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118676",
-    "publishedAt": "2026-12-18T07:26:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-2-sap",
-      "article-d932821e",
-      "d932821e",
-      "red-hat-issues-kernel-update-for-rhel-9-2-sap-2ef23f"
     ]
   },
   {
@@ -9606,156 +9739,6 @@ export const news: NewsBrief[] = [
       "7f6ee6c5",
       "omega-exposes-customer-data-via-third-party-vulner-31929f",
       "omega-exposes-customer-data-via-third-party-vulnerability"
-    ]
-  },
-  {
-    "slug": "insurers-targeted-by-ai-enabled-attackers-6ac54b7f",
-    "title": "Insurers Targeted by AI-Enabled Attackers",
-    "summary": "Allstate, MetLife, and other insurers face increased attacks as AI-enabled adversaries target their sensitive data and complex business interconnections. These attackers leverage machine learning to automate credential stuffing, phishing, and exploit discovery, amplifying the scale and sophistication of breaches. Security teams should adopt AI-driven threat detection, enforce multi-factor authentication, and conduct regular penetration testing to mitigate evolving risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-    "publishedAt": "2026-12-16T22:23:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "insurers-targeted-by-ai-enabled-attackers",
-      "article-6ac54b7f",
-      "6ac54b7f",
-      "insurers-targeted-by-ai-enabled-attackers-602aea"
-    ]
-  },
-  {
-    "slug": "hostelworld-breach-exposes-guest-booking-data-617d34b3",
-    "title": "Hostelworld Breach Exposes Guest Booking Data",
-    "summary": "Hostelworld notified customers of a data breach where attackers exploited a vulnerability in its IT systems to access guest booking information. The flaw allowed unauthenticated read of personal details, including names, contact numbers, and itineraries, without user credentials. Hostelworld issued a security advisory, urged guests to monitor accounts, and is investigating the incident.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "publishedAt": "2026-12-16T21:37:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hostelworld-breach-exposes-guest-booking-data",
-      "article-617d34b3",
-      "617d34b3",
-      "hostelworld-breach-exposes-guest-booking-data-32acec"
-    ]
-  },
-  {
-    "slug": "warner-eyes-ai-agenda-as-senate-intel-chair-38e8e059",
-    "title": "Warner Eyes AI Agenda as Senate Intel Chair",
-    "summary": "The incoming Senate Intelligence Committee chair plans to prioritize artificial intelligence, revitalize the U.S. spy community, and refocus national security toward Iran and Russia. The shift signals heightened concern over AI-driven threats and aims to align intelligence capabilities with emerging technological challenges. No operational impact is reported, but agencies will review AI integration plans and update oversight frameworks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/warner-senate-intelligence-ai",
-    "publishedAt": "2026-12-16T21:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "warner-eyes-ai-agenda-as-senate-intel-chair",
-      "article-38e8e059",
-      "38e8e059",
-      "warner-eyes-ai-agenda-as-senate-intel-chair-1b936f"
-    ]
-  },
-  {
-    "slug": "ransomware-gangs-exploit-nemesiis-bug-rapidly-69b4f65a",
-    "title": "Ransomware Gangs Exploit NemesIIS Bug Rapidly",
-    "summary": "Ransomware groups have leveraged the NemesIIS flaw to deploy ransomware within one minute of initial intrusion. The vulnerability permits arbitrary code execution on vulnerable IIS servers, enabling rapid payload delivery; the exploit is publicly available and observed in the wild. Affected organizations should apply the latest IIS security updates, disable unused features, and monitor for anomalous activity.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-    "publishedAt": "2026-12-16T20:52:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ransomware-gangs-exploit-nemesiis-bug-rapidly",
-      "article-69b4f65a",
-      "69b4f65a",
-      "ransomware-gangs-exploit-nemesiis-bug-rapidly-366ce4"
-    ]
-  },
-  {
-    "slug": "resy-service-down-for-over-seven-hours-after-incid-ccf440c3",
-    "title": "Resy Service Down for Over Seven Hours After Incident",
-    "summary": "Resy, a restaurant booking platform, experienced a security incident that disrupted its reservation service for more than seven hours on Wednesday. Investigations indicate suspicious activity on Resy's systems, though the exact nature of the breach or exploitation remains unclear. Resy has confirmed the incident and is working to restore service, recommending users monitor for potential account compromise.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "publishedAt": "2026-12-16T20:46:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "resy-service-down-for-over-seven-hours-after-incid",
-      "article-ccf440c3",
-      "ccf440c3",
-      "resy-service-down-for-over-seven-hours-after-incid-52007b",
-      "resy-service-down-for-over-seven-hours-after-incident"
-    ]
-  },
-  {
-    "slug": "australia-faces-dozens-of-cyberattacks-pm-blames-a-9cd33c9e",
-    "title": "Australia Faces Dozens of Cyberattacks, PM Blames AI",
-    "summary": "Australia reports dozens of cyber incidents, prompting a cabinet meeting to discuss AI's role. The Prime Minister attributes the surge to artificial intelligence, though specific attack vectors or affected systems are not disclosed. No vendor patches or mitigations are mentioned; the government plans to review AI security measures in Australia.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-    "publishedAt": "2026-12-16T20:43:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-faces-dozens-of-cyberattacks-pm-blames-a",
-      "article-9cd33c9e",
-      "9cd33c9e",
-      "australia-faces-dozens-of-cyberattacks-pm-blames-a-44f03e",
-      "australia-faces-dozens-of-cyberattacks-pm-blames-ai"
-    ]
-  },
-  {
-    "slug": "fortiweb-authentication-bypass-enables-rogue-admin-1bf82c5a",
-    "title": "FortiWeb Authentication Bypass Enables Rogue Admin Creation",
-    "summary": "Fortinet FortiWeb authentication bypass allows attackers to create rogue administrator accounts and access internal applications. The flaw, identified as CVE-2026-142383, permits credential theft and configuration extraction without user interaction. Fortinet released a patch in version 7.0.1; administrators should update immediately and disable unused management interfaces and verify configuration integrity and monitor for anomalous account activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "publishedAt": "2026-12-16T20:42:34.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortiweb-authentication-bypass-enables-rogue-admin",
-      "article-1bf82c5a",
-      "1bf82c5a",
-      "fortiweb-authentication-bypass-enables-rogue-admin-356dc2",
-      "fortiweb-authentication-bypass-enables-rogue-admin-creation"
-    ]
-  },
-  {
-    "slug": "iran-aligned-rusty-boots-deploys-destructive-randr-c017a165",
-    "title": "Iran-aligned Rusty Boots Deploys Destructive RandReaper Wiper",
-    "summary": "An Iran-aligned group Rusty Boots released the RandReaper UEFI wiper targeting the Israeli security ecosystem. The malware overwrites firmware, rendering systems inoperable, but a botched deployment indicates limited sophistication and incomplete coverage across devices. Defenders should update UEFI firmware, enable secure boot, and monitor for unauthorized firmware changes to mitigate the wiper.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-    "publishedAt": "2026-12-16T20:38:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iran-aligned-rusty-boots-deploys-destructive-randr",
-      "article-c017a165",
-      "c017a165",
-      "iran-aligned-rusty-boots-deploys-destructive-randr-13adef",
-      "iran-aligned-rusty-boots-deploys-destructive-randreaper-wipe"
     ]
   }
 ];

@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:46:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:16:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases MicroShift 4.18.64 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-microshift-4-18-64-security-updat-1b4f984d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-microshift-4-18-64-security-updat-1b4f984d</guid>
+      <description><![CDATA[Red Hat issued a security update for its MicroShift 4.18.64 build, addressing multiple vulnerabilities in the container orchestration platform. Each vulnerability has an associated CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the updated MicroShift image or package immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 09:00:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:116865">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:52:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120003">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Gemini Fixes Privacy Leak Exposing Chat Titles</title>
+      <link>https://secubuzz.com/news/google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297</guid>
+      <description><![CDATA[Google patched a privacy flaw in Gemini that let unauthenticated users view private chat titles from other accounts. The issue arose because live task notifications transmitted conversation titles across accounts, sometimes before task completion, without user interaction. Users should update to the latest Gemini release and disable live task notifications to eliminate the exposure.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:45:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Congress Tightens AI Export Controls After Nvidia Leak</title>
       <link>https://secubuzz.com/news/congress-tightens-ai-export-controls-after-nvidia-ef11b59a</link>
@@ -26,12 +53,30 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Braodo Stealer Targets Browser Credentials via GitHub</title>
+      <link>https://secubuzz.com/news/braodo-stealer-targets-browser-credentials-via-git-7a82e9e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/braodo-stealer-targets-browser-credentials-via-git-7a82e9e0</guid>
+      <description><![CDATA[Braodo Stealer deploys GitHub-hosted Python malware to harvest browser passwords and credit card data from Windows PCs. The payload bundles its own Python runtime, collects saved passwords, session cookies, credit cards, and checks for Meta accounts, exfiltrating data via Telegram. Defenders should block the malicious GitHub archives, monitor for Python execution, and enforce privilege on Windows to curb credential theft.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:27:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/braodo-stealer/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Red Hat Issues Important Buildah Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-important-buildah-security-update-4d21c0eb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-buildah-security-update-4d21c0eb</guid>
       <description><![CDATA[Red Hat released an Important security update for buildah on Red Enterprise Linux 10. The update addresses vulnerabilities whose CVSS base scores are listed in the CVE references, indicating high-severity flaws that could allow remote code execution. Administrators should apply the buildah update immediately to mitigate potential exploitation of the identified weaknesses.]]></description>
       <pubDate>Mon, 21 Dec 2026 08:22:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119898">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Samba Issues 15 Vulnerability Fixes for Domain Takeover</title>
+      <link>https://secubuzz.com/news/samba-issues-15-vulnerability-fixes-for-domain-tak-ce2dba21</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/samba-issues-15-vulnerability-fixes-for-domain-tak-ce2dba21</guid>
+      <description><![CDATA[Samba released updates on December 17, 2026, patching 15 vulnerabilities that could allow Active Directory domain takeover, root-level remote code execution, or credential theft from server memory. Fixes are included in Samba 4.25.4, 4.24.11, and 4.23.15; earlier releases such as 4.25.3 remain vulnerable. Administrators should upgrade to the latest Samba versions immediately to prevent domain compromise and unauthorized code execution.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:17:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/samba-discloses-vulnerabilities/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -42,6 +87,15 @@
       <pubDate>Mon, 21 Dec 2026 08:15:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119997">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Accelerates Quantum-Safe Encryption Rollout</title>
+      <link>https://secubuzz.com/news/microsoft-accelerates-quantum-safe-encryption-roll-8be70fc4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-accelerates-quantum-safe-encryption-roll-8be70fc4</guid>
+      <description><![CDATA[Microsoft accelerated its quantum-safe encryption roadmap, citing rapid quantum-computing advances and AI’s potential to expose weaknesses in current cryptographic schemes. The update warns that AI-driven analysis could speed discovery of cryptographic flaws, threatening legacy protocols across enterprises. Microsoft advises organizations to test quantum-safe features in Windows 11 and adopt forthcoming guidance to mitigate future risks.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:39:34 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Releases Kernel Update for RHEL 8.6</title>
@@ -149,6 +203,24 @@
       <description><![CDATA[A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.]]></description>
       <pubDate>Mon, 21 Dec 2026 03:53:54 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases container-tools:rhel8 Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-releases-container-tools-rhel8-security-pa-14392c20</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-container-tools-rhel8-security-pa-14392c20</guid>
+      <description><![CDATA[A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's container-tools:rhel8 module. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected module; administrators should apply the update via the standard update channels to ensure protection.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:49:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119832">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases gstreamer1-plugins-good Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-good-security-2206ab0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-good-security-2206ab0c</guid>
+      <description><![CDATA[A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's gstreamer1-plugins-good package. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected modules; administrators should apply the update via the standard update channels to ensure protection.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:47:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119848">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.]]></description>
       <pubDate>Mon, 21 Dec 2026 00:11:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119818">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Anthropic Unveils Rattle, Rust-like Language for AI Code</title>
-      <link>https://secubuzz.com/news/anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274</guid>
-      <description><![CDATA[Anthropic released Rattle, a Rust-like language enabling formal verification of AI-generated code down to x86. Rattle includes a proof assistant and formal x86 model, but authors warn it is a research preview unsuitable for deployment. Developers should treat Rattle as research, avoid production use, and rely on proven languages for secure deployment.]]></description>
-      <pubDate>Sun, 20 Dec 2026 23:12:25 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Updated HawtIO 4.4.2 Container Images</title>
-      <link>https://secubuzz.com/news/red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47</guid>
-      <description><![CDATA[Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.]]></description>
-      <pubDate>Sun, 20 Dec 2026 19:44:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119602">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Senate Reauthorizes FISA Section 702</title>
-      <link>https://secubuzz.com/news/senate-reauthorizes-fisa-section-702-f60d281f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/senate-reauthorizes-fisa-section-702-f60d281f</guid>
-      <description><![CDATA[The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:43:00 GMT</pubDate>
-      <source url="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Wireshark 5.0.1 Fixes 17 Vulnerabilities, Including Code Execution</title>
-      <link>https://secubuzz.com/news/wireshark-5-0-1-fixes-17-vulnerabilities-including-e8e907de</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-5-0-1-fixes-17-vulnerabilities-including-e8e907de</guid>
-      <description><![CDATA[Wireshark 5.0.1 addresses 17 vulnerabilities, including one that permits untrusted code execution and another that leaks Windows NTLM credentials. The code execution flaw arises from insufficient input sanitization during packet parsing, while the NTLM leak results from improper authentication header handling. Users of Wireshark 5.0.0 or earlier should upgrade to 5.0.1 and restrict packet capture permissions to mitigate exposure.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:42:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Congress Adjourns Without Confirming National Cyber Director Nominee</title>
-      <link>https://secubuzz.com/news/congress-adjourns-without-confirming-national-cybe-532a0b95</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/congress-adjourns-without-confirming-national-cybe-532a0b95</guid>
-      <description><![CDATA[Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:22:00 GMT</pubDate>
-      <source url="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hacker Sentenced for Russian-Backed Energy Sector Attacks</title>
-      <link>https://secubuzz.com/news/hacker-sentenced-for-russian-backed-energy-sector-21a8392b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hacker-sentenced-for-russian-backed-energy-sector-21a8392b</guid>
-      <description><![CDATA[A hacker received a 100-month sentence for working with a Russian state-sponsored group that breached and disrupted U.S. oil and gas infrastructure systems. The attacks leveraged privileged credentials to gain unauthorized control over SCADA and operational technology networks, causing service outages and exposing sensitive data. Enforce strict access controls and apply vendor patches to mitigate.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:26:44 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Limits Claude Research to Prevent Cyberattack Models</title>
-      <link>https://secubuzz.com/news/anthropic-limits-claude-research-to-prevent-cybera-718eaa4f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-limits-claude-research-to-prevent-cybera-718eaa4f</guid>
-      <description><![CDATA[Anthropic restricts research on its upcoming Claude Opus model to curb potential misuse by preventing pretraining of high-capability systems. The decision stems from concerns that unguarded pretraining could enable adversaries to construct powerful LLMs that facilitate cyberattacks, potentially bypassing existing safeguards. Anthropic will block specific pretraining research avenues, limiting model capabilities until safeguards are implemented, and will monitor for compliance.]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:30:11 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Vite Flaw Used to Steal OpenAI Credentials</title>
-      <link>https://secubuzz.com/news/vite-flaw-used-to-steal-openai-credentials-b917908c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vite-flaw-used-to-steal-openai-credentials-b917908c</guid>
-      <description><![CDATA[A flaw in Vite’s development server is exploited to deploy a backdoor targeting OpenAI’s Claude Code, Codex, and cloud credentials. The flaw permits code injection into the server process, enabling credential harvesting; attackers released multiple attack-kit versions within hours of detection. No patch has yet been issued; teams should disable Vite servers, enforce segmentation, and monitor for suspicious credential requests.]]></description>
-      <pubDate>Sun, 20 Dec 2026 06:07:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-vite-flaw-exploited/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
   </channel>
