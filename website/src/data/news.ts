@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62",
+    "title": "Red Enterprise Linux 7 gstreamer1-plugins-good Update",
+    "summary": "Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119830",
+    "publishedAt": "2026-12-21T02:08:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-7-gstreamer1-plugins-good-upd",
+      "article-84bdce62",
+      "84bdce62",
+      "red-enterprise-linux-7-gstreamer1-plugins-good-upd-2ef2bb",
+      "red-enterprise-linux-7-gstreamer1-plugins-good-update"
+    ]
+  },
+  {
+    "slug": "red-enterprise-linux-8-8-gdm-update-95f1f80d",
+    "title": "Red Enterprise Linux 8.8 gdm Update",
+    "summary": "Red Enterprise Linux 8.8 users encounter vulnerabilities in the gdm display manager that could enable unauthorized access to graphical sessions. The issues are documented with CVSS scores in the CVE references, yet no active exploitation has been observed. Red Hat has issued a patch; administrators should install it promptly to secure the display environment.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119826",
+    "publishedAt": "2026-12-21T01:58:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-8-8-gdm-update",
+      "article-95f1f80d",
+      "95f1f80d",
+      "red-enterprise-linux-8-8-gdm-update-2ef2bb"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35",
     "title": "Red Hat Issues gdm Security Update for RHEL 8.6",
     "summary": "Red Hat released a gdm update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.",
@@ -9716,43 +9753,6 @@ export const news: NewsBrief[] = [
       "article-60e8bd6c",
       "60e8bd6c",
       "rhsa-2026-116919-important-evince-security-update-2ef161"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117012-important-kernel-security-bug-fix-41cdd56a",
-    "title": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117012",
-    "publishedAt": "2026-12-16T16:07:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117012-important-kernel-security-bug-fix",
-      "article-41cdd56a",
-      "41cdd56a",
-      "rhsa-2026-117012-important-kernel-security-bug-fix-2ef1b4",
-      "rhsa-2026-117012-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "wiz-partners-with-deepmind-on-gemini-titanium-7634b4fc",
-    "title": "Wiz Partners with DeepMind on Gemini Titanium",
-    "summary": "Wiz Research collaborated with Google DeepMind to train Gemini Titanium, an advanced AI model aimed at enhancing cybersecurity testing and defense. The partnership leverages DeepMind's generative capabilities to simulate attack scenarios, enabling automated pentesting and threat detection. Security practitioners can expect improved AI-driven tools for vulnerability discovery and incident response, though deployment details remain forthcoming.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-    "publishedAt": "2026-12-16T16:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-partners-with-deepmind-on-gemini-titanium",
-      "article-7634b4fc",
-      "7634b4fc",
-      "wiz-partners-with-deepmind-on-gemini-titanium-8ca507"
     ]
   }
 ];

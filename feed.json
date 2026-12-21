@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:119830",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119830",
+    "title": "Red Enterprise Linux 7 gstreamer1-plugins-good Update",
+    "headline": "Red Enterprise Linux 7 gstreamer1-plugins-good Update",
+    "summary": "Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-21T02:08:19.000Z",
+    "ingestedAt": "2026-12-21T02:17:02.181Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:119830",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:119826",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119826",
+    "title": "Red Enterprise Linux 8.8 gdm Update",
+    "headline": "Red Enterprise Linux 8.8 gdm Update",
+    "summary": "Red Enterprise Linux 8.8 users encounter vulnerabilities in the gdm display manager that could enable unauthorized access to graphical sessions. The issues are documented with CVSS scores in the CVE references, yet no active exploitation has been observed. Red Hat has issued a patch; administrators should install it promptly to secure the display environment.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-21T01:58:29.000Z",
+    "ingestedAt": "2026-12-21T02:17:02.182Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:119826",
+    "additionalSources": []
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:119825",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119825",
     "title": "Red Hat Issues gdm Security Update for RHEL 8.6",
@@ -8343,38 +8375,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:117012",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117012",
-    "title": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
-    "headline": "RHSA-2026:117012: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-16T16:07:52.000Z",
-    "ingestedAt": "2026-12-17T06:33:33.560Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-    "sourceUrl": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-    "title": "Wiz Partners with DeepMind on Gemini Titanium",
-    "headline": "Wiz Partners with DeepMind on Gemini Titanium",
-    "summary": "Wiz Research collaborated with Google DeepMind to train Gemini Titanium, an advanced AI model aimed at enhancing cybersecurity testing and defense. The partnership leverages DeepMind's generative capabilities to simulate attack scenarios, enabling automated pentesting and threat detection. Security practitioners can expect improved AI-driven tools for vulnerability discovery and incident response, though deployment details remain forthcoming.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "publishedAt": "2026-12-16T16:00:03.000Z",
-    "ingestedAt": "2026-12-16T20:43:48.300Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-    "additionalSources": []
   }
 ]

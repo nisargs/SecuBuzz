@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:45:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:18:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Enterprise Linux 7 gstreamer1-plugins-good Update</title>
+      <link>https://secubuzz.com/news/red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62</guid>
+      <description><![CDATA[Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:08:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119830">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Enterprise Linux 8.8 gdm Update</title>
+      <link>https://secubuzz.com/news/red-enterprise-linux-8-8-gdm-update-95f1f80d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-8-8-gdm-update-95f1f80d</guid>
+      <description><![CDATA[Red Enterprise Linux 8.8 users encounter vulnerabilities in the gdm display manager that could enable unauthorized access to graphical sessions. The issues are documented with CVSS scores in the CVE references, yet no active exploitation has been observed. Red Hat has issued a patch; administrators should install it promptly to secure the display environment.]]></description>
+      <pubDate>Mon, 21 Dec 2026 01:58:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119826">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues gdm Security Update for RHEL 8.6</title>
       <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 20:33:17 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html">Google Chrome Releases</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118858: Important: php8.4 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118858-important-php8-4-security-update-175942f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118858-important-php8-4-security-update-175942f5</guid>
-      <description><![CDATA[An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:29:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118858">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Polish Energy Firms Hit by Cyberattacks</title>
-      <link>https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-d1de5ffb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-d1de5ffb</guid>
-      <description><![CDATA[Polish energy companies Orlen and Tauron experienced cyberattacks that disrupted gas station sales operations and may have compromised internal data. Attackers leveraged phishing and credential theft to gain access to corporate networks, causing temporary shutdowns of point-of-sale systems. Both firms are conducting forensic investigations and have applied security patches to restore full functionality and protect customer transactions.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:12:09 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
