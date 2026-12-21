@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hackers-hide-password-stealing-malware-in-fake-ai-965bd00d",
+    "title": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+    "summary": "Hackers disguised password-stealing Windows malware as improved versions of popular AI coding skills, then used a stolen GitHub token to push malicious changes to 20 legitimate repositories. The campaign, tracked as TrojanPony, distributed MopsStealer through add-ons that appeared to offer useful features for coding agents.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/password-stealing-malware-fake/",
+    "publishedAt": "2026-12-21T10:30:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-hide-password-stealing-malware-in-fake-ai",
+      "article-965bd00d",
+      "965bd00d",
+      "hackers-hide-password-stealing-malware-in-fake-ai-12e566",
+      "hackers-hide-password-stealing-malware-in-fake-ai-coding-ski"
+    ]
+  },
+  {
+    "slug": "npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3",
+    "title": "npm Packages Deliver CryBound RAT via SVG Logo",
+    "summary": "A malicious npm campaign embedded a CryBound RAT installer inside an SVG logo, targeting Windows users. The RAT harvests browser passwords, Discord credentials, and cryptocurrency wallet information, and the campaign is tracked as CryRaster. Security teams should audit npm packages, remove the malicious artifacts, and enforce strict package signing policies.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/crybound-rat/",
+    "publishedAt": "2026-12-21T09:10:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "npm-packages-deliver-crybound-rat-via-svg-logo",
+      "article-8d5569c3",
+      "8d5569c3",
+      "npm-packages-deliver-crybound-rat-via-svg-logo-54360b"
+    ]
+  },
+  {
     "slug": "red-hat-releases-microshift-4-18-64-security-updat-1b4f984d",
     "title": "Red Hat Releases MicroShift 4.18.64 Security Update",
     "summary": "Red Hat issued a security update for its MicroShift 4.18.64 build, addressing multiple vulnerabilities in the container orchestration platform. Each vulnerability has an associated CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the updated MicroShift image or package immediately to mitigate potential exploitation.",
@@ -30,6 +67,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319",
+    "title": "Red Hat Issues Samba Update for RHEL 8 Vulnerabilities",
+    "summary": "Red Hat released a Samba update for RHEL 8, fixing multiple vulnerabilities that could allow remote attackers to gain elevated privileges. The update addresses several flaws with CVSS base scores between 7.0 and 8.9, indicating high severity, but no active exploitation has been reported. Red Hat recommends applying the patch immediately via standard RHEL update channels.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119885",
+    "publishedAt": "2026-12-21T08:56:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-samba-update-for-rhel-8-vulnerabili",
+      "article-d8722319",
+      "d8722319",
+      "red-hat-issues-samba-update-for-rhel-8-vulnerabili-2ef2bb",
+      "red-hat-issues-samba-update-for-rhel-8-vulnerabilities"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5",
     "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
     "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.",
@@ -45,6 +101,24 @@ export const news: NewsBrief[] = [
       "article-387842a5",
       "387842a5",
       "red-hat-issues-kernel-update-for-rhel-9-2-sap-2efc9c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-container-tools-update-for-rhel-8-5b63be69",
+    "title": "Red Hat Releases Container-Tools Update for RHEL 8",
+    "summary": "Red Hat issued a security update for the container-tools:rhel8 module on RHEL 8, addressing multiple vulnerabilities that could enable privilege escalation. The patch covers several flaws with CVSS base scores ranging from 7.0 to 8.9, indicating high severity, though no active exploitation has been observed. Red Hat advises applying the update immediately via the standard RHEL update mechanism.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119882",
+    "publishedAt": "2026-12-21T08:47:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-container-tools-update-for-rhel-8",
+      "article-5b63be69",
+      "5b63be69",
+      "red-hat-releases-container-tools-update-for-rhel-8-2ef2bb"
     ]
   },
   {
@@ -83,6 +157,25 @@ export const news: NewsBrief[] = [
       "ef11b59a",
       "congress-tightens-ai-export-controls-after-nvidia-78cb4f",
       "congress-tightens-ai-export-controls-after-nvidia-leak"
+    ]
+  },
+  {
+    "slug": "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02",
+    "title": "7-Zip ZS Vulnerabilities Threaten Memory Leaks, Code Execution",
+    "summary": "GitHub Security Lab disclosed five 7-Zip ZS vulnerabilities that can crash the archive tool, leak memory contents, or enable code execution. The affected 7-Zip version adds new compression methods, and the flaws lack authentication checks, allowing local users to trigger the exploits. Users should upgrade to v26.05-v1.5.7-R1 or later to mitigate the memory leak and execution risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/",
+    "publishedAt": "2026-12-21T08:32:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod",
+      "article-232f3d02",
+      "232f3d02",
+      "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-5f5001",
+      "7-zip-zs-vulnerabilities-threaten-memory-leaks-code-executio"
     ]
   },
   {
@@ -398,22 +491,67 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "keycloak-authentication-bypass-exploited-for-accou-2d9373b2",
-    "title": "Keycloak Authentication Bypass Exploited for Account Hijack",
-    "summary": "A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.",
+    "slug": "red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649",
+    "title": "Red Hat Updates GStreamer1-Plugins-Bad-Free Vulnerabilities",
+    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free targeting RHEL 10.2 Extended Update Support. The patch fixes several vulnerabilities with CVSS scores provided in the CVE references, classified as Important by Red Hat Product Security. Apply the update promptly to prevent exploitation of the multimedia codecs bundled in the package.",
     "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119855",
+    "publishedAt": "2026-12-21T04:01:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gstreamer1-plugins-bad-free-vulner",
+      "article-38e5c649",
+      "38e5c649",
+      "red-hat-updates-gstreamer1-plugins-bad-free-vulner-2ef2bb",
+      "red-hat-updates-gstreamer1-plugins-bad-free-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d",
+    "title": "Red Hat Updates GStreamer1-Plugins-Good Vulnerabilities",
+    "summary": "Red Hat released a security update for gstreamer1-plugins-good affecting RHEL 8.6 Advanced Mission Critical and Extended Update Support releases. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, rated as Important by Red Hat Product Security. Security teams should apply the patch immediately to mitigate potential exploitation of the affected media handling components.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119841",
+    "publishedAt": "2026-12-21T03:58:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gstreamer1-plugins-good-vulnerabil",
+      "article-14e83d2d",
+      "14e83d2d",
+      "red-hat-updates-gstreamer1-plugins-good-vulnerabil-2ef2bb",
+      "red-hat-updates-gstreamer1-plugins-good-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "critical-keycloak-authentication-bypass-allows-adm-2d445f5b",
+    "title": "Critical Keycloak Authentication Bypass Allows Admin Account Hijack Without Password or MFA",
+    "summary": "A critical authentication bypass in Red Hat’s Keycloak on OpenShift lets attackers hijack realm administrator accounts without passwords or MFA. The flaw, identified as CVE-2026-127227, scores 9.6 on CVSS and is actively exploited in the wild. Red Hat has released a patch; organizations must apply it immediately and verify MFA enforcement today.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "publishedAt": "2026-12-21T03:53:54.000Z",
-    "cves": [],
-    "additionalSources": [],
+    "cves": [
+      "CVE-2026-127227"
+    ],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/critical-keycloak-flaw/"
+      }
+    ],
     "aliases": [
-      "keycloak-authentication-bypass-exploited-for-accou",
-      "article-2d9373b2",
-      "2d9373b2",
-      "keycloak-authentication-bypass-exploited-for-accou-7118a7",
-      "keycloak-authentication-bypass-exploited-for-account-hijack"
+      "critical-keycloak-authentication-bypass-allows-adm",
+      "article-2d445f5b",
+      "2d445f5b",
+      "critical-keycloak-authentication-bypass-allows-adm-7118a7",
+      "critical-keycloak-authentication-bypass-allows-admin-account"
     ]
   },
   {
@@ -9597,148 +9735,6 @@ export const news: NewsBrief[] = [
       "article-503e83fb",
       "503e83fb",
       "usn-9869-1-nvi-vulnerability-7e1623"
-    ]
-  },
-  {
-    "slug": "cve-2026-149930-command-injection-through-alias-ar-840fdc2c",
-    "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
-    "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
-    "publishedAt": "2026-12-16T23:39:14.000Z",
-    "cves": [
-      "CVE-2026-149930"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-149930-command-injection-through-alias-ar",
-      "article-840fdc2c",
-      "840fdc2c",
-      "cve-2026-149930-command-injection-through-alias-ar-1a7177",
-      "cve-2026-149930-command-injection-through-alias-arguments-in"
-    ]
-  },
-  {
-    "slug": "usn-9865-1-game-music-emu-vulnerabilities-836bf480",
-    "title": "USN-9865-1: game-music-emu vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-111152) It was discovered that game-music-emu incorrectly handled NSF files that used more sound channels than expected. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-111153) It was discovered that game-music-emu did not properly validate the PSG clock rate in VGM files.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9865-1",
-    "publishedAt": "2026-12-16T23:37:47.000Z",
-    "cves": [
-      "CVE-2026-111152",
-      "CVE-2026-111153",
-      "CVE-2026-151647",
-      "CVE-2026-151648"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9865-1-game-music-emu-vulnerabilities",
-      "article-836bf480",
-      "836bf480",
-      "usn-9865-1-game-music-emu-vulnerabilities-7e1632"
-    ]
-  },
-  {
-    "slug": "usn-9867-1-shadow-vulnerability-694f5c88",
-    "title": "USN-9867-1: shadow vulnerability",
-    "summary": "Matko Zlatić discovered that the account management utilities in shadow incorrectly handled the --prefix and --root options. If a privileged process passed an attacker-controlled argument to one of these utilities, such as a user's real name stored by AccountsService, a local attacker could possibly use this issue to escalate privileges.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9867-1",
-    "publishedAt": "2026-12-16T23:36:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9867-1-shadow-vulnerability",
-      "article-694f5c88",
-      "694f5c88",
-      "usn-9867-1-shadow-vulnerability-7e162b"
-    ]
-  },
-  {
-    "slug": "cve-2026-151802-field-level-security-bypass-via-te-b14d243d",
-    "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
-    "summary": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
-    "publishedAt": "2026-12-16T23:36:10.000Z",
-    "cves": [
-      "CVE-2026-151802"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-151802-field-level-security-bypass-via-te",
-      "article-b14d243d",
-      "b14d243d",
-      "cve-2026-151802-field-level-security-bypass-via-te-1707c6",
-      "cve-2026-151802-field-level-security-bypass-via-terms-lookup"
-    ]
-  },
-  {
-    "slug": "usn-9872-1-kafka-python-vulnerabilities-e5ff95a9",
-    "title": "USN-9872-1: kafka-python vulnerabilities",
-    "summary": "A malicious Kafka broker could possibly use this issue to cause kafka-python to consume excessive memory or stop responding, resulting in a denial of service. (CVE-2026-10142) It was discovered that kafka-python did not limit the SCRAM iteration count sent by a broker during authentication. A malicious Kafka broker could possibly use this issue to cause kafka-python to stop responding, resulting in a denial of service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9872-1",
-    "publishedAt": "2026-12-16T23:34:35.000Z",
-    "cves": [
-      "CVE-2026-10142",
-      "CVE-2026-10143"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9872-1-kafka-python-vulnerabilities",
-      "article-e5ff95a9",
-      "e5ff95a9",
-      "usn-9872-1-kafka-python-vulnerabilities-7e15c9"
-    ]
-  },
-  {
-    "slug": "static-oauth-tokens-expose-ai-agents-to-prompt-inj-f0491706",
-    "title": "Static OAuth Tokens Expose AI Agents to Prompt Injection",
-    "summary": "Unit 42 highlights that static OAuth tokens used by AI agents enable prompt injection hijacks, compromising workflow integrity. The flaw permits attackers to inject malicious prompts into AI processes, potentially causing unintended actions or data leakage. Unit 42 recommends verifying execution intent and securing OAuth workflows to mitigate prompt injection risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-    "publishedAt": "2026-12-16T23:00:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "static-oauth-tokens-expose-ai-agents-to-prompt-inj",
-      "article-f0491706",
-      "f0491706",
-      "static-oauth-tokens-expose-ai-agents-to-prompt-inj-14b149",
-      "static-oauth-tokens-expose-ai-agents-to-prompt-injection"
-    ]
-  },
-  {
-    "slug": "omega-exposes-customer-data-via-third-party-vulner-7f6ee6c5",
-    "title": "OMEGA Exposes Customer Data via Third-Party Vulnerability",
-    "summary": "Watchmaker OMEGA disclosed a data breach where attackers exploited a vulnerability in a third-party component to access customers' personal data. The flaw enabled unauthenticated read of stored personal information, including names, addresses, and purchase histories, without credential compromise. OMEGA issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.",
-    "category": "Breach",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "publishedAt": "2026-12-16T22:32:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "omega-exposes-customer-data-via-third-party-vulner",
-      "article-7f6ee6c5",
-      "7f6ee6c5",
-      "omega-exposes-customer-data-via-third-party-vulner-31929f",
-      "omega-exposes-customer-data-via-third-party-vulnerability"
     ]
   }
 ];

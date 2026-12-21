@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:16:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:45:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos</title>
+      <link>https://secubuzz.com/news/hackers-hide-password-stealing-malware-in-fake-ai-965bd00d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-hide-password-stealing-malware-in-fake-ai-965bd00d</guid>
+      <description><![CDATA[Hackers disguised password-stealing Windows malware as improved versions of popular AI coding skills, then used a stolen GitHub token to push malicious changes to 20 legitimate repositories. The campaign, tracked as TrojanPony, distributed MopsStealer through add-ons that appeared to offer useful features for coding agents.]]></description>
+      <pubDate>Mon, 21 Dec 2026 10:30:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/password-stealing-malware-fake/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>npm Packages Deliver CryBound RAT via SVG Logo</title>
+      <link>https://secubuzz.com/news/npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3</guid>
+      <description><![CDATA[A malicious npm campaign embedded a CryBound RAT installer inside an SVG logo, targeting Windows users. The RAT harvests browser passwords, Discord credentials, and cryptocurrency wallet information, and the campaign is tracked as CryRaster. Security teams should audit npm packages, remove the malicious artifacts, and enforce strict package signing policies.]]></description>
+      <pubDate>Mon, 21 Dec 2026 09:10:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/crybound-rat/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Red Hat Releases MicroShift 4.18.64 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-microshift-4-18-64-security-updat-1b4f984d</link>
@@ -17,12 +35,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Samba Update for RHEL 8 Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319</guid>
+      <description><![CDATA[Red Hat released a Samba update for RHEL 8, fixing multiple vulnerabilities that could allow remote attackers to gain elevated privileges. The update addresses several flaws with CVSS base scores between 7.0 and 8.9, indicating high severity, but no active exploitation has been reported. Red Hat recommends applying the patch immediately via standard RHEL update channels.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:56:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119885">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</guid>
       <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.]]></description>
       <pubDate>Mon, 21 Dec 2026 08:52:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120003">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Container-Tools Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-container-tools-update-for-rhel-8-5b63be69</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-container-tools-update-for-rhel-8-5b63be69</guid>
+      <description><![CDATA[Red Hat issued a security update for the container-tools:rhel8 module on RHEL 8, addressing multiple vulnerabilities that could enable privilege escalation. The patch covers several flaws with CVSS base scores ranging from 7.0 to 8.9, indicating high severity, though no active exploitation has been observed. Red Hat advises applying the update immediately via the standard RHEL update mechanism.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:47:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119882">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -42,6 +78,15 @@
       <pubDate>Mon, 21 Dec 2026 08:37:18 GMT</pubDate>
       <source url="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>7-Zip ZS Vulnerabilities Threaten Memory Leaks, Code Execution</title>
+      <link>https://secubuzz.com/news/7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02</guid>
+      <description><![CDATA[GitHub Security Lab disclosed five 7-Zip ZS vulnerabilities that can crash the archive tool, leak memory contents, or enable code execution. The affected 7-Zip version adds new compression methods, and the flaws lack authentication checks, allowing local users to trigger the exploits. Users should upgrade to v26.05-v1.5.7-R1 or later to mitigate the memory leak and execution risks.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:32:31 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Native Instruments Breach via Unrevoked Credential</title>
@@ -197,13 +242,31 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Keycloak Authentication Bypass Exploited for Account Hijack</title>
-      <link>https://secubuzz.com/news/keycloak-authentication-bypass-exploited-for-accou-2d9373b2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/keycloak-authentication-bypass-exploited-for-accou-2d9373b2</guid>
-      <description><![CDATA[A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.]]></description>
+      <title>Red Hat Updates GStreamer1-Plugins-Bad-Free Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649</guid>
+      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-bad-free targeting RHEL 10.2 Extended Update Support. The patch fixes several vulnerabilities with CVSS scores provided in the CVE references, classified as Important by Red Hat Product Security. Apply the update promptly to prevent exploitation of the multimedia codecs bundled in the package.]]></description>
+      <pubDate>Mon, 21 Dec 2026 04:01:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119855">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates GStreamer1-Plugins-Good Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d</guid>
+      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-good affecting RHEL 8.6 Advanced Mission Critical and Extended Update Support releases. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, rated as Important by Red Hat Product Security. Security teams should apply the patch immediately to mitigate potential exploitation of the affected media handling components.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:58:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119841">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Critical Keycloak Authentication Bypass Allows Admin Account Hijack Without Password or MFA</title>
+      <link>https://secubuzz.com/news/critical-keycloak-authentication-bypass-allows-adm-2d445f5b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-keycloak-authentication-bypass-allows-adm-2d445f5b</guid>
+      <description><![CDATA[A critical authentication bypass in Red Hat’s Keycloak on OpenShift lets attackers hijack realm administrator accounts without passwords or MFA. The flaw, identified as CVE-2026-127227, scores 9.6 on CVSS and is actively exploited in the wild. Red Hat has released a patch; organizations must apply it immediately and verify MFA enforcement today.]]></description>
       <pubDate>Mon, 21 Dec 2026 03:53:54 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</source>
-      <category>Vulnerability</category>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Releases container-tools:rhel8 Security Patch</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[A flaw in Red Hat Enterprise Linux 8.4’s gstreamer1-plugins-bad-free permits attackers to exploit media processing, potentially enabling code execution. The advisory lists CVSS base scores via CVE links, but no public exploit has surfaced, indicating a moderate risk. Red Hat urges users to install the update through RHEL 8.4 update channels, which includes the necessary fixes.]]></description>
       <pubDate>Mon, 21 Dec 2026 02:29:46 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119856">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates GStreamer Plugins for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb</guid>
-      <description><![CDATA[Red Hat issued a security update for the gstreamer1-plugins-good package on RHEL 8.4, addressing vulnerabilities in multimedia processing components. Each flaw carries a CVSS base score per Red Hat Product Security, but no CVE ID or public exploit is referenced in the advisory. Apply the gstreamer1-plugins-good update promptly to maintain secure media handling.]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:29:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119847">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates Container Tools for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-updates-container-tools-for-rhel-8-4-2ec1a504</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-container-tools-for-rhel-8-4-2ec1a504</guid>
-      <description><![CDATA[Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.4, addressing vulnerabilities affecting container runtime components. The update mitigates issues identified by Red Hat Product Security, with each flaw assigned a CVSS base score; no public exploit or CVE ID is disclosed in the advisory. Security teams should apply the container-tools:rhel8 update immediately to ensure container operations.]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:27:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119831">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Enterprise Linux 7 gstreamer1-plugins-good Update</title>
-      <link>https://secubuzz.com/news/red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62</guid>
-      <description><![CDATA[Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:08:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119830">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Enterprise Linux 8.8 gdm Update</title>
-      <link>https://secubuzz.com/news/red-enterprise-linux-8-8-gdm-update-95f1f80d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-8-8-gdm-update-95f1f80d</guid>
-      <description><![CDATA[Red Enterprise Linux 8.8 users encounter vulnerabilities in the gdm display manager that could enable unauthorized access to graphical sessions. The issues are documented with CVSS scores in the CVE references, yet no active exploitation has been observed. Red Hat has issued a patch; administrators should install it promptly to secure the display environment.]]></description>
-      <pubDate>Mon, 21 Dec 2026 01:58:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119826">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gdm Security Update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35</guid>
-      <description><![CDATA[Red Hat released a gdm update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.]]></description>
-      <pubDate>Mon, 21 Dec 2026 01:30:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119825">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gdm Security Update for RHEL 9.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454</guid>
-      <description><![CDATA[Red Hat released a gdm update for RHEL 9.2 Update Services for SAP Solutions, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.]]></description>
-      <pubDate>Mon, 21 Dec 2026 01:29:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119827">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Moderate Libreswan Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff</guid>
-      <description><![CDATA[Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:11:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119818">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
