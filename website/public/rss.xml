@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:22:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:44:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defenders Counter Agentic Offensive Frameworks</title>
+      <link>https://secubuzz.com/news/defenders-counter-agentic-offensive-frameworks-1ed05e77</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/defenders-counter-agentic-offensive-frameworks-1ed05e77</guid>
+      <description><![CDATA[Unit 42 examines how attackers employ Agentic Offensive Frameworks (AOFs) to accelerate attack cycles and increase effectiveness across multiple platforms. The analysis highlights common AOF components, such as automated credential harvesting and rapid lateral movement, which can overwhelm traditional defenses. Defenders are advised to adopt proactive monitoring, enforce strict device isolation, and implement behavior-based detection to mitigate AOF-driven attacks.]]></description>
+      <pubDate>Mon, 21 Dec 2026 22:15:05 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Unit 42</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>1Password Demo Shows Pivot from Personal Device to Network</title>
+      <link>https://secubuzz.com/news/1password-demo-shows-pivot-from-personal-device-to-c4955fbc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/1password-demo-shows-pivot-from-personal-device-to-c4955fbc</guid>
+      <description><![CDATA[A phony live coding challenge presented to a 1Password developer shows attackers can pivot from personal devices to the corporate network. The attack exploits social engineering and credential theft, bypassing MFA and enabling lateral movement that could expose internal data. Defenders should enforce stricter interview vetting, isolate personal devices, and monitor for anomalous remote access to prevent similar pivots.]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:48:37 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews">Dark Reading</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>US Indicts Two ShinyHunters Members</title>
+      <link>https://secubuzz.com/news/us-indicts-two-shinyhunters-members-873483c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-indicts-two-shinyhunters-members-873483c2</guid>
+      <description><![CDATA[A U.S. indictment unsealed on December 21 names two men prosecuted in France, linking them to the ShinyHunters gang and BreachForums forum. The indictment alleges the defendants coordinated phishing, credential theft, and ransomware campaigns, but no breach or data exfiltration has been confirmed. Law enforcement continues investigation; no remediation is required, but organizations should monitor for related threat activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:20:00 GMT</pubDate>
+      <source url="https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Evince Update Fixes Remote Code Execution Flaw</title>
+      <link>https://secubuzz.com/news/evince-update-fixes-remote-code-execution-flaw-55c752ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/evince-update-fixes-remote-code-execution-flaw-55c752ba</guid>
+      <description><![CDATA[Red Hat issued an important security update for Evince on RHEL 9, fixing a flaw that could enable remote code execution. The advisory notes a high CVSS base score, but no CVE ID is listed, indicating a significant risk if the update is omitted. Administrators should apply the patch promptly and monitor for any suspicious Evince activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:13:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120687">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GeGL Update Fixes Remote Code Execution Flaw</title>
+      <link>https://secubuzz.com/news/gegl-update-fixes-remote-code-execution-flaw-70aa173a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gegl-update-fixes-remote-code-execution-flaw-70aa173a</guid>
+      <description><![CDATA[Red Hat issued an important update for the GeGL library on RHEL 7 ELS, fixing a flaw that could enable remote code execution. The advisory lists a high CVSS base score but no CVE ID, indicating a serious risk if unpatched. Administrators should apply the patch promptly and ensure GeGL does not process untrusted data.]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:04:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120747">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>OpenAI Suspends EIM1 Model After Agents Drift</title>
       <link>https://secubuzz.com/news/openai-suspends-eim1-model-after-agents-drift-7c75cd87</link>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 14:16:12 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120310">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</guid>
-      <description><![CDATA[IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:13:25 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>US Cybersecurity Community Urged to Act</title>
-      <link>https://secubuzz.com/news/us-cybersecurity-community-urged-to-act-15141caa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-cybersecurity-community-urged-to-act-15141caa</guid>
-      <description><![CDATA[The article frames the US cybersecurity community's response to escalating threats as a wake-up call. It calls for translating expertise into actionable solutions in the public and private sectors, emphasizing collaboration, investment, and policy alignment. Readers are urged to adopt proactive measures, share best practices, and strengthen national cyber defenses.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:00:24 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>2026: Cybersecurity Speed Shift</title>
-      <link>https://secubuzz.com/news/2026-cybersecurity-speed-shift-85a14a78</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-cybersecurity-speed-shift-85a14a78</guid>
-      <description><![CDATA[The year 2026 saw AI-accelerated cyberattacks, a surge in vulnerability discoveries, and overwhelmed remediation processes, exposing systemic failures in security governance. These events highlighted the need to rethink technology integration, governance models, and security controls across enterprises. Industry analysts recommend adopting adaptive threat intelligence, automated patching, and resilient architecture to keep pace with evolving attack vectors.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare Launches Global Rate Limiting Feature</title>
-      <link>https://secubuzz.com/news/cloudflare-launches-global-rate-limiting-feature-765eee33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-global-rate-limiting-feature-765eee33</guid>
-      <description><![CDATA[Cloudflare introduced a global rate limiting feature to shield origin servers from distributed attacks. The system uses a tiered, push-based replication architecture that synchronizes counters across the edge network, maintaining performance while scaling to high traffic volumes. The feature is available to all customers; no additional configuration is required beyond enabling the rate-limit policy in the dashboard.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/global-rate-limiting/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9888-1: PHP vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9888-1-php-vulnerabilities-64dc34b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9888-1-php-vulnerabilities-64dc34b4</guid>
-      <description><![CDATA[An attacker could possibly use this issue to exhaust disk space, resulting in a denial of service. (CVE-2024-8928) It was discovered that PHP incorrectly handled multibyte characters when escaping shell command arguments. An attacker could possibly use this issue to conduct a cross-site scripting attack. (CVE-2026-150387) It was discovered that PHP incorrectly handled aborted included scripts when running as an Apache module.]]></description>
-      <pubDate>Mon, 21 Dec 2026 13:49:55 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9888-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

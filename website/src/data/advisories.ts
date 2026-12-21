@@ -2,6 +2,87 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-110803",
+    "cveID": "CVE-2026-110803",
+    "slug": "cve-2026-110803",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin-server",
+    "name": "Vaadin Framework 8 session lock leak allows denial of service",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the container thread returns to its pool still owning it.",
+    "requiredAction": "Upgrade com.vaadin:vaadin-server to version 8.32.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110803"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137058",
+    "cveID": "CVE-2026-137058",
+    "slug": "cve-2026-137058",
+    "vendor": "npm",
+    "product": "cron-parser",
+    "name": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A crafted cron expression whose single field repeats a wildcard-list token (,,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into an array of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or element cap.",
+    "requiredAction": "Upgrade cron-parser to version 5.10.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137058"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-92543",
+    "cveID": "CVE-2026-92543",
+    "slug": "cve-2026-92543",
+    "vendor": "Go",
+    "product": "moby (v2) · moby",
+    "name": "Docker Engine insecure-registry fallback via malicious DNS responses",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 7.6,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list.",
+    "requiredAction": "Upgrade moby (v2) · moby to version 2.0.0-beta.25 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92543"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-139877",
     "cveID": "CVE-2026-139877",
     "slug": "cve-2026-139877",
@@ -2062,29 +2143,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "GHSA-mf59-3w52-vvfv",
-    "cveID": "GHSA-mf59-3w52-vvfv",
-    "slug": "ghsa-mf59-3w52-vvfv",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "The Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute path renders a .liquid file outside the templates root into the email body. The template value is controlled by any user who can configure a Flow \"Send Email\" operation.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-140097",
     "slug": "cve-2026-140097",
     "vendor": "Vite",
@@ -2108,52 +2166,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "GHSA-j4r8-p2w5-vqg7",
-    "cveID": "GHSA-j4r8-p2w5-vqg7",
-    "slug": "ghsa-j4r8-p2w5-vqg7",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "An authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller's accountability, so the response reveals which items matched — a boolean oracle that recovers the exact values of hidden fields and the existence of hidden rows.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-xgcf-vwwf-555c",
-    "cveID": "GHSA-xgcf-vwwf-555c",
-    "slug": "ghsa-xgcf-vwwf-555c",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus GraphQL Field Duplication Denial of Service",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A denial of service (DoS) attack by field duplication in GraphQL is a type of attack where an attacker exploits the flexibility of GraphQL to overwhelm a server by requesting the same field multiple times in a single query. This can cause the server to perform redundant computations and consume excessive resources, leading to a denial of service for legitimate users.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-136858",
