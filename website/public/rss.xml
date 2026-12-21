@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:47:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:49:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</guid>
+      <description><![CDATA[IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:13:25 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cloudflare Launches Global Rate Limiting Feature</title>
+      <link>https://secubuzz.com/news/cloudflare-launches-global-rate-limiting-feature-765eee33</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-global-rate-limiting-feature-765eee33</guid>
+      <description><![CDATA[Cloudflare introduced a global rate limiting feature to shield origin servers from distributed attacks. The system uses a tiered, push-based replication architecture that synchronizes counters across the edge network, maintaining performance while scaling to high traffic volumes. The feature is available to all customers; no additional configuration is required beyond enabling the rate-limit policy in the dashboard.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/global-rate-limiting/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Adoption Brings Dual Security Challenges</title>
+      <link>https://secubuzz.com/news/ai-adoption-brings-dual-security-challenges-d699ac80</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-adoption-brings-dual-security-challenges-d699ac80</guid>
+      <description><![CDATA[Arctic Wolf warns that AI adoption exposes organizations to two fronts: attackers using AI to accelerate phishing and internal AI systems that can leak data. AI-driven attacks increase speed and scale, complicating detection, while poorly governed AI deployments risk sensitive data exposure. Arctic Wolf recommends AI governance, continuous monitoring, and staff training to mitigate both external and internal AI threats.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:45:31 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Plans RAD Security Acquisition for Agentic AI</title>
+      <link>https://secubuzz.com/news/arctic-wolf-plans-rad-security-acquisition-for-age-142e270c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-plans-rad-security-acquisition-for-age-142e270c</guid>
+      <description><![CDATA[Arctic Wolf announced a definitive agreement to acquire RAD Security, aiming to strengthen its Aurora Superintelligence Platform. The acquisition will expand Arctic Wolf’s agentic security capabilities, adding AI visibility, governance, and protection for organizations adopting AI. The deal is expected to close in the coming months, with RAD Security’s team integrating into Arctic Wolf’s existing security operations.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:45:18 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code</title>
+      <link>https://secubuzz.com/news/hackers-target-iphone-and-windows-users-through-co-07418526</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-iphone-and-windows-users-through-co-07418526</guid>
+      <description><![CDATA[A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social engineering technique that tricks visitors into running a command on their own computer.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:38:07 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/compromised-website/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Eurostar Breach Involves Third-Party Software Provider</title>
       <link>https://secubuzz.com/news/eurostar-breach-involves-third-party-software-prov-92713ec0</link>
@@ -44,6 +89,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers</title>
+      <link>https://secubuzz.com/news/mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f</guid>
+      <description><![CDATA[A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam images or microphone audio where macOS permissions allow.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:48:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mac-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Kernel Update for RHEL 9.8 Addresses Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-vulne-40ace613</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-vulne-40ace613</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple kernel vulnerabilities. The update is rated Important, with CVSS base scores provided for each vulnerability via the CVE links in the references. Security teams should apply the patch immediately to mitigate potential exploitation of the kernel flaws.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:37:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120197">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Fake AI Skills Spread Windows Infostealer via skills.sh</title>
       <link>https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</guid>
@@ -62,6 +125,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Script Converts Honeypot Events to Attack Observations</title>
+      <link>https://secubuzz.com/news/script-converts-honeypot-events-to-attack-observat-f7568b3f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/script-converts-honeypot-events-to-attack-observat-f7568b3f</guid>
+      <description><![CDATA[Alain Jesulus describes how a single script transformed thousands of honeypot events into actionable attack observations. The script aggregates raw honeypot logs, normalizes data, and correlates events to identify patterns, enabling faster threat detection. The approach demonstrates the value of automated data processing for security analysts and can be adapted to other honeypot deployments.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:07:47 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33644">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Meta Introduces &apos;Interests&apos; Data Sharing Feature</title>
       <link>https://secubuzz.com/news/meta-introduces-interests-data-sharing-feature-bd2aebec</link>
       <guid isPermaLink="true">https://secubuzz.com/news/meta-introduces-interests-data-sharing-feature-bd2aebec</guid>
@@ -78,6 +150,15 @@
       <pubDate>Mon, 21 Dec 2026 11:38:02 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents</title>
+      <link>https://secubuzz.com/news/microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c</guid>
+      <description><![CDATA[Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion.]]></description>
+      <pubDate>Mon, 21 Dec 2026 11:34:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>OT Air Gaps No Longer Effective</title>
@@ -152,6 +233,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Releases Kernel Patch for RHEL 8.8 to Fix Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-patch-for-rhel-8-8-to-fix-b6b05bc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-patch-for-rhel-8-8-to-fix-b6b05bc0</guid>
+      <description><![CDATA[Red Hat has issued a kernel patch for Red Enterprise Linux 8.8, addressing several critical kernel vulnerabilities that could allow privilege escalation. The update, rated Important, includes CVSS scores and CVE references for each flaw. Security teams are urged to apply the patch immediately to prevent exploitation in the affected systems.]]></description>
+      <pubDate>Mon, 21 Dec 2026 11:01:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120207">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>InstallFix Poisoned Bing Results Steal Passwords</title>
+      <link>https://secubuzz.com/news/installfix-poisoned-bing-results-steal-passwords-a4591a65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/installfix-poisoned-bing-results-steal-passwords-a4591a65</guid>
+      <description><![CDATA[InstallFix uses poisoned Bing results to redirect users to fake installation pages for tools like Claude Code, Codex CLI, and Gemini CLI. The fake pages replace legitimate instructions with commands that download and execute attacker-controlled scripts, enabling credential theft on Windows systems, as shown in the researchers' chain. Defenders should block malicious URLs and deploy endpoint protection to stop InstallFix.]]></description>
+      <pubDate>Mon, 21 Dec 2026 11:00:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/installfix-campaign/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Konami Style Breach May Expose 2.24 Million Accounts</title>
       <link>https://secubuzz.com/news/konami-style-breach-may-expose-2-24-million-accoun-2ad7b520</link>
       <guid isPermaLink="true">https://secubuzz.com/news/konami-style-breach-may-expose-2-24-million-accoun-2ad7b520</guid>
@@ -168,6 +267,15 @@
       <pubDate>Mon, 21 Dec 2026 10:30:05 GMT</pubDate>
       <source url="https://cybersecuritynews.com/password-stealing-malware-fake/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel-rt Security Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-for-rhel-ee7e940f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-for-rhel-ee7e940f</guid>
+      <description><![CDATA[Red Hat released a kernel-rt update for RHEL 8 addressing security issues. The update fixes multiple kernel-rt bugs that could allow privilege escalation or denial of service, including race conditions in the real-time scheduler, with CVSS scores indicated in the advisory. Users should apply the RHSA-2026:120186 update immediately to mitigate the vulnerabilities.]]></description>
+      <pubDate>Mon, 21 Dec 2026 10:08:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120186">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Open-Source Firewall Rankings for 2027 Highlight Transparency</title>
@@ -348,114 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 07:39:34 GMT</pubDate>
       <source url="https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-8-6-e7611c37</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-8-6-e7611c37</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for Red Enterprise Linux 8.6 Advanced Mission Critical and Extended Update Support Long-Life Add-On platforms. The update addresses multiple kernel vulnerabilities rated as Important, with CVSS base scores available via CVE links in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified flaws.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:37:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119993">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Thunderbird Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-thunderbird-security-upda-6495159e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-thunderbird-security-upda-6495159e</guid>
-      <description><![CDATA[Red Hat released a security update for Thunderbird on RHEL 10, addressing an important-impact vulnerability. The flaw permits authenticated users to execute arbitrary code within Thunderbird, potentially leading to system compromise, and a public PoC has been demonstrated. Users should install the update promptly and restrict Thunderbird usage to trusted accounts.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:33:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119881">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-4-97d2d3c9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-4-97d2d3c9</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 8.4 Advanced Mission Critical and Extended Update Support Long-Life Add-On editions. The advisory lists several kernel flaws rated as Important, with CVSS base scores linked to CVE references for detailed severity. Applying the patch is recommended to prevent exploitation of the identified vulnerabilities.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:32:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119951">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Freerdp Update Addresses Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409</guid>
-      <description><![CDATA[Red Hat issued an Important freerdp update for Enterprise Linux 10.0 Extended Update Support, fixing several remote desktop protocol vulnerabilities. The patch includes bug fixes and enhancements, with CVSS base scores for each vulnerability listed in the references, though no active exploits are known. Teams should apply the update promptly and review the CVSS scores to prioritize remediation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:31:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119849">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Exposes North Korea-Linked Scam Behind Binance Heist</title>
-      <link>https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</guid>
-      <description><![CDATA[The FBI uncovered a fake blockchain firm used by North Korea-linked TraderTraitor actors to target DevOps staff at cryptocurrency firms. The social engineering campaign aimed to harvest credentials and transfer $6.3 billion in virtual assets, exploiting trust in vendor relationships. Security teams should verify vendor identities, enforce MFA for DevOps accounts, and monitor anomalous credential usage.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:27:23 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html">The Hacker News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Red Hat Tuned Update Fixes Privilege Issues</title>
-      <link>https://secubuzz.com/news/red-hat-tuned-update-fixes-privilege-issues-cc1d139c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-tuned-update-fixes-privilege-issues-cc1d139c</guid>
-      <description><![CDATA[Red Hat released an Important security update for tuned on Enterprise Linux 8, addressing multiple configuration and privilege escalation issues. The update contains bug fixes and enhancements, with CVSS base scores for each vulnerability provided in the references, but no active exploitation has been reported.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:22:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119890">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Detecting Compromised AI Agents</title>
-      <link>https://secubuzz.com/news/detecting-compromised-ai-agents-ae308e59</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/detecting-compromised-ai-agents-ae308e59</guid>
-      <description><![CDATA[Akto CEO Ankita Gupta explains how teams can spot attacks by compromised AI agents that appear normal. She notes that human habits disappear, dwell time alone is insufficient, and logs must capture agent identity and system changes. Practitioners should enforce unique identities per agent, monitor detailed logs, and map actions to affected systems to detect malicious activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:00:30 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RedAmon AI-Powered Pen Testing Framework</title>
-      <link>https://secubuzz.com/news/redamon-ai-powered-pen-testing-framework-5dbc3698</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/redamon-ai-powered-pen-testing-framework-5dbc3698</guid>
-      <description><![CDATA[RedAmon is an open-source AI-driven penetration testing framework that automatically identifies weaknesses, attempts exploitation, and suggests remediation code. The tool is distributed under the MIT license, runs in Docker containers, and allows users to select local AI models for scanning. Security teams can deploy RedAmon to automate vulnerability discovery and generate patch recommendations without manual analysis.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:30:56 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues PostgreSQL-ODBC Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-patch-18afd804</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-patch-18afd804</guid>
-      <description><![CDATA[Red Hat released a security update for the postgresql-odbc driver on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution via malformed ODBC strings. The update addresses several CVE-linked flaws, each rated with a CVSS base score, though no active exploitation has been reported.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:12:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119888">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GPUScope Reveals Cross-Tab GPU Side-Channel Leak</title>
-      <link>https://secubuzz.com/news/gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d</guid>
-      <description><![CDATA[Researchers unveiled GPUScope, a JavaScript side-channel that lets a page deduce other tabs’ content by monitoring shared GPU activity. The attack leverages cross-tab GPU resource sharing, allowing identification of visited sites or videos without elevated privileges. Google, Mozilla, and Apple acknowledged the issue and are prioritizing other fixes, but users should update browsers and consider disabling GPU acceleration.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Real Account Hijacking Surpasses Synthetic Identity Fraud</title>
-      <link>https://secubuzz.com/news/real-account-hijacking-surpasses-synthetic-identit-74f5b5e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/real-account-hijacking-surpasses-synthetic-identit-74f5b5e5</guid>
-      <description><![CDATA[Fraudsters are increasingly breaking into real customers’ accounts or persuading owners to transfer money, per a recent Alloy Harris Poll. The poll surveyed 508 decision-makers across banks, credit unions and fintechs, ranking account hijacking as the top fraud type, while synthetic identity fraud fell to fifth. These results imply institutions should reinforce authentication and monitoring to stop real account takeover.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:30:52 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Grub2 Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-grub2-security-patch-d6e9f098</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-grub2-security-patch-d6e9f098</guid>
-      <description><![CDATA[Red Hat released a security update for the GRUB2 bootloader on RHEL 10, addressing multiple vulnerabilities that could allow privilege escalation during system boot. The fixes cover several CVE-linked flaws, each assigned a CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately to prevent potential boot-time compromise and maintain system integrity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:29:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119878">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

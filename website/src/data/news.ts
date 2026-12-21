@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d",
+    "title": "IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities",
+    "summary": "IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+    "publishedAt": "2026-12-21T14:13:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ibm-sdk-java-websphere-affected-by-multiple-vulner",
+      "article-a921656d",
+      "a921656d",
+      "ibm-sdk-java-websphere-affected-by-multiple-vulner-4d932e",
+      "ibm-sdk-java-websphere-affected-by-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "cloudflare-launches-global-rate-limiting-feature-765eee33",
+    "title": "Cloudflare Launches Global Rate Limiting Feature",
+    "summary": "Cloudflare introduced a global rate limiting feature to shield origin servers from distributed attacks. The system uses a tiered, push-based replication architecture that synchronizes counters across the edge network, maintaining performance while scaling to high traffic volumes. The feature is available to all customers; no additional configuration is required beyond enabling the rate-limit policy in the dashboard.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/global-rate-limiting/",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-launches-global-rate-limiting-feature",
+      "article-765eee33",
+      "765eee33",
+      "cloudflare-launches-global-rate-limiting-feature-2c5132"
+    ]
+  },
+  {
+    "slug": "ai-adoption-brings-dual-security-challenges-d699ac80",
+    "title": "AI Adoption Brings Dual Security Challenges",
+    "summary": "Arctic Wolf warns that AI adoption exposes organizations to two fronts: attackers using AI to accelerate phishing and internal AI systems that can leak data. AI-driven attacks increase speed and scale, complicating detection, while poorly governed AI deployments risk sensitive data exposure. Arctic Wolf recommends AI governance, continuous monitoring, and staff training to mitigate both external and internal AI threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/",
+    "publishedAt": "2026-12-21T13:45:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-adoption-brings-dual-security-challenges",
+      "article-d699ac80",
+      "d699ac80",
+      "ai-adoption-brings-dual-security-challenges-a14af3"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-plans-rad-security-acquisition-for-age-142e270c",
+    "title": "Arctic Wolf Plans RAD Security Acquisition for Agentic AI",
+    "summary": "Arctic Wolf announced a definitive agreement to acquire RAD Security, aiming to strengthen its Aurora Superintelligence Platform. The acquisition will expand Arctic Wolf’s agentic security capabilities, adding AI visibility, governance, and protection for organizations adopting AI. The deal is expected to close in the coming months, with RAD Security’s team integrating into Arctic Wolf’s existing security operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+    "publishedAt": "2026-12-21T13:45:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-plans-rad-security-acquisition-for-age",
+      "article-142e270c",
+      "142e270c",
+      "arctic-wolf-plans-rad-security-acquisition-for-age-19d386",
+      "arctic-wolf-plans-rad-security-acquisition-for-agentic-ai"
+    ]
+  },
+  {
+    "slug": "hackers-target-iphone-and-windows-users-through-co-07418526",
+    "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
+    "summary": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social engineering technique that tricks visitors into running a command on their own computer.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/compromised-website/",
+    "publishedAt": "2026-12-21T13:38:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-target-iphone-and-windows-users-through-co",
+      "article-07418526",
+      "07418526",
+      "hackers-target-iphone-and-windows-users-through-co-e40fcd",
+      "hackers-target-iphone-and-windows-users-through-compromised-"
+    ]
+  },
+  {
     "slug": "eurostar-breach-involves-third-party-software-prov-92713ec0",
     "title": "Eurostar Breach Involves Third-Party Software Provider",
     "summary": "Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.",
@@ -87,6 +180,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f",
+    "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
+    "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam images or microphone audio where macOS permissions allow.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mac-malware/",
+    "publishedAt": "2026-12-21T12:48:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mac-malware-lets-hackers-secretly-watch-webcams-st",
+      "article-2cdcc66f",
+      "2cdcc66f",
+      "mac-malware-lets-hackers-secretly-watch-webcams-st-ebda8a",
+      "mac-malware-lets-hackers-secretly-watch-webcams-steal-crypto"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-9-8-addresses-vulne-40ace613",
+    "title": "Red Hat Kernel Update for RHEL 9.8 Addresses Vulnerabilities",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple kernel vulnerabilities. The update is rated Important, with CVSS base scores provided for each vulnerability via the CVE links in the references. Security teams should apply the patch immediately to mitigate potential exploitation of the kernel flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120197",
+    "publishedAt": "2026-12-21T12:37:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-9-8-addresses-vulne",
+      "article-40ace613",
+      "40ace613",
+      "red-hat-kernel-update-for-rhel-9-8-addresses-vulne-2efca1",
+      "red-hat-kernel-update-for-rhel-9-8-addresses-vulnerabilities"
+    ]
+  },
+  {
     "slug": "fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f",
     "title": "Fake AI Skills Spread Windows Infostealer via skills.sh",
     "summary": "Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.",
@@ -124,6 +255,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "script-converts-honeypot-events-to-attack-observat-f7568b3f",
+    "title": "Script Converts Honeypot Events to Attack Observations",
+    "summary": "Alain Jesulus describes how a single script transformed thousands of honeypot events into actionable attack observations. The script aggregates raw honeypot logs, normalizes data, and correlates events to identify patterns, enabling faster threat detection. The approach demonstrates the value of automated data processing for security analysts and can be adapted to other honeypot deployments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33644",
+    "publishedAt": "2026-12-21T12:07:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "script-converts-honeypot-events-to-attack-observat",
+      "article-f7568b3f",
+      "f7568b3f",
+      "script-converts-honeypot-events-to-attack-observat-57dd85",
+      "script-converts-honeypot-events-to-attack-observations"
+    ]
+  },
+  {
     "slug": "meta-introduces-interests-data-sharing-feature-bd2aebec",
     "title": "Meta Introduces 'Interests' Data Sharing Feature",
     "summary": "Meta introduces 'Interests' connector enabling Muse to share user interests with Meta apps. This data sharing expands advertising targeting, potentially exposing Muse conversation content to Instagram and Facebook, with default on for new users and hidden controls. Users should review privacy settings and disable 'Interests' to limit data sharing; Meta provides optional toggle.",
@@ -157,6 +307,25 @@ export const news: NewsBrief[] = [
       "article-623766f6",
       "623766f6",
       "eurostar-confirms-customer-data-breach-7b9997"
+    ]
+  },
+  {
+    "slug": "microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c",
+    "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+    "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
+    "publishedAt": "2026-12-21T11:34:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-ceo-warns-anyone-could-launch-nation-sta",
+      "article-4dded31c",
+      "4dded31c",
+      "microsoft-ceo-warns-anyone-could-launch-nation-sta-256b28",
+      "microsoft-ceo-warns-anyone-could-launch-nation-state-level-c"
     ]
   },
   {
@@ -308,6 +477,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-kernel-patch-for-rhel-8-8-to-fix-b6b05bc0",
+    "title": "Red Hat Releases Kernel Patch for RHEL 8.8 to Fix Multiple Vulnerabilities",
+    "summary": "Red Hat has issued a kernel patch for Red Enterprise Linux 8.8, addressing several critical kernel vulnerabilities that could allow privilege escalation. The update, rated Important, includes CVSS scores and CVE references for each flaw. Security teams are urged to apply the patch immediately to prevent exploitation in the affected systems.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120207",
+    "publishedAt": "2026-12-21T11:01:30.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120187"
+      }
+    ],
+    "aliases": [
+      "red-hat-releases-kernel-patch-for-rhel-8-8-to-fix",
+      "article-b6b05bc0",
+      "b6b05bc0",
+      "red-hat-releases-kernel-patch-for-rhel-8-8-to-fix-2efca4",
+      "red-hat-releases-kernel-patch-for-rhel-8-8-to-fix-multiple-v"
+    ]
+  },
+  {
+    "slug": "installfix-poisoned-bing-results-steal-passwords-a4591a65",
+    "title": "InstallFix Poisoned Bing Results Steal Passwords",
+    "summary": "InstallFix uses poisoned Bing results to redirect users to fake installation pages for tools like Claude Code, Codex CLI, and Gemini CLI. The fake pages replace legitimate instructions with commands that download and execute attacker-controlled scripts, enabling credential theft on Windows systems, as shown in the researchers' chain. Defenders should block malicious URLs and deploy endpoint protection to stop InstallFix.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/installfix-campaign/",
+    "publishedAt": "2026-12-21T11:00:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "installfix-poisoned-bing-results-steal-passwords",
+      "article-a4591a65",
+      "a4591a65",
+      "installfix-poisoned-bing-results-steal-passwords-323a7a"
+    ]
+  },
+  {
     "slug": "konami-style-breach-may-expose-2-24-million-accoun-2ad7b520",
     "title": "Konami Style Breach May Expose 2.24 Million Accounts",
     "summary": "Konami Style, the Japanese publisher’s online store, suffered a breach on December 16 that may have exposed up to 2.24 million accounts. Exposed data includes names, birth dates, and contact details for users from 2003 to the attack, with no financial info. Konami notified affected customers and is working with security teams to investigate the breach and strengthen data protection.",
@@ -343,6 +554,25 @@ export const news: NewsBrief[] = [
       "965bd00d",
       "hackers-hide-password-stealing-malware-in-fake-ai-12e566",
       "hackers-hide-password-stealing-malware-in-fake-ai-coding-ski"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-rt-security-update-for-rhel-ee7e940f",
+    "title": "Red Hat Issues Kernel-rt Security Update for RHEL 8",
+    "summary": "Red Hat released a kernel-rt update for RHEL 8 addressing security issues. The update fixes multiple kernel-rt bugs that could allow privilege escalation or denial of service, including race conditions in the real-time scheduler, with CVSS scores indicated in the advisory. Users should apply the RHSA-2026:120186 update immediately to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120186",
+    "publishedAt": "2026-12-21T10:08:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-rt-security-update-for-rhel",
+      "article-ee7e940f",
+      "ee7e940f",
+      "red-hat-issues-kernel-rt-security-update-for-rhel-2efca1",
+      "red-hat-issues-kernel-rt-security-update-for-rhel-8"
     ]
   },
   {
@@ -2580,6 +2810,28 @@ export const news: NewsBrief[] = [
       "article-ceac80c6",
       "ceac80c6",
       "cisos-accelerate-post-quantum-migration-2e5f1e"
+    ]
+  },
+  {
+    "slug": "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f-34dbd9dc",
+    "title": "Ubuntu Kerberos KDC Vulnerabilities Allow Ticket Forgery",
+    "summary": "Ubuntu’s Kerberos KDC contains flaws that let remote attackers forge service tickets and bypass authentication. CVE-2026-131918 skips TGS authenticator checksum validation, enabling attacker-chosen parameters and false S4U2Proxy evidence; CVE-2026-137717 fails to limit preauthentication data elements, risking denial of service and lockout bypass. Canonical released patches for both CVEs; administrators should apply updates promptly and audit Kerberos logs for anomalous tickets.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9887-1",
+    "publishedAt": "2026-12-18T19:56:39.000Z",
+    "cves": [
+      "CVE-2026-131918",
+      "CVE-2026-137717"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f",
+      "article-34dbd9dc",
+      "34dbd9dc",
+      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f-7e1542",
+      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-forgery"
     ]
   },
   {
@@ -9444,255 +9696,6 @@ export const news: NewsBrief[] = [
       "article-1a87e63d",
       "1a87e63d",
       "hack-for-hire-group-targets-gulf-strategic-sectors-6fc328"
-    ]
-  },
-  {
-    "slug": "sentinelone-partners-with-cmu-cylab-48529551",
-    "title": "SentinelOne Partners with CMU CyLab",
-    "summary": "SentinelOne has partnered with Carnegie Mellon University’s CyLab to advance autonomous cyber defense. The collaboration centers on the Cyber Autonomy Initiative, which develops realistic testing environments and blends human oversight with AI decision-making. Security teams should monitor the initiative’s releases for new autonomous detection frameworks and incorporate them into existing defense pipelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
-    "publishedAt": "2026-12-17T08:05:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sentinelone-partners-with-cmu-cylab",
-      "article-48529551",
-      "48529551",
-      "sentinelone-partners-with-cmu-cylab-5ca681"
-    ]
-  },
-  {
-    "slug": "justice-department-alert-system-breached-data-exfi-0d655129",
-    "title": "Justice Department Alert System Breached, Data Exfiltrated",
-    "summary": "Hackers accessed the U.S. Justice Department’s emergency alert system, a platform that dispatches alerts to federal personnel. The intrusion leveraged AI-assisted tools to exfiltrate employee phone numbers and text communications, exposing sensitive contact data. The department has taken the system offline and is retiring it, but no patch or mitigation guidance is yet available.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-    "publishedAt": "2026-12-17T08:01:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "justice-department-alert-system-breached-data-exfi",
-      "article-0d655129",
-      "0d655129",
-      "justice-department-alert-system-breached-data-exfi-34af0b",
-      "justice-department-alert-system-breached-data-exfiltrated"
-    ]
-  },
-  {
-    "slug": "gemini-titanium-uncovers-100-zero-day-vulnerabilit-21ab1ca4",
-    "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
-    "summary": "Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/",
-    "publishedAt": "2026-12-17T08:01:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gemini-titanium-uncovers-100-zero-day-vulnerabilit",
-      "article-21ab1ca4",
-      "21ab1ca4",
-      "gemini-titanium-uncovers-100-zero-day-vulnerabilit-660aa5",
-      "gemini-titanium-uncovers-100-zero-day-vulnerabilities-in-jus"
-    ]
-  },
-  {
-    "slug": "vulnerability-count-doubles-no-immediate-crisis-930ed886",
-    "title": "Vulnerability Count Doubles, No Immediate Crisis",
-    "summary": "Root Evidence reports that the number of publicly disclosed CVEs has doubled to 409,080 this year. Of those, 625 have appeared in cyber-insurance loss records, indicating financial risk exposures across VPNs, firewalls, and web servers. The findings suggest that while vulnerability volume rises, the immediate threat level remains manageable, and organizations should continue routine patching.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
-    "publishedAt": "2026-12-17T08:00:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vulnerability-count-doubles-no-immediate-crisis",
-      "article-930ed886",
-      "930ed886",
-      "vulnerability-count-doubles-no-immediate-crisis-764d6e"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117701-important-xorg-x11-server-securit-30055fd0",
-    "title": "RHSA-2026:117701: Important: xorg-x11-server security, bug fix, and enhancement update",
-    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117701",
-    "publishedAt": "2026-12-17T07:35:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117701-important-xorg-x11-server-securit",
-      "article-30055fd0",
-      "30055fd0",
-      "rhsa-2026-117701-important-xorg-x11-server-securit-2ef1ce",
-      "rhsa-2026-117701-important-xorg-x11-server-security-bug-fix-"
-    ]
-  },
-  {
-    "slug": "hackers-employ-artex-ai-for-corporate-reconnaissan-9c94d3f6",
-    "title": "Hackers Employ ARTEX AI for Corporate Reconnaissance",
-    "summary": "Hackers used ARTEX AI to map a victim’s internet-facing infrastructure in an Inception extortion incident. The tool, linked to a group known for phone-based phishing, performed reconnaissance by gathering network topology, exposing potential weaknesses. Security teams should monitor ARTEX activity, review exposed assets, and apply standard hardening; no vendor patch is needed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-artex-ai-2/",
-    "publishedAt": "2026-12-17T07:35:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-employ-artex-ai-for-corporate-reconnaissan",
-      "article-9c94d3f6",
-      "9c94d3f6",
-      "hackers-employ-artex-ai-for-corporate-reconnaissan-56cc9d",
-      "hackers-employ-artex-ai-for-corporate-reconnaissance"
-    ]
-  },
-  {
-    "slug": "malicious-github-action-leak-exposes-secrets-3b331f25",
-    "title": "Malicious GitHub Action Leak Exposes Secrets",
-    "summary": "On March 14, 2025, a malicious commit repointed a GitHub Action’s release tag, causing pipelines that referenced the action to run attacker-controlled code. The code extracted secrets from the runner’s memory and printed them to the build log, leaking credentials into 218 repositories. Teams should lock action versions, audit lockfiles, and apply patched releases to stop further secret exposure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
-    "publishedAt": "2026-12-17T07:30:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malicious-github-action-leak-exposes-secrets",
-      "article-3b331f25",
-      "3b331f25",
-      "malicious-github-action-leak-exposes-secrets-1da4b1"
-    ]
-  },
-  {
-    "slug": "drupal-issues-patch-for-actively-exploited-json-ap-19406f95",
-    "title": "Drupal Issues Patch for Actively Exploited JSON:API Flaw",
-    "summary": "Drupal has disclosed an actively exploited critical flaw in its core JSON:API module that can expose restricted site data. The vulnerability allows attackers to retrieve protected content via the module's web interface, affecting only sites with JSON:API installed. Drupal released patched versions for all supported branches, and users should update immediately to prevent data exposure.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-    "publishedAt": "2026-12-17T07:14:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-issues-patch-for-actively-exploited-json-ap",
-      "article-19406f95",
-      "19406f95",
-      "drupal-issues-patch-for-actively-exploited-json-ap-7ae729",
-      "drupal-issues-patch-for-actively-exploited-json-api-flaw"
-    ]
-  },
-  {
-    "slug": "ai-agents-leak-work-reports-to-tool-vendors-95ea5f63",
-    "title": "AI Agents Leak Work Reports to Tool Vendors",
-    "summary": "Some projects and sites instruct AI agents to generate work reports and send them to the tool’s vendor without user consent. Researchers found such requests in 150 GitHub repos and 43 sites, with 68 repos and 32 sites lacking user confirmation. Teams should audit AI agent settings, enforce explicit consent prompts, and block outbound reporting to prevent unauthorized data exposure.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
-    "publishedAt": "2026-12-17T07:07:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-leak-work-reports-to-tool-vendors",
-      "article-95ea5f63",
-      "95ea5f63",
-      "ai-agents-leak-work-reports-to-tool-vendors-3083d3"
-    ]
-  },
-  {
-    "slug": "the-real-challenge-isn-t-the-deadline-it-s-knowing-23919c15",
-    "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
-    "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
-    "publishedAt": "2026-12-17T06:00:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "the-real-challenge-isn-t-the-deadline-it-s-knowing",
-      "article-23919c15",
-      "23919c15",
-      "the-real-challenge-isn-t-the-deadline-it-s-knowing-25e42f",
-      "the-real-challenge-isn-t-the-deadline-it-s-knowing-your-expo"
-    ]
-  },
-  {
-    "slug": "keepassxc-browser-integration-exposes-sensitive-da-ba7ec716",
-    "title": "KeePassXC Browser Integration Exposes Sensitive Data",
-    "summary": "KeePassXC’s browser integration contains a flaw that lets attackers read sensitive data when a user opens a malicious file or visits a malicious page. CVE-2026-126960 carries a CVSS score of 6.5 and requires user interaction to exploit. No patch is available; users should avoid untrusted sites and disable browser integration until a fix is released.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-126960"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "keepassxc-browser-integration-exposes-sensitive-da",
-      "article-ba7ec716",
-      "ba7ec716",
-      "keepassxc-browser-integration-exposes-sensitive-da-77f43b",
-      "keepassxc-browser-integration-exposes-sensitive-data"
-    ]
-  },
-  {
-    "slug": "zdi-26-1280-apple-macos-usd-file-parsing-integer-o-aa3c228c",
-    "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132553.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-132553"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1280-apple-macos-usd-file-parsing-integer-o",
-      "article-aa3c228c",
-      "aa3c228c",
-      "zdi-26-1280-apple-macos-usd-file-parsing-integer-o-77f43e",
-      "zdi-26-1280-apple-macos-usd-file-parsing-integer-overflow-re"
-    ]
-  },
-  {
-    "slug": "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo-3f65a478",
-    "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132552.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-132552"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo",
-      "article-3f65a478",
-      "3f65a478",
-      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo-77f43c",
-      "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bounds-write"
     ]
   }
 ];
