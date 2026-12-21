@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:44:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Keycloak Authentication Bypass Exploited for Account Hijack</title>
+      <link>https://secubuzz.com/news/keycloak-authentication-bypass-exploited-for-accou-2d9373b2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/keycloak-authentication-bypass-exploited-for-accou-2d9373b2</guid>
+      <description><![CDATA[A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:53:54 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>GitHub AI Scan Flags Weak Cryptography by Default</title>
       <link>https://secubuzz.com/news/github-ai-scan-flags-weak-cryptography-by-default-71c533b8</link>
@@ -35,6 +44,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases gdm Security Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-gdm-security-update-for-rhel-9-8-fc859846</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gdm-security-update-for-rhel-9-8-fc859846</guid>
+      <description><![CDATA[Red Hat issued a gdm security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating; CVSS base scores for each flaw are listed in the referenced CVE links. Administrators should apply the gdm update promptly to mitigate the identified weaknesses and review the CVE details for remediation guidance.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:02:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119850">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases gstreamer1-plugins-good Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-good-update-fo-1033005d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-good-update-fo-1033005d</guid>
+      <description><![CDATA[Red Hat published a security update for gstreamer1-plugins-good on Red Enterprise Linux 10.2 Extended Update Support, fixing several vulnerabilities. The update is marked Important; CVSS base scores for each vulnerability are provided via the CVE links in the references. Users should install the gstreamer1-plugins-good patch immediately and consult the CVE entries for detailed mitigation steps.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:01:44 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119846">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Eurostar Supplier Breach Exposes Passenger Personal Data</title>
       <link>https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</guid>
@@ -42,6 +69,24 @@
       <pubDate>Mon, 21 Dec 2026 02:46:45 GMT</pubDate>
       <source url="https://cybersecuritynews.com/eurostar-hacked/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases GDM Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-gdm-security-update-f1e33bd6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gdm-security-update-f1e33bd6</guid>
+      <description><![CDATA[A vulnerability in Red Hat Enterprise Linux 9.4’s gdm could allow attackers to gain unauthorized access to the graphical login manager. The advisory references CVSS base scores in its CVE links, yet no active exploitation has been reported, suggesting a moderate threat level. Red Hat recommends applying the patch via RHEL 9.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:30:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119828">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates GStreamer Bad Free Plugins</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gstreamer-bad-free-plugins-d74e0976</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer-bad-free-plugins-d74e0976</guid>
+      <description><![CDATA[A flaw in Red Hat Enterprise Linux 8.4’s gstreamer1-plugins-bad-free permits attackers to exploit media processing, potentially enabling code execution. The advisory lists CVSS base scores via CVE links, but no public exploit has surfaced, indicating a moderate risk. Red Hat urges users to install the update through RHEL 8.4 update channels, which includes the necessary fixes.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:29:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119856">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Updates GStreamer Plugins for RHEL 8.4</title>
@@ -410,51 +455,6 @@
       <description><![CDATA[An update is now available for Red Hat Ansible Automation Platform 2.6 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Fri, 18 Dec 2026 21:08:11 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118913">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118891: Critical: kpatch-patch-6_12_0-264_20_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1</guid>
-      <description><![CDATA[An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:07:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118891">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115812: Critical: OpenShift Container Platform 4.18.64 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115812-critical-openshift-container-plat-b4d89bde</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115812-critical-openshift-container-plat-b4d89bde</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:04:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115812">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:116565: Critical: OpenShift Container Platform 4.17.62 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-116565-critical-openshift-container-plat-752b6bca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-116565-critical-openshift-container-plat-752b6bca</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.17.62 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.17. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:03:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116565">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:115935: Critical: OpenShift Container Platform 4.16.79 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-115935-critical-openshift-container-plat-654228a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115935-critical-openshift-container-plat-654228a2</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.16.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:03:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:115935">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118888: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:01:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118888">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

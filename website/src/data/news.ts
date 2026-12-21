@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "keycloak-authentication-bypass-exploited-for-accou-2d9373b2",
+    "title": "Keycloak Authentication Bypass Exploited for Account Hijack",
+    "summary": "A critical Keycloak authentication bypass flaw is exploited, letting attackers hijack user accounts, including administrators, without passwords or MFA. The vulnerability permits unauthenticated credential takeover by bypassing login checks, nullifying password and MFA controls; no CVE is cited, but the flaw is actively used. Keycloak maintainers have released patches; organizations should apply the latest update immediately and verify MFA enforcement.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "publishedAt": "2026-12-21T03:53:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "keycloak-authentication-bypass-exploited-for-accou",
+      "article-2d9373b2",
+      "2d9373b2",
+      "keycloak-authentication-bypass-exploited-for-accou-7118a7",
+      "keycloak-authentication-bypass-exploited-for-account-hijack"
+    ]
+  },
+  {
     "slug": "github-ai-scan-flags-weak-cryptography-by-default-71c533b8",
     "title": "GitHub AI Scan Flags Weak Cryptography by Default",
     "summary": "GitHub has enabled AI Scan to flag weak and classical cryptography by default in repositories that already use the feature. Each alert identifies the code or configuration, explains the vulnerability reason, and recommends remediation actions. A search across repositories lists algorithm occurrences, but does not determine if the code employs them for secure connections or signatures.",
@@ -67,6 +86,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-gdm-security-update-for-rhel-9-8-fc859846",
+    "title": "Red Hat Releases gdm Security Update for RHEL 9.8",
+    "summary": "Red Hat issued a gdm security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating; CVSS base scores for each flaw are listed in the referenced CVE links. Administrators should apply the gdm update promptly to mitigate the identified weaknesses and review the CVE details for remediation guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119850",
+    "publishedAt": "2026-12-21T03:02:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gdm-security-update-for-rhel-9-8",
+      "article-fc859846",
+      "fc859846",
+      "red-hat-releases-gdm-security-update-for-rhel-9-8-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-plugins-good-update-fo-1033005d",
+    "title": "Red Hat Releases gstreamer1-plugins-good Update for RHEL 10.2",
+    "summary": "Red Hat published a security update for gstreamer1-plugins-good on Red Enterprise Linux 10.2 Extended Update Support, fixing several vulnerabilities. The update is marked Important; CVSS base scores for each vulnerability are provided via the CVE links in the references. Users should install the gstreamer1-plugins-good patch immediately and consult the CVE entries for detailed mitigation steps.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119846",
+    "publishedAt": "2026-12-21T03:01:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-plugins-good-update-fo",
+      "article-1033005d",
+      "1033005d",
+      "red-hat-releases-gstreamer1-plugins-good-update-fo-2ef2bb",
+      "red-hat-releases-gstreamer1-plugins-good-update-for-rhel-10-"
+    ]
+  },
+  {
     "slug": "eurostar-supplier-breach-exposes-passenger-persona-bb85997f",
     "title": "Eurostar Supplier Breach Exposes Passenger Personal Data",
     "summary": "Eurostar confirmed a December 17, 2026 incident involving a supplier’s software that potentially exposed passengers’ personal information and booking details. No payment data, passport details, or passwords were reported compromised, and Eurostar issued a warning to affected passengers. The operator recommends monitoring personal accounts and changing credentials, while the incident remains under investigation by security teams.",
@@ -83,6 +139,42 @@ export const news: NewsBrief[] = [
       "bb85997f",
       "eurostar-supplier-breach-exposes-passenger-persona-567612",
       "eurostar-supplier-breach-exposes-passenger-personal-data"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gdm-security-update-f1e33bd6",
+    "title": "Red Hat Releases GDM Security Update",
+    "summary": "A vulnerability in Red Hat Enterprise Linux 9.4’s gdm could allow attackers to gain unauthorized access to the graphical login manager. The advisory references CVSS base scores in its CVE links, yet no active exploitation has been reported, suggesting a moderate threat level. Red Hat recommends applying the patch via RHEL 9.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119828",
+    "publishedAt": "2026-12-21T02:30:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gdm-security-update",
+      "article-f1e33bd6",
+      "f1e33bd6",
+      "red-hat-releases-gdm-security-update-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-gstreamer-bad-free-plugins-d74e0976",
+    "title": "Red Hat Updates GStreamer Bad Free Plugins",
+    "summary": "A flaw in Red Hat Enterprise Linux 8.4’s gstreamer1-plugins-bad-free permits attackers to exploit media processing, potentially enabling code execution. The advisory lists CVSS base scores via CVE links, but no public exploit has surfaced, indicating a moderate risk. Red Hat urges users to install the update through RHEL 8.4 update channels, which includes the necessary fixes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119856",
+    "publishedAt": "2026-12-21T02:29:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gstreamer-bad-free-plugins",
+      "article-d74e0976",
+      "d74e0976",
+      "red-hat-updates-gstreamer-bad-free-plugins-2ef2bb"
     ]
   },
   {
@@ -9654,102 +9746,6 @@ export const news: NewsBrief[] = [
       "article-40e39771",
       "40e39771",
       "rhsa-2026-117055-important-cockpit-security-update-2ef1b4"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115147-critical-red-hat-jboss-core-servi-a18fc7fb",
-    "title": "RHSA-2026:115147: Critical: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP9 security update",
-    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 9 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115147",
-    "publishedAt": "2026-12-16T16:47:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115147-critical-red-hat-jboss-core-servi",
-      "article-a18fc7fb",
-      "a18fc7fb",
-      "rhsa-2026-115147-critical-red-hat-jboss-core-servi-2ef0cf",
-      "rhsa-2026-115147-critical-red-hat-jboss-core-services-apache"
-    ]
-  },
-  {
-    "slug": "randreaper-wiper-masquerades-as-chkdsk-da696214",
-    "title": "RandReaper Wiper Masquerades as CHKDSK",
-    "summary": "RandReaper, a Rust-based UEFI wiper, targeted an Israeli company, erasing drives while masquerading as Windows CHKDSK. The malware runs at firmware level, bypassing OS security and leaving no visible process, complicating detection. Teams should update UEFI firmware, enable secure boot, and conduct comprehensive disk activity monitoring to mitigate similar attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "publishedAt": "2026-12-16T16:46:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "randreaper-wiper-masquerades-as-chkdsk",
-      "article-da696214",
-      "da696214",
-      "randreaper-wiper-masquerades-as-chkdsk-db117b"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115150-critical-red-hat-jboss-core-servi-0c5e59f3",
-    "title": "RHSA-2026:115150: Critical: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP9 security update",
-    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 9 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115150",
-    "publishedAt": "2026-12-16T16:44:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115150-critical-red-hat-jboss-core-servi",
-      "article-0c5e59f3",
-      "0c5e59f3",
-      "rhsa-2026-115150-critical-red-hat-jboss-core-servi-2ef0cf",
-      "rhsa-2026-115150-critical-red-hat-jboss-core-services-apache"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117054-important-cockpit-security-update-264f8e91",
-    "title": "RHSA-2026:117054: Important: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117054",
-    "publishedAt": "2026-12-16T16:42:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117054-important-cockpit-security-update",
-      "article-264f8e91",
-      "264f8e91",
-      "rhsa-2026-117054-important-cockpit-security-update-2ef1b4"
-    ]
-  },
-  {
-    "slug": "ubuntu-advises-on-neat-vnc-authentication-and-dos-f7c0b6d0",
-    "title": "Ubuntu Advises on Neat VNC Authentication and DoS Flaws",
-    "summary": "Released USN-9853-1, addressing Neat VNC vulnerabilities affecting 22.04, 24.04, and 26.04 LTS. CVE-2024-42458 permits authentication bypass via improper security type validation, while CVE-2026-42859 allows oversized RSA-AES keys to trigger crashes or potential arbitrary code execution, though only a denial-of-service PoC exists. Users should install the Ubuntu 22.04, 24.04, and 26.04 updates or apply the provided workarounds to mitigate the risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9853-1",
-    "publishedAt": "2026-12-16T16:36:35.000Z",
-    "cves": [
-      "CVE-2024-42458",
-      "CVE-2026-42859"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-advises-on-neat-vnc-authentication-and-dos",
-      "article-f7c0b6d0",
-      "f7c0b6d0",
-      "ubuntu-advises-on-neat-vnc-authentication-and-dos-7e16ae",
-      "ubuntu-advises-on-neat-vnc-authentication-and-dos-flaws"
     ]
   }
 ];
