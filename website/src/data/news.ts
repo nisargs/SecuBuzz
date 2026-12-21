@@ -11,6 +11,137 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "coinbase-data-breach-exposes-customer-kyc-verifica-b9243535",
+    "title": "Coinbase data breach exposes customer KYC verification information",
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+    "publishedAt": "2026-12-21T15:26:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-data-breach-exposes-customer-kyc-verifica",
+      "article-b9243535",
+      "b9243535",
+      "coinbase-data-breach-exposes-customer-kyc-verifica-184e0d",
+      "coinbase-data-breach-exposes-customer-kyc-verification-infor"
+    ]
+  },
+  {
+    "slug": "recap-wechat-0-click-microsoft-365-spoofing-redis-76348102",
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "summary": "Somewhere in an old database, a security bug survived for 24 years. A job interview can end in a company breach. An official software download can come with malware.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "publishedAt": "2026-12-21T15:10:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "recap-wechat-0-click-microsoft-365-spoofing-redis",
+      "article-76348102",
+      "76348102",
+      "recap-wechat-0-click-microsoft-365-spoofing-redis-5ffc6f",
+      "recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-pa"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-120541-important-gdm-security-update-5684fa56",
+    "title": "RHSA-2026:120541: Important: gdm security update",
+    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120541",
+    "publishedAt": "2026-12-21T15:01:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120541-important-gdm-security-update",
+      "article-5684fa56",
+      "5684fa56",
+      "rhsa-2026-120541-important-gdm-security-update-2efcb0"
+    ]
+  },
+  {
+    "slug": "why-infostealer-stolen-passwords-outlive-the-infec-829f5d2c",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "publishedAt": "2026-12-21T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "why-infostealer-stolen-passwords-outlive-the-infec",
+      "article-829f5d2c",
+      "829f5d2c",
+      "why-infostealer-stolen-passwords-outlive-the-infec-3471e1",
+      "why-infostealer-stolen-passwords-outlive-the-infection"
+    ]
+  },
+  {
+    "slug": "libyan-telecom-targeted-government-services-disrup-9459d98a",
+    "title": "Libyan Telecom Targeted, Government Services Disrupted",
+    "summary": "Hackers attacked Libya Telecom and Technology, a state-owned provider, disrupting government services across Tripoli. The assault leveraged unknown vectors, causing outages that forced LTT and government responders to isolate traffic and investigate the intrusion’s source. Authorities are deploying network segmentation and monitoring to mitigate further disruption while forensic analysis continues.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libyan-telecom-targeted-government-services-disrup",
+      "article-9459d98a",
+      "9459d98a",
+      "libyan-telecom-targeted-government-services-disrup-6c0244",
+      "libyan-telecom-targeted-government-services-disrupted"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-120405-important-kernel-security-update-2d0ecce3",
+    "title": "RHSA-2026:120405: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120405",
+    "publishedAt": "2026-12-21T14:46:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120405-important-kernel-security-update",
+      "article-2d0ecce3",
+      "2d0ecce3",
+      "rhsa-2026-120405-important-kernel-security-update-2efcab"
+    ]
+  },
+  {
+    "slug": "china-linked-attackers-used-ai-agents-to-target-ne-fc56831c",
+    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+    "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+    "publishedAt": "2026-12-21T14:34:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "china-linked-attackers-used-ai-agents-to-target-ne",
+      "article-fc56831c",
+      "fc56831c",
+      "china-linked-attackers-used-ai-agents-to-target-ne-60b6a7",
+      "china-linked-attackers-used-ai-agents-to-target-nearly-300-o"
+    ]
+  },
+  {
     "slug": "ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d",
     "title": "IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities",
     "summary": "IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.",
@@ -45,6 +176,39 @@ export const news: NewsBrief[] = [
       "article-765eee33",
       "765eee33",
       "cloudflare-launches-global-rate-limiting-feature-2c5132"
+    ]
+  },
+  {
+    "slug": "usn-9888-1-php-vulnerabilities-64dc34b4",
+    "title": "USN-9888-1: PHP vulnerabilities",
+    "summary": "An attacker could possibly use this issue to exhaust disk space, resulting in a denial of service. (CVE-2024-8928) It was discovered that PHP incorrectly handled multibyte characters when escaping shell command arguments. An attacker could possibly use this issue to conduct a cross-site scripting attack. (CVE-2026-150387) It was discovered that PHP incorrectly handled aborted included scripts when running as an Apache module.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-1",
+    "publishedAt": "2026-12-21T13:49:55.000Z",
+    "cves": [
+      "CVE-2024-8928",
+      "CVE-2026-150387",
+      "CVE-2026-128988",
+      "CVE-2026-150630",
+      "CVE-2026-150690",
+      "CVE-2026-150691",
+      "CVE-2026-150728",
+      "CVE-2026-150739",
+      "CVE-2026-151055",
+      "CVE-2026-151056",
+      "CVE-2026-151070",
+      "CVE-2026-151083",
+      "CVE-2026-151112",
+      "CVE-2026-151113"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9888-1-php-vulnerabilities",
+      "article-64dc34b4",
+      "64dc34b4",
+      "usn-9888-1-php-vulnerabilities-7e153e"
     ]
   },
   {
@@ -101,6 +265,25 @@ export const news: NewsBrief[] = [
       "07418526",
       "hackers-target-iphone-and-windows-users-through-co-e40fcd",
       "hackers-target-iphone-and-windows-users-through-compromised-"
+    ]
+  },
+  {
+    "slug": "kaspersky-blocks-threats-on-19-of-industrial-contr-88d30515",
+    "title": "Kaspersky Blocks Threats on 19% of Industrial Control Systems",
+    "summary": "Kaspersky security software detected and blocked malicious objects on 19.17% of industrial control system computers monitored in Q3 2026. The blocked threats represented a mix of malware and exploit attempts targeting industrial control system firmware and network protocols, but no confirmed breaches were reported. Security teams should maintain up-to-date Kaspersky signatures, apply vendor firmware updates, and monitor for similar activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/industrial-computers/",
+    "publishedAt": "2026-12-21T13:20:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kaspersky-blocks-threats-on-19-of-industrial-contr",
+      "article-88d30515",
+      "88d30515",
+      "kaspersky-blocks-threats-on-19-of-industrial-contr-4c0968",
+      "kaspersky-blocks-threats-on-19-of-industrial-control-systems"
     ]
   },
   {
@@ -1802,6 +1985,24 @@ export const news: NewsBrief[] = [
       "84bdce62",
       "red-enterprise-linux-7-gstreamer1-plugins-good-upd-2ef2bb",
       "red-enterprise-linux-7-gstreamer1-plugins-good-update"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-release-for-december-21-2026-99890477",
+    "title": "ISC Stormcast Release for December 21, 2026",
+    "summary": "The ISC Stormcast podcast for Monday, December 21, 2026, delivers a concise overview of the latest cyber threat landscape. It covers emerging malware trends, vulnerability disclosures, and notable incidents observed during the preceding week, providing analysts with actionable intelligence. Listeners are encouraged to review the episode and incorporate the highlighted mitigations into their defensive posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33642",
+    "publishedAt": "2026-12-21T02:05:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-release-for-december-21-2026",
+      "article-99890477",
+      "99890477",
+      "isc-stormcast-release-for-december-21-2026-57dd85"
     ]
   },
   {
@@ -5164,6 +5365,24 @@ export const news: NewsBrief[] = [
       "article-9fb4e4ab",
       "9fb4e4ab",
       "nist-seeks-deepfake-evidence-to-survive-court-18dbab"
+    ]
+  },
+  {
+    "slug": "ai-code-generation-lacks-security-safeguards-ded5ab42",
+    "title": "AI Code Generation Lacks Security Safeguards",
+    "summary": "The article notes that AI-assisted code generation speeds development but often neglects essential security controls. AI models can embed hidden vulnerabilities-such as insecure defaults, hardcoded credentials, or weak input validation-that attackers may exploit if unchecked. The piece urges rigorous code reviews, static analysis, and secure coding guidelines to mitigate risks from AI-generated code.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
+    "publishedAt": "2026-12-18T10:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-code-generation-lacks-security-safeguards",
+      "article-ded5ab42",
+      "ded5ab42",
+      "ai-code-generation-lacks-security-safeguards-33109c"
     ]
   },
   {
@@ -9490,212 +9709,6 @@ export const news: NewsBrief[] = [
       "e6490971",
       "barracuda-email-gateway-zero-day-enables-device-ta-29f015",
       "barracuda-email-gateway-zero-day-enables-device-takeover"
-    ]
-  },
-  {
-    "slug": "kernel-update-for-rhel-9-released-64ae3437",
-    "title": "Kernel Update for RHEL 9 Released",
-    "summary": "Red Hat issued a kernel security update for RHEL 9, fixing several bugs and adding enhancements. The patch addresses multiple kernel vulnerabilities, each with a CVSS base score, but no active exploitation has been reported, and it includes performance improvements. Systems should install RHSA-2026:117765, verify kernel stability post-update, and restart affected services.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117765",
-    "publishedAt": "2026-12-17T09:37:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-for-rhel-9-released",
-      "article-64ae3437",
-      "64ae3437",
-      "kernel-update-for-rhel-9-released-2ef1ce"
-    ]
-  },
-  {
-    "slug": "emperador-ransomware-demands-10m-threatens-data-le-1f43e897",
-    "title": "Emperador Ransomware Demands $10M, Threatens Data Leak",
-    "summary": "Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to release 3.9 GB of stolen data. The demand appeared on October 25, 2026, on a leak-site that posted sample files and labeled the archive “To Publish,” showing a planned extortion.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/emperador-ransomware-gang/",
-    "publishedAt": "2026-12-17T09:30:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "emperador-ransomware-demands-10m-threatens-data-le",
-      "article-1f43e897",
-      "1f43e897",
-      "emperador-ransomware-demands-10m-threatens-data-le-3f9abe",
-      "emperador-ransomware-demands-10m-threatens-data-leak"
-    ]
-  },
-  {
-    "slug": "ai-deepfake-tool-generates-fake-nudes-for-extortio-c880ee54",
-    "title": "AI Deepfake Tool Generates Fake Nudes for Extortion",
-    "summary": "A dark-web AI deepfake tool can transform a single photo into pornographic videos, enabling scammers to extort victims. The tool uses generative adversarial networks to create realistic sexual content, bypassing traditional image-editing limits and enabling rapid threat production. Security teams should monitor unsolicited requests, block deepfake domains, and educate users on risks of sharing personal images.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
-    "publishedAt": "2026-12-17T09:25:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-deepfake-tool-generates-fake-nudes-for-extortio",
-      "article-c880ee54",
-      "c880ee54",
-      "ai-deepfake-tool-generates-fake-nudes-for-extortio-47f73f",
-      "ai-deepfake-tool-generates-fake-nudes-for-extortion"
-    ]
-  },
-  {
-    "slug": "ai-powered-hackers-breach-us-justice-department-em-7d73bb05",
-    "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
-    "summary": "Hackers infiltrated the U.S. Department of Justice’s emergency alert system amid a series of AI-assisted attacks on government servers utilizing Microsoft web software. Forbes reported on December 16 that the attackers accessed databases containing government employees’ phone numbers and text communications.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/",
-    "publishedAt": "2026-12-17T09:15:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-hackers-breach-us-justice-department-em",
-      "article-7d73bb05",
-      "7d73bb05",
-      "ai-powered-hackers-breach-us-justice-department-em-5eaf40",
-      "ai-powered-hackers-breach-us-justice-department-emergency-al"
-    ]
-  },
-  {
-    "slug": "google-launches-gemini-titanium-zero-day-hunting-a-e811b14d",
-    "title": "Google Launches Gemini Titanium Zero-Day Hunting AI",
-    "summary": "Google released Gemini Titanium, a zero-day hunting AI, to vetted partners. The model was tested for 48 hours, uncovering over 100 zero-days, and is designed to counter automated agent-driven attacks. Access is limited through Fairwind Beacon, requiring vetting and safeguards; defenders should apply the model under controlled conditions in the cloud.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
-    "publishedAt": "2026-12-17T09:12:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-launches-gemini-titanium-zero-day-hunting-a",
-      "article-e811b14d",
-      "e811b14d",
-      "google-launches-gemini-titanium-zero-day-hunting-a-2a3855",
-      "google-launches-gemini-titanium-zero-day-hunting-ai"
-    ]
-  },
-  {
-    "slug": "php-announces-critical-security-release-for-decemb-a34a42fd",
-    "title": "PHP Announces Critical Security Release for December 17",
-    "summary": "The PHP Foundation announced a critical security release scheduled for December 17, 2026, to address vulnerabilities affecting all supported PHP versions. The release will be available between 2:00 and 2:30 p.m. UTC, following the language’s regular four-week cycle. Defenders should download and apply the update promptly to mitigate the identified security issues across all supported platforms.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-    "publishedAt": "2026-12-17T08:47:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-announces-critical-security-release-for-decemb",
-      "article-a34a42fd",
-      "a34a42fd",
-      "php-announces-critical-security-release-for-decemb-3315c0",
-      "php-announces-critical-security-release-for-december-17"
-    ]
-  },
-  {
-    "slug": "any-run-enhances-soc-threat-triage-efficiency-9224d697",
-    "title": "ANY.RUN Enhances SOC Threat Triage Efficiency",
-    "summary": "ANY.RUN merges interactive malware analysis with real-world threat intelligence to let SOCs triage and respond to more threats using existing resources. The solution automates validation, enrichment, and correlation across disconnected tools, cutting alert queues, escalations, and response times that otherwise widen exposure. Adopting ANY.RUN accelerates investigations, expands detection coverage, and preserves capacity for proactive defense.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
-    "publishedAt": "2026-12-17T08:46:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "any-run-enhances-soc-threat-triage-efficiency",
-      "article-9224d697",
-      "9224d697",
-      "any-run-enhances-soc-threat-triage-efficiency-649ea7"
-    ]
-  },
-  {
-    "slug": "harness-launches-hardened-images-for-faster-zero-d-dcd3b47e",
-    "title": "Harness Launches Hardened Images for Faster Zero-Day Fixes",
-    "summary": "Harness released Hardened Images in its Security Testing Agent, letting teams deploy container services on hardened base images to cut vulnerabilities. The feature shows validation results that developers review before approving changes, addressing the surge of over 100,000 CVEs and doubled exploitation rates this year. Adopting the hardened images immediately reduces exposure until patches are applied.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
-    "publishedAt": "2026-12-17T08:43:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "harness-launches-hardened-images-for-faster-zero-d",
-      "article-dcd3b47e",
-      "dcd3b47e",
-      "harness-launches-hardened-images-for-faster-zero-d-25dbb9",
-      "harness-launches-hardened-images-for-faster-zero-day-fixes"
-    ]
-  },
-  {
-    "slug": "ohm-surpasses-90-cybersecurity-clients-redefining-8f8cb4e3",
-    "title": "OHM Surpasses 90 Cybersecurity Clients, Redefining PR",
-    "summary": "Omri Hurwitz Media (OHM) has exceeded 90 active cybersecurity retainer clients, marking a milestone in its technology PR strategy. OHM’s Modern PR model blends earned media, proprietary assets, executive thought leadership, broadcast media, digital amplification, and data-driven distribution. Growth reflects demand for integrated communications that combine media outreach with data-driven insights across cybersecurity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
-    "publishedAt": "2026-12-17T08:40:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ohm-surpasses-90-cybersecurity-clients-redefining",
-      "article-8f8cb4e3",
-      "8f8cb4e3",
-      "ohm-surpasses-90-cybersecurity-clients-redefining-4d61ab",
-      "ohm-surpasses-90-cybersecurity-clients-redefining-pr"
-    ]
-  },
-  {
-    "slug": "barracuda-email-gateway-flaw-enables-root-access-l-10ca2ace",
-    "title": "Barracuda Email Gateway Flaw Enables Root Access, Log Erasure",
-    "summary": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances, gaining root access and installing malware. The vulnerability, tracked by Barracuda, allowed attackers to delete log entries, obscuring detection, and was confirmed to affect a limited number of devices. Barracuda released a patch and recommends applying it; defenders should verify log integrity and monitor for unauthorized changes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-    "publishedAt": "2026-12-17T08:36:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-email-gateway-flaw-enables-root-access-l",
-      "article-10ca2ace",
-      "10ca2ace",
-      "barracuda-email-gateway-flaw-enables-root-access-l-32ff52",
-      "barracuda-email-gateway-flaw-enables-root-access-log-erasure"
-    ]
-  },
-  {
-    "slug": "hack-for-hire-group-targets-gulf-strategic-sectors-1a87e63d",
-    "title": "Hack-for-Hire Group Targets Gulf Strategic Sectors",
-    "summary": "Researchers identified TA393, a hack-for-hire cluster, targeting government, investment, and energy entities in the UAE and Saudi Arabia with credential-phishing. Proofpoint observed the campaign from November 2025 to September 2026, using spear-phishing emails to harvest privileged credentials. Security teams should enforce MFA, monitor anomalous logins, and conduct phishing awareness training to mitigate the threat.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-    "publishedAt": "2026-12-17T08:30:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hack-for-hire-group-targets-gulf-strategic-sectors",
-      "article-1a87e63d",
-      "1a87e63d",
-      "hack-for-hire-group-targets-gulf-strategic-sectors-6fc328"
     ]
   }
 ];

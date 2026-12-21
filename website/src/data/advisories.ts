@@ -2,6 +2,60 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-59182",
+    "cveID": "CVE-2026-59182",
+    "slug": "cve-2026-59182",
+    "vendor": "Go",
+    "product": "shellhub · shellhub-io",
+    "name": "ShellHub passes untrusted environment variables into SSH sessions",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-454",
+    "ransomware": false,
+    "description": "ShellHub SSH server is vulnerable to environment variable injection attacks, allowing authenticated users to set dangerous environment variables that can expose sensitive system information and potentially compromise security.",
+    "requiredAction": "Upgrade shellhub · shellhub-io to version 0.26.0-rc.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59182"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2024-52808",
+    "cveID": "CVE-2024-52808",
+    "slug": "cve-2024-52808",
+    "vendor": "Go",
+    "product": "minder · mindersec",
+    "name": "Minder emails have HTML injection through organization names",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "Issue: Details of following issue where attackers are able to inject HTML into the organization field at Steps to reproduce: Register at Inject the organization with fake login HTML payload. Open the victim's test email, HTML will be rendered. <img width=\"977\" alt=\"Screenshot 2024-08-20 at 2 39 31 AM\" src=\" Fake login page in the email template. FIX: please encode and validate input fields.",
+    "requiredAction": "Upgrade minder · mindersec to version 0.0.73 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52808"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-152070",
     "slug": "cve-2026-152070",
     "vendor": "Acronis",
@@ -2093,52 +2147,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-3422-566c-6jgv"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-vj8w-6ggc-jp53",
-    "cveID": "GHSA-vj8w-6ggc-jp53",
-    "slug": "ghsa-vj8w-6ggc-jp53",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "Directus exposed the utility endpoints POST /utils/hash/generate and POST /utils/hash/verify to unauthenticated callers. The verify endpoint validated a caller-supplied Argon2 hash directly.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-x6rf-prwv-q8pp",
-    "cveID": "GHSA-x6rf-prwv-q8pp",
-    "slug": "ghsa-x6rf-prwv-q8pp",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Denial of service on GET /assets/<id> in Directus. The transform-eligibility check in AssetsService.getAsset validates only the source image's stored dimensions against ASSETS_TRANSFORM_IMAGE_MAX_DIMENSION (default 6000).",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
       }
     ],
     "source": "GITHUB"
