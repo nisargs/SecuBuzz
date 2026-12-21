@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:46:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Congress Tightens AI Export Controls After Nvidia Leak</title>
+      <link>https://secubuzz.com/news/congress-tightens-ai-export-controls-after-nvidia-ef11b59a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/congress-tightens-ai-export-controls-after-nvidia-ef11b59a</guid>
+      <description><![CDATA[Congress has accelerated AI export controls after investigations revealed Nvidia technology was transferred to China. The move addresses national security concerns over advanced GPU and AI model components that could enhance adversary capabilities. The legislation expands the Commerce Department’s jurisdiction, imposes stricter licensing requirements, and mandates reporting of suspicious transfers.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:37:18 GMT</pubDate>
+      <source url="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Native Instruments Breach via Unrevoked Credential</title>
+      <link>https://secubuzz.com/news/native-instruments-breach-via-unrevoked-credential-0e41be9b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/native-instruments-breach-via-unrevoked-credential-0e41be9b</guid>
+      <description><![CDATA[Native Instruments disclosed a data breach on 1 December 2026 where a related party’s active credential was used to copy limited customer account data. The flaw arose because the credential remained unrevoked after the party’s departure, enabling unauthenticated data extraction. Native Instruments is emailing affected customers and has revoked the credential, advising users to monitor account activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:28:26 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Buildah Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-buildah-security-update-4d21c0eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-buildah-security-update-4d21c0eb</guid>
+      <description><![CDATA[Red Hat released an Important security update for buildah on Red Enterprise Linux 10. The update addresses vulnerabilities whose CVSS base scores are listed in the CVE references, indicating high-severity flaws that could allow remote code execution. Administrators should apply the buildah update immediately to mitigate potential exploitation of the identified weaknesses.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:22:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119898">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important GStreamer Bad-Free Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer-bad-free-update-23e8b6d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-gstreamer-bad-free-update-23e8b6d4</guid>
+      <description><![CDATA[Red Hat released an Important security update for gstreamer1-plugins-bad-free on Red Enterprise Linux 9.6 EUS. The update patches vulnerabilities with CVSS base scores listed in the CVE references, signifying high-severity weaknesses that could enable remote code execution. System administrators should apply the gstreamer1-plugins-bad-free update promptly to prevent exploitation of the identified flaws.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:15:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119997">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Kernel Update for RHEL 8.6</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-8-6-e7611c37</link>
@@ -24,6 +60,15 @@
       <pubDate>Mon, 21 Dec 2026 07:32:35 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119951">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>FBI Exposes North Korea-Linked Scam Behind Binance Heist</title>
+      <link>https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</guid>
+      <description><![CDATA[The FBI uncovered a fake blockchain firm used by North Korea-linked TraderTraitor actors to target DevOps staff at cryptocurrency firms. The social engineering campaign aimed to harvest credentials and transfer $6.3 billion in virtual assets, exploiting trust in vendor relationships. Security teams should verify vendor identities, enforce MFA for DevOps accounts, and monitor anomalous credential usage.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:27:23 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html">The Hacker News</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>Detecting Compromised AI Agents</title>
@@ -107,12 +152,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-bad-free-update-d99d34b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-bad-free-update-d99d34b3</guid>
+      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 8.8, addressing media-processing flaws that could enable remote code execution. The advisory lists CVSS scores but does not provide CVE identifiers, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest gstreamer1-plugins-bad-free package.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:47:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119858">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>GPT-6.3 Astra Claims BitLocker Unlock Without Key</title>
       <link>https://secubuzz.com/news/gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d</guid>
       <description><![CDATA[A report claims GPT-6.3 Astra can unlock a BitLocker-protected ASUS laptop without the recovery key by resetting the BIOS. The claim lacks disclosed technical details and does not show the tool exploits a Microsoft encryption flaw or a zero-day vulnerability. Until verification or a patch is released, teams should treat the claim as unverified and keep standard BitLocker protections.]]></description>
       <pubDate>Mon, 21 Dec 2026 03:46:43 GMT</pubDate>
       <source url="https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-bad-free-update-e29d42de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-bad-free-update-e29d42de</guid>
+      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 10.0, fixing media-processing flaws that could allow remote code execution. The advisory lists CVSS scores but omits CVE IDs, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest package.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:42:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119853">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Sun, 20 Dec 2026 06:07:55 GMT</pubDate>
       <source url="https://cybersecuritynews.com/critical-vite-flaw-exploited/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code</title>
-      <link>https://secubuzz.com/news/threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/threat-actors-post-fake-github-fixes-to-push-malwa-2e088dd9</guid>
-      <description><![CDATA[Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.]]></description>
-      <pubDate>Sat, 19 Dec 2026 15:26:32 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Konami Breach Affects 2.24 Million Accounts</title>
-      <link>https://secubuzz.com/news/konami-breach-affects-2-24-million-accounts-03101db2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/konami-breach-affects-2-24-million-accounts-03101db2</guid>
-      <description><![CDATA[Konami disclosed a breach exposing account data for up to 2.24 million users, including records from 2003. Unauthorized access to the Konami Style online store database leaked usernames, passwords, and personal information; exploitation details remain unknown. Konami urges users to change passwords immediately, monitors affected accounts for suspicious activity, and recommends enforcing multi-factor authentication.]]></description>
-      <pubDate>Sat, 19 Dec 2026 15:17:34 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Russian Hacker Jailed in US for Sector16 Operations</title>
-      <link>https://secubuzz.com/news/russian-hacker-jailed-in-us-for-sector16-operation-9f58befe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-hacker-jailed-in-us-for-sector16-operation-9f58befe</guid>
-      <description><![CDATA[Artem Revenskii, a member of Russian government-sponsored Sector16, was arrested in the United States for attacks on industrial control and SCADA systems. Sector16 used credential theft and remote code execution to compromise critical infrastructure, but no large-scale data breach was reported. U.S. authorities charged Revenskii, highlighting the importance of monitoring supply-chain and industrial control system security.]]></description>
-      <pubDate>Sat, 19 Dec 2026 12:24:27 GMT</pubDate>
-      <source url="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">SecurityWeek</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>RHSA-2026:119053: Important: php:7.4 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5</guid>
-      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Sat, 19 Dec 2026 08:56:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119053">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:119052: Important: php:8.3 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-119052-important-php-8-3-security-update-c5f166ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119052-important-php-8-3-security-update-c5f166ed</guid>
-      <description><![CDATA[An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Sat, 19 Dec 2026 08:11:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119052">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
-      <link>https://secubuzz.com/news/google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82</guid>
-      <description><![CDATA[A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.]]></description>
-      <pubDate>Sat, 19 Dec 2026 07:23:54 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Five Fake Meta Muse Apps on Apple&apos;s App Store Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://secubuzz.com/news/five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae</guid>
-      <description><![CDATA[Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.]]></description>
-      <pubDate>Sat, 19 Dec 2026 06:57:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

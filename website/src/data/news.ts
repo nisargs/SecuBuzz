@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "congress-tightens-ai-export-controls-after-nvidia-ef11b59a",
+    "title": "Congress Tightens AI Export Controls After Nvidia Leak",
+    "summary": "Congress has accelerated AI export controls after investigations revealed Nvidia technology was transferred to China. The move addresses national security concerns over advanced GPU and AI model components that could enhance adversary capabilities. The legislation expands the Commerce Department’s jurisdiction, imposes stricter licensing requirements, and mandates reporting of suspicious transfers.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "publishedAt": "2026-12-21T08:37:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "congress-tightens-ai-export-controls-after-nvidia",
+      "article-ef11b59a",
+      "ef11b59a",
+      "congress-tightens-ai-export-controls-after-nvidia-78cb4f",
+      "congress-tightens-ai-export-controls-after-nvidia-leak"
+    ]
+  },
+  {
+    "slug": "native-instruments-breach-via-unrevoked-credential-0e41be9b",
+    "title": "Native Instruments Breach via Unrevoked Credential",
+    "summary": "Native Instruments disclosed a data breach on 1 December 2026 where a related party’s active credential was used to copy limited customer account data. The flaw arose because the credential remained unrevoked after the party’s departure, enabling unauthenticated data extraction. Native Instruments is emailing affected customers and has revoked the credential, advising users to monitor account activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+    "publishedAt": "2026-12-21T08:28:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "native-instruments-breach-via-unrevoked-credential",
+      "article-0e41be9b",
+      "0e41be9b",
+      "native-instruments-breach-via-unrevoked-credential-2db551"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-buildah-security-update-4d21c0eb",
+    "title": "Red Hat Issues Important Buildah Security Update",
+    "summary": "Red Hat released an Important security update for buildah on Red Enterprise Linux 10. The update addresses vulnerabilities whose CVSS base scores are listed in the CVE references, indicating high-severity flaws that could allow remote code execution. Administrators should apply the buildah update immediately to mitigate potential exploitation of the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119898",
+    "publishedAt": "2026-12-21T08:22:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-buildah-security-update",
+      "article-4d21c0eb",
+      "4d21c0eb",
+      "red-hat-issues-important-buildah-security-update-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-gstreamer-bad-free-update-23e8b6d4",
+    "title": "Red Hat Issues Important GStreamer Bad-Free Update",
+    "summary": "Red Hat released an Important security update for gstreamer1-plugins-bad-free on Red Enterprise Linux 9.6 EUS. The update patches vulnerabilities with CVSS base scores listed in the CVE references, signifying high-severity weaknesses that could enable remote code execution. System administrators should apply the gstreamer1-plugins-bad-free update promptly to prevent exploitation of the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119997",
+    "publishedAt": "2026-12-21T08:15:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-gstreamer-bad-free-update",
+      "article-23e8b6d4",
+      "23e8b6d4",
+      "red-hat-issues-important-gstreamer-bad-free-update-2ef2bf"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-update-for-rhel-8-6-e7611c37",
     "title": "Red Hat Releases Kernel Update for RHEL 8.6",
     "summary": "Red Hat issued a kernel security update for Red Enterprise Linux 8.6 Advanced Mission Critical and Extended Update Support Long-Life Add-On platforms. The update addresses multiple kernel vulnerabilities rated as Important, with CVSS base scores available via CVE links in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified flaws.",
@@ -44,6 +117,25 @@ export const news: NewsBrief[] = [
       "article-97d2d3c9",
       "97d2d3c9",
       "red-hat-issues-kernel-update-for-rhel-8-4-2ef2bf"
+    ]
+  },
+  {
+    "slug": "fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581",
+    "title": "FBI Exposes North Korea-Linked Scam Behind Binance Heist",
+    "summary": "The FBI uncovered a fake blockchain firm used by North Korea-linked TraderTraitor actors to target DevOps staff at cryptocurrency firms. The social engineering campaign aimed to harvest credentials and transfer $6.3 billion in virtual assets, exploiting trust in vendor relationships. Security teams should verify vendor identities, enforce MFA for DevOps accounts, and monitor anomalous credential usage.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "publishedAt": "2026-12-21T07:27:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-exposes-north-korea-linked-scam-behind-binance",
+      "article-7fab0581",
+      "7fab0581",
+      "fbi-exposes-north-korea-linked-scam-behind-binance-36059e",
+      "fbi-exposes-north-korea-linked-scam-behind-binance-heist"
     ]
   },
   {
@@ -212,6 +304,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-gstreamer1-plugins-bad-free-update-d99d34b3",
+    "title": "Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 8",
+    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 8.8, addressing media-processing flaws that could enable remote code execution. The advisory lists CVSS scores but does not provide CVE identifiers, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest gstreamer1-plugins-bad-free package.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119858",
+    "publishedAt": "2026-12-21T03:47:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-plugins-bad-free-update",
+      "article-d99d34b3",
+      "d99d34b3",
+      "red-hat-issues-gstreamer1-plugins-bad-free-update-2ef2bb",
+      "red-hat-issues-gstreamer1-plugins-bad-free-update-for-rhel-8"
+    ]
+  },
+  {
     "slug": "gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d",
     "title": "GPT-6.3 Astra Claims BitLocker Unlock Without Key",
     "summary": "A report claims GPT-6.3 Astra can unlock a BitLocker-protected ASUS laptop without the recovery key by resetting the BIOS. The claim lacks disclosed technical details and does not show the tool exploits a Microsoft encryption flaw or a zero-day vulnerability. Until verification or a patch is released, teams should treat the claim as unverified and keep standard BitLocker protections.",
@@ -227,6 +338,25 @@ export const news: NewsBrief[] = [
       "article-d2d4497d",
       "d2d4497d",
       "gpt-6-3-astra-claims-bitlocker-unlock-without-key-1990dd"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gstreamer1-plugins-bad-free-update-e29d42de",
+    "title": "Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 10",
+    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 10.0, fixing media-processing flaws that could allow remote code execution. The advisory lists CVSS scores but omits CVE IDs, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest package.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119853",
+    "publishedAt": "2026-12-21T03:42:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-plugins-bad-free-update",
+      "article-e29d42de",
+      "e29d42de",
+      "red-hat-issues-gstreamer1-plugins-bad-free-update-2ef2bb",
+      "red-hat-issues-gstreamer1-plugins-bad-free-update-for-rhel-1"
     ]
   },
   {
@@ -829,21 +959,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "konami-breach-affects-2-24-million-accounts-03101db2",
-    "title": "Konami Breach Affects 2.24 Million Accounts",
-    "summary": "Konami disclosed a breach exposing account data for up to 2.24 million users, including records from 2003. Unauthorized access to the Konami Style online store database leaked usernames, passwords, and personal information; exploitation details remain unknown. Konami urges users to change passwords immediately, monitors affected accounts for suspicious activity, and recommends enforcing multi-factor authentication.",
+    "slug": "konami-style-online-service-breach-exposes-over-2-3b081843",
+    "title": "Konami Style Online Service Breach Exposes Over 2.2 Million Accounts",
+    "summary": "Konami's Konami Style online service suffered a data breach that exposed the account information of more than 2.2 million users. The attackers accessed the Konami Style database, retrieving usernames, passwords, emails, device identifiers, and legacy records dating back to 2003. Konami urged affected users to change passwords immediately, enabled multi-factor authentication, and is monitoring accounts for suspicious activity.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
     "publishedAt": "2026-12-19T15:17:34.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+      }
+    ],
     "aliases": [
-      "konami-breach-affects-2-24-million-accounts",
-      "article-03101db2",
-      "03101db2",
-      "konami-breach-affects-2-24-million-accounts-5e9b59"
+      "konami-style-online-service-breach-exposes-over-2",
+      "article-3b081843",
+      "3b081843",
+      "konami-style-online-service-breach-exposes-over-2-5e9b59",
+      "konami-style-online-service-breach-exposes-over-2-2-million-"
     ]
   },
   {
@@ -9620,127 +9756,6 @@ export const news: NewsBrief[] = [
       "c017a165",
       "iran-aligned-rusty-boots-deploys-destructive-randr-13adef",
       "iran-aligned-rusty-boots-deploys-destructive-randreaper-wipe"
-    ]
-  },
-  {
-    "slug": "msps-face-rising-ai-driven-attacks-in-2026-908d065b",
-    "title": "MSPs Face Rising AI-Driven Attacks in 2026",
-    "summary": "The 2026 security landscape saw a surge in AI-driven attacks, increased vulnerability exposure, and heightened scrutiny of MSP tools. Managed service providers, operating at the nexus of multiple networks, faced amplified defensive workloads and the need for rapid patch management. Key lessons emphasize automated monitoring, prioritized vulnerability remediation, and continuous security training to sustain resilience across client environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/",
-    "publishedAt": "2026-12-16T20:25:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "msps-face-rising-ai-driven-attacks-in-2026",
-      "article-908d065b",
-      "908d065b",
-      "msps-face-rising-ai-driven-attacks-in-2026-29f36b"
-    ]
-  },
-  {
-    "slug": "nokia-issues-advisory-for-zts-and-policy-controlle-57efb8d1",
-    "title": "Nokia Issues Advisory for ZTS and Policy Controller CVEs",
-    "summary": "Nokia disclosed vulnerabilities in its Policy Controller and ZTS, including CVE-2025-33021, CVE-2025-52932, and CVE-2026-5421, in affected versions. The flaws enable improper input validation, path traversal, and SSRF, potentially exposing files or forcing outbound requests to mitigate risk. Apply Nokia patches or workarounds promptly after reviewing advisory links to secure systems.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
-    "publishedAt": "2026-12-16T20:04:09.000Z",
-    "cves": [
-      "CVE-2025-33021",
-      "CVE-2025-52932",
-      "CVE-2026-5421"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nokia-issues-advisory-for-zts-and-policy-controlle",
-      "article-57efb8d1",
-      "57efb8d1",
-      "nokia-issues-advisory-for-zts-and-policy-controlle-678bc6",
-      "nokia-issues-advisory-for-zts-and-policy-controller-cves"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117267-important-mod-security-security-u-f74821f1",
-    "title": "RHSA-2026:117267: Important: mod_security security update",
-    "summary": "An update for mod_security is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117267",
-    "publishedAt": "2026-12-16T19:52:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117267-important-mod-security-security-u",
-      "article-f74821f1",
-      "f74821f1",
-      "rhsa-2026-117267-important-mod-security-security-u-2ef1bc",
-      "rhsa-2026-117267-important-mod-security-security-update"
-    ]
-  },
-  {
-    "slug": "cisco-asa-vulnerability-cve-2026-131524-exploited-8d2043c2",
-    "title": "Cisco ASA Vulnerability CVE-2026-131524 Exploited in Wild",
-    "summary": "Cisco Secure Firewall ASA and FTD software versions before 9.16.4.103 and 7.0.10 contain a vulnerability that attackers exploit to gain unauthorized access. The flaw, CVE-2026-131524, is actively exploited in the wild and has been listed in CISA’s Known Exploited Vulnerabilities catalog. Cisco released patches for affected versions; administrators should apply updates immediately and verify firewall rule integrity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
-    "publishedAt": "2026-12-16T19:44:26.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-asa-vulnerability-cve-2026-131524-exploited",
-      "article-8d2043c2",
-      "8d2043c2",
-      "cisco-asa-vulnerability-cve-2026-131524-exploited-1b599e",
-      "cisco-asa-vulnerability-cve-2026-131524-exploited-in-wild"
-    ]
-  },
-  {
-    "slug": "red-hat-cockpit-update-addresses-critical-security-113e3df6",
-    "title": "Red Hat Cockpit Update Addresses Critical Security Flaw",
-    "summary": "Red Hat released a cockpit security update for Enterprise Linux 9.4, addressing a flaw that could allow unauthorized web interface access. The vulnerability, rated Important by Red Hat Product Security, permits potential privilege escalation within cockpit, though no CVE ID is disclosed. Administrators should apply the RHSA-2026:117179 update immediately and review cockpit configuration to ensure secure operation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117179",
-    "publishedAt": "2026-12-16T19:27:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-cockpit-update-addresses-critical-security",
-      "article-113e3df6",
-      "113e3df6",
-      "red-hat-cockpit-update-addresses-critical-security-2ef1b8",
-      "red-hat-cockpit-update-addresses-critical-security-flaw"
-    ]
-  },
-  {
-    "slug": "new-linux-dirty-wrap-exploit-lets-unprivileged-use-92e2ec99",
-    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "publishedAt": "2026-12-16T19:26:51.000Z",
-    "cves": [
-      "CVE-2026-145930"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "new-linux-dirty-wrap-exploit-lets-unprivileged-use",
-      "article-92e2ec99",
-      "92e2ec99",
-      "new-linux-dirty-wrap-exploit-lets-unprivileged-use-4545ac",
-      "new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-ro"
     ]
   }
 ];
