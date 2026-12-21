@@ -11,6 +11,117 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "github-ai-scan-flags-weak-cryptography-by-default-71c533b8",
+    "title": "GitHub AI Scan Flags Weak Cryptography by Default",
+    "summary": "GitHub has enabled AI Scan to flag weak and classical cryptography by default in repositories that already use the feature. Each alert identifies the code or configuration, explains the vulnerability reason, and recommends remediation actions. A search across repositories lists algorithm occurrences, but does not determine if the code employs them for secure connections or signatures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+    "publishedAt": "2026-12-21T03:34:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-ai-scan-flags-weak-cryptography-by-default",
+      "article-71c533b8",
+      "71c533b8",
+      "github-ai-scan-flags-weak-cryptography-by-default-53932b"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-plugins-bad-free-secur-26f8d797",
+    "title": "Red Hat Releases gstreamer1-plugins-bad-free Security Patch",
+    "summary": "A flaw in gstreamer1-plugins-bad-free on RHEL 8.6 allows potential exploitation via media components. Red Hat rates the issue as Important, assigns a CVSS base score, but no public exploit is known. A security update is available for both Advanced Mission Critical and Extended Update Support; apply it promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119857",
+    "publishedAt": "2026-12-21T03:05:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-plugins-bad-free-secur",
+      "article-26f8d797",
+      "26f8d797",
+      "red-hat-releases-gstreamer1-plugins-bad-free-secur-2ef2bb",
+      "red-hat-releases-gstreamer1-plugins-bad-free-security-patch"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gstreamer1-plugins-good-security-pa-f6763565",
+    "title": "Red Hat Issues gstreamer1-plugins-good Security Patch",
+    "summary": "A vulnerability in gstreamer1-plugins-good on RHEL 9.6 permits potential exploitation through media handling routines. Red Hat classifies the flaw as Important, provides a CVSS base score, and no public exploit has been disclosed. The vendor has issued a patch for Extended Update Support; administrators should install it promptly to reduce risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119843",
+    "publishedAt": "2026-12-21T03:04:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-plugins-good-security-pa",
+      "article-f6763565",
+      "f6763565",
+      "red-hat-issues-gstreamer1-plugins-good-security-pa-2ef2bb",
+      "red-hat-issues-gstreamer1-plugins-good-security-patch"
+    ]
+  },
+  {
+    "slug": "eurostar-supplier-breach-exposes-passenger-persona-bb85997f",
+    "title": "Eurostar Supplier Breach Exposes Passenger Personal Data",
+    "summary": "Eurostar confirmed a December 17, 2026 incident involving a supplier’s software that potentially exposed passengers’ personal information and booking details. No payment data, passport details, or passwords were reported compromised, and Eurostar issued a warning to affected passengers. The operator recommends monitoring personal accounts and changing credentials, while the incident remains under investigation by security teams.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/eurostar-hacked/",
+    "publishedAt": "2026-12-21T02:46:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eurostar-supplier-breach-exposes-passenger-persona",
+      "article-bb85997f",
+      "bb85997f",
+      "eurostar-supplier-breach-exposes-passenger-persona-567612",
+      "eurostar-supplier-breach-exposes-passenger-personal-data"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb",
+    "title": "Red Hat Updates GStreamer Plugins for RHEL 8.4",
+    "summary": "Red Hat issued a security update for the gstreamer1-plugins-good package on RHEL 8.4, addressing vulnerabilities in multimedia processing components. Each flaw carries a CVSS base score per Red Hat Product Security, but no CVE ID or public exploit is referenced in the advisory. Apply the gstreamer1-plugins-good update promptly to maintain secure media handling.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119847",
+    "publishedAt": "2026-12-21T02:29:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gstreamer-plugins-for-rhel-8-4",
+      "article-ebed02fb",
+      "ebed02fb",
+      "red-hat-updates-gstreamer-plugins-for-rhel-8-4-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-container-tools-for-rhel-8-4-2ec1a504",
+    "title": "Red Hat Updates Container Tools for RHEL 8.4",
+    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.4, addressing vulnerabilities affecting container runtime components. The update mitigates issues identified by Red Hat Product Security, with each flaw assigned a CVSS base score; no public exploit or CVE ID is disclosed in the advisory. Security teams should apply the container-tools:rhel8 update immediately to ensure container operations.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119831",
+    "publishedAt": "2026-12-21T02:27:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-container-tools-for-rhel-8-4",
+      "article-2ec1a504",
+      "2ec1a504",
+      "red-hat-updates-container-tools-for-rhel-8-4-2ef2bb"
+    ]
+  },
+  {
     "slug": "red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62",
     "title": "Red Enterprise Linux 7 gstreamer1-plugins-good Update",
     "summary": "Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.",
@@ -9639,120 +9750,6 @@ export const news: NewsBrief[] = [
       "f7c0b6d0",
       "ubuntu-advises-on-neat-vnc-authentication-and-dos-7e16ae",
       "ubuntu-advises-on-neat-vnc-authentication-and-dos-flaws"
-    ]
-  },
-  {
-    "slug": "fortiweb-authentication-bypass-enables-internal-ap-b4dc6774",
-    "title": "FortiWeb Authentication Bypass Enables Internal App Compromise",
-    "summary": "Attackers exploit Fortinet FortiWeb authentication bypass (CVE-2026-142383) to access WAF instances and target internal servers. The flaw bypasses a previously patched authentication check, allowing unauthorized configuration theft and potential lateral movement; no RCE but enables privileged access. Fortinet has released a patch; administrators should apply the update immediately and monitor for anomalous access.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-    "publishedAt": "2026-12-16T16:36:21.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortiweb-authentication-bypass-enables-internal-ap",
-      "article-b4dc6774",
-      "b4dc6774",
-      "fortiweb-authentication-bypass-enables-internal-ap-15f1fd",
-      "fortiweb-authentication-bypass-enables-internal-app-compromi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117053-important-libfontenc-security-upd-ac2d37a8",
-    "title": "RHSA-2026:117053: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117053",
-    "publishedAt": "2026-12-16T16:31:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117053-important-libfontenc-security-upd",
-      "article-ac2d37a8",
-      "ac2d37a8",
-      "rhsa-2026-117053-important-libfontenc-security-upd-2ef1b4",
-      "rhsa-2026-117053-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115488-important-red-hat-jboss-web-serve-9ccfbce5",
-    "title": "RHSA-2026:115488: Important: Red Hat JBoss Web Server 6.3.0 release and security update",
-    "summary": "Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115488",
-    "publishedAt": "2026-12-16T16:19:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115488-important-red-hat-jboss-web-serve",
-      "article-9ccfbce5",
-      "9ccfbce5",
-      "rhsa-2026-115488-important-red-hat-jboss-web-serve-2ef0db",
-      "rhsa-2026-115488-important-red-hat-jboss-web-server-6-3-0-re"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115493-important-red-hat-jboss-web-serve-21736155",
-    "title": "RHSA-2026:115493: Important: Red Hat JBoss Web Server 6.3.0 release and security update",
-    "summary": "Red Hat JBoss Web Server 6.3.0 zip release is now available for Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9, Red Hat Enterprise Linux 10, and Windows Server. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115493",
-    "publishedAt": "2026-12-16T16:14:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115493-important-red-hat-jboss-web-serve",
-      "article-21736155",
-      "21736155",
-      "rhsa-2026-115493-important-red-hat-jboss-web-serve-2ef0db",
-      "rhsa-2026-115493-important-red-hat-jboss-web-server-6-3-0-re"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116917-important-freerdp-security-update-0523ecc0",
-    "title": "RHSA-2026:116917: Important: freerdp security update",
-    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116917",
-    "publishedAt": "2026-12-16T16:10:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116917-important-freerdp-security-update",
-      "article-0523ecc0",
-      "0523ecc0",
-      "rhsa-2026-116917-important-freerdp-security-update-2ef161"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116919-important-evince-security-update-60e8bd6c",
-    "title": "RHSA-2026:116919: Important: evince security update",
-    "summary": "An update for evince is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116919",
-    "publishedAt": "2026-12-16T16:09:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116919-important-evince-security-update",
-      "article-60e8bd6c",
-      "60e8bd6c",
-      "rhsa-2026-116919-important-evince-security-update-2ef161"
     ]
   }
 ];

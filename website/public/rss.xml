@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:45:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub AI Scan Flags Weak Cryptography by Default</title>
+      <link>https://secubuzz.com/news/github-ai-scan-flags-weak-cryptography-by-default-71c533b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-ai-scan-flags-weak-cryptography-by-default-71c533b8</guid>
+      <description><![CDATA[GitHub has enabled AI Scan to flag weak and classical cryptography by default in repositories that already use the feature. Each alert identifies the code or configuration, explains the vulnerability reason, and recommends remediation actions. A search across repositories lists algorithm occurrences, but does not determine if the code employs them for secure connections or signatures.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:34:26 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases gstreamer1-plugins-bad-free Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-bad-free-secur-26f8d797</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gstreamer1-plugins-bad-free-secur-26f8d797</guid>
+      <description><![CDATA[A flaw in gstreamer1-plugins-bad-free on RHEL 8.6 allows potential exploitation via media components. Red Hat rates the issue as Important, assigns a CVSS base score, but no public exploit is known. A security update is available for both Advanced Mission Critical and Extended Update Support; apply it promptly to mitigate risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:05:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119857">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues gstreamer1-plugins-good Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-good-security-pa-f6763565</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-good-security-pa-f6763565</guid>
+      <description><![CDATA[A vulnerability in gstreamer1-plugins-good on RHEL 9.6 permits potential exploitation through media handling routines. Red Hat classifies the flaw as Important, provides a CVSS base score, and no public exploit has been disclosed. The vendor has issued a patch for Extended Update Support; administrators should install it promptly to reduce risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:04:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119843">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Eurostar Supplier Breach Exposes Passenger Personal Data</title>
+      <link>https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</guid>
+      <description><![CDATA[Eurostar confirmed a December 17, 2026 incident involving a supplier’s software that potentially exposed passengers’ personal information and booking details. No payment data, passport details, or passwords were reported compromised, and Eurostar issued a warning to affected passengers. The operator recommends monitoring personal accounts and changing credentials, while the incident remains under investigation by security teams.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:46:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/eurostar-hacked/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Updates GStreamer Plugins for RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb</guid>
+      <description><![CDATA[Red Hat issued a security update for the gstreamer1-plugins-good package on RHEL 8.4, addressing vulnerabilities in multimedia processing components. Each flaw carries a CVSS base score per Red Hat Product Security, but no CVE ID or public exploit is referenced in the advisory. Apply the gstreamer1-plugins-good update promptly to maintain secure media handling.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:29:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119847">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates Container Tools for RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-updates-container-tools-for-rhel-8-4-2ec1a504</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-container-tools-for-rhel-8-4-2ec1a504</guid>
+      <description><![CDATA[Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.4, addressing vulnerabilities affecting container runtime components. The update mitigates issues identified by Red Hat Product Security, with each flaw assigned a CVSS base score; no public exploit or CVE ID is disclosed in the advisory. Security teams should apply the container-tools:rhel8 update immediately to ensure container operations.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:27:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119831">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Enterprise Linux 7 gstreamer1-plugins-good Update</title>
       <link>https://secubuzz.com/news/red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62</link>
@@ -402,60 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 21:01:31 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:118888">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3</guid>
-      <description><![CDATA[An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:01:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118892">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118889: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:58:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118889">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118859: Important: php security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118859-important-php-security-update-08bf1de0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118859-important-php-security-update-08bf1de0</guid>
-      <description><![CDATA[An update for php is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:52:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118859">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118887: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-6c77a715</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-6c77a715</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:51:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118887">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118886: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-058fd2ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-058fd2ca</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:46:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118886">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ChromeOS Update Addresses Multiple High-Severity CVEs</title>
-      <link>https://secubuzz.com/news/chromeos-update-addresses-multiple-high-severity-c-22e730c1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-update-addresses-multiple-high-severity-c-22e730c1</guid>
-      <description><![CDATA[Google ChromeOS stable channel received an OS update to version 16868.42.0, delivering browser 158.0.8127.138 and patching multiple high-severity vulnerabilities. The update addresses CVE-2026-155246 (missing WebUI authorization), CVE-2026-153148, CVE-2026-153097, CVE-2026-153178, and other use-after-free flaws, mitigating potential remote code execution risks. Administrators should apply the stable channel update immediately; no additional workarounds are required beyond installing the latest OS image.]]></description>
-      <pubDate>Fri, 18 Dec 2026 20:33:17 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html">Google Chrome Releases</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
