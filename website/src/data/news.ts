@@ -11,6 +11,100 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "git-2-98-enhances-push-performance-and-alternates-6cc72351",
+    "title": "Git 2.98 Enhances Push Performance and Alternates",
+    "summary": "Git 2.98 introduces performance enhancements for large repository pushes and improves object sharing via alternates. The update reduces transfer times and memory usage, benefiting teams managing extensive codebases, and includes minor bug fixes and documentation updates. Users should upgrade to Git 2.98 or later to leverage these efficiencies; no security patches are required.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "publishedAt": "2026-12-21T17:30:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "git-2-98-enhances-push-performance-and-alternates",
+      "article-6cc72351",
+      "6cc72351",
+      "git-2-98-enhances-push-performance-and-alternates-143741"
+    ]
+  },
+  {
+    "slug": "ai-attacks-disrupt-17-state-unemployment-systems-0bf1711f",
+    "title": "AI Attacks Disrupt 17 State Unemployment Systems",
+    "summary": "AI-backed attacks disrupted 17 state unemployment systems, prompting the U.S. Social Security Administration to suspend digital connections to state agencies. The incidents leveraged automated exploitation techniques to compromise system integrity, aiming to interfere with applicant identity verification processes. Administrators should isolate affected systems, apply vendor patches, and monitor for further intrusion attempts.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+    "publishedAt": "2026-12-21T17:23:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-attacks-disrupt-17-state-unemployment-systems",
+      "article-0bf1711f",
+      "0bf1711f",
+      "ai-attacks-disrupt-17-state-unemployment-systems-60c478"
+    ]
+  },
+  {
+    "slug": "meta-microsoft-accelerate-post-quantum-migration-180aad58",
+    "title": "Meta, Microsoft Accelerate Post-Quantum Migration",
+    "summary": "Meta plans to complete its cryptographic upgrades by the end of 2027, while Microsoft has accelerated its own post-quantum migration timeline. Both companies are moving to quantum-resistant algorithms to safeguard data integrity against future quantum attacks, following industry pressure and emerging threats. Stakeholders should monitor vendor roadmaps, adopt interim hybrid schemes, and prepare for eventual algorithmic transitions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+    "publishedAt": "2026-12-21T16:59:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-microsoft-accelerate-post-quantum-migration",
+      "article-180aad58",
+      "180aad58",
+      "meta-microsoft-accelerate-post-quantum-migration-22bbc5"
+    ]
+  },
+  {
+    "slug": "ikea-customers-exposed-in-yotpo-review-platform-br-52f68132",
+    "title": "IKEA Customers Exposed in Yotpo Review Platform Breach",
+    "summary": "A cyberattack on Yotpo, the review platform used by IKEA, exposed customer names, nicknames, and email addresses, with some Singapore customers also revealing order details. The breach, confirmed by Ingka Group on December 17, compromised data of millions of IKEA shoppers across multiple countries. Affected customers should monitor accounts for suspicious activity, and IKEA recommends updating passwords and reviewing settings.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+    "publishedAt": "2026-12-21T16:41:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ikea-customers-exposed-in-yotpo-review-platform-br",
+      "article-52f68132",
+      "52f68132",
+      "ikea-customers-exposed-in-yotpo-review-platform-br-856e7a",
+      "ikea-customers-exposed-in-yotpo-review-platform-breach"
+    ]
+  },
+  {
+    "slug": "apple-patches-syslogd-root-privilege-escalation-vu-cd5a37df",
+    "title": "Apple Patches syslogd Root Privilege Escalation Vulnerability",
+    "summary": "A flaw in macOS syslogd, identified as CVE-2026-113929, allowed local applications to gain root privileges without authentication. The vulnerability exploited a privilege escalation path in the system logging daemon, potentially enabling full system compromise by malicious apps. Apple released macOS Golden Gate 27.3 on December 14, 2026, containing the patch; users should update to the latest version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/macos-syslogd-vulnerability/",
+    "publishedAt": "2026-12-21T16:28:45.000Z",
+    "cves": [
+      "CVE-2026-113929"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-patches-syslogd-root-privilege-escalation-vu",
+      "article-cd5a37df",
+      "cd5a37df",
+      "apple-patches-syslogd-root-privilege-escalation-vu-35f71d",
+      "apple-patches-syslogd-root-privilege-escalation-vulnerabilit"
+    ]
+  },
+  {
     "slug": "fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745",
     "title": "Fake Muse Apps Steal Facebook Accounts Despite 2FA",
     "summary": "Five counterfeit Meta Muse apps appeared on Apple's App Store, letting attackers hijack Facebook accounts even with two-factor authentication enabled. The apps used social engineering and credential-stealing tactics to bypass security controls and grant unauthorized access to user profiles. Users should uninstall the apps, review account activity, reset passwords, and enable app-specific security measures to prevent further compromise.",
@@ -63,6 +157,31 @@ export const news: NewsBrief[] = [
       "article-1cbe45fa",
       "1cbe45fa",
       "github-employees-use-copilot-skills-daily-3adb6e"
+    ]
+  },
+  {
+    "slug": "ubuntu-kernel-patch-addresses-multiple-raspberry-p-0d9428ae",
+    "title": "Ubuntu Kernel Patch Addresses Multiple Raspberry Pi Vulnerabilities",
+    "summary": "A Linux kernel flaw on Raspberry Pi devices allowed local attackers to trigger memory exhaustion via POSIX file locks, as identified in CVE-2022-0480. The vulnerability, along with additional flaws in IOMMU, NVME, BTRFS, and Ethernet bridge subsystems (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320), could lead to denial of service or potentially system compromise. Ubuntu released an update; apply the latest kernel patch.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9847-2",
+    "publishedAt": "2026-12-21T15:49:33.000Z",
+    "cves": [
+      "CVE-2022-0480",
+      "CVE-2022-50300",
+      "CVE-2025-38676",
+      "CVE-2026-53266",
+      "CVE-2026-64320"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-kernel-patch-addresses-multiple-raspberry-p",
+      "article-0d9428ae",
+      "0d9428ae",
+      "ubuntu-kernel-patch-addresses-multiple-raspberry-p-7e1713",
+      "ubuntu-kernel-patch-addresses-multiple-raspberry-pi-vulnerab"
     ]
   },
   {
@@ -160,6 +279,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-fixes-multiple-jq-vulnerabilities-ca990a39",
+    "title": "Ubuntu Fixes Multiple jq Vulnerabilities",
+    "summary": "Ubuntu releases patch for jq, addressing multiple vulnerabilities affecting Ubuntu 24.04 and 26.04 LTS. The flaws stem from improper recursion depth limits, mishandled long numeric literals, and oversized strings on 32-bit systems, potentially causing crashes or arbitrary code execution. Security teams should apply the USN-9782-2 update immediately, ensuring jq is upgraded to the patched version on all affected releases.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9782-2",
+    "publishedAt": "2026-12-21T14:53:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-fixes-multiple-jq-vulnerabilities",
+      "article-ca990a39",
+      "ca990a39",
+      "ubuntu-fixes-multiple-jq-vulnerabilities-7e236c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-120405-important-kernel-security-update-2d0ecce3",
     "title": "RHSA-2026:120405: Important: kernel security update",
     "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -250,6 +387,43 @@ export const news: NewsBrief[] = [
       "article-aa0d2ce0",
       "aa0d2ce0",
       "red-hat-releases-important-sqlite-update-for-rhel8-2efcab"
+    ]
+  },
+  {
+    "slug": "rhel-10-net-snmp-update-addresses-security-issues-a45ba0be",
+    "title": "RHEL 10 Net-snmp Update Addresses Security Issues",
+    "summary": "Red Hat released an important security update for net-snmp on RHEL 10, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores indicating significant risk, though specific identifiers are not listed. Administrators should apply the net-snmp update promptly and verify the patch status immediately to mitigate critical potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120308",
+    "publishedAt": "2026-12-21T14:17:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-10-net-snmp-update-addresses-security-issues",
+      "article-a45ba0be",
+      "a45ba0be",
+      "rhel-10-net-snmp-update-addresses-security-issues-2efca8"
+    ]
+  },
+  {
+    "slug": "rhel-10-valkey-update-improves-security-and-fixes-bb1e6093",
+    "title": "RHEL 10 Valkey Update Improves Security and Fixes Bugs",
+    "summary": "Red Hat issued an important security update for valkey on RHEL 10, incorporating bug fixes and enhancements. The advisory lists multiple CVEs with CVSS scores that denote elevated risk, though specific identifiers are omitted. System administrators should install the valkey update immediately and confirm the patch to reduce exposure to known vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120310",
+    "publishedAt": "2026-12-21T14:16:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-10-valkey-update-improves-security-and-fixes",
+      "article-bb1e6093",
+      "bb1e6093",
+      "rhel-10-valkey-update-improves-security-and-fixes-2efca8",
+      "rhel-10-valkey-update-improves-security-and-fixes-bugs"
     ]
   },
   {
@@ -1483,6 +1657,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-openssl-security-update-dc3c4b30",
+    "title": "Red Hat Issues OpenSSL Security Update",
+    "summary": "Red Hat released an important security update for OpenSSL on Enterprise Linux 10.2 Extended Update Support to address multiple vulnerabilities. The update, rated Important, contains patches for unspecified OpenSSL flaws that could enable remote code execution or privilege escalation, but no active exploitation is documented. Customers should apply the RHSA-2026:119891 update promptly to protect against the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119891",
+    "publishedAt": "2026-12-21T06:26:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openssl-security-update",
+      "article-dc3c4b30",
+      "dc3c4b30",
+      "red-hat-issues-openssl-security-update-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-postgresql-security-update-0a960fdd",
+    "title": "Red Hat Releases PostgreSQL Security Update",
+    "summary": "A security update for PostgreSQL on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions addresses multiple vulnerabilities. The update, rated Important by Red Hat Product Security, contains fixes for unspecified flaws that could allow unauthorized database access or privilege escalation, though no public exploit is reported.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119876",
+    "publishedAt": "2026-12-21T06:22:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-postgresql-security-update",
+      "article-0a960fdd",
+      "0a960fdd",
+      "red-hat-releases-postgresql-security-update-2ef2bb"
+    ]
+  },
+  {
     "slug": "red-hat-releases-grub2-security-update-for-rhel9-3596a13f",
     "title": "Red Hat Releases Grub2 Security Update for RHEL9",
     "summary": "Red Hat released a security update for grub2 on RHEL9, fixing a bootloader flaw that could enable privilege escalation during startup. The advisory rates the issue as Important and lists CVSS base scores for each vulnerability, though no CVE IDs appear. Systems should install the updated grub2 package via yum/dnf and reboot to apply the patch.",
@@ -2321,6 +2531,24 @@ export const news: NewsBrief[] = [
       "54a238ff",
       "red-hat-issues-moderate-libreswan-update-for-rhel-2ef2ba",
       "red-hat-issues-moderate-libreswan-update-for-rhel-9"
+    ]
+  },
+  {
+    "slug": "greynoise-adds-unlimited-alerts-across-all-plans-6381e09d",
+    "title": "GreyNoise Adds Unlimited Alerts Across All Plans",
+    "summary": "GreyNoise has expanded its alerting capabilities to include unlimited scheduled alerts on every plan and a redesigned alerts experience. The update enables users to monitor every CVE, IP range, and tag of interest without tier restrictions, improving threat visibility. Customers should enable the new alerting features in the GreyNoise console and review alert configurations for optimal coverage.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GreyNoise Labs",
+    "sourceUrl": "https://www.greynoise.io/blog/scheduled-and-real-time-alerts",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "greynoise-adds-unlimited-alerts-across-all-plans",
+      "article-6381e09d",
+      "6381e09d",
+      "greynoise-adds-unlimited-alerts-across-all-plans-3c2a60"
     ]
   },
   {
@@ -5518,6 +5746,24 @@ export const news: NewsBrief[] = [
       "article-2ceb5b7c",
       "2ceb5b7c",
       "gitlab-19-7-adds-agent-development-safeguards-20491a"
+    ]
+  },
+  {
+    "slug": "prioritizing-patches-cost-vs-severity-98f0ae59",
+    "title": "Prioritizing Patches: Cost vs Severity",
+    "summary": "ESET WeLiveSecurity discusses the patching dilemma, questioning which vulnerabilities businesses should address first. The article notes that decisions hinge on balancing operational disruption costs against vulnerability severity. Readers are encouraged to evaluate risk, prioritize high-impact flaws, and implement patches while minimizing business downtime and ensuring compliance with regulatory standards today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
+    "publishedAt": "2026-12-18T10:30:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "prioritizing-patches-cost-vs-severity",
+      "article-98f0ae59",
+      "98f0ae59",
+      "prioritizing-patches-cost-vs-severity-74558b"
     ]
   },
   {
@@ -9427,285 +9673,6 @@ export const news: NewsBrief[] = [
       "726b3b47",
       "tozed-router-os-command-injection-enables-remote-c-4184a0",
       "tozed-router-os-command-injection-enables-remote-code-execut"
-    ]
-  },
-  {
-    "slug": "cisa-adds-three-known-exploited-vulnerabilities-to-d3c3cea0",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-133146, CVE-2026-151754, CVE-2026-154269.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-133146",
-      "CVE-2026-151754",
-      "CVE-2026-154269"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-three-known-exploited-vulnerabilities-to",
-      "article-d3c3cea0",
-      "d3c3cea0",
-      "cisa-adds-three-known-exploited-vulnerabilities-to-144f46",
-      "cisa-adds-three-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "tenda-technology-co-hg15-9a8fa07d",
-    "title": "Tenda Technology Co. HG15",
-    "summary": "The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 . Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-134905",
-      "CVE-2026-146410"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "tenda-technology-co-hg15",
-      "article-9a8fa07d",
-      "9a8fa07d",
-      "tenda-technology-co-hg15-4184a0"
-    ]
-  },
-  {
-    "slug": "inductive-ignition-cve-2026-146833-allows-unauthor-bcebcd94",
-    "title": "Inductive Ignition CVE-2026-146833 Allows Unauthorized DB Writes",
-    "summary": "Inductive Automation Ignition Gateway 8.3.0+ is affected by CVE-2026-146833, allowing authenticated Vision clients lacking legacy database access permission to write to database connections. The vulnerability stems from improper enforcement of the Legacy Database Access permission, enabling data tampering without elevated privileges. Inductive Automation has issued a patch; administrators should upgrade firmware and verify permission settings to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-146833"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "inductive-ignition-cve-2026-146833-allows-unauthor",
-      "article-bcebcd94",
-      "bcebcd94",
-      "inductive-ignition-cve-2026-146833-allows-unauthor-4184a0",
-      "inductive-ignition-cve-2026-146833-allows-unauthorized-db-wr"
-    ]
-  },
-  {
-    "slug": "lantronix-eds5000-cve-2026-147700-enables-root-fil-e71dc416",
-    "title": "Lantronix EDS5000 CVE-2026-147700 Enables Root File Overwrite",
-    "summary": "Lantronix EDS5000 Device Server firmware before 1.0.0 is affected by CVE-2026-147700, allowing unauthenticated attackers to create or overwrite predictable root files. The vulnerability stems from improper link resolution before file access, as the dsrcts_server service listens on TCP 8887 without authentication and writes to /var/run/. Lantronix released a firmware patch; operators should upgrade and restrict access to the dsrcts_server port.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-147700"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "lantronix-eds5000-cve-2026-147700-enables-root-fil",
-      "article-e71dc416",
-      "e71dc416",
-      "lantronix-eds5000-cve-2026-147700-enables-root-fil-4184a0",
-      "lantronix-eds5000-cve-2026-147700-enables-root-file-overwrit"
-    ]
-  },
-  {
-    "slug": "dps-telecom-netguardian832-g5-c9c057d2",
-    "title": "DPS Telecom NetGuardian832-G5",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 . Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-134590",
-      "CVE-2026-134906",
-      "CVE-2026-134911",
-      "CVE-2026-140328",
-      "CVE-2026-140438",
-      "CVE-2026-140439",
-      "CVE-2026-141678",
-      "CVE-2026-144494",
-      "CVE-2026-144495",
-      "CVE-2026-146742",
-      "CVE-2026-146745",
-      "CVE-2026-146852",
-      "CVE-2026-147462",
-      "CVE-2026-147468",
-      "CVE-2026-147469",
-      "CVE-2026-149190"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "dps-telecom-netguardian832-g5",
-      "article-c9c057d2",
-      "c9c057d2",
-      "dps-telecom-netguardian832-g5-4184a0"
-    ]
-  },
-  {
-    "slug": "offis-dcmtk-9ba5d5c7",
-    "title": "OFFIS DCMTK",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-125131",
-      "CVE-2026-44031"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "offis-dcmtk",
-      "article-9ba5d5c7",
-      "9ba5d5c7",
-      "offis-dcmtk-4b47bc"
-    ]
-  },
-  {
-    "slug": "oxford-instruments-imaris-viewer-19f1130f",
-    "title": "Oxford Instruments Imaris Viewer",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 . Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-1234",
-      "CVE-2026-12345"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oxford-instruments-imaris-viewer",
-      "article-19f1130f",
-      "19f1130f",
-      "oxford-instruments-imaris-viewer-4b47bc"
-    ]
-  },
-  {
-    "slug": "microsoft-reports-in-wild-exploitation-of-iis2blee-692467d5",
-    "title": "Microsoft Reports In-Wild Exploitation of IIS2Bleed",
-    "summary": "Microsoft reported in-the-wild exploitation of the IIS2Bleed flaw, tracked as CVE-2026-145705, which allows remote unauthenticated attackers to read memory from a privileged HTTP.sys process. The flaw exposes sensitive data without authentication, but no evidence of active exploitation beyond proof-of-concept is documented. Microsoft has issued a patch for affected Windows versions; administrators should apply the update promptly to prevent memory disclosure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-    "publishedAt": "2026-12-17T11:53:15.000Z",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-reports-in-wild-exploitation-of-iis2blee",
-      "article-692467d5",
-      "692467d5",
-      "microsoft-reports-in-wild-exploitation-of-iis2blee-54e540",
-      "microsoft-reports-in-wild-exploitation-of-iis2bleed"
-    ]
-  },
-  {
-    "slug": "whatsapp-scammers-use-stolen-hostelworld-booking-d-e4f18d2a",
-    "title": "WhatsApp Scammers Use Stolen Hostelworld Booking Data",
-    "summary": "After a data breach at Hostelworld, attackers used stolen booking details to send scam WhatsApp messages to affected customers. The messages impersonate legitimate booking confirmations, tricking users into revealing personal information or transferring money. Customers should verify messages through official channels and report suspicious activity to Hostelworld and law enforcement.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-    "publishedAt": "2026-12-17T11:51:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-scammers-use-stolen-hostelworld-booking-d",
-      "article-e4f18d2a",
-      "e4f18d2a",
-      "whatsapp-scammers-use-stolen-hostelworld-booking-d-73465a",
-      "whatsapp-scammers-use-stolen-hostelworld-booking-data"
-    ]
-  },
-  {
-    "slug": "fortinet-fortiweb-cve-exploited-for-password-theft-47fe2644",
-    "title": "Fortinet FortiWeb CVE Exploited for Password Theft",
-    "summary": "Fortinet FortiWeb suffered a critical flaw, CVE-2026-142383, that attackers use to create hidden administrator accounts and exfiltrate passwords. The vulnerability, rated 9.8/10, allows unauthenticated remote code execution and was actively exploited by intruders to steal firewall configurations and access internal applications. Fortinet released a patch on December 9, 2026; administrators should apply the update immediately to mitigate the CVE.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/",
-    "publishedAt": "2026-12-17T11:47:09.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-fortiweb-cve-exploited-for-password-theft",
-      "article-47fe2644",
-      "47fe2644",
-      "fortinet-fortiweb-cve-exploited-for-password-theft-4024e5"
-    ]
-  },
-  {
-    "slug": "attackers-probe-ai-tooling-via-mcp-scans-a1d76bd6",
-    "title": "Attackers Probe AI Tooling via MCP Scans",
-    "summary": "Threat actors are scanning for Model Context Protocol endpoints and using AI-themed SSH login names to identify AI-enabled systems. This reconnaissance targets emerging AI infrastructure, potentially seeking vulnerabilities in MCP implementations or credential harvesting opportunities. Defenders should monitor for unusual SSH login patterns, restrict MCP exposure, and implement authentication hardening for AI service interfaces.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33596",
-    "publishedAt": "2026-12-17T11:41:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "attackers-probe-ai-tooling-via-mcp-scans",
-      "article-a1d76bd6",
-      "a1d76bd6",
-      "attackers-probe-ai-tooling-via-mcp-scans-57dd82"
-    ]
-  },
-  {
-    "slug": "github-hijack-fuels-cpanel-credential-theft-campai-66814f6c",
-    "title": "GitHub Hijack Fuels cPanel Credential Theft Campaign",
-    "summary": "Hackers hijacked GitHub accounts to launch a distributed scanning operation that exploited vulnerable cPanel servers. The Shellpanel campaign logged 1,167 successful exploits and harvested 195,501 credentials, including passwords, tokens, and API keys. Administrators should patch cPanel to the latest recently version, disable unused services, and monitor for anomalous credential usage.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/github-accounts-2/",
-    "publishedAt": "2026-12-17T11:31:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-hijack-fuels-cpanel-credential-theft-campai",
-      "article-66814f6c",
-      "66814f6c",
-      "github-hijack-fuels-cpanel-credential-theft-campai-17f760",
-      "github-hijack-fuels-cpanel-credential-theft-campaign"
-    ]
-  },
-  {
-    "slug": "google-pays-1b-ftc-settlement-for-child-privacy-vi-302614ec",
-    "title": "Google Pays $1B FTC Settlement for Child Privacy Violations",
-    "summary": "Google agreed to a record $1 billion FTC settlement for violating children's privacy laws through its Gemini AI service. The FTC alleged Google collected personal information from children under 13 without parental consent, breaching COPPA requirements. The settlement mandates Google to obtain verifiable parental consent, provide data deletion options, and allow parents and schools to disable AI mode in search.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-    "publishedAt": "2026-12-17T11:30:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-pays-1b-ftc-settlement-for-child-privacy-vi",
-      "article-302614ec",
-      "302614ec",
-      "google-pays-1b-ftc-settlement-for-child-privacy-vi-38eb25",
-      "google-pays-1b-ftc-settlement-for-child-privacy-violations"
     ]
   }
 ];
