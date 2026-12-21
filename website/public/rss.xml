@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:31:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:26:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Moderate Libreswan Update for RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff</guid>
+      <description><![CDATA[Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:11:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119818">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Anthropic Unveils Rattle, Rust-like Language for AI Code</title>
+      <link>https://secubuzz.com/news/anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274</guid>
+      <description><![CDATA[Anthropic released Rattle, a Rust-like language enabling formal verification of AI-generated code down to x86. Rattle includes a proof assistant and formal x86 model, but authors warn it is a research preview unsuitable for deployment. Developers should treat Rattle as research, avoid production use, and rely on proven languages for secure deployment.]]></description>
+      <pubDate>Sun, 20 Dec 2026 23:12:25 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Releases Updated HawtIO 4.4.2 Container Images</title>
       <link>https://secubuzz.com/news/red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 18 Dec 2026 19:54:51 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/">BleepingComputer</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118854: Important: php:7.4 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed</guid>
-      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:33:34 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118854">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118855: Important: php:7.4 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1</guid>
-      <description><![CDATA[An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:33:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118855">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

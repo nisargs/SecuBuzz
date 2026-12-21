@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff",
+    "title": "Red Hat Issues Moderate Libreswan Update for RHEL 9",
+    "summary": "Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119818",
+    "publishedAt": "2026-12-21T00:11:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-libreswan-update-for-rhel",
+      "article-54a238ff",
+      "54a238ff",
+      "red-hat-issues-moderate-libreswan-update-for-rhel-2ef2ba",
+      "red-hat-issues-moderate-libreswan-update-for-rhel-9"
+    ]
+  },
+  {
+    "slug": "anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274",
+    "title": "Anthropic Unveils Rattle, Rust-like Language for AI Code",
+    "summary": "Anthropic released Rattle, a Rust-like language enabling formal verification of AI-generated code down to x86. Rattle includes a proof assistant and formal x86 model, but authors warn it is a research preview unsuitable for deployment. Developers should treat Rattle as research, avoid production use, and rely on proven languages for secure deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+    "publishedAt": "2026-12-20T23:12:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-unveils-rattle-rust-like-language-for-ai",
+      "article-1e56a274",
+      "1e56a274",
+      "anthropic-unveils-rattle-rust-like-language-for-ai-ef6098",
+      "anthropic-unveils-rattle-rust-like-language-for-ai-code"
+    ]
+  },
+  {
     "slug": "red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47",
     "title": "Red Hat Releases Updated HawtIO 4.4.2 Container Images",
     "summary": "Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.",
@@ -9721,43 +9759,6 @@ export const news: NewsBrief[] = [
       "43fd11a2",
       "microsoft-edge-fixes-chromium-cve-2026-126882-info-1fdbd9",
       "microsoft-edge-fixes-chromium-cve-2026-126882-information-le"
-    ]
-  },
-  {
-    "slug": "cisco-vpn-web-server-buffer-overflow-enables-remot-05f286b5",
-    "title": "Cisco VPN Web Server Buffer Overflow Enables Remote Code",
-    "summary": "A buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD allows unauthenticated remote attackers to send crafted HTTP requests. The flaw permits arbitrary code execution as root or a crash, enabling full device compromise; no public exploit status indicated. Cisco has issued patches; no workarounds exist, so immediate update is required.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cisco PSIRT",
-    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-vpn-web-server-buffer-overflow-enables-remot",
-      "article-05f286b5",
-      "05f286b5",
-      "cisco-vpn-web-server-buffer-overflow-enables-remot-2be098",
-      "cisco-vpn-web-server-buffer-overflow-enables-remote-code"
-    ]
-  },
-  {
-    "slug": "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-d20e908d",
-    "title": "Cisco SSL VPN Auth Bypass Vulnerabilities Exposed",
-    "summary": "Multiple vulnerabilities in Cisco Secure Firewall Adaptive Security Appliance and Threat Defense software allow unauthenticated attackers to bypass SSL VPN authentication and obtain a session. The flaws arise from improper session state handling during SSL handshake, letting attackers forge authentication tokens without credentials. Cisco released patches; administrators should apply them and enforce strict VPN access controls.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cisco PSIRT",
-    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed",
-      "article-d20e908d",
-      "d20e908d",
-      "cisco-ssl-vpn-auth-bypass-vulnerabilities-exposed-1ef76a"
     ]
   }
 ];
