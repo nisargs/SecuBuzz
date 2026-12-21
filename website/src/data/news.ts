@@ -11,6 +11,119 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "eurostar-breach-involves-third-party-software-prov-92713ec0",
+    "title": "Eurostar Breach Involves Third-Party Software Provider",
+    "summary": "Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "publishedAt": "2026-12-21T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eurostar-breach-involves-third-party-software-prov",
+      "article-92713ec0",
+      "92713ec0",
+      "eurostar-breach-involves-third-party-software-prov-535550",
+      "eurostar-breach-involves-third-party-software-provider"
+    ]
+  },
+  {
+    "slug": "polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b",
+    "title": "Polish Energy Firms Hit by Cyberattacks, Service Disruptions",
+    "summary": "Cyberattacks targeted Polish energy firms Orlen and Tauron, disrupting fuel delivery and card payment services. The incidents may have exposed customer data, though no confirmed exfiltration has been reported, and the attacks leveraged unknown vectors to compromise operational systems. Security teams should review access controls, monitor for anomalous data transfers, and apply any vendor-issued patches to mitigate similar threats.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+    "publishedAt": "2026-12-21T12:59:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-energy-firms-hit-by-cyberattacks-service-di",
+      "article-86ac868b",
+      "86ac868b",
+      "polish-energy-firms-hit-by-cyberattacks-service-di-51eb9c",
+      "polish-energy-firms-hit-by-cyberattacks-service-disruptions"
+    ]
+  },
+  {
+    "slug": "nestl-breach-exposes-over-1-million-accounts-de6d78a0",
+    "title": "Nestlé Breach Exposes Over 1 Million Accounts",
+    "summary": "A data breach at Swiss food giant Nestlé exposed email addresses and other personal information of more than 1 million accounts. The incident was identified by Have I Been Pwned, indicating attackers accessed the company’s user database without authorization. Security teams should immediately review account access logs, enforce multi-factor authentication, and notify affected users of the breach.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "publishedAt": "2026-12-21T12:56:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-breach-exposes-over-1-million-accounts",
+      "article-de6d78a0",
+      "de6d78a0",
+      "nestl-breach-exposes-over-1-million-accounts-1c3ccd"
+    ]
+  },
+  {
+    "slug": "frontmcp-token-reuse-vulnerability-exposed-d68529fd",
+    "title": "FrontMCP Token Reuse Vulnerability Exposed",
+    "summary": "A high-severity flaw (CVE-2026-67532) in FrontMCP lets attackers reuse valid access tokens from other applications to reach protected AI tools. The vulnerability targets deployments using transparent authentication mode to verify tokens from an external identity provider, enabling unauthorized access. FrontMCP maintainers released version 1.5.4 that patches the flaw; teams should upgrade immediately and review token validation logic.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/frontmcp-flaw/",
+    "publishedAt": "2026-12-21T12:48:59.000Z",
+    "cves": [
+      "CVE-2026-67532"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "frontmcp-token-reuse-vulnerability-exposed",
+      "article-d68529fd",
+      "d68529fd",
+      "frontmcp-token-reuse-vulnerability-exposed-534e1b"
+    ]
+  },
+  {
+    "slug": "fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f",
+    "title": "Fake AI Skills Spread Windows Infostealer via skills.sh",
+    "summary": "Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "publishedAt": "2026-12-21T12:29:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-ai-skills-spread-windows-infostealer-via-skil",
+      "article-b78e664f",
+      "b78e664f",
+      "fake-ai-skills-spread-windows-infostealer-via-skil-382af2",
+      "fake-ai-skills-spread-windows-infostealer-via-skills-sh"
+    ]
+  },
+  {
+    "slug": "malicious-code-injected-via-unmerged-pull-requests-0cdde2b4",
+    "title": "Malicious Code Injected via Unmerged Pull Requests",
+    "summary": "Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "publishedAt": "2026-12-21T12:21:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malicious-code-injected-via-unmerged-pull-requests",
+      "article-0cdde2b4",
+      "0cdde2b4",
+      "malicious-code-injected-via-unmerged-pull-requests-7939f3"
+    ]
+  },
+  {
     "slug": "meta-introduces-interests-data-sharing-feature-bd2aebec",
     "title": "Meta Introduces 'Interests' Data Sharing Feature",
     "summary": "Meta introduces 'Interests' connector enabling Muse to share user interests with Meta apps. This data sharing expands advertising targeting, potentially exposing Muse conversation content to Instagram and Facebook, with default on for new users and hidden controls. Users should review privacy settings and disable 'Interests' to limit data sharing; Meta provides optional toggle.",
@@ -99,6 +212,43 @@ export const news: NewsBrief[] = [
       "article-342da32a",
       "342da32a",
       "nist-chrome-set-earlier-post-quantum-deadlines-64be61"
+    ]
+  },
+  {
+    "slug": "quantum-catdv-zero-day-creates-unauthorized-admin-c93b84cd",
+    "title": "Quantum CatDV Zero-Day Creates Unauthorized Admin Accounts",
+    "summary": "A zero-day flaw in Quantum CatDV Server 10.8.0 enabled attackers to create hidden administrator accounts, granting full control over the media management system. The vulnerability stems from insufficient validation of privileged user creation requests, allowing unauthenticated account escalation and potential data exfiltration. Quantum recommends upgrading to version 10.8.1 or later and auditing existing accounts for unauthorized additions.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/",
+    "publishedAt": "2026-12-21T11:29:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-catdv-zero-day-creates-unauthorized-admin",
+      "article-c93b84cd",
+      "c93b84cd",
+      "quantum-catdv-zero-day-creates-unauthorized-admin-219e4b",
+      "quantum-catdv-zero-day-creates-unauthorized-admin-accounts"
+    ]
+  },
+  {
+    "slug": "microsoft-tightens-driver-certification-rules-dd56824d",
+    "title": "Microsoft Tightens Driver Certification Rules",
+    "summary": "Microsoft warned that untested Windows drivers bypassing certification are reaching consumer PCs via non-Windows Update channels. The flaw lets drivers that skip HLK tests and lack WHCP signing introduce malicious code, risking device integrity. Microsoft now mandates HLK testing and WHCP signing for all retail drivers from the second half of the year, urging users to verify signatures before installation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/",
+    "publishedAt": "2026-12-21T11:27:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-tightens-driver-certification-rules",
+      "article-dd56824d",
+      "dd56824d",
+      "microsoft-tightens-driver-certification-rules-65a92f"
     ]
   },
   {
@@ -620,6 +770,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409",
+    "title": "Red Hat Freerdp Update Addresses Multiple Vulnerabilities",
+    "summary": "Red Hat issued an Important freerdp update for Enterprise Linux 10.0 Extended Update Support, fixing several remote desktop protocol vulnerabilities. The patch includes bug fixes and enhancements, with CVSS base scores for each vulnerability listed in the references, though no active exploits are known. Teams should apply the update promptly and review the CVSS scores to prioritize remediation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119849",
+    "publishedAt": "2026-12-21T07:31:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-freerdp-update-addresses-multiple-vulnerab",
+      "article-3d058409",
+      "3d058409",
+      "red-hat-freerdp-update-addresses-multiple-vulnerab-2ef2bb",
+      "red-hat-freerdp-update-addresses-multiple-vulnerabilities"
+    ]
+  },
+  {
     "slug": "fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581",
     "title": "FBI Exposes North Korea-Linked Scam Behind Binance Heist",
     "summary": "The FBI uncovered a fake blockchain firm used by North Korea-linked TraderTraitor actors to target DevOps staff at cryptocurrency firms. The social engineering campaign aimed to harvest credentials and transfer $6.3 billion in virtual assets, exploiting trust in vendor relationships. Security teams should verify vendor identities, enforce MFA for DevOps accounts, and monitor anomalous credential usage.",
@@ -636,6 +805,24 @@ export const news: NewsBrief[] = [
       "7fab0581",
       "fbi-exposes-north-korea-linked-scam-behind-binance-36059e",
       "fbi-exposes-north-korea-linked-scam-behind-binance-heist"
+    ]
+  },
+  {
+    "slug": "red-hat-tuned-update-fixes-privilege-issues-cc1d139c",
+    "title": "Red Hat Tuned Update Fixes Privilege Issues",
+    "summary": "Red Hat released an Important security update for tuned on Enterprise Linux 8, addressing multiple configuration and privilege escalation issues. The update contains bug fixes and enhancements, with CVSS base scores for each vulnerability provided in the references, but no active exploitation has been reported.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119890",
+    "publishedAt": "2026-12-21T07:22:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-tuned-update-fixes-privilege-issues",
+      "article-cc1d139c",
+      "cc1d139c",
+      "red-hat-tuned-update-fixes-privilege-issues-2ef2bb"
     ]
   },
   {
@@ -763,6 +950,44 @@ export const news: NewsBrief[] = [
       "article-a311aba6",
       "a311aba6",
       "sensitive-data-appears-in-workplace-ai-prompts-5a98b2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119844-important-gstreamer1-plugins-good-c8009cb3",
+    "title": "RHSA-2026:119844: Important: gstreamer1-plugins-good security update",
+    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119844",
+    "publishedAt": "2026-12-21T04:49:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119844-important-gstreamer1-plugins-good",
+      "article-c8009cb3",
+      "c8009cb3",
+      "rhsa-2026-119844-important-gstreamer1-plugins-good-2ef2bb",
+      "rhsa-2026-119844-important-gstreamer1-plugins-good-security-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119835-moderate-speech-tools-security-up-9c134aeb",
+    "title": "RHSA-2026:119835: Moderate: speech-tools security update",
+    "summary": "An update for speech-tools is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119835",
+    "publishedAt": "2026-12-21T04:41:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119835-moderate-speech-tools-security-up",
+      "article-9c134aeb",
+      "9c134aeb",
+      "rhsa-2026-119835-moderate-speech-tools-security-up-2ef2bb",
+      "rhsa-2026-119835-moderate-speech-tools-security-update"
     ]
   },
   {
@@ -4461,21 +4686,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "apache-traffic-server-receives-39-security-patches-7963e492",
-    "title": "Apache Traffic Server Receives 39 Security Patches",
-    "summary": "Apache Software Foundation released patches for 39 vulnerabilities in Apache Traffic Server, including two critical flaws with CVSS 10.0. The high-severity bugs allow attackers to bypass proxy request filtering and, in some 10.2.x configurations, evade IP-based access controls. Administrators should upgrade to versions 9.2.17 or 10.2.2 to eliminate the vulnerabilities and disable any legacy proxy features.",
+    "slug": "apache-traffic-server-issues-39-vulnerability-patc-e4530702",
+    "title": "Apache Traffic Server Issues 39 Vulnerability Patches, Including Critical Flaws",
+    "summary": "Apache Traffic Server released a security update addressing 39 vulnerabilities that could allow attackers to execute arbitrary code or bypass proxy request filtering. The critical flaws, rated CVSS 10.0, enable attackers to evade IP-based access controls and compromise memory integrity. Administrators should upgrade to the latest ATS releases and disable legacy proxy features to mitigate exploitation.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
     "publishedAt": "2026-12-18T11:13:35.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
+      }
+    ],
     "aliases": [
-      "apache-traffic-server-receives-39-security-patches",
-      "article-7963e492",
-      "7963e492",
-      "apache-traffic-server-receives-39-security-patches-75bb3a"
+      "apache-traffic-server-issues-39-vulnerability-patc",
+      "article-e4530702",
+      "e4530702",
+      "apache-traffic-server-issues-39-vulnerability-patc-75bb3a",
+      "apache-traffic-server-issues-39-vulnerability-patches-includ"
     ]
   },
   {
@@ -9462,252 +9693,6 @@ export const news: NewsBrief[] = [
       "3f65a478",
       "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bo-77f43c",
       "zdi-26-1279-apple-macos-usd-file-parsing-out-of-bounds-write"
-    ]
-  },
-  {
-    "slug": "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c-30083005",
-    "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-132551.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-132551"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c",
-      "article-30083005",
-      "30083005",
-      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-c-77f43c",
-      "zdi-26-1278-apple-macos-ptx-file-parsing-numeric-conversion-"
-    ]
-  },
-  {
-    "slug": "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base-98aa21f7",
-    "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-76430.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-76430"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base",
-      "article-98aa21f7",
-      "98aa21f7",
-      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-base-77f43c",
-      "zdi-26-1277-clam-antivirus-upx-pefromupx-heap-based-buffer-o"
-    ]
-  },
-  {
-    "slug": "vmware-workstation-lpe-via-untrusted-env-variable-c66cf78e",
-    "title": "VMware Workstation LPE via Untrusted Env Variable",
-    "summary": "VMware Workstation versions with vmware-authd contain a local privilege escalation flaw, CVE-2026-149561, triggered by untrusted environment variables. An attacker must first execute low-privileged code on the host to exploit the flaw, which then grants root access. Apply the vendor’s latest patch or upgrade to a version that removes the vulnerable environment variable handling.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149561"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-workstation-lpe-via-untrusted-env-variable",
-      "article-c66cf78e",
-      "c66cf78e",
-      "vmware-workstation-lpe-via-untrusted-env-variable-77f43f"
-    ]
-  },
-  {
-    "slug": "vmware-workstation-lpe-via-link-following-1bcee05a",
-    "title": "VMware Workstation LPE via Link Following",
-    "summary": "VMware Workstation Pro contains a local privilege escalation flaw, CVE-2026-149560, triggered by following malicious links in the vmware-authd component. The vulnerability requires an attacker to first run low-privileged code on the host, after which it escalates to root. Install the latest VMware Workstation update that removes the vulnerable link-following logic or apply the vendor’s patch.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149560"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-workstation-lpe-via-link-following",
-      "article-1bcee05a",
-      "1bcee05a",
-      "vmware-workstation-lpe-via-link-following-77f43f"
-    ]
-  },
-  {
-    "slug": "vmware-workstation-local-privilege-escalation-via-f9bae86e",
-    "title": "VMware Workstation Local Privilege Escalation via HGFS",
-    "summary": "A local privilege escalation flaw in VMware Workstation’s HGFS link-following feature lets attackers who execute low-privileged code on a guest gain host privileges. CVE-2026-149559 scores 7.8 on CVSS and requires local code execution, classifying it as a high-severity vulnerability for virtualized systems. VMware released patch 17.0.1; administrators should apply it immediately to mitigate the privilege escalation risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149559"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-workstation-local-privilege-escalation-via",
-      "article-f9bae86e",
-      "f9bae86e",
-      "vmware-workstation-local-privilege-escalation-via-77f43f",
-      "vmware-workstation-local-privilege-escalation-via-hgfs"
-    ]
-  },
-  {
-    "slug": "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c-1dce6c63",
-    "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
-    "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-121878.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-121878"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c",
-      "article-1dce6c63",
-      "1dce6c63",
-      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-c-77f43f",
-      "zdi-26-1281-siemens-sicam-fsi-manager-hard-coded-credentials"
-    ]
-  },
-  {
-    "slug": "zdi-26-1275-pwn2own-litellm-google-external-accoun-12be7e27",
-    "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
-    "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1275-pwn2own-litellm-google-external-accoun",
-      "article-12be7e27",
-      "12be7e27",
-      "zdi-26-1275-pwn2own-litellm-google-external-accoun-77f43b",
-      "zdi-26-1275-pwn2own-litellm-google-external-account-allow-ex"
-    ]
-  },
-  {
-    "slug": "zdi-26-1270-cisco-snort-file-find-and-extract-vba-15640cfd",
-    "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1270-cisco-snort-file-find-and-extract-vba",
-      "article-15640cfd",
-      "15640cfd",
-      "zdi-26-1270-cisco-snort-file-find-and-extract-vba-77f43b",
-      "zdi-26-1270-cisco-snort-file-find-and-extract-vba-out-of-bou"
-    ]
-  },
-  {
-    "slug": "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-e1f78a95",
-    "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135195.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-135195"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file",
-      "article-e1f78a95",
-      "e1f78a95",
-      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-77f43b",
-      "zdi-26-1274-dassault-syst-mes-edrawings-eprt-file-parsing-ou"
-    ]
-  },
-  {
-    "slug": "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-b2e80385",
-    "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135196.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-135196"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file",
-      "article-b2e80385",
-      "b2e80385",
-      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-77f43b",
-      "zdi-26-1273-dassault-syst-mes-edrawings-eprt-file-parsing-im"
-    ]
-  },
-  {
-    "slug": "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-3a6f6698",
-    "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135197.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-135197"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file",
-      "article-3a6f6698",
-      "3a6f6698",
-      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-77f43b",
-      "zdi-26-1272-dassault-syst-mes-edrawings-easm-file-parsing-me"
-    ]
-  },
-  {
-    "slug": "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-0793cd39",
-    "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-135198.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-135198"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file",
-      "article-0793cd39",
-      "0793cd39",
-      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-77f43b",
-      "zdi-26-1271-dassault-syst-mes-edrawings-eprt-file-parsing-ou"
     ]
   }
 ];

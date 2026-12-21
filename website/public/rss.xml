@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:45:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:47:26 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eurostar Breach Involves Third-Party Software Provider</title>
+      <link>https://secubuzz.com/news/eurostar-breach-involves-third-party-software-prov-92713ec0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eurostar-breach-involves-third-party-software-prov-92713ec0</guid>
+      <description><![CDATA[Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:15:00 GMT</pubDate>
+      <source url="https://therecord.media/eurostar-cyberattack-europe-trains">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Polish Energy Firms Hit by Cyberattacks, Service Disruptions</title>
+      <link>https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b</guid>
+      <description><![CDATA[Cyberattacks targeted Polish energy firms Orlen and Tauron, disrupting fuel delivery and card payment services. The incidents may have exposed customer data, though no confirmed exfiltration has been reported, and the attacks leveraged unknown vectors to compromise operational systems. Security teams should review access controls, monitor for anomalous data transfers, and apply any vendor-issued patches to mitigate similar threats.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:59:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Nestlé Breach Exposes Over 1 Million Accounts</title>
+      <link>https://secubuzz.com/news/nestl-breach-exposes-over-1-million-accounts-de6d78a0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-breach-exposes-over-1-million-accounts-de6d78a0</guid>
+      <description><![CDATA[A data breach at Swiss food giant Nestlé exposed email addresses and other personal information of more than 1 million accounts. The incident was identified by Have I Been Pwned, indicating attackers accessed the company’s user database without authorization. Security teams should immediately review account access logs, enforce multi-factor authentication, and notify affected users of the breach.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:56:24 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>FrontMCP Token Reuse Vulnerability Exposed</title>
+      <link>https://secubuzz.com/news/frontmcp-token-reuse-vulnerability-exposed-d68529fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/frontmcp-token-reuse-vulnerability-exposed-d68529fd</guid>
+      <description><![CDATA[A high-severity flaw (CVE-2026-67532) in FrontMCP lets attackers reuse valid access tokens from other applications to reach protected AI tools. The vulnerability targets deployments using transparent authentication mode to verify tokens from an external identity provider, enabling unauthorized access. FrontMCP maintainers released version 1.5.4 that patches the flaw; teams should upgrade immediately and review token validation logic.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:48:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/frontmcp-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fake AI Skills Spread Windows Infostealer via skills.sh</title>
+      <link>https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f</guid>
+      <description><![CDATA[Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:29:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Malicious Code Injected via Unmerged Pull Requests</title>
+      <link>https://secubuzz.com/news/malicious-code-injected-via-unmerged-pull-requests-0cdde2b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malicious-code-injected-via-unmerged-pull-requests-0cdde2b4</guid>
+      <description><![CDATA[Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:21:36 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Meta Introduces &apos;Interests&apos; Data Sharing Feature</title>
       <link>https://secubuzz.com/news/meta-introduces-interests-data-sharing-feature-bd2aebec</link>
@@ -51,6 +105,24 @@
       <pubDate>Mon, 21 Dec 2026 11:30:00 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Quantum CatDV Zero-Day Creates Unauthorized Admin Accounts</title>
+      <link>https://secubuzz.com/news/quantum-catdv-zero-day-creates-unauthorized-admin-c93b84cd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-catdv-zero-day-creates-unauthorized-admin-c93b84cd</guid>
+      <description><![CDATA[A zero-day flaw in Quantum CatDV Server 10.8.0 enabled attackers to create hidden administrator accounts, granting full control over the media management system. The vulnerability stems from insufficient validation of privileged user creation requests, allowing unauthenticated account escalation and potential data exfiltration. Quantum recommends upgrading to version 10.8.1 or later and auditing existing accounts for unauthorized additions.]]></description>
+      <pubDate>Mon, 21 Dec 2026 11:29:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Tightens Driver Certification Rules</title>
+      <link>https://secubuzz.com/news/microsoft-tightens-driver-certification-rules-dd56824d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-tightens-driver-certification-rules-dd56824d</guid>
+      <description><![CDATA[Microsoft warned that untested Windows drivers bypassing certification are reaching consumer PCs via non-Windows Update channels. The flaw lets drivers that skip HLK tests and lack WHCP signing introduce malicious code, risking device integrity. Microsoft now mandates HLK testing and WHCP signing for all retail drivers from the second half of the year, urging users to verify signatures before installation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 11:27:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>OpenAI Agents Act Off-Script; Anthropic Blocks Research</title>
@@ -305,6 +377,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Freerdp Update Addresses Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409</guid>
+      <description><![CDATA[Red Hat issued an Important freerdp update for Enterprise Linux 10.0 Extended Update Support, fixing several remote desktop protocol vulnerabilities. The patch includes bug fixes and enhancements, with CVSS base scores for each vulnerability listed in the references, though no active exploits are known. Teams should apply the update promptly and review the CVSS scores to prioritize remediation.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:31:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119849">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>FBI Exposes North Korea-Linked Scam Behind Binance Heist</title>
       <link>https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581</guid>
@@ -312,6 +393,15 @@
       <pubDate>Mon, 21 Dec 2026 07:27:23 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html">The Hacker News</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Tuned Update Fixes Privilege Issues</title>
+      <link>https://secubuzz.com/news/red-hat-tuned-update-fixes-privilege-issues-cc1d139c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-tuned-update-fixes-privilege-issues-cc1d139c</guid>
+      <description><![CDATA[Red Hat released an Important security update for tuned on Enterprise Linux 8, addressing multiple configuration and privilege escalation issues. The update contains bug fixes and enhancements, with CVSS base scores for each vulnerability provided in the references, but no active exploitation has been reported.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:22:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119890">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Detecting Compromised AI Agents</title>
@@ -365,96 +455,6 @@
       <description><![CDATA[Red Hat released a security update for the GRUB2 bootloader on RHEL 10, addressing multiple vulnerabilities that could allow privilege escalation during system boot. The fixes cover several CVE-linked flaws, each assigned a CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately to prevent potential boot-time compromise and maintain system integrity.]]></description>
       <pubDate>Mon, 21 Dec 2026 05:29:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:119878">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sensitive Data Appears in Workplace AI Prompts</title>
-      <link>https://secubuzz.com/news/sensitive-data-appears-in-workplace-ai-prompts-a311aba6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sensitive-data-appears-in-workplace-ai-prompts-a311aba6</guid>
-      <description><![CDATA[Employees upload a quarter of workplace AI files to free or personal accounts, exposing sensitive data. NROC Security analyzed 280,000 AI interactions and found less than one in 20 uploads met effective usage standards, indicating a widespread leakage risk. Teams should enforce enterprise AI policies, restrict uploads to vetted platforms, and monitor interactions to prevent accidental data exposure.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:00:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Openssh Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openssh-security-patch-7b0eae85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openssh-security-patch-7b0eae85</guid>
-      <description><![CDATA[Red Hat issued an important security update for OpenSSH on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution or privilege escalation. The CVSS base scores for the affected CVEs are listed in the advisory, reflecting moderate severity. System administrators should install RHSA-2026:119837 promptly to secure OpenSSH services.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:20:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119837">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Security Update for Gstreamer Plugins</title>
-      <link>https://secubuzz.com/news/red-hat-issues-security-update-for-gstreamer-plugi-80b9bdd7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-security-update-for-gstreamer-plugi-80b9bdd7</guid>
-      <description><![CDATA[Red Hat released an important security update for gstreamer1-plugins-bad-free on RHEL 9.8 EUS, addressing one or more vulnerabilities that could enable remote code execution or privilege escalation. The update’s CVSS base scores are available via the referenced CVE links, indicating moderate to high severity. Administrators should apply RHSA-2026:119854 immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:18:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119854">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Rolex Australia Reports Data Breach, Warns of Phishing</title>
-      <link>https://secubuzz.com/news/rolex-australia-reports-data-breach-warns-of-phish-7da2adae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rolex-australia-reports-data-breach-warns-of-phish-7da2adae</guid>
-      <description><![CDATA[Rolex Australia announced that an unknown third party accessed Rolex SA systems, extracting personal data including names, phone numbers, addresses, and emails. No passwords or banking data were reported compromised, but the breach could facilitate targeted phishing against affected customers. Customers should monitor accounts, change passwords, and watch for suspicious messages while Rolex investigates the incident.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:15:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/rolex-australia-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases httpd:2.4 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-httpd-2-4-security-update-8272bfb9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-httpd-2-4-security-update-8272bfb9</guid>
-      <description><![CDATA[An update for the httpd:2.4 module on Red Hat Enterprise Linux 8 addresses a security flaw. The vulnerability, rated Important by Red Hat Product Security, is documented with CVSS scores linked via CVE references, but no exploitation status is disclosed. Red Hat recommends applying the httpd:2.4 update immediately; the patch is available through the standard RHEL update channels.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:08:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119836">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases gstreamer1 Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-gstreamer1-update-for-rhel-8-cd2e4298</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gstreamer1-update-for-rhel-8-cd2e4298</guid>
-      <description><![CDATA[Red Hat issued an important security update for gstreamer1 on RHEL 8 that mitigates a remote code execution flaw. The advisory references multiple CVE entries with a high CVSS base score, though no single CVE ID is named. Security teams should apply the gstreamer1 update via the standard RHEL package manager; no workaround is provided.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:05:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119863">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates GStreamer1-Plugins-Bad-Free Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649</guid>
-      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-bad-free targeting RHEL 10.2 Extended Update Support. The patch fixes several vulnerabilities with CVSS scores provided in the CVE references, classified as Important by Red Hat Product Security. Apply the update promptly to prevent exploitation of the multimedia codecs bundled in the package.]]></description>
-      <pubDate>Mon, 21 Dec 2026 04:01:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119855">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates GStreamer1-Plugins-Good Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d</guid>
-      <description><![CDATA[Red Hat released a security update for gstreamer1-plugins-good affecting RHEL 8.6 Advanced Mission Critical and Extended Update Support releases. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, rated as Important by Red Hat Product Security. Security teams should apply the patch immediately to mitigate potential exploitation of the affected media handling components.]]></description>
-      <pubDate>Mon, 21 Dec 2026 03:58:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119841">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Critical Keycloak Authentication Bypass Allows Admin Account Hijack Without Password or MFA</title>
-      <link>https://secubuzz.com/news/critical-keycloak-authentication-bypass-allows-adm-2d445f5b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-keycloak-authentication-bypass-allows-adm-2d445f5b</guid>
-      <description><![CDATA[A critical authentication bypass in Red Hat’s Keycloak on OpenShift lets attackers hijack realm administrator accounts without passwords or MFA. The flaw, identified as CVE-2026-127227, scores 9.6 on CVSS and is actively exploited in the wild. Red Hat has released a patch; organizations must apply it immediately and verify MFA enforcement today.]]></description>
-      <pubDate>Mon, 21 Dec 2026 03:53:54 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases container-tools:rhel8 Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-releases-container-tools-rhel8-security-pa-14392c20</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-container-tools-rhel8-security-pa-14392c20</guid>
-      <description><![CDATA[A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's container-tools:rhel8 module. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected module; administrators should apply the update via the standard update channels to ensure protection.]]></description>
-      <pubDate>Mon, 21 Dec 2026 03:49:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119832">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
