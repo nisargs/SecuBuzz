@@ -123,6 +123,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-119829-important-gstreamer1-plugins-good-f0b9a56f",
+    "title": "RHSA-2026:119829: Important: gstreamer1-plugins-good security update",
+    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119829",
+    "publishedAt": "2026-12-21T03:01:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119829-important-gstreamer1-plugins-good",
+      "article-f0b9a56f",
+      "f0b9a56f",
+      "rhsa-2026-119829-important-gstreamer1-plugins-good-2ef2bb",
+      "rhsa-2026-119829-important-gstreamer1-plugins-good-security-"
+    ]
+  },
+  {
     "slug": "eurostar-supplier-breach-exposes-passenger-persona-bb85997f",
     "title": "Eurostar Supplier Breach Exposes Passenger Personal Data",
     "summary": "Eurostar confirmed a December 17, 2026 incident involving a supplier’s software that potentially exposed passengers’ personal information and booking details. No payment data, passport details, or passwords were reported compromised, and Eurostar issued a warning to affected passengers. The operator recommends monitoring personal accounts and changing credentials, while the incident remains under investigation by security teams.",
@@ -139,6 +158,62 @@ export const news: NewsBrief[] = [
       "bb85997f",
       "eurostar-supplier-breach-exposes-passenger-persona-567612",
       "eurostar-supplier-breach-exposes-passenger-personal-data"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119842-important-gstreamer1-plugins-good-d177c7a3",
+    "title": "RHSA-2026:119842: Important: gstreamer1-plugins-good security update",
+    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119842",
+    "publishedAt": "2026-12-21T02:40:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119842-important-gstreamer1-plugins-good",
+      "article-d177c7a3",
+      "d177c7a3",
+      "rhsa-2026-119842-important-gstreamer1-plugins-good-2ef2bb",
+      "rhsa-2026-119842-important-gstreamer1-plugins-good-security-"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-net-snmp-security-update-03f03038",
+    "title": "Red Hat Issues Net-SNMP Security Update",
+    "summary": "Red Hat released a net-snmp security update for RHEL9, fixing vulnerabilities that could let remote attackers gain elevated privileges. Improper input validation in the SNMP daemon could allow remote code execution (CVSS 7.5), though no public exploits exist. Red Hat recommends installing the updated net-snmp package immediately via the standard RHEL9 repositories, which include all relevant CVE patches.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119824",
+    "publishedAt": "2026-12-21T02:39:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-net-snmp-security-update",
+      "article-03f03038",
+      "03f03038",
+      "red-hat-issues-net-snmp-security-update-2ef2ba"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-119840-important-qt6-qt3d-security-updat-bbfeaf3d",
+    "title": "RHSA-2026:119840: Important: qt6-qt3d security update",
+    "summary": "An update for qt6-qt3d is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119840",
+    "publishedAt": "2026-12-21T02:30:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-119840-important-qt6-qt3d-security-updat",
+      "article-bbfeaf3d",
+      "bbfeaf3d",
+      "rhsa-2026-119840-important-qt6-qt3d-security-updat-2ef2bb",
+      "rhsa-2026-119840-important-qt6-qt3d-security-update"
     ]
   },
   {
@@ -9673,79 +9748,6 @@ export const news: NewsBrief[] = [
       "article-62bac41a",
       "62bac41a",
       "using-evals-to-boost-github-copilot-effectiveness-5ef5a8"
-    ]
-  },
-  {
-    "slug": "omaha-offices-shut-after-cyberattack-847a56f1",
-    "title": "Omaha Offices Shut After Cyberattack",
-    "summary": "A cyberattack forced the City of Omaha and Douglas County to close their Health Department, General Assistance, and Veterans Service offices. The incident disrupted essential public services, but no data breach or credential theft was reported by officials. Investigators are assessing the attack vector, and the agencies recommend monitoring for potential service interruptions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-    "publishedAt": "2026-12-16T17:24:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "omaha-offices-shut-after-cyberattack",
-      "article-847a56f1",
-      "847a56f1",
-      "omaha-offices-shut-after-cyberattack-6509da"
-    ]
-  },
-  {
-    "slug": "germany-issues-alerts-via-keenadu-backdoor-on-andr-edb1a02f",
-    "title": "Germany Issues Alerts via Keenadu Backdoor on Android",
-    "summary": "Germany's BSI displays warning screens on Android devices infected with Keenadu, a factory-installed backdoor that reroutes connections to its own servers. The malware draws the warning itself, effectively using its own command channel to notify users of the compromise. Security teams should update device firmware, remove Keenadu from preinstalled apps, and monitor for anomalous outbound traffic.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-    "publishedAt": "2026-12-16T17:00:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "germany-issues-alerts-via-keenadu-backdoor-on-andr",
-      "article-edb1a02f",
-      "edb1a02f",
-      "germany-issues-alerts-via-keenadu-backdoor-on-andr-4f03f1",
-      "germany-issues-alerts-via-keenadu-backdoor-on-android"
-    ]
-  },
-  {
-    "slug": "julia-ci-breach-steals-aws-keys-pypi-tokens-8b5e9359",
-    "title": "Julia CI Breach Steals AWS Keys, PyPI Tokens",
-    "summary": "Attackers accessed the continuous integration systems of the Julia programming language, exfiltrating four AWS access keys and two PyPI publishing tokens. The breach involved credential theft via compromised CI credentials, but no tampered artifacts were detected in the Julia build pipeline. Maintainers revoked the stolen keys, tightened CI access controls, and advised users to rotate credentials.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "publishedAt": "2026-12-16T16:56:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "julia-ci-breach-steals-aws-keys-pypi-tokens",
-      "article-8b5e9359",
-      "8b5e9359",
-      "julia-ci-breach-steals-aws-keys-pypi-tokens-575b90"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117055-important-cockpit-security-update-40e39771",
-    "title": "RHSA-2026:117055: Important: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117055",
-    "publishedAt": "2026-12-16T16:50:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117055-important-cockpit-security-update",
-      "article-40e39771",
-      "40e39771",
-      "rhsa-2026-117055-important-cockpit-security-update-2ef1b4"
     ]
   }
 ];

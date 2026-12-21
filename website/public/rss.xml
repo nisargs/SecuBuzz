@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:44:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:47:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Keycloak Authentication Bypass Exploited for Account Hijack</title>
@@ -62,6 +62,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:119829: Important: gstreamer1-plugins-good security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119829-important-gstreamer1-plugins-good-f0b9a56f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119829-important-gstreamer1-plugins-good-f0b9a56f</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 03:01:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119829">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Eurostar Supplier Breach Exposes Passenger Personal Data</title>
       <link>https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/eurostar-supplier-breach-exposes-passenger-persona-bb85997f</guid>
@@ -69,6 +78,33 @@
       <pubDate>Mon, 21 Dec 2026 02:46:45 GMT</pubDate>
       <source url="https://cybersecuritynews.com/eurostar-hacked/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:119842: Important: gstreamer1-plugins-good security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119842-important-gstreamer1-plugins-good-d177c7a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119842-important-gstreamer1-plugins-good-d177c7a3</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:40:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119842">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Net-SNMP Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-net-snmp-security-update-03f03038</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-net-snmp-security-update-03f03038</guid>
+      <description><![CDATA[Red Hat released a net-snmp security update for RHEL9, fixing vulnerabilities that could let remote attackers gain elevated privileges. Improper input validation in the SNMP daemon could allow remote code execution (CVSS 7.5), though no public exploits exist. Red Hat recommends installing the updated net-snmp package immediately via the standard RHEL9 repositories, which include all relevant CVE patches.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:39:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119824">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:119840: Important: qt6-qt3d security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-119840-important-qt6-qt3d-security-updat-bbfeaf3d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-119840-important-qt6-qt3d-security-updat-bbfeaf3d</guid>
+      <description><![CDATA[An update for qt6-qt3d is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:30:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119840">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases GDM Security Update</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Acronis Backup plugin for cPanel and WHM on Linux servers suffered two high-severity vulnerabilities that were actively exploited, enabling unauthenticated remote code execution. The flaws stem from improper input handling, allowing attackers to gain root privileges and compromise server integrity. CISA added the incidents to its KEV list and urged administrators to apply December patches and harden configurations.]]></description>
       <pubDate>Fri, 18 Dec 2026 22:10:15 GMT</pubDate>
       <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits">CyberNews AI</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Polish Energy Firms Hit by Disruptive Hackers</title>
-      <link>https://secubuzz.com/news/polish-energy-firms-hit-by-disruptive-hackers-6db320d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-hit-by-disruptive-hackers-6db320d4</guid>
-      <description><![CDATA[Hackers targeted two Polish energy companies, disrupting operations and causing service interruptions. The attacks leveraged compromised credentials and malicious scripts to disable key network components, but no data exfiltration was reported. Polish authorities are investigating the incident, and operators are advised to review access controls and apply the latest firmware updates.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:36:22 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118890: Critical: kpatch-patch-5_14_0-741_27_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-ea753cbc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-ea753cbc</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:18:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118890">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FreshBooks Shuts Down After Security Threat</title>
-      <link>https://secubuzz.com/news/freshbooks-shuts-down-after-security-threat-6549c69c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/freshbooks-shuts-down-after-security-threat-6549c69c</guid>
-      <description><![CDATA[FreshBooks, a cloud accounting platform, disabled its services after detecting a security threat, leaving customers unable to access accounts for over 24 hours. The incident stemmed from an unidentified attack vector that prompted the platform to shut down to prevent potential compromise. FreshBooks has since restored operations and advised users to verify account integrity and monitor for suspicious activity.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:11:31 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:118913: Important: Red Hat Ansible Automation Platform 2.6 Product Security and Bug Fix Update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-118913-important-red-hat-ansible-automat-ab127821</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-118913-important-red-hat-ansible-automat-ab127821</guid>
-      <description><![CDATA[An update is now available for Red Hat Ansible Automation Platform 2.6 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 18 Dec 2026 21:08:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:118913">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
