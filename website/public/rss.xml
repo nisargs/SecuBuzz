@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:15:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:46:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:120680: Important: kernel security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-120680-important-kernel-security-bug-fix-fe40860a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120680-important-kernel-security-bug-fix-fe40860a</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 20:14:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120680">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:120686: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-120686-important-kernel-security-update-50365bb5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120686-important-kernel-security-update-50365bb5</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:58:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120686">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server</title>
+      <link>https://secubuzz.com/news/cve-2026-155803-template-injection-in-the-web-appl-6aafe9a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-155803-template-injection-in-the-web-appl-6aafe9a7</guid>
+      <description><![CDATA[Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:35:43 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Releases Dovecot Patch for Security Vulnerability</title>
       <link>https://secubuzz.com/news/red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e</link>
@@ -204,6 +231,15 @@
       <pubDate>Mon, 21 Dec 2026 15:45:47 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120511">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Coinbase Exposes KYC Data via AU10TIX Breach</title>
+      <link>https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</guid>
+      <description><![CDATA[Attackers compromised AU10TIX, a third-party identity verification provider for Coinbase, stealing customer KYC data. The breach exposed personal identification details, potentially enabling fraud, but no evidence of credential theft or financial loss was reported. Coinbase notified affected users and is working with AU10TIX to remediate the incident; customers should monitor accounts for suspicious activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Coinbase data breach exposes customer KYC verification information</title>
@@ -420,42 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 13:38:07 GMT</pubDate>
       <source url="https://cybersecuritynews.com/compromised-website/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Kaspersky Blocks Threats on 19% of Industrial Control Systems</title>
-      <link>https://secubuzz.com/news/kaspersky-blocks-threats-on-19-of-industrial-contr-88d30515</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kaspersky-blocks-threats-on-19-of-industrial-contr-88d30515</guid>
-      <description><![CDATA[Kaspersky security software detected and blocked malicious objects on 19.17% of industrial control system computers monitored in Q3 2026. The blocked threats represented a mix of malware and exploit attempts targeting industrial control system firmware and network protocols, but no confirmed breaches were reported. Security teams should maintain up-to-date Kaspersky signatures, apply vendor firmware updates, and monitor for similar activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 13:20:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/industrial-computers/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Eurostar Breach Involves Third-Party Software Provider</title>
-      <link>https://secubuzz.com/news/eurostar-breach-involves-third-party-software-prov-92713ec0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eurostar-breach-involves-third-party-software-prov-92713ec0</guid>
-      <description><![CDATA[Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.]]></description>
-      <pubDate>Mon, 21 Dec 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/eurostar-cyberattack-europe-trains">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Polish Energy Firms Hit by Cyberattacks, Service Disruptions</title>
-      <link>https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b</guid>
-      <description><![CDATA[Cyberattacks targeted Polish energy firms Orlen and Tauron, disrupting fuel delivery and card payment services. The incidents may have exposed customer data, though no confirmed exfiltration has been reported, and the attacks leveraged unknown vectors to compromise operational systems. Security teams should review access controls, monitor for anomalous data transfers, and apply any vendor-issued patches to mitigate similar threats.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:59:31 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Nestlé Breach Exposes Over 1 Million Accounts</title>
-      <link>https://secubuzz.com/news/nestl-breach-exposes-over-1-million-accounts-de6d78a0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestl-breach-exposes-over-1-million-accounts-de6d78a0</guid>
-      <description><![CDATA[A data breach at Swiss food giant Nestlé exposed email addresses and other personal information of more than 1 million accounts. The incident was identified by Have I Been Pwned, indicating attackers accessed the company’s user database without authorization. Security teams should immediately review account access logs, enforce multi-factor authentication, and notify affected users of the breach.]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:56:24 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

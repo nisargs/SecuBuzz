@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-139877",
+    "cveID": "CVE-2026-139877",
+    "slug": "cve-2026-139877",
+    "vendor": "npm",
+    "product": "mysql2",
+    "name": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "When a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2's client-side escaping is unsafe and values passed to connection.query() are vulnerable to SQL injection - including through the standard parameterised connection.query('… WHERE x = ?', [value]) pattern that is relied on as safe. - Root cause: mysql2 escapes a single quote as \\' regardless of SQL mode.",
+    "requiredAction": "Upgrade mysql2 to version 3.25.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139877"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-59182",
     "cveID": "CVE-2026-59182",
     "slug": "cve-2026-59182",
@@ -2124,29 +2151,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-3422-566c-6jgv",
-    "cveID": "GHSA-3422-566c-6jgv",
-    "slug": "ghsa-3422-566c-6jgv",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "A single unauthenticated GET request to the Directus items API can crash the Node.js process and keep it down. The deep query parameter, when supplied as a JSON string, is parsed and its keys are used to build an object path that is written with a prototype-walking setter, with no validation of the key names.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3422-566c-6jgv"
       }
     ],
     "source": "GITHUB"

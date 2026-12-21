@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-120680-important-kernel-security-bug-fix-fe40860a",
+    "title": "RHSA-2026:120680: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120680",
+    "publishedAt": "2026-12-21T20:14:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120680-important-kernel-security-bug-fix",
+      "article-fe40860a",
+      "fe40860a",
+      "rhsa-2026-120680-important-kernel-security-bug-fix-2efcb4",
+      "rhsa-2026-120680-important-kernel-security-bug-fix-and-enhan"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-120686-important-kernel-security-update-50365bb5",
+    "title": "RHSA-2026:120686: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120686",
+    "publishedAt": "2026-12-21T19:58:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120686-important-kernel-security-update",
+      "article-50365bb5",
+      "50365bb5",
+      "rhsa-2026-120686-important-kernel-security-update-2efcb4"
+    ]
+  },
+  {
+    "slug": "cve-2026-155803-template-injection-in-the-web-appl-6aafe9a7",
+    "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+    "summary": "Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
+    "publishedAt": "2026-12-21T19:35:43.000Z",
+    "cves": [
+      "CVE-2026-155803"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-155803-template-injection-in-the-web-appl",
+      "article-6aafe9a7",
+      "6aafe9a7",
+      "cve-2026-155803-template-injection-in-the-web-appl-54763c",
+      "cve-2026-155803-template-injection-in-the-web-application-de"
+    ]
+  },
+  {
     "slug": "red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e",
     "title": "Red Hat Releases Dovecot Patch for Security Vulnerability",
     "summary": "A dovecot security update for Red Hat Enterprise Linux 9.6 EUS fixes a vulnerability that could allow unauthorized mail server access. Multiple CVE references list a CVSS base score indicating an Important impact, though no active exploitation has been reported. Red Hat has released the patch; administrators should apply it immediately to mitigate potential exploitation.",
@@ -423,6 +481,24 @@ export const news: NewsBrief[] = [
       "article-126b6fa9",
       "126b6fa9",
       "kernel-update-for-rhel-10-2-eus-2efcaf"
+    ]
+  },
+  {
+    "slug": "coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0",
+    "title": "Coinbase Exposes KYC Data via AU10TIX Breach",
+    "summary": "Attackers compromised AU10TIX, a third-party identity verification provider for Coinbase, stealing customer KYC data. The breach exposed personal identification details, potentially enabling fraud, but no evidence of credential theft or financial loss was reported. Coinbase notified affected users and is working with AU10TIX to remediate the incident; customers should monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "publishedAt": "2026-12-21T15:26:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-exposes-kyc-data-via-au10tix-breach",
+      "article-4406bbc0",
+      "4406bbc0",
+      "coinbase-exposes-kyc-data-via-au10tix-breach-2ad141"
     ]
   },
   {
@@ -1382,6 +1458,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-freerdp-security-update-for-rhel7-031e231f",
+    "title": "Red Hat Issues freerdp Security Update for RHEL7",
+    "summary": "Red Hat released a freerdp security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support to address several vulnerabilities. The update carries an Important impact rating, with CVSS base scores available for each flaw, though no exploitation reports are known. Administrators should apply the patch immediately; no workarounds are provided, and the update is recommended for all affected installations.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120185",
+    "publishedAt": "2026-12-21T10:19:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-freerdp-security-update-for-rhel7",
+      "article-031e231f",
+      "031e231f",
+      "red-hat-issues-freerdp-security-update-for-rhel7-2efca1"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-samba-security-update-for-rhel10-d08d3a93",
+    "title": "Red Hat Releases Samba Security Update for RHEL10",
+    "summary": "Red Hat released a Samba security update for Red Hat Enterprise Linux 10 to fix multiple vulnerabilities. The update is rated Important, with CVSS base scores listed for each flaw, but no active exploitation has been reported. Apply the patch promptly; no workarounds are available, and the update should be deployed across all affected systems.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119886",
+    "publishedAt": "2026-12-21T10:16:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-samba-security-update-for-rhel10",
+      "article-d08d3a93",
+      "d08d3a93",
+      "red-hat-releases-samba-security-update-for-rhel10-2ef2bb"
+    ]
+  },
+  {
     "slug": "red-hat-issues-thunderbird-update-for-enterprise-l-3f75f03c",
     "title": "Red Hat Issues thunderbird Update for Enterprise Linux 9",
     "summary": "Red Hat released a thunderbird security update for Enterprise Linux 9, addressing a vulnerability that could be exploited by attackers. The advisory indicates an Important security impact and provides CVE references, though no public exploit has been reported. Apply the thunderbird update promptly and confirm all affected packages are patched to mitigate potential exploitation.",
@@ -1751,6 +1863,24 @@ export const news: NewsBrief[] = [
       "article-74ca1a90",
       "74ca1a90",
       "malwarebytes-labs-weekly-security-roundup-4a450e"
+    ]
+  },
+  {
+    "slug": "cybercrime-2026-business-scale-threats-rise-8b706474",
+    "title": "Cybercrime 2026: Business-Scale Threats Rise",
+    "summary": "In 2026, organized cybercrime grew into a business-like enterprise, scaling operations through AI, specialization, and social engineering. The trend enabled more sophisticated attacks, increasing the frequency and impact of phishing, credential stuffing, and ransomware campaigns. Defenders are advised to adopt advanced threat intelligence, automate detection, and strengthen user training to counter the evolving threat landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+    "publishedAt": "2026-12-21T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cybercrime-2026-business-scale-threats-rise",
+      "article-8b706474",
+      "8b706474",
+      "cybercrime-2026-business-scale-threats-rise-e2b709"
     ]
   },
   {
@@ -9531,134 +9661,6 @@ export const news: NewsBrief[] = [
       "638a00d3",
       "rein-security-partners-with-e2b-for-ai-agent-prote-7ebb1a",
       "rein-security-partners-with-e2b-for-ai-agent-protection"
-    ]
-  },
-  {
-    "slug": "artex-preview-shows-raw-ai-models-outperform-frame-5faa9747",
-    "title": "ARTEX Preview Shows Raw AI Models Outperform Framework",
-    "summary": "SentinelOne and Incalmo ran 168 tests of ARTEX, comparing it to a conventional AI framework. Results showed raw AI models outperformed the framework, indicating that model capability itself can pose security risks. Teams should monitor deployments, enforce strict access controls, and validate models continuously to mitigate these risks in production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
-    "publishedAt": "2026-12-17T14:00:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-preview-shows-raw-ai-models-outperform-frame",
-      "article-5faa9747",
-      "5faa9747",
-      "artex-preview-shows-raw-ai-models-outperform-frame-14f9a7",
-      "artex-preview-shows-raw-ai-models-outperform-framework"
-    ]
-  },
-  {
-    "slug": "macos-27-3-introduces-granular-privacy-controls-90766ad7",
-    "title": "macOS 27.3 Introduces Granular Privacy Controls",
-    "summary": "Apple’s macOS 27.3 update introduces granular Full Disk Access and app-control permissions, tightening user privacy. The new controls allow administrators to restrict disk access on a per-application basis and enforce stricter permission checks. Users and developers should review the updated settings and adjust application permissions to maintain functionality while protecting data.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
-    "publishedAt": "2026-12-17T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "macos-27-3-introduces-granular-privacy-controls",
-      "article-90766ad7",
-      "90766ad7",
-      "macos-27-3-introduces-granular-privacy-controls-5d8cfc"
-    ]
-  },
-  {
-    "slug": "candiru-linked-wechat-exploit-enabled-zero-click-c-9a9aa702",
-    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-    "publishedAt": "2026-12-17T13:51:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "candiru-linked-wechat-exploit-enabled-zero-click-c",
-      "article-9a9aa702",
-      "9a9aa702",
-      "candiru-linked-wechat-exploit-enabled-zero-click-c-6e162a",
-      "candiru-linked-wechat-exploit-enabled-zero-click-code-execut"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118034-important-vim-security-update-d95e695c",
-    "title": "RHSA-2026:118034: Important: vim security update",
-    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118034",
-    "publishedAt": "2026-12-17T13:48:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118034-important-vim-security-update",
-      "article-d95e695c",
-      "d95e695c",
-      "rhsa-2026-118034-important-vim-security-update-2ef228"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118036-important-vim-security-update-b7d120dc",
-    "title": "RHSA-2026:118036: Important: vim security update",
-    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118036",
-    "publishedAt": "2026-12-17T13:46:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118036-important-vim-security-update",
-      "article-b7d120dc",
-      "b7d120dc",
-      "rhsa-2026-118036-important-vim-security-update-2ef228"
-    ]
-  },
-  {
-    "slug": "browser-guard-blocks-malicious-ads-during-checkout-fea05e8e",
-    "title": "Browser Guard Blocks Malicious Ads During Checkout",
-    "summary": "Malwarebytes Browser Guard intercepts malicious advertisements during online shopping, preventing phishing attempts that target payment information. The tool scans ad content for known malicious payloads and blocks scripts that could steal card details at checkout. Users should keep Browser Guard enabled, update its ad-blocking lists regularly, and verify merchant sites use HTTPS to reduce exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
-    "publishedAt": "2026-12-17T13:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "browser-guard-blocks-malicious-ads-during-checkout",
-      "article-fea05e8e",
-      "fea05e8e",
-      "browser-guard-blocks-malicious-ads-during-checkout-5f0d89"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118035-important-vim-security-update-9a214ca0",
-    "title": "RHSA-2026:118035: Important: vim security update",
-    "summary": "An update for vim is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118035",
-    "publishedAt": "2026-12-17T13:39:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118035-important-vim-security-update",
-      "article-9a214ca0",
-      "9a214ca0",
-      "rhsa-2026-118035-important-vim-security-update-2ef228"
     ]
   }
 ];
