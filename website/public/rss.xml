@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:46:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fake Muse Apps Steal Facebook Accounts Despite 2FA</title>
+      <link>https://secubuzz.com/news/fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745</guid>
+      <description><![CDATA[Five counterfeit Meta Muse apps appeared on Apple's App Store, letting attackers hijack Facebook accounts even with two-factor authentication enabled. The apps used social engineering and credential-stealing tactics to bypass security controls and grant unauthorized access to user profiles. Users should uninstall the apps, review account activity, reset passwords, and enable app-specific security measures to prevent further compromise.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:14:28 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>LastPass Alerts to Phishing Targeting Master Passwords</title>
+      <link>https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</guid>
+      <description><![CDATA[LastPass warned users of a phishing campaign that impersonates security notifications to steal master passwords and MFA codes. The attackers send deceptive messages that appear legitimate, tricking users into revealing credentials and bypassing multi-factor authentication. Users should verify email authenticity, enable email-based MFA, and report suspicious messages to LastPass support to mitigate risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:01:21 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>GitHub Employees Use Copilot Skills Daily</title>
+      <link>https://secubuzz.com/news/github-employees-use-copilot-skills-daily-1cbe45fa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-employees-use-copilot-skills-daily-1cbe45fa</guid>
+      <description><![CDATA[GitHub employees reveal daily Copilot skill usage, detailing how they integrate the tool into routine workflows. They discuss automation techniques, including code generation, refactoring, and documentation, and outline steps for building new Copilot skills. The post encourages readers to adopt similar practices, offering guidance on skill creation and workflow integration.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Coinbase data breach exposes customer KYC verification information</title>
       <link>https://secubuzz.com/news/coinbase-data-breach-exposes-customer-kyc-verifica-b9243535</link>
@@ -62,6 +89,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:120433: Important: libvirt security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615</guid>
+      <description><![CDATA[An update for libvirt is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:43:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120433">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Advises on Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806</guid>
+      <description><![CDATA[Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:37:35 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>China-linked attackers used AI agents to target nearly 300 organizations</title>
       <link>https://secubuzz.com/news/china-linked-attackers-used-ai-agents-to-target-ne-fc56831c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/china-linked-attackers-used-ai-agents-to-target-ne-fc56831c</guid>
@@ -71,6 +116,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Releases Important SQLite Update for RHEL8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0</guid>
+      <description><![CDATA[Red Hat issued RHSA-2026:120404, delivering an important security update for SQLite on Red Hat Enterprise Linux 8. The update addresses a critical flaw identified by CVE references, with a CVSS base score indicating significant risk to authentication and data integrity. Administrators should apply the patch immediately and verify compatibility with existing applications.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:32:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120404">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities</title>
       <link>https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d</guid>
@@ -78,6 +132,24 @@
       <pubDate>Mon, 21 Dec 2026 14:13:25 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>US Cybersecurity Community Urged to Act</title>
+      <link>https://secubuzz.com/news/us-cybersecurity-community-urged-to-act-15141caa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-cybersecurity-community-urged-to-act-15141caa</guid>
+      <description><![CDATA[The article frames the US cybersecurity community's response to escalating threats as a wake-up call. It calls for translating expertise into actionable solutions in the public and private sectors, emphasizing collaboration, investment, and policy alignment. Readers are urged to adopt proactive measures, share best practices, and strengthen national cyber defenses.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:00:24 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>2026: Cybersecurity Speed Shift</title>
+      <link>https://secubuzz.com/news/2026-cybersecurity-speed-shift-85a14a78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-cybersecurity-speed-shift-85a14a78</guid>
+      <description><![CDATA[The year 2026 saw AI-accelerated cyberattacks, a surge in vulnerability discoveries, and overwhelmed remediation processes, exposing systemic failures in security governance. These events highlighted the need to rethink technology integration, governance models, and security controls across enterprises. Industry analysts recommend adopting adaptive threat intelligence, automated patching, and resilient architecture to keep pace with evolving attack vectors.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/">SecurityWeek</source>
+      <category>General</category>
     </item>
     <item>
       <title>Cloudflare Launches Global Rate Limiting Feature</title>
@@ -96,6 +168,15 @@
       <pubDate>Mon, 21 Dec 2026 13:49:55 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9888-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Quest Diagnostics Breach Exposes 2.45 Million Records</title>
+      <link>https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45-million-reco-ed6672ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quest-diagnostics-breach-exposes-2-45-million-reco-ed6672ab</guid>
+      <description><![CDATA[Quest Diagnostics suffered a data breach that exposed personal identifiers and health information of approximately 2.45 million individuals. The attackers accessed the Quanum Lab Services Manager system, harvesting sensitive health and insurance data without reported financial theft. Quest notified the SEC, advised affected users to monitor accounts, change passwords, and implemented additional safeguards to prevent future incidents.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:45:35 GMT</pubDate>
+      <source url="https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>AI Adoption Brings Dual Security Challenges</title>
@@ -203,6 +284,15 @@
       <description><![CDATA[Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.]]></description>
       <pubDate>Mon, 21 Dec 2026 12:21:36 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>WordPress Admin Accounts Persist Post-Malware Removal</title>
+      <link>https://secubuzz.com/news/wordpress-admin-accounts-persist-post-malware-remo-46334443</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wordpress-admin-accounts-persist-post-malware-remo-46334443</guid>
+      <description><![CDATA[A WordPress site can pass a malware scan yet still allow attackers to re-enter via hidden admin accounts in the database. The flaw occurs because the CMS does not delete privileged accounts when infected files are removed, enabling credential-based re-authentication. Site owners should audit user tables after cleanup, delete orphaned admin entries, and enforce least-privilege policies to block unauthorized access.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:09:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/wordpress-admin-accounts/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -366,96 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 10:04:33 GMT</pubDate>
       <source url="https://cybersecuritynews.com/10-leading-open-source-firewall-solutions-for-2027-power-rankings/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Guitar Center Exposes 4.4 Million Payment Cards</title>
-      <link>https://secubuzz.com/news/guitar-center-exposes-4-4-million-payment-cards-42b47ef5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/guitar-center-exposes-4-4-million-payment-cards-42b47ef5</guid>
-      <description><![CDATA[A data breach at Guitar Center exposed payment card information of approximately 4.4 million customers. The incident involved unauthorized disclosure of cardholder data, potentially enabling fraud and identity theft; no specific vulnerability was cited, but the breach compromised sensitive financial records. Guitar Center notified Oregon regulators and is investigating; affected customers should monitor accounts, replacement, and review statements for fraud.]]></description>
-      <pubDate>Mon, 21 Dec 2026 09:50:31 GMT</pubDate>
-      <source url="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>npm Packages Deliver CryBound RAT via SVG Logo</title>
-      <link>https://secubuzz.com/news/npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3</guid>
-      <description><![CDATA[A malicious npm campaign embedded a CryBound RAT installer inside an SVG logo, targeting Windows users. The RAT harvests browser passwords, Discord credentials, and cryptocurrency wallet information, and the campaign is tracked as CryRaster. Security teams should audit npm packages, remove the malicious artifacts, and enforce strict package signing policies.]]></description>
-      <pubDate>Mon, 21 Dec 2026 09:10:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/crybound-rat/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases MicroShift 4.18.64 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-microshift-4-18-64-security-updat-1b4f984d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-microshift-4-18-64-security-updat-1b4f984d</guid>
-      <description><![CDATA[Red Hat issued a security update for its MicroShift 4.18.64 build, addressing multiple vulnerabilities in the container orchestration platform. Each vulnerability has an associated CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the updated MicroShift image or package immediately to mitigate potential exploitation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 09:00:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:116865">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Samba Update for RHEL 8 Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319</guid>
-      <description><![CDATA[Red Hat released a Samba update for RHEL 8, fixing multiple vulnerabilities that could allow remote attackers to gain elevated privileges. The update addresses several flaws with CVSS base scores between 7.0 and 8.9, indicating high severity, but no active exploitation has been reported. Red Hat recommends applying the patch immediately via standard RHEL update channels.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:56:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119885">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:52:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120003">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Container-Tools Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-container-tools-update-for-rhel-8-5b63be69</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-container-tools-update-for-rhel-8-5b63be69</guid>
-      <description><![CDATA[Red Hat issued a security update for the container-tools:rhel8 module on RHEL 8, addressing multiple vulnerabilities that could enable privilege escalation. The patch covers several flaws with CVSS base scores ranging from 7.0 to 8.9, indicating high severity, though no active exploitation has been observed. Red Hat advises applying the update immediately via the standard RHEL update mechanism.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:47:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119882">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Gemini Fixes Privacy Leak Exposing Chat Titles</title>
-      <link>https://secubuzz.com/news/google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297</guid>
-      <description><![CDATA[Google patched a privacy flaw in Gemini that let unauthenticated users view private chat titles from other accounts. The issue arose because live task notifications transmitted conversation titles across accounts, sometimes before task completion, without user interaction. Users should update to the latest Gemini release and disable live task notifications to eliminate the exposure.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:45:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Congress Tightens AI Export Controls After Nvidia Leak</title>
-      <link>https://secubuzz.com/news/congress-tightens-ai-export-controls-after-nvidia-ef11b59a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/congress-tightens-ai-export-controls-after-nvidia-ef11b59a</guid>
-      <description><![CDATA[Congress has accelerated AI export controls after investigations revealed Nvidia technology was transferred to China. The move addresses national security concerns over advanced GPU and AI model components that could enhance adversary capabilities. The legislation expands the Commerce Department’s jurisdiction, imposes stricter licensing requirements, and mandates reporting of suspicious transfers.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:37:18 GMT</pubDate>
-      <source url="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>7-Zip ZS Vulnerabilities Threaten Memory Leaks, Code Execution</title>
-      <link>https://secubuzz.com/news/7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02</guid>
-      <description><![CDATA[GitHub Security Lab disclosed five 7-Zip ZS vulnerabilities that can crash the archive tool, leak memory contents, or enable code execution. The affected 7-Zip version adds new compression methods, and the flaws lack authentication checks, allowing local users to trigger the exploits. Users should upgrade to v26.05-v1.5.7-R1 or later to mitigate the memory leak and execution risks.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:32:31 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Native Instruments Breach via Unrevoked Credential</title>
-      <link>https://secubuzz.com/news/native-instruments-breach-via-unrevoked-credential-0e41be9b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/native-instruments-breach-via-unrevoked-credential-0e41be9b</guid>
-      <description><![CDATA[Native Instruments disclosed a data breach on 1 December 2026 where a related party’s active credential was used to copy limited customer account data. The flaw arose because the credential remained unrevoked after the party’s departure, enabling unauthenticated data extraction. Native Instruments is emailing affected customers and has revoked the credential, advising users to monitor account activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 08:28:26 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/">Help Net Security</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

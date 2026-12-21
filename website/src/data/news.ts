@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745",
+    "title": "Fake Muse Apps Steal Facebook Accounts Despite 2FA",
+    "summary": "Five counterfeit Meta Muse apps appeared on Apple's App Store, letting attackers hijack Facebook accounts even with two-factor authentication enabled. The apps used social engineering and credential-stealing tactics to bypass security controls and grant unauthorized access to user profiles. Users should uninstall the apps, review account activity, reset passwords, and enable app-specific security measures to prevent further compromise.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
+    "publishedAt": "2026-12-21T16:14:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-muse-apps-steal-facebook-accounts-despite-2fa",
+      "article-97a0b745",
+      "97a0b745",
+      "fake-muse-apps-steal-facebook-accounts-despite-2fa-1b1ca7"
+    ]
+  },
+  {
+    "slug": "lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b",
+    "title": "LastPass Alerts to Phishing Targeting Master Passwords",
+    "summary": "LastPass warned users of a phishing campaign that impersonates security notifications to steal master passwords and MFA codes. The attackers send deceptive messages that appear legitimate, tricking users into revealing credentials and bypassing multi-factor authentication. Users should verify email authenticity, enable email-based MFA, and report suspicious messages to LastPass support to mitigate risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "publishedAt": "2026-12-21T16:01:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lastpass-alerts-to-phishing-targeting-master-passw",
+      "article-c4b1db8b",
+      "c4b1db8b",
+      "lastpass-alerts-to-phishing-targeting-master-passw-5bccbe",
+      "lastpass-alerts-to-phishing-targeting-master-passwords"
+    ]
+  },
+  {
+    "slug": "github-employees-use-copilot-skills-daily-1cbe45fa",
+    "title": "GitHub Employees Use Copilot Skills Daily",
+    "summary": "GitHub employees reveal daily Copilot skill usage, detailing how they integrate the tool into routine workflows. They discuss automation techniques, including code generation, refactoring, and documentation, and outline steps for building new Copilot skills. The post encourages readers to adopt similar practices, offering guidance on skill creation and workflow integration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-employees-use-copilot-skills-daily",
+      "article-1cbe45fa",
+      "1cbe45fa",
+      "github-employees-use-copilot-skills-daily-3adb6e"
+    ]
+  },
+  {
     "slug": "coinbase-data-breach-exposes-customer-kyc-verifica-b9243535",
     "title": "Coinbase data breach exposes customer KYC verification information",
     "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
@@ -123,6 +178,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615",
+    "title": "RHSA-2026:120433: Important: libvirt security, bug fix, and enhancement update",
+    "summary": "An update for libvirt is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120433",
+    "publishedAt": "2026-12-21T14:43:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120433-important-libvirt-security-bug-fi",
+      "article-0b431615",
+      "0b431615",
+      "rhsa-2026-120433-important-libvirt-security-bug-fi-2efcac",
+      "rhsa-2026-120433-important-libvirt-security-bug-fix-and-enha"
+    ]
+  },
+  {
+    "slug": "red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806",
+    "title": "Red Hat Advises on Multiple Product Vulnerabilities",
+    "summary": "Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+    "publishedAt": "2026-12-21T14:37:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-advises-on-multiple-product-vulnerabilitie",
+      "article-d4cdd806",
+      "d4cdd806",
+      "red-hat-advises-on-multiple-product-vulnerabilitie-cc2dca",
+      "red-hat-advises-on-multiple-product-vulnerabilities"
+    ]
+  },
+  {
     "slug": "china-linked-attackers-used-ai-agents-to-target-ne-fc56831c",
     "title": "China-linked attackers used AI agents to target nearly 300 organizations",
     "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.",
@@ -142,6 +235,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0",
+    "title": "Red Hat Releases Important SQLite Update for RHEL8",
+    "summary": "Red Hat issued RHSA-2026:120404, delivering an important security update for SQLite on Red Hat Enterprise Linux 8. The update addresses a critical flaw identified by CVE references, with a CVSS base score indicating significant risk to authentication and data integrity. Administrators should apply the patch immediately and verify compatibility with existing applications.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120404",
+    "publishedAt": "2026-12-21T14:32:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-sqlite-update-for-rhel8",
+      "article-aa0d2ce0",
+      "aa0d2ce0",
+      "red-hat-releases-important-sqlite-update-for-rhel8-2efcab"
+    ]
+  },
+  {
     "slug": "ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d",
     "title": "IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities",
     "summary": "IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.",
@@ -158,6 +269,42 @@ export const news: NewsBrief[] = [
       "a921656d",
       "ibm-sdk-java-websphere-affected-by-multiple-vulner-4d932e",
       "ibm-sdk-java-websphere-affected-by-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "us-cybersecurity-community-urged-to-act-15141caa",
+    "title": "US Cybersecurity Community Urged to Act",
+    "summary": "The article frames the US cybersecurity community's response to escalating threats as a wake-up call. It calls for translating expertise into actionable solutions in the public and private sectors, emphasizing collaboration, investment, and policy alignment. Readers are urged to adopt proactive measures, share best practices, and strengthen national cyber defenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+    "publishedAt": "2026-12-21T14:00:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-cybersecurity-community-urged-to-act",
+      "article-15141caa",
+      "15141caa",
+      "us-cybersecurity-community-urged-to-act-5ec056"
+    ]
+  },
+  {
+    "slug": "2026-cybersecurity-speed-shift-85a14a78",
+    "title": "2026: Cybersecurity Speed Shift",
+    "summary": "The year 2026 saw AI-accelerated cyberattacks, a surge in vulnerability discoveries, and overwhelmed remediation processes, exposing systemic failures in security governance. These events highlighted the need to rethink technology integration, governance models, and security controls across enterprises. Industry analysts recommend adopting adaptive threat intelligence, automated patching, and resilient architecture to keep pace with evolving attack vectors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-cybersecurity-speed-shift",
+      "article-85a14a78",
+      "85a14a78",
+      "2026-cybersecurity-speed-shift-4e68c7"
     ]
   },
   {
@@ -209,6 +356,30 @@ export const news: NewsBrief[] = [
       "article-64dc34b4",
       "64dc34b4",
       "usn-9888-1-php-vulnerabilities-7e153e"
+    ]
+  },
+  {
+    "slug": "quest-diagnostics-breach-exposes-2-45-million-reco-ed6672ab",
+    "title": "Quest Diagnostics Breach Exposes 2.45 Million Records",
+    "summary": "Quest Diagnostics suffered a data breach that exposed personal identifiers and health information of approximately 2.45 million individuals. The attackers accessed the Quanum Lab Services Manager system, harvesting sensitive health and insurance data without reported financial theft. Quest notified the SEC, advised affected users to monitor accounts, change passwords, and implemented additional safeguards to prevent future incidents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "publishedAt": "2026-12-21T13:45:35.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "The Record",
+        "sourceUrl": "https://therecord.media/quest-cyberattack-data-sec"
+      }
+    ],
+    "aliases": [
+      "quest-diagnostics-breach-exposes-2-45-million-reco",
+      "article-ed6672ab",
+      "ed6672ab",
+      "quest-diagnostics-breach-exposes-2-45-million-reco-21858f",
+      "quest-diagnostics-breach-exposes-2-45-million-records"
     ]
   },
   {
@@ -435,6 +606,25 @@ export const news: NewsBrief[] = [
       "article-0cdde2b4",
       "0cdde2b4",
       "malicious-code-injected-via-unmerged-pull-requests-7939f3"
+    ]
+  },
+  {
+    "slug": "wordpress-admin-accounts-persist-post-malware-remo-46334443",
+    "title": "WordPress Admin Accounts Persist Post-Malware Removal",
+    "summary": "A WordPress site can pass a malware scan yet still allow attackers to re-enter via hidden admin accounts in the database. The flaw occurs because the CMS does not delete privileged accounts when infected files are removed, enabling credential-based re-authentication. Site owners should audit user tables after cleanup, delete orphaned admin entries, and enforce least-privilege policies to block unauthorized access.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/wordpress-admin-accounts/",
+    "publishedAt": "2026-12-21T12:09:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wordpress-admin-accounts-persist-post-malware-remo",
+      "article-46334443",
+      "46334443",
+      "wordpress-admin-accounts-persist-post-malware-remo-42244a",
+      "wordpress-admin-accounts-persist-post-malware-removal"
     ]
   },
   {
@@ -1037,6 +1227,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "malwarebytes-labs-weekly-security-roundup-74ca1a90",
+    "title": "Malwarebytes Labs Weekly Security Roundup",
+    "summary": "Malwarebytes Labs publishes a weekly security roundup that aggregates the significant threats, vulnerabilities, and defensive insights observed over the past seven days. The December 14-20 edition spotlights new malware families, sophisticated phishing campaigns, and critical vulnerability disclosures affecting enterprise software. Security teams should review the detailed analysis, apply the recommended mitigations, and update detection rules to counter the highlighted threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+    "publishedAt": "2026-12-21T08:01:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-labs-weekly-security-roundup",
+      "article-74ca1a90",
+      "74ca1a90",
+      "malwarebytes-labs-weekly-security-roundup-4a450e"
+    ]
+  },
+  {
     "slug": "huntress-calls-for-human-oversight-of-ai-agents-6ce6b7f3",
     "title": "Huntress Calls for Human Oversight of AI Agents",
     "summary": "Huntress highlights the lack of human oversight in AI agent deployments, stressing the need for clear limits, audit trails, and intervention points. The absence of defined governance can lead to uncontrolled AI behavior, potentially bypassing security controls and exposing organizations to unintended actions. Huntress recommends a governance test framework for organizations to establish audit trails and human intervention safeguards.",
@@ -1272,6 +1480,43 @@ export const news: NewsBrief[] = [
       "article-5dbc3698",
       "5dbc3698",
       "redamon-ai-powered-pen-testing-framework-6d285d"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-grub2-security-update-for-rhel9-3596a13f",
+    "title": "Red Hat Releases Grub2 Security Update for RHEL9",
+    "summary": "Red Hat released a security update for grub2 on RHEL9, fixing a bootloader flaw that could enable privilege escalation during startup. The advisory rates the issue as Important and lists CVSS base scores for each vulnerability, though no CVE IDs appear. Systems should install the updated grub2 package via yum/dnf and reboot to apply the patch.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119879",
+    "publishedAt": "2026-12-21T06:19:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-grub2-security-update-for-rhel9",
+      "article-3596a13f",
+      "3596a13f",
+      "red-hat-releases-grub2-security-update-for-rhel9-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-security-update-for-postgresql-od-a20ec601",
+    "title": "Red Hat Releases Security Update for PostgreSQL-ODBC",
+    "summary": "Red Hat releases a security update for the postgresql-odbc driver affecting Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses one or more vulnerabilities rated as Important, with CVSS base scores linked via the CVE references. Security teams should apply the patch immediately and verify driver functionality to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119889",
+    "publishedAt": "2026-12-21T06:17:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-security-update-for-postgresql-od",
+      "article-a20ec601",
+      "a20ec601",
+      "red-hat-releases-security-update-for-postgresql-od-2ef2bb",
+      "red-hat-releases-security-update-for-postgresql-odbc"
     ]
   },
   {
@@ -9461,254 +9706,6 @@ export const news: NewsBrief[] = [
       "302614ec",
       "google-pays-1b-ftc-settlement-for-child-privacy-vi-38eb25",
       "google-pays-1b-ftc-settlement-for-child-privacy-violations"
-    ]
-  },
-  {
-    "slug": "apple-watch-ai-features-could-capture-private-conv-c6a23d43",
-    "title": "Apple Watch AI Features Could Capture Private Conversations",
-    "summary": "Apple’s Apple Watch AI listening features could capture and summarize strangers’ private conversations during beta testing. The flaw stems from the on-device speech-to-text engine processing ambient audio without user consent, exposing sensitive dialogue to third parties. Apple has paused the features and users should disable listening functions in watch settings while awaiting an official patch.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch",
-    "publishedAt": "2026-12-17T11:21:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-watch-ai-features-could-capture-private-conv",
-      "article-c6a23d43",
-      "c6a23d43",
-      "apple-watch-ai-features-could-capture-private-conv-31d8ef",
-      "apple-watch-ai-features-could-capture-private-conversations"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117816-important-perl-libwww-perl-6-34-s-734b97b4",
-    "title": "RHSA-2026:117816: Important: perl-libwww-perl:6.34 security update",
-    "summary": "An update for the perl-libwww-perl:6.34 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117816",
-    "publishedAt": "2026-12-17T11:20:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117816-important-perl-libwww-perl-6-34-s",
-      "article-734b97b4",
-      "734b97b4",
-      "rhsa-2026-117816-important-perl-libwww-perl-6-34-s-2ef1d2",
-      "rhsa-2026-117816-important-perl-libwww-perl-6-34-security-up"
-    ]
-  },
-  {
-    "slug": "microsoft-exploits-iis2bleed-flaw-in-live-attacks-0b7b47ea",
-    "title": "Microsoft Exploits IIS2Bleed Flaw in Live Attacks",
-    "summary": "A high-severity flaw in Microsoft Windows HTTP.sys kernel driver, IIS2Bleed, is now actively exploited. The vulnerability allows remote code execution via malformed HTTP requests, with a CVSS score of 9.8, and has been confirmed in the wild with PoC exploits. Microsoft released an out-of-band patch on 15 December; security teams should apply it immediately and monitor for anomalous traffic.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-    "publishedAt": "2026-12-17T11:19:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exploits-iis2bleed-flaw-in-live-attacks",
-      "article-0b7b47ea",
-      "0b7b47ea",
-      "microsoft-exploits-iis2bleed-flaw-in-live-attacks-7768ba"
-    ]
-  },
-  {
-    "slug": "nvidia-kernel-update-released-for-rhel-10-b7b89eb2",
-    "title": "NVIDIA Kernel Update Released for RHEL 10",
-    "summary": "Red Hat released a kernel security update for NVIDIA drivers on RHEL 10, addressing multiple vulnerabilities. The update contains fixes for several kernel bugs, each assigned a CVSS base score, but no active exploitation has been reported. Customers should apply the RHSA-2026:117883 update promptly and verify kernel integrity after installation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117883",
-    "publishedAt": "2026-12-17T10:56:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-kernel-update-released-for-rhel-10",
-      "article-b7b89eb2",
-      "b7b89eb2",
-      "nvidia-kernel-update-released-for-rhel-10-2ef1d2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117880-important-nodejs-24-security-upda-fdb22977",
-    "title": "RHSA-2026:117880: Important: nodejs:24 security update",
-    "summary": "An update for the nodejs:24 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117880",
-    "publishedAt": "2026-12-17T10:55:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117880-important-nodejs-24-security-upda",
-      "article-fdb22977",
-      "fdb22977",
-      "rhsa-2026-117880-important-nodejs-24-security-upda-2ef1d2",
-      "rhsa-2026-117880-important-nodejs-24-security-update"
-    ]
-  },
-  {
-    "slug": "abbott-breach-affects-14-5-million-individuals-e84628fc",
-    "title": "Abbott Breach Affects 14.5 Million Individuals",
-    "summary": "A cyberattack on Abbott’s Cancer Diagnostics division, formerly Exact Sciences, exposed personal data of approximately 14.5 million individuals. The breach involved unauthorized access to customer records, including medical and demographic information, though the exact vector remains undisclosed. Abbott has begun notifying affected parties and is investigating the incident while strengthening its data protection controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-    "publishedAt": "2026-12-17T10:54:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "abbott-breach-affects-14-5-million-individuals",
-      "article-e84628fc",
-      "e84628fc",
-      "abbott-breach-affects-14-5-million-individuals-5ee3d4"
-    ]
-  },
-  {
-    "slug": "cisco-firewalls-vulnerable-to-remote-code-executio-2773db3a",
-    "title": "Cisco Firewalls Vulnerable to Remote Code Execution",
-    "summary": "CVE-2026-131524 exposes a remote code execution flaw in Cisco ASA and FTD firewalls, enabling root access. The flaw stems from improper input validation in the firewall's configuration parser, enabling arbitrary code execution; exploits are publicly available and observed in the wild. Cisco released a patch on 17 December 2026; administrators should apply it immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-    "publishedAt": "2026-12-17T10:37:49.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-firewalls-vulnerable-to-remote-code-executio",
-      "article-2773db3a",
-      "2773db3a",
-      "cisco-firewalls-vulnerable-to-remote-code-executio-2aa5d6",
-      "cisco-firewalls-vulnerable-to-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117817-important-nodejs-22-security-bug-905562c1",
-    "title": "RHSA-2026:117817: Important: nodejs:22 security, bug fix, and enhancement update",
-    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117817",
-    "publishedAt": "2026-12-17T10:33:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117817-important-nodejs-22-security-bug",
-      "article-905562c1",
-      "905562c1",
-      "rhsa-2026-117817-important-nodejs-22-security-bug-2ef1d2",
-      "rhsa-2026-117817-important-nodejs-22-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117818-important-nodejs-22-security-bug-2611d1bb",
-    "title": "RHSA-2026:117818: Important: nodejs:22 security, bug fix, and enhancement update",
-    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117818",
-    "publishedAt": "2026-12-17T10:30:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117818-important-nodejs-22-security-bug",
-      "article-2611d1bb",
-      "2611d1bb",
-      "rhsa-2026-117818-important-nodejs-22-security-bug-2ef1d2",
-      "rhsa-2026-117818-important-nodejs-22-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-117814-important-nodejs22-security-bug-f-194ff201",
-    "title": "RHSA-2026:117814: Important: nodejs22 security, bug fix, and enhancement update",
-    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117814",
-    "publishedAt": "2026-12-17T10:29:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-117814-important-nodejs22-security-bug-f",
-      "article-194ff201",
-      "194ff201",
-      "rhsa-2026-117814-important-nodejs22-security-bug-f-2ef1d2",
-      "rhsa-2026-117814-important-nodejs22-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-60b629aa",
-    "title": "CISA Adds 22 Flaws to Exploited Vulnerabilities Catalog",
-    "summary": "CISA added 22 flaws to its Known Exploited Vulnerabilities catalog after confirming real-world exploitation of Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows, Apple, Apache, Veeam, SAP, and others. The update signals attackers are actively exploiting multiple CVEs and zero-day weaknesses, though specific identifiers remain undisclosed. Vendors should review the KEV list, apply patches, and enforce segmentation to reduce risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
-    "publishedAt": "2026-12-17T10:08:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca",
-      "article-60b629aa",
-      "60b629aa",
-      "cisa-adds-22-flaws-to-exploited-vulnerabilities-ca-7604c6",
-      "cisa-adds-22-flaws-to-exploited-vulnerabilities-catalog"
-    ]
-  },
-  {
-    "slug": "ghostbroker-android-malware-uses-133-exploits-to-r-33514b29",
-    "title": "GhostBroker Android Malware Uses 133 Exploits to Root Devices",
-    "summary": "GhostBroker, an Android malware distributed via a fraudulent investment platform, bundles over 100 exploits to root devices. The malware exploits a mix of known and zero-day Android OS vulnerabilities, granting attackers full system control without user interaction. Security teams should update device firmware, enforce app vetting, and monitor for suspicious installation patterns to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-    "publishedAt": "2026-12-17T10:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghostbroker-android-malware-uses-133-exploits-to-r",
-      "article-33514b29",
-      "33514b29",
-      "ghostbroker-android-malware-uses-133-exploits-to-r-7c1060",
-      "ghostbroker-android-malware-uses-133-exploits-to-root-device"
-    ]
-  },
-  {
-    "slug": "barracuda-email-gateway-zero-day-enables-device-ta-e6490971",
-    "title": "Barracuda Email Gateway Zero-Day Enables Device Takeover",
-    "summary": "Hackers exploited CVE-2026-151754, a critical zero-day flaw in Barracuda Email Security Gateway appliances, to gain full control, deploy malware, and delete logs. Barracuda disclosed the vulnerability on December 16, 2026, noting only a limited number of devices were affected, though the exact count was withheld. Apply the vendor’s patch immediately and monitor for unauthorized processes to mitigate further compromise.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/barracuda-email-security-0-day/",
-    "publishedAt": "2026-12-17T09:42:48.000Z",
-    "cves": [
-      "CVE-2026-151754"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-email-gateway-zero-day-enables-device-ta",
-      "article-e6490971",
-      "e6490971",
-      "barracuda-email-gateway-zero-day-enables-device-ta-29f015",
-      "barracuda-email-gateway-zero-day-enables-device-takeover"
     ]
   }
 ];
