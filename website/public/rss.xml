@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:47:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Kernel Security Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.0 EUS, fixing multiple critical kernel bugs. The patch addresses several vulnerabilities with CVSS scores indicating significant impact, though no CVE IDs are named. Apply the update immediately to secure the system and consult the advisory’s CVE references for detailed severity guidance.]]></description>
+      <pubDate>Mon, 21 Dec 2026 23:27:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120884">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DOJ Indicts ShinyHunters Members on Murder Charges</title>
+      <link>https://secubuzz.com/news/doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c</guid>
+      <description><![CDATA[The DOJ unsealed indictments against two French nationals tied to ShinyHunters, accusing them of data theft and extortion. An indictment targets the alleged leader, who faces murder-for-hire charges in a Netherlands court for plotting to kill a French suspect and a Google researcher. The case highlights the link between cyber-extortion and violent crime, prompting tighter scrutiny of transnational criminal networks.]]></description>
+      <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Krebs on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Yazio Exposes Personal Data of 26.5 Million Users</title>
+      <link>https://secubuzz.com/news/yazio-exposes-personal-data-of-26-5-million-users-482a71ca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yazio-exposes-personal-data-of-26-5-million-users-482a71ca</guid>
+      <description><![CDATA[The calorie-tracking app Yazio suffered a data breach in its internal analytics environment, exposing personal information of more than 26 million users. The breach leaked usernames, email addresses, and health metrics, potentially enabling credential reuse and phishing attacks against affected individuals. Yazio notified users, advised password changes, and is investigating the incident while coordinating with security teams to mitigate exposure.]]></description>
+      <pubDate>Mon, 21 Dec 2026 23:00:16 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Defenders Counter Agentic Offensive Frameworks</title>
       <link>https://secubuzz.com/news/defenders-counter-agentic-offensive-frameworks-1ed05e77</link>
@@ -158,6 +185,15 @@
       <description><![CDATA[Red Hat released a security update for sqlite on RHEL 9 to remediate multiple vulnerabilities. The patches fix several CVEs that could allow local privilege escalation or data corruption within the database engine. System administrators should apply the update immediately, verify sqlite integrity, and monitor for any anomalous database activity.]]></description>
       <pubDate>Mon, 21 Dec 2026 18:25:29 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120656">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues SQLite Security Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-sqlite-security-update-for-rhel-10-e748df82</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-sqlite-security-update-for-rhel-10-e748df82</guid>
+      <description><![CDATA[Red Hat released a security update for SQLite on RHEL 10, addressing multiple critical bugs. The advisory lists CVSS base scores for each vulnerability, indicating significant impact, though specific CVE identifiers are not named. Apply the SQLite patch immediately to secure the system and review the referenced CVE links for detailed severity guidance.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:24:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120622">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.]]></description>
       <pubDate>Mon, 21 Dec 2026 14:37:35 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>China-linked attackers used AI agents to target nearly 300 organizations</title>
-      <link>https://secubuzz.com/news/china-linked-attackers-used-ai-agents-to-target-ne-fc56831c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/china-linked-attackers-used-ai-agents-to-target-ne-fc56831c</guid>
-      <description><![CDATA[A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:34:12 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important SQLite Update for RHEL8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0</guid>
-      <description><![CDATA[Red Hat issued RHSA-2026:120404, delivering an important security update for SQLite on Red Hat Enterprise Linux 8. The update addresses a critical flaw identified by CVE references, with a CVSS base score indicating significant risk to authentication and data integrity. Administrators should apply the patch immediately and verify compatibility with existing applications.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:32:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120404">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHEL 10 Net-snmp Update Addresses Security Issues</title>
-      <link>https://secubuzz.com/news/rhel-10-net-snmp-update-addresses-security-issues-a45ba0be</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-10-net-snmp-update-addresses-security-issues-a45ba0be</guid>
-      <description><![CDATA[Red Hat released an important security update for net-snmp on RHEL 10, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores indicating significant risk, though specific identifiers are not listed. Administrators should apply the net-snmp update promptly and verify the patch status immediately to mitigate critical potential exploitation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:17:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120308">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHEL 10 Valkey Update Improves Security and Fixes Bugs</title>
-      <link>https://secubuzz.com/news/rhel-10-valkey-update-improves-security-and-fixes-bb1e6093</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-10-valkey-update-improves-security-and-fixes-bb1e6093</guid>
-      <description><![CDATA[Red Hat issued an important security update for valkey on RHEL 10, incorporating bug fixes and enhancements. The advisory lists multiple CVEs with CVSS scores that denote elevated risk, though specific identifiers are omitted. System administrators should install the valkey update immediately and confirm the patch to reduce exposure to known vulnerabilities.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:16:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120310">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

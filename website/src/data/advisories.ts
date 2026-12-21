@@ -2,6 +2,141 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-149205",
+    "cveID": "CVE-2026-149205",
+    "slug": "cve-2026-149205",
+    "vendor": "Pip",
+    "product": "numcodecs",
+    "name": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-502",
+    "ransomware": false,
+    "description": "The numcodecs.pickles.Pickle codec decodes data by calling pickle.loads on the input buffer. Deserializing untrusted pickle data can execute arbitrary code during decoding.",
+    "requiredAction": "Upgrade numcodecs to version 0.17.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149205"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145573",
+    "cveID": "CVE-2026-145573",
+    "slug": "cve-2026-145573",
+    "vendor": "Pip",
+    "product": "ultrajson",
+    "name": "ultrajson leaks objects returned by a recursive `default` handler",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "ultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.",
+    "requiredAction": "Upgrade ultrajson to version 6.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145573"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134166",
+    "cveID": "CVE-2026-134166",
+    "slug": "cve-2026-134166",
+    "vendor": "npm",
+    "product": "probe-image-size",
+    "name": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "In the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent gave 1,564 MB of resident memory.",
+    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134166"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134165",
+    "cveID": "CVE-2026-134165",
+    "slug": "cve-2026-134165",
+    "vendor": "npm",
+    "product": "probe-image-size",
+    "name": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "In the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.",
+    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134165"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134164",
+    "cveID": "CVE-2026-134164",
+    "slug": "cve-2026-134164",
+    "vendor": "npm",
+    "product": "probe-image-size",
+    "name": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+    "dateAdded": "2026-12-21",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for probe(stream) and probe(url).",
+    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134164"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-110803",
     "cveID": "CVE-2026-110803",
     "slug": "cve-2026-110803",
@@ -2015,129 +2150,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-wpxp-gqx6-4p5w",
-    "cveID": "GHSA-wpxp-gqx6-4p5w",
-    "slug": "ghsa-wpxp-gqx6-4p5w",
-    "vendor": "npm",
-    "product": "convex-helpers",
-    "name": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "When row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: \"deny\" }, the default-deny policy was not applied to db.get(id) calls that omit the table name when the document belongs to a table with no entry in the rules object.",
-    "requiredAction": "Upgrade convex-helpers to version 0.1.132 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-hmvv-g278-4x95",
-    "cveID": "GHSA-hmvv-g278-4x95",
-    "slug": "ghsa-hmvv-g278-4x95",
-    "vendor": "npm",
-    "product": "@convex-dev/auth",
-    "name": "Convex-dev/auth: Account takeover via verification-code brute force",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "We strongly recommend updating to @convex-dev/auth@0.0.98 or later. @convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the application by performing a brute-force attack.",
-    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.98 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-g8h8-gjm6-rcx9",
-    "cveID": "GHSA-g8h8-gjm6-rcx9",
-    "slug": "ghsa-g8h8-gjm6-rcx9",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
-    "name": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-416",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. A vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC support on Windows.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139922",
-    "cveID": "CVE-2026-139922",
-    "slug": "cve-2026-139922",
-    "vendor": ".NET (NuGet)",
-    "product": "microsoft.native.quic.msquic.schannel",
-    "name": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-416",
-    "ransomware": false,
-    "description": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
-    "requiredAction": "Upgrade microsoft.native.quic.msquic.schannel to version 2.6.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139922"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-118738",
-    "cveID": "CVE-2026-118738",
-    "slug": "cve-2026-118738",
-    "vendor": ".NET (NuGet)",
-    "product": "dotnet-debug",
-    "name": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-73",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability. An affected diagnostic tool on Windows can make an outbound connection to an attacker-controlled server, which may disclose an NTLMv2 hash.",
-    "requiredAction": "Upgrade dotnet-debug to version 0.0.745403 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118738"
       }
     ],
     "source": "GITHUB"

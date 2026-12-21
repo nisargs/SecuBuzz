@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-kernel-security-update-for-rhel-1-7122eadb",
+    "title": "Red Hat Releases Kernel Security Update for RHEL 10.0",
+    "summary": "Red Hat released a kernel security update for RHEL 10.0 EUS, fixing multiple critical kernel bugs. The patch addresses several vulnerabilities with CVSS scores indicating significant impact, though no CVE IDs are named. Apply the update immediately to secure the system and consult the advisory’s CVE references for detailed severity guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120884",
+    "publishedAt": "2026-12-21T23:27:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-security-update-for-rhel-1",
+      "article-7122eadb",
+      "7122eadb",
+      "red-hat-releases-kernel-security-update-for-rhel-1-2efcbb",
+      "red-hat-releases-kernel-security-update-for-rhel-10-0"
+    ]
+  },
+  {
+    "slug": "doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c",
+    "title": "DOJ Indicts ShinyHunters Members on Murder Charges",
+    "summary": "The DOJ unsealed indictments against two French nationals tied to ShinyHunters, accusing them of data theft and extortion. An indictment targets the alleged leader, who faces murder-for-hire charges in a Netherlands court for plotting to kill a French suspect and a Google researcher. The case highlights the link between cyber-extortion and violent crime, prompting tighter scrutiny of transnational criminal networks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "publishedAt": "2026-12-21T23:05:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doj-indicts-shinyhunters-members-on-murder-charges",
+      "article-6a1a080c",
+      "6a1a080c",
+      "doj-indicts-shinyhunters-members-on-murder-charges-665aa6"
+    ]
+  },
+  {
+    "slug": "yazio-exposes-personal-data-of-26-5-million-users-482a71ca",
+    "title": "Yazio Exposes Personal Data of 26.5 Million Users",
+    "summary": "The calorie-tracking app Yazio suffered a data breach in its internal analytics environment, exposing personal information of more than 26 million users. The breach leaked usernames, email addresses, and health metrics, potentially enabling credential reuse and phishing attacks against affected individuals. Yazio notified users, advised password changes, and is investigating the incident while coordinating with security teams to mitigate exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "publishedAt": "2026-12-21T23:00:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yazio-exposes-personal-data-of-26-5-million-users",
+      "article-482a71ca",
+      "482a71ca",
+      "yazio-exposes-personal-data-of-26-5-million-users-41bab1"
+    ]
+  },
+  {
     "slug": "defenders-counter-agentic-offensive-frameworks-1ed05e77",
     "title": "Defenders Counter Agentic Offensive Frameworks",
     "summary": "Unit 42 examines how attackers employ Agentic Offensive Frameworks (AOFs) to accelerate attack cycles and increase effectiveness across multiple platforms. The analysis highlights common AOF components, such as automated credential harvesting and rapid lateral movement, which can overwhelm traditional defenses. Defenders are advised to adopt proactive monitoring, enforce strict device isolation, and implement behavior-based detection to mitigate AOF-driven attacks.",
@@ -326,6 +381,24 @@ export const news: NewsBrief[] = [
       "article-0b91ed7b",
       "0b91ed7b",
       "red-hat-issues-sqlite-security-update-for-rhel-9-2efcb4"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-sqlite-security-update-for-rhel-10-e748df82",
+    "title": "Red Hat Issues SQLite Security Update for RHEL 10",
+    "summary": "Red Hat released a security update for SQLite on RHEL 10, addressing multiple critical bugs. The advisory lists CVSS base scores for each vulnerability, indicating significant impact, though specific CVE identifiers are not named. Apply the SQLite patch immediately to secure the system and review the referenced CVE links for detailed severity guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120622",
+    "publishedAt": "2026-12-21T18:24:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-sqlite-security-update-for-rhel-10",
+      "article-e748df82",
+      "e748df82",
+      "red-hat-issues-sqlite-security-update-for-rhel-10-2efcb3"
     ]
   },
   {
@@ -1113,6 +1186,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-important-criu-update-for-rhel-9-8-4e20c0f4",
+    "title": "Red Hat Issues Important criu Update for RHEL 9.8",
+    "summary": "A security update addresses vulnerabilities in the criu checkpoint/restore utility on Red Hat Enterprise Linux 9.8, rated Important by Product Security. The update mitigates unspecified critical flaws that could allow local privilege escalation or denial of service, as indicated by CVSS scores linked to CVE references. Red Hat recommends applying the criu update immediately; no workaround is provided.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120307",
+    "publishedAt": "2026-12-21T13:38:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-criu-update-for-rhel-9-8",
+      "article-4e20c0f4",
+      "4e20c0f4",
+      "red-hat-issues-important-criu-update-for-rhel-9-8-2efca8"
+    ]
+  },
+  {
     "slug": "hackers-target-iphone-and-windows-users-through-co-07418526",
     "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
     "summary": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social engineering technique that tricks visitors into running a command on their own computer.",
@@ -1167,6 +1258,24 @@ export const news: NewsBrief[] = [
       "92713ec0",
       "eurostar-breach-involves-third-party-software-prov-535550",
       "eurostar-breach-involves-third-party-software-provider"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-criu-security-update-a86c31b5",
+    "title": "Red Hat Releases Important criu Security Update",
+    "summary": "A security update addresses vulnerabilities in the criu checkpoint/restore utility on Red Hat Enterprise Linux 10, rated Important by Product Security. The update mitigates unspecified critical flaws that could allow local privilege escalation or denial of service, as indicated by CVSS scores linked to CVE references. Red Hat recommends applying the criu update immediately; no workaround is provided.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120230",
+    "publishedAt": "2026-12-21T13:01:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-criu-security-update",
+      "article-a86c31b5",
+      "a86c31b5",
+      "red-hat-releases-important-criu-security-update-2efca4"
     ]
   },
   {
@@ -9534,124 +9643,6 @@ export const news: NewsBrief[] = [
       "article-fb945551",
       "fb945551",
       "house-approves-section-702-reauthorization-75dc13"
-    ]
-  },
-  {
-    "slug": "php-patches-five-critical-flaws-including-two-deca-baca948b",
-    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-    "publishedAt": "2026-12-17T14:55:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-patches-five-critical-flaws-including-two-deca",
-      "article-baca948b",
-      "baca948b",
-      "php-patches-five-critical-flaws-including-two-deca-1c0fe2",
-      "php-patches-five-critical-flaws-including-two-decades-old-ap"
-    ]
-  },
-  {
-    "slug": "fontforge-update-addresses-important-vulnerability-8b4a9824",
-    "title": "Fontforge Update Addresses Important Vulnerability for RHEL 9.6",
-    "summary": "Red Enterprise Linux 9.6 EUS users encounter a fontforge flaw that could let attackers exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118079",
-    "publishedAt": "2026-12-17T14:53:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fontforge-update-addresses-important-vulnerability",
-      "article-8b4a9824",
-      "8b4a9824",
-      "fontforge-update-addresses-important-vulnerability-2ef229",
-      "fontforge-update-addresses-important-vulnerability-for-rhel-"
-    ]
-  },
-  {
-    "slug": "new-hashwhisker-windows-rat-uses-22-commands-for-k-f568ddd2",
-    "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
-    "summary": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
-    "publishedAt": "2026-12-17T14:53:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-hashwhisker-windows-rat-uses-22-commands-for-k",
-      "article-f568ddd2",
-      "f568ddd2",
-      "new-hashwhisker-windows-rat-uses-22-commands-for-k-229bea",
-      "new-hashwhisker-windows-rat-uses-22-commands-for-keylogging-"
-    ]
-  },
-  {
-    "slug": "qt-framework-faces-multiple-vulnerabilities-1154c74d",
-    "title": "Qt Framework Faces Multiple Vulnerabilities",
-    "summary": "Ubuntu Security Notices expose Qt framework flaws that enable denial of service or XML injection through inefficient encoding, out-of-bounds reads, and improper state reset during parsing. The CVEs CVE-2025-30348, CVE-2026-9499, CVE-2026-15037, and CVE-2026-131915 carry CVSS scores up to 7.5, indicating moderate to high risk. Ubuntu has issued Qt patches; users should upgrade promptly to prevent service disruption and injection attacks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9879-1",
-    "publishedAt": "2026-12-17T14:51:54.000Z",
-    "cves": [
-      "CVE-2025-30348",
-      "CVE-2026-9499",
-      "CVE-2026-15037",
-      "CVE-2026-131915"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "qt-framework-faces-multiple-vulnerabilities",
-      "article-1154c74d",
-      "1154c74d",
-      "qt-framework-faces-multiple-vulnerabilities-7e15af"
-    ]
-  },
-  {
-    "slug": "ai-agents-enable-supply-chain-delivery-to-fortune-8656f162",
-    "title": "AI Agents Enable Supply Chain Delivery to Fortune 500",
-    "summary": "Researchers exposed a supply-chain vector that lets attackers embed malicious code into Fortune 500 firms via AI agents without repository compromise. The method leverages AI skill modules, bypassing human interaction and repository integrity checks, enabling payload delivery directly to production. Teams should audit AI agent skill usage, enforce strict package validation, and apply vendor patches to mitigate this emerging vector.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "publishedAt": "2026-12-17T14:49:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-enable-supply-chain-delivery-to-fortune",
-      "article-8656f162",
-      "8656f162",
-      "ai-agents-enable-supply-chain-delivery-to-fortune-4a7cd2",
-      "ai-agents-enable-supply-chain-delivery-to-fortune-500"
-    ]
-  },
-  {
-    "slug": "redis-development-systems-breach-exposes-customer-f8256979",
-    "title": "Redis Development Systems Breach Exposes Customer Data",
-    "summary": "A threat actor compromised Redis credentials and used them to inject malicious workflows into internal and public repositories of the Redis Development Systems. The breach allowed unauthorized code execution and potential exfiltration of sensitive customer data stored in those repositories. Redis released a security advisory, recommending credential rotation, stricter repository access controls, and the latest patch to prevent further compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-    "publishedAt": "2026-12-17T14:41:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redis-development-systems-breach-exposes-customer",
-      "article-f8256979",
-      "f8256979",
-      "redis-development-systems-breach-exposes-customer-31e81b",
-      "redis-development-systems-breach-exposes-customer-data"
     ]
   }
 ];
