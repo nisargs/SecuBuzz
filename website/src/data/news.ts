@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-samba-update-for-rhel10-2-29793363",
+    "title": "Red Hat Releases Samba Update for RHEL10.2",
+    "summary": "Red Hat released a samba security update for RHEL10.2 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS base scores classified as Important, and no active exploitation has been reported. Security teams should apply the samba update immediately; CVSS scores and CVE references are provided in the advisory today.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121102",
+    "publishedAt": "2026-12-22T01:29:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-samba-update-for-rhel10-2",
+      "article-29793363",
+      "29793363",
+      "red-hat-releases-samba-update-for-rhel10-2-2efd15"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel9-c05f0793",
+    "title": "Red Hat Issues Kernel Update for RHEL9",
+    "summary": "Red Hat released a kernel update for RHEL9 addressing multiple security bugs and enhancements. The update contains fixes for vulnerabilities with CVSS base scores indicating Important impact, but no active exploitation is reported. Red Hat recommends applying the kernel patch immediately; detailed CVSS scores and CVE references are provided in the advisory.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121034",
+    "publishedAt": "2026-12-22T01:28:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel9",
+      "article-c05f0793",
+      "c05f0793",
+      "red-hat-issues-kernel-update-for-rhel9-2efd11"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-security-update-for-rhel-1-7122eadb",
     "title": "Red Hat Releases Kernel Security Update for RHEL 10.0",
     "summary": "Red Hat released a kernel security update for RHEL 10.0 EUS, fixing multiple critical kernel bugs. The patch addresses several vulnerabilities with CVSS scores indicating significant impact, though no CVE IDs are named. Apply the update immediately to secure the system and consult the advisory’s CVE references for detailed severity guidance.",
@@ -759,6 +795,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-gdm-security-update-for-rhel-7-f909d933",
+    "title": "Red Hat Issues gdm Security Update for RHEL 7",
+    "summary": "Red Hat released a security update for gdm on RHEL 7, fixing vulnerabilities that could let remote attackers gain elevated privileges. The update fixes several CVSS-rated flaws, with base scores listed in the CVE references, and no active exploitation has been reported.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120542",
+    "publishedAt": "2026-12-21T15:29:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-security-update-for-rhel-7",
+      "article-f909d933",
+      "f909d933",
+      "red-hat-issues-gdm-security-update-for-rhel-7-2efcb0"
+    ]
+  },
+  {
     "slug": "coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0",
     "title": "Coinbase Exposes KYC Data via AU10TIX Breach",
     "summary": "Attackers compromised AU10TIX, a third-party identity verification provider for Coinbase, stealing customer KYC data. The breach exposed personal identification details, potentially enabling fraud, but no evidence of credential theft or financial loss was reported. Coinbase notified affected users and is working with AU10TIX to remediate the incident; customers should monitor accounts for suspicious activity.",
@@ -793,6 +847,24 @@ export const news: NewsBrief[] = [
       "b9243535",
       "coinbase-data-breach-exposes-customer-kyc-verifica-184e0d",
       "coinbase-data-breach-exposes-customer-kyc-verification-infor"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-httpd-security-update-for-rhel-9-19c498b0",
+    "title": "Red Hat Releases httpd Security Update for RHEL 9",
+    "summary": "Red Hat released a security update for httpd on RHEL 9, fixing vulnerabilities that could let remote attackers gain elevated privileges. The patch addresses several CVSS-rated flaws, with base scores in the CVE references, and no active exploitation has been reported. Red Hat recommends installing the httpd package via the standard RHEL 9 update channels; no additional configuration is required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119901",
+    "publishedAt": "2026-12-21T15:26:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-httpd-security-update-for-rhel-9",
+      "article-19c498b0",
+      "19c498b0",
+      "red-hat-releases-httpd-security-update-for-rhel-9-2ef2be"
     ]
   },
   {
@@ -9565,83 +9637,6 @@ export const news: NewsBrief[] = [
       "fadcc469",
       "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-2ef229",
       "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-120-1-kpat"
-    ]
-  },
-  {
-    "slug": "drupal-core-cve-2026-154269-exploited-in-wild-b724793e",
-    "title": "Drupal Core CVE-2026-154269 Exploited in Wild",
-    "summary": "Drupal core versions prior to 10.6.24, 11.4.15, 11.5.1, and 12.0.1 are vulnerable to CVE-2026-154269, an information-disclosure flaw exploited in the wild. The flaw allows attackers to read sensitive configuration data without authentication, potentially exposing credentials and internal network details. Drupal recommends applying the latest core update or patch, and administrators should verify that affected versions are upgraded promptly.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
-    "publishedAt": "2026-12-17T15:21:25.000Z",
-    "cves": [
-      "CVE-2026-154269"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-core-cve-2026-154269-exploited-in-wild",
-      "article-b724793e",
-      "b724793e",
-      "drupal-core-cve-2026-154269-exploited-in-wild-1fb707"
-    ]
-  },
-  {
-    "slug": "barracuda-esg-command-injection-exploited-in-wild-f6bfd279",
-    "title": "Barracuda ESG Command Injection Exploited in Wild",
-    "summary": "Barracuda Email Security Gateway versions before 9.4.0.033 suffer from CVE-2026-151754, an unauthenticated command-injection flaw actively exploited in the wild. The vulnerability permits arbitrary shell command execution via crafted HTTP requests, enabling attackers to gain full control over the gateway without credentials. Barracuda advises applying the latest ESG firmware update or patch, and administrators should restrict HTTP access to trusted networks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
-    "publishedAt": "2026-12-17T15:15:38.000Z",
-    "cves": [
-      "CVE-2026-151754"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-esg-command-injection-exploited-in-wild",
-      "article-f6bfd279",
-      "f6bfd279",
-      "barracuda-esg-command-injection-exploited-in-wild-4904ee"
-    ]
-  },
-  {
-    "slug": "php-releases-security-update-for-critical-rce-and-bd11f088",
-    "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-    "summary": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1.",
-    "category": "General",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/php-releases-security-update/",
-    "publishedAt": "2026-12-17T15:06:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-releases-security-update-for-critical-rce-and",
-      "article-bd11f088",
-      "bd11f088",
-      "php-releases-security-update-for-critical-rce-and-311f5e",
-      "php-releases-security-update-for-critical-rce-and-sql-inject"
-    ]
-  },
-  {
-    "slug": "fontforge-update-addresses-important-vulnerability-804a86d3",
-    "title": "Fontforge Update Addresses Important Vulnerability",
-    "summary": "Red Enterprise Linux 9.8 EUS users face a fontforge flaw that could allow attackers to exploit malformed font data. Red Hat Product Security rates the issue as Important, with a CVSS base score indicating high exploitation risk, though no public PoC exists. Red Hat has issued a fontforge patch; administrators should apply it promptly to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118074",
-    "publishedAt": "2026-12-17T15:02:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fontforge-update-addresses-important-vulnerability",
-      "article-804a86d3",
-      "804a86d3",
-      "fontforge-update-addresses-important-vulnerability-2ef229"
     ]
   }
 ];

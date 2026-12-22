@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:47:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:38:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Samba Update for RHEL10.2</title>
+      <link>https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel10-2-29793363</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel10-2-29793363</guid>
+      <description><![CDATA[Red Hat released a samba security update for RHEL10.2 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS base scores classified as Important, and no active exploitation has been reported. Security teams should apply the samba update immediately; CVSS scores and CVE references are provided in the advisory today.]]></description>
+      <pubDate>Tue, 22 Dec 2026 01:29:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121102">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel9-c05f0793</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel9-c05f0793</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL9 addressing multiple security bugs and enhancements. The update contains fixes for vulnerabilities with CVSS base scores indicating Important impact, but no active exploitation is reported. Red Hat recommends applying the kernel patch immediately; detailed CVSS scores and CVE references are provided in the advisory.]]></description>
+      <pubDate>Tue, 22 Dec 2026 01:28:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121034">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Kernel Security Update for RHEL 10.0</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</link>
@@ -368,6 +386,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues gdm Security Update for RHEL 7</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</guid>
+      <description><![CDATA[Red Hat released a security update for gdm on RHEL 7, fixing vulnerabilities that could let remote attackers gain elevated privileges. The update fixes several CVSS-rated flaws, with base scores listed in the CVE references, and no active exploitation has been reported.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:29:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120542">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Coinbase Exposes KYC Data via AU10TIX Breach</title>
       <link>https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</guid>
@@ -384,6 +411,15 @@
       <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases httpd Security Update for RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-releases-httpd-security-update-for-rhel-9-19c498b0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-httpd-security-update-for-rhel-9-19c498b0</guid>
+      <description><![CDATA[Red Hat released a security update for httpd on RHEL 9, fixing vulnerabilities that could let remote attackers gain elevated privileges. The patch addresses several CVSS-rated flaws, with base scores in the CVE references, and no active exploitation has been reported. Red Hat recommends installing the httpd package via the standard RHEL 9 update channels; no additional configuration is required.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:26:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119901">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Kernel Update for RHEL 6 ELS Extension</title>
@@ -420,42 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 15:01:26 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120541">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Why Infostealer-Stolen Passwords Outlive the Infection</title>
-      <link>https://secubuzz.com/news/why-infostealer-stolen-passwords-outlive-the-infec-829f5d2c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/why-infostealer-stolen-passwords-outlive-the-infec-829f5d2c</guid>
-      <description><![CDATA[Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Libyan Telecom Targeted, Government Services Disrupted</title>
-      <link>https://secubuzz.com/news/libyan-telecom-targeted-government-services-disrup-9459d98a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libyan-telecom-targeted-government-services-disrup-9459d98a</guid>
-      <description><![CDATA[Hackers attacked Libya Telecom and Technology, a state-owned provider, disrupting government services across Tripoli. The assault leveraged unknown vectors, causing outages that forced LTT and government responders to isolate traffic and investigate the intrusion’s source. Authorities are deploying network segmentation and monitoring to mitigate further disruption while forensic analysis continues.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Flood skills.sh With 4,000 Malicious AI Skills</title>
-      <link>https://secubuzz.com/news/hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df</guid>
-      <description><![CDATA[Hackers injected over 4,000 malicious AI skills into JFrog’s skills.sh repository, using the Hot leaderboard to promote infostealer add-ons. The attack exploits the open-source skill model, embedding credential-stealing payloads that harvest Windows usernames, passwords, and system data. Security teams should audit skills.sh, remove malicious entries, and apply JFrog’s monitoring controls to block future exploitation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:54:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/skills-sh-malicious-ai-skills/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu Fixes Multiple jq Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-fixes-multiple-jq-vulnerabilities-ca990a39</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-multiple-jq-vulnerabilities-ca990a39</guid>
-      <description><![CDATA[Ubuntu releases patch for jq, addressing multiple vulnerabilities affecting Ubuntu 24.04 and 26.04 LTS. The flaws stem from improper recursion depth limits, mishandled long numeric literals, and oversized strings on 32-bit systems, potentially causing crashes or arbitrary code execution. Security teams should apply the USN-9782-2 update immediately, ensuring jq is upgraded to the patched version on all affected releases.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:53:19 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9782-2">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

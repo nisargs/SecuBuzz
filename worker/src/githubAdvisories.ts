@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-149638",
+    "cveID": "CVE-2026-149638",
+    "slug": "cve-2026-149638",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an UploadHandler or on the legacy StreamReceiver, were only enforced for multipart/form-data requests. An upload sent as the raw request body was not checked against them.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149638"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-137940",
     "cveID": "CVE-2026-137940",
     "slug": "cve-2026-137940",
@@ -1212,29 +1239,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-579h-4cfp-fh53",
-    "cveID": "GHSA-579h-4cfp-fh53",
-    "slug": "ghsa-579h-4cfp-fh53",
-    "vendor": "npm",
-    "product": "@convex-dev/auth",
-    "name": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "An unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data. Upgrading to v0.0.96 closes the attack vector with no further changes required. If unable to upgrade, replace the store export in convex/auth.ts with a wrapper that checks IDs before calling the library.",
-    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.96 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
       }
     ],
     "source": "GITHUB"
