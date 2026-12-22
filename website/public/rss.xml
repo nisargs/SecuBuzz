@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:49:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:47:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Kernel Security Update for RHEL 8.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-d222107e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-d222107e</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services. The update fixes multiple kernel flaws rated Important, with CVSS scores linked to CVE references, potentially enabling privilege escalation or denial of service in production environments. Apply RHSA-2026:121298 immediately across all affected nodes to mitigate the vulnerabilities.]]></description>
+      <pubDate>Tue, 22 Dec 2026 04:40:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121298">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Samba Security Update for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b</guid>
+      <description><![CDATA[Red Hat released a Samba security update for RHEL 9.6 Extended Update Support. The update addresses multiple Samba vulnerabilities rated Important, with CVSS scores linked to CVE references, potentially allowing privilege escalation or denial of service in production environments. Apply RHSA-2026:121289 immediately across all affected nodes to mitigate the vulnerabilities.]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:55:41 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121289">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Apple Patches CVE-2026-145459 Zero-Day in iOS</title>
       <link>https://secubuzz.com/news/apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5</link>
@@ -15,6 +33,15 @@
       <pubDate>Tue, 22 Dec 2026 02:39:40 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Ivanti Suspends Cloud ITSM After Credential Theft</title>
+      <link>https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-credential-theft-c418677a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-credential-theft-c418677a</guid>
+      <description><![CDATA[Ivanti halted all cloud-hosted ITSM environments after attackers used stolen credentials tied to Ivanti integrations to access Microsoft 365 accounts. The credential compromise, linked to the Storm-3429 threat actor, enabled attackers to search mailboxes and potentially exfiltrate sensitive data. Administrators should enforce multi-factor authentication, rotate compromised credentials, and monitor for anomalous activity across affected tenants.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:34:56 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Releases Samba Patch for RHEL 7 ELS</title>
@@ -44,6 +71,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>ClickDimensions Takes Platform Offline Over Secret Abuse</title>
+      <link>https://secubuzz.com/news/clickdimensions-takes-platform-offline-over-secret-17d37b36</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/clickdimensions-takes-platform-offline-over-secret-17d37b36</guid>
+      <description><![CDATA[ClickDimensions temporarily shut down its marketing automation platform after attackers abused customer application secrets across 18 tenants. The compromised secrets allowed unauthorized access to tenant data, potentially exposing sensitive marketing information and customer records. The vendor has taken the platform offline, is investigating the breach, and will restore service after implementing stricter secret management controls.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:26:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Samba Security Update Issued for RHEL 8.6</title>
       <link>https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</link>
       <guid isPermaLink="true">https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</guid>
@@ -51,6 +87,15 @@
       <pubDate>Tue, 22 Dec 2026 02:23:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121282">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Introduces Defenses Against ARTEX Attacks</title>
+      <link>https://secubuzz.com/news/microsoft-introduces-defenses-against-artex-attack-7526c3d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-introduces-defenses-against-artex-attack-7526c3d2</guid>
+      <description><![CDATA[Microsoft releases new agentic defense capabilities targeting ARTEX attacks, a class of AI-driven adversarial exploits. The solution integrates Microsoft Perception and Defender to detect and mitigate ARTEX-style attacks across web applications, providing automated incident remediation and continuous threat monitoring. Security teams should enable the updated Perception and Defender modules and monitor for ARTEX indicators to maintain protection.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Microsoft Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>Reflectiz Detects Skimmer in ArrowPOS JavaScript</title>
@@ -410,51 +455,6 @@
       <description><![CDATA[ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.]]></description>
       <pubDate>Mon, 21 Dec 2026 16:07:23 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>LastPass Alerts to Phishing Targeting Master Passwords</title>
-      <link>https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b</guid>
-      <description><![CDATA[LastPass warned users of a phishing campaign that impersonates security notifications to steal master passwords and MFA codes. The attackers send deceptive messages that appear legitimate, tricking users into revealing credentials and bypassing multi-factor authentication. Users should verify email authenticity, enable email-based MFA, and report suspicious messages to LastPass support to mitigate risk.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:01:21 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GitHub Employees Use Copilot Skills Daily</title>
-      <link>https://secubuzz.com/news/github-employees-use-copilot-skills-daily-1cbe45fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-employees-use-copilot-skills-daily-1cbe45fa</guid>
-      <description><![CDATA[GitHub employees reveal daily Copilot skill usage, detailing how they integrate the tool into routine workflows. They discuss automation techniques, including code generation, refactoring, and documentation, and outline steps for building new Copilot skills. The post encourages readers to adopt similar practices, offering guidance on skill creation and workflow integration.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Kernel Patch Addresses Multiple Raspberry Pi Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-raspberry-p-0d9428ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-raspberry-p-0d9428ae</guid>
-      <description><![CDATA[A Linux kernel flaw on Raspberry Pi devices allowed local attackers to trigger memory exhaustion via POSIX file locks, as identified in CVE-2022-0480. The vulnerability, along with additional flaws in IOMMU, NVME, BTRFS, and Ethernet bridge subsystems (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320), could lead to denial of service or potentially system compromise. Ubuntu released an update; apply the latest kernel patch.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:49:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9847-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kernel Update for RHEL 10.2 EUS</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-126b6fa9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-126b6fa9</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 EUS, addressing multiple kernel bugs and adding enhancements. The advisory states each vulnerability has a CVSS base score, but no CVE identifiers are provided, indicating a range of severities. Red Hat recommends installing the update through the standard RHEL update channels to mitigate all identified kernel flaws.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:45:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120511">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues GDM Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-3c7a1ab8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-3c7a1ab8</guid>
-      <description><![CDATA[Red Hat released a security update for the GDM display manager on RHEL 10.0, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the GDM update immediately, following Red Hat's installation guidance, to mitigate the vulnerability.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:36:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120576">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-d222107e",
+    "title": "Red Hat Releases Kernel Security Update for RHEL 8.8",
+    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services. The update fixes multiple kernel flaws rated Important, with CVSS scores linked to CVE references, potentially enabling privilege escalation or denial of service in production environments. Apply RHSA-2026:121298 immediately across all affected nodes to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121298",
+    "publishedAt": "2026-12-22T04:40:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-security-update-for-rhel-8",
+      "article-d222107e",
+      "d222107e",
+      "red-hat-releases-kernel-security-update-for-rhel-8-2efd19",
+      "red-hat-releases-kernel-security-update-for-rhel-8-8"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b",
+    "title": "Red Hat Issues Samba Security Update for RHEL 9.6",
+    "summary": "Red Hat released a Samba security update for RHEL 9.6 Extended Update Support. The update addresses multiple Samba vulnerabilities rated Important, with CVSS scores linked to CVE references, potentially allowing privilege escalation or denial of service in production environments. Apply RHSA-2026:121289 immediately across all affected nodes to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121289",
+    "publishedAt": "2026-12-22T03:55:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-samba-security-update-for-rhel-9-6",
+      "article-6fff349b",
+      "6fff349b",
+      "red-hat-issues-samba-security-update-for-rhel-9-6-2efd19"
+    ]
+  },
+  {
     "slug": "apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5",
     "title": "Apple Patches CVE-2026-145459 Zero-Day in iOS",
     "summary": "Apple released iOS and iPadOS update addressing CVE-2026-145459, a zero-day flaw enabling arbitrary code execution via SQLite databases in MobileBackup. The vulnerability, rated CVSS 7.0, exploits improper input validation in MobileBackup’s database handling, enabling remote code execution without user interaction. Apple mitigated the issue by restricting database processing and released a patch; admins should update to the latest iOS/iPadOS version.",
@@ -28,6 +65,24 @@ export const news: NewsBrief[] = [
       "article-a39aeaf5",
       "a39aeaf5",
       "apple-patches-cve-2026-145459-zero-day-in-ios-27ff77"
+    ]
+  },
+  {
+    "slug": "ivanti-suspends-cloud-itsm-after-credential-theft-c418677a",
+    "title": "Ivanti Suspends Cloud ITSM After Credential Theft",
+    "summary": "Ivanti halted all cloud-hosted ITSM environments after attackers used stolen credentials tied to Ivanti integrations to access Microsoft 365 accounts. The credential compromise, linked to the Storm-3429 threat actor, enabled attackers to search mailboxes and potentially exfiltrate sensitive data. Administrators should enforce multi-factor authentication, rotate compromised credentials, and monitor for anomalous activity across affected tenants.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+    "publishedAt": "2026-12-22T02:34:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-suspends-cloud-itsm-after-credential-theft",
+      "article-c418677a",
+      "c418677a",
+      "ivanti-suspends-cloud-itsm-after-credential-theft-3e9c5c"
     ]
   },
   {
@@ -86,6 +141,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "clickdimensions-takes-platform-offline-over-secret-17d37b36",
+    "title": "ClickDimensions Takes Platform Offline Over Secret Abuse",
+    "summary": "ClickDimensions temporarily shut down its marketing automation platform after attackers abused customer application secrets across 18 tenants. The compromised secrets allowed unauthorized access to tenant data, potentially exposing sensitive marketing information and customer records. The vendor has taken the platform offline, is investigating the breach, and will restore service after implementing stricter secret management controls.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "publishedAt": "2026-12-22T02:26:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "clickdimensions-takes-platform-offline-over-secret",
+      "article-17d37b36",
+      "17d37b36",
+      "clickdimensions-takes-platform-offline-over-secret-68fed6",
+      "clickdimensions-takes-platform-offline-over-secret-abuse"
+    ]
+  },
+  {
     "slug": "samba-security-update-issued-for-rhel-8-6-6e59ac08",
     "title": "Samba Security Update Issued for RHEL 8.6",
     "summary": "Samba on Red Hat Enterprise Linux 8.6 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121282 immediately to mitigate risks today.",
@@ -101,6 +175,25 @@ export const news: NewsBrief[] = [
       "article-6e59ac08",
       "6e59ac08",
       "samba-security-update-issued-for-rhel-8-6-2efd19"
+    ]
+  },
+  {
+    "slug": "microsoft-introduces-defenses-against-artex-attack-7526c3d2",
+    "title": "Microsoft Introduces Defenses Against ARTEX Attacks",
+    "summary": "Microsoft releases new agentic defense capabilities targeting ARTEX attacks, a class of AI-driven adversarial exploits. The solution integrates Microsoft Perception and Defender to detect and mitigate ARTEX-style attacks across web applications, providing automated incident remediation and continuous threat monitoring. Security teams should enable the updated Perception and Defender modules and monitor for ARTEX indicators to maintain protection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "publishedAt": "2026-12-22T02:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-introduces-defenses-against-artex-attack",
+      "article-7526c3d2",
+      "7526c3d2",
+      "microsoft-introduces-defenses-against-artex-attack-36f5bc",
+      "microsoft-introduces-defenses-against-artex-attacks"
     ]
   },
   {
@@ -925,6 +1018,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-cockpit-security-update-8f76a6fc",
+    "title": "Red Hat Issues Cockpit Security Update",
+    "summary": "Red Hat released a security update for cockpit on RHEL 8.6, addressing vulnerabilities that could affect web interface authentication. No CVE ID is disclosed, but the issue is rated Important, indicating moderate to high risk. Red Hat recommends applying the patch; it is available for all RHEL 8.6 platforms via the package manager.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120591",
+    "publishedAt": "2026-12-21T15:39:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-cockpit-security-update",
+      "article-8f76a6fc",
+      "8f76a6fc",
+      "red-hat-issues-cockpit-security-update-2efcb0"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-apache-camel-4-18-6-security-update-fbe6b047",
+    "title": "Red Hat Issues Apache Camel 4.18.6 Security Update",
+    "summary": "Red Hat released a security update for its Apache Camel 4.18.6 for Spring Boot build, addressing vulnerabilities that could affect route processing. No CVE ID is disclosed, but the issue is rated Important, indicating moderate to high risk. Red Hat recommends applying the patch; it is available for all RHEL 8 and 9 platforms via the package manager.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120604",
+    "publishedAt": "2026-12-21T15:38:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-apache-camel-4-18-6-security-update",
+      "article-fbe6b047",
+      "fbe6b047",
+      "red-hat-issues-apache-camel-4-18-6-security-update-2efcb3"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gdm-security-update-3c7a1ab8",
     "title": "Red Hat Issues GDM Security Update",
     "summary": "Red Hat released a security update for the GDM display manager on RHEL 10.0, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the GDM update immediately, following Red Hat's installation guidance, to mitigate the vulnerability.",
@@ -940,24 +1069,6 @@ export const news: NewsBrief[] = [
       "article-3c7a1ab8",
       "3c7a1ab8",
       "red-hat-issues-gdm-security-update-2efcb0"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-cockpit-security-update-9276abb5",
-    "title": "Red Hat Issues Cockpit Security Update",
-    "summary": "Red Hat issued a security update for the cockpit web console on RHEL 8.4, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the cockpit update immediately, following Red Hat's installation guidance, to eliminate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120592",
-    "publishedAt": "2026-12-21T15:36:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-cockpit-security-update",
-      "article-9276abb5",
-      "9276abb5",
-      "red-hat-issues-cockpit-security-update-2efcb0"
     ]
   },
   {
@@ -9459,153 +9570,6 @@ export const news: NewsBrief[] = [
       "c8515d7a",
       "microsoft-m365-copilot-vulnerability-enables-infor-1fdcdd",
       "microsoft-m365-copilot-vulnerability-enables-information-dis"
-    ]
-  },
-  {
-    "slug": "azure-ai-foundry-vulnerability-enables-unauthorize-2c1179fa",
-    "title": "Azure AI Foundry Vulnerability Enables Unauthorized Disclosure",
-    "summary": "A missing authorization check in Azure AI Foundry permits unauthorized network information disclosure. The flaw allows attackers to read internal data without credentials, potentially exposing configuration and model metadata; CVE-2026-116716 identifies the issue. Microsoft has issued a patch; organizations should update Azure AI Foundry promptly to prevent data exposure immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-116716"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "azure-ai-foundry-vulnerability-enables-unauthorize",
-      "article-2c1179fa",
-      "2c1179fa",
-      "azure-ai-foundry-vulnerability-enables-unauthorize-1fe9f5",
-      "azure-ai-foundry-vulnerability-enables-unauthorized-disclosu"
-    ]
-  },
-  {
-    "slug": "m365-copilot-info-disclosure-via-special-element-h-56d10b6b",
-    "title": "M365 Copilot Info Disclosure via Special Element Handling",
-    "summary": "Microsoft disclosed CVE-2026-124115, an information disclosure flaw in M365 Copilot caused by improper neutralization of special elements, enabling network data leaks. The vulnerability allows attackers to read sensitive content transmitted between Copilot and the backend, potentially exposing confidential documents and user queries. Microsoft has released a patch; users should update M365 Copilot and enforce strict input validation to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-124115"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "m365-copilot-info-disclosure-via-special-element-h",
-      "article-56d10b6b",
-      "56d10b6b",
-      "m365-copilot-info-disclosure-via-special-element-h-1fdcdd",
-      "m365-copilot-info-disclosure-via-special-element-handling"
-    ]
-  },
-  {
-    "slug": "microsoft-dataverse-elevates-privileges-via-sql-in-eeacb2a0",
-    "title": "Microsoft Dataverse Elevates Privileges via SQL Injection",
-    "summary": "Microsoft Dataverse contains a CVE-2026-122186 flaw that permits unauthorized privilege escalation through improper neutralization of special elements in SQL commands. The vulnerability enables attackers to execute arbitrary SQL statements over the network, potentially granting them elevated access to data and services. Microsoft recommends applying the latest security patch and enforcing strict input validation to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-122186"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-dataverse-elevates-privileges-via-sql-in",
-      "article-eeacb2a0",
-      "eeacb2a0",
-      "microsoft-dataverse-elevates-privileges-via-sql-in-1fddc5",
-      "microsoft-dataverse-elevates-privileges-via-sql-injection"
-    ]
-  },
-  {
-    "slug": "microsoft-entra-id-cve-2026-109489-elevates-privil-1268e5e6",
-    "title": "Microsoft Entra ID CVE-2026-109489 Elevates Privileges",
-    "summary": "Microsoft Entra ID contains a CVE-2026-109489 elevation of privilege flaw that allows an authorized attacker to gain higher privileges over a network. The vulnerability stems from untrusted input being used in a security decision, enabling privilege escalation without additional authentication. Microsoft has released a patch; administrators should update Entra ID to the latest version to eliminate the privilege escalation risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-109489"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-entra-id-cve-2026-109489-elevates-privil",
-      "article-1268e5e6",
-      "1268e5e6",
-      "microsoft-entra-id-cve-2026-109489-elevates-privil-1ff6ba",
-      "microsoft-entra-id-cve-2026-109489-elevates-privileges"
-    ]
-  },
-  {
-    "slug": "microsoft-purview-privilege-escalation-vulnerabili-07842795",
-    "title": "Microsoft Purview Privilege Escalation Vulnerability",
-    "summary": "A Microsoft Purview authentication bypass allows attackers to spoof credentials and elevate privileges across a network. The flaw, identified as CVE-2026-125148, exploits improper session validation and could enable unauthorized access to protected resources. Microsoft has released a patch for all affected Purview versions; administrators should apply the update immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-125148"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-purview-privilege-escalation-vulnerabili",
-      "article-07842795",
-      "07842795",
-      "microsoft-purview-privilege-escalation-vulnerabili-1fdc69",
-      "microsoft-purview-privilege-escalation-vulnerability"
-    ]
-  },
-  {
-    "slug": "microsoft-word-information-disclosure-cve-2026-112-840331e3",
-    "title": "Microsoft Word Information Disclosure CVE-2026-112720",
-    "summary": "Microsoft released CVE-2026-112720, an information disclosure flaw affecting Office Word that could expose user data through malformed documents. The vulnerability arises from improper handling of embedded content, allowing attackers to read memory contents without authentication, but no active exploitation has been reported. Microsoft has issued a patch; administrators should apply the update immediately to mitigate potential data exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-112720"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-word-information-disclosure-cve-2026-112",
-      "article-840331e3",
-      "840331e3",
-      "microsoft-word-information-disclosure-cve-2026-112-1febc7",
-      "microsoft-word-information-disclosure-cve-2026-112720"
-    ]
-  },
-  {
-    "slug": "microsoft-windows-app-store-elevation-cve-2026-119-b13bacf6",
-    "title": "Microsoft Windows App Store Elevation CVE-2026-119987",
-    "summary": "Microsoft disclosed CVE-2026-119987, an elevation of privilege flaw in the Windows App Store that could allow local users to gain administrative rights. The defect stems from validation of app package signatures, enabling malicious packages to execute with elevated privileges installed. Microsoft has released a patch; users should update the App Store client to the latest version to prevent privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-119987"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windows-app-store-elevation-cve-2026-119",
-      "article-b13bacf6",
-      "b13bacf6",
-      "microsoft-windows-app-store-elevation-cve-2026-119-1fe890",
-      "microsoft-windows-app-store-elevation-cve-2026-119987"
     ]
   }
 ];
