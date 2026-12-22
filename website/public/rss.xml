@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:46:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:46:03 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues libtalloc Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab</guid>
+      <description><![CDATA[Red Hat issued a libtalloc update for RHEL 10.0 Extended Update Support, addressing several vulnerabilities. The flaws, rated Important, have CVSS base scores around 7-8 and could enable local privilege escalation or denial of service. Red Hat has released the patch; administrators should apply it promptly to mitigate the risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:36:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121482">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Airia Enhances AI Control Plane with Identity Controls</title>
+      <link>https://secubuzz.com/news/airia-enhances-ai-control-plane-with-identity-cont-217c9469</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/airia-enhances-ai-control-plane-with-identity-cont-217c9469</guid>
+      <description><![CDATA[Airia announced an expansion of its AI control plane, adding agent identity and delegation controls. The update binds each model and tool call to a verified agent identity, enabling authority delegation across platforms such as LangChain, Microsoft Copilot Studio, and Claude Code. Organizations should integrate the new controls into their AI workflows to enforce agent permissions and mitigate misuse risks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:33:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Australia Attributes Cyberattacks to Criminal Groups</title>
+      <link>https://secubuzz.com/news/australia-attributes-cyberattacks-to-criminal-grou-fd012f2b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australia-attributes-cyberattacks-to-criminal-grou-fd012f2b</guid>
+      <description><![CDATA[Australia reported that a wave of cyberattacks, including a disruption at Woolworths, was carried out by criminal groups rather than state actors. The attacks caused Woolworths to suspend online shopping and grocery deliveries, highlighting the operational impact of non-state criminal activity. Australian authorities advise businesses to strengthen security controls and monitor for similar intrusion patterns.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:33:46 GMT</pubDate>
+      <source url="https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Yazio Breach Reveals Personal Data of Millions</title>
+      <link>https://secubuzz.com/news/yazio-breach-reveals-personal-data-of-millions-56a1671e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-reveals-personal-data-of-millions-56a1671e</guid>
+      <description><![CDATA[A breach at the calorie-tracking app Yazio exposed users’ weight, height, dietary goals, and other personal information. The incident indicates that Yazio’s data storage or transmission controls were insufficient, potentially allowing attackers to retrieve sensitive health data. Affected users should review account activity, change passwords, and monitor for unusual behavior while Yazio works to strengthen its security posture.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:24:18 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Brava Voyage Integrates Real-World SecOps into CTF</title>
+      <link>https://secubuzz.com/news/brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf</guid>
+      <description><![CDATA[Brava Voyage introduces a CTF environment that incorporates real-world security operations workflows. The platform blends human judgment with AI assistants, scripts, and automated tools to reflect the current SecOps landscape. Participants must adapt to this hybrid model, ensuring their skill assessments align with operational realities and maintain readiness for real-world incident response.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:00:15 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>iPhone Exploit Kits Hidden on Hundreds of Webpages</title>
+      <link>https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</guid>
+      <description><![CDATA[Hackers embedded the Coruna and DarkSword iPhone exploit kits on 871 compromised webpages, many mimicking verification screens. The kits target iOS vulnerabilities that enable remote code execution, and 189 URLs bypassed mainstream security scanners, expanding the attack surface. Defenders should patch iOS, deploy advanced web filtering, and monitor traffic for anomalous activity to reduce exploitation risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:36:35 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/iphone-exploit-kits/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 9.4</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-0916de7b</link>
@@ -53,6 +107,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Archetyp Founder Sentenced to Nine Years</title>
+      <link>https://secubuzz.com/news/archetyp-founder-sentenced-to-nine-years-14f48a50</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/archetyp-founder-sentenced-to-nine-years-14f48a50</guid>
+      <description><![CDATA[The founder of Archetyp Market, the largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in a German court. The court cited the founder's role in facilitating illicit drug sales and money laundering through the platform. The ruling underscores ongoing law enforcement efforts to dismantle darknet marketplaces, with no direct impact on cybersecurity infrastructure.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:17:34 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases Low-Impact AMQ Broker 7.14.2 Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7</guid>
@@ -60,6 +123,15 @@
       <pubDate>Tue, 22 Dec 2026 12:13:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121462">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Anthropic, OpenAI Release AI Models with Enhanced Cyber Capabilities</title>
+      <link>https://secubuzz.com/news/anthropic-openai-release-ai-models-with-enhanced-c-721d1202</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-openai-release-ai-models-with-enhanced-c-721d1202</guid>
+      <description><![CDATA[Anthropic and OpenAI unveiled new AI models, Claude Opus 5.6 and Sonnet 5.6, that claim improved offensive cybersecurity capabilities. The models build on previous versions, offering advanced threat detection and mitigation features, and were announced shortly after Google’s Gemini Titanium release. Security teams should evaluate the models’ capabilities for defensive tooling, noting that no vulnerabilities or exploitation claims were reported.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:01:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Tophant Unveils MopMonk LLM for Red-Team Testing</title>
@@ -89,6 +161,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>AI Hackers Gain Admin Access to Defense Supplier Server</title>
+      <link>https://secubuzz.com/news/ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2</guid>
+      <description><![CDATA[AI-powered attackers targeted 130 defense and aerospace organizations, gaining administrator access to a European aerospace manufacturer’s JFrog Artifactory server. The breach exploited misconfigured access controls and weak authentication, allowing attackers to execute commands and potentially exfiltrate repository artifacts. Security teams should enforce multi-factor authentication, review Artifactory permissions, and monitor for unauthorized activity to prevent further compromise.]]></description>
+      <pubDate>Tue, 22 Dec 2026 11:35:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/defense-suppliers/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Anthropic Tightens Safeguards on Claude Opus 5.6</title>
       <link>https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</guid>
@@ -98,6 +179,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Important Update for insights-core</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-insights-core-4accf101</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-insights-core-4accf101</guid>
+      <description><![CDATA[Red Hat released an important security update for the insights-core component on RHEL9. The update addresses multiple vulnerabilities, each with a CVSS base score, but no specific CVE identifiers are disclosed. Red Hat recommends applying the patch immediately to mitigate potential exploitation and protect system integrity across all affected deployments.]]></description>
+      <pubDate>Tue, 22 Dec 2026 11:12:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121418">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>PyMilvus 3.0.6 Compromises AWS and AI Credentials</title>
       <link>https://secubuzz.com/news/pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a</guid>
@@ -105,6 +195,15 @@
       <pubDate>Tue, 22 Dec 2026 11:11:33 GMT</pubDate>
       <source url="https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Top Ten WAFs for Small Businesses in 2027</title>
+      <link>https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</guid>
+      <description><![CDATA[The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:57:18 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/waf-solutions-for-small-businesses/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Firewall Pricing Comparison Reveals Hidden Costs</title>
@@ -356,105 +455,6 @@
       <description><![CDATA[New tests by Irregular show that freely downloadable open-weight AI models can execute multi-stage cyberattacks with minimal assistance. These models, whose weights are publicly available, are improving at a rate that narrows the gap to closed models by roughly three to four months. Security teams should monitor the proliferation of open-weight models and assess potential misuse in automated attack frameworks.]]></description>
       <pubDate>Tue, 22 Dec 2026 07:17:13 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gstreamer1 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gstreamer1-security-update-c2f0c851</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer1-security-update-c2f0c851</guid>
-      <description><![CDATA[Red Hat released a security update for gstreamer1 on RHEL 10.0 EUS to fix a critical vulnerability in the system. The patch addresses an unspecified flaw referenced by CVE links, with a CVSS score indicating moderate risk in the media framework. Apply RHSA-2026-121371 immediately to prevent potential exploitation of the media framework.]]></description>
-      <pubDate>Tue, 22 Dec 2026 07:15:40 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121371">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Fixes iOS Zero-Day CVE-2026-145459</title>
-      <link>https://secubuzz.com/news/apple-fixes-ios-zero-day-cve-2026-145459-0b5c2357</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-ios-zero-day-cve-2026-145459-0b5c2357</guid>
-      <description><![CDATA[Apple patched a zero-day iOS flaw that could enable arbitrary code execution. The vulnerability, CVE-2026-145459, was identified by OpenAI’s GPT-6.2 Cyber model and poses a high-risk exploitation vector, though no wild attacks have been reported. Apple released the fix in the latest iOS update; users should apply it immediately to eliminate the threat.]]></description>
-      <pubDate>Tue, 22 Dec 2026 07:06:58 GMT</pubDate>
-      <source url="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI Agent Security: Reduce Approvals, Not Attention</title>
-      <link>https://secubuzz.com/news/ai-agent-security-reduce-approvals-not-attention-f937811b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-security-reduce-approvals-not-attention-f937811b</guid>
-      <description><![CDATA[The interview with Incode CEO Ricardo Amper highlights the pitfalls of over-approving AI agent requests, a practice that can dilute security oversight. Without agent identities, constrained permissions, and audit trails, the system risks unauthorized actions and audit gaps, undermining accountability. Security teams should enforce human sign-off for critical decisions, assign unique identities, limit permissions per agent, and maintain action logs.]]></description>
-      <pubDate>Tue, 22 Dec 2026 07:00:22 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat releases tigervnc update for RHEL 9.6 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b</guid>
-      <description><![CDATA[Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:55:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121338">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat releases tigervnc update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3</guid>
-      <description><![CDATA[Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:51:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121335">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cloudflare 1.1.1.1 Stops Serving Belgian IPs</title>
-      <link>https://secubuzz.com/news/cloudflare-1-1-1-1-stops-serving-belgian-ips-4487d840</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-1-1-1-1-stops-serving-belgian-ips-4487d840</guid>
-      <description><![CDATA[Cloudflare will stop returning answers for Belgian IPs from its public resolver 1.1.1.1 on January 9, 2027, affecting devices that depend on it. The change will cause DNS failures for IoT appliances and other systems using 1.1.1.1, potentially disrupting connectivity. Admins should switch to alternative DNS servers, update device configurations, and verify resolution paths to prevent outages.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:48:16 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33648">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tigervnc Update for RHEL 9.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993</guid>
-      <description><![CDATA[Red Hat released a security update for Tigervnc on RHEL 9.4 Update Services for SAP Solutions. The update fixes vulnerabilities rated Important, with CVSS base scores linked via CVE references, potentially enabling remote code execution. Apply the latest Tigervnc package from the RHEL 9.4 repository to mitigate the identified weaknesses.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:39:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121336">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tigervnc Update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b</guid>
-      <description><![CDATA[Red Hat released a security update for Tigervnc on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses vulnerabilities rated Important, with CVSS base scores available via CVE references, which could allow remote code execution. Install the latest Tigervnc package from the RHEL 8.6 repository to remediate the identified weaknesses.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:34:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121340">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:121337: Important: tigervnc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f</guid>
-      <description><![CDATA[An update for tigervnc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:31:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121337">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agents Install Packages With Known Security Holes</title>
-      <link>https://secubuzz.com/news/ai-agents-install-packages-with-known-security-hol-945a9c8d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-install-packages-with-known-security-hol-945a9c8d</guid>
-      <description><![CDATA[AI coding agents may install Python packages with known security holes when a project requests them, exposing developers' environments to malicious code. Researchers built a pre-check tool that intercepted all risky install commands from the agents during tests, blocking vulnerable packages. Developers should limit agent command execution or use the pre-check tool to block installation of vulnerable packages.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:30:51 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ATO Decisions Focus on Trust, Not Just Documentation</title>
-      <link>https://secubuzz.com/news/ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68</guid>
-      <description><![CDATA[Federal agencies evaluate Authorization to Operate (ATO) decisions by assessing mission risk rather than merely approving documentation. Vendors must demonstrate clear system understanding, dependencies, governance, and failure scenarios to satisfy stakeholders' need for explainability. Technology companies should prioritize comprehensive transparency and risk documentation to navigate the ATO process successfully and thoroughly.]]></description>
-      <pubDate>Tue, 22 Dec 2026 06:00:13 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

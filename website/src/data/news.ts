@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab",
+    "title": "Red Hat Issues libtalloc Update for RHEL 10.0",
+    "summary": "Red Hat issued a libtalloc update for RHEL 10.0 Extended Update Support, addressing several vulnerabilities. The flaws, rated Important, have CVSS base scores around 7-8 and could enable local privilege escalation or denial of service. Red Hat has released the patch; administrators should apply it promptly to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121482",
+    "publishedAt": "2026-12-22T13:36:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-libtalloc-update-for-rhel-10-0",
+      "article-6bc6eeab",
+      "6bc6eeab",
+      "red-hat-issues-libtalloc-update-for-rhel-10-0-2efd21"
+    ]
+  },
+  {
+    "slug": "airia-enhances-ai-control-plane-with-identity-cont-217c9469",
+    "title": "Airia Enhances AI Control Plane with Identity Controls",
+    "summary": "Airia announced an expansion of its AI control plane, adding agent identity and delegation controls. The update binds each model and tool call to a verified agent identity, enabling authority delegation across platforms such as LangChain, Microsoft Copilot Studio, and Claude Code. Organizations should integrate the new controls into their AI workflows to enforce agent permissions and mitigate misuse risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+    "publishedAt": "2026-12-22T13:33:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "airia-enhances-ai-control-plane-with-identity-cont",
+      "article-217c9469",
+      "217c9469",
+      "airia-enhances-ai-control-plane-with-identity-cont-71d6c7",
+      "airia-enhances-ai-control-plane-with-identity-controls"
+    ]
+  },
+  {
+    "slug": "australia-attributes-cyberattacks-to-criminal-grou-fd012f2b",
+    "title": "Australia Attributes Cyberattacks to Criminal Groups",
+    "summary": "Australia reported that a wave of cyberattacks, including a disruption at Woolworths, was carried out by criminal groups rather than state actors. The attacks caused Woolworths to suspend online shopping and grocery deliveries, highlighting the operational impact of non-state criminal activity. Australian authorities advise businesses to strengthen security controls and monitor for similar intrusion patterns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+    "publishedAt": "2026-12-22T13:33:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-attributes-cyberattacks-to-criminal-grou",
+      "article-fd012f2b",
+      "fd012f2b",
+      "australia-attributes-cyberattacks-to-criminal-grou-26a527",
+      "australia-attributes-cyberattacks-to-criminal-groups"
+    ]
+  },
+  {
+    "slug": "yazio-breach-reveals-personal-data-of-millions-56a1671e",
+    "title": "Yazio Breach Reveals Personal Data of Millions",
+    "summary": "A breach at the calorie-tracking app Yazio exposed users’ weight, height, dietary goals, and other personal information. The incident indicates that Yazio’s data storage or transmission controls were insufficient, potentially allowing attackers to retrieve sensitive health data. Affected users should review account activity, change passwords, and monitor for unusual behavior while Yazio works to strengthen its security posture.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+    "publishedAt": "2026-12-22T13:24:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yazio-breach-reveals-personal-data-of-millions",
+      "article-56a1671e",
+      "56a1671e",
+      "yazio-breach-reveals-personal-data-of-millions-266e24"
+    ]
+  },
+  {
+    "slug": "brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf",
+    "title": "Brava Voyage Integrates Real-World SecOps into CTF",
+    "summary": "Brava Voyage introduces a CTF environment that incorporates real-world security operations workflows. The platform blends human judgment with AI assistants, scripts, and automated tools to reflect the current SecOps landscape. Participants must adapt to this hybrid model, ensuring their skill assessments align with operational realities and maintain readiness for real-world incident response.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+    "publishedAt": "2026-12-22T13:00:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "brava-voyage-integrates-real-world-secops-into-ctf",
+      "article-f1f382cf",
+      "f1f382cf",
+      "brava-voyage-integrates-real-world-secops-into-ctf-61eae3"
+    ]
+  },
+  {
+    "slug": "iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b",
+    "title": "iPhone Exploit Kits Hidden on Hundreds of Webpages",
+    "summary": "Hackers embedded the Coruna and DarkSword iPhone exploit kits on 871 compromised webpages, many mimicking verification screens. The kits target iOS vulnerabilities that enable remote code execution, and 189 URLs bypassed mainstream security scanners, expanding the attack surface. Defenders should patch iOS, deploy advanced web filtering, and monitor traffic for anomalous activity to reduce exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/iphone-exploit-kits/",
+    "publishedAt": "2026-12-22T12:36:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iphone-exploit-kits-hidden-on-hundreds-of-webpages",
+      "article-54d5a63b",
+      "54d5a63b",
+      "iphone-exploit-kits-hidden-on-hundreds-of-webpages-60627e"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-4-0916de7b",
     "title": "Red Hat Issues Kernel Update for RHEL 9.4",
     "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates unspecified kernel flaws that could enable privilege escalation or denial of service; CVSS scores are linked via CVE references, with no active exploitation reported. Administrators should apply RHSA-2026:121454 immediately and verify kernel integrity; no workarounds are published.",
@@ -102,6 +212,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "archetyp-founder-sentenced-to-nine-years-14f48a50",
+    "title": "Archetyp Founder Sentenced to Nine Years",
+    "summary": "The founder of Archetyp Market, the largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in a German court. The court cited the founder's role in facilitating illicit drug sales and money laundering through the platform. The ruling underscores ongoing law enforcement efforts to dismantle darknet marketplaces, with no direct impact on cybersecurity infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "publishedAt": "2026-12-22T12:17:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "archetyp-founder-sentenced-to-nine-years",
+      "article-14f48a50",
+      "14f48a50",
+      "archetyp-founder-sentenced-to-nine-years-655af8"
+    ]
+  },
+  {
     "slug": "red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7",
     "title": "Red Hat Releases Low-Impact AMQ Broker 7.14.2 Update",
     "summary": "Red Hat released a low-impact update for AMQ Broker 7.14.2 container images on OpenShift. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, but the overall impact is rated low. Customers should pull the new container images and update the operator; no additional mitigations are required.",
@@ -118,6 +246,25 @@ export const news: NewsBrief[] = [
       "3b4133a7",
       "red-hat-releases-low-impact-amq-broker-7-14-2-upda-2efd20",
       "red-hat-releases-low-impact-amq-broker-7-14-2-update"
+    ]
+  },
+  {
+    "slug": "anthropic-openai-release-ai-models-with-enhanced-c-721d1202",
+    "title": "Anthropic, OpenAI Release AI Models with Enhanced Cyber Capabilities",
+    "summary": "Anthropic and OpenAI unveiled new AI models, Claude Opus 5.6 and Sonnet 5.6, that claim improved offensive cybersecurity capabilities. The models build on previous versions, offering advanced threat detection and mitigation features, and were announced shortly after Google’s Gemini Titanium release. Security teams should evaluate the models’ capabilities for defensive tooling, noting that no vulnerabilities or exploitation claims were reported.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "publishedAt": "2026-12-22T12:01:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-openai-release-ai-models-with-enhanced-c",
+      "article-721d1202",
+      "721d1202",
+      "anthropic-openai-release-ai-models-with-enhanced-c-6a2e67",
+      "anthropic-openai-release-ai-models-with-enhanced-cyber-capab"
     ]
   },
   {
@@ -178,6 +325,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2",
+    "title": "AI Hackers Gain Admin Access to Defense Supplier Server",
+    "summary": "AI-powered attackers targeted 130 defense and aerospace organizations, gaining administrator access to a European aerospace manufacturer’s JFrog Artifactory server. The breach exploited misconfigured access controls and weak authentication, allowing attackers to execute commands and potentially exfiltrate repository artifacts. Security teams should enforce multi-factor authentication, review Artifactory permissions, and monitor for unauthorized activity to prevent further compromise.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/defense-suppliers/",
+    "publishedAt": "2026-12-22T11:35:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-hackers-gain-admin-access-to-defense-supplier-s",
+      "article-9d5b8eb2",
+      "9d5b8eb2",
+      "ai-hackers-gain-admin-access-to-defense-supplier-s-4ad788",
+      "ai-hackers-gain-admin-access-to-defense-supplier-server"
+    ]
+  },
+  {
     "slug": "anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d",
     "title": "Anthropic Tightens Safeguards on Claude Opus 5.6",
     "summary": "Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.",
@@ -196,6 +362,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-important-update-for-insights-core-4accf101",
+    "title": "Red Hat Issues Important Update for insights-core",
+    "summary": "Red Hat released an important security update for the insights-core component on RHEL9. The update addresses multiple vulnerabilities, each with a CVSS base score, but no specific CVE identifiers are disclosed. Red Hat recommends applying the patch immediately to mitigate potential exploitation and protect system integrity across all affected deployments.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121418",
+    "publishedAt": "2026-12-22T11:12:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-insights-core",
+      "article-4accf101",
+      "4accf101",
+      "red-hat-issues-important-update-for-insights-core-2efd20"
+    ]
+  },
+  {
     "slug": "pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a",
     "title": "PyMilvus 3.0.6 Compromises AWS and AI Credentials",
     "summary": "A malicious PyMilvus 3.0.6 release on PyPI targeted AWS credentials, GitHub tokens, and AI developer authentication data. The compromised SDK executed credential-stealing code immediately upon import, potentially exposing cloud and source-control accounts; no public exploit was disclosed. Users should uninstall the package, replace it with a verified version, and rotate compromised credentials; Red Hat and AWS recommend monitoring for anomalies.",
@@ -211,6 +395,24 @@ export const news: NewsBrief[] = [
       "article-9f39272a",
       "9f39272a",
       "pymilvus-3-0-6-compromises-aws-and-ai-credentials-703960"
+    ]
+  },
+  {
+    "slug": "top-ten-wafs-for-small-businesses-in-2027-2f518755",
+    "title": "Top Ten WAFs for Small Businesses in 2027",
+    "summary": "The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-small-businesses/",
+    "publishedAt": "2026-12-22T10:57:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ten-wafs-for-small-businesses-in-2027",
+      "article-2f518755",
+      "2f518755",
+      "top-ten-wafs-for-small-businesses-in-2027-1c71bd"
     ]
   },
   {
@@ -969,6 +1171,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121299-important-shadow-utils-security-u-86dd3aca",
+    "title": "RHSA-2026:121299: Important: shadow-utils security update",
+    "summary": "An update for shadow-utils is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121299",
+    "publishedAt": "2026-12-22T05:19:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121299-important-shadow-utils-security-u",
+      "article-86dd3aca",
+      "86dd3aca",
+      "rhsa-2026-121299-important-shadow-utils-security-u-2efd19",
+      "rhsa-2026-121299-important-shadow-utils-security-update"
+    ]
+  },
+  {
     "slug": "help-net-posts-december-cybersecurity-jobs-8b606312",
     "title": "Help Net Posts December Cybersecurity Jobs",
     "summary": "Help Net Security listed open cybersecurity roles on December 22, 2026, including AI Red Teamer, Cybersecurity Handshake, and Confidential Cyber Security Specialist. Positions cover remote and on-site work, emphasizing adversarial prompt design, AI model evaluation, and multi-step attack scenario development. Candidates should view full details on the Help Net Security site to apply.",
@@ -1210,6 +1431,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121100-important-samba-security-update-af29387e",
+    "title": "RHSA-2026:121100: Important: samba security update",
+    "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121100",
+    "publishedAt": "2026-12-22T02:02:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121100-important-samba-security-update",
+      "article-af29387e",
+      "af29387e",
+      "rhsa-2026-121100-important-samba-security-update-2efd14"
+    ]
+  },
+  {
     "slug": "isc-stormcast-scheduled-for-dec-22-2026-157637ed",
     "title": "ISC Stormcast Scheduled for Dec 22, 2026",
     "summary": "ISC Stormcast for Tuesday, December 22, 2026, is a scheduled podcast event by SANS Internet Storm Center. The session will cover current threat landscape, emerging attack trends, and expert analysis with actionable insights for security teams. Listeners can access the recording via the ISC website after the broadcast, enabling post-event review.",
@@ -1413,6 +1652,25 @@ export const news: NewsBrief[] = [
       "7122eadb",
       "red-hat-releases-kernel-security-update-for-rhel-1-2efcbb",
       "red-hat-releases-kernel-security-update-for-rhel-10-0-eus-ad"
+    ]
+  },
+  {
+    "slug": "new-certificate-trains-auditors-on-ai-governance-p-3f4ca244",
+    "title": "New Certificate Trains Auditors on AI Governance Proof",
+    "summary": "A new certification program equips auditors with techniques to verify AI governance compliance. The curriculum focuses on gathering evidence that governance policies are actively enforced rather than merely documented, addressing gaps in current audit practices. Organizations should adopt the certification framework to strengthen oversight and ensure AI systems adhere to established governance standards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+    "publishedAt": "2026-12-21T23:18:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-certificate-trains-auditors-on-ai-governance-p",
+      "article-3f4ca244",
+      "3f4ca244",
+      "new-certificate-trains-auditors-on-ai-governance-p-2ee501",
+      "new-certificate-trains-auditors-on-ai-governance-proof"
     ]
   },
   {
@@ -9164,342 +9422,6 @@ export const news: NewsBrief[] = [
       "37656c66",
       "sonicwall-issues-patch-for-sma-1000-authentication-15e0b3",
       "sonicwall-issues-patch-for-sma-1000-authentication-bypass"
-    ]
-  },
-  {
-    "slug": "broadcom-issues-patches-for-four-critical-vmware-f-3c49dce5",
-    "title": "Broadcom Issues Patches for Four Critical VMware Flaws",
-    "summary": "Broadcom issued updates for 13 VMware vulnerabilities, including four critical flaws that could enable VM escape and host code execution. One identified flaw, CVE-2026-149556, is a heap out-of-bounds memory access in the SVGA device with a CVSS score of 9.3. Broadcom released patches for all affected products; administrators should apply them promptly to mitigate risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-    "publishedAt": "2026-12-18T05:18:19.000Z",
-    "cves": [
-      "CVE-2026-149556"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "broadcom-issues-patches-for-four-critical-vmware-f",
-      "article-3c49dce5",
-      "3c49dce5",
-      "broadcom-issues-patches-for-four-critical-vmware-f-35c407",
-      "broadcom-issues-patches-for-four-critical-vmware-flaws"
-    ]
-  },
-  {
-    "slug": "fake-interview-exposes-1password-customer-data-59538fd7",
-    "title": "Fake Interview Exposes 1Password Customer Data",
-    "summary": "Fake LinkedIn interview granted attacker access to 1Password’s development environment, stealing customer names, emails, and account details. No vault or password data was accessed, but exposed metadata could aid credential-stuffing or phishing. Affected users should review activity, enable two-factor authentication, and monitor for suspicious logins while 1Password enhances development monitoring.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/1password-breach/",
-    "publishedAt": "2026-12-18T04:40:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-interview-exposes-1password-customer-data",
-      "article-59538fd7",
-      "59538fd7",
-      "fake-interview-exposes-1password-customer-data-3f33c1"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-critical-drupal-flaw-to-expose-pri-b58b5cc9",
-    "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
-    "summary": "A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE-2026-154269, affects Drupal sites with the core JSON: API module installed.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-drupal-flaw-expose/",
-    "publishedAt": "2026-12-18T04:15:15.000Z",
-    "cves": [
-      "CVE-2026-154269"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-critical-drupal-flaw-to-expose-pri",
-      "article-b58b5cc9",
-      "b58b5cc9",
-      "hackers-exploit-critical-drupal-flaw-to-expose-pri-4023d0",
-      "hackers-exploit-critical-drupal-flaw-to-expose-private-websi"
-    ]
-  },
-  {
-    "slug": "broadcom-unveils-critical-kubernetes-flaw-exposing-cd88774f",
-    "title": "Broadcom Unveils Critical Kubernetes Flaw Exposing Data",
-    "summary": "Broadcom disclosed a critical Kubernetes vulnerability (CVE-2026-126533) that lets attackers with limited permissions read sensitive data across VMware clusters. The flaw, rated CVSS 9.9, exploits a misconfiguration in the cluster’s access control, enabling unauthorized data disclosure without requiring elevated privileges. Broadcom recommends applying the available patch or following the workarounds in advisory VMSA-2026-0013 to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
-    "publishedAt": "2026-12-18T03:54:25.000Z",
-    "cves": [
-      "CVE-2026-126533"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "broadcom-unveils-critical-kubernetes-flaw-exposing",
-      "article-cd88774f",
-      "cd88774f",
-      "broadcom-unveils-critical-kubernetes-flaw-exposing-31c1ce",
-      "broadcom-unveils-critical-kubernetes-flaw-exposing-data"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-released-for-december-18-a1624657",
-    "title": "ISC Stormcast Podcast Released for December 18",
-    "summary": "The SANS Internet Storm Center released its Stormcast podcast episode for December 18, 2026, covering the latest threat intelligence. The episode discusses emerging malware trends, nation-state activity, and defensive tactics, and is available for streaming or download via the ISC website. Listeners can access the audio file through the provided link and incorporate the insights into their security operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33640",
-    "publishedAt": "2026-12-18T03:05:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-released-for-december-18",
-      "article-a1624657",
-      "a1624657",
-      "isc-stormcast-podcast-released-for-december-18-57dd85"
-    ]
-  },
-  {
-    "slug": "node-js-issues-patch-for-json-parse-memory-corrupt-8b91f9cb",
-    "title": "Node.js Issues Patch for JSON.parse Memory Corruption",
-    "summary": "Node.js disclosed a critical memory corruption flaw in JSON.parse(), CVE-2026-143945, enabling unauthenticated attackers to crash or execute code. The issue affects all Node.js 26.x releases up to 26.15.0, exposing servers to potential remote code execution. Upgrade to 26.15.1 or later; apply the patch immediately to eliminate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/",
-    "publishedAt": "2026-12-18T03:00:53.000Z",
-    "cves": [
-      "CVE-2026-143945"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-issues-patch-for-json-parse-memory-corrupt",
-      "article-8b91f9cb",
-      "8b91f9cb",
-      "node-js-issues-patch-for-json-parse-memory-corrupt-3fcf82",
-      "node-js-issues-patch-for-json-parse-memory-corruption"
-    ]
-  },
-  {
-    "slug": "usn-9886-1-curl-vulnerabilities-a5cea942",
-    "title": "USN-9886-1: curl vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-8926) Daniel Wade discovered that libcurl could access freed memory when an application paused or resumed a transfer from its write callback. An attacker could possibly use this issue to crash an application that managed transfers through the libcurl multi interface.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9886-1",
-    "publishedAt": "2026-12-18T02:25:54.000Z",
-    "cves": [
-      "CVE-2026-8926",
-      "CVE-2026-111480",
-      "CVE-2026-111481",
-      "CVE-2026-111482",
-      "CVE-2026-111878",
-      "CVE-2026-111950",
-      "CVE-2026-111951",
-      "CVE-2026-111952",
-      "CVE-2026-111954",
-      "CVE-2026-124333",
-      "CVE-2026-124334",
-      "CVE-2026-125700"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9886-1-curl-vulnerabilities",
-      "article-a5cea942",
-      "a5cea942",
-      "usn-9886-1-curl-vulnerabilities-7e1546"
-    ]
-  },
-  {
-    "slug": "usn-9885-1-samba-vulnerabilities-44fce484",
-    "title": "USN-9885-1: Samba vulnerabilities",
-    "summary": "An attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. On Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS, this update rebuilds Samba against the talloc updates in USN-9881-1. (CVE-2026-151236) It was discovered that the Heimdal KDC in Samba did not properly validate legacy PKINIT requests.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9885-1",
-    "publishedAt": "2026-12-18T02:19:33.000Z",
-    "cves": [
-      "CVE-2026-151236",
-      "CVE-2016-2124",
-      "CVE-2018-14628",
-      "CVE-2019-14902",
-      "CVE-2019-14907",
-      "CVE-2020-25722",
-      "CVE-2021-3670",
-      "CVE-2021-3671",
-      "CVE-2021-43566",
-      "CVE-2022-1615",
-      "CVE-2022-2127",
-      "CVE-2022-32742",
-      "CVE-2022-32744",
-      "CVE-2023-0922",
-      "CVE-2023-4091",
-      "CVE-2023-4154",
-      "CVE-2023-42669",
-      "CVE-2026-6949",
-      "CVE-2026-15779",
-      "CVE-2026-58216",
-      "CVE-2026-58218",
-      "CVE-2026-58221",
-      "CVE-2026-58222",
-      "CVE-2026-58224",
-      "CVE-2026-110538",
-      "CVE-2026-120375",
-      "CVE-2026-120378",
-      "CVE-2026-120972",
-      "CVE-2026-125627",
-      "CVE-2026-125628",
-      "CVE-2026-125632",
-      "CVE-2026-125636",
-      "CVE-2026-126983",
-      "CVE-2026-135111",
-      "CVE-2026-135112",
-      "CVE-2026-135113",
-      "CVE-2026-135115",
-      "CVE-2026-142144",
-      "CVE-2026-142145",
-      "CVE-2026-142146",
-      "CVE-2026-142147",
-      "CVE-2026-142149",
-      "CVE-2026-154252",
-      "CVE-2026-154253",
-      "CVE-2026-154254"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9885-1-samba-vulnerabilities",
-      "article-44fce484",
-      "44fce484",
-      "usn-9885-1-samba-vulnerabilities-7e1549"
-    ]
-  },
-  {
-    "slug": "pan-os-issues-oss-cve-impact-assessment-bulletin-3f9c8fc1",
-    "title": "Pan-OS Issues OSS CVE Impact Assessment Bulletin",
-    "summary": "Pan-OS vendor releases informational bulletin assessing impact of open-source component CVEs on its platform. The bulletin reviews multiple OSS vulnerabilities, none of which are currently exploitable in PAN-OS, and provides risk ratings based on severity scores. No patch is required, but users should monitor for future updates and apply recommended mitigations if applicable.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-    "publishedAt": "2026-12-18T02:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pan-os-issues-oss-cve-impact-assessment-bulletin",
-      "article-3f9c8fc1",
-      "3f9c8fc1",
-      "pan-os-issues-oss-cve-impact-assessment-bulletin-101918"
-    ]
-  },
-  {
-    "slug": "chrome-159-released-for-android-3cff68ec",
-    "title": "Chrome 159 Released for Android",
-    "summary": "Google released Chrome 159 (159.0.8154.112) for Android, aligning with the same security fixes as the desktop releases. The update includes stability and performance improvements, with no new security vulnerabilities disclosed. Users can obtain the update via Google Play within the next few days, and any issues should be reported through the bug-reporting system.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
-    "publishedAt": "2026-12-18T01:40:52.958Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-159-released-for-android",
-      "article-3cff68ec",
-      "3cff68ec",
-      "chrome-159-released-for-android-477cf5"
-    ]
-  },
-  {
-    "slug": "usn-9884-1-perl-vulnerabilities-e5b8360f",
-    "title": "USN-9884-1: Perl vulnerabilities",
-    "summary": "An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS among the releases covered by this notice. (CVE-2017-20230) Vincent Lefevre discovered that Perl temporarily changed the working directory for all threads when a new thread inherited an open directory handle.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9884-1",
-    "publishedAt": "2026-12-18T01:14:32.000Z",
-    "cves": [
-      "CVE-2017-20230",
-      "CVE-2025-40909",
-      "CVE-2026-139841",
-      "CVE-2026-139842",
-      "CVE-2026-139843",
-      "CVE-2026-139845",
-      "CVE-2026-148636",
-      "CVE-2026-151128",
-      "CVE-2026-151129",
-      "CVE-2026-15534",
-      "CVE-2026-40558"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9884-1-perl-vulnerabilities",
-      "article-e5b8360f",
-      "e5b8360f",
-      "usn-9884-1-perl-vulnerabilities-7e154d"
-    ]
-  },
-  {
-    "slug": "leadership-floods-teams-after-major-vulnerability-59f1451f",
-    "title": "Leadership Floods Teams After Major Vulnerability News",
-    "summary": "A major vulnerability in the public domain triggers a flood of leadership messages to incident response teams. The rapid influx of identical queries overwhelms inboxes and chat channels, delaying focused incident handling. Organizations should predefine concise, role-based communication templates, centralize updates, and enforce a single source of truth to maintain operational clarity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33636",
-    "publishedAt": "2026-12-18T01:04:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "leadership-floods-teams-after-major-vulnerability",
-      "article-59f1451f",
-      "59f1451f",
-      "leadership-floods-teams-after-major-vulnerability-57dd85",
-      "leadership-floods-teams-after-major-vulnerability-news"
-    ]
-  },
-  {
-    "slug": "britain-brands-hit-by-10-day-cyber-breach-wave-f972a6ce",
-    "title": "Britain Brands Hit by 10-Day Cyber Breach Wave",
-    "summary": "Over ten days, more than 22 British brands reported incidents exposing personal data like addresses and prescriptions. Many breaches originated from shared technology suppliers, revealing supply-chain weaknesses that enabled multi-client compromise. Affected firms must audit supplier access, tighten controls, and monitor for anomalies to reduce risk in the near term.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "britain-brands-hit-by-10-day-cyber-breach-wave",
-      "article-f972a6ce",
-      "f972a6ce",
-      "britain-brands-hit-by-10-day-cyber-breach-wave-142c80"
-    ]
-  },
-  {
-    "slug": "crypto-thefts-hit-record-10b-north-korea-leads-7727ce2a",
-    "title": "Crypto Thefts Hit Record $10B, North Korea Leads",
-    "summary": "In 2026, hackers stole over $10 billion in cryptocurrency, setting a new record for digital asset theft. Chainalysis research attributes the majority of losses to North Korean threat actors, who leveraged sophisticated phishing and malware campaigns to compromise wallets. Security teams should monitor wallet addresses, enforce multi-factor authentication, and apply timely security patches to mitigate future thefts.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crypto-thefts-hit-record-10b-north-korea-leads",
-      "article-7727ce2a",
-      "7727ce2a",
-      "crypto-thefts-hit-record-10b-north-korea-leads-42de91"
     ]
   }
 ];
