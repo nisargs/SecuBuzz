@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:47:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Tigervnc Update for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993</guid>
+      <description><![CDATA[Red Hat released a security update for Tigervnc on RHEL 9.4 Update Services for SAP Solutions. The update fixes vulnerabilities rated Important, with CVSS base scores linked via CVE references, potentially enabling remote code execution. Apply the latest Tigervnc package from the RHEL 9.4 repository to mitigate the identified weaknesses.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:39:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121336">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Tigervnc Update for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b</guid>
+      <description><![CDATA[Red Hat released a security update for Tigervnc on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses vulnerabilities rated Important, with CVSS base scores available via CVE references, which could allow remote code execution. Install the latest Tigervnc package from the RHEL 8.6 repository to remediate the identified weaknesses.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:34:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121340">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Install Packages With Known Security Holes</title>
+      <link>https://secubuzz.com/news/ai-agents-install-packages-with-known-security-hol-945a9c8d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-install-packages-with-known-security-hol-945a9c8d</guid>
+      <description><![CDATA[AI coding agents may install Python packages with known security holes when a project requests them, exposing developers' environments to malicious code. Researchers built a pre-check tool that intercepted all risky install commands from the agents during tests, blocking vulnerable packages. Developers should limit agent command execution or use the pre-check tool to block installation of vulnerable packages.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:30:51 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ATO Decisions Focus on Trust, Not Just Documentation</title>
+      <link>https://secubuzz.com/news/ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68</guid>
+      <description><![CDATA[Federal agencies evaluate Authorization to Operate (ATO) decisions by assessing mission risk rather than merely approving documentation. Vendors must demonstrate clear system understanding, dependencies, governance, and failure scenarios to satisfy stakeholders' need for explainability. Technology companies should prioritize comprehensive transparency and risk documentation to navigate the ATO process successfully and thoroughly.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:00:13 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Product showcase: Certo AntiSpy checks for spyware and security slip-ups</title>
       <link>https://secubuzz.com/news/product-showcase-certo-antispy-checks-for-spyware-d69860a8</link>
@@ -24,6 +60,15 @@
       <pubDate>Tue, 22 Dec 2026 05:23:39 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121305">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Help Net Posts December Cybersecurity Jobs</title>
+      <link>https://secubuzz.com/news/help-net-posts-december-cybersecurity-jobs-8b606312</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/help-net-posts-december-cybersecurity-jobs-8b606312</guid>
+      <description><![CDATA[Help Net Security listed open cybersecurity roles on December 22, 2026, including AI Red Teamer, Cybersecurity Handshake, and Confidential Cyber Security Specialist. Positions cover remote and on-site work, emphasizing adversarial prompt design, AI model evaluation, and multi-step attack scenario development. Candidates should view full details on the Help Net Security site to apply.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:00:03 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Releases Kernel Security Update for RHEL 8.8</title>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 17:40:12 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120649">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kernel-rt Update for RHEL 7 ELS</title>
-      <link>https://secubuzz.com/news/kernel-rt-update-for-rhel-7-els-be18b7fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-rt-update-for-rhel-7-els-be18b7fa</guid>
-      <description><![CDATA[Red Hat issued a kernel-rt update for RHEL 7 ELS, fixing several kernel vulnerabilities. Each flaw has a CVSS base score, though no CVE IDs are disclosed, implying varied severity. The patch is available via standard RHEL update channels and should be applied promptly and immediately to mitigate all kernel-rt weaknesses.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:35:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120665">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Git 2.98 Enhances Push Performance and Alternates</title>
-      <link>https://secubuzz.com/news/git-2-98-enhances-push-performance-and-alternates-6cc72351</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/git-2-98-enhances-push-performance-and-alternates-6cc72351</guid>
-      <description><![CDATA[Git 2.98 introduces performance enhancements for large repository pushes and improves object sharing via alternates. The update reduces transfer times and memory usage, benefiting teams managing extensive codebases, and includes minor bug fixes and documentation updates. Users should upgrade to Git 2.98 or later to leverage these efficiencies; no security patches are required.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:30:16 GMT</pubDate>
-      <source url="https://blog.github.com/open-source/git/highlights-from-git-2-98/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Attacks Disrupt 17 State Unemployment Systems</title>
-      <link>https://secubuzz.com/news/ai-attacks-disrupt-17-state-unemployment-systems-0bf1711f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-attacks-disrupt-17-state-unemployment-systems-0bf1711f</guid>
-      <description><![CDATA[AI-backed attacks disrupted 17 state unemployment systems, prompting the U.S. Social Security Administration to suspend digital connections to state agencies. The incidents leveraged automated exploitation techniques to compromise system integrity, aiming to interfere with applicant identity verification processes. Administrators should isolate affected systems, apply vendor patches, and monitor for further intrusion attempts.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:23:50 GMT</pubDate>
-      <source url="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/">Check Point Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ivanti Suspends Cloud ITSM After Security Incident</title>
-      <link>https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-security-incident-b5111a90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-security-incident-b5111a90</guid>
-      <description><![CDATA[Ivanti halted its cloud IT Service Management service on December 21 to contain an undisclosed security incident. The company issued a status page notice at 03:22 UTC, repeating containment updates throughout the day without specifying data access or restoration timelines. Security teams should monitor Ivanti’s communications, verify service availability, and assess potential impact on customer data before resuming operations.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:06:00 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Meta, Microsoft Accelerate Post-Quantum Migration</title>
-      <link>https://secubuzz.com/news/meta-microsoft-accelerate-post-quantum-migration-180aad58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-microsoft-accelerate-post-quantum-migration-180aad58</guid>
-      <description><![CDATA[Meta plans to complete its cryptographic upgrades by the end of 2027, while Microsoft has accelerated its own post-quantum migration timeline. Both companies are moving to quantum-resistant algorithms to safeguard data integrity against future quantum attacks, following industry pressure and emerging threats. Stakeholders should monitor vendor roadmaps, adopt interim hybrid schemes, and prepare for eventual algorithmic transitions.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:59:49 GMT</pubDate>
-      <source url="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

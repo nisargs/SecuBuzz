@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993",
+    "title": "Red Hat Issues Tigervnc Update for RHEL 9.4",
+    "summary": "Red Hat released a security update for Tigervnc on RHEL 9.4 Update Services for SAP Solutions. The update fixes vulnerabilities rated Important, with CVSS base scores linked via CVE references, potentially enabling remote code execution. Apply the latest Tigervnc package from the RHEL 9.4 repository to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121336",
+    "publishedAt": "2026-12-22T06:39:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tigervnc-update-for-rhel-9-4",
+      "article-cd5b8993",
+      "cd5b8993",
+      "red-hat-issues-tigervnc-update-for-rhel-9-4-2efd1c"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b",
+    "title": "Red Hat Issues Tigervnc Update for RHEL 8.6",
+    "summary": "Red Hat released a security update for Tigervnc on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses vulnerabilities rated Important, with CVSS base scores available via CVE references, which could allow remote code execution. Install the latest Tigervnc package from the RHEL 8.6 repository to remediate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121340",
+    "publishedAt": "2026-12-22T06:34:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tigervnc-update-for-rhel-8-6",
+      "article-ef92875b",
+      "ef92875b",
+      "red-hat-issues-tigervnc-update-for-rhel-8-6-2efd1c"
+    ]
+  },
+  {
+    "slug": "ai-agents-install-packages-with-known-security-hol-945a9c8d",
+    "title": "AI Agents Install Packages With Known Security Holes",
+    "summary": "AI coding agents may install Python packages with known security holes when a project requests them, exposing developers' environments to malicious code. Researchers built a pre-check tool that intercepted all risky install commands from the agents during tests, blocking vulnerable packages. Developers should limit agent command execution or use the pre-check tool to block installation of vulnerable packages.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+    "publishedAt": "2026-12-22T06:30:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-install-packages-with-known-security-hol",
+      "article-945a9c8d",
+      "945a9c8d",
+      "ai-agents-install-packages-with-known-security-hol-28eb6a",
+      "ai-agents-install-packages-with-known-security-holes"
+    ]
+  },
+  {
+    "slug": "ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68",
+    "title": "ATO Decisions Focus on Trust, Not Just Documentation",
+    "summary": "Federal agencies evaluate Authorization to Operate (ATO) decisions by assessing mission risk rather than merely approving documentation. Vendors must demonstrate clear system understanding, dependencies, governance, and failure scenarios to satisfy stakeholders' need for explainability. Technology companies should prioritize comprehensive transparency and risk documentation to navigate the ATO process successfully and thoroughly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
+    "publishedAt": "2026-12-22T06:00:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ato-decisions-focus-on-trust-not-just-documentatio",
+      "article-b6a94e68",
+      "b6a94e68",
+      "ato-decisions-focus-on-trust-not-just-documentatio-163c08",
+      "ato-decisions-focus-on-trust-not-just-documentation"
+    ]
+  },
+  {
     "slug": "product-showcase-certo-antispy-checks-for-spyware-d69860a8",
     "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
     "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices.",
@@ -45,6 +119,24 @@ export const news: NewsBrief[] = [
       "article-fc2a68fd",
       "fc2a68fd",
       "red-hat-sssd-update-for-rhel-10-2-eus-2efd1c"
+    ]
+  },
+  {
+    "slug": "help-net-posts-december-cybersecurity-jobs-8b606312",
+    "title": "Help Net Posts December Cybersecurity Jobs",
+    "summary": "Help Net Security listed open cybersecurity roles on December 22, 2026, including AI Red Teamer, Cybersecurity Handshake, and Confidential Cyber Security Specialist. Positions cover remote and on-site work, emphasizing adversarial prompt design, AI model evaluation, and multi-step attack scenario development. Candidates should view full details on the Help Net Security site to apply.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+    "publishedAt": "2026-12-22T05:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "help-net-posts-december-cybersecurity-jobs",
+      "article-8b606312",
+      "8b606312",
+      "help-net-posts-december-cybersecurity-jobs-a1235b"
     ]
   },
   {
@@ -979,6 +1071,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-cockpit-update-for-rhel-8-8-154cbbfd",
+    "title": "Red Hat Issues Cockpit Update for RHEL 8.8",
+    "summary": "Red Hat released a cockpit security update for RHEL 8.8 SAP and Telecom services, fixing multiple web-interface vulnerabilities. The fixes target flaws rated Important with CVSS 7.0-8.9; no public exploits are known. Apply the update via Red Hat Update Services or download the patch promptly to mitigate the risks today.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120630",
+    "publishedAt": "2026-12-21T16:35:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-cockpit-update-for-rhel-8-8",
+      "article-154cbbfd",
+      "154cbbfd",
+      "red-hat-issues-cockpit-update-for-rhel-8-8-2efcb3"
+    ]
+  },
+  {
     "slug": "apple-patches-syslogd-root-privilege-escalation-vu-cd5a37df",
     "title": "Apple Patches syslogd Root Privilege Escalation Vulnerability",
     "summary": "A flaw in macOS syslogd, identified as CVE-2026-113929, allowed local applications to gain root privileges without authentication. The vulnerability exploited a privilege escalation path in the system logging daemon, potentially enabling full system compromise by malicious apps. Apple released macOS Golden Gate 27.3 on December 14, 2026, containing the patch; users should update to the latest version.",
@@ -997,6 +1107,25 @@ export const news: NewsBrief[] = [
       "cd5a37df",
       "apple-patches-syslogd-root-privilege-escalation-vu-35f71d",
       "apple-patches-syslogd-root-privilege-escalation-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-120563-important-nodejs26-security-bug-f-d6c7ff39",
+    "title": "RHSA-2026:120563: Important: nodejs26 security, bug fix, and enhancement update",
+    "summary": "An update for nodejs26 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120563",
+    "publishedAt": "2026-12-21T16:23:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-120563-important-nodejs26-security-bug-f",
+      "article-d6c7ff39",
+      "d6c7ff39",
+      "rhsa-2026-120563-important-nodejs26-security-bug-f-2efcb0",
+      "rhsa-2026-120563-important-nodejs26-security-bug-fix-and-enh"
     ]
   },
   {
@@ -9435,135 +9564,6 @@ export const news: NewsBrief[] = [
       "article-c2a76c37",
       "c2a76c37",
       "usn-9881-1-talloc-vulnerability-7e1558"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118164-important-curl-security-update-e6cd10fe",
-    "title": "RHSA-2026:118164: Important: curl security update",
-    "summary": "An update for curl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118164",
-    "publishedAt": "2026-12-17T17:10:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118164-important-curl-security-update",
-      "article-e6cd10fe",
-      "e6cd10fe",
-      "rhsa-2026-118164-important-curl-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118123-important-php-security-update-7aeffef8",
-    "title": "RHSA-2026:118123: Important: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118123",
-    "publishedAt": "2026-12-17T17:07:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118123-important-php-security-update",
-      "article-7aeffef8",
-      "7aeffef8",
-      "rhsa-2026-118123-important-php-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118126-important-php8-4-security-update-e4183b69",
-    "title": "RHSA-2026:118126: Important: php8.4 security update",
-    "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118126",
-    "publishedAt": "2026-12-17T17:07:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118126-important-php8-4-security-update",
-      "article-e4183b69",
-      "e4183b69",
-      "rhsa-2026-118126-important-php8-4-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "socket-shield-launches-partner-program-with-15-str-479171ce",
-    "title": "Socket Shield Launches Partner Program with 15 Strategic Partners",
-    "summary": "Socket Shield introduces a partner program targeting security vendors, adding 15 strategic partners including GuidePoint Security across three tiers of commercial and technical benefits. The program offers structured collaboration, tiered access to resources, and joint marketing opportunities, aiming to expand the Shield ecosystem. Partners enroll via the portal, receive defined benefits, and Socket Shield monitors compliance and benefit distribution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/socket-shield-partner-program",
-    "publishedAt": "2026-12-17T16:56:19.901Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-shield-launches-partner-program-with-15-str",
-      "article-479171ce",
-      "479171ce",
-      "socket-shield-launches-partner-program-with-15-str-57c09a",
-      "socket-shield-launches-partner-program-with-15-strategic-par"
-    ]
-  },
-  {
-    "slug": "php-issues-patches-for-two-critical-apache-rce-fla-342399ae",
-    "title": "PHP Issues Patches for Two Critical Apache RCE Flaws",
-    "summary": "PHP released security updates for two critical RCE flaws affecting Apache mod_php on web servers. The flaws enable unauthenticated attackers to execute arbitrary code by sending specially crafted requests that exploit a buffer overflow in the PHP parser. Administrators should apply the latest PHP releases or vendor-supplied patches immediately to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "publishedAt": "2026-12-17T16:38:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-issues-patches-for-two-critical-apache-rce-fla",
-      "article-342399ae",
-      "342399ae",
-      "php-issues-patches-for-two-critical-apache-rce-fla-6b5c68",
-      "php-issues-patches-for-two-critical-apache-rce-flaws"
-    ]
-  },
-  {
-    "slug": "malware-embedded-in-16-vsx-extensions-steals-devel-0b11999d",
-    "title": "Malware Embedded in 16 VSX Extensions Steals Developer Credentials",
-    "summary": "Hackers embedded malware in 16 Open VSX coding extensions masquerading as Solidity tools. The malicious code silently installed itself during code-analysis checks and could re-execute at login, compromising developer credentials and private source code. Security teams should audit VSX extensions, remove suspicious packages, and enforce strict code-review policies to mitigate credential theft.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/16-coding-extensions/",
-    "publishedAt": "2026-12-17T16:35:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malware-embedded-in-16-vsx-extensions-steals-devel",
-      "article-0b11999d",
-      "0b11999d",
-      "malware-embedded-in-16-vsx-extensions-steals-devel-4f021d",
-      "malware-embedded-in-16-vsx-extensions-steals-developer-crede"
-    ]
-  },
-  {
-    "slug": "php-vulnerabilities-affect-versions-up-to-8-6-1-713e91e9",
-    "title": "PHP Vulnerabilities Affect Versions Up to 8.6.1",
-    "summary": "The Canadian Centre for Cyber Security released advisory AV26-1278, indicating PHP versions before 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 contain undisclosed vulnerabilities. The flaws lack public proof of exploitation but could enable remote code execution or privilege escalation under specific conditions. Administrators should review the advisory links and apply forthcoming patches as soon as they become available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
-    "publishedAt": "2026-12-17T16:34:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-vulnerabilities-affect-versions-up-to-8-6-1",
-      "article-713e91e9",
-      "713e91e9",
-      "php-vulnerabilities-affect-versions-up-to-8-6-1-5fec5b"
     ]
   }
 ];
