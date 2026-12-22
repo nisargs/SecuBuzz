@@ -234,6 +234,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72",
+    "title": "Red Hat Issues dbus Security Update for RHEL 9.2",
+    "summary": "Red Hat released a dbus security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple interprocess communication vulnerabilities. The advisory lists CVE identifiers and CVSS base scores, but no active exploitation has been reported. Apply the update promptly to prevent potential information disclosure or privilege escalation from the affected dbus components.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121646",
+    "publishedAt": "2026-12-22T18:44:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-dbus-security-update-for-rhel-9-2",
+      "article-d89cea72",
+      "d89cea72",
+      "red-hat-issues-dbus-security-update-for-rhel-9-2-2efd28"
+    ]
+  },
+  {
     "slug": "rhsa-2026-121647-important-dbus-security-update-c8e7dfbe",
     "title": "RHSA-2026:121647: Important: dbus security update",
     "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -304,6 +322,24 @@ export const news: NewsBrief[] = [
       "article-de50b043",
       "de50b043",
       "deep-insights-from-annual-threat-reports-450377"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-dbus-security-update-for-rhel-8-4-d61795cd",
+    "title": "Red Hat Issues dbus Security Update for RHEL 8.4",
+    "summary": "Red Hat released a dbus security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, fixing interprocess communication flaws. The advisory lists CVE identifiers and CVSS base scores, but no active exploitation has been reported. Apply the update promptly to prevent potential information disclosure or privilege escalation from affected dbus components.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121644",
+    "publishedAt": "2026-12-22T18:16:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-dbus-security-update-for-rhel-8-4",
+      "article-d61795cd",
+      "d61795cd",
+      "red-hat-issues-dbus-security-update-for-rhel-8-4-2efd28"
     ]
   },
   {
@@ -598,6 +634,48 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-cve-2026-96321-remote-desktop-228ccbbd",
+    "title": "Microsoft Addresses CVE-2026-96321 Remote Desktop Disclosure",
+    "summary": "Microsoft released a patch for CVE-2026-96321, an information disclosure flaw in the Remote Desktop Display Driver that could expose sensitive data during remote sessions. The advisory notes that no active exploitation has been observed and provides a CVSS score indicating moderate risk. Security teams should apply the update immediately to eliminate the disclosure vector and protect remote session confidentiality.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-96321"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-cve-2026-96321-remote-desktop",
+      "article-228ccbbd",
+      "228ccbbd",
+      "microsoft-addresses-cve-2026-96321-remote-desktop-74317d",
+      "microsoft-addresses-cve-2026-96321-remote-desktop-disclosure"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-cve-2026-105537-mailslot-discl-b15a1751",
+    "title": "Microsoft Addresses CVE-2026-105537 Mailslot Disclosure",
+    "summary": "Microsoft issued a patch for CVE-2026-105537, an information disclosure vulnerability in the Mailslot file system that could leak file system metadata during interprocess communication. The advisory states no active exploitation has been reported and assigns a CVSS score reflecting moderate risk. Apply the update promptly to prevent potential data leakage from the affected Mailslot components.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-105537"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-cve-2026-105537-mailslot-discl",
+      "article-b15a1751",
+      "b15a1751",
+      "microsoft-addresses-cve-2026-105537-mailslot-discl-1ff889",
+      "microsoft-addresses-cve-2026-105537-mailslot-disclosure"
     ]
   },
   {
@@ -1481,6 +1559,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-nss-security-update-rhsa-2026-121438-9286df8d",
+    "title": "Red Hat NSS Security Update (RHSA-2026:121438)",
+    "summary": "Red Hat issued a security and bug-fix update for the NSS library, addressing several critical vulnerabilities. The patch addresses memory corruption and privilege escalation flaws found in earlier NSS releases; no public exploits are known, but the vulnerabilities could be leveraged. Systems should install RHSA-2026:121438 immediately to maintain security posture and prevent potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121438",
+    "publishedAt": "2026-12-22T11:30:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-nss-security-update-rhsa-2026-121438",
+      "article-9286df8d",
+      "9286df8d",
+      "red-hat-nss-security-update-rhsa-2026-121438-2efd20"
+    ]
+  },
+  {
     "slug": "anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d",
     "title": "Anthropic Tightens Safeguards on Claude Opus 5.6",
     "summary": "Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.",
@@ -1514,6 +1610,24 @@ export const news: NewsBrief[] = [
       "article-4accf101",
       "4accf101",
       "red-hat-issues-important-update-for-insights-core-2efd20"
+    ]
+  },
+  {
+    "slug": "red-hat-nss-security-update-rhsa-2026-121440-bcc2f18d",
+    "title": "Red Hat NSS Security Update (RHSA-2026:121440)",
+    "summary": "Red Hat released a security and bug-fix update for the NSS library, addressing several critical vulnerabilities. The update resolves memory corruption and privilege escalation issues identified in earlier NSS releases; no public exploits have been reported. Customers should apply the RHSA-2026:121440 package immediately to maintain system integrity and prevent potential compromise.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121440",
+    "publishedAt": "2026-12-22T11:12:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-nss-security-update-rhsa-2026-121440",
+      "article-bcc2f18d",
+      "bcc2f18d",
+      "red-hat-nss-security-update-rhsa-2026-121440-2efd20"
     ]
   },
   {
@@ -2197,6 +2311,46 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chrome-fedcm-use-after-free-cve-2026-141714-7ba1e7e8",
+    "title": "Chrome FedCM Use-After-Free (CVE-2026-141714)",
+    "summary": "A use-after-free vulnerability in Google Chrome’s FedCM component could enable arbitrary code execution. CVE-2026-141714 arises when the browser fails to free memory after a federated credential exchange, causing memory corruption; no public exploit is known, but the flaw could enable remote code execution. Google patched the flaw in the latest Chrome update; users should upgrade immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+    "publishedAt": "2026-12-22T08:28:12.000Z",
+    "cves": [
+      "CVE-2026-141714"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-fedcm-use-after-free-cve-2026-141714",
+      "article-7ba1e7e8",
+      "7ba1e7e8",
+      "chrome-fedcm-use-after-free-cve-2026-141714-1fc1f5"
+    ]
+  },
+  {
+    "slug": "chrome-chromoting-use-after-free-cve-2026-141701-d4de7251",
+    "title": "Chrome Chromoting Use-After-Free (CVE-2026-141701)",
+    "summary": "A use-after-free flaw in Google Chrome’s Chromoting component permits potential arbitrary code execution. CVE-2026-141701 arises when memory is not released after a remote session, enabling memory corruption; no public exploit is known, but the flaw could allow remote code execution if exploited. Google released a patch in the latest Chrome update; users should upgrade immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+    "publishedAt": "2026-12-22T08:28:06.000Z",
+    "cves": [
+      "CVE-2026-141701"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-chromoting-use-after-free-cve-2026-141701",
+      "article-d4de7251",
+      "d4de7251",
+      "chrome-chromoting-use-after-free-cve-2026-141701-1fc1f5"
     ]
   },
   {
@@ -9170,169 +9324,6 @@ export const news: NewsBrief[] = [
       "article-1ef4008e",
       "1ef4008e",
       "chrome-fullscreen-use-after-free-cve-2026-153208-1fb307"
-    ]
-  },
-  {
-    "slug": "chrome-mediacapture-authorization-flaw-cve-2026-15-62d03d96",
-    "title": "Chrome MediaCapture Authorization Flaw CVE-2026-153209",
-    "summary": "A missing authorization flaw (CVE-2026-153209) in Chrome’s MediaCapture module permits attackers to capture media without user consent. The vulnerability results from insufficient permission checks, enabling unauthorized media capture, though no public exploit has been reported. Edge users should apply the latest Chromium update that includes the Chrome patch and verify the browser is current.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153209"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-mediacapture-authorization-flaw-cve-2026-15",
-      "article-62d03d96",
-      "62d03d96",
-      "chrome-mediacapture-authorization-flaw-cve-2026-15-1fb307",
-      "chrome-mediacapture-authorization-flaw-cve-2026-153209"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-153205-worker-authorization-flaw-e5e6b948",
-    "title": "Chrome CVE-2026-153205: Worker Authorization Flaw",
-    "summary": "CVE-2026-153205 identifies an incorrect authorization check in Chrome workers that could allow malicious scripts to access privileged resources. The flaw arises from a missing permission validation during worker initialization, potentially enabling privilege escalation within the browser context. Google Chrome and Microsoft Edge have released updates that patch the authorization logic; users should install the latest browser version immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153205"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-153205-worker-authorization-flaw",
-      "article-e5e6b948",
-      "e5e6b948",
-      "chrome-cve-2026-153205-worker-authorization-flaw-1fb307"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-153206-filesystem-authorization-fl-d076e88f",
-    "title": "Chrome CVE-2026-153206: FileSystem Authorization Flaw",
-    "summary": "CVE-2026-153206 exposes an incorrect authorization check in Chrome's FileSystem API that could permit scripts to access restricted files. The vulnerability stems from a missing permission gate during file system operations, allowing privilege escalation within the browser sandbox. Google Chrome and Microsoft Edge have issued patches that correct the authorization logic; users should update to the latest browser release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153206"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-153206-filesystem-authorization-fl",
-      "article-d076e88f",
-      "d076e88f",
-      "chrome-cve-2026-153206-filesystem-authorization-fl-1fb307",
-      "chrome-cve-2026-153206-filesystem-authorization-flaw"
-    ]
-  },
-  {
-    "slug": "chrome-loader-use-after-free-cve-2026-153203-502301c8",
-    "title": "Chrome Loader Use-After-Free CVE-2026-153203",
-    "summary": "A use-after-free flaw in Chrome’s Loader component (CVE-2026-153203) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153203"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-loader-use-after-free-cve-2026-153203",
-      "article-502301c8",
-      "502301c8",
-      "chrome-loader-use-after-free-cve-2026-153203-1fb307"
-    ]
-  },
-  {
-    "slug": "chrome-geometry-use-after-free-cve-2026-153204-491b670d",
-    "title": "Chrome Geometry Use-After-Free CVE-2026-153204",
-    "summary": "A use-after-free flaw in Chrome’s Geometry component (CVE-2026-153204) corrupts memory during page rendering. The bug stems from reference counting in script handling, potentially enabling arbitrary code execution if an attacker delivers a crafted page; no public exploit exists. Google released a patch in Chrome update, and Microsoft Edge users should upgrade to the Chromium build to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153204"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-geometry-use-after-free-cve-2026-153204",
-      "article-491b670d",
-      "491b670d",
-      "chrome-geometry-use-after-free-cve-2026-153204-1fb307"
-    ]
-  },
-  {
-    "slug": "chromium-v8-type-confusion-cve-2026-153096-fixed-00317bca",
-    "title": "Chromium V8 Type Confusion CVE-2026-153096 Fixed",
-    "summary": "A type-confusion flaw in Chromium’s V8 engine, CVE-2026-153096, was found in Google Chrome. The bug could allow memory manipulation leading to arbitrary code execution, though no public PoC exists. Microsoft Edge, built on Chromium, includes the same fix; users should update to the latest release per Google’s advisory in the current update.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153096"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-v8-type-confusion-cve-2026-153096-fixed",
-      "article-00317bca",
-      "00317bca",
-      "chromium-v8-type-confusion-cve-2026-153096-fixed-1fb30e"
-    ]
-  },
-  {
-    "slug": "chromium-ui-use-after-free-cve-2026-153097-address-7384c1f0",
-    "title": "Chromium UI Use-After-Free CVE-2026-153097 Addressed",
-    "summary": "A use-after-free flaw in Chromium’s UI layer, CVE-2026-153097, was identified in Google Chrome. The defect permits an attacker to trigger a memory corruption that could lead to arbitrary code execution, but no active exploitation has been reported. Microsoft Edge, built on Chromium, incorporates the same patch; users should apply the latest update as advised by Google.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153097"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-ui-use-after-free-cve-2026-153097-address",
-      "article-7384c1f0",
-      "7384c1f0",
-      "chromium-ui-use-after-free-cve-2026-153097-address-1fb30e",
-      "chromium-ui-use-after-free-cve-2026-153097-addressed"
-    ]
-  },
-  {
-    "slug": "chrome-dom-use-after-free-cve-2026-153202-fixed-4f879aba",
-    "title": "Chrome DOM Use-After-Free CVE-2026-153202 Fixed",
-    "summary": "CVE-2026-153202 is a use-after-free flaw in Chrome’s DOM handling that can corrupt memory during page rendering. The vulnerability, rated medium severity, does not provide direct code execution but may lead to denial of service or information disclosure. Microsoft Edge incorporates the Chromium patch; users should install the latest update to eliminate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153202"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dom-use-after-free-cve-2026-153202-fixed",
-      "article-4f879aba",
-      "4f879aba",
-      "chrome-dom-use-after-free-cve-2026-153202-fixed-1fb307"
     ]
   }
 ];

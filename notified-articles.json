@@ -10384,5 +10384,13 @@
   "https://cybersecuritynews.com/att-59-million-settlement/",
   "https://www.huntress.com/blog/declassified-apac-follow-the-money",
   "https://access.redhat.com/errata/RHSA-2026:121434",
-  "https://access.redhat.com/errata/RHSA-2026:121439"
+  "https://access.redhat.com/errata/RHSA-2026:121439",
+  "https://access.redhat.com/errata/RHSA-2026:121646",
+  "https://access.redhat.com/errata/RHSA-2026:121644",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+  "https://access.redhat.com/errata/RHSA-2026:121440",
+  "https://access.redhat.com/errata/RHSA-2026:121438"
 ]
