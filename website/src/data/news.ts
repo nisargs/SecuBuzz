@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8",
+    "title": "Red Hat Kernel Update for RHEL 9.6 Addresses Flaws",
+    "summary": "Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121392",
+    "publishedAt": "2026-12-22T10:35:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-9-6-addresses-flaws",
+      "article-8b32cee8",
+      "8b32cee8",
+      "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-2efd1d"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559",
+    "title": "Red Hat Kernel Update for RHEL 9.8 Addresses Flaws",
+    "summary": "Red Hat released a kernel update for RHEL 9.8 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121393",
+    "publishedAt": "2026-12-22T10:20:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-9-8-addresses-flaws",
+      "article-6c162559",
+      "6c162559",
+      "red-hat-kernel-update-for-rhel-9-8-addresses-flaws-2efd1d"
+    ]
+  },
+  {
+    "slug": "apple-fixes-mobilebackup-zero-day-exploited-in-att-f5cf6996",
+    "title": "Apple Fixes MobileBackup Zero-Day Exploited in Attacks",
+    "summary": "Apple released updates to patch a high-severity zero-day flaw in MobileBackup that was exploited in targeted iOS attacks. The flaw allowed arbitrary code execution on affected devices, potentially compromising user data and system integrity, and was flagged as a critical threat. Apple urges users to install the latest iOS update immediately; no workarounds exist until the patch is applied.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "publishedAt": "2026-12-22T10:05:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-fixes-mobilebackup-zero-day-exploited-in-att",
+      "article-f5cf6996",
+      "f5cf6996",
+      "apple-fixes-mobilebackup-zero-day-exploited-in-att-31ffa3",
+      "apple-fixes-mobilebackup-zero-day-exploited-in-attacks"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d",
+    "title": "Red Hat Kernel Update for RHEL 8.6 Addresses Flaws",
+    "summary": "Red Hat released a kernel update for RHEL 8.6 Advanced Mission Critical and Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities with CVSS base scores listed in the references, but no active exploitation has been reported. Apply the kernel patch promptly; no additional mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121398",
+    "publishedAt": "2026-12-22T09:46:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-for-rhel-8-6-addresses-flaws",
+      "article-28cf702d",
+      "28cf702d",
+      "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-2efd1d"
+    ]
+  },
+  {
+    "slug": "hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761",
+    "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+    "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+    "publishedAt": "2026-12-22T09:38:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-use-espionage-grade-iphone-exploit-kits-to",
+      "article-6fa37761",
+      "6fa37761",
+      "hackers-use-espionage-grade-iphone-exploit-kits-to-39cfc0",
+      "hackers-use-espionage-grade-iphone-exploit-kits-to-steal-cry"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 8.4",
+    "summary": "Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121391",
+    "publishedAt": "2026-12-22T09:06:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel-8-4",
+      "article-09461e39",
+      "09461e39",
+      "red-hat-issues-kernel-security-update-for-rhel-8-4-2efd1d"
+    ]
+  },
+  {
     "slug": "us-charges-shinyhunters-members-for-breachforums-f38daf07",
     "title": "US Charges ShinyHunters Members for BreachForums",
     "summary": "The U.S. Department of Justice filed charges against two French nationals for operating the BreachForums cybercrime forum. The indictment alleges the defendants coordinated extortion campaigns, managed forum operations, and facilitated the distribution of stolen credentials and ransomware tools. The case underscores ongoing efforts to dismantle transnational cybercrime networks and highlights the legal accountability of forum operators.",
@@ -9437,122 +9547,6 @@ export const news: NewsBrief[] = [
       "45d687ee",
       "critical-node-js-26-json-parse-flaw-could-allow-un-704100",
       "critical-node-js-26-json-parse-flaw-could-allow-unauthentica"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118196-important-flatpak-security-update-b3cf565d",
-    "title": "RHSA-2026:118196: Important: flatpak security update",
-    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118196",
-    "publishedAt": "2026-12-17T19:47:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118196-important-flatpak-security-update",
-      "article-b3cf565d",
-      "b3cf565d",
-      "rhsa-2026-118196-important-flatpak-security-update-2ef22d"
-    ]
-  },
-  {
-    "slug": "chrome-extended-stable-update-fixes-17-critical-cv-66fcdf01",
-    "title": "Chrome Extended Stable Update Fixes 17 Critical CVEs",
-    "summary": "Google Chrome Extended Stable channel received an update fixing 17 security vulnerabilities, including a critical CVE-2026-155242. The critical CVE involves a high-severity flaw, while the remaining high CVEs address various use-after-free and memory corruption issues, each with public proof-of-concepts. Chrome users should install the 156.0.8078.159 build to apply the patches and mitigate the identified weaknesses.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html",
-    "publishedAt": "2026-12-17T19:39:45.246Z",
-    "cves": [
-      "CVE-2026-155242"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-extended-stable-update-fixes-17-critical-cv",
-      "article-66fcdf01",
-      "66fcdf01",
-      "chrome-extended-stable-update-fixes-17-critical-cv-5418d5",
-      "chrome-extended-stable-update-fixes-17-critical-cves"
-    ]
-  },
-  {
-    "slug": "chrome-stable-update-fixes-16-critical-and-high-cv-ff551f2c",
-    "title": "Chrome Stable Update Fixes 16 Critical and High CVEs",
-    "summary": "Google Chrome Stable channel updated to 159.0.8154.112/113, fixing 16 security vulnerabilities including critical CVE-2026-155242. The critical CVE is a use-after-free in FileAPI, while the other high CVEs involve use-after-free in XML and other memory corruption bugs, each with public proof-of-concepts. Users should install the 159.0.8154.112/113 build to apply the patches and protect against the identified exploits.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
-    "publishedAt": "2026-12-17T19:38:19.438Z",
-    "cves": [
-      "CVE-2026-155242"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-stable-update-fixes-16-critical-and-high-cv",
-      "article-ff551f2c",
-      "ff551f2c",
-      "chrome-stable-update-fixes-16-critical-and-high-cv-3b2ddb",
-      "chrome-stable-update-fixes-16-critical-and-high-cves"
-    ]
-  },
-  {
-    "slug": "candiru-spyware-zero-click-exploit-targets-wechat-adb57e7a",
-    "title": "Candiru Spyware Zero-Click Exploit Targets WeChat Users",
-    "summary": "Candiru spyware deployed a zero-click exploit against WeChat users in Israel, Finland, China, and Yemen, leveraging a client-side vulnerability. Researchers determined the attack chain required no user interaction, enabling remote code execution via a malformed message payload. Security teams should update WeChat to the latest version and monitor for anomalous outbound traffic to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-    "publishedAt": "2026-12-17T19:33:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "candiru-spyware-zero-click-exploit-targets-wechat",
-      "article-adb57e7a",
-      "adb57e7a",
-      "candiru-spyware-zero-click-exploit-targets-wechat-3a156e",
-      "candiru-spyware-zero-click-exploit-targets-wechat-users"
-    ]
-  },
-  {
-    "slug": "apache-traffic-server-vulnerabilities-fixed-in-10-4553fb71",
-    "title": "Apache Traffic Server Vulnerabilities Fixed in 10.2.2",
-    "summary": "Apache Traffic Server versions up to 10.2.1 contain multiple vulnerabilities that could allow remote attackers to execute arbitrary code. The flaws stem from insufficient input validation in the HTTP/2 module, leading to potential denial-of-service and code execution. Apache released Traffic Server 9.2.17 and 10.2.2 with fixes; administrators should upgrade promptly to eliminate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
-    "publishedAt": "2026-12-17T19:27:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apache-traffic-server-vulnerabilities-fixed-in-10",
-      "article-4553fb71",
-      "4553fb71",
-      "apache-traffic-server-vulnerabilities-fixed-in-10-5e4b2a",
-      "apache-traffic-server-vulnerabilities-fixed-in-10-2-2"
-    ]
-  },
-  {
-    "slug": "redis-breach-exposes-customer-database-backups-20899598",
-    "title": "Redis Breach Exposes Customer Database Backups",
-    "summary": "Redis disclosed a breach where attackers accessed its development and software release infrastructure, exposing customer database backups. The incident involved unauthorized credential compromise, but no evidence of active exploitation or data exfiltration beyond backup files. Redis is investigating the breach and has not released a patch, but recommends monitoring for anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-    "publishedAt": "2026-12-17T19:24:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redis-breach-exposes-customer-database-backups",
-      "article-20899598",
-      "20899598",
-      "redis-breach-exposes-customer-database-backups-8cad46"
     ]
   }
 ];

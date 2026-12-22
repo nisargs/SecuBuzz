@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:08:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:47:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Kernel Update for RHEL 9.6 Addresses Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8</guid>
+      <description><![CDATA[Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:35:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121392">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Kernel Update for RHEL 9.8 Addresses Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 9.8 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:20:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121393">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Fixes MobileBackup Zero-Day Exploited in Attacks</title>
+      <link>https://secubuzz.com/news/apple-fixes-mobilebackup-zero-day-exploited-in-att-f5cf6996</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-mobilebackup-zero-day-exploited-in-att-f5cf6996</guid>
+      <description><![CDATA[Apple released updates to patch a high-severity zero-day flaw in MobileBackup that was exploited in targeted iOS attacks. The flaw allowed arbitrary code execution on affected devices, potentially compromising user data and system integrity, and was flagged as a critical threat. Apple urges users to install the latest iOS update immediately; no workarounds exist until the patch is applied.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:05:05 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Kernel Update for RHEL 8.6 Addresses Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 8.6 Advanced Mission Critical and Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities with CVSS base scores listed in the references, but no active exploitation has been reported. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:46:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121398">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts</title>
+      <link>https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</guid>
+      <description><![CDATA[Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:38:23 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:06:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121391">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>US Charges ShinyHunters Members for BreachForums</title>
       <link>https://secubuzz.com/news/us-charges-shinyhunters-members-for-breachforums-f38daf07</link>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
       <source url="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Krebs on Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Yazio Exposes Personal Data of 26.5 Million Users</title>
-      <link>https://secubuzz.com/news/yazio-exposes-personal-data-of-26-5-million-users-482a71ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yazio-exposes-personal-data-of-26-5-million-users-482a71ca</guid>
-      <description><![CDATA[The calorie-tracking app Yazio suffered a data breach in its internal analytics environment, exposing personal information of more than 26 million users. The breach leaked usernames, email addresses, and health metrics, potentially enabling credential reuse and phishing attacks against affected individuals. Yazio notified users, advised password changes, and is investigating the incident while coordinating with security teams to mitigate exposure.]]></description>
-      <pubDate>Mon, 21 Dec 2026 23:00:16 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Defenders Counter Agentic Offensive Frameworks</title>
-      <link>https://secubuzz.com/news/defenders-counter-agentic-offensive-frameworks-1ed05e77</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/defenders-counter-agentic-offensive-frameworks-1ed05e77</guid>
-      <description><![CDATA[Unit 42 examines how attackers employ Agentic Offensive Frameworks (AOFs) to accelerate attack cycles and increase effectiveness across multiple platforms. The analysis highlights common AOF components, such as automated credential harvesting and rapid lateral movement, which can overwhelm traditional defenses. Defenders are advised to adopt proactive monitoring, enforce strict device isolation, and implement behavior-based detection to mitigate AOF-driven attacks.]]></description>
-      <pubDate>Mon, 21 Dec 2026 22:15:05 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>1Password Demo Shows Pivot from Personal Device to Network</title>
-      <link>https://secubuzz.com/news/1password-demo-shows-pivot-from-personal-device-to-c4955fbc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-demo-shows-pivot-from-personal-device-to-c4955fbc</guid>
-      <description><![CDATA[A phony live coding challenge presented to a 1Password developer shows attackers can pivot from personal devices to the corporate network. The attack exploits social engineering and credential theft, bypassing MFA and enabling lateral movement that could expose internal data. Defenders should enforce stricter interview vetting, isolate personal devices, and monitor for anomalous remote access to prevent similar pivots.]]></description>
-      <pubDate>Mon, 21 Dec 2026 21:48:37 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews">Dark Reading</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>US Indicts Two ShinyHunters Members</title>
-      <link>https://secubuzz.com/news/us-indicts-two-shinyhunters-members-873483c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-indicts-two-shinyhunters-members-873483c2</guid>
-      <description><![CDATA[A U.S. indictment unsealed on December 21 names two men prosecuted in France, linking them to the ShinyHunters gang and BreachForums forum. The indictment alleges the defendants coordinated phishing, credential theft, and ransomware campaigns, but no breach or data exfiltration has been confirmed. Law enforcement continues investigation; no remediation is required, but organizations should monitor for related threat activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 21:20:00 GMT</pubDate>
-      <source url="https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Evince Update Fixes Remote Code Execution Flaw</title>
-      <link>https://secubuzz.com/news/evince-update-fixes-remote-code-execution-flaw-55c752ba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/evince-update-fixes-remote-code-execution-flaw-55c752ba</guid>
-      <description><![CDATA[Red Hat issued an important security update for Evince on RHEL 9, fixing a flaw that could enable remote code execution. The advisory notes a high CVSS base score, but no CVE ID is listed, indicating a significant risk if the update is omitted. Administrators should apply the patch promptly and monitor for any suspicious Evince activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 21:13:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120687">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GeGL Update Fixes Remote Code Execution Flaw</title>
-      <link>https://secubuzz.com/news/gegl-update-fixes-remote-code-execution-flaw-70aa173a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gegl-update-fixes-remote-code-execution-flaw-70aa173a</guid>
-      <description><![CDATA[Red Hat issued an important update for the GeGL library on RHEL 7 ELS, fixing a flaw that could enable remote code execution. The advisory lists a high CVSS base score but no CVE ID, indicating a serious risk if unpatched. Administrators should apply the patch promptly and ensure GeGL does not process untrusted data.]]></description>
-      <pubDate>Mon, 21 Dec 2026 21:04:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120747">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
