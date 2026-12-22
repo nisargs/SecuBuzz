@@ -11,6 +11,26 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5",
+    "title": "Apple Patches CVE-2026-145459 Zero-Day in iOS",
+    "summary": "Apple released iOS and iPadOS update addressing CVE-2026-145459, a zero-day flaw enabling arbitrary code execution via SQLite databases in MobileBackup. The vulnerability, rated CVSS 7.0, exploits improper input validation in MobileBackup’s database handling, enabling remote code execution without user interaction. Apple mitigated the issue by restricting database processing and released a patch; admins should update to the latest iOS/iPadOS version.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "publishedAt": "2026-12-22T02:39:40.000Z",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-patches-cve-2026-145459-zero-day-in-ios",
+      "article-a39aeaf5",
+      "a39aeaf5",
+      "apple-patches-cve-2026-145459-zero-day-in-ios-27ff77"
+    ]
+  },
+  {
     "slug": "red-hat-releases-samba-patch-for-rhel-7-els-4c350981",
     "title": "Red Hat Releases Samba Patch for RHEL 7 ELS",
     "summary": "A Samba vulnerability in Red Hat Enterprise Linux 7 ELS is fixed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk. Apply the Samba patch via the RHEL package manager immediately; the update includes all relevant CVE mitigations.",
@@ -44,6 +64,61 @@ export const news: NewsBrief[] = [
       "article-69f4d2de",
       "69f4d2de",
       "red-hat-issues-samba-patch-for-rhel-8-8-services-2efd19"
+    ]
+  },
+  {
+    "slug": "microsoft-links-storm-3429-to-ivanti-credential-ab-1ac815f4",
+    "title": "Microsoft Links Storm-3429 to Ivanti Credential Abuse",
+    "summary": "Microsoft identified an AI-assisted campaign, Storm-3429, that has targeted Ivanti service principals and application integrations within Entra ID tenants since December 19, 2026. The attackers gained unauthorized access by abusing application credentials, enabling them to use the compromised identities to access protected resources.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "publishedAt": "2026-12-22T02:28:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-links-storm-3429-to-ivanti-credential-ab",
+      "article-1ac815f4",
+      "1ac815f4",
+      "microsoft-links-storm-3429-to-ivanti-credential-ab-78a4af",
+      "microsoft-links-storm-3429-to-ivanti-credential-abuse"
+    ]
+  },
+  {
+    "slug": "samba-security-update-issued-for-rhel-8-6-6e59ac08",
+    "title": "Samba Security Update Issued for RHEL 8.6",
+    "summary": "Samba on Red Hat Enterprise Linux 8.6 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121282 immediately to mitigate risks today.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121282",
+    "publishedAt": "2026-12-22T02:23:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "samba-security-update-issued-for-rhel-8-6",
+      "article-6e59ac08",
+      "6e59ac08",
+      "samba-security-update-issued-for-rhel-8-6-2efd19"
+    ]
+  },
+  {
+    "slug": "reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304",
+    "title": "Reflectiz Detects Skimmer in ArrowPOS JavaScript",
+    "summary": "Reflectiz uncovered a supply-chain attack on ArrowPOS, inserting a 196-byte line into a shared JavaScript file used by 290 ordering pages. The injected code skims payment-card data during checkout, posing a high-risk compromise of customer information. Teams should audit ArrowPOS code, remove the script, apply vendor patches, and monitor for card-data exfiltration.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+    "publishedAt": "2026-12-22T01:31:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "reflectiz-detects-skimmer-in-arrowpos-javascript",
+      "article-c2c42304",
+      "c2c42304",
+      "reflectiz-detects-skimmer-in-arrowpos-javascript-32f825"
     ]
   },
   {
@@ -847,6 +922,42 @@ export const news: NewsBrief[] = [
       "article-126b6fa9",
       "126b6fa9",
       "kernel-update-for-rhel-10-2-eus-2efcaf"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gdm-security-update-3c7a1ab8",
+    "title": "Red Hat Issues GDM Security Update",
+    "summary": "Red Hat released a security update for the GDM display manager on RHEL 10.0, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the GDM update immediately, following Red Hat's installation guidance, to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120576",
+    "publishedAt": "2026-12-21T15:36:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-security-update",
+      "article-3c7a1ab8",
+      "3c7a1ab8",
+      "red-hat-issues-gdm-security-update-2efcb0"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-cockpit-security-update-9276abb5",
+    "title": "Red Hat Issues Cockpit Security Update",
+    "summary": "Red Hat issued a security update for the cockpit web console on RHEL 8.4, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the cockpit update immediately, following Red Hat's installation guidance, to eliminate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120592",
+    "publishedAt": "2026-12-21T15:36:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-cockpit-security-update",
+      "article-9276abb5",
+      "9276abb5",
+      "red-hat-issues-cockpit-security-update-2efcb0"
     ]
   },
   {
@@ -2247,22 +2358,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-issues-samba-update-for-rhel-8-vulnerabili-d8722319",
-    "title": "Red Hat Issues Samba Update for RHEL 8 Vulnerabilities",
-    "summary": "Red Hat released a Samba update for RHEL 8, fixing multiple vulnerabilities that could allow remote attackers to gain elevated privileges. The update addresses several flaws with CVSS base scores between 7.0 and 8.9, indicating high severity, but no active exploitation has been reported. Red Hat recommends applying the patch immediately via standard RHEL update channels.",
+    "slug": "samba-security-update-issued-for-rhel-8-4-8e74d6f8",
+    "title": "Samba Security Update Issued for RHEL 8.4",
+    "summary": "Samba on Red Hat Enterprise Linux 8.4 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121280 immediately to mitigate risks today.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "Red Hat Security Advisories",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119885",
     "publishedAt": "2026-12-21T08:56:26.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121280"
+      }
+    ],
     "aliases": [
-      "red-hat-issues-samba-update-for-rhel-8-vulnerabili",
-      "article-d8722319",
-      "d8722319",
-      "red-hat-issues-samba-update-for-rhel-8-vulnerabili-2ef2bb",
-      "red-hat-issues-samba-update-for-rhel-8-vulnerabilities"
+      "samba-security-update-issued-for-rhel-8-4",
+      "article-8e74d6f8",
+      "8e74d6f8",
+      "samba-security-update-issued-for-rhel-8-4-2ef2bb"
     ]
   },
   {
@@ -3174,24 +3289,6 @@ export const news: NewsBrief[] = [
       "e29d42de",
       "red-hat-issues-gstreamer1-plugins-bad-free-update-2ef2bb",
       "red-hat-issues-gstreamer1-plugins-bad-free-update-for-rhel-1"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-security-update-621074ef",
-    "title": "Red Hat Issues GDM Security Update",
-    "summary": "Red Enterprise Linux 9.6 Extended Update Support users face vulnerabilities in gdm, potentially enabling unauthorized graphical session access. The flaws involve improper privilege checks in gdm's session handling, with CVSS scores up to 7.2, but no confirmed exploitation. Red Hat released a patch; administrators should apply it promptly or upgrade to the latest gdm version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119861",
-    "publishedAt": "2026-12-21T03:40:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-security-update",
-      "article-621074ef",
-      "621074ef",
-      "red-hat-issues-gdm-security-update-2ef2bb"
     ]
   },
   {
@@ -9509,132 +9606,6 @@ export const news: NewsBrief[] = [
       "b13bacf6",
       "microsoft-windows-app-store-elevation-cve-2026-119-1fe890",
       "microsoft-windows-app-store-elevation-cve-2026-119987"
-    ]
-  },
-  {
-    "slug": "microsoft-office-word-remote-code-execution-vulner-31d3c7fd",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-109500",
-    "summary": "Microsoft Office Word has a remote code execution flaw, CVE-2026-109500, that could let attackers run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-109500"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-office-word-remote-code-execution-vulner",
-      "article-31d3c7fd",
-      "31d3c7fd",
-      "microsoft-office-word-remote-code-execution-vulner-1ff6b8",
-      "microsoft-office-word-remote-code-execution-vulnerability-cv"
-    ]
-  },
-  {
-    "slug": "microsoft-office-word-remote-code-execution-vulner-74054fed",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability CVE-2026-110054",
-    "summary": "Microsoft Office Word contains a remote code execution flaw, CVE-2026-110054, that could allow attackers to run arbitrary code via crafted documents. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-110054"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-office-word-remote-code-execution-vulner",
-      "article-74054fed",
-      "74054fed",
-      "microsoft-office-word-remote-code-execution-vulner-1fecca",
-      "microsoft-office-word-remote-code-execution-vulnerability-cv"
-    ]
-  },
-  {
-    "slug": "microsoft-office-excel-remote-code-execution-vulne-66b308bf",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability CVE-2026-118732",
-    "summary": "Microsoft Office Excel contains a remote code execution flaw, CVE-2026-118732, that could allow attackers to run arbitrary code via crafted spreadsheets. The advisory was updated to acknowledge the vulnerability, but no exploitation or public proof-of-concept has been reported. Microsoft has not released a specific patch in this update; users should monitor for forthcoming security releases to address the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-118732"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-office-excel-remote-code-execution-vulne",
-      "article-66b308bf",
-      "66b308bf",
-      "microsoft-office-excel-remote-code-execution-vulne-1fe90d",
-      "microsoft-office-excel-remote-code-execution-vulnerability-c"
-    ]
-  },
-  {
-    "slug": "sap-netweaver-saml-bypass-cve-2026-120017-enables-8c70e0d0",
-    "title": "SAP NetWeaver SAML Bypass CVE-2026-120017 Enables Privileged Access",
-    "summary": "In late 2026, attackers exploited SAP NetWeaver AS ABAP's SAML 2.0 component via CVE-2026-120017 to bypass authentication and impersonate privileged accounts such as DDIC and SAP*. The flaw lets attackers gain administrative rights, exfiltrate enterprise data, and maintain persistence without passwords. SAP released a patch on November 10, 2026; administrators must apply it immediately and audit SAML settings.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
-    "publishedAt": "2026-12-17T15:51:06.000Z",
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "additionalSources": [
-      {
-        "source": "CyberNews AI",
-        "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass-patch"
-      }
-    ],
-    "aliases": [
-      "sap-netweaver-saml-bypass-cve-2026-120017-enables",
-      "article-8c70e0d0",
-      "8c70e0d0",
-      "sap-netweaver-saml-bypass-cve-2026-120017-enables-39e5de",
-      "sap-netweaver-saml-bypass-cve-2026-120017-enables-privileged"
-    ]
-  },
-  {
-    "slug": "sonicwall-security-advisory-av26-1277-3d6842aa",
-    "title": "SonicWall security advisory (AV26-1277)",
-    "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
-    "publishedAt": "2026-12-17T15:38:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sonicwall-security-advisory-av26-1277",
-      "article-3d6842aa",
-      "3d6842aa",
-      "sonicwall-security-advisory-av26-1277-4a3d75"
-    ]
-  },
-  {
-    "slug": "us-states-file-lawsuit-against-ai-giants-over-safe-4960ccd0",
-    "title": "US States File Lawsuit Against AI Giants Over Safety",
-    "summary": "Four U.S. states filed a lawsuit targeting OpenAI, Anthropic, Google, Meta, and SpaceX, demanding they halt high-risk AI model development until experts certify safety. Plaintiffs argue current regulatory frameworks lack oversight and seek court-ordered safety reviews before further deployment. If successful, the case could compel the firms to submit models to third-party audits and adopt stricter safety protocols.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-    "publishedAt": "2026-12-17T15:38:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-states-file-lawsuit-against-ai-giants-over-safe",
-      "article-4960ccd0",
-      "4960ccd0",
-      "us-states-file-lawsuit-against-ai-giants-over-safe-73cb34",
-      "us-states-file-lawsuit-against-ai-giants-over-safety"
     ]
   }
 ];

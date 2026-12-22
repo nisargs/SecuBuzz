@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:45:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:49:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple Patches CVE-2026-145459 Zero-Day in iOS</title>
+      <link>https://secubuzz.com/news/apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5</guid>
+      <description><![CDATA[Apple released iOS and iPadOS update addressing CVE-2026-145459, a zero-day flaw enabling arbitrary code execution via SQLite databases in MobileBackup. The vulnerability, rated CVSS 7.0, exploits improper input validation in MobileBackup’s database handling, enabling remote code execution without user interaction. Apple mitigated the issue by restricting database processing and released a patch; admins should update to the latest iOS/iPadOS version.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:39:40 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Releases Samba Patch for RHEL 7 ELS</title>
       <link>https://secubuzz.com/news/red-hat-releases-samba-patch-for-rhel-7-els-4c350981</link>
@@ -23,6 +32,33 @@
       <description><![CDATA[A Samba vulnerability in Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Telecommunications is addressed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk.]]></description>
       <pubDate>Tue, 22 Dec 2026 02:32:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121284">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Links Storm-3429 to Ivanti Credential Abuse</title>
+      <link>https://secubuzz.com/news/microsoft-links-storm-3429-to-ivanti-credential-ab-1ac815f4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-links-storm-3429-to-ivanti-credential-ab-1ac815f4</guid>
+      <description><![CDATA[Microsoft identified an AI-assisted campaign, Storm-3429, that has targeted Ivanti service principals and application integrations within Entra ID tenants since December 19, 2026. The attackers gained unauthorized access by abusing application credentials, enabling them to use the compromised identities to access protected resources.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:28:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Samba Security Update Issued for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</guid>
+      <description><![CDATA[Samba on Red Hat Enterprise Linux 8.6 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121282 immediately to mitigate risks today.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:23:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121282">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Reflectiz Detects Skimmer in ArrowPOS JavaScript</title>
+      <link>https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</guid>
+      <description><![CDATA[Reflectiz uncovered a supply-chain attack on ArrowPOS, inserting a 196-byte line into a shared JavaScript file used by 290 ordering pages. The injected code skims payment-card data during checkout, posing a high-risk compromise of customer information. Teams should audit ArrowPOS code, remove the script, apply vendor patches, and monitor for card-data exfiltration.]]></description>
+      <pubDate>Tue, 22 Dec 2026 01:31:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -413,49 +449,13 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Red Hat Releases Samba Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel-9-9b9cdf73</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel-9-9b9cdf73</guid>
-      <description><![CDATA[Red Hat issued a samba update for RHEL 9 after identifying an Important security flaw affecting the file-sharing service. The vulnerability, rated CVSS 7-8.9, could allow authenticated attackers to gain elevated privileges or disrupt service, though no public exploit is reported. Red Hat recommends applying the update immediately; the patch is available through the standard RHEL9 update channels.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:34:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119884">Red Hat Security Advisories</source>
+      <title>Red Hat Issues GDM Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-3c7a1ab8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-3c7a1ab8</guid>
+      <description><![CDATA[Red Hat released a security update for the GDM display manager on RHEL 10.0, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the GDM update immediately, following Red Hat's installation guidance, to mitigate the vulnerability.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:36:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120576">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat issues GDM update for local privilege escalation</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b</guid>
-      <description><![CDATA[Red Hat released an important update for GDM on Enterprise Linux 10.2, fixing a flaw that could allow local privilege escalation. The vulnerability, cited by multiple CVE IDs, permits local users to gain elevated privileges, though no public exploit code exists. Apply RHSA-2026:120566 immediately and verify GDM is upgraded to the patched version to mitigate the risk.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:34:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120566">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gdm Security Update for RHEL 7</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</guid>
-      <description><![CDATA[Red Hat released a security update for gdm on RHEL 7, fixing vulnerabilities that could let remote attackers gain elevated privileges. The update fixes several CVSS-rated flaws, with base scores listed in the CVE references, and no active exploitation has been reported.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:29:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120542">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Coinbase Exposes KYC Data via AU10TIX Breach</title>
-      <link>https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0</guid>
-      <description><![CDATA[Attackers compromised AU10TIX, a third-party identity verification provider for Coinbase, stealing customer KYC data. The breach exposed personal identification details, potentially enabling fraud, but no evidence of credential theft or financial loss was reported. Coinbase notified affected users and is working with AU10TIX to remediate the incident; customers should monitor accounts for suspicious activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Coinbase data breach exposes customer KYC verification information</title>
-      <link>https://secubuzz.com/news/coinbase-data-breach-exposes-customer-kyc-verifica-b9243535</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-data-breach-exposes-customer-kyc-verifica-b9243535</guid>
-      <description><![CDATA[Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
