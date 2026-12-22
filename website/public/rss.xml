@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:44:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:44:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hackers Breach Dicker Data Microsoft CSP Environments</title>
+      <link>https://secubuzz.com/news/hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f</guid>
+      <description><![CDATA[Hackers breached Dicker Data’s Microsoft Cloud Solution Provider management environments, accessing several tenant accounts. The breach stemmed from misconfigured CSP access controls, enabling attackers to enumerate tenant data without a public exploit or CVE. Dicker Data notified affected tenants and is investigating; Microsoft advises tightening CSP authentication and applying the latest security patches.]]></description>
+      <pubDate>Tue, 22 Dec 2026 21:25:12 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cloudflare Launches Autonomous WAF to Detect Pattern Attacks</title>
+      <link>https://secubuzz.com/news/cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f</guid>
+      <description><![CDATA[Cloudflare introduced Autonomous WAF, a feature that monitors traffic patterns to detect attack campaigns. The system uses AI agents to probe applications with seemingly harmless requests, then analyzes traffic over minutes to spot anomalies. Available in closed beta, it will become an optional component of Cloudflare WAF, offering rule recommendations to block identified threats.]]></description>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/autonomous-waf/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues Important GStreamer Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer-security-update-21978037</link>
@@ -32,6 +50,15 @@
       <description><![CDATA[Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.]]></description>
       <pubDate>Tue, 22 Dec 2026 20:03:20 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121649">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Gstreamer1 Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer1-update-6191adb8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-gstreamer1-update-6191adb8</guid>
+      <description><![CDATA[Red Hat released an important security update for gstreamer1 on RHEL 10.2 EUS. The update fixes multiple gstreamer1 vulnerabilities rated Important, though no CVE IDs are disclosed, and addresses potential remote code execution. Apply the gstreamer1 update promptly and confirm the latest package is installed to prevent exploitation and mitigate risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:59:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121895">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -69,6 +96,15 @@
       <pubDate>Tue, 22 Dec 2026 18:51:00 GMT</pubDate>
       <source url="https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Teen Operates AI-Built Darkweb Drug Marketplace</title>
+      <link>https://secubuzz.com/news/teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0</guid>
+      <description><![CDATA[German police investigate a teenager suspected of running the Prime Market darkweb platform, which sells drugs and was built using AI agents. The platform uses automated AI agents to streamline listings and payments, potentially bypassing moderation and expanding illicit trade. Authorities are gathering evidence, monitoring traffic, and coordinating with law enforcement to shut down the site and prosecute the operator.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:50:58 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Kernel-rt Update Addresses Privilege Escalation Flaws</title>
@@ -170,6 +206,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365</title>
+      <link>https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308</guid>
+      <description><![CDATA[Researchers uncovered Demon Cookies, an adversary-in-the-middle phishing kit that bypasses MFA to compromise Microsoft 365 accounts. The kit intercepts authentication flows, captures credentials, and injects malicious payloads, granting attackers persistent access without MFA alerts. Security teams should enforce conditional access, monitor anomalous sign-ins, and deploy MFA-exclusion mitigations; Microsoft recommends applying the latest updates and enabling secure score.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:31:20 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>AI-Powered Attacks Surge, 3,000% Incident Calls</title>
       <link>https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</guid>
@@ -186,6 +231,15 @@
       <pubDate>Tue, 22 Dec 2026 17:06:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121584">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AT&amp;T Settles Two Breaches, Pays $59M</title>
+      <link>https://secubuzz.com/news/at-t-settles-two-breaches-pays-59m-12632fd8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/at-t-settles-two-breaches-pays-59m-12632fd8</guid>
+      <description><![CDATA[AT&T faced two separate data breaches exposing millions of customers, prompting 43 state attorneys general to file claims. The breaches revealed inadequate data protection controls, leading to a $59 million settlement and mandates to overhaul data security, vendor management, and incident disclosure. AT&T must implement new security protocols and reporting procedures to comply with the settlement.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:44:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/att-59-million-settlement/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Yazio Breach Exposes 26.5 Million User Records</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[Red Hat released a security update for gstreamer1 on RHEL7 ELS. The update addresses multiple vulnerabilities rated Important, with CVSS base scores ranging from 7.0 to 8.5 available via CVE links, indicating medium to high severity. Red Hat recommends applying the patch immediately; no workarounds are provided, and affected systems should verify installation status.]]></description>
       <pubDate>Tue, 22 Dec 2026 14:23:46 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121500">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Moderate Tar Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-moderate-tar-security-update-b0c164fe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-tar-security-update-b0c164fe</guid>
-      <description><![CDATA[Red Hat released a moderate-impact update for the tar utility on Enterprise Linux 10.0 Extended Update Support. The update addresses multiple security bugs, each with CVSS scores available via CVE references, but no active exploitation reported. Users should apply the tar patch immediately to mitigate potential privilege escalation or denial-of-service risks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:19:44 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121516">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Trellix security advisory (AV26-1293)</title>
-      <link>https://secubuzz.com/news/trellix-security-advisory-av26-1293-8aeb3812</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trellix-security-advisory-av26-1293-8aeb3812</guid>
-      <description><![CDATA[Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:16:57 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cyberattack Halts Russian Pharmacy Chains</title>
-      <link>https://secubuzz.com/news/cyberattack-halts-russian-pharmacy-chains-beb6c1fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cyberattack-halts-russian-pharmacy-chains-beb6c1fd</guid>
-      <description><![CDATA[A suspected cyberattack halted operations at Russian pharmacy chains, preventing customers in Moscow and St. Petersburg from purchasing medications or ordering online. The incident disrupted supply chains and exposed the chains' reliance on digital ordering systems, though no data breach has been confirmed. Pharmacy operators should conduct forensic investigations, patch vulnerable systems, and reinforce network segmentation to mitigate future disruptions.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:15:00 GMT</pubDate>
-      <source url="https://therecord.media/russia-pharmacies-cyberattack-outage">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</title>
-      <link>https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</guid>
-      <description><![CDATA[India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:13:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AU10TIX Breach Exposes Coinbase ID Data</title>
-      <link>https://secubuzz.com/news/au10tix-breach-exposes-coinbase-id-data-62699d0a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/au10tix-breach-exposes-coinbase-id-data-62699d0a</guid>
-      <description><![CDATA[A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers. The incident compromised personal identification information, including government IDs and biometric data, potentially enabling identity fraud against millions of users. Coinbase and AU10TIX have notified affected customers and are investigating; users should monitor accounts and consider credit monitoring services.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:57:23 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat libtalloc Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-libtalloc-security-update-b613c70b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-libtalloc-security-update-b613c70b</guid>
-      <description><![CDATA[Red Hat released a security update for libtalloc in RHEL 10.2 EUS. The patch fixes memory corruption flaws that could let local attackers gain elevated privileges, though no public exploits exist to mitigate potential privilege escalation. Red Hat advises applying the update immediately and updating all affected systems to the latest libtalloc release.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:52:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121481">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

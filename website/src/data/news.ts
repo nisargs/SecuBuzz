@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f",
+    "title": "Hackers Breach Dicker Data Microsoft CSP Environments",
+    "summary": "Hackers breached Dicker Data’s Microsoft Cloud Solution Provider management environments, accessing several tenant accounts. The breach stemmed from misconfigured CSP access controls, enabling attackers to enumerate tenant data without a public exploit or CVE. Dicker Data notified affected tenants and is investigating; Microsoft advises tightening CSP authentication and applying the latest security patches.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "publishedAt": "2026-12-22T21:25:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-breach-dicker-data-microsoft-csp-environme",
+      "article-37df9e5f",
+      "37df9e5f",
+      "hackers-breach-dicker-data-microsoft-csp-environme-476dad",
+      "hackers-breach-dicker-data-microsoft-csp-environments"
+    ]
+  },
+  {
+    "slug": "cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f",
+    "title": "Cloudflare Launches Autonomous WAF to Detect Pattern Attacks",
+    "summary": "Cloudflare introduced Autonomous WAF, a feature that monitors traffic patterns to detect attack campaigns. The system uses AI agents to probe applications with seemingly harmless requests, then analyzes traffic over minutes to spot anomalies. Available in closed beta, it will become an optional component of Cloudflare WAF, offering rule recommendations to block identified threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/autonomous-waf/",
+    "publishedAt": "2026-12-22T20:50:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-launches-autonomous-waf-to-detect-patte",
+      "article-8fb19e2f",
+      "8fb19e2f",
+      "cloudflare-launches-autonomous-waf-to-detect-patte-423c8f",
+      "cloudflare-launches-autonomous-waf-to-detect-pattern-attacks"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-gstreamer-security-update-21978037",
     "title": "Red Hat Issues Important GStreamer Security Update",
     "summary": "Red Hat released an important security update for GStreamer on Red Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities in GStreamer, each with a CVSS base score indicating significant risk, but no active exploitation has been reported. Users should apply the available patch immediately to mitigate potential exploitation of the identified flaws.",
@@ -65,6 +103,24 @@ export const news: NewsBrief[] = [
       "article-cff0e528",
       "cff0e528",
       "red-hat-issues-important-d-bus-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-gstreamer1-update-6191adb8",
+    "title": "Red Hat Issues Important Gstreamer1 Update",
+    "summary": "Red Hat released an important security update for gstreamer1 on RHEL 10.2 EUS. The update fixes multiple gstreamer1 vulnerabilities rated Important, though no CVE IDs are disclosed, and addresses potential remote code execution. Apply the gstreamer1 update promptly and confirm the latest package is installed to prevent exploitation and mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121895",
+    "publishedAt": "2026-12-22T19:59:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-gstreamer1-update",
+      "article-6191adb8",
+      "6191adb8",
+      "red-hat-issues-important-gstreamer1-update-2efd30"
     ]
   },
   {
@@ -138,6 +194,24 @@ export const news: NewsBrief[] = [
       "article-3528b3b6",
       "3528b3b6",
       "guitar-center-exposes-4-3m-payment-cards-171e68"
+    ]
+  },
+  {
+    "slug": "teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0",
+    "title": "Teen Operates AI-Built Darkweb Drug Marketplace",
+    "summary": "German police investigate a teenager suspected of running the Prime Market darkweb platform, which sells drugs and was built using AI agents. The platform uses automated AI agents to streamline listings and payments, potentially bypassing moderation and expanding illicit trade. Authorities are gathering evidence, monitoring traffic, and coordinating with law enforcement to shut down the site and prosecute the operator.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "publishedAt": "2026-12-22T18:50:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teen-operates-ai-built-darkweb-drug-marketplace",
+      "article-0ed138b0",
+      "0ed138b0",
+      "teen-operates-ai-built-darkweb-drug-marketplace-61c2ed"
     ]
   },
   {
@@ -341,6 +415,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308",
+    "title": "Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365",
+    "summary": "Researchers uncovered Demon Cookies, an adversary-in-the-middle phishing kit that bypasses MFA to compromise Microsoft 365 accounts. The kit intercepts authentication flows, captures credentials, and injects malicious payloads, granting attackers persistent access without MFA alerts. Security teams should enforce conditional access, monitor anomalous sign-ins, and deploy MFA-exclusion mitigations; Microsoft recommends applying the latest updates and enabling secure score.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "publishedAt": "2026-12-22T17:31:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "demon-cookies-phishing-kit-bypasses-mfa-for-micros",
+      "article-b7cb0308",
+      "b7cb0308",
+      "demon-cookies-phishing-kit-bypasses-mfa-for-micros-19d707",
+      "demon-cookies-phishing-kit-bypasses-mfa-for-microsoft-365"
+    ]
+  },
+  {
     "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
     "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
     "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
@@ -374,6 +467,24 @@ export const news: NewsBrief[] = [
       "article-d95ad0b5",
       "d95ad0b5",
       "imagemagick-update-released-for-rhel7-els-2efd24"
+    ]
+  },
+  {
+    "slug": "at-t-settles-two-breaches-pays-59m-12632fd8",
+    "title": "AT&T Settles Two Breaches, Pays $59M",
+    "summary": "AT&T faced two separate data breaches exposing millions of customers, prompting 43 state attorneys general to file claims. The breaches revealed inadequate data protection controls, leading to a $59 million settlement and mandates to overhaul data security, vendor management, and incident disclosure. AT&T must implement new security protocols and reporting procedures to comply with the settlement.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/att-59-million-settlement/",
+    "publishedAt": "2026-12-22T16:44:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "at-t-settles-two-breaches-pays-59m",
+      "article-12632fd8",
+      "12632fd8",
+      "at-t-settles-two-breaches-pays-59m-33505a"
     ]
   },
   {
@@ -1482,6 +1593,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-nss-security-update-b5e20b63",
+    "title": "Red Hat Releases NSS Security Update",
+    "summary": "Red Hat released a security update for the NSS library, correcting bugs that could lead to security weaknesses. The update addresses internal flaws in NSS's cryptographic handling, though no CVE is listed and no exploitation evidence is reported. Users should apply the latest NSS package to mitigate potential risks; no additional workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121439",
+    "publishedAt": "2026-12-22T11:04:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-nss-security-update",
+      "article-b5e20b63",
+      "b5e20b63",
+      "red-hat-releases-nss-security-update-2efd20"
+    ]
+  },
+  {
     "slug": "top-10-enterprise-wafs-for-2027-e7ec99dc",
     "title": "Top 10 Enterprise WAFs for 2027",
     "summary": "The article surveys the leading enterprise web application firewalls for 2027, noting their integration with broader WAAP capabilities. It evaluates each vendor on latency impact, coverage of OWASP Top 10, credential stuffing mitigation, and API abuse protection. The ranking guides security teams in selecting solutions that balance performance and comprehensive threat defense.",
@@ -2125,6 +2254,24 @@ export const news: NewsBrief[] = [
       "article-7aa4c42b",
       "7aa4c42b",
       "google-messages-zero-click-rcs-code-execution-flaw-1a0770"
+    ]
+  },
+  {
+    "slug": "scam-funds-flow-from-fake-ads-to-russian-spy-ring-2256f60f",
+    "title": "Scam Funds Flow from Fake Ads to Russian Spy Ring",
+    "summary": "An analysis tracks cybercrime scam proceeds from counterfeit JB Hi-Fi ads and a $30 robot puppy scheme to a Russian spy ring. The study reveals cross-border money laundering through shell accounts and offshore intermediaries, demonstrating how fraud revenue fuels espionage operations. Security teams should monitor suspicious financial flows and coordinate with law enforcement to disrupt these laundering channels.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
+    "publishedAt": "2026-12-22T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scam-funds-flow-from-fake-ads-to-russian-spy-ring",
+      "article-2256f60f",
+      "2256f60f",
+      "scam-funds-flow-from-fake-ads-to-russian-spy-ring-7fabe7"
     ]
   },
   {
@@ -9186,202 +9333,6 @@ export const news: NewsBrief[] = [
       "article-4f879aba",
       "4f879aba",
       "chrome-dom-use-after-free-cve-2026-153202-fixed-1fb307"
-    ]
-  },
-  {
-    "slug": "adding-custom-codeql-queries-to-code-scanning-8044a967",
-    "title": "Adding Custom CodeQL Queries to Code Scanning",
-    "summary": "GitHub provides instructions for configuring advanced settings to incorporate custom CodeQL queries into its code scanning workflow. The guide covers selecting query packs, modifying query parameters, and validating results to enhance security analysis coverage. Developers should follow the steps to extend scanning capabilities, ensuring custom queries are properly integrated and maintained.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adding-custom-codeql-queries-to-code-scanning",
-      "article-8044a967",
-      "8044a967",
-      "adding-custom-codeql-queries-to-code-scanning-3156b1"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-51d0e8e2",
-    "title": "RHSA-2026:118765: Critical: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
-    "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118765",
-    "publishedAt": "2026-12-18T15:45:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553",
-      "article-51d0e8e2",
-      "51d0e8e2",
-      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-2ef243",
-      "rhsa-2026-118765-critical-kpatch-patch-4-18-0-553-109-1-kpat"
-    ]
-  },
-  {
-    "slug": "hmrc-breach-exposes-8-5-million-taxpayers-via-cve-90ca1e5a",
-    "title": "HMRC Breach Exposes 8.5 Million Taxpayers via CVE-2017-10271",
-    "summary": "In 2023, HM Revenue and Customs suffered a data breach that exposed personal information of about 8.5 million taxpayers. Attackers exploited the unpatched Oracle WebLogic vulnerability CVE-2017-10271, compromising names, addresses, and tax records without causing financial loss. HMRC applied the official patch and is conducting a comprehensive security review to prevent future exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "publishedAt": "2026-12-18T15:22:00.000Z",
-    "cves": [
-      "CVE-2017-10271"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
-      }
-    ],
-    "aliases": [
-      "hmrc-breach-exposes-8-5-million-taxpayers-via-cve",
-      "article-90ca1e5a",
-      "90ca1e5a",
-      "hmrc-breach-exposes-8-5-million-taxpayers-via-cve-440d99",
-      "hmrc-breach-exposes-8-5-million-taxpayers-via-cve-2017-10271"
-    ]
-  },
-  {
-    "slug": "polish-energy-firms-face-cyberattacks-and-data-bre-fbd963e3",
-    "title": "Polish Energy Firms Face Cyberattacks and Data Breach",
-    "summary": "Polish energy giants Orlen and Tauron reported cyber incidents, with Orlen experiencing a disruptive attack and Tauron investigating a data breach. The attacks likely targeted operational infrastructure and potentially compromised sensitive data, though specific details and affected systems remain unconfirmed. Both companies are conducting forensic investigations and are expected to apply patches and strengthen security controls to mitigate further risk.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-    "publishedAt": "2026-12-18T15:21:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-energy-firms-face-cyberattacks-and-data-bre",
-      "article-fbd963e3",
-      "fbd963e3",
-      "polish-energy-firms-face-cyberattacks-and-data-bre-8f8eb9",
-      "polish-energy-firms-face-cyberattacks-and-data-breach"
-    ]
-  },
-  {
-    "slug": "booking-com-identity-provider-breach-exposes-passp-1d214aca",
-    "title": "Booking.com Identity Provider Breach Exposes Passport Photos",
-    "summary": "A breach at an identity verification provider used by Booking.com exposed customers’ identity documents and photos. The incident involved unauthorized database access, potentially leaking passport and ID images, but no credential theft or financial data compromise was reported. Booking.com and the provider should conduct forensic analysis, notify affected users, and enforce stricter access controls and encryption for stored documents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
-    "publishedAt": "2026-12-18T15:02:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "booking-com-identity-provider-breach-exposes-passp",
-      "article-1d214aca",
-      "1d214aca",
-      "booking-com-identity-provider-breach-exposes-passp-382863",
-      "booking-com-identity-provider-breach-exposes-passport-photos"
-    ]
-  },
-  {
-    "slug": "com-affiliated-attackers-hijack-identities-for-clo-d78ab052",
-    "title": "Com-Affiliated Attackers Hijack Identities for Cloud Lateral Extortion",
-    "summary": "Unit 42 reports that Com-affiliated attackers are exploiting compromised enterprise identities to move laterally within cloud environments and demand ransom. The operation uses stolen credentials, cloud IAM misconfigurations, and privileged access to exfiltrate data or lock services, enabling extortion without encryption. Defenders should enforce least-privilege IAM, monitor anomalous identity activity, and enable multi-factor authentication to detect and block lateral movements.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-    "publishedAt": "2026-12-18T15:00:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "com-affiliated-attackers-hijack-identities-for-clo",
-      "article-d78ab052",
-      "d78ab052",
-      "com-affiliated-attackers-hijack-identities-for-clo-19fd06",
-      "com-affiliated-attackers-hijack-identities-for-cloud-lateral"
-    ]
-  },
-  {
-    "slug": "chatbots-pose-policy-and-regulatory-risks-361251e4",
-    "title": "Chatbots Pose Policy and Regulatory Risks",
-    "summary": "AI chatbots can violate company policies, disclose sensitive data, and trigger regulatory risks in enterprise environments. The root cause is insufficient guardrails and automated security testing in production, leading to policy breaches and data leaks. Organizations should implement continuous guardrails and automated testing by security teams to mitigate these risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-    "publishedAt": "2026-12-18T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chatbots-pose-policy-and-regulatory-risks",
-      "article-361251e4",
-      "361251e4",
-      "chatbots-pose-policy-and-regulatory-risks-7ee875"
-    ]
-  },
-  {
-    "slug": "chrome-history-validation-flaw-cve-2026-153288-pat-94fc5b46",
-    "title": "Chrome History Validation Flaw CVE-2026-153288 Patches",
-    "summary": "CVE-2026-153288 in Chrome’s History component permits improper state validation, allowing attackers to alter browser history. The medium-severity flaw does not enable remote code execution but could aid phishing or credential theft through history manipulation. Microsoft Edge automatically applies the Chromium patch; users should update to the latest release to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
-    "publishedAt": "2026-12-18T15:00:00.000Z",
-    "cves": [
-      "CVE-2026-153288"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-history-validation-flaw-cve-2026-153288-pat",
-      "article-94fc5b46",
-      "94fc5b46",
-      "chrome-history-validation-flaw-cve-2026-153288-pat-1fb307",
-      "chrome-history-validation-flaw-cve-2026-153288-patches"
-    ]
-  },
-  {
-    "slug": "ownership-time-metric-delays-risk-reduction-2b99dd82",
-    "title": "Ownership Time Metric Delays Risk Reduction",
-    "summary": "An article discusses how lack of reporting time to ownership delays risk reduction across teams. The piece emphasizes building a metric to track ownership time, enabling clearer accountability. It recommends that organizations implement processes to capture, analyze, and act on ownership timelines, thereby accelerating risk mitigation and reducing delays across projects.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-    "publishedAt": "2026-12-18T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ownership-time-metric-delays-risk-reduction",
-      "article-2b99dd82",
-      "2b99dd82",
-      "ownership-time-metric-delays-risk-reduction-2b6ef0"
-    ]
-  },
-  {
-    "slug": "hackers-target-ai-gateways-to-steal-openai-api-key-4aa32011",
-    "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-    "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-gateways/",
-    "publishedAt": "2026-12-18T14:57:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-target-ai-gateways-to-steal-openai-api-key",
-      "article-4aa32011",
-      "4aa32011",
-      "hackers-target-ai-gateways-to-steal-openai-api-key-4eadf1",
-      "hackers-target-ai-gateways-to-steal-openai-api-keys-and-aws-"
     ]
   }
 ];
