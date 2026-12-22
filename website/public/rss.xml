@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:47:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:45:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>USPS Confirms Data Theft by The Cabal</title>
+      <link>https://secubuzz.com/news/usps-confirms-data-theft-by-the-cabal-b6f11139</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usps-confirms-data-theft-by-the-cabal-b6f11139</guid>
+      <description><![CDATA[The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data. The breach involved unauthorized access to sensitive personal and financial information, potentially exposing millions to identity theft. USPS is investigating and has notified affected parties, while the group demands payment for the stolen data.]]></description>
+      <pubDate>Tue, 22 Dec 2026 15:36:47 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>USPS Reports Cyberattack Detected on Servers</title>
+      <link>https://secubuzz.com/news/usps-reports-cyberattack-detected-on-servers-dbc3b604</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usps-reports-cyberattack-detected-on-servers-dbc3b604</guid>
+      <description><![CDATA[The United States Postal Service identified suspicious activity on its servers, indicating a cyberattack had occurred. USPS stated it investigated, contained, and remediated the activity, but no data exfiltration or system compromise was reported. The incident underscores the importance of continuous monitoring and rapid incident response for critical infrastructure ongoing.]]></description>
+      <pubDate>Tue, 22 Dec 2026 15:30:00 GMT</pubDate>
+      <source url="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases awscli2 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</guid>
+      <description><![CDATA[Red Hat has issued an important security update for awscli2 on Red Enterprise Linux 10.0 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score available via the referenced CVE links, but no active exploitation is reported. Users should apply the awscli2 update promptly to mitigate potential risks and maintain compliance with Red Hat's security guidance.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:46:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121562">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu Kernel Patch Addresses Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f</guid>
+      <description><![CDATA[Ubuntu Linux kernel (NVIDIA BaseOS) includes multiple vulnerabilities in subsystems such as USB Gadget, memory management, and several architectures. These flaws could allow attackers to compromise the system, though no active exploitation has been reported and CVSS scores are unspecified. Ubuntu has issued a kernel update that patches all affected subsystems; users should apply the update promptly.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:44:19 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9892-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SecurityWeek: Evaluating Vulnerability Impact Costs</title>
+      <link>https://secubuzz.com/news/securityweek-evaluating-vulnerability-impact-costs-f115bd41</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/securityweek-evaluating-vulnerability-impact-costs-f115bd41</guid>
+      <description><![CDATA[SecurityWeek's post 'Game Over: Continue?' discusses the rising cost of determining which discovered vulnerabilities pose real risk. The article notes that while vulnerability discovery is inexpensive, evaluating impact and prioritization remains expensive. It calls for better risk assessment frameworks to focus resources on high-impact bugs and effectively streamline patch prioritization.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/game-over-continue/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:121517: Moderate: kbd security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-121517-moderate-kbd-security-update-6c5d2bde</link>
@@ -15,6 +60,15 @@
       <pubDate>Tue, 22 Dec 2026 14:29:27 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121517">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Advises Patch for CVE-2026-145459 Exploitation</title>
+      <link>https://secubuzz.com/news/apple-advises-patch-for-cve-2026-145459-exploitati-c49dd528</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-advises-patch-for-cve-2026-145459-exploitati-c49dd528</guid>
+      <description><![CDATA[Apple disclosed that CVE-2026-145459, affecting iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, HomeView, and HomePod, is actively exploited in the wild. The advisory does not specify a CVSS score but warns that the flaw could lead to system compromise. Apple urges users and administrators to apply the latest updates promptly, following guidance from the Canadian Centre for Cyber Security.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:23:57 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Releases GStreamer1 Security Update</title>
@@ -26,12 +80,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Moderate Tar Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-tar-security-update-b0c164fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-tar-security-update-b0c164fe</guid>
+      <description><![CDATA[Red Hat released a moderate-impact update for the tar utility on Enterprise Linux 10.0 Extended Update Support. The update addresses multiple security bugs, each with CVSS scores available via CVE references, but no active exploitation reported. Users should apply the tar patch immediately to mitigate potential privilege escalation or denial-of-service risks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:19:44 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121516">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Trellix security advisory (AV26-1293)</title>
       <link>https://secubuzz.com/news/trellix-security-advisory-av26-1293-8aeb3812</link>
       <guid isPermaLink="true">https://secubuzz.com/news/trellix-security-advisory-av26-1293-8aeb3812</guid>
       <description><![CDATA[Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.]]></description>
       <pubDate>Tue, 22 Dec 2026 14:16:57 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</title>
+      <link>https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</guid>
+      <description><![CDATA[India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:13:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -260,6 +332,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Ubuntu PHP Update Fixes Multiple CVEs</title>
+      <link>https://secubuzz.com/news/ubuntu-php-update-fixes-multiple-cves-8d708e0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-php-update-fixes-multiple-cves-8d708e0c</guid>
+      <description><![CDATA[Ubuntu Security Notices USN-9888-2 addresses three PHP vulnerabilities affecting Ubuntu 14.04 through 20.04 LTS. CVE-2024-8928 allows disk-space exhaustion via CGI/FPM/SAPIs, CVE-2026-128988 enables arbitrary command execution by mishandling multibyte characters, and CVE-2026-150387 permits XSS through unsanitized status page values. All affected releases should install the PHP update immediately to prevent denial-of-service, remote code execution, and cross-site scripting attacks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 11:09:11 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9888-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Top Ten WAFs for Small Businesses in 2027</title>
       <link>https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</link>
       <guid isPermaLink="true">https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</guid>
@@ -375,87 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 09:38:47 GMT</pubDate>
       <source url="https://cybersecuritynews.com/cyberstrikeai-linked-hackers/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts</title>
-      <link>https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</guid>
-      <description><![CDATA[Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:38:23 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Kernel update for RHEL 7 ELS</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-7-els-b182ef41</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-7-els-b182ef41</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 7 Extended Lifecycle Support, addressing vulnerabilities that could allow privilege escalation or denial of service. The update contains fixes with CVSS base scores ranging from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and review the CVE links for detailed impact information.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:32:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121394">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Security Update for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:06:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121391">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>US Charges ShinyHunters Members for BreachForums</title>
-      <link>https://secubuzz.com/news/us-charges-shinyhunters-members-for-breachforums-f38daf07</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-charges-shinyhunters-members-for-breachforums-f38daf07</guid>
-      <description><![CDATA[The U.S. Department of Justice filed charges against two French nationals for operating the BreachForums cybercrime forum. The indictment alleges the defendants coordinated extortion campaigns, managed forum operations, and facilitated the distribution of stolen credentials and ransomware tools. The case underscores ongoing efforts to dismantle transnational cybercrime networks and highlights the legal accountability of forum operators.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PyMilvus SDK harvests credentials on import</title>
-      <link>https://secubuzz.com/news/pymilvus-sdk-harvests-credentials-on-import-1a778918</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pymilvus-sdk-harvests-credentials-on-import-1a778918</guid>
-      <description><![CDATA[A malicious PyMilvus SDK release injects code that harvests credentials and environment variables during import for Milvus vector database users. The package exploits the import mechanism, letting attackers exfiltrate secrets without user interaction and potentially compromise cloud or AI environments. Verify package integrity, use signed releases, and update to the latest official PyMilvus version to mitigate credential theft.]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:57:00 GMT</pubDate>
-      <source url="https://socket.dev/blog/pymilvus-compromise">Socket.dev</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues libtalloc Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-libtalloc-security-update-811296b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libtalloc-security-update-811296b5</guid>
-      <description><![CDATA[Red Hat released a libtalloc security update for Red Enterprise Linux 9, addressing multiple memory-corruption vulnerabilities. Each fix corresponds to a CVE-linked flaw with a documented CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch via the standard RHEL package repositories to mitigate the identified weaknesses.]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:54:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121381">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenWrt Fixes 13-Year-Old Root Access Web Flaw</title>
-      <link>https://secubuzz.com/news/openwrt-fixes-13-year-old-root-access-web-flaw-f68338f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openwrt-fixes-13-year-old-root-access-web-flaw-f68338f4</guid>
-      <description><![CDATA[OpenWrt released version 25.12.7 to patch a flaw in uhttpd that allowed unauthenticated users to execute commands as root via the router’s web interface. The vulnerability bypassed firewall restrictions, enabling remote code execution without login and posing a high-severity risk to all OpenWrt devices. OpenWrt recommends installing the 25.12.7 update immediately; no additional workarounds are required beyond the patch.]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:51:20 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Android Updates Rolled Out Biweekly After Process Refinement</title>
-      <link>https://secubuzz.com/news/android-updates-rolled-out-biweekly-after-process-1dc3bb6f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-updates-rolled-out-biweekly-after-process-1dc3bb6f</guid>
-      <description><![CDATA[Malwarebytes Labs refined its Android update pipeline, enabling biweekly releases after resolving onboarding screen issues. The update cadence improvement stems from automated testing and streamlined deployment, reducing manual intervention and mitigating potential regression risks. Security teams should monitor release notes for configuration changes and validate compatibility across device variants globally.]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:49:55 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel-RT Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-a63e1aa5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-a63e1aa5</guid>
-      <description><![CDATA[Red Hat released a kernel-rt security update for Red Enterprise Linux 7 Extended Lifecycle Support, addressing multiple kernel vulnerabilities. The update contains fixes for several CVE-linked flaws, each with a CVSS base score documented in the references, but no active exploitation has been reported. Red Hat recommends applying the patch; the update is available through the standard RHEL package repositories.]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:46:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121396">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

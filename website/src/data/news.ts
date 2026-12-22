@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "usps-confirms-data-theft-by-the-cabal-b6f11139",
+    "title": "USPS Confirms Data Theft by The Cabal",
+    "summary": "The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data. The breach involved unauthorized access to sensitive personal and financial information, potentially exposing millions to identity theft. USPS is investigating and has notified affected parties, while the group demands payment for the stolen data.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "publishedAt": "2026-12-22T15:36:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usps-confirms-data-theft-by-the-cabal",
+      "article-b6f11139",
+      "b6f11139",
+      "usps-confirms-data-theft-by-the-cabal-486a00"
+    ]
+  },
+  {
+    "slug": "usps-reports-cyberattack-detected-on-servers-dbc3b604",
+    "title": "USPS Reports Cyberattack Detected on Servers",
+    "summary": "The United States Postal Service identified suspicious activity on its servers, indicating a cyberattack had occurred. USPS stated it investigated, contained, and remediated the activity, but no data exfiltration or system compromise was reported. The incident underscores the importance of continuous monitoring and rapid incident response for critical infrastructure ongoing.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+    "publishedAt": "2026-12-22T15:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usps-reports-cyberattack-detected-on-servers",
+      "article-dbc3b604",
+      "dbc3b604",
+      "usps-reports-cyberattack-detected-on-servers-74c982"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-awscli2-security-update-88c7989d",
+    "title": "Red Hat Releases awscli2 Security Update",
+    "summary": "Red Hat has issued an important security update for awscli2 on Red Enterprise Linux 10.0 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score available via the referenced CVE links, but no active exploitation is reported. Users should apply the awscli2 update promptly to mitigate potential risks and maintain compliance with Red Hat's security guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121562",
+    "publishedAt": "2026-12-22T14:46:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-awscli2-security-update",
+      "article-88c7989d",
+      "88c7989d",
+      "red-hat-releases-awscli2-security-update-2efd24"
+    ]
+  },
+  {
+    "slug": "ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f",
+    "title": "Ubuntu Kernel Patch Addresses Multiple Vulnerabilities",
+    "summary": "Ubuntu Linux kernel (NVIDIA BaseOS) includes multiple vulnerabilities in subsystems such as USB Gadget, memory management, and several architectures. These flaws could allow attackers to compromise the system, though no active exploitation has been reported and CVSS scores are unspecified. Ubuntu has issued a kernel update that patches all affected subsystems; users should apply the update promptly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9892-1",
+    "publishedAt": "2026-12-22T14:44:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-kernel-patch-addresses-multiple-vulnerabili",
+      "article-2ed8109f",
+      "2ed8109f",
+      "ubuntu-kernel-patch-addresses-multiple-vulnerabili-7e14e0",
+      "ubuntu-kernel-patch-addresses-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "securityweek-evaluating-vulnerability-impact-costs-f115bd41",
+    "title": "SecurityWeek: Evaluating Vulnerability Impact Costs",
+    "summary": "SecurityWeek's post 'Game Over: Continue?' discusses the rising cost of determining which discovered vulnerabilities pose real risk. The article notes that while vulnerability discovery is inexpensive, evaluating impact and prioritization remains expensive. It calls for better risk assessment frameworks to focus resources on high-impact bugs and effectively streamline patch prioritization.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/game-over-continue/",
+    "publishedAt": "2026-12-22T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "securityweek-evaluating-vulnerability-impact-costs",
+      "article-f115bd41",
+      "f115bd41",
+      "securityweek-evaluating-vulnerability-impact-costs-1023b2"
+    ]
+  },
+  {
     "slug": "rhsa-2026-121517-moderate-kbd-security-update-6c5d2bde",
     "title": "RHSA-2026:121517: Moderate: kbd security update",
     "summary": "An update for kbd is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -26,6 +117,27 @@ export const news: NewsBrief[] = [
       "article-6c5d2bde",
       "6c5d2bde",
       "rhsa-2026-121517-moderate-kbd-security-update-2efd24"
+    ]
+  },
+  {
+    "slug": "apple-advises-patch-for-cve-2026-145459-exploitati-c49dd528",
+    "title": "Apple Advises Patch for CVE-2026-145459 Exploitation",
+    "summary": "Apple disclosed that CVE-2026-145459, affecting iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, HomeView, and HomePod, is actively exploited in the wild. The advisory does not specify a CVSS score but warns that the flaw could lead to system compromise. Apple urges users and administrators to apply the latest updates promptly, following guidance from the Canadian Centre for Cyber Security.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+    "publishedAt": "2026-12-22T14:23:57.000Z",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-advises-patch-for-cve-2026-145459-exploitati",
+      "article-c49dd528",
+      "c49dd528",
+      "apple-advises-patch-for-cve-2026-145459-exploitati-337e94",
+      "apple-advises-patch-for-cve-2026-145459-exploitation"
     ]
   },
   {
@@ -47,6 +159,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-moderate-tar-security-update-b0c164fe",
+    "title": "Red Hat Issues Moderate Tar Security Update",
+    "summary": "Red Hat released a moderate-impact update for the tar utility on Enterprise Linux 10.0 Extended Update Support. The update addresses multiple security bugs, each with CVSS scores available via CVE references, but no active exploitation reported. Users should apply the tar patch immediately to mitigate potential privilege escalation or denial-of-service risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121516",
+    "publishedAt": "2026-12-22T14:19:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-tar-security-update",
+      "article-b0c164fe",
+      "b0c164fe",
+      "red-hat-issues-moderate-tar-security-update-2efd24"
+    ]
+  },
+  {
     "slug": "trellix-security-advisory-av26-1293-8aeb3812",
     "title": "Trellix security advisory (AV26-1293)",
     "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.",
@@ -62,6 +192,25 @@ export const news: NewsBrief[] = [
       "article-8aeb3812",
       "8aeb3812",
       "trellix-security-advisory-av26-1293-2474e3"
+    ]
+  },
+  {
+    "slug": "indian-govt-warns-iphone-users-to-update-your-devi-3b402f56",
+    "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+    "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+    "publishedAt": "2026-12-22T14:13:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "indian-govt-warns-iphone-users-to-update-your-devi",
+      "article-3b402f56",
+      "3b402f56",
+      "indian-govt-warns-iphone-users-to-update-your-devi-458978",
+      "indian-govt-warns-iphone-users-to-update-your-devices-now-fo"
     ]
   },
   {
@@ -526,6 +675,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-php-update-fixes-multiple-cves-8d708e0c",
+    "title": "Ubuntu PHP Update Fixes Multiple CVEs",
+    "summary": "Ubuntu Security Notices USN-9888-2 addresses three PHP vulnerabilities affecting Ubuntu 14.04 through 20.04 LTS. CVE-2024-8928 allows disk-space exhaustion via CGI/FPM/SAPIs, CVE-2026-128988 enables arbitrary command execution by mishandling multibyte characters, and CVE-2026-150387 permits XSS through unsanitized status page values. All affected releases should install the PHP update immediately to prevent denial-of-service, remote code execution, and cross-site scripting attacks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-2",
+    "publishedAt": "2026-12-22T11:09:11.000Z",
+    "cves": [
+      "CVE-2024-8928",
+      "CVE-2026-128988",
+      "CVE-2026-150387"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-php-update-fixes-multiple-cves",
+      "article-8d708e0c",
+      "8d708e0c",
+      "ubuntu-php-update-fixes-multiple-cves-7e153e"
+    ]
+  },
+  {
     "slug": "top-ten-wafs-for-small-businesses-in-2027-2f518755",
     "title": "Top Ten WAFs for Small Businesses in 2027",
     "summary": "The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.",
@@ -891,6 +1062,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121384-important-gstreamer1-security-upd-7b63d0ed",
+    "title": "RHSA-2026:121384: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121384",
+    "publishedAt": "2026-12-22T08:50:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121384-important-gstreamer1-security-upd",
+      "article-7b63d0ed",
+      "7b63d0ed",
+      "rhsa-2026-121384-important-gstreamer1-security-upd-2efd1d",
+      "rhsa-2026-121384-important-gstreamer1-security-update"
+    ]
+  },
+  {
     "slug": "android-updates-rolled-out-biweekly-after-process-1dc3bb6f",
     "title": "Android Updates Rolled Out Biweekly After Process Refinement",
     "summary": "Malwarebytes Labs refined its Android update pipeline, enabling biweekly releases after resolving onboarding screen issues. The update cadence improvement stems from automated testing and streamlined deployment, reducing manual intervention and mitigating potential regression risks. Security teams should monitor release notes for configuration changes and validate compatibility across device variants globally.",
@@ -1111,6 +1301,25 @@ export const news: NewsBrief[] = [
       "article-b6fcd29b",
       "b6fcd29b",
       "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-2efd1c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121334-important-tigervnc-security-updat-d2993f87",
+    "title": "RHSA-2026:121334: Important: tigervnc security update",
+    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121334",
+    "publishedAt": "2026-12-22T06:52:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121334-important-tigervnc-security-updat",
+      "article-d2993f87",
+      "d2993f87",
+      "rhsa-2026-121334-important-tigervnc-security-updat-2efd1c",
+      "rhsa-2026-121334-important-tigervnc-security-update"
     ]
   },
   {
@@ -9199,192 +9408,6 @@ export const news: NewsBrief[] = [
       "67c3e660",
       "1password-breach-tied-to-fake-job-interview-malwar-7cd933",
       "1password-breach-tied-to-fake-job-interview-malware"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-9-8-eus-0c5428a4",
-    "title": "Red Hat kernel update for RHEL 9.8 EUS",
-    "summary": "Red Hat released a kernel update for RHEL 9.8 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118674",
-    "publishedAt": "2026-12-18T08:00:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-9-8-eus",
-      "article-0c5428a4",
-      "0c5428a4",
-      "red-hat-kernel-update-for-rhel-9-8-eus-2ef23f"
-    ]
-  },
-  {
-    "slug": "linux-ip-stack-race-condition-via-rss-and-fragment-07572ef1",
-    "title": "Linux IP Stack Race Condition via RSS and Fragmentation",
-    "summary": "Linux kernel TCP stack race condition CVE-2026-98432 can be triggered by concurrent packets of a single connection. The flaw occurs when Receive-Side Scaling and IP fragmentation overlap, potentially leading to inconsistent state updates and memory corruption, though no exploit is known. Kernel maintainers advise applying the latest stable release or backporting the patch to mitigate the concurrency issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Google Project Zero",
-    "sourceUrl": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-    "publishedAt": "2026-12-18T08:00:00.000Z",
-    "cves": [
-      "CVE-2026-98432"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-ip-stack-race-condition-via-rss-and-fragment",
-      "article-07572ef1",
-      "07572ef1",
-      "linux-ip-stack-race-condition-via-rss-and-fragment-e8d54c",
-      "linux-ip-stack-race-condition-via-rss-and-fragmentation"
-    ]
-  },
-  {
-    "slug": "broadcom-unveils-13-vmware-vulnerabilities-three-c-85542e50",
-    "title": "Broadcom Unveils 13 VMware Vulnerabilities, Three Critical Flaws",
-    "summary": "Broadcom disclosed 13 VMware vulnerabilities, including three critical flaws that let an attacker with administrator privileges inside a virtual machine execute code on the host. VMSA-2026-0012 lists the flaws affecting ESX, vCenter, Workstation, Fusion, and Remote Console with CVSS up to 9.3. Broadcom has issued patches for all affected products; administrators should apply them promptly and verify host isolation controls.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
-    "publishedAt": "2026-12-18T07:59:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "broadcom-unveils-13-vmware-vulnerabilities-three-c",
-      "article-85542e50",
-      "85542e50",
-      "broadcom-unveils-13-vmware-vulnerabilities-three-c-6fdd0a",
-      "broadcom-unveils-13-vmware-vulnerabilities-three-critical-fl"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-9-6-eus-43161405",
-    "title": "Red Hat kernel update for RHEL 9.6 EUS",
-    "summary": "Red Hat released a kernel update for RHEL 9.6 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118675",
-    "publishedAt": "2026-12-18T07:52:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-9-6-eus",
-      "article-43161405",
-      "43161405",
-      "red-hat-kernel-update-for-rhel-9-6-eus-2ef23f"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-10-0-eus-f927e3d9",
-    "title": "Red Hat kernel update for RHEL 10.0 EUS",
-    "summary": "Red Hat released a kernel update for RHEL 10.0 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch addresses multiple CVE-referenced bugs, each with a CVSS base score indicating medium-to-high impact, but no active exploitation has been observed. Red Hat advises applying the update immediately via yum/dnf to secure the kernel against the disclosed flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118673",
-    "publishedAt": "2026-12-18T07:48:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-10-0-eus",
-      "article-f927e3d9",
-      "f927e3d9",
-      "red-hat-kernel-update-for-rhel-10-0-eus-2ef23f"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-8-sap-7fea1555",
-    "title": "Red Hat Issues Kernel Update for RHEL 8.8 SAP",
-    "summary": "Red Hat released a kernel security update for RHEL 8.8 Update Services for SAP Solutions and Telecommunications, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could enable local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118678",
-    "publishedAt": "2026-12-18T07:05:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8-8-sap",
-      "article-7fea1555",
-      "7fea1555",
-      "red-hat-issues-kernel-update-for-rhel-8-8-sap-2ef23f"
-    ]
-  },
-  {
-    "slug": "red-helm-releases-php-update-for-rhel7-els-0e57422c",
-    "title": "Red Helm Releases PHP Update for RHEL7 ELS",
-    "summary": "Red Helm released a PHP security update for RHEL7 Extended Lifecycle Support, fixing multiple vulnerabilities that could enable remote code execution or privilege escalation. The advisory cites multiple CVEs with CVSS scores, but no single CVE ID is highlighted. Apply the patch immediately and restart PHP services per Red Helm guidance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118672",
-    "publishedAt": "2026-12-18T07:04:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-helm-releases-php-update-for-rhel7-els",
-      "article-0e57422c",
-      "0e57422c",
-      "red-helm-releases-php-update-for-rhel7-els-2ef23f"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-6-advanced-34bad842",
-    "title": "Red Hat Issues Kernel Update for RHEL 8.6 Advanced Support",
-    "summary": "Red Hat released a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing multiple vulnerabilities. The update mitigates undisclosed kernel flaws that could allow local privilege escalation or remote code execution, with CVSS scores available via referenced CVE links. Administrators should apply the latest kernel package immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118679",
-    "publishedAt": "2026-12-18T06:58:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8-6-advanced",
-      "article-34bad842",
-      "34bad842",
-      "red-hat-issues-kernel-update-for-rhel-8-6-advanced-2ef23f",
-      "red-hat-issues-kernel-update-for-rhel-8-6-advanced-support"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118680-important-kernel-security-update-06b6b5cb",
-    "title": "RHSA-2026:118680: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118680",
-    "publishedAt": "2026-12-18T06:57:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118680-important-kernel-security-update",
-      "article-06b6b5cb",
-      "06b6b5cb",
-      "rhsa-2026-118680-important-kernel-security-update-2ef23f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118677-important-kernel-rt-security-upda-db759d91",
-    "title": "RHSA-2026:118677: Important: kernel-rt security update",
-    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118677",
-    "publishedAt": "2026-12-18T06:48:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118677-important-kernel-rt-security-upda",
-      "article-db759d91",
-      "db759d91",
-      "rhsa-2026-118677-important-kernel-rt-security-upda-2ef23f",
-      "rhsa-2026-118677-important-kernel-rt-security-update"
     ]
   }
 ];

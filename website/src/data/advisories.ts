@@ -444,7 +444,7 @@ export const advisories: Advisory[] = [
     "severity": "High",
     "cwe": "CWE-863",
     "ransomware": false,
-    "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+    "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "references": [
       {
@@ -1255,7 +1255,7 @@ export const advisories: Advisory[] = [
     "cwe": "CWE-285",
     "ransomware": false,
     "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-    "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "references": [
       {
         "label": "NVD CVE entry",
@@ -5456,7 +5456,7 @@ export const advisories: Advisory[] = [
     "severity": "High",
     "cwe": "CWE-444",
     "ransomware": false,
-    "description": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
+    "description": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chained with CVE-2026-42271.",
     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "references": [
       {
@@ -8349,7 +8349,7 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2026-20122",
     "slug": "cve-2026-20122",
     "vendor": "Cisco",
-    "product": "Catalyst SD-WAN Manger",
+    "product": "Catalyst SD-WAN Manager",
     "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
     "dateAdded": "2026-04-20",
     "dueDate": "2026-04-23",
@@ -11551,7 +11551,7 @@ export const advisories: Advisory[] = [
     "slug": "cve-2025-54236",
     "vendor": "Adobe",
     "product": "Commerce and Magento",
-    "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+    "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
     "dateAdded": "2025-10-24",
     "dueDate": "2025-11-14",
     "severity": "High",
@@ -12800,14 +12800,14 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2025-8876",
     "slug": "cve-2025-8876",
     "vendor": "N-able",
-    "product": "N-Central",
-    "name": "N-able N-Central Command Injection Vulnerability",
+    "product": "N-central",
+    "name": "N-able N-central Command Injection Vulnerability",
     "dateAdded": "2025-08-13",
     "dueDate": "2025-08-20",
     "severity": "High",
     "cwe": "CWE-—",
     "ransomware": false,
-    "description": "N-able N-Central contains a command injection vulnerability via improper sanitization of user input.",
+    "description": "N-able N-central contains a command injection vulnerability via improper sanitization of user input.",
     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
     "references": [
       {
@@ -12825,14 +12825,14 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2025-8875",
     "slug": "cve-2025-8875",
     "vendor": "N-able",
-    "product": "N-Central",
-    "name": "N-able N-Central Insecure Deserialization Vulnerability",
+    "product": "N-central",
+    "name": "N-able N-central Insecure Deserialization Vulnerability",
     "dateAdded": "2025-08-13",
     "dueDate": "2025-08-20",
     "severity": "High",
     "cwe": "CWE-—",
     "ransomware": false,
-    "description": "N-able N-Central contains an insecure deserialization vulnerability that could lead to command execution.",
+    "description": "N-able N-central contains an insecure deserialization vulnerability that could lead to command execution.",
     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
     "references": [
       {
@@ -18401,7 +18401,7 @@ export const advisories: Advisory[] = [
     "slug": "cve-2014-0502",
     "vendor": "Adobe",
     "product": "Flash Player",
-    "name": "Adobe Flash Player Double Free Vulnerablity",
+    "name": "Adobe Flash Player Double Free Vulnerability",
     "dateAdded": "2024-09-17",
     "dueDate": "2024-10-08",
     "severity": "High",
@@ -18476,7 +18476,7 @@ export const advisories: Advisory[] = [
     "slug": "cve-2014-0497",
     "vendor": "Adobe",
     "product": "Flash Player",
-    "name": "Adobe Flash Player Integer Underflow Vulnerablity",
+    "name": "Adobe Flash Player Integer Underflow Vulnerability",
     "dateAdded": "2024-09-17",
     "dueDate": "2024-10-08",
     "severity": "High",
@@ -20651,7 +20651,7 @@ export const advisories: Advisory[] = [
     "slug": "cve-2021-36380",
     "vendor": "Sunhillo",
     "product": "SureLine",
-    "name": "Sunhillo SureLine OS Command Injection Vulnerablity",
+    "name": "Sunhillo SureLine OS Command Injection Vulnerability",
     "dateAdded": "2024-03-05",
     "dueDate": "2024-03-26",
     "severity": "High",
@@ -27132,7 +27132,7 @@ export const advisories: Advisory[] = [
     "severity": "High",
     "cwe": "CWE-189",
     "ransomware": false,
-    "description": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Explotation allows for privilege escalation.",
+    "description": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Exploitation allows for privilege escalation.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -29082,7 +29082,7 @@ export const advisories: Advisory[] = [
     "severity": "High",
     "cwe": "CWE-119",
     "ransomware": false,
-    "description": "Microsoft PowerPoint contains a buffer overflow vulnerability that alllows for remote code execution.",
+    "description": "Microsoft PowerPoint contains a buffer overflow vulnerability that allows for remote code execution.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -29857,7 +29857,7 @@ export const advisories: Advisory[] = [
     "severity": "High",
     "cwe": "CWE-264",
     "ransomware": false,
-    "description": "Microsoft Internet Explorer cotains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
+    "description": "Microsoft Internet Explorer contains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -33107,7 +33107,7 @@ export const advisories: Advisory[] = [
     "severity": "Critical",
     "cwe": "CWE-119",
     "ransomware": true,
-    "description": "The Microsoft JScript nd VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
+    "description": "The Microsoft JScript and VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -36525,7 +36525,7 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2017-6744",
     "slug": "cve-2017-6744",
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "name": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
     "dateAdded": "2022-03-03",
     "dueDate": "2022-03-24",
@@ -36950,7 +36950,7 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2017-12231",
     "slug": "cve-2017-12231",
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "name": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
     "dateAdded": "2022-03-03",
     "dueDate": "2022-03-24",
@@ -39025,14 +39025,14 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2021-20038",
     "slug": "cve-2021-20038",
     "vendor": "SonicWall",
-    "product": "SMA 100 Appliances",
-    "name": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+    "product": "SMA100 Appliances",
+    "name": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
     "dateAdded": "2022-01-28",
     "dueDate": "2022-02-11",
     "severity": "Critical",
     "cwe": "CWE-121",
     "ransomware": true,
-    "description": "SonicWall SMA 100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
+    "description": "SonicWall SMA100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -40457,7 +40457,7 @@ export const advisories: Advisory[] = [
     "severity": "Critical",
     "cwe": "CWE-918",
     "ransomware": true,
-    "description": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server choosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
+    "description": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server chosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -42550,14 +42550,14 @@ export const advisories: Advisory[] = [
     "cve": "CVE-2018-7600",
     "slug": "cve-2018-7600",
     "vendor": "Drupal",
-    "product": "Drupal Core",
-    "name": "Drupal Core Remote Code Execution Vulnerability",
+    "product": "Drupal core",
+    "name": "Drupal core Remote Code Execution Vulnerability",
     "dateAdded": "2021-11-03",
     "dueDate": "2022-05-03",
     "severity": "Critical",
     "cwe": "CWE-20",
     "ransomware": true,
-    "description": "Drupal Core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
+    "description": "Drupal core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
     "requiredAction": "Apply updates per vendor instructions.",
     "references": [
       {
@@ -43001,7 +43001,7 @@ export const advisories: Advisory[] = [
     "slug": "cve-2020-16013",
     "vendor": "Google",
     "product": "Chromium V8",
-    "name": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+    "name": "Google Chromium V8 Incorrect Implementation Vulnerability",
     "dateAdded": "2021-11-03",
     "dueDate": "2022-05-03",
     "severity": "High",
