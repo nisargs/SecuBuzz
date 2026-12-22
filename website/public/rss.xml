@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:47:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:03:52 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat releases tigervnc update for RHEL 9.6 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b</guid>
+      <description><![CDATA[Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:55:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121338">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat releases tigervnc update for RHEL 9.2 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3</guid>
+      <description><![CDATA[Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:51:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121335">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Tigervnc Update for RHEL 9.4</title>
       <link>https://secubuzz.com/news/red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[Red Hat released a security update for its MicroShift 4.19.59 build, addressing vulnerabilities in the container platform. The update patches multiple issues identified by Red Hat Product Security, each assigned a CVSS score. Users should download the updated packages and images from the Red Hat repository to mitigate the identified risks.]]></description>
       <pubDate>Mon, 21 Dec 2026 18:00:12 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:114144">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT</title>
-      <link>https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</guid>
-      <description><![CDATA[Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:56:57 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html">The Hacker News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Red Hat Issues .NET 10.0 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-net-10-0-security-update-0fdf2bc3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-net-10-0-security-update-0fdf2bc3</guid>
-      <description><![CDATA[Red Hat released a security update for .NET 10.0 on Red Hat Enterprise Linux 9.8 Extended Update Support, addressing identified vulnerabilities in the runtime. The advisory lists multiple CVSS scores for each issue, but does not publish explicit CVE identifiers in the text. Users should apply the update from the Red Hat repository to ensure the runtime remains secure.]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:40:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120649">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

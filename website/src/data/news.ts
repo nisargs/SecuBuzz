@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b",
+    "title": "Red Hat releases tigervnc update for RHEL 9.6 EUS",
+    "summary": "Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121338",
+    "publishedAt": "2026-12-22T06:55:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-tigervnc-update-for-rhel-9-6-eus",
+      "article-b6fcd29b",
+      "b6fcd29b",
+      "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-2efd1c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3",
+    "title": "Red Hat releases tigervnc update for RHEL 9.2 SAP",
+    "summary": "Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121335",
+    "publishedAt": "2026-12-22T06:51:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-tigervnc-update-for-rhel-9-2-sap",
+      "article-2e97def3",
+      "2e97def3",
+      "red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2efd1c"
+    ]
+  },
+  {
     "slug": "red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993",
     "title": "Red Hat Issues Tigervnc Update for RHEL 9.4",
     "summary": "Red Hat released a security update for Tigervnc on RHEL 9.4 Update Services for SAP Solutions. The update fixes vulnerabilities rated Important, with CVSS base scores linked via CVE references, potentially enabling remote code execution. Apply the latest Tigervnc package from the RHEL 9.4 repository to mitigate the identified weaknesses.",
@@ -1049,6 +1085,44 @@ export const news: NewsBrief[] = [
       "89aaf636",
       "cyberstrikeai-enables-rapid-agentic-intrusion-tech-7bdcd6",
       "cyberstrikeai-enables-rapid-agentic-intrusion-techniques"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-redis-update-for-rhel9-security-fla-2938b2a1",
+    "title": "Red Hat Issues Redis Update for RHEL9 Security Flaws",
+    "summary": "Red Hat released a redis update for Enterprise Linux 9, correcting multiple security defects that could permit unauthorized access or denial of service. The patch addresses vulnerabilities rated Important, with CVSS base scores ranging from 7.0 to 8.9, but no CVE IDs are specified.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120218",
+    "publishedAt": "2026-12-21T16:47:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-redis-update-for-rhel9-security-fla",
+      "article-2938b2a1",
+      "2938b2a1",
+      "red-hat-issues-redis-update-for-rhel9-security-fla-2efca4",
+      "red-hat-issues-redis-update-for-rhel9-security-flaws"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-valkey-update-for-rhel9-security-fl-c8cc6f8e",
+    "title": "Red Hat Issues Valkey Update for RHEL9 Security Flaws",
+    "summary": "Red Hat released a valkey update for Enterprise Linux 9, fixing multiple security flaws that could enable unauthorized access or denial of service. The update addresses vulnerabilities rated Important, with CVSS base scores between 7.0 and 8.9, though no specific CVE identifiers are listed.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120219",
+    "publishedAt": "2026-12-21T16:46:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-valkey-update-for-rhel9-security-fl",
+      "article-c8cc6f8e",
+      "c8cc6f8e",
+      "red-hat-issues-valkey-update-for-rhel9-security-fl-2efca4",
+      "red-hat-issues-valkey-update-for-rhel9-security-flaws"
     ]
   },
   {
@@ -9491,79 +9565,6 @@ export const news: NewsBrief[] = [
       "article-2366339a",
       "2366339a",
       "alberta-data-breach-exposes-five-million-residents-5f0ec6"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118125-important-php-7-4-security-update-3e35afad",
-    "title": "RHSA-2026:118125: Important: php:7.4 security update",
-    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118125",
-    "publishedAt": "2026-12-17T17:42:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118125-important-php-7-4-security-update",
-      "article-3e35afad",
-      "3e35afad",
-      "rhsa-2026-118125-important-php-7-4-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118122-important-php-8-2-security-update-9fa1398a",
-    "title": "RHSA-2026:118122: Important: php:8.2 security update",
-    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118122",
-    "publishedAt": "2026-12-17T17:41:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118122-important-php-8-2-security-update",
-      "article-9fa1398a",
-      "9fa1398a",
-      "rhsa-2026-118122-important-php-8-2-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "germany-sends-android-device-alerts-to-keenadu-mal-d7cff391",
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "publishedAt": "2026-12-17T17:32:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "germany-sends-android-device-alerts-to-keenadu-mal",
-      "article-d7cff391",
-      "d7cff391",
-      "germany-sends-android-device-alerts-to-keenadu-mal-77aa23",
-      "germany-sends-android-device-alerts-to-keenadu-malware-victi"
-    ]
-  },
-  {
-    "slug": "usn-9881-1-talloc-vulnerability-c2a76c37",
-    "title": "USN-9881-1: talloc vulnerability",
-    "summary": "Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested. An attacker could possibly use this issue to cause a program using talloc to crash, resulting in a denial of service, or possibly execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9881-1",
-    "publishedAt": "2026-12-17T17:10:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9881-1-talloc-vulnerability",
-      "article-c2a76c37",
-      "c2a76c37",
-      "usn-9881-1-talloc-vulnerability-7e1558"
     ]
   }
 ];
