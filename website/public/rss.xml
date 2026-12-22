@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:45:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:46:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
+      <link>https://secubuzz.com/news/vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b</guid>
+      <description><![CDATA[Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:32:08 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>UK PM Urges Faster AI Cyber Defense Response</title>
+      <link>https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</guid>
+      <description><![CDATA[Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
+      <source url="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Writing Assistance Use-After-Free CVE-2026-141751</title>
+      <link>https://secubuzz.com/news/chrome-writing-assistance-use-after-free-cve-2026-c44b798a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-writing-assistance-use-after-free-cve-2026-c44b798a</guid>
+      <description><![CDATA[A use-after-free flaw in Google Chrome's Writing Assistance feature allows attackers to trigger memory corruption via crafted input. The vulnerability, identified as CVE-2026-141751, could enable arbitrary code execution if exploited, though no public exploit is confirmed. Google has issued a patch; users should update Chrome to the latest release to mitigate the risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome Accessibility Use-After-Free CVE-2026-141823</title>
+      <link>https://secubuzz.com/news/chrome-accessibility-use-after-free-cve-2026-14182-e86eaf16</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-accessibility-use-after-free-cve-2026-14182-e86eaf16</guid>
+      <description><![CDATA[A use-after-free flaw in Google Chrome's Accessibility feature permits attackers to corrupt memory through crafted accessibility data. The issue, labeled CVE-2026-141823, may lead to arbitrary code execution if exploited, but no active exploitation has been reported. Google has released a patch; Chrome users should upgrade to the latest version to address the vulnerability.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>GitHub Introduces Self-Learning Analytics Agent</title>
+      <link>https://secubuzz.com/news/github-introduces-self-learning-analytics-agent-c2b2af19</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-introduces-self-learning-analytics-agent-c2b2af19</guid>
+      <description><![CDATA[GitHub unveiled a prototype analytics agent capable of learning between requests, marking a first step toward self-improving data analysis tools. The agent continuously refines its models as new data arrives, potentially reducing manual tuning and improving query accuracy over time. No security vulnerabilities are disclosed, and the feature remains in early research; developers should monitor GitHub releases for updates.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
     <item>
       <title>USPS Confirms Data Theft by The Cabal</title>
       <link>https://secubuzz.com/news/usps-confirms-data-theft-by-the-cabal-b6f11139</link>
@@ -26,6 +71,24 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+      <link>https://secubuzz.com/news/hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e</guid>
+      <description><![CDATA[Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:53:38 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Archetyp Market Founder Sentenced to Nine Years</title>
+      <link>https://secubuzz.com/news/archetyp-market-founder-sentenced-to-nine-years-a9659c0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/archetyp-market-founder-sentenced-to-nine-years-a9659c0c</guid>
+      <description><![CDATA[The founder of the Archetyp Market, a dark web drug platform that processed over two million orders, received a nine-year prison sentence in Germany. Court proceedings ordered the defendant to forfeit about €176 million in criminal proceeds, reflecting the market’s scale. The market was shut down by police in June 2025, highlighting law enforcement’s focus on dismantling large-scale drug marketplaces.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:48:47 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases awscli2 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</guid>
@@ -42,6 +105,15 @@
       <pubDate>Tue, 22 Dec 2026 14:44:19 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9892-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Abstract Launches AI-Driven Threat Detection Platform</title>
+      <link>https://secubuzz.com/news/abstract-launches-ai-driven-threat-detection-platf-5f0041eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/abstract-launches-ai-driven-threat-detection-platf-5f0041eb</guid>
+      <description><![CDATA[Abstract launched its Agentic Detection and Response platform to identify and stop AI-driven attacks in real time. It captures evidence from initial compromise, analyzes data streams before storage, and uses Astro AI to investigate and contain incidents within customer policies. No vulnerabilities are disclosed; the platform integrates with existing tools without migration, adding a defensive layer against AI-driven attacks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:34:10 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>SecurityWeek: Evaluating Vulnerability Impact Costs</title>
@@ -114,6 +186,15 @@
       <pubDate>Tue, 22 Dec 2026 13:57:23 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud">Malwarebytes Labs</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat libtalloc Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-libtalloc-security-update-b613c70b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-libtalloc-security-update-b613c70b</guid>
+      <description><![CDATA[Red Hat released a security update for libtalloc in RHEL 10.2 EUS. The patch fixes memory corruption flaws that could let local attackers gain elevated privileges, though no public exploits exist to mitigate potential privilege escalation. Red Hat advises applying the update immediately and updating all affected systems to the latest libtalloc release.]]></description>
+      <pubDate>Tue, 22 Dec 2026 13:52:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121481">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Yodeck Cloud Breach Enables Malware Deployment</title>
@@ -341,6 +422,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Top 10 Enterprise WAFs for 2027</title>
+      <link>https://secubuzz.com/news/top-10-enterprise-wafs-for-2027-e7ec99dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-enterprise-wafs-for-2027-e7ec99dc</guid>
+      <description><![CDATA[The article surveys the leading enterprise web application firewalls for 2027, noting their integration with broader WAAP capabilities. It evaluates each vendor on latency impact, coverage of OWASP Top 10, credential stuffing mitigation, and API abuse protection. The ranking guides security teams in selecting solutions that balance performance and comprehensive threat defense.]]></description>
+      <pubDate>Tue, 22 Dec 2026 11:02:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/waf-solutions-for-enterprises/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Top Ten WAFs for Small Businesses in 2027</title>
       <link>https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</link>
       <guid isPermaLink="true">https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</guid>
@@ -350,6 +440,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat insights-core Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-insights-core-security-update-e0b08a8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-insights-core-security-update-e0b08a8f</guid>
+      <description><![CDATA[Red Hat released a security update for insights-core in RHEL 10. The update addresses memory corruption vulnerabilities that could allow local attackers to gain elevated privileges, though no public exploits are documented to mitigate potential privilege escalation. Red Hat recommends applying the patch immediately and updating all affected systems to the latest insights-core release.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:53:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121419">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Firewall Pricing Comparison Reveals Hidden Costs</title>
       <link>https://secubuzz.com/news/firewall-pricing-comparison-reveals-hidden-costs-b5053aab</link>
       <guid isPermaLink="true">https://secubuzz.com/news/firewall-pricing-comparison-reveals-hidden-costs-b5053aab</guid>
@@ -357,105 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 10:48:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Kernel update for RHEL 10.2 EUS</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-4acbe74c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-4acbe74c</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:45:34 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121397">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kernel update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-9-2-sap-db28edb3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-9-2-sap-db28edb3</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:45:04 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121403">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sorry Ransomware Targets Windows Servers via NemesIIS</title>
-      <link>https://secubuzz.com/news/sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d</guid>
-      <description><![CDATA[Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on Windows Servers running Microsoft IIS. The exploit leveraged a Microsoft build tool to execute ransomware in memory, encrypting databases, documents, and archives across four waves on December 12-13, 2026.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:42:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/sorry-ransomware/">Cyber Security News</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update for RHEL 9.6 Addresses Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8</guid>
-      <description><![CDATA[Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:35:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121392">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update for RHEL 9.8 Addresses Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9.8 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:20:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121393">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Fixes MobileBackup Zero-Day Exploited in Attacks</title>
-      <link>https://secubuzz.com/news/apple-fixes-mobilebackup-zero-day-exploited-in-att-f5cf6996</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-mobilebackup-zero-day-exploited-in-att-f5cf6996</guid>
-      <description><![CDATA[Apple released updates to patch a high-severity zero-day flaw in MobileBackup that was exploited in targeted iOS attacks. The flaw allowed arbitrary code execution on affected devices, potentially compromising user data and system integrity, and was flagged as a critical threat. Apple urges users to install the latest iOS update immediately; no workarounds exist until the patch is applied.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:05:05 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AIBeat Toolkit Detects AI Agent Runtime Secrets</title>
-      <link>https://secubuzz.com/news/aibeat-toolkit-detects-ai-agent-runtime-secrets-35928527</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aibeat-toolkit-detects-ai-agent-runtime-secrets-35928527</guid>
-      <description><![CDATA[AIBeat, an open-source toolkit, targets AI agents that may leak secrets or perform unauthorized actions while appearing policy-compliant. By sandboxing command execution and conducting file forensics, AIBeat uncovers runtime failures that text checks miss, exposing data exfiltration or illicit operations. Integrating AIBeat into AI development pipelines allows teams to validate agent behavior and mitigate covert leakage risks before production.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:53:15 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Error.pm Regex Exploit Causes CPU Denial of Service</title>
-      <link>https://secubuzz.com/news/error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62</guid>
-      <description><![CDATA[A flaw in Perl's Error.pm module lets attackers craft exception messages that trigger an inefficient regular expression, exhausting CPU resources. The regex inefficiency can cause applications using Error to consume excessive CPU, leading to denial of service when exception messages are influenced. Users should update to the latest Error.pm release or apply the vendor patch to mitigate the denial-of-service risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:48:05 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9889-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update for RHEL 8.6 Addresses Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 8.6 Advanced Mission Critical and Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities with CVSS base scores listed in the references, but no active exploitation has been reported. Apply the kernel patch promptly; no additional mitigations are required.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:46:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121398">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ivanti Suspends ITSM Cloud After Credential Breach</title>
-      <link>https://secubuzz.com/news/ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98</guid>
-      <description><![CDATA[An attacker used credentials harvested during an intrusion to target Ivanti ITSM Cloud customers, succeeding in at least one instance. The breach exploits weak credential validation and absent multi-factor authentication, enabling attackers to reuse stolen accounts for lateral movement. Ivanti halted ITSM Cloud services, released a patch enforcing MFA, and advised customers to apply the update and audit account activity.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:44:41 GMT</pubDate>
-      <source url="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Access ISP Records, Plant Shells in 13 Minutes</title>
-      <link>https://secubuzz.com/news/hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b</guid>
-      <description><![CDATA[Hackers linked to CyberStrikeAI breached an ISP's Linux server, accessing subscriber records and deploying malicious PHP shells. The attackers exploited a custom internet-facing PHP application, extracting subscriber data within seven minutes and planting scripts on three additional servers, compromising the ISP's public service. The ISP should isolate affected servers, patch the vulnerable PHP application, and audit subscriber data access controls.]]></description>
-      <pubDate>Tue, 22 Dec 2026 09:38:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cyberstrikeai-linked-hackers/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

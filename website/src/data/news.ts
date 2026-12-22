@@ -11,6 +11,103 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "publishedAt": "2026-12-22T16:32:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vercel-removes-9-100-malicious-ai-skills-stealing",
+      "article-9eb0d89b",
+      "9eb0d89b",
+      "vercel-removes-9-100-malicious-ai-skills-stealing-2810d7",
+      "vercel-removes-9-100-malicious-ai-skills-stealing-windows-cr"
+    ]
+  },
+  {
+    "slug": "uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2",
+    "title": "UK PM Urges Faster AI Cyber Defense Response",
+    "summary": "Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+    "publishedAt": "2026-12-22T16:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-pm-urges-faster-ai-cyber-defense-response",
+      "article-45fc1fe2",
+      "45fc1fe2",
+      "uk-pm-urges-faster-ai-cyber-defense-response-269370"
+    ]
+  },
+  {
+    "slug": "chrome-writing-assistance-use-after-free-cve-2026-c44b798a",
+    "title": "Chrome Writing Assistance Use-After-Free CVE-2026-141751",
+    "summary": "A use-after-free flaw in Google Chrome's Writing Assistance feature allows attackers to trigger memory corruption via crafted input. The vulnerability, identified as CVE-2026-141751, could enable arbitrary code execution if exploited, though no public exploit is confirmed. Google has issued a patch; users should update Chrome to the latest release to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-141751"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-writing-assistance-use-after-free-cve-2026",
+      "article-c44b798a",
+      "c44b798a",
+      "chrome-writing-assistance-use-after-free-cve-2026-1fc1f4",
+      "chrome-writing-assistance-use-after-free-cve-2026-141751"
+    ]
+  },
+  {
+    "slug": "chrome-accessibility-use-after-free-cve-2026-14182-e86eaf16",
+    "title": "Chrome Accessibility Use-After-Free CVE-2026-141823",
+    "summary": "A use-after-free flaw in Google Chrome's Accessibility feature permits attackers to corrupt memory through crafted accessibility data. The issue, labeled CVE-2026-141823, may lead to arbitrary code execution if exploited, but no active exploitation has been reported. Google has released a patch; Chrome users should upgrade to the latest version to address the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-141823"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-accessibility-use-after-free-cve-2026-14182",
+      "article-e86eaf16",
+      "e86eaf16",
+      "chrome-accessibility-use-after-free-cve-2026-14182-1fc1f1",
+      "chrome-accessibility-use-after-free-cve-2026-141823"
+    ]
+  },
+  {
+    "slug": "github-introduces-self-learning-analytics-agent-c2b2af19",
+    "title": "GitHub Introduces Self-Learning Analytics Agent",
+    "summary": "GitHub unveiled a prototype analytics agent capable of learning between requests, marking a first step toward self-improving data analysis tools. The agent continuously refines its models as new data arrives, potentially reducing manual tuning and improving query accuracy over time. No security vulnerabilities are disclosed, and the feature remains in early research; developers should monitor GitHub releases for updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-introduces-self-learning-analytics-agent",
+      "article-c2b2af19",
+      "c2b2af19",
+      "github-introduces-self-learning-analytics-agent-4a65cd"
+    ]
+  },
+  {
     "slug": "usps-confirms-data-theft-by-the-cabal-b6f11139",
     "title": "USPS Confirms Data Theft by The Cabal",
     "summary": "The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data. The breach involved unauthorized access to sensitive personal and financial information, potentially exposing millions to identity theft. USPS is investigating and has notified affected parties, while the group demands payment for the stolen data.",
@@ -44,6 +141,43 @@ export const news: NewsBrief[] = [
       "article-dbc3b604",
       "dbc3b604",
       "usps-reports-cyberattack-detected-on-servers-74c982"
+    ]
+  },
+  {
+    "slug": "hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "publishedAt": "2026-12-22T14:53:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-abuse-pymilvus-release-pipeline-to-target",
+      "article-8ac4538e",
+      "8ac4538e",
+      "hackers-abuse-pymilvus-release-pipeline-to-target-621944",
+      "hackers-abuse-pymilvus-release-pipeline-to-target-cloud-and-"
+    ]
+  },
+  {
+    "slug": "archetyp-market-founder-sentenced-to-nine-years-a9659c0c",
+    "title": "Archetyp Market Founder Sentenced to Nine Years",
+    "summary": "The founder of the Archetyp Market, a dark web drug platform that processed over two million orders, received a nine-year prison sentence in Germany. Court proceedings ordered the defendant to forfeit about €176 million in criminal proceeds, reflecting the market’s scale. The market was shut down by police in June 2025, highlighting law enforcement’s focus on dismantling large-scale drug marketplaces.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+    "publishedAt": "2026-12-22T14:48:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "archetyp-market-founder-sentenced-to-nine-years",
+      "article-a9659c0c",
+      "a9659c0c",
+      "archetyp-market-founder-sentenced-to-nine-years-588ea5"
     ]
   },
   {
@@ -81,6 +215,25 @@ export const news: NewsBrief[] = [
       "2ed8109f",
       "ubuntu-kernel-patch-addresses-multiple-vulnerabili-7e14e0",
       "ubuntu-kernel-patch-addresses-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "abstract-launches-ai-driven-threat-detection-platf-5f0041eb",
+    "title": "Abstract Launches AI-Driven Threat Detection Platform",
+    "summary": "Abstract launched its Agentic Detection and Response platform to identify and stop AI-driven attacks in real time. It captures evidence from initial compromise, analyzes data streams before storage, and uses Astro AI to investigate and contain incidents within customer policies. No vulnerabilities are disclosed; the platform integrates with existing tools without migration, adding a defensive layer against AI-driven attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+    "publishedAt": "2026-12-22T14:34:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "abstract-launches-ai-driven-threat-detection-platf",
+      "article-5f0041eb",
+      "5f0041eb",
+      "abstract-launches-ai-driven-threat-detection-platf-6641fe",
+      "abstract-launches-ai-driven-threat-detection-platform"
     ]
   },
   {
@@ -229,6 +382,24 @@ export const news: NewsBrief[] = [
       "article-62699d0a",
       "62699d0a",
       "au10tix-breach-exposes-coinbase-id-data-7ed61b"
+    ]
+  },
+  {
+    "slug": "red-hat-libtalloc-security-update-b613c70b",
+    "title": "Red Hat libtalloc Security Update",
+    "summary": "Red Hat released a security update for libtalloc in RHEL 10.2 EUS. The patch fixes memory corruption flaws that could let local attackers gain elevated privileges, though no public exploits exist to mitigate potential privilege escalation. Red Hat advises applying the update immediately and updating all affected systems to the latest libtalloc release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121481",
+    "publishedAt": "2026-12-22T13:52:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-libtalloc-security-update",
+      "article-b613c70b",
+      "b613c70b",
+      "red-hat-libtalloc-security-update-2efd21"
     ]
   },
   {
@@ -697,6 +868,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "top-10-enterprise-wafs-for-2027-e7ec99dc",
+    "title": "Top 10 Enterprise WAFs for 2027",
+    "summary": "The article surveys the leading enterprise web application firewalls for 2027, noting their integration with broader WAAP capabilities. It evaluates each vendor on latency impact, coverage of OWASP Top 10, credential stuffing mitigation, and API abuse protection. The ranking guides security teams in selecting solutions that balance performance and comprehensive threat defense.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-enterprises/",
+    "publishedAt": "2026-12-22T11:02:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-enterprise-wafs-for-2027",
+      "article-e7ec99dc",
+      "e7ec99dc",
+      "top-10-enterprise-wafs-for-2027-5a2cdb"
+    ]
+  },
+  {
     "slug": "top-ten-wafs-for-small-businesses-in-2027-2f518755",
     "title": "Top Ten WAFs for Small Businesses in 2027",
     "summary": "The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.",
@@ -712,6 +901,24 @@ export const news: NewsBrief[] = [
       "article-2f518755",
       "2f518755",
       "top-ten-wafs-for-small-businesses-in-2027-1c71bd"
+    ]
+  },
+  {
+    "slug": "red-hat-insights-core-security-update-e0b08a8f",
+    "title": "Red Hat insights-core Security Update",
+    "summary": "Red Hat released a security update for insights-core in RHEL 10. The update addresses memory corruption vulnerabilities that could allow local attackers to gain elevated privileges, though no public exploits are documented to mitigate potential privilege escalation. Red Hat recommends applying the patch immediately and updating all affected systems to the latest insights-core release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121419",
+    "publishedAt": "2026-12-22T10:53:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-insights-core-security-update",
+      "article-e0b08a8f",
+      "e0b08a8f",
+      "red-hat-insights-core-security-update-2efd20"
     ]
   },
   {
@@ -898,6 +1105,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121399-important-gstreamer1-security-upd-2e513271",
+    "title": "RHSA-2026:121399: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121399",
+    "publishedAt": "2026-12-22T09:44:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121399-important-gstreamer1-security-upd",
+      "article-2e513271",
+      "2e513271",
+      "rhsa-2026-121399-important-gstreamer1-security-upd-2efd1d",
+      "rhsa-2026-121399-important-gstreamer1-security-update"
+    ]
+  },
+  {
     "slug": "ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98",
     "title": "Ivanti Suspends ITSM Cloud After Credential Breach",
     "summary": "An attacker used credentials harvested during an intrusion to target Ivanti ITSM Cloud customers, succeeding in at least one instance. The breach exploits weak credential validation and absent multi-factor authentication, enabling attackers to reuse stolen accounts for lateral movement. Ivanti halted ITSM Cloud services, released a patch enforcing MFA, and advised customers to apply the update and audit account activity.",
@@ -969,6 +1195,25 @@ export const news: NewsBrief[] = [
       "article-b182ef41",
       "b182ef41",
       "kernel-update-for-rhel-7-els-2efd1d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121387-important-gstreamer1-security-upd-b32a4561",
+    "title": "RHSA-2026:121387: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121387",
+    "publishedAt": "2026-12-22T09:17:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121387-important-gstreamer1-security-upd",
+      "article-b32a4561",
+      "b32a4561",
+      "rhsa-2026-121387-important-gstreamer1-security-upd-2efd1d",
+      "rhsa-2026-121387-important-gstreamer1-security-update"
     ]
   },
   {
@@ -9148,266 +9393,6 @@ export const news: NewsBrief[] = [
       "22c80fe9",
       "upwind-integrates-ai-security-amid-market-consolid-5c9c09",
       "upwind-integrates-ai-security-amid-market-consolidation"
-    ]
-  },
-  {
-    "slug": "booking-com-exposes-customer-id-verification-data-3dd1d9b5",
-    "title": "Booking.com Exposes Customer ID Verification Data",
-    "summary": "Booking.com customers’ identity verification data may have been accessed by unauthorized third parties through an independent verification service provider. The breach’s origin remains unclear, with Booking.com not disclosing the provider’s identity, the access timeline, or the attack vector. Affected customers are advised to monitor accounts, review personal data, and consider additional identity protection measures.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-    "publishedAt": "2026-12-18T09:46:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "booking-com-exposes-customer-id-verification-data",
-      "article-3dd1d9b5",
-      "3dd1d9b5",
-      "booking-com-exposes-customer-id-verification-data-86d439"
-    ]
-  },
-  {
-    "slug": "cisa-adds-pingam-barracuda-drupal-flaws-to-kev-91af5961",
-    "title": "CISA Adds PingAM, Barracuda, Drupal Flaws to KEV",
-    "summary": "CISA added the PingAM CVE-2026-133146, Barracuda Email Security Gateway, and Drupal core vulnerabilities to its Known Exploited Vulnerabilities catalog. The PingAM flaw permits unauthenticated remote code execution via a buffer overflow, while Barracuda and Drupal flaws enable privilege escalation and data exfiltration. Federal civilian agencies must remediate all three flaws by December 20, 2026, following CISA’s guidance.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
-    "publishedAt": "2026-12-18T09:36:40.000Z",
-    "cves": [
-      "CVE-2026-133146"
-    ],
-    "additionalSources": [
-      {
-        "source": "CyberNews AI",
-        "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-pingam-barracuda-esg-drupal-ai-tooling"
-      }
-    ],
-    "aliases": [
-      "cisa-adds-pingam-barracuda-drupal-flaws-to-kev",
-      "article-91af5961",
-      "91af5961",
-      "cisa-adds-pingam-barracuda-drupal-flaws-to-kev-7da3e3"
-    ]
-  },
-  {
-    "slug": "north-korean-hackers-use-fake-job-interviews-to-st-d8790ce3",
-    "title": "North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds",
-    "summary": "North Korean hackers used a fake blockchain company called CITA Lab to lure cryptocurrency employees into job interviews and turn coding tests into a route to corporate funds. The FBI attributed the campaign to TraderTraitor, a North Korean threat group that targeted development operations, or DevOps, staff at blockchain and cryptocurrency companies.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-job-interviews-2/",
-    "publishedAt": "2026-12-18T09:17:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "north-korean-hackers-use-fake-job-interviews-to-st",
-      "article-d8790ce3",
-      "d8790ce3",
-      "north-korean-hackers-use-fake-job-interviews-to-st-6f1eaf",
-      "north-korean-hackers-use-fake-job-interviews-to-steal-crypto"
-    ]
-  },
-  {
-    "slug": "sonicwall-alerts-to-sma1000-authentication-bypass-dc4db216",
-    "title": "SonicWall Alerts to SMA1000 Authentication Bypass",
-    "summary": "SonicWall reported attackers targeting a critical authentication bypass flaw in its SMA1000 appliance. The flaw allows unauthenticated attackers to read configuration and gain OS control, and was publicly patched on Thursday, but exploitation attempts were observed. SonicWall released a patch on Thursday; customers should apply the update immediately and verify appliance integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "publishedAt": "2026-12-18T09:16:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sonicwall-alerts-to-sma1000-authentication-bypass",
-      "article-dc4db216",
-      "dc4db216",
-      "sonicwall-alerts-to-sma1000-authentication-bypass-684e43"
-    ]
-  },
-  {
-    "slug": "barracuda-esg-exploit-cve-2026-151754-enables-root-1173c5a4",
-    "title": "Barracuda ESG Exploit CVE-2026-151754 Enables Root Access",
-    "summary": "Barracuda issued a warning after attackers leveraged CVE-2026-151754 to gain root access on its ESG appliances. The flaw allows attackers to delete audit logs and install persistent files, undermining system integrity and facilitating further compromise. Barracuda released a patch; users should apply the update promptly and monitor for unauthorized file changes.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-    "publishedAt": "2026-12-18T09:12:30.000Z",
-    "cves": [
-      "CVE-2026-151754"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-esg-exploit-cve-2026-151754-enables-root",
-      "article-1173c5a4",
-      "1173c5a4",
-      "barracuda-esg-exploit-cve-2026-151754-enables-root-94be40",
-      "barracuda-esg-exploit-cve-2026-151754-enables-root-access"
-    ]
-  },
-  {
-    "slug": "abbott-cancer-diagnostics-breach-affects-14-5-mill-c5f85453",
-    "title": "Abbott Cancer Diagnostics Breach Affects 14.5 Million",
-    "summary": "A data breach at Abbott’s Cancer Diagnostics, formerly Exact Sciences, exposed personal and health data of nearly 14.5 million individuals. Unauthorized access to files containing identifiers, medical records, and demographic data occurred, though no credential theft was reported. Abbott notified affected persons on December 11, 2026, and urged users to monitor for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/",
-    "publishedAt": "2026-12-18T09:12:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "abbott-cancer-diagnostics-breach-affects-14-5-mill",
-      "article-c5f85453",
-      "c5f85453",
-      "abbott-cancer-diagnostics-breach-affects-14-5-mill-7b2670",
-      "abbott-cancer-diagnostics-breach-affects-14-5-million"
-    ]
-  },
-  {
-    "slug": "sonicwall-releases-patch-for-sma1000-cve-2026-1526-09f0b959",
-    "title": "SonicWall Releases Patch for SMA1000 CVE-2026-152654",
-    "summary": "SonicWall issued a fix for the authentication bypass flaw in its SMA1000 appliance, identified as CVE-2026-152654. The vulnerability permits unauthenticated attackers to read configuration files and gain full operating system control, and was actively exploited in suspected attacks. SonicWall released the patch on Thursday; administrators should apply the update immediately and verify appliance security posture.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-    "publishedAt": "2026-12-18T09:06:31.000Z",
-    "cves": [
-      "CVE-2026-152654"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sonicwall-releases-patch-for-sma1000-cve-2026-1526",
-      "article-09f0b959",
-      "09f0b959",
-      "sonicwall-releases-patch-for-sma1000-cve-2026-1526-60e035",
-      "sonicwall-releases-patch-for-sma1000-cve-2026-152654"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-155242-enables-remote-code-executi-7071d522",
-    "title": "Chrome CVE-2026-155242 Enables Remote Code Execution",
-    "summary": "Google Chrome versions older than 159.0.8154.112 are vulnerable to CVE-2026-155242, enabling remote code execution via crafted HTML. The flaw bypasses the browser’s sandbox by exploiting a memory corruption bug in the rendering engine, allowing arbitrary code execution outside the browser. Google rolled out the fix to Windows, macOS, and Linux on December 17; users should install the latest Chrome update.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/",
-    "publishedAt": "2026-12-18T08:57:13.000Z",
-    "cves": [
-      "CVE-2026-155242"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-155242-enables-remote-code-executi",
-      "article-7071d522",
-      "7071d522",
-      "chrome-cve-2026-155242-enables-remote-code-executi-10d046",
-      "chrome-cve-2026-155242-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "cisa-adds-cve-2026-133146-to-kev-catalog-20b6220e",
-    "title": "CISA Adds CVE-2026-133146 to KEV Catalog",
-    "summary": "CISA added CVE-2026-133146, a CVSS 9.5 input validation flaw, to its KEV catalog for PingAM, Barracuda ESG, and Drupal. The flaw lets unauthenticated attackers bypass input checks, enabling remote code execution and full system compromise, and is actively exploited. Affected vendors should apply patches immediately; security teams must monitor for exploitation indicators and enforce strict input validation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-    "publishedAt": "2026-12-18T08:56:08.000Z",
-    "cves": [
-      "CVE-2026-133146"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-cve-2026-133146-to-kev-catalog",
-      "article-20b6220e",
-      "20b6220e",
-      "cisa-adds-cve-2026-133146-to-kev-catalog-7957a9"
-    ]
-  },
-  {
-    "slug": "critical-sonicwall-authentication-bypass-vulnerabi-6c53a184",
-    "title": "Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks",
-    "summary": "SonicWall has warned of suspected attempts to exploit a critical authentication bypass vulnerability in its Secure Mobile Access (SMA) 1000 Series appliances. The flaw, tracked as CVE-2026-152654, has a severity score of 9.8 out of 10. SonicWall has not confirmed that any customer systems were compromised, but it urges administrators to update affected appliances immediately.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/",
-    "publishedAt": "2026-12-18T08:50:19.000Z",
-    "cves": [
-      "CVE-2026-152654"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "critical-sonicwall-authentication-bypass-vulnerabi",
-      "article-6c53a184",
-      "6c53a184",
-      "critical-sonicwall-authentication-bypass-vulnerabi-4e9756",
-      "critical-sonicwall-authentication-bypass-vulnerability-activ"
-    ]
-  },
-  {
-    "slug": "ai-powered-hackers-break-into-banks-to-manipulate-f8f580e6",
-    "title": "AI-Powered Hackers Break Into Banks to Manipulate Payment Systems and Steal Money",
-    "summary": "A cybercrime operation linked to Storm-3358 used an AI agent to break into financial systems and tamper with payouts at lenders and payment companies. The operators chose the targets and supplied the accounts that would receive the money.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-powered-hackers-2/",
-    "publishedAt": "2026-12-18T08:39:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-hackers-break-into-banks-to-manipulate",
-      "article-f8f580e6",
-      "f8f580e6",
-      "ai-powered-hackers-break-into-banks-to-manipulate-78c7e6",
-      "ai-powered-hackers-break-into-banks-to-manipulate-payment-sy"
-    ]
-  },
-  {
-    "slug": "redis-development-systems-breached-exposing-intern-f94e03bc",
-    "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
-    "summary": "Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and found that the attacker did not modify, replace, or publish any Redis software.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/redis-development-systems-breached/",
-    "publishedAt": "2026-12-18T08:29:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redis-development-systems-breached-exposing-intern",
-      "article-f94e03bc",
-      "f94e03bc",
-      "redis-development-systems-breached-exposing-intern-6e5cc4",
-      "redis-development-systems-breached-exposing-internal-credent"
-    ]
-  },
-  {
-    "slug": "1password-breach-tied-to-fake-job-interview-malwar-67c3e660",
-    "title": "1Password breach tied to fake job interview malware",
-    "summary": "1Password disclosed attackers used a fake job interview to deliver malware to a developer's PC, accessing customer data from a November breach. The malware leveraged credential theft and lateral movement to exfiltrate sensitive user information, but no ongoing compromise was confirmed. 1Password urged affected users to review activity, reset passwords, and enabled extra security controls while investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "publishedAt": "2026-12-18T08:13:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-breach-tied-to-fake-job-interview-malwar",
-      "article-67c3e660",
-      "67c3e660",
-      "1password-breach-tied-to-fake-job-interview-malwar-7cd933",
-      "1password-breach-tied-to-fake-job-interview-malware"
     ]
   }
 ];
