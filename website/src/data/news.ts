@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-libimobiledevice-security-update-1193e44f",
+    "title": "Red Hat Releases libimobiledevice Security Update",
+    "summary": "Red Hat issued a security update for libimobiledevice on RHEL 7 ELS to address a critical flaw in the library. The update contains a patch for an unspecified vulnerability referenced by CVE links, with a CVSS score indicating a moderate risk. Users should apply the RHSA-2026-121370 update immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121370",
+    "publishedAt": "2026-12-22T07:27:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-libimobiledevice-security-update",
+      "article-1193e44f",
+      "1193e44f",
+      "red-hat-releases-libimobiledevice-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "open-weight-ai-models-near-closed-model-hacking-ca-374a616c",
+    "title": "Open-Weight AI Models Near Closed-Model Hacking Capabilities",
+    "summary": "New tests by Irregular show that freely downloadable open-weight AI models can execute multi-stage cyberattacks with minimal assistance. These models, whose weights are publicly available, are improving at a rate that narrows the gap to closed models by roughly three to four months. Security teams should monitor the proliferation of open-weight models and assess potential misuse in automated attack frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+    "publishedAt": "2026-12-22T07:17:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "open-weight-ai-models-near-closed-model-hacking-ca",
+      "article-374a616c",
+      "374a616c",
+      "open-weight-ai-models-near-closed-model-hacking-ca-36269f",
+      "open-weight-ai-models-near-closed-model-hacking-capabilities"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gstreamer1-security-update-c2f0c851",
+    "title": "Red Hat Issues gstreamer1 Security Update",
+    "summary": "Red Hat released a security update for gstreamer1 on RHEL 10.0 EUS to fix a critical vulnerability in the system. The patch addresses an unspecified flaw referenced by CVE links, with a CVSS score indicating moderate risk in the media framework. Apply RHSA-2026-121371 immediately to prevent potential exploitation of the media framework.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121371",
+    "publishedAt": "2026-12-22T07:15:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-security-update",
+      "article-c2f0c851",
+      "c2f0c851",
+      "red-hat-issues-gstreamer1-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "apple-fixes-ios-zero-day-cve-2026-145459-0b5c2357",
+    "title": "Apple Fixes iOS Zero-Day CVE-2026-145459",
+    "summary": "Apple patched a zero-day iOS flaw that could enable arbitrary code execution. The vulnerability, CVE-2026-145459, was identified by OpenAI’s GPT-6.2 Cyber model and poses a high-risk exploitation vector, though no wild attacks have been reported. Apple released the fix in the latest iOS update; users should apply it immediately to eliminate the threat.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "publishedAt": "2026-12-22T07:06:58.000Z",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-fixes-ios-zero-day-cve-2026-145459",
+      "article-0b5c2357",
+      "0b5c2357",
+      "apple-fixes-ios-zero-day-cve-2026-145459-58edc5"
+    ]
+  },
+  {
+    "slug": "ai-agent-security-reduce-approvals-not-attention-f937811b",
+    "title": "AI Agent Security: Reduce Approvals, Not Attention",
+    "summary": "The interview with Incode CEO Ricardo Amper highlights the pitfalls of over-approving AI agent requests, a practice that can dilute security oversight. Without agent identities, constrained permissions, and audit trails, the system risks unauthorized actions and audit gaps, undermining accountability. Security teams should enforce human sign-off for critical decisions, assign unique identities, limit permissions per agent, and maintain action logs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+    "publishedAt": "2026-12-22T07:00:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-security-reduce-approvals-not-attention",
+      "article-f937811b",
+      "f937811b",
+      "ai-agent-security-reduce-approvals-not-attention-30bcac"
+    ]
+  },
+  {
     "slug": "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b",
     "title": "Red Hat releases tigervnc update for RHEL 9.6 EUS",
     "summary": "Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.",
@@ -44,6 +137,24 @@ export const news: NewsBrief[] = [
       "article-2e97def3",
       "2e97def3",
       "red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2efd1c"
+    ]
+  },
+  {
+    "slug": "cloudflare-1-1-1-1-stops-serving-belgian-ips-4487d840",
+    "title": "Cloudflare 1.1.1.1 Stops Serving Belgian IPs",
+    "summary": "Cloudflare will stop returning answers for Belgian IPs from its public resolver 1.1.1.1 on January 9, 2027, affecting devices that depend on it. The change will cause DNS failures for IoT appliances and other systems using 1.1.1.1, potentially disrupting connectivity. Admins should switch to alternative DNS servers, update device configurations, and verify resolution paths to prevent outages.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33648",
+    "publishedAt": "2026-12-22T06:48:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-1-1-1-1-stops-serving-belgian-ips",
+      "article-4487d840",
+      "4487d840",
+      "cloudflare-1-1-1-1-stops-serving-belgian-ips-57dd85"
     ]
   },
   {
@@ -396,6 +507,24 @@ export const news: NewsBrief[] = [
       "article-6e59ac08",
       "6e59ac08",
       "samba-security-update-issued-for-rhel-8-6-2efd19"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-scheduled-for-dec-22-2026-157637ed",
+    "title": "ISC Stormcast Scheduled for Dec 22, 2026",
+    "summary": "ISC Stormcast for Tuesday, December 22, 2026, is a scheduled podcast event by SANS Internet Storm Center. The session will cover current threat landscape, emerging attack trends, and expert analysis with actionable insights for security teams. Listeners can access the recording via the ISC website after the broadcast, enabling post-event review.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33646",
+    "publishedAt": "2026-12-22T02:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-scheduled-for-dec-22-2026",
+      "article-157637ed",
+      "157637ed",
+      "isc-stormcast-scheduled-for-dec-22-2026-57dd85"
     ]
   },
   {
@@ -9437,134 +9566,6 @@ export const news: NewsBrief[] = [
       "08bc9330",
       "red-hat-satellite-6-17-receives-important-security-2ef22d",
       "red-hat-satellite-6-17-receives-important-security-update"
-    ]
-  },
-  {
-    "slug": "ai-powered-attacks-shift-rapid-impact-a1cce867",
-    "title": "AI-Powered Attacks Shift Rapid Impact",
-    "summary": "AI-powered attacks are evolving from initial access to delivering impact within minutes, accelerating the attack lifecycle. Wiz Research outlines how this shift alters defender priorities, emphasizing rapid detection, automated response, and continuous monitoring. The report recommends adopting AI-driven threat hunting, real-time analytics, and cross-team collaboration to proactively mitigate emerging risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
-    "publishedAt": "2026-12-17T18:31:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-attacks-shift-rapid-impact",
-      "article-a1cce867",
-      "a1cce867",
-      "ai-powered-attacks-shift-rapid-impact-74ced5"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-rhel-10-7fdca579",
-    "title": "Red Hat Releases Kernel Update for RHEL 10",
-    "summary": "Red Hat issued a kernel update for Red Hat Enterprise Linux 10, addressing multiple security defects and enhancements. The advisory lists several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:117766",
-    "publishedAt": "2026-12-17T18:15:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-rhel-10",
-      "article-7fdca579",
-      "7fdca579",
-      "red-hat-releases-kernel-update-for-rhel-10-2ef1ce"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113733-important-openshift-container-pla-e90f7afd",
-    "title": "RHSA-2026:113733: Important: OpenShift Container Platform 4.12.106 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113733",
-    "publishedAt": "2026-12-17T18:06:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113733-important-openshift-container-pla",
-      "article-e90f7afd",
-      "e90f7afd",
-      "rhsa-2026-113733-important-openshift-container-pla-2eeffd",
-      "rhsa-2026-113733-important-openshift-container-platform-4-12"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113734-critical-openshift-container-plat-db92417a",
-    "title": "RHSA-2026:113734: Critical: OpenShift Container Platform 4.12.106 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.12.106 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.12. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113734",
-    "publishedAt": "2026-12-17T17:57:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113734-critical-openshift-container-plat",
-      "article-db92417a",
-      "db92417a",
-      "rhsa-2026-113734-critical-openshift-container-plat-2eeffd",
-      "rhsa-2026-113734-critical-openshift-container-platform-4-12-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118120-important-php-8-4-security-update-f5a4c388",
-    "title": "RHSA-2026:118120: Important: php:8.4 security update",
-    "summary": "An update for the php:8.4 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118120",
-    "publishedAt": "2026-12-17T17:54:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118120-important-php-8-4-security-update",
-      "article-f5a4c388",
-      "f5a4c388",
-      "rhsa-2026-118120-important-php-8-4-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118124-important-php-security-update-27f12be4",
-    "title": "RHSA-2026:118124: Important: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118124",
-    "publishedAt": "2026-12-17T17:54:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118124-important-php-security-update",
-      "article-27f12be4",
-      "27f12be4",
-      "rhsa-2026-118124-important-php-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "alberta-data-breach-exposes-five-million-residents-2366339a",
-    "title": "Alberta Data Breach Exposes Five Million Residents",
-    "summary": "A cyberattack on Alberta’s local government exposed personal information of more than five million residents. The breach compromised sensitive data, including names, addresses, and possibly financial identifiers, raising significant privacy concerns. Alberta authorities urged residents to monitor accounts, change passwords, and report suspicious activity immediately while publicly investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/canada-alberta-cyberattack-data",
-    "publishedAt": "2026-12-17T17:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "alberta-data-breach-exposes-five-million-residents",
-      "article-2366339a",
-      "2366339a",
-      "alberta-data-breach-exposes-five-million-residents-5f0ec6"
     ]
   }
 ];
