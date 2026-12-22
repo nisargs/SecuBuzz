@@ -11,6 +11,173 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-update-for-rhel-9-4-0916de7b",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.4",
+    "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates unspecified kernel flaws that could enable privilege escalation or denial of service; CVSS scores are linked via CVE references, with no active exploitation reported. Administrators should apply RHSA-2026:121454 immediately and verify kernel integrity; no workarounds are published.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121454",
+    "publishedAt": "2026-12-22T12:28:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-9-4",
+      "article-0916de7b",
+      "0916de7b",
+      "red-hat-issues-kernel-update-for-rhel-9-4-2efd20"
+    ]
+  },
+  {
+    "slug": "microsoft-ceo-warns-ai-raises-patch-urgency-5a971de8",
+    "title": "Microsoft CEO Warns AI Raises Patch Urgency",
+    "summary": "Microsoft’s CEO warned that AI advancements could reduce the window for patch deployment, turning weeks into minutes for critical updates. He compared the situation to fire, noting that rapid technological progress outpaces existing safety codes and response frameworks. The statement underscores the need for accelerated patch management and improved defensive tooling to keep pace with evolving threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+    "publishedAt": "2026-12-22T12:27:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-ceo-warns-ai-raises-patch-urgency",
+      "article-5a971de8",
+      "5a971de8",
+      "microsoft-ceo-warns-ai-raises-patch-urgency-407644"
+    ]
+  },
+  {
+    "slug": "nestle-exposes-1-million-email-addresses-92d77ca2",
+    "title": "Nestle Exposes 1 Million Email Addresses",
+    "summary": "A leaked copy of Nestle’s Entra ID directory exposed employee and guest email addresses and names. The breach compromised over one million identities, potentially enabling phishing or credential-replay attacks; no additional sensitive data was reported. Nestle should notify affected users, reset passwords, and conduct a full security audit; regulators may investigate compliance with data protection laws.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+    "publishedAt": "2026-12-22T12:26:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestle-exposes-1-million-email-addresses",
+      "article-92d77ca2",
+      "92d77ca2",
+      "nestle-exposes-1-million-email-addresses-364989"
+    ]
+  },
+  {
+    "slug": "ai-agents-drive-defense-industry-hacking-campaign-306982bb",
+    "title": "AI Agents Drive Defense Industry Hacking Campaign",
+    "summary": "Hunt.io uncovered a hacking operation that employed AI agents to autonomously identify and target U.S. and European defense organizations. The agents scanned for vulnerabilities, executed exploits, evaluated attack success, and decided subsequent actions without human oversight, increasing campaign efficiency. Defenders should harden critical systems, monitor for anomalous exploitation patterns, and deploy AI-aware detection tools to counter automated attack vectors.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+    "publishedAt": "2026-12-22T12:19:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-drive-defense-industry-hacking-campaign",
+      "article-306982bb",
+      "306982bb",
+      "ai-agents-drive-defense-industry-hacking-campaign-18aeba"
+    ]
+  },
+  {
+    "slug": "attack-disrupts-advancedmd-platform-for-65-000-pra-fb238a79",
+    "title": "Attack Disrupts AdvancedMD Platform for 65,000 Practitioners",
+    "summary": "An unauthorized intrusion was detected on AdvancedMD’s cloud platform, which serves 65,000 U.S. medical practices, prompting an immediate shutdown. The breach exposed internal administrative interfaces and patient data modules, though no evidence of data exfiltration or credential theft has been confirmed. AdvancedMD isolated affected nodes, applied temporary access controls, and is deploying a patch once the root cause is identified.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+    "publishedAt": "2026-12-22T12:18:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attack-disrupts-advancedmd-platform-for-65-000-pra",
+      "article-fb238a79",
+      "fb238a79",
+      "attack-disrupts-advancedmd-platform-for-65-000-pra-2320c8",
+      "attack-disrupts-advancedmd-platform-for-65-000-practitioners"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7",
+    "title": "Red Hat Releases Low-Impact AMQ Broker 7.14.2 Update",
+    "summary": "Red Hat released a low-impact update for AMQ Broker 7.14.2 container images on OpenShift. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, but the overall impact is rated low. Customers should pull the new container images and update the operator; no additional mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "LOW",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121462",
+    "publishedAt": "2026-12-22T12:13:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-low-impact-amq-broker-7-14-2-upda",
+      "article-3b4133a7",
+      "3b4133a7",
+      "red-hat-releases-low-impact-amq-broker-7-14-2-upda-2efd20",
+      "red-hat-releases-low-impact-amq-broker-7-14-2-update"
+    ]
+  },
+  {
+    "slug": "tophant-unveils-mopmonk-llm-for-red-team-testing-21b332b3",
+    "title": "Tophant Unveils MopMonk LLM for Red-Team Testing",
+    "summary": "Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain-specific large language model designed for authorized red-team operations and penetration testing. The architecture incorporates dual-use safeguards that limit malicious exploitation while enabling automated binary and web vulnerability validation. Security teams can deploy the preview model on internal infrastructure; no public release is available yet.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tophant-unveils-mopmonk-llm-for-red-team-testing",
+      "article-21b332b3",
+      "21b332b3",
+      "tophant-unveils-mopmonk-llm-for-red-team-testing-6cf361"
+    ]
+  },
+  {
+    "slug": "google-cloud-node-js-rce-vulnerability-cve-2026-14-93aac283",
+    "title": "Google Cloud Node.js RCE Vulnerability CVE-2026-143945",
+    "summary": "Google Cloud disclosed a critical Node.js flaw (CVE-2026-143945) enabling unauthenticated remote attackers to crash or execute code. The flaw exists in Node.js 26 releases before 26.15.1 and allows remote code execution without authentication. Google Cloud released patches for all affected products; customers should upgrade to Node.js 26.15.1 or later and apply the update.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
+    "publishedAt": "2026-12-22T11:59:07.000Z",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "google-cloud-node-js-rce-vulnerability-cve-2026-14",
+      "article-93aac283",
+      "93aac283",
+      "google-cloud-node-js-rce-vulnerability-cve-2026-14-306dcf",
+      "google-cloud-node-js-rce-vulnerability-cve-2026-143945"
+    ]
+  },
+  {
+    "slug": "us-charges-two-shinyhunters-hackers-in-france-6fdce9e5",
+    "title": "US Charges Two ShinyHunters Hackers in France",
+    "summary": "The United States has charged Adel Zohair El Mainy and Rafael Lenoir, alleged ShinyHunters operatives, with cybercrime offenses. The defendants are accused of participating in ShinyHunters campaigns since 2020 and founding BreachForums v2 in 2023. Charges were filed under U.S. federal law; the suspects remain in French custody pending extradition.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+    "publishedAt": "2026-12-22T11:52:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-charges-two-shinyhunters-hackers-in-france",
+      "article-6fdce9e5",
+      "6fdce9e5",
+      "us-charges-two-shinyhunters-hackers-in-france-57394e"
+    ]
+  },
+  {
     "slug": "anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d",
     "title": "Anthropic Tightens Safeguards on Claude Opus 5.6",
     "summary": "Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.",
@@ -26,6 +193,42 @@ export const news: NewsBrief[] = [
       "article-7bc1950d",
       "7bc1950d",
       "anthropic-tightens-safeguards-on-claude-opus-5-6-56fe08"
+    ]
+  },
+  {
+    "slug": "pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a",
+    "title": "PyMilvus 3.0.6 Compromises AWS and AI Credentials",
+    "summary": "A malicious PyMilvus 3.0.6 release on PyPI targeted AWS credentials, GitHub tokens, and AI developer authentication data. The compromised SDK executed credential-stealing code immediately upon import, potentially exposing cloud and source-control accounts; no public exploit was disclosed. Users should uninstall the package, replace it with a verified version, and rotate compromised credentials; Red Hat and AWS recommend monitoring for anomalies.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
+    "publishedAt": "2026-12-22T11:11:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pymilvus-3-0-6-compromises-aws-and-ai-credentials",
+      "article-9f39272a",
+      "9f39272a",
+      "pymilvus-3-0-6-compromises-aws-and-ai-credentials-703960"
+    ]
+  },
+  {
+    "slug": "firewall-pricing-comparison-reveals-hidden-costs-b5053aab",
+    "title": "Firewall Pricing Comparison Reveals Hidden Costs",
+    "summary": "A 2027 review compares ten firewall solutions, highlighting how vendors bundle appliances with multi-year security-service subscriptions rather than hardware. The analysis shows that sticker prices can mask differences in total cost of ownership due to varying licensing, managed services, support tiers, and discount structures. Buyers should evaluate full cost components and negotiate terms to avoid overpaying for bundled services.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/",
+    "publishedAt": "2026-12-22T10:48:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "firewall-pricing-comparison-reveals-hidden-costs",
+      "article-b5053aab",
+      "b5053aab",
+      "firewall-pricing-comparison-reveals-hidden-costs-6726f9"
     ]
   },
   {
@@ -136,6 +339,24 @@ export const news: NewsBrief[] = [
       "f5cf6996",
       "apple-fixes-mobilebackup-zero-day-exploited-in-att-31ffa3",
       "apple-fixes-mobilebackup-zero-day-exploited-in-attacks"
+    ]
+  },
+  {
+    "slug": "aibeat-toolkit-detects-ai-agent-runtime-secrets-35928527",
+    "title": "AIBeat Toolkit Detects AI Agent Runtime Secrets",
+    "summary": "AIBeat, an open-source toolkit, targets AI agents that may leak secrets or perform unauthorized actions while appearing policy-compliant. By sandboxing command execution and conducting file forensics, AIBeat uncovers runtime failures that text checks miss, exposing data exfiltration or illicit operations. Integrating AIBeat into AI development pipelines allows teams to validate agent behavior and mitigate covert leakage risks before production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
+    "publishedAt": "2026-12-22T09:53:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aibeat-toolkit-detects-ai-agent-runtime-secrets",
+      "article-35928527",
+      "35928527",
+      "aibeat-toolkit-detects-ai-agent-runtime-secrets-573dff"
     ]
   },
   {
@@ -250,6 +471,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "openai-releases-gpt-6-2-cyber-for-vulnerability-di-685de274",
+    "title": "OpenAI Releases GPT-6.2 Cyber for Vulnerability Discovery",
+    "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model that identifies software vulnerabilities and generates patches without source code. The model outperformed earlier versions in security tasks, discovering flaws and testing exploitability in ExploitBench Plus, showing automated detection and remediation. Access is limited to select Daybreak Red customers, and the tool can be integrated into security workflows pending further validation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+    "publishedAt": "2026-12-22T09:30:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-di",
+      "article-685de274",
+      "685de274",
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-di-164a02",
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-discovery"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39",
     "title": "Red Hat Issues Kernel Security Update for RHEL 8.4",
     "summary": "Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.",
@@ -319,6 +559,24 @@ export const news: NewsBrief[] = [
       "article-811296b5",
       "811296b5",
       "red-hat-issues-libtalloc-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "openwrt-fixes-13-year-old-root-access-web-flaw-f68338f4",
+    "title": "OpenWrt Fixes 13-Year-Old Root Access Web Flaw",
+    "summary": "OpenWrt released version 25.12.7 to patch a flaw in uhttpd that allowed unauthenticated users to execute commands as root via the router’s web interface. The vulnerability bypassed firewall restrictions, enabling remote code execution without login and posing a high-severity risk to all OpenWrt devices. OpenWrt recommends installing the 25.12.7 update immediately; no additional workarounds are required beyond the patch.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "publishedAt": "2026-12-22T08:51:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openwrt-fixes-13-year-old-root-access-web-flaw",
+      "article-f68338f4",
+      "f68338f4",
+      "openwrt-fixes-13-year-old-root-access-web-flaw-6ef653"
     ]
   },
   {
@@ -1062,6 +1320,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-samba-update-for-rhel-9-4-sap-ba629f5c",
+    "title": "Red Hat Releases Samba Update for RHEL 9.4 SAP",
+    "summary": "Red Hat released a samba security update for RHEL 9.4 Update Services for SAP Solutions. The update fixes several samba vulnerabilities, each rated Important with a CVSS base score, potentially enabling unauthorized access or privilege escalation. Apply the patch via the standard RHEL 9.4 update channel; no workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121099",
+    "publishedAt": "2026-12-22T01:19:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-samba-update-for-rhel-9-4-sap",
+      "article-ba629f5c",
+      "ba629f5c",
+      "red-hat-releases-samba-update-for-rhel-9-4-sap-2efd12"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121103-important-samba-security-update-1673ae22",
+    "title": "RHSA-2026:121103: Important: samba security update",
+    "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121103",
+    "publishedAt": "2026-12-22T01:08:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121103-important-samba-security-update",
+      "article-1673ae22",
+      "1673ae22",
+      "rhsa-2026-121103-important-samba-security-update-2efd15"
+    ]
+  },
+  {
     "slug": "rhsa-2026-121098-important-samba-security-update-60f7570a",
     "title": "RHSA-2026:121098: Important: samba security update",
     "summary": "An update for samba is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1077,6 +1371,24 @@ export const news: NewsBrief[] = [
       "article-60f7570a",
       "60f7570a",
       "rhsa-2026-121098-important-samba-security-update-2efd12"
+    ]
+  },
+  {
+    "slug": "hmrc-denies-cover-up-claims-after-8-5m-data-breach-b4dc6b21",
+    "title": "HMRC Denies Cover-Up Claims After 8.5M Data Breach",
+    "summary": "HM Revenue & Customs denied claims of a cover-up after a 2023 hack exposed personal data of 8.5 million taxpayers. The breach compromised sensitive information, including names, addresses, and tax records, but the agency chose not to notify affected individuals. Lawmakers from three parties criticized the agency’s decision, urging transparency and accountability for future incidents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hmrc-denies-cover-up-claims-after-8-5m-data-breach",
+      "article-b4dc6b21",
+      "b4dc6b21",
+      "hmrc-denies-cover-up-claims-after-8-5m-data-breach-2dfa86"
     ]
   },
   {
@@ -9188,334 +9500,6 @@ export const news: NewsBrief[] = [
       "article-7727ce2a",
       "7727ce2a",
       "crypto-thefts-hit-record-10b-north-korea-leads-42de91"
-    ]
-  },
-  {
-    "slug": "russian-hacker-sentenced-for-energy-infrastructure-383474cd",
-    "title": "Russian Hacker Sentenced for Energy Infrastructure Attacks",
-    "summary": "A Russian national received a 100-month sentence after pleading guilty to cyberattacks on U.S. and European energy sites and hotels. The attacks used known vulnerabilities in industrial control and web interfaces to gain unauthorized access. Security teams should patch control systems, comprehensively monitor for anomalies, and enforce strict access controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-hacker-sentenced-for-energy-infrastructure",
-      "article-383474cd",
-      "383474cd",
-      "russian-hacker-sentenced-for-energy-infrastructure-33b10e",
-      "russian-hacker-sentenced-for-energy-infrastructure-attacks"
-    ]
-  },
-  {
-    "slug": "usn-9883-1-openexr-vulnerability-290043e1",
-    "title": "USN-9883-1: OpenEXR vulnerability",
-    "summary": "It was discovered that OpenEXR had an integer overflow when converting multi-part image files. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9883-1",
-    "publishedAt": "2026-12-17T23:57:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9883-1-openexr-vulnerability",
-      "article-290043e1",
-      "290043e1",
-      "usn-9883-1-openexr-vulnerability-7e1551"
-    ]
-  },
-  {
-    "slug": "node-js-issues-patch-for-json-parse-rce-vulnerabil-7d008580",
-    "title": "Node.js Issues Patch for JSON.parse RCE Vulnerability",
-    "summary": "A critical memory corruption flaw in V8’s JSON.parse() enabled remote code execution during routine JSON request processing in Node.js. The bug, discovered via AI-assisted research, lets attackers execute arbitrary code without authentication, posing a high exploitation risk for Node.js apps parsing JSON. Node.js issued an emergency patch in version 20.12.0; users should upgrade immediately and monitor for unpatched instances.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/nodejs-json-parse-rce",
-    "publishedAt": "2026-12-17T23:34:57.669Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-issues-patch-for-json-parse-rce-vulnerabil",
-      "article-7d008580",
-      "7d008580",
-      "node-js-issues-patch-for-json-parse-rce-vulnerabil-40e4a1",
-      "node-js-issues-patch-for-json-parse-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "github-copilot-fusion-model-selection-explained-5be8aca7",
-    "title": "GitHub Copilot Fusion Model Selection Explained",
-    "summary": "GitHub explains how its Copilot Fusion feature selects underlying AI models for code generation. The post details the decision process, including model weighting, fine-tuning data, and cost-optimization strategies, and clarifies that users can influence model choice via configuration. No security implications are noted, but developers should review model updates and monitor for changes in behavior.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-    "publishedAt": "2026-12-17T23:34:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-copilot-fusion-model-selection-explained",
-      "article-5be8aca7",
-      "5be8aca7",
-      "github-copilot-fusion-model-selection-explained-4289f6"
-    ]
-  },
-  {
-    "slug": "qualys-highlights-ten-toxic-exploit-paths-b7a479f9",
-    "title": "Qualys Highlights Ten Toxic Exploit Paths",
-    "summary": "Qualys mapped ten toxic exploit paths on Dec 2026 Patch Tuesday, including NemesIIS, IIS2Bleed, Exchange auth certs, and Azure API secrets. These paths expose unpatched services that can enable privilege escalation or data exfiltration. Teams should review the report, rotate exposed credentials, and apply the latest patches to mitigate the threats.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/december-2026-patch-tuesday-10-toxic-combinations-defense",
-    "publishedAt": "2026-12-17T23:20:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qualys-highlights-ten-toxic-exploit-paths",
-      "article-b7a479f9",
-      "b7a479f9",
-      "qualys-highlights-ten-toxic-exploit-paths-344b16"
-    ]
-  },
-  {
-    "slug": "lg-attacks-shut-15-battery-plants-investigation-la-e9d66800",
-    "title": "LG Attacks Shut 15 Battery Plants, Investigation Launched",
-    "summary": "Three cyber attacks on LG affiliates in South Korea shut down 15 battery plants, halting production. The attacks exploited undisclosed weaknesses in LG’s industrial control systems, disrupting critical processes without reported data theft. South Korean authorities and investigative agencies have launched a probe, and LG is reviewing its cyber defense posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-    "publishedAt": "2026-12-17T22:55:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lg-attacks-shut-15-battery-plants-investigation-la",
-      "article-e9d66800",
-      "e9d66800",
-      "lg-attacks-shut-15-battery-plants-investigation-la-3828d1",
-      "lg-attacks-shut-15-battery-plants-investigation-launched"
-    ]
-  },
-  {
-    "slug": "php-foundation-security-releases-december-17-2026-b9290546",
-    "title": "PHP Foundation Security Releases - December 17, 2026",
-    "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
-    "publishedAt": "2026-12-17T22:42:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-foundation-security-releases-december-17-2026",
-      "article-b9290546",
-      "b9290546",
-      "php-foundation-security-releases-december-17-2026-4bee01"
-    ]
-  },
-  {
-    "slug": "cve-2026-154223-type-confusion-in-the-mqtt5-client-799a4010",
-    "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
-    "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
-    "publishedAt": "2026-12-17T22:42:42.000Z",
-    "cves": [
-      "CVE-2026-154223"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-154223-type-confusion-in-the-mqtt5-client",
-      "article-799a4010",
-      "799a4010",
-      "cve-2026-154223-type-confusion-in-the-mqtt5-client-4a3929",
-      "cve-2026-154223-type-confusion-in-the-mqtt5-client-acknowled"
-    ]
-  },
-  {
-    "slug": "issues-with-loom-for-aws-authorization-resource-gr-2f26bdc4",
-    "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
-    "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
-    "publishedAt": "2026-12-17T22:42:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "issues-with-loom-for-aws-authorization-resource-gr",
-      "article-2f26bdc4",
-      "2f26bdc4",
-      "issues-with-loom-for-aws-authorization-resource-gr-488450",
-      "issues-with-loom-for-aws-authorization-resource-group-isolat"
-    ]
-  },
-  {
-    "slug": "issue-with-strands-shell-url-path-scope-enforcemen-ef8872d1",
-    "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
-    "summary": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
-    "publishedAt": "2026-12-17T22:42:23.000Z",
-    "cves": [
-      "CVE-2026-150292",
-      "CVE-2026-150370"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "issue-with-strands-shell-url-path-scope-enforcemen",
-      "article-ef8872d1",
-      "ef8872d1",
-      "issue-with-strands-shell-url-path-scope-enforcemen-22f9b2",
-      "issue-with-strands-shell-url-path-scope-enforcement-issues-c"
-    ]
-  },
-  {
-    "slug": "aws-smithy-http-server-vulnerability-enables-dos-c38eb010",
-    "title": "AWS Smithy HTTP Server Vulnerability Enables DoS",
-    "summary": "A resource exhaustion flaw in aws-smithy-http-server and aws-smithy-legacy-http-server lets unauthenticated actors exhaust connections, causing the server to stop accepting new requests. The vulnerability, identified as CVE-2026-152764, impacts availability only and does not disclose or modify data, but can disrupt service for affected applications. AWS recommends upgrading to aws-smithy-http-server 0.69.0 or later and aws-smithy-legacy-http-server 0.68.0 to mitigate the issue.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
-    "publishedAt": "2026-12-17T22:42:06.000Z",
-    "cves": [
-      "CVE-2026-152764"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-smithy-http-server-vulnerability-enables-dos",
-      "article-c38eb010",
-      "c38eb010",
-      "aws-smithy-http-server-vulnerability-enables-dos-1f9001"
-    ]
-  },
-  {
-    "slug": "aws-cdk-bundling-allows-os-command-injection-e7318b05",
-    "title": "AWS CDK Bundling Allows OS Command Injection",
-    "summary": "CVE-2026-151627 and CVE-2026-151628 allow OS command injection in AWS CDK’s GoFunction and PythonFunction constructs, enabling arbitrary host command execution. The flaw exists in CDK before 2.269.0-alpha.0 for Go and 2.267.0-alpha.0 for Python, affecting deployment packages. Upgrade to the latest CDK releases and validate construct property inputs to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
-    "publishedAt": "2026-12-17T22:41:55.000Z",
-    "cves": [
-      "CVE-2026-151627",
-      "CVE-2026-151628"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-cdk-bundling-allows-os-command-injection",
-      "article-e7318b05",
-      "e7318b05",
-      "aws-cdk-bundling-allows-os-command-injection-1ddb29"
-    ]
-  },
-  {
-    "slug": "amazon-rds-for-oracle-receives-critical-cve-patch-ec07ce58",
-    "title": "Amazon RDS for Oracle Receives Critical CVE Patch Update",
-    "summary": "Amazon RDS for Oracle is affected by three critical vulnerabilities (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508) disclosed in December 2026. The flaws enable unauthenticated remote code execution via malformed SQL commands, potentially compromising database integrity and confidentiality or any connected services. Oracle recommends upgrading to the latest engine version immediately; AWS will release remaining patches shortly.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
-    "publishedAt": "2026-12-17T22:41:44.000Z",
-    "cves": [
-      "CVE-2026-127507",
-      "CVE-2026-127506",
-      "CVE-2026-127508"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "amazon-rds-for-oracle-receives-critical-cve-patch",
-      "article-ec07ce58",
-      "ec07ce58",
-      "amazon-rds-for-oracle-receives-critical-cve-patch-1c2650",
-      "amazon-rds-for-oracle-receives-critical-cve-patch-update"
-    ]
-  },
-  {
-    "slug": "abbott-faces-14m-data-breach-and-device-recall-b2c489c7",
-    "title": "Abbott Faces 14M+ Data Breach and Device Recall",
-    "summary": "Abbott disclosed a breach affecting over 14 million records across two divisions, coinciding with a Class 1 device recall. The breach exposed sensitive patient information and internal corporate data, potentially compromising privacy and regulatory compliance for affected stakeholders. Abbott urged customers to monitor accounts, change credentials, and follow its security team guidance during the recall.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-    "publishedAt": "2026-12-17T22:35:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "abbott-faces-14m-data-breach-and-device-recall",
-      "article-b2c489c7",
-      "b2c489c7",
-      "abbott-faces-14m-data-breach-and-device-recall-7d60d2"
-    ]
-  },
-  {
-    "slug": "cisa-adds-22-exploited-flaws-to-kev-7fe3cd13",
-    "title": "CISA Adds 22 Exploited Flaws to KEV",
-    "summary": "CISA incorporated 22 exploited vulnerabilities into the KEV list on December 16, 2026, covering Cisco ASA/FTD, SAP NetWeaver, FortiWeb, Microsoft IIS, Veeam, F5 BIG-IP, and Next.js. The addition signals confirmed exploitation, though specific CVE identifiers are not disclosed. Security teams should review vendor advisories, apply patches, and monitor for indicators of compromise related to these products.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-cisco-sap-fortiweb-veeam-22-exploits",
-    "publishedAt": "2026-12-17T22:25:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-22-exploited-flaws-to-kev",
-      "article-7fe3cd13",
-      "7fe3cd13",
-      "cisa-adds-22-exploited-flaws-to-kev-287c8e"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-19-7-receives-important-securi-8c8d6c1f",
-    "title": "Red Hat Satellite 6.19.7 Receives Important Security Update",
-    "summary": "Red Hat Satellite 6.19.7 receives an important security update addressing multiple vulnerabilities. The update contains fixes for unspecified CVEs, each with a CVSS base score available in the references, and is rated as Important by Red Hat Product Security. Users should apply the Satellite 6.19.7 patch immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118348",
-    "publishedAt": "2026-12-17T21:42:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-19-7-receives-important-securi",
-      "article-8c8d6c1f",
-      "8c8d6c1f",
-      "red-hat-satellite-6-19-7-receives-important-securi-2ef234",
-      "red-hat-satellite-6-19-7-receives-important-security-update"
-    ]
-  },
-  {
-    "slug": "chinese-code-detected-in-air-force-platform-one-c96170aa",
-    "title": "Chinese Code Detected in Air Force Platform One",
-    "summary": "Dark Reading editors released a video summarizing overlooked cybersecurity events, including a major HashiCorp breach and Microsoft’s AI safety warning. The discussion highlights the importance of timely threat intelligence and the evolving landscape of AI-related security concerns. Viewers are encouraged to review the linked advisories and maintain updated defenses against emerging vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-    "publishedAt": "2026-12-17T21:30:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-code-detected-in-air-force-platform-one",
-      "article-c96170aa",
-      "c96170aa",
-      "chinese-code-detected-in-air-force-platform-one-1454cb"
     ]
   }
 ];
