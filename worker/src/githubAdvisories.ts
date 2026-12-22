@@ -1,5 +1,356 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-152641",
+    "cveID": "CVE-2026-152641",
+    "slug": "cve-2026-152641",
+    "vendor": "Composer",
+    "product": "contao/core-bundle",
+    "name": "Contao: Stored cross-site scripting via the CSV import",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Backend users who can edit list or table content elements can inject arbitrary HTML via the CSV import.",
+    "requiredAction": "Upgrade contao/core-bundle to version 5.3.56 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152641"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-150312",
+    "cveID": "CVE-2026-150312",
+    "slug": "cve-2026-150312",
+    "vendor": "Pip",
+    "product": "pypdf",
+    "name": " pypdf allows excessive memory use through crafted CMap entries",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "An attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input. This has been fixed in pypdf==7.2.0. If you cannot upgrade yet, consider applying the changes from PR #4531.",
+    "requiredAction": "Upgrade pypdf to version 7.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150312"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-147643",
+    "cveID": "CVE-2026-147643",
+    "slug": "cve-2026-147643",
+    "vendor": "Composer",
+    "product": "guzzlehttp/guzzle",
+    "name": "Guzzle: Reparsed URI string can bypass host-based checks",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "In affected versions, the client can parse a URI string twice: as given, and again from the string form of the URI it built. When another PSR-7 implementation supplies that URI, through the uri_factory option or a base_uri object, it can hold a host that is not a valid URI host, and the second parse can then read another host or port. The request is sent there. The issue is fixed in 8.5.5.",
+    "requiredAction": "Upgrade guzzlehttp/guzzle to version 8.5.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147643"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145650",
+    "cveID": "CVE-2026-145650",
+    "slug": "cve-2026-145650",
+    "vendor": "npm",
+    "product": "pnpm",
+    "name": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "On the Rust pnpm v12 install path, a dependency's package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal.",
+    "requiredAction": "Upgrade pnpm to version 12.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-144776",
+    "cveID": "CVE-2026-144776",
+    "slug": "cve-2026-144776",
+    "vendor": "npm",
+    "product": "es-toolkit",
+    "name": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "template in es-toolkit/compat assembles the body of a JavaScript function as a string and compiles it with new Function. Three separate values taken from the caller's options object are spliced into that source with no validation: 1. options.variable — spliced into the generated function's parameter list 2. the keys of options.imports — passed to new Function as parameter names 3.",
+    "requiredAction": "Upgrade es-toolkit to version 1.53.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144776"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-144684",
+    "cveID": "CVE-2026-144684",
+    "slug": "cve-2026-144684",
+    "vendor": "npm",
+    "product": "postcss-selector-parser",
+    "name": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Four code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untrusted selectors synchronously are exposed. Build-time use on trusted CSS is not affected.",
+    "requiredAction": "Upgrade postcss-selector-parser to version 6.1.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-67xj-gfww-g738"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141598",
+    "cveID": "CVE-2026-141598",
+    "slug": "cve-2026-141598",
+    "vendor": "Pip",
+    "product": "wcmatch",
+    "name": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "When the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more separated by other text, such as /src//test//.py, takes time that grows as a high power of the path length. A path of a few kilobytes can keep one CPU core busy for seconds to minutes.",
+    "requiredAction": "Upgrade wcmatch to version 13.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141598"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141323",
+    "cveID": "CVE-2026-141323",
+    "slug": "cve-2026-141323",
+    "vendor": "npm",
+    "product": "better-auth",
+    "name": "better-auth: Phone numbers can be claimed before they are verified",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "Unverified numbers. Sign-up and other flows could save a phone number on an account before anyone proved they own it. Phone sign-in then picked whichever account held the number. A one-time code (OTP) proves who controls the phone, not who owns that account. Shared codes. Phone verification codes were stored next to codes from other flows without a separate namespace.",
+    "requiredAction": "Upgrade better-auth to version 1.7.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q747-mqgr-4gh7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141323"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139876",
+    "cveID": "CVE-2026-139876",
+    "slug": "cve-2026-139876",
+    "vendor": "npm",
+    "product": "axios",
+    "name": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "axios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a real AbortSignal.",
+    "requiredAction": "Upgrade axios to version 1.21.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6746-99mh-37fc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137952",
+    "cveID": "CVE-2026-137952",
+    "slug": "cve-2026-137952",
+    "vendor": "Pip",
+    "product": "svglib",
+    "name": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "In svglib <= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows <image xlink:href=\"#...\"> / <image href=\"#...\"> elements to resolve and recursively render arbitrary internal document fragments (self.renderNode(target)) without enforcing any of the resource limits (MAX_USE_EXPANSIONS = 1000, MAX_USE_CLONED_ELEMENTS = 10000) or cycle-detection...",
+    "requiredAction": "Upgrade svglib to version 2.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137952"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-112307",
+    "cveID": "CVE-2026-112307",
+    "slug": "cve-2026-112307",
+    "vendor": "Pip",
+    "product": "sqlparse",
+    "name": "sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6.2,
+    "severity": "Medium",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "The fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two output languages are not symmetric. A Python single-quoted string can only be escaped from via ' or a raw newline. A PHP double-quoted string additionally performs variable interpolation.",
+    "requiredAction": "Upgrade sqlparse to version 0.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xmww-55xg-h3vc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112307"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-93606",
+    "cveID": "CVE-2026-93606",
+    "slug": "cve-2026-93606",
+    "vendor": "npm",
+    "product": "vm2",
+    "name": "vm2 host Promise species handling allows sandbox escape",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-693",
+    "ransomware": false,
+    "description": "When the embedder hands the sandbox a host-realm Promise (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that: 1.",
+    "requiredAction": "Upgrade vm2 to version 3.12.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93606"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-93603",
+    "cveID": "CVE-2026-93603",
+    "slug": "cve-2026-93603",
+    "vendor": "npm",
+    "product": "vm2",
+    "name": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "If the host exposes an ordinary function into the sandbox and sandboxed code calls it without a receiver, V8 binds this to the host's global object. vm2 passes that global straight back, so the sandbox can read this.process and run arbitrary commands on the host. Exposing functions is vm2's normal use case, so this breaks the sandbox's core guarantee.",
+    "requiredAction": "Upgrade vm2 to version 3.12.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93603"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-149638",
     "cveID": "CVE-2026-149638",
     "slug": "cve-2026-149638",
@@ -916,329 +1267,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137201",
-    "cveID": "CVE-2026-137201",
-    "slug": "cve-2026-137201",
-    "vendor": "npm",
-    "product": "semver",
-    "name": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 6.2,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Parsing a crafted version range containing a long sequence of v or = characters can cause excessive CPU use in semver. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.",
-    "requiredAction": "Upgrade semver to version 5.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137201"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69154",
-    "cveID": "CVE-2026-69154",
-    "slug": "cve-2026-69154",
-    "vendor": "npm",
-    "product": "coder.coder-remote",
-    "name": "Coder VS Code extension allowed workspace settings to trigger command execution",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 7.8,
-    "severity": "High",
-    "cwe": "CWE-15",
-    "ransomware": false,
-    "description": "The Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a .vscode/settings.json file that changed settings such as coder.headerCommand or coder.tlsCertRefreshCommand, which the extension later executed as shell commands.",
-    "requiredAction": "Upgrade coder.coder-remote to version 1.14.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69154"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-56810",
-    "cveID": "CVE-2026-56810",
-    "slug": "cve-2026-56810",
-    "vendor": "Erlang",
-    "product": "mint",
-    "name": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "Mint (Mint.HTTP1) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a chunked response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk length has arrived.",
-    "requiredAction": "Upgrade mint to version 1.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56810"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-vp5h-xh25-44wf",
-    "cveID": "GHSA-vp5h-xh25-44wf",
-    "slug": "ghsa-vp5h-xh25-44wf",
-    "vendor": "Erlang",
-    "product": "mpp",
-    "name": "MPP EVM payment proofs can be replayed across challenges",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-294",
-    "ransomware": false,
-    "description": "MPP.Methods.EVM.verify/2 (up to and including v0.6.2) verified an already-broadcast on-chain payment by fetching the transaction receipt and matching a transfer purely on token/to/amount (ERC-20) or to/value (native). It performed no single-use binding of the transaction-hash proof to a challenge or to prior use.",
-    "requiredAction": "Upgrade mpp to version 0.6.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-3jf7-33vc-hgf4",
-    "cveID": "GHSA-3jf7-33vc-hgf4",
-    "slug": "ghsa-3jf7-33vc-hgf4",
-    "vendor": "npm",
-    "product": "network-ai",
-    "name": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "APSAdapter in network-ai initialises with a verificationMode of 'local' by default. When no custom verifySignature callback is provided, the built-in fallback verifier at adapters/aps-adapter.ts:267–269 treats any non-empty string as a valid cryptographic signature. An unauthenticated network attacker can submit a forged APS delegation payload carrying an arbitrary scope (e.g.",
-    "requiredAction": "Upgrade network-ai to version 5.13.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-m4jg-6w3q-gm86",
-    "cveID": "GHSA-m4jg-6w3q-gm86",
-    "slug": "ghsa-m4jg-6w3q-gm86",
-    "vendor": "npm",
-    "product": "network-ai",
-    "name": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-352",
-    "ransomware": false,
-    "description": "The new secret / checkAuth() in v5.12.2 is sound, but it is wired into only the two POST mutating routes (/approve, /deny).",
-    "requiredAction": "Upgrade network-ai to version 5.13.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-58226",
-    "cveID": "CVE-2026-58226",
-    "slug": "cve-2026-58226",
-    "vendor": "Erlang",
-    "product": "hpax",
-    "name": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-    "dateAdded": "2026-12-15",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "hpax, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets.",
-    "requiredAction": "Upgrade hpax to version 1.0.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58226"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-150442",
-    "cveID": "CVE-2026-150442",
-    "slug": "cve-2026-150442",
-    "vendor": "npm",
-    "product": "tedious",
-    "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-1284",
-    "ransomware": false,
-    "description": "The client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. OutgoingMessageStream._write() computes the payload length as packetSize - 8. With a packet size of 8 the length is 0, so slice(0, 0) and consume(0) never shrink the buffer and the while loop never ends; it runs synchronously, blocking the Node.js event loop while pushing packets and growing the heap.",
-    "requiredAction": "Upgrade tedious to version 20.4.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-150447",
-    "cveID": "CVE-2026-150447",
-    "slug": "cve-2026-150447",
-    "vendor": "npm",
-    "product": "parse-nested-form-data",
-    "name": "parse-nested-form-data vulnerable to denial of service via large array indices",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A single form field with a large array index in its name, such as a[100000000], blocks the JavaScript event loop while parseFormData runs. The time grows with the index: about 1.4 s for a[10000000], about 14 s for a[100000000], and minutes for a[4294967294]. The field name is about 15 bytes, and several such fields add up.",
-    "requiredAction": "Upgrade parse-nested-form-data to version 1.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-v5f6-vr9p-5pr6",
-    "cveID": "GHSA-v5f6-vr9p-5pr6",
-    "slug": "ghsa-v5f6-vr9p-5pr6",
-    "vendor": "npm",
-    "product": "@convex-dev/auth",
-    "name": "Convex Auth v1: Account takeover with phone sign-in",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "In @convex-dev/auth before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider. Convex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-hosted and local deployments do not receive it.",
-    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.99 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-8294-qrgq-r2pw",
-    "cveID": "GHSA-8294-qrgq-r2pw",
-    "slug": "ghsa-8294-qrgq-r2pw",
-    "vendor": "npm",
-    "product": "@convex-dev/auth",
-    "name": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-307",
-    "ransomware": false,
-    "description": "Convex strongly recommends Convex Auth v1 users to update to @convex-dev/auth@0.0.99 or later. @convex-dev/auth up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of an account can guess its password without a limit, even when the account is locked after failed sign-ins.",
-    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.99 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-x7w9-v9f4-288p",
-    "cveID": "GHSA-x7w9-v9f4-288p",
-    "slug": "ghsa-x7w9-v9f4-288p",
-    "vendor": "npm",
-    "product": "convex",
-    "name": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-321",
-    "ransomware": false,
-    "description": "Fix: in each project that uses a local deployment, update to convex@1.41.0 or later, then run npx convex dev before using the local deployment again. Before convex@1.41.0, the Convex CLI started every local deployment with the same hardcoded instance secret. Anyone could use it to create a valid admin key.",
-    "requiredAction": "Upgrade convex to version 1.41.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-9mw5-7p28-rvv4",
-    "cveID": "GHSA-9mw5-7p28-rvv4",
-    "slug": "ghsa-9mw5-7p28-rvv4",
-    "vendor": "npm",
-    "product": "convex",
-    "name": "Convex CLI improperly validates local deployment backend versions",
-    "dateAdded": "2026-12-14",
-    "dueDate": "",
-    "cvss": 6.7,
-    "severity": "Medium",
-    "cwe": "CWE-23",
-    "ransomware": false,
-    "description": "Fix: upgrade to convex@1.48.0 or later. In convex 1.32.0 through 1.47.x, the Convex CLI used the backendVersion field of a local deployment's config.json without validating it. Since 1.32.0, that file lives inside the project, at .convex/local/default/config.json.",
-    "requiredAction": "Upgrade convex to version 1.48.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
       }
     ],
     "source": "GITHUB"

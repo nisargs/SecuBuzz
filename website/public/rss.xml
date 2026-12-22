@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:46:26 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:121647: Important: dbus security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121647-important-dbus-security-update-c8e7dfbe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121647-important-dbus-security-update-c8e7dfbe</guid>
+      <description><![CDATA[An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:40:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121647">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:121643: Important: dbus security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121643-important-dbus-security-update-61a1ecb6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121643-important-dbus-security-update-61a1ecb6</guid>
+      <description><![CDATA[An update for dbus is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:34:44 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121643">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>How we built UDP flood protection for Cloudflare Realtime</title>
+      <link>https://secubuzz.com/news/how-we-built-udp-flood-protection-for-cloudflare-r-955ef993</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/how-we-built-udp-flood-protection-for-cloudflare-r-955ef993</guid>
+      <description><![CDATA[Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/dos-protection-stun-turn/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI-Powered Attacks Surge, 3,000% Incident Calls</title>
       <link>https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[The founder of Archetyp Market, the largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in a German court. The court cited the founder's role in facilitating illicit drug sales and money laundering through the platform. The ruling underscores ongoing law enforcement efforts to dismantle darknet marketplaces, with no direct impact on cybersecurity infrastructure.]]></description>
       <pubDate>Tue, 22 Dec 2026 12:17:34 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Low-Impact AMQ Broker 7.14.2 Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7</guid>
-      <description><![CDATA[Red Hat released a low-impact update for AMQ Broker 7.14.2 container images on OpenShift. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, but the overall impact is rated low. Customers should pull the new container images and update the operator; no additional mitigations are required.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:13:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121462">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Anthropic, OpenAI Release AI Models with Enhanced Cyber Capabilities</title>
-      <link>https://secubuzz.com/news/anthropic-openai-release-ai-models-with-enhanced-c-721d1202</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-openai-release-ai-models-with-enhanced-c-721d1202</guid>
-      <description><![CDATA[Anthropic and OpenAI unveiled new AI models, Claude Opus 5.6 and Sonnet 5.6, that claim improved offensive cybersecurity capabilities. The models build on previous versions, offering advanced threat detection and mitigation features, and were announced shortly after Google’s Gemini Titanium release. Security teams should evaluate the models’ capabilities for defensive tooling, noting that no vulnerabilities or exploitation claims were reported.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:01:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Tophant Unveils MopMonk LLM for Red-Team Testing</title>
-      <link>https://secubuzz.com/news/tophant-unveils-mopmonk-llm-for-red-team-testing-21b332b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tophant-unveils-mopmonk-llm-for-red-team-testing-21b332b3</guid>
-      <description><![CDATA[Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain-specific large language model designed for authorized red-team operations and penetration testing. The architecture incorporates dual-use safeguards that limit malicious exploitation while enabling automated binary and web vulnerability validation. Security teams can deploy the preview model on internal infrastructure; no public release is available yet.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html">The Hacker News</source>
       <category>General</category>
     </item>
   </channel>

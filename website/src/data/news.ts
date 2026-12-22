@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-121647-important-dbus-security-update-c8e7dfbe",
+    "title": "RHSA-2026:121647: Important: dbus security update",
+    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121647",
+    "publishedAt": "2026-12-22T18:40:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121647-important-dbus-security-update",
+      "article-c8e7dfbe",
+      "c8e7dfbe",
+      "rhsa-2026-121647-important-dbus-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121643-important-dbus-security-update-61a1ecb6",
+    "title": "RHSA-2026:121643: Important: dbus security update",
+    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121643",
+    "publishedAt": "2026-12-22T18:34:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121643-important-dbus-security-update",
+      "article-61a1ecb6",
+      "61a1ecb6",
+      "rhsa-2026-121643-important-dbus-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "how-we-built-udp-flood-protection-for-cloudflare-r-955ef993",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "publishedAt": "2026-12-22T18:28:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "how-we-built-udp-flood-protection-for-cloudflare-r",
+      "article-955ef993",
+      "955ef993",
+      "how-we-built-udp-flood-protection-for-cloudflare-r-4a3174",
+      "how-we-built-udp-flood-protection-for-cloudflare-realtime"
+    ]
+  },
+  {
     "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
     "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
     "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
@@ -9332,64 +9387,6 @@ export const news: NewsBrief[] = [
       "article-946ee5ce",
       "946ee5ce",
       "litellm-proxy-flaws-permit-admin-takeover-2758cc"
-    ]
-  },
-  {
-    "slug": "ai-reconstructs-shredded-documents-in-minutes-50612564",
-    "title": "AI Reconstructs Shredded Documents in Minutes",
-    "summary": "An AI model, 6.3 Astra, can reconstruct shredded documents from overhead scans, fully recovering four cross-cut shredded files in 20 minutes. The method disperses shreds in a clear box, captures thousands of strobe-light photos, and uses a neural network to assemble fragments without prior context.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-    "publishedAt": "2026-12-18T12:01:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-reconstructs-shredded-documents-in-minutes",
-      "article-50612564",
-      "50612564",
-      "ai-reconstructs-shredded-documents-in-minutes-97de6f"
-    ]
-  },
-  {
-    "slug": "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit-13b819c6",
-    "title": "CISA Adds Ten Exploited Mitel, Acronis Vulnerabilities",
-    "summary": "CISA expanded its Known Exploited Vulnerabilities catalog by adding ten new CVEs affecting Mitel MiCollab and Acronis Backup. The list includes CVE-2026-146857, a Mitel MiCollab SQL injection that permits unauthenticated attackers to execute arbitrary SQL commands and exfiltrate data. Affected vendors should deploy the latest patches, and security teams must monitor for exploitation attempts against these vulnerabilities.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-18T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-146857"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit",
-      "article-13b819c6",
-      "13b819c6",
-      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilit-3505be",
-      "cisa-adds-ten-exploited-mitel-acronis-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "pingam-self-hosted-vulnerability-grants-elevated-a-a1464ef6",
-    "title": "PingAM Self-Hosted Vulnerability Grants Elevated Access",
-    "summary": "Ping Identity’s self-hosted PingAM suffers an improper validation flaw that attackers exploit to gain elevated access. The vulnerability arises from default, unhardened configurations that bypass authentication checks, enabling privilege escalation to administrative roles. Administrators should harden PingAM settings, apply the latest security patch, and restrict default credentials immediately in production.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-    "publishedAt": "2026-12-18T11:41:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pingam-self-hosted-vulnerability-grants-elevated-a",
-      "article-a1464ef6",
-      "a1464ef6",
-      "pingam-self-hosted-vulnerability-grants-elevated-a-1931f0",
-      "pingam-self-hosted-vulnerability-grants-elevated-access"
     ]
   }
 ];
