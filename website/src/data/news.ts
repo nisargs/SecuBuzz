@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-important-gstreamer-security-update-21978037",
+    "title": "Red Hat Issues Important GStreamer Security Update",
+    "summary": "Red Hat released an important security update for GStreamer on Red Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities in GStreamer, each with a CVSS base score indicating significant risk, but no active exploitation has been reported. Users should apply the available patch immediately to mitigate potential exploitation of the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121816",
+    "publishedAt": "2026-12-22T20:25:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-gstreamer-security-update",
+      "article-21978037",
+      "21978037",
+      "red-hat-issues-important-gstreamer-security-update-2efd2f"
+    ]
+  },
+  {
+    "slug": "djl-model-loading-cve-enables-arbitrary-code-execu-df146213",
+    "title": "DJL Model Loading CVE Enables Arbitrary Code Execution",
+    "summary": "CVE-2026-158040 permits attackers to run arbitrary code when DJL loads a model package with precompiled classes or JAR files. The flaw exists in DJL 0.7.0-0.38.0’s model loader, enabling unauthenticated code execution that can compromise the host process. AWS advises upgrading to DJL 0.39.0 or later, or applying the vendor’s patch to block exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+    "publishedAt": "2026-12-22T20:08:42.000Z",
+    "cves": [
+      "CVE-2026-158040"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "djl-model-loading-cve-enables-arbitrary-code-execu",
+      "article-df146213",
+      "df146213",
+      "djl-model-loading-cve-enables-arbitrary-code-execu-562b15",
+      "djl-model-loading-cve-enables-arbitrary-code-execution"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-d-bus-security-update-cff0e528",
+    "title": "Red Hat Issues Important D-Bus Security Update",
+    "summary": "Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121649",
+    "publishedAt": "2026-12-22T20:03:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-d-bus-security-update",
+      "article-cff0e528",
+      "cff0e528",
+      "red-hat-issues-important-d-bus-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "webmin-vulnerability-affects-versions-2-680-917b231e",
+    "title": "Webmin Vulnerability Affects Versions ≤2.680",
+    "summary": "A vulnerability in Webmin versions up to 2.680 and Usermin up to 2.580 allows attackers to exploit the software via the web interface. The flaw arises from unspecified input handling errors, potentially enabling remote code execution. Webmin 2.680 and Usermin 2.580 releases address the issue; administrators should apply the updates promptly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+    "publishedAt": "2026-12-22T19:38:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "webmin-vulnerability-affects-versions-2-680",
+      "article-917b231e",
+      "917b231e",
+      "webmin-vulnerability-affects-versions-2-680-3660a6"
+    ]
+  },
+  {
     "slug": "dbus-update-fixes-local-privilege-escalation-067cec27",
     "title": "Dbus Update Fixes Local Privilege Escalation",
     "summary": "Red Hat released a dbus update for RHEL 7 Extended Lifecycle Support, fixing local privilege escalation flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the dbus patch immediately via standard update channels to mitigate the risks.",
@@ -26,6 +101,43 @@ export const news: NewsBrief[] = [
       "article-067cec27",
       "067cec27",
       "dbus-update-fixes-local-privilege-escalation-2efd28"
+    ]
+  },
+  {
+    "slug": "google-messages-zero-click-rce-chain-exposes-devic-e6abc939",
+    "title": "Google Messages Zero-Click RCE Chain Exposes Devices",
+    "summary": "A researcher chained a path traversal flaw with multiple issues in Google Messages to enable remote code execution on affected devices. The flaw lets an attacker supply a crafted message that triggers path traversal, loading malicious code without user interaction, potentially compromising device integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "publishedAt": "2026-12-22T19:22:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-messages-zero-click-rce-chain-exposes-devic",
+      "article-e6abc939",
+      "e6abc939",
+      "google-messages-zero-click-rce-chain-exposes-devic-4f0af4",
+      "google-messages-zero-click-rce-chain-exposes-devices"
+    ]
+  },
+  {
+    "slug": "guitar-center-exposes-4-3m-payment-cards-3528b3b6",
+    "title": "Guitar Center Exposes 4.3M Payment Cards",
+    "summary": "An e-commerce system breach at Guitar Center on November 27 exposed payment card data for approximately 4.3 million customers. The compromised records included card numbers, expiration dates, and cardholder names, though most cards had already expired. Guitar Center notified affected states and advised customers to monitor accounts and consider new card issuance.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "publishedAt": "2026-12-22T18:51:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "guitar-center-exposes-4-3m-payment-cards",
+      "article-3528b3b6",
+      "3528b3b6",
+      "guitar-center-exposes-4-3m-payment-cards-171e68"
     ]
   },
   {
@@ -211,6 +323,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458",
+    "title": "Vercel Warns of 10,000 Malicious AI Coding Skills",
+    "summary": "Vercel warned that roughly 10,000 malicious AI coding skills on skills.sh lured developers into malware harvesting Windows passwords and crypto wallets. The LeaderboardCoup campaign pushed fake add-ons to the directory’s Hot and Trending lists, boosting download rates. Developers should avoid unknown AI skills, verify source authenticity, and apply security patches to prevent credential theft.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
+    "publishedAt": "2026-12-22T17:31:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vercel-warns-of-10-000-malicious-ai-coding-skills",
+      "article-fbf02458",
+      "fbf02458",
+      "vercel-warns-of-10-000-malicious-ai-coding-skills-f5c393"
+    ]
+  },
+  {
     "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
     "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
     "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
@@ -339,6 +469,24 @@ export const news: NewsBrief[] = [
       "article-45fc1fe2",
       "45fc1fe2",
       "uk-pm-urges-faster-ai-cyber-defense-response-269370"
+    ]
+  },
+  {
+    "slug": "yazio-breach-exposes-26-5m-users-personal-data-c78f24fa",
+    "title": "Yazio Breach Exposes 26.5M Users' Personal Data",
+    "summary": "A data breach at Yazio exposed personal information for about 26.5 million users, including names, emails, body measurements, and subscription records. Passwords, full credit card numbers, and bank account numbers were not affected, but the unauthorized access began on November 15, 2026. Yazio discovered the breach, notified users, and is working to secure its systems and prevent future incidents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+    "publishedAt": "2026-12-22T16:00:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yazio-breach-exposes-26-5m-users-personal-data",
+      "article-c78f24fa",
+      "c78f24fa",
+      "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
     ]
   },
   {
@@ -1124,6 +1272,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-5c8f3538",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
+      "article-5c8f3538",
+      "5c8f3538",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c-2efbd6",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
+    ]
+  },
+  {
     "slug": "tophant-unveils-mopmonk-llm-for-red-team-testing-21b332b3",
     "title": "Tophant Unveils MopMonk LLM for Red-Team Testing",
     "summary": "Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain-specific large language model designed for authorized red-team operations and penetration testing. The architecture incorporates dual-use safeguards that limit malicious exploitation while enabling automated binary and web vulnerability validation. Security teams can deploy the preview model on internal infrastructure; no public release is available yet.",
@@ -1898,6 +2068,26 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "microsoft-msrc-discloses-chrome-svg-use-after-free-8679cac6",
+    "title": "Microsoft MSRC Discloses Chrome SVG Use-After-Free",
+    "summary": "Microsoft MSRC disclosed CVE-2026-141687, a use-after-free flaw in Google Chrome’s SVG engine. The vulnerability permits memory corruption and potential arbitrary code execution when a crafted SVG file is rendered, with a vendor-reported CVSS of 8.1. Users should apply the latest Chrome update via the browser’s update channel or enable automatic updates to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
+    "publishedAt": "2026-12-22T08:28:00.000Z",
+    "cves": [
+      "CVE-2026-141687"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-msrc-discloses-chrome-svg-use-after-free",
+      "article-8679cac6",
+      "8679cac6",
+      "microsoft-msrc-discloses-chrome-svg-use-after-free-1fc1f8"
     ]
   },
   {
@@ -2751,6 +2941,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "sophos-updates-ai-threats-taxonomy-97cd785b",
+    "title": "Sophos Updates AI Threats Taxonomy",
+    "summary": "Sophos X-Ops released an updated AI Threats Taxonomy, reflecting new casework and evolving threat landscape. The revision expands categories and introduces tags such as AI, ARTEX, and Agentic AI to better classify emerging autonomous adversary behaviors. Security teams should review the taxonomy to align detection rules and threat intelligence feeds with the updated classifications.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Sophos Threat Research",
+    "sourceUrl": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sophos-updates-ai-threats-taxonomy",
+      "article-97cd785b",
+      "97cd785b",
+      "sophos-updates-ai-threats-taxonomy-6cd735"
+    ]
+  },
+  {
     "slug": "hmrc-denies-cover-up-claims-after-8-5m-data-breach-b4dc6b21",
     "title": "HMRC Denies Cover-Up Claims After 8.5M Data Breach",
     "summary": "HM Revenue & Customs denied claims of a cover-up after a 2023 hack exposed personal data of 8.5 million taxpayers. The breach compromised sensitive information, including names, addresses, and tax records, but the agency chose not to notify affected individuals. Lawmakers from three parties criticized the agency’s decision, urging transparency and accountability for future incidents.",
@@ -3255,6 +3463,42 @@ export const news: NewsBrief[] = [
       "495df206",
       "red-hat-releases-microshift-4-19-59-security-updat-2ef05b",
       "red-hat-releases-microshift-4-19-59-security-update"
+    ]
+  },
+  {
+    "slug": "apple-releases-ipados-27-3-1-security-update-7b8764f7",
+    "title": "Apple Releases iPadOS 27.3.1 Security Update",
+    "summary": "Apple issued iPadOS 27.3.1 (24C101) to address multiple security issues affecting the operating system. The update includes fixes for memory corruption, privilege escalation, and other vulnerabilities identified in the latest code review, though no specific CVE identifiers are disclosed. Users should download and install the patch via the device’s Software Update feature to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221j/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ipados-27-3-1-security-update",
+      "article-7b8764f7",
+      "7b8764f7",
+      "apple-releases-ipados-27-3-1-security-update-2889ca"
+    ]
+  },
+  {
+    "slug": "apple-releases-macos-27-3-1-security-update-b517c86d",
+    "title": "Apple Releases macOS 27.3.1 Security Update",
+    "summary": "Apple released macOS 27.3.1 (26C91) to patch several security vulnerabilities affecting the desktop operating system. The update addresses memory safety bugs, privilege escalation paths, and other issues uncovered during internal testing, with no CVE identifiers publicly listed. Administrators should apply the update through macOS Software Update or the Apple Business Manager to protect endpoints.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221i/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-macos-27-3-1-security-update",
+      "article-b517c86d",
+      "b517c86d",
+      "apple-releases-macos-27-3-1-security-update-2889ca"
     ]
   },
   {
@@ -9138,249 +9382,6 @@ export const news: NewsBrief[] = [
       "4aa32011",
       "hackers-target-ai-gateways-to-steal-openai-api-key-4eadf1",
       "hackers-target-ai-gateways-to-steal-openai-api-keys-and-aws-"
-    ]
-  },
-  {
-    "slug": "self-spreading-xred-malware-targets-industrial-net-be269024",
-    "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-    "summary": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS).",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-    "publishedAt": "2026-12-18T14:57:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "self-spreading-xred-malware-targets-industrial-net",
-      "article-be269024",
-      "be269024",
-      "self-spreading-xred-malware-targets-industrial-net-27dfdd",
-      "self-spreading-xred-malware-targets-industrial-networks-rais"
-    ]
-  },
-  {
-    "slug": "ai-coding-agents-accelerate-attackers-head-start-1e607faf",
-    "title": "AI Coding Agents Accelerate Attackers' Head Start",
-    "summary": "The discussion highlights how attackers leverage AI coding agents to gain a head start in exploiting software supply chains. The conversation explains that AI-driven code generation can accelerate vulnerability discovery and deployment, increasing risk for fast-moving startups. The speakers recommend integrating secure coding practices, continuous monitoring, and AI-aware threat modeling to mitigate these emerging risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/vlad-kachur-securing-ai-development",
-    "publishedAt": "2026-12-18T14:54:26.900Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-coding-agents-accelerate-attackers-head-start",
-      "article-1e607faf",
-      "1e607faf",
-      "ai-coding-agents-accelerate-attackers-head-start-17e478"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-php-8-3-5325f0c2",
-    "title": "Red Hat Issues Important Update for php:8.3",
-    "summary": "Red Hat released an Important security update for the php:8.3 module on Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several high-severity flaws, each with a CVSS base score documented in the referenced CVE links, but no active exploitation has been reported. Customers should apply the RHSA-2026:118750 update immediately to ensure protection against the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118750",
-    "publishedAt": "2026-12-18T14:40:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-php-8-3",
-      "article-5325f0c2",
-      "5325f0c2",
-      "red-hat-issues-important-update-for-php-8-3-2ef243"
-    ]
-  },
-  {
-    "slug": "deloitte-data-breach-exposes-390-000-employees-nem-a2ac3b7f",
-    "title": "Deloitte Data Breach Exposes 390,000 Employees; NemesIIS Worm Drives Ransomware Attack",
-    "summary": "A Deloitte data breach exposed personal information of approximately 390,000 employees, compromising sensitive staff records. The breach was triggered by the NemesIIS worm, a malicious IIS exploit that escalated to ransomware, allowing attackers to encrypt corporate servers. Immediate remediation requires applying IIS security patches, monitoring for credential anomalies, and enforcing strict controls on digital identity wallets to prevent further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-    "publishedAt": "2026-12-18T14:36:17.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/"
-      }
-    ],
-    "aliases": [
-      "deloitte-data-breach-exposes-390-000-employees-nem",
-      "article-a2ac3b7f",
-      "a2ac3b7f",
-      "deloitte-data-breach-exposes-390-000-employees-nem-54aa22",
-      "deloitte-data-breach-exposes-390-000-employees-nemesiis-worm"
-    ]
-  },
-  {
-    "slug": "1password-breach-via-stolen-github-token-820ab298",
-    "title": "1Password Breach via Stolen GitHub Token",
-    "summary": "A threat actor exploited a stolen GitHub CLI OAuth token belonging to a 1Password developer to access the company's internal repository. The attacker downloaded sensitive data and injected malicious code, compromising the integrity of 1Password’s codebase and potentially exposing user credentials. 1Password should revoke the compromised token, conduct a full code audit, and enforce multi-factor authentication for all developer accounts.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-    "publishedAt": "2026-12-18T14:31:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-breach-via-stolen-github-token",
-      "article-820ab298",
-      "820ab298",
-      "1password-breach-via-stolen-github-token-2d4a62"
-    ]
-  },
-  {
-    "slug": "fake-atlantic-council-portal-delivers-backdoors-to-406dddd1",
-    "title": "Fake Atlantic Council Portal Delivers Backdoors to Mac, Windows",
-    "summary": "Hackers deployed a counterfeit Atlantic Council meeting portal to deliver malicious backdoors to Mac and Windows systems. The operation, named RandApp, also spoofed a CBS News site with a fake guest invitation form, using social engineering to prompt malware downloads. Security teams should verify meeting URLs, block malicious domains, and run anti-malware scans to detect and remove the backdoors.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-    "publishedAt": "2026-12-18T14:26:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-atlantic-council-portal-delivers-backdoors-to",
-      "article-406dddd1",
-      "406dddd1",
-      "fake-atlantic-council-portal-delivers-backdoors-to-aa0ae9",
-      "fake-atlantic-council-portal-delivers-backdoors-to-mac-windo"
-    ]
-  },
-  {
-    "slug": "fbi-warns-of-cita-used-by-north-korean-apt-28a6e15c",
-    "title": "FBI Warns of CITA Used by North Korean APT",
-    "summary": "The FBI warned that North Korean group TraderTraitor uses a front called CITA to lure victims into fake job interviews and code-review tests. These staged interactions covertly install malware, enabling the group to conduct blockchain attacks and exfiltrate cryptocurrency. Security teams should verify employment offers, scrutinize code-review requests, and deploy endpoint detection to block the payload.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-    "publishedAt": "2026-12-18T14:20:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-warns-of-cita-used-by-north-korean-apt",
-      "article-28a6e15c",
-      "28a6e15c",
-      "fbi-warns-of-cita-used-by-north-korean-apt-46847e"
-    ]
-  },
-  {
-    "slug": "chrome-dev-162-released-for-android-12334a11",
-    "title": "Chrome Dev 162 Released for Android",
-    "summary": "Google released Chrome Dev 162 (162.0.8222.0) for Android, now available on Google Play. The update includes new features and changes listed in the Git log, with details on web platform updates provided via the Chromium blog. Users are encouraged to file bugs if issues arise, and the release notes are accessible through the Chrome Release Team's documentation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html",
-    "publishedAt": "2026-12-18T14:13:32.110Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-162-released-for-android",
-      "article-12334a11",
-      "12334a11",
-      "chrome-dev-162-released-for-android-319dfc"
-    ]
-  },
-  {
-    "slug": "deloitte-payroll-breach-exposes-ssns-and-bank-data-6d1fe3d4",
-    "title": "Deloitte Payroll Breach Exposes SSNs and Bank Data",
-    "summary": "An breach of Deloitte LLP’s payroll system exposed data for 389,450 individuals, including names, Social Security numbers, dates of birth, and bank account details. The incident, reported in a December 15 Texas attorney general filing, indicates a data leakage that could enable identity theft and financial fraud. Persons should monitor accounts, change passwords, and consider credit monitoring services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-    "publishedAt": "2026-12-18T14:01:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deloitte-payroll-breach-exposes-ssns-and-bank-data",
-      "article-6d1fe3d4",
-      "6d1fe3d4",
-      "deloitte-payroll-breach-exposes-ssns-and-bank-data-2a4484"
-    ]
-  },
-  {
-    "slug": "huntress-2026-rapid-response-recap-2a1c2d5b",
-    "title": "Huntress 2026 Rapid Response Recap",
-    "summary": "Huntress publishes a recap of its 2026 Rapid Response operations, highlighting the year's most significant incidents. The article outlines the response methodology, lessons learned, and strategic predictions for 2027, offering insights into evolving threat landscapes. It serves as a knowledge base for security teams to refine incident handling and preparedness strategies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/2026-rapid-response-rewind",
-    "publishedAt": "2026-12-18T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-2026-rapid-response-recap",
-      "article-2a1c2d5b",
-      "2a1c2d5b",
-      "huntress-2026-rapid-response-recap-fca7d8"
-    ]
-  },
-  {
-    "slug": "g7-urges-more-support-for-smes-amid-rising-attacks-07f1598b",
-    "title": "G7 Urges More Support for SMEs Amid Rising Attacks",
-    "summary": "The G7 Working Group on Cybersecurity highlighted that escalating attacks on small and midsize enterprises threaten supply chains and the broader economy. The advisory notes that SMEs lack sufficient defensive resources, increasing their vulnerability to credential theft, ransomware, and supply-chain compromise. The group recommends expanded federal funding, shared threat intelligence, and targeted training to bolster SME resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-    "publishedAt": "2026-12-18T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "g7-urges-more-support-for-smes-amid-rising-attacks",
-      "article-07f1598b",
-      "07f1598b",
-      "g7-urges-more-support-for-smes-amid-rising-attacks-58efdf"
-    ]
-  },
-  {
-    "slug": "node-js-vulnerability-in-json-parse-fixed-in-26-15-8bcb1191",
-    "title": "Node.js Vulnerability in JSON.parse Fixed in 26.15.1",
-    "summary": "Node.js versions prior to 26.15.1 and 27.0.0-alpha.0.4.0 contain a critical vulnerability affecting JSON.parse functionality. The flaw allows attackers to execute arbitrary code during JSON parsing, potentially leading to remote code execution on affected servers. Users should upgrade to Node.js 26.15.1 or later, and apply any additional patches released by the Node.js security team.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
-    "publishedAt": "2026-12-18T13:56:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-vulnerability-in-json-parse-fixed-in-26-15",
-      "article-8bcb1191",
-      "8bcb1191",
-      "node-js-vulnerability-in-json-parse-fixed-in-26-15-0bdd0f",
-      "node-js-vulnerability-in-json-parse-fixed-in-26-15-1"
-    ]
-  },
-  {
-    "slug": "dspm-tool-rankings-for-2027-628d2705",
-    "title": "DSPM Tool Rankings for 2027",
-    "summary": "The article ranks top DSPM solutions for 2027, showing how they locate hidden sensitive data, classify it, and flag exposure risks. Wiz leads, Cyera excels in classification depth, and the piece maps vendor integrations. These rankings help organizations pick DSPM tools that match their data discovery, classification, and exposure mitigation needs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-dspm-tools/",
-    "publishedAt": "2026-12-18T13:31:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dspm-tool-rankings-for-2027",
-      "article-628d2705",
-      "628d2705",
-      "dspm-tool-rankings-for-2027-759ff7"
     ]
   }
 ];

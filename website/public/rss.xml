@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:39:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:44:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Important GStreamer Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer-security-update-21978037</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-gstreamer-security-update-21978037</guid>
+      <description><![CDATA[Red Hat released an important security update for GStreamer on Red Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities in GStreamer, each with a CVSS base score indicating significant risk, but no active exploitation has been reported. Users should apply the available patch immediately to mitigate potential exploitation of the identified flaws.]]></description>
+      <pubDate>Tue, 22 Dec 2026 20:25:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121816">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DJL Model Loading CVE Enables Arbitrary Code Execution</title>
+      <link>https://secubuzz.com/news/djl-model-loading-cve-enables-arbitrary-code-execu-df146213</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/djl-model-loading-cve-enables-arbitrary-code-execu-df146213</guid>
+      <description><![CDATA[CVE-2026-158040 permits attackers to run arbitrary code when DJL loads a model package with precompiled classes or JAR files. The flaw exists in DJL 0.7.0-0.38.0’s model loader, enabling unauthenticated code execution that can compromise the host process. AWS advises upgrading to DJL 0.39.0 or later, or applying the vendor’s patch to block exploitation.]]></description>
+      <pubDate>Tue, 22 Dec 2026 20:08:42 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important D-Bus Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-d-bus-security-update-cff0e528</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-d-bus-security-update-cff0e528</guid>
+      <description><![CDATA[Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.]]></description>
+      <pubDate>Tue, 22 Dec 2026 20:03:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121649">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Webmin Vulnerability Affects Versions ≤2.680</title>
+      <link>https://secubuzz.com/news/webmin-vulnerability-affects-versions-2-680-917b231e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/webmin-vulnerability-affects-versions-2-680-917b231e</guid>
+      <description><![CDATA[A vulnerability in Webmin versions up to 2.680 and Usermin up to 2.580 allows attackers to exploit the software via the web interface. The flaw arises from unspecified input handling errors, potentially enabling remote code execution. Webmin 2.680 and Usermin 2.580 releases address the issue; administrators should apply the updates promptly.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:38:44 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Dbus Update Fixes Local Privilege Escalation</title>
       <link>https://secubuzz.com/news/dbus-update-fixes-local-privilege-escalation-067cec27</link>
@@ -15,6 +51,24 @@
       <pubDate>Tue, 22 Dec 2026 19:34:02 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121668">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Messages Zero-Click RCE Chain Exposes Devices</title>
+      <link>https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</guid>
+      <description><![CDATA[A researcher chained a path traversal flaw with multiple issues in Google Messages to enable remote code execution on affected devices. The flaw lets an attacker supply a crafted message that triggers path traversal, loading malicious code without user interaction, potentially compromising device integrity.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:22:06 GMT</pubDate>
+      <source url="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages">Dark Reading</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Guitar Center Exposes 4.3M Payment Cards</title>
+      <link>https://secubuzz.com/news/guitar-center-exposes-4-3m-payment-cards-3528b3b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/guitar-center-exposes-4-3m-payment-cards-3528b3b6</guid>
+      <description><![CDATA[An e-commerce system breach at Guitar Center on November 27 exposed payment card data for approximately 4.3 million customers. The compromised records included card numbers, expiration dates, and cardholder names, though most cards had already expired. Guitar Center notified affected states and advised customers to monitor accounts and consider new card issuance.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:51:00 GMT</pubDate>
+      <source url="https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Kernel-rt Update Addresses Privilege Escalation Flaws</title>
@@ -107,6 +161,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Vercel Warns of 10,000 Malicious AI Coding Skills</title>
+      <link>https://secubuzz.com/news/vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458</guid>
+      <description><![CDATA[Vercel warned that roughly 10,000 malicious AI coding skills on skills.sh lured developers into malware harvesting Windows passwords and crypto wallets. The LeaderboardCoup campaign pushed fake add-ons to the directory’s Hot and Trending lists, boosting download rates. Developers should avoid unknown AI skills, verify source authenticity, and apply security patches to prevent credential theft.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:31:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/malicious-ai-coding-skills/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>AI-Powered Attacks Surge, 3,000% Incident Calls</title>
       <link>https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</guid>
@@ -168,6 +231,15 @@
       <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
       <source url="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Yazio Breach Exposes 26.5M Users&apos; Personal Data</title>
+      <link>https://secubuzz.com/news/yazio-breach-exposes-26-5m-users-personal-data-c78f24fa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-exposes-26-5m-users-personal-data-c78f24fa</guid>
+      <description><![CDATA[A data breach at Yazio exposed personal information for about 26.5 million users, including names, emails, body measurements, and subscription records. Passwords, full credit card numbers, and bank account numbers were not affected, but the unauthorized access began on November 15, 2026. Yazio discovered the breach, notified users, and is working to secure its systems and prevent future incidents.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/yazio-hacked-users-data-exposed/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Chrome WebRTC Use-After-Free CVE-2026-141858</title>
@@ -384,78 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 13:52:09 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121481">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Yodeck Cloud Breach Enables Malware Deployment</title>
-      <link>https://secubuzz.com/news/yodeck-cloud-breach-enables-malware-deployment-539cdf02</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yodeck-cloud-breach-enables-malware-deployment-539cdf02</guid>
-      <description><![CDATA[Attackers breached Yodeck’s cloud infrastructure on December 19, gaining unauthorized access to account data and control over the platform. The intrusion allowed delivery of malicious widgets to Yodeck Players, causing blank displays or erratic behavior and exposing customer content and credentials. Yodeck has notified affected customers, applied security patches, and recommends verifying account integrity and updating firmware on all players.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:48:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>OpenAI Releases GPT-6.2 Cyber for Vulnerability Discovery</title>
-      <link>https://secubuzz.com/news/openai-releases-gpt-6-2-cyber-for-vulnerability-di-5ffdccf7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openai-releases-gpt-6-2-cyber-for-vulnerability-di-5ffdccf7</guid>
-      <description><![CDATA[OpenAI unveiled GPT-6.2 Cyber, a tool that reverse-engineers compiled software and firmware to identify security flaws without source code. The model can generate exploits and propose patches, enabling automated vulnerability analysis across binaries and embedded firmware. Security teams should evaluate the tool’s outputs for accuracy, integrate it into their testing pipelines, and remain cautious of potential misuse.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:47:29 GMT</pubDate>
-      <source url="https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>libcaca Integer Overflows Enable DoS and Heap Disclosure</title>
-      <link>https://secubuzz.com/news/libcaca-integer-overflows-enable-dos-and-heap-disc-dd963b71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libcaca-integer-overflows-enable-dos-and-heap-disc-dd963b71</guid>
-      <description><![CDATA[Ubuntu’s libcaca library has integer overflow and out-of-bounds read flaws in its .caca importer, letting attackers trigger crashes or read heap memory via crafted files. The flaws stem from unchecked size calculations during parsing, enabling denial-of-service or sensitive data leakage without authentication. Ubuntu has issued a patch; users should upgrade libcaca to the latest version to mitigate the risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:47:29 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9890-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues libtalloc Update for RHEL 10.0</title>
-      <link>https://secubuzz.com/news/red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab</guid>
-      <description><![CDATA[Red Hat issued a libtalloc update for RHEL 10.0 Extended Update Support, addressing several vulnerabilities. The flaws, rated Important, have CVSS base scores around 7-8 and could enable local privilege escalation or denial of service. Red Hat has released the patch; administrators should apply it promptly to mitigate the risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:36:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121482">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Airia Enhances AI Control Plane with Identity Controls</title>
-      <link>https://secubuzz.com/news/airia-enhances-ai-control-plane-with-identity-cont-217c9469</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/airia-enhances-ai-control-plane-with-identity-cont-217c9469</guid>
-      <description><![CDATA[Airia announced an expansion of its AI control plane, adding agent identity and delegation controls. The update binds each model and tool call to a verified agent identity, enabling authority delegation across platforms such as LangChain, Microsoft Copilot Studio, and Claude Code. Organizations should integrate the new controls into their AI workflows to enforce agent permissions and mitigate misuse risks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:33:50 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Australia Attributes Cyberattacks to Criminal Groups</title>
-      <link>https://secubuzz.com/news/australia-attributes-cyberattacks-to-criminal-grou-fd012f2b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-attributes-cyberattacks-to-criminal-grou-fd012f2b</guid>
-      <description><![CDATA[Australia reported that a wave of cyberattacks, including a disruption at Woolworths, was carried out by criminal groups rather than state actors. The attacks caused Woolworths to suspend online shopping and grocery deliveries, highlighting the operational impact of non-state criminal activity. Australian authorities advise businesses to strengthen security controls and monitor for similar intrusion patterns.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:33:46 GMT</pubDate>
-      <source url="https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Yazio Breach Reveals Personal Data of Millions</title>
-      <link>https://secubuzz.com/news/yazio-breach-reveals-personal-data-of-millions-56a1671e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-reveals-personal-data-of-millions-56a1671e</guid>
-      <description><![CDATA[A breach at the calorie-tracking app Yazio exposed users’ weight, height, dietary goals, and other personal information. The incident indicates that Yazio’s data storage or transmission controls were insufficient, potentially allowing attackers to retrieve sensitive health data. Affected users should review account activity, change passwords, and monitor for unusual behavior while Yazio works to strengthen its security posture.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:24:18 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Brava Voyage Integrates Real-World SecOps into CTF</title>
-      <link>https://secubuzz.com/news/brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf</guid>
-      <description><![CDATA[Brava Voyage introduces a CTF environment that incorporates real-world security operations workflows. The platform blends human judgment with AI assistants, scripts, and automated tools to reflect the current SecOps landscape. Participants must adapt to this hybrid model, ensuring their skill assessments align with operational realities and maintain readiness for real-world incident response.]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:00:15 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

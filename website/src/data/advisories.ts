@@ -52,6 +52,546 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-150361",
+    "cveID": "CVE-2026-150361",
+    "slug": "cve-2026-150361",
+    "vendor": "Pip",
+    "product": "zeep",
+    "name": "zeep: XML Signature Wrapping in WS-Security signature verification",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "zeep's WS-Security signature verification (zeep.wsse.signature.Signature, MemorySignature, BinarySignature and verify_envelope()) is vulnerable to XML Signature Wrapping (XSW). Verification checked that the signature was cryptographically valid for the elements it referenced, but not that those elements were the ones the application processes.",
+    "requiredAction": "Upgrade zeep to version 5.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150361"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145164",
+    "cveID": "CVE-2026-145164",
+    "slug": "cve-2026-145164",
+    "vendor": "npm",
+    "product": "domutils",
+    "name": "domutils: Nested feed items multiply media objects in getFeed()",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Applications that read RSS or Atom feeds from untrusted input with domutils' getFeed(), including through htmlparser2's parseFeed(), are affected. getFeed() collected item and entry elements at any depth, and the media elements at any depth below each of them.",
+    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-129313",
+    "cveID": "CVE-2026-129313",
+    "slug": "cve-2026-129313",
+    "vendor": "npm",
+    "product": "@enclave-vm/core",
+    "name": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-693",
+    "ransomware": false,
+    "description": "With the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the + operator, not where it is resolved.",
+    "requiredAction": "Upgrade @enclave-vm/core to version 2.19.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129313"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145156",
+    "cveID": "CVE-2026-145156",
+    "slug": "cve-2026-145156",
+    "vendor": "npm",
+    "product": "sanitize-html",
+    "name": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "sanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL <animate> or <set> element animate a link's xlink:href to a javascript: URL when attributeName has an extra colon, for example attributeName=\"xlink:href:x\".",
+    "requiredAction": "Upgrade sanitize-html to version 2.18.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102648",
+    "cveID": "CVE-2026-102648",
+    "slug": "cve-2026-102648",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.opendj:opendj-dsml-servlet",
+    "name": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-184",
+    "ransomware": false,
+    "description": "The DSMLv2 gateway (opendj-dsml-servlet) can fetch xsd:anyURI values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9). That check is incomplete: some IPv6 address forms that carry an IPv4 address inside them are not recognized as internal.",
+    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-dsml-servlet to version 5.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102648"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102689",
+    "cveID": "CVE-2026-102689",
+    "slug": "cve-2026-102689",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-shared",
+    "name": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "OpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the sector_identifier_uri supplied during OpenID Connect dynamic client registration (CVE-2026-63467) and the callback URL registered through the entitlement listener REST endpoint (CVE-2026-63484). The address check in that validator is incomplete.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-shared to version 16.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102689"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-104878",
+    "cveID": "CVE-2026-104878",
+    "slug": "cve-2026-104878",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-federation-library",
+    "name": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "OpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-federation-library to version 16.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104878"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-104197",
+    "cveID": "CVE-2026-104197",
+    "slug": "cve-2026-104197",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-entitlements",
+    "name": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-470",
+    "ransomware": false,
+    "description": "The entitlement applications (policy set) REST endpoint under /json/{realm}/applications lets the caller configure several extension points of a policy set by Java class name.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-entitlements to version 16.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104197"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-86600",
+    "cveID": "CVE-2026-86600",
+    "slug": "cve-2026-86600",
+    "vendor": "npm",
+    "product": "snowflake-sdk",
+    "name": "Snowflake drivers: Workload identity attestation generated before login host validation",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-441",
+    "ransomware": false,
+    "description": "In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fresh attestation and send it to a host they control.",
+    "requiredAction": "Upgrade snowflake-sdk to version 3.3.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86600"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-149154",
+    "cveID": "CVE-2026-149154",
+    "slug": "cve-2026-149154",
+    "vendor": "Go",
+    "product": "netbird · netbirdio",
+    "name": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-73",
+    "ransomware": false,
+    "description": "Any unprivileged local user can make the NetBird daemon read arbitrary files as root. The daemon socket at /var/run/netbird.sock accepts unauthenticated local requests. By setting an arbitrary path through RegisterUILog and then requesting a debug bundle, an attacker can cause the root-privileged daemon to include that file in the bundle and upload it to an attacker-controlled loopback endpoint.",
+    "requiredAction": "Upgrade netbird · netbirdio to version 0.76.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149154"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77565",
+    "cveID": "CVE-2026-77565",
+    "slug": "cve-2026-77565",
+    "vendor": "Go",
+    "product": "devguard · l3montree-dev",
+    "name": "DevGuard may allow adding arbitrary users to an organization without their consent",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 2.1,
+    "severity": "Low",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "The organization “change role” endpoint grants a role to any user ID passed in the URL path without verifying that the user was ever invited to, or is already a member of, the organization: OrgController.ChangeRole (controllers/org_controller.go:282-316) immediately revokes and (re)grants the role for the supplied userID. It never checks for an existing invitation or membership.",
+    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77565"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102343",
+    "cveID": "CVE-2026-102343",
+    "slug": "cve-2026-102343",
+    "vendor": "npm",
+    "product": "chrome-devtools-axi",
+    "name": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.3,
+    "severity": "High",
+    "cwe": "CWE-290",
+    "ransomware": false,
+    "description": "chrome-devtools-axi runs a long-lived local \"bridge\" HTTP server (default that proxies requests straight into chrome-devtools-mcp, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP).",
+    "requiredAction": "Upgrade chrome-devtools-axi to version 0.1.27 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102288",
+    "cveID": "CVE-2026-102288",
+    "slug": "cve-2026-102288",
+    "vendor": "Rust (Cargo)",
+    "product": "crw-server",
+    "name": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.3,
+    "severity": "High",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "In crw-server before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary: - POST /admin/breakers/reset - GET /metrics - GET /metrics/renderer-breakers On a deployment that had API keys configured, these three routes were still reachable with no credential.",
+    "requiredAction": "Upgrade crw-server to version 0.26.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-97386",
+    "cveID": "CVE-2026-97386",
+    "slug": "cve-2026-97386",
+    "vendor": "Pip",
+    "product": "AbstractIntegratedModule",
+    "name": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-502",
+    "ransomware": false,
+    "description": "- Vulnerabilities and Impacts AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: - Vulnerability — pickle.loads() before signature verification (line 6797) CONFIRMED.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97386"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-97385",
+    "cveID": "CVE-2026-97385",
+    "slug": "cve-2026-97385",
+    "vendor": "Pip",
+    "product": "AbstractIntegratedModule",
+    "name": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "- Vulnerabilities and Impacts AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: ✅ Vulnerability — allowed_ips empty = allow all (line 5714) CONFIRMED.",
+    "requiredAction": "Upgrade AbstractIntegratedModule to version 0.8.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97385"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-97384",
+    "cveID": "CVE-2026-97384",
+    "slug": "cve-2026-97384",
+    "vendor": "Pip",
+    "product": "AbstractIntegratedModule",
+    "name": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 0,
+    "severity": "Low",
+    "cwe": "CWE-668",
+    "ransomware": false,
+    "description": "- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: - Vulnerability — binds to 0.0.0.0 (line 6010) CONFIRMED. No IP restriction at the bind level in beta version.",
+    "requiredAction": "Upgrade AbstractIntegratedModule to version 0.8.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97384"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85735",
+    "cveID": "CVE-2026-85735",
+    "slug": "cve-2026-85735",
+    "vendor": "Pip",
+    "product": "mcp-shell-server",
+    "name": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "mcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands.",
+    "requiredAction": "Upgrade mcp-shell-server to version 1.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-63488",
+    "cveID": "CVE-2026-63488",
+    "slug": "cve-2026-63488",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-core",
+    "name": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-90",
+    "ransomware": false,
+    "description": "The certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (AMCertStore.setSearchFilter). An attacker who can present a client certificate with LDAP filter metacharacters (*, (, ), \\) in its Subject DN can inject into the filter.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-core to version 16.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63488"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-63487",
+    "cveID": "CVE-2026-63487",
+    "slug": "cve-2026-63487",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-entitlements",
+    "name": "OpenAM: LDAP injection in entitlement REST API",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-90",
+    "ransomware": false,
+    "description": "The entitlement REST API (/ws/1/entitlement/privilege) builds LDAP search filters by directly concatenating the user-supplied filter query-parameter value, without RFC 4515 escaping (SearchFilter.getFilter). Any authenticated user can inject LDAP filter metacharacters (*, (, ), \\) into the entitlement/policy search filter.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-entitlements to version 16.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63487"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-63485",
+    "cveID": "CVE-2026-63485",
+    "slug": "cve-2026-63485",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.openam:openam-certs",
+    "name": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "When CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate before completing PKIX trust-chain validation.",
+    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-certs to version 16.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63485"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-63484",
     "cveID": "CVE-2026-63484",
     "slug": "cve-2026-63484",
@@ -862,411 +1402,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-137940",
-    "cveID": "CVE-2026-137940",
-    "slug": "cve-2026-137940",
-    "vendor": "Pip",
-    "product": "pillow",
-    "name": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-190",
-    "ransomware": false,
-    "description": "ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carrying INT32_MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137940"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-149639",
-    "cveID": "CVE-2026-149639",
-    "slug": "cve-2026-149639",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 2.1,
-    "severity": "Low",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of Element.executeJs, callJsFunction or a JsFunction capture. An application that passes a JsonNode, a Map or a bean whose keys come from data lets whoever wrote that data send specially crafted JSON structures that the browser interprets as Flow's own.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149639"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-120326",
-    "cveID": "CVE-2026-120326",
-    "slug": "cve-2026-120326",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:flow-server",
-    "name": "Vaadin Flow allows Content-Disposition parameter injection through download filenames",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 2,
-    "severity": "Low",
-    "cwe": "CWE-116",
-    "ransomware": false,
-    "description": "DownloadEvent.setFileName(String) writes the download file name into the Content-Disposition header without escaping it. For a pure US-ASCII name the header is built as attachment; filename=\"<name>\" with the name inserted verbatim, so a double quote in the name closes the quoted string early and the rest is read by the browser as further header parameters.",
-    "requiredAction": "Upgrade com.vaadin:flow-server to version 24.9.31 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120326"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-107588",
-    "cveID": "CVE-2026-107588",
-    "slug": "cve-2026-107588",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 2.1,
-    "severity": "Low",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own.",
-    "requiredAction": "Upgrade com.vaadin:vaadin to version 23.6.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107588"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-149205",
-    "cveID": "CVE-2026-149205",
-    "slug": "cve-2026-149205",
-    "vendor": "Pip",
-    "product": "numcodecs",
-    "name": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-502",
-    "ransomware": false,
-    "description": "The numcodecs.pickles.Pickle codec decodes data by calling pickle.loads on the input buffer. Deserializing untrusted pickle data can execute arbitrary code during decoding.",
-    "requiredAction": "Upgrade numcodecs to version 0.17.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149205"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145573",
-    "cveID": "CVE-2026-145573",
-    "slug": "cve-2026-145573",
-    "vendor": "Pip",
-    "product": "ultrajson",
-    "name": "ultrajson leaks objects returned by a recursive `default` handler",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "ultrajson leaks one reference on every failed ujson.dumps()/ujson.dump()/ujson.encode() call if it uses a default= handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.",
-    "requiredAction": "Upgrade ultrajson to version 6.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145573"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134166",
-    "cveID": "CVE-2026-134166",
-    "slug": "cve-2026-134166",
-    "vendor": "npm",
-    "product": "probe-image-size",
-    "name": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "In the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent gave 1,564 MB of resident memory.",
-    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134166"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134165",
-    "cveID": "CVE-2026-134165",
-    "slug": "cve-2026-134165",
-    "vendor": "npm",
-    "product": "probe-image-size",
-    "name": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "In the stream and URL paths, an AVIF file whose first ftyp box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.",
-    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134165"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134164",
-    "cveID": "CVE-2026-134164",
-    "slug": "cve-2026-134164",
-    "vendor": "npm",
-    "product": "probe-image-size",
-    "name": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes probe.sync block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for probe(stream) and probe(url).",
-    "requiredAction": "Upgrade probe-image-size to version 7.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134164"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-110803",
-    "cveID": "CVE-2026-110803",
-    "slug": "cve-2026-110803",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin-server",
-    "name": "Vaadin Framework 8 session lock leak allows denial of service",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the container thread returns to its pool still owning it.",
-    "requiredAction": "Upgrade com.vaadin:vaadin-server to version 8.32.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110803"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137058",
-    "cveID": "CVE-2026-137058",
-    "slug": "cve-2026-137058",
-    "vendor": "npm",
-    "product": "cron-parser",
-    "name": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A crafted cron expression whose single field repeats a wildcard-list token (,,*,…) makes CronExpressionParser.parse() expand that field, at parse time, into an array of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or element cap.",
-    "requiredAction": "Upgrade cron-parser to version 5.10.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137058"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-92543",
-    "cveID": "CVE-2026-92543",
-    "slug": "cve-2026-92543",
-    "vendor": "Go",
-    "product": "moby (v2) · moby",
-    "name": "Docker Engine insecure-registry fallback via malicious DNS responses",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 7.6,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list.",
-    "requiredAction": "Upgrade moby (v2) · moby to version 2.0.0-beta.25 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92543"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139877",
-    "cveID": "CVE-2026-139877",
-    "slug": "cve-2026-139877",
-    "vendor": "npm",
-    "product": "mysql2",
-    "name": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "When a MySQL server runs with the NO_BACKSLASH_ESCAPES SQL mode, mysql2's client-side escaping is unsafe and values passed to connection.query() are vulnerable to SQL injection - including through the standard parameterised connection.query('… WHERE x = ?', [value]) pattern that is relied on as safe. - Root cause: mysql2 escapes a single quote as \\' regardless of SQL mode.",
-    "requiredAction": "Upgrade mysql2 to version 3.25.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139877"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59182",
-    "cveID": "CVE-2026-59182",
-    "slug": "cve-2026-59182",
-    "vendor": "Go",
-    "product": "shellhub · shellhub-io",
-    "name": "ShellHub passes untrusted environment variables into SSH sessions",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-454",
-    "ransomware": false,
-    "description": "ShellHub SSH server is vulnerable to environment variable injection attacks, allowing authenticated users to set dangerous environment variables that can expose sensitive system information and potentially compromise security.",
-    "requiredAction": "Upgrade shellhub · shellhub-io to version 0.26.0-rc.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59182"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2024-52808",
-    "cveID": "CVE-2024-52808",
-    "slug": "cve-2024-52808",
-    "vendor": "Go",
-    "product": "minder · mindersec",
-    "name": "Minder emails have HTML injection through organization names",
-    "dateAdded": "2026-12-21",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "Issue: Details of following issue where attackers are able to inject HTML into the organization field at Steps to reproduce: Register at Inject the organization with fake login HTML payload. Open the victim's test email, HTML will be rendered. <img width=\"977\" alt=\"Screenshot 2024-08-20 at 2 39 31 AM\" src=\" Fake login page in the email template. FIX: please encode and validate input fields.",
-    "requiredAction": "Upgrade minder · mindersec to version 0.0.73 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52808"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-152070",
     "slug": "cve-2026-152070",
     "vendor": "Acronis",
@@ -1515,141 +1650,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "CVE-2026-136173",
-    "cveID": "CVE-2026-136173",
-    "slug": "cve-2026-136173",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
-    "dateAdded": "2026-12-18",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, setSrc) reaches the same sink. Full advisory and mitigation:",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136173"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-120350",
-    "cveID": "CVE-2026-120350",
-    "slug": "cve-2026-120350",
-    "vendor": "npm",
-    "product": "@vaadin/rich-text-editor",
-    "name": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
-    "dateAdded": "2026-12-18",
-    "dueDate": "",
-    "cvss": 5.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.",
-    "requiredAction": "Upgrade @vaadin/rich-text-editor to version 25.2.17 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120350"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-110737",
-    "cveID": "CVE-2026-110737",
-    "slug": "cve-2026-110737",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Vaadin Flow push endpoint permits cross-origin reads",
-    "dateAdded": "2026-12-18",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-346",
-    "ransomware": false,
-    "description": "The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes whatever Origin the request carries.",
-    "requiredAction": "Upgrade com.vaadin:vaadin to version 14.14.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110737"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-34583",
-    "cveID": "CVE-2026-34583",
-    "slug": "cve-2026-34583",
-    "vendor": "npm",
-    "product": "terriajs-server",
-    "name": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-    "dateAdded": "2026-12-18",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "The blacklistedAddresses array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces. The current blacklist includes common private ranges but omits several important blocks.",
-    "requiredAction": "Upgrade terriajs-server to version 5.0.0-alpha.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34583"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-91860",
-    "cveID": "CVE-2026-91860",
-    "slug": "cve-2026-91860",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-    "dateAdded": "2026-12-18",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to every object in the running application.",
-    "requiredAction": "Upgrade com.vaadin:vaadin to version 23.6.14 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91860"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-151754",
