@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "product-showcase-certo-antispy-checks-for-spyware-d69860a8",
+    "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+    "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
+    "publishedAt": "2026-12-22T05:30:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "product-showcase-certo-antispy-checks-for-spyware",
+      "article-d69860a8",
+      "d69860a8",
+      "product-showcase-certo-antispy-checks-for-spyware-348df6",
+      "product-showcase-certo-antispy-checks-for-spyware-and-securi"
+    ]
+  },
+  {
+    "slug": "red-hat-sssd-update-for-rhel-10-2-eus-fc2a68fd",
+    "title": "Red Hat sssd Update for RHEL 10.2 EUS",
+    "summary": "Red Hat released a security update for sssd on Enterprise Linux 10.2 EUS, addressing privilege-escalation vulnerabilities. The advisory rates the update as Important and links each flaw’s CVSS score via CVE references, though no specific CVE IDs are listed. Red Hat recommends applying the sssd patch immediately to mitigate exploitation, with no additional workarounds required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121305",
+    "publishedAt": "2026-12-22T05:23:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-sssd-update-for-rhel-10-2-eus",
+      "article-fc2a68fd",
+      "fc2a68fd",
+      "red-hat-sssd-update-for-rhel-10-2-eus-2efd1c"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kernel-security-update-for-rhel-8-d222107e",
     "title": "Red Hat Releases Kernel Security Update for RHEL 8.8",
     "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services. The update fixes multiple kernel flaws rated Important, with CVSS scores linked to CVE references, potentially enabling privilege escalation or denial of service in production environments. Apply RHSA-2026:121298 immediately across all affected nodes to mitigate the vulnerabilities.",
@@ -30,6 +67,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-zero-day-exploited-in-targeted-spyware-432a59fe",
+    "title": "Apple Zero-Day Exploited in Targeted Spyware",
+    "summary": "Apple confirmed a zero-day in MobileBackup was exploited in targeted spyware attacks against users on iOS before 27.3. The flaw, CVE-2026-145459, enabled unauthenticated privileged access, and Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21 to patch it. Apple urges users to install the update immediately and monitor for suspicious activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/iphone-zero-day/",
+    "publishedAt": "2026-12-22T04:06:51.000Z",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-zero-day-exploited-in-targeted-spyware",
+      "article-432a59fe",
+      "432a59fe",
+      "apple-zero-day-exploited-in-targeted-spyware-619ffa"
+    ]
+  },
+  {
     "slug": "red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b",
     "title": "Red Hat Issues Samba Security Update for RHEL 9.6",
     "summary": "Red Hat released a Samba security update for RHEL 9.6 Extended Update Support. The update addresses multiple Samba vulnerabilities rated Important, with CVSS scores linked to CVE references, potentially allowing privilege escalation or denial of service in production environments. Apply RHSA-2026:121289 immediately across all affected nodes to mitigate the vulnerabilities.",
@@ -45,6 +102,42 @@ export const news: NewsBrief[] = [
       "article-6fff349b",
       "6fff349b",
       "red-hat-issues-samba-security-update-for-rhel-9-6-2efd19"
+    ]
+  },
+  {
+    "slug": "openai-finds-router-and-firewall-root-flaws-49613efd",
+    "title": "OpenAI Finds Router and Firewall Root Flaws",
+    "summary": "OpenAI’s GPT-6.2 Cyber model found vulnerabilities that could give attackers root access to Wi-Fi routers and run commands on enterprise firewalls without credentials. The internal research indicates remote code execution paths that bypass authentication, but no public proof-of-concept exploits have been disclosed. Security teams should evaluate affected devices, apply vendor firmware updates when available, and monitor traffic for anomalies.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/",
+    "publishedAt": "2026-12-22T03:30:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-finds-router-and-firewall-root-flaws",
+      "article-49613efd",
+      "49613efd",
+      "openai-finds-router-and-firewall-root-flaws-370a6d"
+    ]
+  },
+  {
+    "slug": "github-warns-of-unpatched-open-source-flaws-399138a1",
+    "title": "GitHub Warns of Unpatched Open-Source Flaws",
+    "summary": "GitHub warns that critical open-source security flaws may remain unpatched as private vulnerability reports outpace maintainers. From January to August 2026, researchers filed 85,520 reports, 8.4 times the 10,147 in 2025, with 40,440 pending decisions, up from 6,256. The platform urges maintainers to prioritize triage and suggests implementing automated triage tools to reduce backlog.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/",
+    "publishedAt": "2026-12-22T03:11:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-warns-of-unpatched-open-source-flaws",
+      "article-399138a1",
+      "399138a1",
+      "github-warns-of-unpatched-open-source-flaws-7a2188"
     ]
   },
   {
@@ -252,21 +345,26 @@ export const news: NewsBrief[] = [
   },
   {
     "slug": "red-hat-releases-kernel-security-update-for-rhel-1-7122eadb",
-    "title": "Red Hat Releases Kernel Security Update for RHEL 10.0",
-    "summary": "Red Hat released a kernel security update for RHEL 10.0 EUS, fixing multiple critical kernel bugs. The patch addresses several vulnerabilities with CVSS scores indicating significant impact, though no CVE IDs are named. Apply the update immediately to secure the system and consult the advisory’s CVE references for detailed severity guidance.",
+    "title": "Red Hat Releases Kernel Security Update for RHEL 10.0 EUS Addressing Privilege Escalation Flaws",
+    "summary": "Red Hat issued an important kernel security update for Red Hat Enterprise Linux 10.0 Extended Update Support. The patch resolves multiple vulnerabilities enabling privilege escalation and denial of service, with CVSS scores reflecting high severity. Administrators should apply the update immediately and review the advisory’s CVE references for detailed mitigation guidance.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "Red Hat Security Advisories",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120884",
     "publishedAt": "2026-12-21T23:27:38.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121297"
+      }
+    ],
     "aliases": [
       "red-hat-releases-kernel-security-update-for-rhel-1",
       "article-7122eadb",
       "7122eadb",
       "red-hat-releases-kernel-security-update-for-rhel-1-2efcbb",
-      "red-hat-releases-kernel-security-update-for-rhel-10-0"
+      "red-hat-releases-kernel-security-update-for-rhel-10-0-eus-ad"
     ]
   },
   {
@@ -975,6 +1073,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-grub2-security-update-00c9684f",
+    "title": "Red Hat Issues Grub2 Security Update",
+    "summary": "Red Hat released a security update for grub2 on RHEL 8 to address identified vulnerabilities. The patch mitigates unspecified privilege-escalation or boot-time tampering flaws; CVSS base scores are provided via CVE references. Red Hat recommends applying the grub2 update immediately, which also includes minor bug fixes unrelated to security; no workarounds are listed.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120575",
+    "publishedAt": "2026-12-21T15:56:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-grub2-security-update",
+      "article-00c9684f",
+      "00c9684f",
+      "red-hat-issues-grub2-security-update-2efcb0"
+    ]
+  },
+  {
     "slug": "ubuntu-kernel-patch-addresses-multiple-raspberry-p-0d9428ae",
     "title": "Ubuntu Kernel Patch Addresses Multiple Raspberry Pi Vulnerabilities",
     "summary": "A Linux kernel flaw on Raspberry Pi devices allowed local attackers to trigger memory exhaustion via POSIX file locks, as identified in CVE-2022-0480. The vulnerability, along with additional flaws in IOMMU, NVME, BTRFS, and Ethernet bridge subsystems (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320), could lead to denial of service or potentially system compromise. Ubuntu released an update; apply the latest kernel patch.",
@@ -1015,6 +1131,25 @@ export const news: NewsBrief[] = [
       "article-126b6fa9",
       "126b6fa9",
       "kernel-update-for-rhel-10-2-eus-2efcaf"
+    ]
+  },
+  {
+    "slug": "postgresql-12-update-addresses-critical-security-f-530e5d76",
+    "title": "PostgreSQL 12 Update Addresses Critical Security Flaw",
+    "summary": "Red Hat released a security update for the postgresql:12 module on RHEL 8.6, addressing a critical flaw that could allow access to database data. The vulnerability, detailed in linked CVE references, permits privilege escalation within the database server, exposing sensitive information. Administrators should apply the RHSA-2026:120577 update immediately, verify module integrity, and review database access controls to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120577",
+    "publishedAt": "2026-12-21T15:40:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "postgresql-12-update-addresses-critical-security-f",
+      "article-530e5d76",
+      "530e5d76",
+      "postgresql-12-update-addresses-critical-security-f-2efcb0",
+      "postgresql-12-update-addresses-critical-security-flaw"
     ]
   },
   {
@@ -1234,6 +1369,24 @@ export const news: NewsBrief[] = [
       "76348102",
       "recap-wechat-0-click-microsoft-365-spoofing-redis-5ffc6f",
       "recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-pa"
+    ]
+  },
+  {
+    "slug": "ai-quantum-models-expose-encryption-weaknesses-12dc8006",
+    "title": "AI, Quantum Models Expose Encryption Weaknesses",
+    "summary": "AI models have uncovered mathematical weaknesses in widely used encryption algorithms, prompting governments to urge organizations to act swiftly. The discovery reveals that quantum-driven computations can break current public-key schemes, raising concerns about data confidentiality and regulatory compliance. Security teams should evaluate algorithmic resilience, adopt quantum-resistant protocols, and apply vendor-issued patches or migration plans as recommended.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+    "publishedAt": "2026-12-21T15:07:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-quantum-models-expose-encryption-weaknesses",
+      "article-12dc8006",
+      "12dc8006",
+      "ai-quantum-models-expose-encryption-weaknesses-320ac5"
     ]
   },
   {
@@ -2392,6 +2545,24 @@ export const news: NewsBrief[] = [
       "3f133499",
       "open-source-firewall-rankings-for-2027-highlight-t-54bcc7",
       "open-source-firewall-rankings-for-2027-highlight-transparenc"
+    ]
+  },
+  {
+    "slug": "900-000-ai-skills-reviewed-3-000-malicious-3ea8315d",
+    "title": "900,000 AI Skills Reviewed; 3,000 Malicious",
+    "summary": "A study examined 900,000 AI skill modules, identifying 3,000 that contain malicious code designed to compromise systems. The malicious skills exploit common integration points, such as voice assistants and smart home devices, enabling unauthorized data exfiltration and remote execution. Security teams should vet AI skills before deployment, enforce strict code reviews, and monitor for anomalous behavior to mitigate exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+    "publishedAt": "2026-12-21T10:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "900-000-ai-skills-reviewed-3-000-malicious",
+      "article-3ea8315d",
+      "3ea8315d",
+      "900-000-ai-skills-reviewed-3-000-malicious-406e09"
     ]
   },
   {
@@ -9393,183 +9564,6 @@ export const news: NewsBrief[] = [
       "article-713e91e9",
       "713e91e9",
       "php-vulnerabilities-affect-versions-up-to-8-6-1-5fec5b"
-    ]
-  },
-  {
-    "slug": "ta393-targets-microsoft-365-and-signal-for-uae-sau-90e6a459",
-    "title": "TA393 Targets Microsoft 365 and Signal for UAE, Saudi",
-    "summary": "Suspected hackers-for-hire group TA393 targeted Microsoft 365 and Signal accounts of UAE and Saudi government ministries and energy firms. Attackers used credential theft and phishing to gain access, enabling surveillance of officials, though no breach reports exist. Security teams should enforce MFA, monitor anomalous logins, and apply latest Microsoft 365 updates to mitigate credential risks.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-for-hire/",
-    "publishedAt": "2026-12-17T16:33:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ta393-targets-microsoft-365-and-signal-for-uae-sau",
-      "article-90e6a459",
-      "90e6a459",
-      "ta393-targets-microsoft-365-and-signal-for-uae-sau-69e9ed",
-      "ta393-targets-microsoft-365-and-signal-for-uae-saudi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118078-important-php-8-2-security-update-b524954a",
-    "title": "RHSA-2026:118078: Important: php:8.2 security update",
-    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118078",
-    "publishedAt": "2026-12-17T16:28:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118078-important-php-8-2-security-update",
-      "article-b524954a",
-      "b524954a",
-      "rhsa-2026-118078-important-php-8-2-security-update-2ef229"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118084-important-nodejs24-security-bug-f-1d1a944f",
-    "title": "RHSA-2026:118084: Important: nodejs24 security, bug fix, and enhancement update",
-    "summary": "An update for nodejs24 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118084",
-    "publishedAt": "2026-12-17T16:23:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118084-important-nodejs24-security-bug-f",
-      "article-1d1a944f",
-      "1d1a944f",
-      "rhsa-2026-118084-important-nodejs24-security-bug-f-2ef229",
-      "rhsa-2026-118084-important-nodejs24-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "candiru-spyware-exploits-zero-click-rce-in-wechat-865aec66",
-    "title": "Candiru Spyware Exploits Zero-Click RCE in WeChat",
-    "summary": "Candiru spyware leveraged a zero-click remote code execution chain, BADFRIEND, to compromise Android WeChat users via the app’s friend-request system. The exploit triggers attacker-controlled code with full app privileges when the user opens or foregrounds WeChat, without any interaction. WeChat developers should release an update to patch the vulnerable friend-request handling and users should install the latest app version.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
-    "publishedAt": "2026-12-17T16:13:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "candiru-spyware-exploits-zero-click-rce-in-wechat",
-      "article-865aec66",
-      "865aec66",
-      "candiru-spyware-exploits-zero-click-rce-in-wechat-ca7689"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-9fad1eab",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 10.2 EUS",
-    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 10.2 EUS, fixing multiple privilege-escalation and denial-of-service flaws. The advisory cites CVE references and provides CVSS base scores, indicating an Important severity range of 7.0-8.9. Red Hat urges immediate application of the patch via standard update channels to mitigate the identified kernel weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118085",
-    "publishedAt": "2026-12-17T16:04:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-security-update-for-rhel-10",
-      "article-9fad1eab",
-      "9fad1eab",
-      "red-hat-issues-kernel-security-update-for-rhel-10-2ef229",
-      "red-hat-issues-kernel-security-update-for-rhel-10-2-eus"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-online-spoofing-vulnerability-c-9e57a8c4",
-    "title": "Microsoft Exchange Online Spoofing Vulnerability CVE-2026-139928",
-    "summary": "Microsoft Exchange Online suffers a spoofing flaw (CVE-2026-139928) that permits attackers to forge authenticated messages over the network. The vulnerability stems from insufficient data authenticity checks during message handling, enabling spoofed emails to appear legitimate to recipients. Microsoft has released a patch; administrators should apply the update immediately and verify message authentication settings.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139928"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-online-spoofing-vulnerability-c",
-      "article-9e57a8c4",
-      "9e57a8c4",
-      "microsoft-exchange-online-spoofing-vulnerability-c-1fcc62",
-      "microsoft-exchange-online-spoofing-vulnerability-cve-2026-13"
-    ]
-  },
-  {
-    "slug": "azure-synapse-spoofing-vulnerability-cve-2026-1365-7224e132",
-    "title": "Azure Synapse Spoofing Vulnerability CVE-2026-136560",
-    "summary": "Azure Synapse contains a spoofing flaw (CVE-2026-136560) caused by improper input neutralization during web page generation, enabling attackers to forge network messages. The flaw is a cross-site scripting (XSS) issue that allows spoofed content to be injected into legitimate pages, deceiving users. Microsoft has issued a patch; users should update Azure Synapse and review input sanitization controls to mitigate spoofing.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-136560"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "azure-synapse-spoofing-vulnerability-cve-2026-1365",
-      "article-7224e132",
-      "7224e132",
-      "azure-synapse-spoofing-vulnerability-cve-2026-1365-1fcdcd",
-      "azure-synapse-spoofing-vulnerability-cve-2026-136560"
-    ]
-  },
-  {
-    "slug": "microsoft-publishes-cve-2026-125457-for-m365-copil-573fcb4e",
-    "title": "Microsoft Publishes CVE-2026-125457 for M365 Copilot",
-    "summary": "Microsoft disclosed CVE-2026-125457, an information-disclosure flaw in M365 Copilot that allows unauthorized actors to retrieve sensitive data over the network. The flaw stems from inadequate input validation in the Copilot API, enabling data leakage without authentication and compromising confidentiality. Microsoft advises installing the latest M365 Copilot update via the Microsoft 365 admin center; no workaround exists.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-125457"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-publishes-cve-2026-125457-for-m365-copil",
-      "article-573fcb4e",
-      "573fcb4e",
-      "microsoft-publishes-cve-2026-125457-for-m365-copil-1fdc5d",
-      "microsoft-publishes-cve-2026-125457-for-m365-copilot"
-    ]
-  },
-  {
-    "slug": "microsoft-m365-copilot-vulnerability-enables-infor-c8515d7a",
-    "title": "Microsoft M365 Copilot Vulnerability Enables Information Disclosure",
-    "summary": "A command injection flaw in Microsoft M365 Copilot permits unauthorized network information disclosure. The vulnerability stems from improper neutralization of special elements in command processing, lacking authentication checks, and could expose sensitive data; CVE-2026-124132 is assigned. Microsoft has released an out-of-band patch; users should apply the update immediately to mitigate the disclosure risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
-    "publishedAt": "2026-12-17T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-124132"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-m365-copilot-vulnerability-enables-infor",
-      "article-c8515d7a",
-      "c8515d7a",
-      "microsoft-m365-copilot-vulnerability-enables-infor-1fdcdd",
-      "microsoft-m365-copilot-vulnerability-enables-information-dis"
     ]
   }
 ];

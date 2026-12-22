@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:47:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:45:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Product showcase: Certo AntiSpy checks for spyware and security slip-ups</title>
+      <link>https://secubuzz.com/news/product-showcase-certo-antispy-checks-for-spyware-d69860a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/product-showcase-certo-antispy-checks-for-spyware-d69860a8</guid>
+      <description><![CDATA[Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:30:08 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat sssd Update for RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-sssd-update-for-rhel-10-2-eus-fc2a68fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-sssd-update-for-rhel-10-2-eus-fc2a68fd</guid>
+      <description><![CDATA[Red Hat released a security update for sssd on Enterprise Linux 10.2 EUS, addressing privilege-escalation vulnerabilities. The advisory rates the update as Important and links each flaw’s CVSS score via CVE references, though no specific CVE IDs are listed. Red Hat recommends applying the sssd patch immediately to mitigate exploitation, with no additional workarounds required.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:23:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121305">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Kernel Security Update for RHEL 8.8</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-d222107e</link>
@@ -17,6 +35,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Apple Zero-Day Exploited in Targeted Spyware</title>
+      <link>https://secubuzz.com/news/apple-zero-day-exploited-in-targeted-spyware-432a59fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-zero-day-exploited-in-targeted-spyware-432a59fe</guid>
+      <description><![CDATA[Apple confirmed a zero-day in MobileBackup was exploited in targeted spyware attacks against users on iOS before 27.3. The flaw, CVE-2026-145459, enabled unauthenticated privileged access, and Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21 to patch it. Apple urges users to install the update immediately and monitor for suspicious activity.]]></description>
+      <pubDate>Tue, 22 Dec 2026 04:06:51 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/iphone-zero-day/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Hat Issues Samba Security Update for RHEL 9.6</title>
       <link>https://secubuzz.com/news/red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b</guid>
@@ -24,6 +51,24 @@
       <pubDate>Tue, 22 Dec 2026 03:55:41 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121289">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>OpenAI Finds Router and Firewall Root Flaws</title>
+      <link>https://secubuzz.com/news/openai-finds-router-and-firewall-root-flaws-49613efd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openai-finds-router-and-firewall-root-flaws-49613efd</guid>
+      <description><![CDATA[OpenAI’s GPT-6.2 Cyber model found vulnerabilities that could give attackers root access to Wi-Fi routers and run commands on enterprise firewalls without credentials. The internal research indicates remote code execution paths that bypass authentication, but no public proof-of-concept exploits have been disclosed. Security teams should evaluate affected devices, apply vendor firmware updates when available, and monitor traffic for anomalies.]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:30:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Warns of Unpatched Open-Source Flaws</title>
+      <link>https://secubuzz.com/news/github-warns-of-unpatched-open-source-flaws-399138a1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-warns-of-unpatched-open-source-flaws-399138a1</guid>
+      <description><![CDATA[GitHub warns that critical open-source security flaws may remain unpatched as private vulnerability reports outpace maintainers. From January to August 2026, researchers filed 85,520 reports, 8.4 times the 10,147 in 2025, with 40,440 pending decisions, up from 6,256. The platform urges maintainers to prioritize triage and suggests implementing automated triage tools to reduce backlog.]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:11:34 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Apple Patches CVE-2026-145459 Zero-Day in iOS</title>
@@ -125,10 +170,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Red Hat Releases Kernel Security Update for RHEL 10.0</title>
+      <title>Red Hat Releases Kernel Security Update for RHEL 10.0 EUS Addressing Privilege Escalation Flaws</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.0 EUS, fixing multiple critical kernel bugs. The patch addresses several vulnerabilities with CVSS scores indicating significant impact, though no CVE IDs are named. Apply the update immediately to secure the system and consult the advisory’s CVE references for detailed severity guidance.]]></description>
+      <description><![CDATA[Red Hat issued an important kernel security update for Red Hat Enterprise Linux 10.0 Extended Update Support. The patch resolves multiple vulnerabilities enabling privilege escalation and denial of service, with CVSS scores reflecting high severity. Administrators should apply the update immediately and review the advisory’s CVE references for detailed mitigation guidance.]]></description>
       <pubDate>Mon, 21 Dec 2026 23:27:38 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120884">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 16:59:49 GMT</pubDate>
       <source url="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">SecurityWeek</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>CyberStrikeAI Enables Rapid Agentic Intrusion Techniques</title>
-      <link>https://secubuzz.com/news/cyberstrikeai-enables-rapid-agentic-intrusion-tech-89aaf636</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cyberstrikeai-enables-rapid-agentic-intrusion-tech-89aaf636</guid>
-      <description><![CDATA[Microsoft reports that CyberStrikeAI enables threat actors to execute intrusion techniques with agentic speed, targeting enterprise networks. The framework uses phishing, credential dumping, and lateral movement to scale attacks without custom malware, increasing impact. Microsoft advises monitoring for anomalous agentic activity, enforcing least-privilege access, and applying existing mitigations to limit exposure.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:48:41 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>IKEA Customers Exposed in Yotpo Review Platform Breach</title>
-      <link>https://secubuzz.com/news/ikea-customers-exposed-in-yotpo-review-platform-br-52f68132</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ikea-customers-exposed-in-yotpo-review-platform-br-52f68132</guid>
-      <description><![CDATA[A cyberattack on Yotpo, the review platform used by IKEA, exposed customer names, nicknames, and email addresses, with some Singapore customers also revealing order details. The breach, confirmed by Ingka Group on December 17, compromised data of millions of IKEA shoppers across multiple countries. Affected customers should monitor accounts for suspicious activity, and IKEA recommends updating passwords and reviewing settings.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:41:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ikea-customer-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Apple Patches syslogd Root Privilege Escalation Vulnerability</title>
-      <link>https://secubuzz.com/news/apple-patches-syslogd-root-privilege-escalation-vu-cd5a37df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-patches-syslogd-root-privilege-escalation-vu-cd5a37df</guid>
-      <description><![CDATA[A flaw in macOS syslogd, identified as CVE-2026-113929, allowed local applications to gain root privileges without authentication. The vulnerability exploited a privilege escalation path in the system logging daemon, potentially enabling full system compromise by malicious apps. Apple released macOS Golden Gate 27.3 on December 14, 2026, containing the patch; users should update to the latest version.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:28:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/macos-syslogd-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Fake Muse Apps Steal Facebook Accounts Despite 2FA</title>
-      <link>https://secubuzz.com/news/fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745</guid>
-      <description><![CDATA[Five counterfeit Meta Muse apps appeared on Apple's App Store, letting attackers hijack Facebook accounts even with two-factor authentication enabled. The apps used social engineering and credential-stealing tactics to bypass security controls and grant unauthorized access to user profiles. Users should uninstall the apps, review account activity, reset passwords, and enable app-specific security measures to prevent further compromise.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:14:28 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ConnectWise Backup Agents Vulnerability</title>
-      <link>https://secubuzz.com/news/connectwise-backup-agents-vulnerability-2abe0127</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/connectwise-backup-agents-vulnerability-2abe0127</guid>
-      <description><![CDATA[ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.]]></description>
-      <pubDate>Mon, 21 Dec 2026 16:07:23 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
