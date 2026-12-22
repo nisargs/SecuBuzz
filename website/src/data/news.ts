@@ -11,6 +11,134 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-121517-moderate-kbd-security-update-6c5d2bde",
+    "title": "RHSA-2026:121517: Moderate: kbd security update",
+    "summary": "An update for kbd is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121517",
+    "publishedAt": "2026-12-22T14:29:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121517-moderate-kbd-security-update",
+      "article-6c5d2bde",
+      "6c5d2bde",
+      "rhsa-2026-121517-moderate-kbd-security-update-2efd24"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-security-update-05c7d775",
+    "title": "Red Hat Releases GStreamer1 Security Update",
+    "summary": "Red Hat released a security update for gstreamer1 on RHEL7 ELS. The update addresses multiple vulnerabilities rated Important, with CVSS base scores ranging from 7.0 to 8.5 available via CVE links, indicating medium to high severity. Red Hat recommends applying the patch immediately; no workarounds are provided, and affected systems should verify installation status.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121500",
+    "publishedAt": "2026-12-22T14:23:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-security-update",
+      "article-05c7d775",
+      "05c7d775",
+      "red-hat-releases-gstreamer1-security-update-2efd24"
+    ]
+  },
+  {
+    "slug": "trellix-security-advisory-av26-1293-8aeb3812",
+    "title": "Trellix security advisory (AV26-1293)",
+    "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+    "publishedAt": "2026-12-22T14:16:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trellix-security-advisory-av26-1293",
+      "article-8aeb3812",
+      "8aeb3812",
+      "trellix-security-advisory-av26-1293-2474e3"
+    ]
+  },
+  {
+    "slug": "au10tix-breach-exposes-coinbase-id-data-62699d0a",
+    "title": "AU10TIX Breach Exposes Coinbase ID Data",
+    "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers. The incident compromised personal identification information, including government IDs and biometric data, potentially enabling identity fraud against millions of users. Coinbase and AU10TIX have notified affected customers and are investigating; users should monitor accounts and consider credit monitoring services.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+    "publishedAt": "2026-12-22T13:57:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "au10tix-breach-exposes-coinbase-id-data",
+      "article-62699d0a",
+      "62699d0a",
+      "au10tix-breach-exposes-coinbase-id-data-7ed61b"
+    ]
+  },
+  {
+    "slug": "yodeck-cloud-breach-enables-malware-deployment-539cdf02",
+    "title": "Yodeck Cloud Breach Enables Malware Deployment",
+    "summary": "Attackers breached Yodeck’s cloud infrastructure on December 19, gaining unauthorized access to account data and control over the platform. The intrusion allowed delivery of malicious widgets to Yodeck Players, causing blank displays or erratic behavior and exposing customer content and credentials. Yodeck has notified affected customers, applied security patches, and recommends verifying account integrity and updating firmware on all players.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+    "publishedAt": "2026-12-22T13:48:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yodeck-cloud-breach-enables-malware-deployment",
+      "article-539cdf02",
+      "539cdf02",
+      "yodeck-cloud-breach-enables-malware-deployment-6a06ea"
+    ]
+  },
+  {
+    "slug": "openai-releases-gpt-6-2-cyber-for-vulnerability-di-5ffdccf7",
+    "title": "OpenAI Releases GPT-6.2 Cyber for Vulnerability Discovery",
+    "summary": "OpenAI unveiled GPT-6.2 Cyber, a tool that reverse-engineers compiled software and firmware to identify security flaws without source code. The model can generate exploits and propose patches, enabling automated vulnerability analysis across binaries and embedded firmware. Security teams should evaluate the tool’s outputs for accuracy, integrate it into their testing pipelines, and remain cautious of potential misuse.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+    "publishedAt": "2026-12-22T13:47:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-di",
+      "article-5ffdccf7",
+      "5ffdccf7",
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-di-7d1253",
+      "openai-releases-gpt-6-2-cyber-for-vulnerability-discovery"
+    ]
+  },
+  {
+    "slug": "libcaca-integer-overflows-enable-dos-and-heap-disc-dd963b71",
+    "title": "libcaca Integer Overflows Enable DoS and Heap Disclosure",
+    "summary": "Ubuntu’s libcaca library has integer overflow and out-of-bounds read flaws in its .caca importer, letting attackers trigger crashes or read heap memory via crafted files. The flaws stem from unchecked size calculations during parsing, enabling denial-of-service or sensitive data leakage without authentication. Ubuntu has issued a patch; users should upgrade libcaca to the latest version to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9890-1",
+    "publishedAt": "2026-12-22T13:47:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libcaca-integer-overflows-enable-dos-and-heap-disc",
+      "article-dd963b71",
+      "dd963b71",
+      "libcaca-integer-overflows-enable-dos-and-heap-disc-7e14e8",
+      "libcaca-integer-overflows-enable-dos-and-heap-disclosure"
+    ]
+  },
+  {
     "slug": "red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab",
     "title": "Red Hat Issues libtalloc Update for RHEL 10.0",
     "summary": "Red Hat issued a libtalloc update for RHEL 10.0 Extended Update Support, addressing several vulnerabilities. The flaws, rated Important, have CVSS base scores around 7-8 and could enable local privilege escalation or denial of service. Red Hat has released the patch; administrators should apply it promptly to mitigate the risk.",
@@ -673,25 +801,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "openai-releases-gpt-6-2-cyber-for-vulnerability-di-685de274",
-    "title": "OpenAI Releases GPT-6.2 Cyber for Vulnerability Discovery",
-    "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model that identifies software vulnerabilities and generates patches without source code. The model outperformed earlier versions in security tasks, discovering flaws and testing exploitability in ExploitBench Plus, showing automated detection and remediation. Access is limited to select Daybreak Red customers, and the tool can be integrated into security workflows pending further validation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-    "publishedAt": "2026-12-22T09:30:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-di",
-      "article-685de274",
-      "685de274",
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-di-164a02",
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-discovery"
-    ]
-  },
-  {
     "slug": "red-hat-issues-kernel-security-update-for-rhel-8-4-09461e39",
     "title": "Red Hat Issues Kernel Security Update for RHEL 8.4",
     "summary": "Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.",
@@ -1112,6 +1221,43 @@ export const news: NewsBrief[] = [
       "945a9c8d",
       "ai-agents-install-packages-with-known-security-hol-28eb6a",
       "ai-agents-install-packages-with-known-security-holes"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121339-important-tigervnc-security-updat-a939690b",
+    "title": "RHSA-2026:121339: Important: tigervnc security update",
+    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121339",
+    "publishedAt": "2026-12-22T06:19:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121339-important-tigervnc-security-updat",
+      "article-a939690b",
+      "a939690b",
+      "rhsa-2026-121339-important-tigervnc-security-updat-2efd1c",
+      "rhsa-2026-121339-important-tigervnc-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121321-important-haproxy-security-update-4e2eb501",
+    "title": "RHSA-2026:121321: Important: haproxy security update",
+    "summary": "An update for haproxy is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121321",
+    "publishedAt": "2026-12-22T06:17:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121321-important-haproxy-security-update",
+      "article-4e2eb501",
+      "4e2eb501",
+      "rhsa-2026-121321-important-haproxy-security-update-2efd1c"
     ]
   },
   {
@@ -9239,189 +9385,6 @@ export const news: NewsBrief[] = [
       "db759d91",
       "rhsa-2026-118677-important-kernel-rt-security-upda-2ef23f",
       "rhsa-2026-118677-important-kernel-rt-security-update"
-    ]
-  },
-  {
-    "slug": "scam-invoice-mimics-legitimate-permit-documents-3cc09877",
-    "title": "Scam Invoice Mimics Legitimate Permit Documents",
-    "summary": "A fraudster targeted a family office by sending a fake permit invoice that replicated real municipal letterhead and addresses. The attacker likely harvested details from public networking profiles, business filings, permit records, and licensing directories to craft the convincing document. Security teams should verify invoice authenticity, cross-check vendor details, and educate staff on recognizing forged municipal documentation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
-    "publishedAt": "2026-12-18T06:30:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "scam-invoice-mimics-legitimate-permit-documents",
-      "article-3cc09877",
-      "3cc09877",
-      "scam-invoice-mimics-legitimate-permit-documents-415cf3"
-    ]
-  },
-  {
-    "slug": "1password-breach-via-stolen-developer-token-7dc600e7",
-    "title": "1Password Breach via Stolen Developer Token",
-    "summary": "An attacker used a stolen 1Password developer token to inject unreviewed code into a production service and exfiltrate customer account records. The breach did not compromise encrypted vaults or their keys, and no vault data was accessed. 1Password rolled back the service, disclosed the theft, and is tightening code-review and token-management controls.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-    "publishedAt": "2026-12-18T06:04:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-breach-via-stolen-developer-token",
-      "article-7dc600e7",
-      "7dc600e7",
-      "1password-breach-via-stolen-developer-token-5fad8d"
-    ]
-  },
-  {
-    "slug": "acronis-cpanel-backup-plugin-vulnerabilities-explo-1f06f7f9",
-    "title": "Acronis cPanel Backup Plugin Vulnerabilities Exploited, Fixed Build Released",
-    "summary": "Attackers targeted Linux hosting servers running the Acronis Backup plugin for cPanel and WHM, exploiting two high-severity local privilege escalation flaws. The flaws allow attackers to elevate privileges to root, granting full system control and enabling complete compromise of affected servers. Acronis released a patched build (1.9.3.1039) and urged administrators to upgrade immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-    "publishedAt": "2026-12-18T06:00:54.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
-      }
-    ],
-    "aliases": [
-      "acronis-cpanel-backup-plugin-vulnerabilities-explo",
-      "article-1f06f7f9",
-      "1f06f7f9",
-      "acronis-cpanel-backup-plugin-vulnerabilities-explo-454b0e",
-      "acronis-cpanel-backup-plugin-vulnerabilities-exploited-fixed"
-    ]
-  },
-  {
-    "slug": "vendor-risk-controls-monitoring-contracts-access-a2fab8d5",
-    "title": "Vendor Risk Controls: Monitoring, Contracts, Access",
-    "summary": "The article outlines three controls to mitigate third-party vendor risk, focusing on monitoring changes, contractual incident notice deadlines, and access management. It highlights that vendor questionnaires capture a single snapshot, while software evolves, underscoring the need for continuous oversight. Security teams should implement real-time monitoring, enforce contractual clauses, and restrict access to reduce exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
-    "publishedAt": "2026-12-18T06:00:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vendor-risk-controls-monitoring-contracts-access",
-      "article-a2fab8d5",
-      "a2fab8d5",
-      "vendor-risk-controls-monitoring-contracts-access-244fb5"
-    ]
-  },
-  {
-    "slug": "crowdstrike-launches-falcon-guardian-ai-threat-too-cecd1fb8",
-    "title": "CrowdStrike Launches Falcon Guardian AI Threat Tool",
-    "summary": "CrowdStrike unveiled Falcon Guardian and the CrowdStrike MCP to help security teams investigate emerging AI-based threats. The solution integrates advanced threat detection, behavioral analytics, and machine-learning models to identify malicious AI activity across endpoints and cloud environments. Organizations should deploy Falcon Guardian and MCP to enhance visibility and response to AI-driven attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
-    "publishedAt": "2026-12-18T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-launches-falcon-guardian-ai-threat-too",
-      "article-cecd1fb8",
-      "cecd1fb8",
-      "crowdstrike-launches-falcon-guardian-ai-threat-too-5d4227",
-      "crowdstrike-launches-falcon-guardian-ai-threat-tool"
-    ]
-  },
-  {
-    "slug": "zdi-26-1285-apache-pinot-create-deserialization-of-5facb8ae",
-    "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-138348.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
-    "publishedAt": "2026-12-18T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-138348"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1285-apache-pinot-create-deserialization-of",
-      "article-5facb8ae",
-      "5facb8ae",
-      "zdi-26-1285-apache-pinot-create-deserialization-of-77f43f",
-      "zdi-26-1285-apache-pinot-create-deserialization-of-untrusted"
-    ]
-  },
-  {
-    "slug": "ot-vulnerabilities-remain-dangerous-for-years-87c5f709",
-    "title": "OT Vulnerabilities Remain Dangerous for Years",
-    "summary": "Industrial operators risk prolonged exposure as OT vulnerabilities can remain exploitable for years. Cyolo's review of U.S. data found new flaws exploited within days of disclosure, while others were flagged years later. The findings highlight the urgency of rapid patching and continuous monitoring to mitigate critical ongoing long-term exploitation risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
-    "publishedAt": "2026-12-18T05:30:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ot-vulnerabilities-remain-dangerous-for-years",
-      "article-87c5f709",
-      "87c5f709",
-      "ot-vulnerabilities-remain-dangerous-for-years-6d27e4"
-    ]
-  },
-  {
-    "slug": "servicenow-issues-patch-for-cve-2026-138442-unauth-a1a3e5d3",
-    "title": "ServiceNow Issues Patch for CVE-2026-138442, Unauthenticated RCE in AI Platform",
-    "summary": "ServiceNow disclosed CVE-2026-138442, a flaw in its AI Platform that allows unauthenticated attackers to execute arbitrary code on affected instances. The vulnerability, rated CVSS 9.3, bypasses authentication checks and sandbox restrictions, enabling remote code execution without credentials. ServiceNow released patches for hosted, partner, and self-hosted instances; administrators must apply them immediately to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "publishedAt": "2026-12-18T05:21:43.000Z",
-    "cves": [
-      "CVE-2026-138442"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
-      }
-    ],
-    "aliases": [
-      "servicenow-issues-patch-for-cve-2026-138442-unauth",
-      "article-a1a3e5d3",
-      "a1a3e5d3",
-      "servicenow-issues-patch-for-cve-2026-138442-unauth-5bc84f",
-      "servicenow-issues-patch-for-cve-2026-138442-unauthenticated-"
-    ]
-  },
-  {
-    "slug": "sonicwall-issues-patch-for-sma-1000-authentication-37656c66",
-    "title": "SonicWall Issues Patch for SMA 1000 Authentication Bypass",
-    "summary": "SonicWall reported suspected exploitation attempts against a critical authentication bypass in the SMA 1000 Series management API, identified as CVE-2026-152654. The flaw, rated CVSS 9.8, allows unauthenticated attackers to bypass API credentials, potentially granting full administrative control over the appliance. SonicWall has issued security fixes; administrators should apply the patch immediately to eliminate the bypass risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-    "publishedAt": "2026-12-18T05:21:26.000Z",
-    "cves": [
-      "CVE-2026-152654"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sonicwall-issues-patch-for-sma-1000-authentication",
-      "article-37656c66",
-      "37656c66",
-      "sonicwall-issues-patch-for-sma-1000-authentication-15e0b3",
-      "sonicwall-issues-patch-for-sma-1000-authentication-bypass"
     ]
   }
 ];
