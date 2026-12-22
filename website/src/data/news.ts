@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000",
+    "title": "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
+    "summary": "An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121578",
+    "publishedAt": "2026-12-22T16:30:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121578-important-rust-sequoia-sqv-securi",
+      "article-66b41000",
+      "66b41000",
+      "rhsa-2026-121578-important-rust-sequoia-sqv-securi-2efd24",
+      "rhsa-2026-121578-important-rust-sequoia-sqv-security-update"
+    ]
+  },
+  {
     "slug": "uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2",
     "title": "UK PM Urges Faster AI Cyber Defense Response",
     "summary": "Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.",
@@ -105,6 +124,24 @@ export const news: NewsBrief[] = [
       "article-c2b2af19",
       "c2b2af19",
       "github-introduces-self-learning-analytics-agent-4a65cd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121563-important-awscli2-security-update-8e750259",
+    "title": "RHSA-2026:121563: Important: awscli2 security update",
+    "summary": "An update for awscli2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121563",
+    "publishedAt": "2026-12-22T15:53:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121563-important-awscli2-security-update",
+      "article-8e750259",
+      "8e750259",
+      "rhsa-2026-121563-important-awscli2-security-update-2efd24"
     ]
   },
   {
@@ -1050,6 +1087,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121402-important-gstreamer1-security-upd-4eb312e1",
+    "title": "RHSA-2026:121402: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121402",
+    "publishedAt": "2026-12-22T09:56:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121402-important-gstreamer1-security-upd",
+      "article-4eb312e1",
+      "4eb312e1",
+      "rhsa-2026-121402-important-gstreamer1-security-upd-2efd20",
+      "rhsa-2026-121402-important-gstreamer1-security-update"
+    ]
+  },
+  {
     "slug": "aibeat-toolkit-detects-ai-agent-runtime-secrets-35928527",
     "title": "AIBeat Toolkit Detects AI Agent Runtime Secrets",
     "summary": "AIBeat, an open-source toolkit, targets AI agents that may leak secrets or perform unauthorized actions while appearing policy-compliant. By sandboxing command execution and conducting file forensics, AIBeat uncovers runtime failures that text checks miss, exposing data exfiltration or illicit operations. Integrating AIBeat into AI development pipelines allows teams to validate agent behavior and mitigate covert leakage risks before production.",
@@ -1084,6 +1140,25 @@ export const news: NewsBrief[] = [
       "db761a62",
       "error-pm-regex-exploit-causes-cpu-denial-of-servic-7e153a",
       "error-pm-regex-exploit-causes-cpu-denial-of-service"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121400-important-gstreamer1-security-upd-4a427411",
+    "title": "RHSA-2026:121400: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121400",
+    "publishedAt": "2026-12-22T09:47:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121400-important-gstreamer1-security-upd",
+      "article-4a427411",
+      "4a427411",
+      "rhsa-2026-121400-important-gstreamer1-security-upd-2efd20",
+      "rhsa-2026-121400-important-gstreamer1-security-update"
     ]
   },
   {
@@ -9320,79 +9395,6 @@ export const news: NewsBrief[] = [
       "article-3156699d",
       "3156699d",
       "deloitte-exposes-payroll-data-of-390-000-employees-67c1d3"
-    ]
-  },
-  {
-    "slug": "phishing-kit-targets-40-banks-via-live-vishing-0dd610cd",
-    "title": "Phishing Kit Targets 40 Banks via Live Vishing",
-    "summary": "An phishing kit targets customers of 40 US and UK banks, including Chase and Wells Fargo, by delivering spoofed pages only after a human operator approves the visitor. The kit impersonates banks and is designed for vishing calls, exploiting social engineering to harvest credentials. Security teams should verify caller authenticity, enable MFA, and educate users to avoid such calls.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-    "publishedAt": "2026-12-18T10:12:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-kit-targets-40-banks-via-live-vishing",
-      "article-0dd610cd",
-      "0dd610cd",
-      "phishing-kit-targets-40-banks-via-live-vishing-7cebcb"
-    ]
-  },
-  {
-    "slug": "nist-seeks-deepfake-evidence-to-survive-court-9fb4e4ab",
-    "title": "NIST Seeks Deepfake Evidence to Survive Court",
-    "summary": "NIST announced the Guardians of Forensic Evidence initiative to address growing concerns over the authenticity of digital evidence, focusing on deepfake detection. The project will develop an evaluation framework and best-practice guidelines for identifying manipulated images, videos, and audio recordings used in forensic investigations. Forensic examiners and law-enforcement agencies are encouraged to adopt the framework to enhance evidence admissibility.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-    "publishedAt": "2026-12-18T10:01:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nist-seeks-deepfake-evidence-to-survive-court",
-      "article-9fb4e4ab",
-      "9fb4e4ab",
-      "nist-seeks-deepfake-evidence-to-survive-court-18dbab"
-    ]
-  },
-  {
-    "slug": "ai-code-generation-lacks-security-safeguards-ded5ab42",
-    "title": "AI Code Generation Lacks Security Safeguards",
-    "summary": "The article notes that AI-assisted code generation speeds development but often neglects essential security controls. AI models can embed hidden vulnerabilities-such as insecure defaults, hardcoded credentials, or weak input validation-that attackers may exploit if unchecked. The piece urges rigorous code reviews, static analysis, and secure coding guidelines to mitigate risks from AI-generated code.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
-    "publishedAt": "2026-12-18T10:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-code-generation-lacks-security-safeguards",
-      "article-ded5ab42",
-      "ded5ab42",
-      "ai-code-generation-lacks-security-safeguards-33109c"
-    ]
-  },
-  {
-    "slug": "upwind-integrates-ai-security-amid-market-consolid-22c80fe9",
-    "title": "Upwind Integrates AI Security Amid Market Consolidation",
-    "summary": "Upwind is building AI security into its cloud security platform amid AI security vendor consolidation. While tech firms acquire specialized vendors, Upwind integrates AI protection to keep pace with rapid AI development and meet CISOs' demand for unified defense. Enterprises should evaluate Upwind's integrated solution for AI threat detection and include it in their cloud security strategy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-    "publishedAt": "2026-12-18T09:50:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "upwind-integrates-ai-security-amid-market-consolid",
-      "article-22c80fe9",
-      "22c80fe9",
-      "upwind-integrates-ai-security-amid-market-consolid-5c9c09",
-      "upwind-integrates-ai-security-amid-market-consolidation"
     ]
   }
 ];

@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:46:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:56:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
@@ -15,6 +15,15 @@
       <pubDate>Tue, 22 Dec 2026 16:32:08 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:121578: Important: rust-sequoia-sqv security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000</guid>
+      <description><![CDATA[An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:30:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121578">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>UK PM Urges Faster AI Cyber Defense Response</title>
@@ -51,6 +60,15 @@
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">GitHub Security Blog</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:121563: Important: awscli2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121563-important-awscli2-security-update-8e750259</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121563-important-awscli2-security-update-8e750259</guid>
+      <description><![CDATA[An update for awscli2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 22 Dec 2026 15:53:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121563">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>USPS Confirms Data Theft by The Cabal</title>
@@ -437,24 +455,6 @@
       <description><![CDATA[The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.]]></description>
       <pubDate>Tue, 22 Dec 2026 10:57:18 GMT</pubDate>
       <source url="https://cybersecuritynews.com/waf-solutions-for-small-businesses/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat insights-core Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-insights-core-security-update-e0b08a8f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-insights-core-security-update-e0b08a8f</guid>
-      <description><![CDATA[Red Hat released a security update for insights-core in RHEL 10. The update addresses memory corruption vulnerabilities that could allow local attackers to gain elevated privileges, though no public exploits are documented to mitigate potential privilege escalation. Red Hat recommends applying the patch immediately and updating all affected systems to the latest insights-core release.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:53:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121419">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Firewall Pricing Comparison Reveals Hidden Costs</title>
-      <link>https://secubuzz.com/news/firewall-pricing-comparison-reveals-hidden-costs-b5053aab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/firewall-pricing-comparison-reveals-hidden-costs-b5053aab</guid>
-      <description><![CDATA[A 2027 review compares ten firewall solutions, highlighting how vendors bundle appliances with multi-year security-service subscriptions rather than hardware. The analysis shows that sticker prices can mask differences in total cost of ownership due to varying licensing, managed services, support tiers, and discount structures. Buyers should evaluate full cost components and negotiate terms to avoid overpaying for bundled services.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:48:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>
