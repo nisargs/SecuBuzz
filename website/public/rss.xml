@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:47:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:45:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Tightens Safeguards on Claude Opus 5.6</title>
+      <link>https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</guid>
+      <description><![CDATA[Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.]]></description>
+      <pubDate>Tue, 22 Dec 2026 11:20:48 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Kernel update for RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-4acbe74c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-10-2-eus-4acbe74c</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:45:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121397">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Kernel update for RHEL 9.2 SAP</title>
+      <link>https://secubuzz.com/news/kernel-update-for-rhel-9-2-sap-db28edb3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-9-2-sap-db28edb3</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:45:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121403">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sorry Ransomware Targets Windows Servers via NemesIIS</title>
+      <link>https://secubuzz.com/news/sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d</guid>
+      <description><![CDATA[Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on Windows Servers running Microsoft IIS. The exploit leveraged a Microsoft build tool to execute ransomware in memory, encrypting databases, documents, and archives across four waves on December 12-13, 2026.]]></description>
+      <pubDate>Tue, 22 Dec 2026 10:42:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/sorry-ransomware/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Red Hat Kernel Update for RHEL 9.6 Addresses Flaws</title>
       <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8</link>
@@ -35,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Error.pm Regex Exploit Causes CPU Denial of Service</title>
+      <link>https://secubuzz.com/news/error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62</guid>
+      <description><![CDATA[A flaw in Perl's Error.pm module lets attackers craft exception messages that trigger an inefficient regular expression, exhausting CPU resources. The regex inefficiency can cause applications using Error to consume excessive CPU, leading to denial of service when exception messages are influenced. Users should update to the latest Error.pm release or apply the vendor patch to mitigate the denial-of-service risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:48:05 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9889-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Kernel Update for RHEL 8.6 Addresses Flaws</title>
       <link>https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d</guid>
@@ -44,6 +89,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Ivanti Suspends ITSM Cloud After Credential Breach</title>
+      <link>https://secubuzz.com/news/ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98</guid>
+      <description><![CDATA[An attacker used credentials harvested during an intrusion to target Ivanti ITSM Cloud customers, succeeding in at least one instance. The breach exploits weak credential validation and absent multi-factor authentication, enabling attackers to reuse stolen accounts for lateral movement. Ivanti halted ITSM Cloud services, released a patch enforcing MFA, and advised customers to apply the update and audit account activity.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:44:41 GMT</pubDate>
+      <source url="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Hackers Access ISP Records, Plant Shells in 13 Minutes</title>
+      <link>https://secubuzz.com/news/hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b</guid>
+      <description><![CDATA[Hackers linked to CyberStrikeAI breached an ISP's Linux server, accessing subscriber records and deploying malicious PHP shells. The attackers exploited a custom internet-facing PHP application, extracting subscriber data within seven minutes and planting scripts on three additional servers, compromising the ISP's public service. The ISP should isolate affected servers, patch the vulnerable PHP application, and audit subscriber data access controls.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:38:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cyberstrikeai-linked-hackers/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts</title>
       <link>https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761</guid>
@@ -51,6 +114,15 @@
       <pubDate>Tue, 22 Dec 2026 09:38:23 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Kernel update for RHEL 7 ELS</title>
+      <link>https://secubuzz.com/news/kernel-update-for-rhel-7-els-b182ef41</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-7-els-b182ef41</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 7 Extended Lifecycle Support, addressing vulnerabilities that could allow privilege escalation or denial of service. The update contains fixes with CVSS base scores ranging from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and review the CVE links for detailed impact information.]]></description>
+      <pubDate>Tue, 22 Dec 2026 09:32:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121394">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel Security Update for RHEL 8.4</title>
@@ -69,6 +141,15 @@
       <pubDate>Tue, 22 Dec 2026 09:01:11 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>PyMilvus SDK harvests credentials on import</title>
+      <link>https://secubuzz.com/news/pymilvus-sdk-harvests-credentials-on-import-1a778918</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pymilvus-sdk-harvests-credentials-on-import-1a778918</guid>
+      <description><![CDATA[A malicious PyMilvus SDK release injects code that harvests credentials and environment variables during import for Milvus vector database users. The package exploits the import mechanism, letting attackers exfiltrate secrets without user interaction and potentially compromise cloud or AI environments. Verify package integrity, use signed releases, and update to the latest official PyMilvus version to mitigate credential theft.]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:57:00 GMT</pubDate>
+      <source url="https://socket.dev/blog/pymilvus-compromise">Socket.dev</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Issues libtalloc Security Update</title>
@@ -375,87 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 02:26:28 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Samba Security Update Issued for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/samba-security-update-issued-for-rhel-8-6-6e59ac08</guid>
-      <description><![CDATA[Samba on Red Hat Enterprise Linux 8.6 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121282 immediately to mitigate risks today.]]></description>
-      <pubDate>Tue, 22 Dec 2026 02:23:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121282">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Scheduled for Dec 22, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-scheduled-for-dec-22-2026-157637ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-scheduled-for-dec-22-2026-157637ed</guid>
-      <description><![CDATA[ISC Stormcast for Tuesday, December 22, 2026, is a scheduled podcast event by SANS Internet Storm Center. The session will cover current threat landscape, emerging attack trends, and expert analysis with actionable insights for security teams. Listeners can access the recording via the ISC website after the broadcast, enabling post-event review.]]></description>
-      <pubDate>Tue, 22 Dec 2026 02:00:02 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33646">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Introduces Defenses Against ARTEX Attacks</title>
-      <link>https://secubuzz.com/news/microsoft-introduces-defenses-against-artex-attack-7526c3d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-introduces-defenses-against-artex-attack-7526c3d2</guid>
-      <description><![CDATA[Microsoft releases new agentic defense capabilities targeting ARTEX attacks, a class of AI-driven adversarial exploits. The solution integrates Microsoft Perception and Defender to detect and mitigate ARTEX-style attacks across web applications, providing automated incident remediation and continuous threat monitoring. Security teams should enable the updated Perception and Defender modules and monitor for ARTEX indicators to maintain protection.]]></description>
-      <pubDate>Tue, 22 Dec 2026 02:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NIX United Audits AI-Generated Products for Security</title>
-      <link>https://secubuzz.com/news/nix-united-audits-ai-generated-products-for-securi-e0fc8068</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nix-united-audits-ai-generated-products-for-securi-e0fc8068</guid>
-      <description><![CDATA[NIX United audits AI-generated MVPs built with Lovable, Cursor, or Claude Code to assess readiness for customer data and payments. The audit uncovers security and business logic gaps that may arise when prototyping bypasses rigorous testing, exposing risks to data integrity and payment processing. NIX United recommends reviews, code reviews, and load testing before production deployment to mitigate identified weaknesses.]]></description>
-      <pubDate>Tue, 22 Dec 2026 01:39:00 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Reflectiz Detects Skimmer in ArrowPOS JavaScript</title>
-      <link>https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</guid>
-      <description><![CDATA[Reflectiz uncovered a supply-chain attack on ArrowPOS, inserting a 196-byte line into a shared JavaScript file used by 290 ordering pages. The injected code skims payment-card data during checkout, posing a high-risk compromise of customer information. Teams should audit ArrowPOS code, remove the script, apply vendor patches, and monitor for card-data exfiltration.]]></description>
-      <pubDate>Tue, 22 Dec 2026 01:31:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Samba Update for RHEL10.2</title>
-      <link>https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel10-2-29793363</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel10-2-29793363</guid>
-      <description><![CDATA[Red Hat released a samba security update for RHEL10.2 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS base scores classified as Important, and no active exploitation has been reported. Security teams should apply the samba update immediately; CVSS scores and CVE references are provided in the advisory today.]]></description>
-      <pubDate>Tue, 22 Dec 2026 01:29:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121102">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL9</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel9-c05f0793</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel9-c05f0793</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL9 addressing multiple security bugs and enhancements. The update contains fixes for vulnerabilities with CVSS base scores indicating Important impact, but no active exploitation is reported. Red Hat recommends applying the kernel patch immediately; detailed CVSS scores and CVE references are provided in the advisory.]]></description>
-      <pubDate>Tue, 22 Dec 2026 01:28:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121034">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Security Update for RHEL 10.0 EUS Addressing Privilege Escalation Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-1-7122eadb</guid>
-      <description><![CDATA[Red Hat issued an important kernel security update for Red Hat Enterprise Linux 10.0 Extended Update Support. The patch resolves multiple vulnerabilities enabling privilege escalation and denial of service, with CVSS scores reflecting high severity. Administrators should apply the update immediately and review the advisory’s CVE references for detailed mitigation guidance.]]></description>
-      <pubDate>Mon, 21 Dec 2026 23:27:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120884">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DOJ Indicts ShinyHunters Members on Murder Charges</title>
-      <link>https://secubuzz.com/news/doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c</guid>
-      <description><![CDATA[The DOJ unsealed indictments against two French nationals tied to ShinyHunters, accusing them of data theft and extortion. An indictment targets the alleged leader, who faces murder-for-hire charges in a Netherlands court for plotting to kill a French suspect and a Google researcher. The case highlights the link between cyber-extortion and violent crime, prompting tighter scrutiny of transnational criminal networks.]]></description>
-      <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Krebs on Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d",
+    "title": "Anthropic Tightens Safeguards on Claude Opus 5.6",
+    "summary": "Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+    "publishedAt": "2026-12-22T11:20:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-tightens-safeguards-on-claude-opus-5-6",
+      "article-7bc1950d",
+      "7bc1950d",
+      "anthropic-tightens-safeguards-on-claude-opus-5-6-56fe08"
+    ]
+  },
+  {
+    "slug": "kernel-update-for-rhel-10-2-eus-4acbe74c",
+    "title": "Kernel update for RHEL 10.2 EUS",
+    "summary": "Red Hat released a kernel security update for RHEL 10.2 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121397",
+    "publishedAt": "2026-12-22T10:45:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-10-2-eus",
+      "article-4acbe74c",
+      "4acbe74c",
+      "kernel-update-for-rhel-10-2-eus-2efd1d"
+    ]
+  },
+  {
+    "slug": "kernel-update-for-rhel-9-2-sap-db28edb3",
+    "title": "Kernel update for RHEL 9.2 SAP",
+    "summary": "Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121403",
+    "publishedAt": "2026-12-22T10:45:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-9-2-sap",
+      "article-db28edb3",
+      "db28edb3",
+      "kernel-update-for-rhel-9-2-sap-2efd20"
+    ]
+  },
+  {
+    "slug": "sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d",
+    "title": "Sorry Ransomware Targets Windows Servers via NemesIIS",
+    "summary": "Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on Windows Servers running Microsoft IIS. The exploit leveraged a Microsoft build tool to execute ransomware in memory, encrypting databases, documents, and archives across four waves on December 12-13, 2026.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/sorry-ransomware/",
+    "publishedAt": "2026-12-22T10:42:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sorry-ransomware-targets-windows-servers-via-nemes",
+      "article-d07b2c5d",
+      "d07b2c5d",
+      "sorry-ransomware-targets-windows-servers-via-nemes-7ea511",
+      "sorry-ransomware-targets-windows-servers-via-nemesiis"
+    ]
+  },
+  {
     "slug": "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8",
     "title": "Red Hat Kernel Update for RHEL 9.6 Addresses Flaws",
     "summary": "Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
@@ -66,6 +139,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62",
+    "title": "Error.pm Regex Exploit Causes CPU Denial of Service",
+    "summary": "A flaw in Perl's Error.pm module lets attackers craft exception messages that trigger an inefficient regular expression, exhausting CPU resources. The regex inefficiency can cause applications using Error to consume excessive CPU, leading to denial of service when exception messages are influenced. Users should update to the latest Error.pm release or apply the vendor patch to mitigate the denial-of-service risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9889-1",
+    "publishedAt": "2026-12-22T09:48:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "error-pm-regex-exploit-causes-cpu-denial-of-servic",
+      "article-db761a62",
+      "db761a62",
+      "error-pm-regex-exploit-causes-cpu-denial-of-servic-7e153a",
+      "error-pm-regex-exploit-causes-cpu-denial-of-service"
+    ]
+  },
+  {
     "slug": "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d",
     "title": "Red Hat Kernel Update for RHEL 8.6 Addresses Flaws",
     "summary": "Red Hat released a kernel update for RHEL 8.6 Advanced Mission Critical and Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities with CVSS base scores listed in the references, but no active exploitation has been reported. Apply the kernel patch promptly; no additional mitigations are required.",
@@ -81,6 +173,43 @@ export const news: NewsBrief[] = [
       "article-28cf702d",
       "28cf702d",
       "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-2efd1d"
+    ]
+  },
+  {
+    "slug": "ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98",
+    "title": "Ivanti Suspends ITSM Cloud After Credential Breach",
+    "summary": "An attacker used credentials harvested during an intrusion to target Ivanti ITSM Cloud customers, succeeding in at least one instance. The breach exploits weak credential validation and absent multi-factor authentication, enabling attackers to reuse stolen accounts for lateral movement. Ivanti halted ITSM Cloud services, released a patch enforcing MFA, and advised customers to apply the update and audit account activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+    "publishedAt": "2026-12-22T09:44:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-suspends-itsm-cloud-after-credential-breach",
+      "article-ac6b8a98",
+      "ac6b8a98",
+      "ivanti-suspends-itsm-cloud-after-credential-breach-2c61fb"
+    ]
+  },
+  {
+    "slug": "hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b",
+    "title": "Hackers Access ISP Records, Plant Shells in 13 Minutes",
+    "summary": "Hackers linked to CyberStrikeAI breached an ISP's Linux server, accessing subscriber records and deploying malicious PHP shells. The attackers exploited a custom internet-facing PHP application, extracting subscriber data within seven minutes and planting scripts on three additional servers, compromising the ISP's public service. The ISP should isolate affected servers, patch the vulnerable PHP application, and audit subscriber data access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
+    "publishedAt": "2026-12-22T09:38:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-access-isp-records-plant-shells-in-13-minu",
+      "article-e7b8984b",
+      "e7b8984b",
+      "hackers-access-isp-records-plant-shells-in-13-minu-67fa6f",
+      "hackers-access-isp-records-plant-shells-in-13-minutes"
     ]
   },
   {
@@ -100,6 +229,24 @@ export const news: NewsBrief[] = [
       "6fa37761",
       "hackers-use-espionage-grade-iphone-exploit-kits-to-39cfc0",
       "hackers-use-espionage-grade-iphone-exploit-kits-to-steal-cry"
+    ]
+  },
+  {
+    "slug": "kernel-update-for-rhel-7-els-b182ef41",
+    "title": "Kernel update for RHEL 7 ELS",
+    "summary": "Red Hat released a kernel security update for RHEL 7 Extended Lifecycle Support, addressing vulnerabilities that could allow privilege escalation or denial of service. The update contains fixes with CVSS base scores ranging from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and review the CVE links for detailed impact information.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121394",
+    "publishedAt": "2026-12-22T09:32:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-for-rhel-7-els",
+      "article-b182ef41",
+      "b182ef41",
+      "kernel-update-for-rhel-7-els-2efd1d"
     ]
   },
   {
@@ -136,6 +283,24 @@ export const news: NewsBrief[] = [
       "article-f38daf07",
       "f38daf07",
       "us-charges-shinyhunters-members-for-breachforums-77b4d2"
+    ]
+  },
+  {
+    "slug": "pymilvus-sdk-harvests-credentials-on-import-1a778918",
+    "title": "PyMilvus SDK harvests credentials on import",
+    "summary": "A malicious PyMilvus SDK release injects code that harvests credentials and environment variables during import for Milvus vector database users. The package exploits the import mechanism, letting attackers exfiltrate secrets without user interaction and potentially compromise cloud or AI environments. Verify package integrity, use signed releases, and update to the latest official PyMilvus version to mitigate credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/pymilvus-compromise",
+    "publishedAt": "2026-12-22T08:57:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pymilvus-sdk-harvests-credentials-on-import",
+      "article-1a778918",
+      "1a778918",
+      "pymilvus-sdk-harvests-credentials-on-import-4adb44"
     ]
   },
   {
@@ -894,6 +1059,24 @@ export const news: NewsBrief[] = [
       "article-c05f0793",
       "c05f0793",
       "red-hat-issues-kernel-update-for-rhel9-2efd11"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121098-important-samba-security-update-60f7570a",
+    "title": "RHSA-2026:121098: Important: samba security update",
+    "summary": "An update for samba is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121098",
+    "publishedAt": "2026-12-22T00:47:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121098-important-samba-security-update",
+      "article-60f7570a",
+      "60f7570a",
+      "rhsa-2026-121098-important-samba-security-update-2efd12"
     ]
   },
   {
@@ -1831,24 +2014,6 @@ export const news: NewsBrief[] = [
       "0d9428ae",
       "ubuntu-kernel-patch-addresses-multiple-raspberry-p-7e1713",
       "ubuntu-kernel-patch-addresses-multiple-raspberry-pi-vulnerab"
-    ]
-  },
-  {
-    "slug": "kernel-update-for-rhel-10-2-eus-126b6fa9",
-    "title": "Kernel Update for RHEL 10.2 EUS",
-    "summary": "Red Hat released a kernel security update for RHEL 10.2 EUS, addressing multiple kernel bugs and adding enhancements. The advisory states each vulnerability has a CVSS base score, but no CVE identifiers are provided, indicating a range of severities. Red Hat recommends installing the update through the standard RHEL update channels to mitigate all identified kernel flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120511",
-    "publishedAt": "2026-12-21T15:45:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-for-rhel-10-2-eus",
-      "article-126b6fa9",
-      "126b6fa9",
-      "kernel-update-for-rhel-10-2-eus-2efcaf"
     ]
   },
   {
@@ -9351,202 +9516,6 @@ export const news: NewsBrief[] = [
       "article-c96170aa",
       "c96170aa",
       "chinese-code-detected-in-air-force-platform-one-1454cb"
-    ]
-  },
-  {
-    "slug": "ldb-vulnerability-enables-samba-denial-of-service-f9c4092d",
-    "title": "ldb Vulnerability Enables Samba Denial of Service",
-    "summary": "A flaw in ldb fails to verify request timeouts during search filter evaluation, affecting Samba deployments. The oversight allows attackers to bypass MaxQueryDuration enforcement in AD DC configurations, exhausting server resources and causing a denial of service. Administrators should apply the latest Samba patch, enforce MaxQueryDuration limits, and monitor query performance to mitigate the impact.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9882-1",
-    "publishedAt": "2026-12-17T21:25:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ldb-vulnerability-enables-samba-denial-of-service",
-      "article-f9c4092d",
-      "f9c4092d",
-      "ldb-vulnerability-enables-samba-denial-of-service-7e1555"
-    ]
-  },
-  {
-    "slug": "microsoft-finds-use-after-free-in-linux-smb-server-c9dd4142",
-    "title": "Microsoft Finds Use-After-Free in Linux SMB Server",
-    "summary": "Microsoft researchers identified a use-after-free flaw in the Linux kernel’s SMB server ksmbd using Project Hyenas. The missing reference can corrupt memory and may allow remote code execution if the SMB service is triggered, though no exploitation has been observed. Apply the latest kernel patch that fixes ksmbd reference counting, and monitor SMB traffic for anomalies.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-    "publishedAt": "2026-12-17T21:07:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-finds-use-after-free-in-linux-smb-server",
-      "article-c9dd4142",
-      "c9dd4142",
-      "microsoft-finds-use-after-free-in-linux-smb-server-33f34c"
-    ]
-  },
-  {
-    "slug": "signed-drivers-still-vulnerable-to-byovd-attacks-3549b612",
-    "title": "Signed Drivers Still Vulnerable to BYOVD Attacks",
-    "summary": "Attackers can bypass endpoint security by leveraging signed drivers in BYOVD attacks, exploiting the trust Windows places in vendor signatures. The vulnerability arises because a signed driver performs legitimate functions, but attackers can modify its behavior to execute malicious code. Defenders should enforce driver integrity checks, monitor for anomalous driver behavior, and apply least-privilege policies to mitigate BYOVD risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/",
-    "publishedAt": "2026-12-17T20:26:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "signed-drivers-still-vulnerable-to-byovd-attacks",
-      "article-3549b612",
-      "3549b612",
-      "signed-drivers-still-vulnerable-to-byovd-attacks-497dc9"
-    ]
-  },
-  {
-    "slug": "tenable-security-center-vulnerabilities-prompt-pat-505e2d29",
-    "title": "Tenable Security Center Vulnerabilities Prompt Patch",
-    "summary": "Tenable Security Center versions prior to 6.8.0, 6.9.1, and 6.10.0 contain undisclosed vulnerabilities that could allow privileged attackers to compromise the platform. The advisory references a stand-alone patch SC-202612.1, but does not disclose CVSS scores or exploit evidence, indicating a moderate risk level. Administrators should download and apply SC-202612.1 to affected Security Center installations immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
-    "publishedAt": "2026-12-17T20:24:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tenable-security-center-vulnerabilities-prompt-pat",
-      "article-505e2d29",
-      "505e2d29",
-      "tenable-security-center-vulnerabilities-prompt-pat-73713e",
-      "tenable-security-center-vulnerabilities-prompt-patch"
-    ]
-  },
-  {
-    "slug": "fortiweb-path-traversal-enables-persistent-backdoo-d6f4c1eb",
-    "title": "FortiWeb Path-Traversal Enables Persistent Backdoor Admins",
-    "summary": "Attackers exploit CVE-2026-142383, a CVSS 9.8 path-traversal flaw in Fortinet FortiWeb, to create persistent backdoor administrators and exfiltrate configuration data. The vulnerability allows directory traversal beyond the web root, granting attackers to the admin interface and enabling credential theft. Fortinet has issued a patch; administrators should update FortiWeb firmware immediately and review admin account activity logs for signs of compromise.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-142383-fortiweb-auth-bypass-backdoor-admins",
-    "publishedAt": "2026-12-17T20:20:30.000Z",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortiweb-path-traversal-enables-persistent-backdoo",
-      "article-d6f4c1eb",
-      "d6f4c1eb",
-      "fortiweb-path-traversal-enables-persistent-backdoo-15b979",
-      "fortiweb-path-traversal-enables-persistent-backdoor-admins"
-    ]
-  },
-  {
-    "slug": "booking-com-alerts-to-third-party-id-data-breach-31c9b8bb",
-    "title": "Booking.com Alerts to Third-Party ID Data Breach",
-    "summary": "Booking.com reported a breach at a third-party identity verification provider that exposed sensitive personal information, including identification documents. The incident potentially compromised millions of users’ ID data, raising concerns over privacy and regulatory compliance for the travel platform. Booking.com urged affected customers to monitor accounts and offered identity-monitoring services while the provider investigates the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "publishedAt": "2026-12-17T20:19:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "booking-com-alerts-to-third-party-id-data-breach",
-      "article-31c9b8bb",
-      "31c9b8bb",
-      "booking-com-alerts-to-third-party-id-data-breach-32f596"
-    ]
-  },
-  {
-    "slug": "zimbra-security-advisory-av26-1282-90490d22",
-    "title": "Zimbra security advisory (AV26-1282)",
-    "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
-    "publishedAt": "2026-12-17T20:14:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zimbra-security-advisory-av26-1282",
-      "article-90490d22",
-      "90490d22",
-      "zimbra-security-advisory-av26-1282-6cc627"
-    ]
-  },
-  {
-    "slug": "acronis-cpanel-backup-plugin-privilege-escalation-c108d287",
-    "title": "Acronis cPanel Backup Plugin Privilege Escalation Flaws CVE-2026-152070 and CVE-2026-152079 Exploited in the Wild",
-    "summary": "Acronis disclosed two high-severity vulnerabilities, CVE-2026-152070 and CVE-2026-152079, in its Backup plugin for cPanel & WHM, actively exploited in the wild. The flaws enable unauthorized system log collection and OS command injection via improper input validation, granting attackers unauthenticated root privileges on affected servers. Acronis urges administrators to upgrade to version 1.9.3.1039 or later and restrict SSH access to cPanel servers.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-    "publishedAt": "2026-12-17T20:09:01.000Z",
-    "cves": [
-      "CVE-2026-152070",
-      "CVE-2026-152079"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
-      }
-    ],
-    "aliases": [
-      "acronis-cpanel-backup-plugin-privilege-escalation",
-      "article-c108d287",
-      "c108d287",
-      "acronis-cpanel-backup-plugin-privilege-escalation-3a0375",
-      "acronis-cpanel-backup-plugin-privilege-escalation-flaws-cve-"
-    ]
-  },
-  {
-    "slug": "sagemaker-sdk-default-s3-bucket-ownership-flaw-ec7e860d",
-    "title": "SageMaker SDK Default S3 Bucket Ownership Flaw",
-    "summary": "The SageMaker Python SDK’s training workflows use a predictable default S3 bucket name without verifying ownership, letting a remote actor create that bucket and access customer training data before first use. CVE-2026-149929 permits data exfiltration and model artifact tampering, threatening downstream workflows and model integrity. AWS advises upgrading to SDK 3.1.0+ and enabling bucket ownership checks to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
-    "publishedAt": "2026-12-17T19:55:24.000Z",
-    "cves": [
-      "CVE-2026-149929"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sagemaker-sdk-default-s3-bucket-ownership-flaw",
-      "article-ec7e860d",
-      "ec7e860d",
-      "sagemaker-sdk-default-s3-bucket-ownership-flaw-2144da"
-    ]
-  },
-  {
-    "slug": "critical-node-js-26-json-parse-flaw-could-allow-un-45d687ee",
-    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "publishedAt": "2026-12-17T19:48:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "critical-node-js-26-json-parse-flaw-could-allow-un",
-      "article-45d687ee",
-      "45d687ee",
-      "critical-node-js-26-json-parse-flaw-could-allow-un-704100",
-      "critical-node-js-26-json-parse-flaw-could-allow-unauthentica"
     ]
   }
 ];
