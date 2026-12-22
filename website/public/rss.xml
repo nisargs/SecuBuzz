@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:46:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:39:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dbus Update Fixes Local Privilege Escalation</title>
+      <link>https://secubuzz.com/news/dbus-update-fixes-local-privilege-escalation-067cec27</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dbus-update-fixes-local-privilege-escalation-067cec27</guid>
+      <description><![CDATA[Red Hat released a dbus update for RHEL 7 Extended Lifecycle Support, fixing local privilege escalation flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the dbus patch immediately via standard update channels to mitigate the risks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:34:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121668">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Kernel-rt Update Addresses Privilege Escalation Flaws</title>
+      <link>https://secubuzz.com/news/kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae</guid>
+      <description><![CDATA[Red Hat released a kernel-rt update for RHEL 9.2 SAP Solutions, fixing privilege escalation and denial-of-service flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the kernel-rt patch immediately via standard update channels, covering all affected modules.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:46:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121704">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:121647: Important: dbus security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-121647-important-dbus-security-update-c8e7dfbe</link>
@@ -33,6 +51,60 @@
       <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
       <source url="https://blog.cloudflare.com/dos-protection-stun-turn/">Cloudflare Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Deep Insights from Annual Threat Reports</title>
+      <link>https://secubuzz.com/news/deep-insights-from-annual-threat-reports-de50b043</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deep-insights-from-annual-threat-reports-de50b043</guid>
+      <description><![CDATA[Annual threat reports contain deeper insights beyond headline figures, revealing nuanced relationships among statistics that can inform SOC operations. The article outlines three analytical approaches to uncover emerging risks, assess detection coverage, and prioritize security investments. These methods help security teams move beyond surface metrics, enabling data-driven decision making and more effective threat response.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:26:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/annual-threat-reports-insights-soc/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>FTC sues Roblox over child-predator chat failures</title>
+      <link>https://secubuzz.com/news/ftc-sues-roblox-over-child-predator-chat-failures-4882c7d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ftc-sues-roblox-over-child-predator-chat-failures-4882c7d4</guid>
+      <description><![CDATA[The FTC sued Roblox, alleging the platform failed to protect children from predators via its in-game chat. The complaint claims unsupervised chat interactions could expose minors to sexual predators, violating child-protection laws. Roblox must enhance moderation, enforce stricter age verification, and adopt comprehensive robust industry safeguards to meet FTC requirements.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:14:00 GMT</pubDate>
+      <source url="https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Unveils iOS 27.4 Beta 1</title>
+      <link>https://secubuzz.com/news/apple-unveils-ios-27-4-beta-1-5a18f89c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-unveils-ios-27-4-beta-1-5a18f89c</guid>
+      <description><![CDATA[Apple released iOS 27.4 beta 1 version 2 (24D5036l) as part of its ongoing beta program. The update contains unspecified changes and improvements, with release notes available for download. Beta testers should install the build to evaluate new functionality and report any issues to Apple.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261222f/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases iPadOS 27.4 Beta 1</title>
+      <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-1-b16ff20a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-1-b16ff20a</guid>
+      <description><![CDATA[Apple released iPadOS 27.4 beta 1 version 2 (24D5036l) as part of its beta testing cycle, preparing for the next upcoming release in the next. The build includes unspecified changes and enhancements, with release notes available for download. Users should install the beta to evaluate new features and report any issues to Apple.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261222e/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>W3C Breach via HTML Validator Flaw</title>
+      <link>https://secubuzz.com/news/w3c-breach-via-html-validator-flaw-d8a728e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/w3c-breach-via-html-validator-flaw-d8a728e9</guid>
+      <description><![CDATA[An attacker exploited a critical flaw in the W3C HTML validator, gaining network access and moving through internal systems. The intruder copied hashed account passwords and accessed other internal data, leading W3C to reset all passwords. W3C issued a security advisory and urges immediate patching of the validator flaw and enhanced monitoring.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:42:41 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>UK Labour Party Data Accessed in Cyber Incident</title>
+      <link>https://secubuzz.com/news/uk-labour-party-data-accessed-in-cyber-incident-22cc1521</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-labour-party-data-accessed-in-cyber-incident-22cc1521</guid>
+      <description><![CDATA[The UK Labour Party confirmed that personal data of members and supporters was accessed during a cyber incident. The breach involved unspecified personal information, with no evidence of data exfiltration or credential theft reported. Labour should conduct a forensic investigation, notify affected individuals, and strengthen security controls to prevent recurrence.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:39:00 GMT</pubDate>
+      <source url="https://therecord.media/uk-labor-party-data-breach">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>AI-Powered Attacks Surge, 3,000% Incident Calls</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[Brava Voyage introduces a CTF environment that incorporates real-world security operations workflows. The platform blends human judgment with AI assistants, scripts, and automated tools to reflect the current SecOps landscape. Participants must adapt to this hybrid model, ensuring their skill assessments align with operational realities and maintain readiness for real-world incident response.]]></description>
       <pubDate>Tue, 22 Dec 2026 13:00:15 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fake Muse Apps Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://secubuzz.com/news/fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228</guid>
-      <description><![CDATA[Five counterfeit Muse apps on Apple’s App Store were found to hijack Facebook accounts even after two-factor authentication. The apps spoofed Meta’s Muse AI branding and captured session tokens via a deceptive sign-in page, bypassing 2FA. Apple removed the apps; Facebook urged users to review permissions and enable app-specific passwords, and teams should monitor for similar phishing.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:40:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-muse-apps/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>iPhone Exploit Kits Hidden on Hundreds of Webpages</title>
-      <link>https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</guid>
-      <description><![CDATA[Hackers embedded the Coruna and DarkSword iPhone exploit kits on 871 compromised webpages, many mimicking verification screens. The kits target iOS vulnerabilities that enable remote code execution, and 189 URLs bypassed mainstream security scanners, expanding the attack surface. Defenders should patch iOS, deploy advanced web filtering, and monitor traffic for anomalous activity to reduce exploitation risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:36:35 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/iphone-exploit-kits/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-0916de7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-0916de7b</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates unspecified kernel flaws that could enable privilege escalation or denial of service; CVSS scores are linked via CVE references, with no active exploitation reported. Administrators should apply RHSA-2026:121454 immediately and verify kernel integrity; no workarounds are published.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:28:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121454">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft CEO Warns AI Raises Patch Urgency</title>
-      <link>https://secubuzz.com/news/microsoft-ceo-warns-ai-raises-patch-urgency-5a971de8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-ceo-warns-ai-raises-patch-urgency-5a971de8</guid>
-      <description><![CDATA[Microsoft’s CEO warned that AI advancements could reduce the window for patch deployment, turning weeks into minutes for critical updates. He compared the situation to fire, noting that rapid technological progress outpaces existing safety codes and response frameworks. The statement underscores the need for accelerated patch management and improved defensive tooling to keep pace with evolving threats.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:27:55 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Nestle Exposes 1 Million Email Addresses</title>
-      <link>https://secubuzz.com/news/nestle-exposes-1-million-email-addresses-92d77ca2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestle-exposes-1-million-email-addresses-92d77ca2</guid>
-      <description><![CDATA[A leaked copy of Nestle’s Entra ID directory exposed employee and guest email addresses and names. The breach compromised over one million identities, potentially enabling phishing or credential-replay attacks; no additional sensitive data was reported. Nestle should notify affected users, reset passwords, and conduct a full security audit; regulators may investigate compliance with data protection laws.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:26:58 GMT</pubDate>
-      <source url="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Agents Drive Defense Industry Hacking Campaign</title>
-      <link>https://secubuzz.com/news/ai-agents-drive-defense-industry-hacking-campaign-306982bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-drive-defense-industry-hacking-campaign-306982bb</guid>
-      <description><![CDATA[Hunt.io uncovered a hacking operation that employed AI agents to autonomously identify and target U.S. and European defense organizations. The agents scanned for vulnerabilities, executed exploits, evaluated attack success, and decided subsequent actions without human oversight, increasing campaign efficiency. Defenders should harden critical systems, monitor for anomalous exploitation patterns, and deploy AI-aware detection tools to counter automated attack vectors.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:19:00 GMT</pubDate>
-      <source url="https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Attack Disrupts AdvancedMD Platform for 65,000 Practitioners</title>
-      <link>https://secubuzz.com/news/attack-disrupts-advancedmd-platform-for-65-000-pra-fb238a79</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/attack-disrupts-advancedmd-platform-for-65-000-pra-fb238a79</guid>
-      <description><![CDATA[An unauthorized intrusion was detected on AdvancedMD’s cloud platform, which serves 65,000 U.S. medical practices, prompting an immediate shutdown. The breach exposed internal administrative interfaces and patient data modules, though no evidence of data exfiltration or credential theft has been confirmed. AdvancedMD isolated affected nodes, applied temporary access controls, and is deploying a patch once the root cause is identified.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:18:55 GMT</pubDate>
-      <source url="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Archetyp Founder Sentenced to Nine Years</title>
-      <link>https://secubuzz.com/news/archetyp-founder-sentenced-to-nine-years-14f48a50</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/archetyp-founder-sentenced-to-nine-years-14f48a50</guid>
-      <description><![CDATA[The founder of Archetyp Market, the largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in a German court. The court cited the founder's role in facilitating illicit drug sales and money laundering through the platform. The ruling underscores ongoing law enforcement efforts to dismantle darknet marketplaces, with no direct impact on cybersecurity infrastructure.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:17:34 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/">BleepingComputer</source>
       <category>General</category>
     </item>
   </channel>

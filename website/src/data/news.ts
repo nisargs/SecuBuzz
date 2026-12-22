@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "dbus-update-fixes-local-privilege-escalation-067cec27",
+    "title": "Dbus Update Fixes Local Privilege Escalation",
+    "summary": "Red Hat released a dbus update for RHEL 7 Extended Lifecycle Support, fixing local privilege escalation flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the dbus patch immediately via standard update channels to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121668",
+    "publishedAt": "2026-12-22T19:34:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dbus-update-fixes-local-privilege-escalation",
+      "article-067cec27",
+      "067cec27",
+      "dbus-update-fixes-local-privilege-escalation-2efd28"
+    ]
+  },
+  {
+    "slug": "kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae",
+    "title": "Kernel-rt Update Addresses Privilege Escalation Flaws",
+    "summary": "Red Hat released a kernel-rt update for RHEL 9.2 SAP Solutions, fixing privilege escalation and denial-of-service flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the kernel-rt patch immediately via standard update channels, covering all affected modules.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121704",
+    "publishedAt": "2026-12-22T18:46:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-rt-update-addresses-privilege-escalation-fl",
+      "article-8270b7ae",
+      "8270b7ae",
+      "kernel-rt-update-addresses-privilege-escalation-fl-2efd2b",
+      "kernel-rt-update-addresses-privilege-escalation-flaws"
+    ]
+  },
+  {
     "slug": "rhsa-2026-121647-important-dbus-security-update-c8e7dfbe",
     "title": "RHSA-2026:121647: Important: dbus security update",
     "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -63,6 +100,114 @@ export const news: NewsBrief[] = [
       "955ef993",
       "how-we-built-udp-flood-protection-for-cloudflare-r-4a3174",
       "how-we-built-udp-flood-protection-for-cloudflare-realtime"
+    ]
+  },
+  {
+    "slug": "deep-insights-from-annual-threat-reports-de50b043",
+    "title": "Deep Insights from Annual Threat Reports",
+    "summary": "Annual threat reports contain deeper insights beyond headline figures, revealing nuanced relationships among statistics that can inform SOC operations. The article outlines three analytical approaches to uncover emerging risks, assess detection coverage, and prioritize security investments. These methods help security teams move beyond surface metrics, enabling data-driven decision making and more effective threat response.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+    "publishedAt": "2026-12-22T18:26:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deep-insights-from-annual-threat-reports",
+      "article-de50b043",
+      "de50b043",
+      "deep-insights-from-annual-threat-reports-450377"
+    ]
+  },
+  {
+    "slug": "ftc-sues-roblox-over-child-predator-chat-failures-4882c7d4",
+    "title": "FTC sues Roblox over child-predator chat failures",
+    "summary": "The FTC sued Roblox, alleging the platform failed to protect children from predators via its in-game chat. The complaint claims unsupervised chat interactions could expose minors to sexual predators, violating child-protection laws. Roblox must enhance moderation, enforce stricter age verification, and adopt comprehensive robust industry safeguards to meet FTC requirements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+    "publishedAt": "2026-12-22T18:14:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ftc-sues-roblox-over-child-predator-chat-failures",
+      "article-4882c7d4",
+      "4882c7d4",
+      "ftc-sues-roblox-over-child-predator-chat-failures-6ac4a6"
+    ]
+  },
+  {
+    "slug": "apple-unveils-ios-27-4-beta-1-5a18f89c",
+    "title": "Apple Unveils iOS 27.4 Beta 1",
+    "summary": "Apple released iOS 27.4 beta 1 version 2 (24D5036l) as part of its ongoing beta program. The update contains unspecified changes and improvements, with release notes available for download. Beta testers should install the build to evaluate new functionality and report any issues to Apple.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222f/",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-unveils-ios-27-4-beta-1",
+      "article-5a18f89c",
+      "5a18f89c",
+      "apple-unveils-ios-27-4-beta-1-2889c7"
+    ]
+  },
+  {
+    "slug": "apple-releases-ipados-27-4-beta-1-b16ff20a",
+    "title": "Apple Releases iPadOS 27.4 Beta 1",
+    "summary": "Apple released iPadOS 27.4 beta 1 version 2 (24D5036l) as part of its beta testing cycle, preparing for the next upcoming release in the next. The build includes unspecified changes and enhancements, with release notes available for download. Users should install the beta to evaluate new features and report any issues to Apple.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222e/",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ipados-27-4-beta-1",
+      "article-b16ff20a",
+      "b16ff20a",
+      "apple-releases-ipados-27-4-beta-1-2889c7"
+    ]
+  },
+  {
+    "slug": "w3c-breach-via-html-validator-flaw-d8a728e9",
+    "title": "W3C Breach via HTML Validator Flaw",
+    "summary": "An attacker exploited a critical flaw in the W3C HTML validator, gaining network access and moving through internal systems. The intruder copied hashed account passwords and accessed other internal data, leading W3C to reset all passwords. W3C issued a security advisory and urges immediate patching of the validator flaw and enhanced monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "publishedAt": "2026-12-22T17:42:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "w3c-breach-via-html-validator-flaw",
+      "article-d8a728e9",
+      "d8a728e9",
+      "w3c-breach-via-html-validator-flaw-276bcc"
+    ]
+  },
+  {
+    "slug": "uk-labour-party-data-accessed-in-cyber-incident-22cc1521",
+    "title": "UK Labour Party Data Accessed in Cyber Incident",
+    "summary": "The UK Labour Party confirmed that personal data of members and supporters was accessed during a cyber incident. The breach involved unspecified personal information, with no evidence of data exfiltration or credential theft reported. Labour should conduct a forensic investigation, notify affected individuals, and strengthen security controls to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-labor-party-data-breach",
+    "publishedAt": "2026-12-22T17:39:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-labour-party-data-accessed-in-cyber-incident",
+      "article-22cc1521",
+      "22cc1521",
+      "uk-labour-party-data-accessed-in-cyber-incident-733de7"
     ]
   },
   {
@@ -9236,157 +9381,6 @@ export const news: NewsBrief[] = [
       "article-628d2705",
       "628d2705",
       "dspm-tool-rankings-for-2027-759ff7"
-    ]
-  },
-  {
-    "slug": "ai-attacks-threaten-us-banks-likely-state-actors-4cca0351",
-    "title": "AI Attacks Threaten US Banks, Likely State Actors",
-    "summary": "AI-powered cyberattacks targeting major US banks have escalated, with executives noting the speed and sophistication of the attempts. Analysts attribute a significant portion of the activity to China and other state actors, indicating a potential nation-state campaign. Security teams should monitor AI-driven threat indicators, enforce strict access controls, and prepare incident response plans for potential disruptions.",
-    "category": "Nation State",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
-    "publishedAt": "2026-12-18T13:22:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-attacks-threaten-us-banks-likely-state-actors",
-      "article-4cca0351",
-      "4cca0351",
-      "ai-attacks-threaten-us-banks-likely-state-actors-5322c1"
-    ]
-  },
-  {
-    "slug": "servicenow-ai-platform-vulnerabilities-pushed-in-m-db025372",
-    "title": "ServiceNow AI Platform Vulnerabilities Pushed in Multiple Patches",
-    "summary": "ServiceNow AI Platform is affected by multiple undisclosed vulnerabilities across several patch versions, as detailed in advisory AV26-1285. The advisory lists affected releases for Australia, Brazil, and Zurich patches, but does not disclose CVE identifiers or exploit details. Administrators should review the provided links and apply any available updates as soon as they are released.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-    "publishedAt": "2026-12-18T13:21:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "servicenow-ai-platform-vulnerabilities-pushed-in-m",
-      "article-db025372",
-      "db025372",
-      "servicenow-ai-platform-vulnerabilities-pushed-in-m-6496ee",
-      "servicenow-ai-platform-vulnerabilities-pushed-in-multiple-pa"
-    ]
-  },
-  {
-    "slug": "progress-flowmon-vulnerability-cve-2026-142106-pus-f49108a3",
-    "title": "Progress Flowmon Vulnerability CVE-2026-142106 Pushed in Advisory",
-    "summary": "Progress Software Flowmon is impacted by CVE-2026-142106, as noted in advisory AV26-1284. The vulnerability affects Flowmon versions prior to 12.5.12, 13.0.17, and 13.1.6, but the advisory does not disclose a CVSS score or exploit status. Users should review the provided links and apply any available updates to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
-    "publishedAt": "2026-12-18T13:17:59.000Z",
-    "cves": [
-      "CVE-2026-142106"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "progress-flowmon-vulnerability-cve-2026-142106-pus",
-      "article-f49108a3",
-      "f49108a3",
-      "progress-flowmon-vulnerability-cve-2026-142106-pus-1ddd48",
-      "progress-flowmon-vulnerability-cve-2026-142106-pushed-in-adv"
-    ]
-  },
-  {
-    "slug": "barracuda-esg-root-access-exploit-cve-2026-151754-832a8881",
-    "title": "Barracuda ESG Root Access Exploit (CVE-2026-151754)",
-    "summary": "Unauthenticated attackers exploited CVE-2026-151754 to execute commands on Barracuda Email Security Gateway appliances via log file manipulation. The flaw, rated CVSS 9.2, allows full root takeover and log deletion, and has been actively used in the wild on a limited number of devices. Barracuda released a patch on Wednesday; administrators should apply the update immediately to prevent further exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-    "publishedAt": "2026-12-18T13:02:58.000Z",
-    "cves": [
-      "CVE-2026-151754"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-esg-root-access-exploit-cve-2026-151754",
-      "article-832a8881",
-      "832a8881",
-      "barracuda-esg-root-access-exploit-cve-2026-151754-60d82f"
-    ]
-  },
-  {
-    "slug": "microsoft-scan-unleashes-azure-storage-outage-bd18b854",
-    "title": "Microsoft Scan Unleashes Azure Storage Outage",
-    "summary": "An internal Microsoft security scan triggered a dormant Host Agent bug that disabled Azure Storage servers across multiple regions. The flaw allowed unauthorized manipulation of storage service configuration, leading to a denial of service that persisted until the bug was patched. Microsoft released an emergency patch and advised customers to apply the update immediately to restore service availability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-    "publishedAt": "2026-12-18T12:53:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-scan-unleashes-azure-storage-outage",
-      "article-bd18b854",
-      "bd18b854",
-      "microsoft-scan-unleashes-azure-storage-outage-46ff7e"
-    ]
-  },
-  {
-    "slug": "whatsapp-scam-hijacks-accounts-via-fake-voting-pag-09be38f0",
-    "title": "WhatsApp Scam Hijacks Accounts via Fake Voting Page",
-    "summary": "The Pointe Fisher phishing campaign lures WhatsApp users with a fake ballet contest voting page, tricking them into linking an attacker’s device to their account. Once linked, the attacker gains access to the victim’s messages and contact list, enabling further social engineering. Security teams should block the malicious URL, enforce two-factor authentication, and educate users about suspicious voting links.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/pointe-fisher/",
-    "publishedAt": "2026-12-18T12:52:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-scam-hijacks-accounts-via-fake-voting-pag",
-      "article-09be38f0",
-      "09be38f0",
-      "whatsapp-scam-hijacks-accounts-via-fake-voting-pag-501fc4",
-      "whatsapp-scam-hijacks-accounts-via-fake-voting-page"
-    ]
-  },
-  {
-    "slug": "palo-alto-secures-clutch-deal-for-ai-protection-f956a512",
-    "title": "Palo Alto Secures Clutch Deal for AI Protection",
-    "summary": "Palo Alto Networks announced the acquisition of Clutch Security, integrating its AI agent discovery and identity protection into the Prisma AIRS and Idira platforms. The deal, valued at approximately $500 million, aims to enhance automated threat detection across cloud and on-premises environments. Palo Alto will roll out the combined capabilities in the coming months, with no immediate security impact reported.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-    "publishedAt": "2026-12-18T12:20:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-secures-clutch-deal-for-ai-protection",
-      "article-f956a512",
-      "f956a512",
-      "palo-alto-secures-clutch-deal-for-ai-protection-314e34"
-    ]
-  },
-  {
-    "slug": "litellm-proxy-flaws-permit-admin-takeover-946ee5ce",
-    "title": "LiteLLM Proxy Flaws Permit Admin Takeover",
-    "summary": "Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets. The vulnerabilities enable attackers to steal AI provider API keys and the gateway’s master key, potentially compromising downstream services. Maintain developers should apply the latest patch, disable unused administrative interfaces, and rotate all exposed keys immediately.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "publishedAt": "2026-12-18T12:02:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "litellm-proxy-flaws-permit-admin-takeover",
-      "article-946ee5ce",
-      "946ee5ce",
-      "litellm-proxy-flaws-permit-admin-takeover-2758cc"
     ]
   }
 ];
