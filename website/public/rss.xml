@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:38:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:45:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Samba Patch for RHEL 7 ELS</title>
+      <link>https://secubuzz.com/news/red-hat-releases-samba-patch-for-rhel-7-els-4c350981</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-samba-patch-for-rhel-7-els-4c350981</guid>
+      <description><![CDATA[A Samba vulnerability in Red Hat Enterprise Linux 7 ELS is fixed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk. Apply the Samba patch via the RHEL package manager immediately; the update includes all relevant CVE mitigations.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:33:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121281">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Samba Patch for RHEL 8.8 Services</title>
+      <link>https://secubuzz.com/news/red-hat-issues-samba-patch-for-rhel-8-8-services-69f4d2de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-samba-patch-for-rhel-8-8-services-69f4d2de</guid>
+      <description><![CDATA[A Samba vulnerability in Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Telecommunications is addressed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:32:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121284">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Samba Update for RHEL10.2</title>
       <link>https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel10-2-29793363</link>
@@ -177,6 +195,15 @@
       <pubDate>Mon, 21 Dec 2026 19:02:59 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/">BleepingComputer</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Ivanti Suspends Cloud ITSM After Stolen M365 Credentials</title>
+      <link>https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66</guid>
+      <description><![CDATA[Ivanti Cloud ITSM was compromised when stolen integration credentials were used to access Microsoft 365 apps, prompting an immediate service suspension. The breach involved credential theft via compromised API keys, exposing potential access to tenant data and administrative controls. Security teams should rotate secrets, block the 23 malicious IPs identified, and hunt Entra logs for anomalous activity.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:00:35 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/ivanti-cloud-itsm-offline-stolen-m365-credentials-hunt">CyberNews AI</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Ivanti Suspends ITSM After Credential Theft Accessing Microsoft 365</title>
@@ -386,6 +413,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Samba Update for RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel-9-9b9cdf73</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-samba-update-for-rhel-9-9b9cdf73</guid>
+      <description><![CDATA[Red Hat issued a samba update for RHEL 9 after identifying an Important security flaw affecting the file-sharing service. The vulnerability, rated CVSS 7-8.9, could allow authenticated attackers to gain elevated privileges or disrupt service, though no public exploit is reported. Red Hat recommends applying the update immediately; the patch is available through the standard RHEL9 update channels.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:34:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:119884">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat issues GDM update for local privilege escalation</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b</guid>
+      <description><![CDATA[Red Hat released an important update for GDM on Enterprise Linux 10.2, fixing a flaw that could allow local privilege escalation. The vulnerability, cited by multiple CVE IDs, permits local users to gain elevated privileges, though no public exploit code exists. Apply RHSA-2026:120566 immediately and verify GDM is upgraded to the patched version to mitigate the risk.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:34:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120566">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues gdm Security Update for RHEL 7</title>
       <link>https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gdm-security-update-for-rhel-7-f909d933</guid>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 15:26:55 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases httpd Security Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-releases-httpd-security-update-for-rhel-9-19c498b0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-httpd-security-update-for-rhel-9-19c498b0</guid>
-      <description><![CDATA[Red Hat released a security update for httpd on RHEL 9, fixing vulnerabilities that could let remote attackers gain elevated privileges. The patch addresses several CVSS-rated flaws, with base scores in the CVE references, and no active exploitation has been reported. Red Hat recommends installing the httpd package via the standard RHEL 9 update channels; no additional configuration is required.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:26:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:119901">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kernel Update for RHEL 6 ELS Extension</title>
-      <link>https://secubuzz.com/news/kernel-update-for-rhel-6-els-extension-92407396</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-for-rhel-6-els-extension-92407396</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for RHEL 6 ELS Extension, fixing several kernel vulnerabilities. Each flaw is assigned a CVSS base score, though no CVE IDs are listed, suggesting varying severity levels. The patch is available via standard RHEL update channels and should be applied promptly to mitigate all kernel weaknesses.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:19:44 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120564">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Libvirt Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-libvirt-security-update-7a4b718d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libvirt-security-update-7a4b718d</guid>
-      <description><![CDATA[A vulnerability in Red Hat Enterprise Linux 9.8 Extended Update Support’s libvirt daemon could allow attackers to gain unauthorized VM access. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via privileged API calls. A patch is available; administrators should upgrade libvirt to the latest release or apply the vendor’s workaround.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:13:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120432">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
-      <link>https://secubuzz.com/news/recap-wechat-0-click-microsoft-365-spoofing-redis-76348102</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/recap-wechat-0-click-microsoft-365-spoofing-redis-76348102</guid>
-      <description><![CDATA[Somewhere in an old database, a security bug survived for 24 years. A job interview can end in a company breach. An official software download can come with malware.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:10:41 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:120541: Important: gdm security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-120541-important-gdm-security-update-5684fa56</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120541-important-gdm-security-update-5684fa56</guid>
-      <description><![CDATA[An update for gdm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Mon, 21 Dec 2026 15:01:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120541">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

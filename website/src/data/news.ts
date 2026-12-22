@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-samba-patch-for-rhel-7-els-4c350981",
+    "title": "Red Hat Releases Samba Patch for RHEL 7 ELS",
+    "summary": "A Samba vulnerability in Red Hat Enterprise Linux 7 ELS is fixed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk. Apply the Samba patch via the RHEL package manager immediately; the update includes all relevant CVE mitigations.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121281",
+    "publishedAt": "2026-12-22T02:33:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-samba-patch-for-rhel-7-els",
+      "article-4c350981",
+      "4c350981",
+      "red-hat-releases-samba-patch-for-rhel-7-els-2efd19"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-samba-patch-for-rhel-8-8-services-69f4d2de",
+    "title": "Red Hat Issues Samba Patch for RHEL 8.8 Services",
+    "summary": "A Samba vulnerability in Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Telecommunications is addressed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121284",
+    "publishedAt": "2026-12-22T02:32:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-samba-patch-for-rhel-8-8-services",
+      "article-69f4d2de",
+      "69f4d2de",
+      "red-hat-issues-samba-patch-for-rhel-8-8-services-2efd19"
+    ]
+  },
+  {
     "slug": "red-hat-releases-samba-update-for-rhel10-2-29793363",
     "title": "Red Hat Releases Samba Update for RHEL10.2",
     "summary": "Red Hat released a samba security update for RHEL10.2 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS base scores classified as Important, and no active exploitation has been reported. Security teams should apply the samba update immediately; CVSS scores and CVE references are provided in the advisory today.",
@@ -361,6 +397,25 @@ export const news: NewsBrief[] = [
       "05f55a00",
       "artex-framework-targets-us-chipmakers-federal-agen-7c88cb",
       "artex-framework-targets-us-chipmakers-federal-agencies"
+    ]
+  },
+  {
+    "slug": "ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66",
+    "title": "Ivanti Suspends Cloud ITSM After Stolen M365 Credentials",
+    "summary": "Ivanti Cloud ITSM was compromised when stolen integration credentials were used to access Microsoft 365 apps, prompting an immediate service suspension. The breach involved credential theft via compromised API keys, exposing potential access to tenant data and administrative controls. Security teams should rotate secrets, block the 23 malicious IPs identified, and hunt Entra logs for anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/ivanti-cloud-itsm-offline-stolen-m365-credentials-hunt",
+    "publishedAt": "2026-12-21T19:00:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-suspends-cloud-itsm-after-stolen-m365-crede",
+      "article-3dc5eb66",
+      "3dc5eb66",
+      "ivanti-suspends-cloud-itsm-after-stolen-m365-crede-6b4a97",
+      "ivanti-suspends-cloud-itsm-after-stolen-m365-credentials"
     ]
   },
   {
@@ -795,6 +850,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-samba-update-for-rhel-9-9b9cdf73",
+    "title": "Red Hat Releases Samba Update for RHEL 9",
+    "summary": "Red Hat issued a samba update for RHEL 9 after identifying an Important security flaw affecting the file-sharing service. The vulnerability, rated CVSS 7-8.9, could allow authenticated attackers to gain elevated privileges or disrupt service, though no public exploit is reported. Red Hat recommends applying the update immediately; the patch is available through the standard RHEL9 update channels.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119884",
+    "publishedAt": "2026-12-21T15:34:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-samba-update-for-rhel-9",
+      "article-9b9cdf73",
+      "9b9cdf73",
+      "red-hat-releases-samba-update-for-rhel-9-2ef2bb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b",
+    "title": "Red Hat issues GDM update for local privilege escalation",
+    "summary": "Red Hat released an important update for GDM on Enterprise Linux 10.2, fixing a flaw that could allow local privilege escalation. The vulnerability, cited by multiple CVE IDs, permits local users to gain elevated privileges, though no public exploit code exists. Apply RHSA-2026:120566 immediately and verify GDM is upgraded to the patched version to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120566",
+    "publishedAt": "2026-12-21T15:34:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gdm-update-for-local-privilege-esca",
+      "article-aafab79b",
+      "aafab79b",
+      "red-hat-issues-gdm-update-for-local-privilege-esca-2efcb0",
+      "red-hat-issues-gdm-update-for-local-privilege-escalation"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gdm-security-update-for-rhel-7-f909d933",
     "title": "Red Hat Issues gdm Security Update for RHEL 7",
     "summary": "Red Hat released a security update for gdm on RHEL 7, fixing vulnerabilities that could let remote attackers gain elevated privileges. The update fixes several CVSS-rated flaws, with base scores listed in the CVE references, and no active exploitation has been reported.",
@@ -1143,6 +1235,25 @@ export const news: NewsBrief[] = [
       "bb1e6093",
       "rhel-10-valkey-update-improves-security-and-fixes-2efca8",
       "rhel-10-valkey-update-improves-security-and-fixes-bugs"
+    ]
+  },
+  {
+    "slug": "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a-e0a99d77",
+    "title": "Okta tracks PRC-aligned O-UNC-103 using ARTEX AI agents",
+    "summary": "Okta reports PRC-aligned O-UNC-103 uses ARTEX AI agents to target U.S. chipmakers, regulators, and media via stolen tokens. The attackers exploit compromised Okta credentials to bypass MFA and gain privileged access, with no public exploit code disclosed. Security teams should enforce token rotation, enable adaptive MFA, and monitor anomalous API activity to mitigate the threat.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/o-unc-103-artex-ai-attacks-chipmakers-federal-agencies",
+    "publishedAt": "2026-12-21T14:15:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a",
+      "article-e0a99d77",
+      "e0a99d77",
+      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a-2cd2e8",
+      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-agents"
     ]
   },
   {
@@ -9524,119 +9635,6 @@ export const news: NewsBrief[] = [
       "4960ccd0",
       "us-states-file-lawsuit-against-ai-giants-over-safe-73cb34",
       "us-states-file-lawsuit-against-ai-giants-over-safety"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118076-important-grafana-security-update-821b590c",
-    "title": "RHSA-2026:118076: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118076",
-    "publishedAt": "2026-12-17T15:37:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118076-important-grafana-security-update",
-      "article-821b590c",
-      "821b590c",
-      "rhsa-2026-118076-important-grafana-security-update-2ef229"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118077-important-grafana-security-update-a744c898",
-    "title": "RHSA-2026:118077: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118077",
-    "publishedAt": "2026-12-17T15:37:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118077-important-grafana-security-update",
-      "article-a744c898",
-      "a744c898",
-      "rhsa-2026-118077-important-grafana-security-update-2ef229"
-    ]
-  },
-  {
-    "slug": "offsec-offers-free-monthly-labs-as-exploit-timelin-bc570285",
-    "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-    "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. The flaw is tracked as CVE-2026-120017.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-    "publishedAt": "2026-12-17T15:32:15.000Z",
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "offsec-offers-free-monthly-labs-as-exploit-timelin",
-      "article-bc570285",
-      "bc570285",
-      "offsec-offers-free-monthly-labs-as-exploit-timelin-16edd2",
-      "offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-"
-    ]
-  },
-  {
-    "slug": "ai-s-overlooked-security-threat-exploitable-softwa-f5f35b91",
-    "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-    "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
-    "publishedAt": "2026-12-17T15:31:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-s-overlooked-security-threat-exploitable-softwa",
-      "article-f5f35b91",
-      "f5f35b91",
-      "ai-s-overlooked-security-threat-exploitable-softwa-7521b1",
-      "ai-s-overlooked-security-threat-exploitable-software-in-devi"
-    ]
-  },
-  {
-    "slug": "ftc-targets-google-over-gemini-children-s-privacy-c25a0d5a",
-    "title": "FTC Targets Google Over Gemini Children’s Privacy",
-    "summary": "The FTC is seeking a $1 billion settlement with Google for alleged COPPA and FTC Act violations tied to its Gemini AI service. FTC alleges Google collected children’s personal data without verifiable parental consent, exposing minors to targeted advertising. The agency demands consumer protections, data deletion, and enforcement of COPPA compliance for future AI offerings.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "publishedAt": "2026-12-17T15:29:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ftc-targets-google-over-gemini-children-s-privacy",
-      "article-c25a0d5a",
-      "c25a0d5a",
-      "ftc-targets-google-over-gemini-children-s-privacy-58e569"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-fadcc469",
-    "title": "RHSA-2026:118083: Critical: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
-    "summary": "An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118083",
-    "publishedAt": "2026-12-17T15:27:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477",
-      "article-fadcc469",
-      "fadcc469",
-      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-2ef229",
-      "rhsa-2026-118083-critical-kpatch-patch-4-18-0-477-120-1-kpat"
     ]
   }
 ];
