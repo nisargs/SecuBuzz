@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:56:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:44:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-Powered Attacks Surge, 3,000% Incident Calls</title>
+      <link>https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e</guid>
+      <description><![CDATA[AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ImageMagick Update Released for RHEL7 ELS</title>
+      <link>https://secubuzz.com/news/imagemagick-update-released-for-rhel7-els-d95ad0b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/imagemagick-update-released-for-rhel7-els-d95ad0b5</guid>
+      <description><![CDATA[An ImageMagick flaw affecting Red Hat Enterprise Linux 7 ELS has triggered an urgent security update. Red Hat rates the issue as Important, documents a CVSS base score in the advisory, but no public CVE is listed. Administrators should apply the patch immediately and review the advisory’s links for the latest ImageMagick update.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:06:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121584">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Yazio Breach Exposes 26.5 Million User Records</title>
+      <link>https://secubuzz.com/news/yazio-breach-exposes-26-5-million-user-records-254842fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-exposes-26-5-million-user-records-254842fd</guid>
+      <description><![CDATA[Hackers breached Yazio’s internal systems, accessing names, email addresses, and nutrition and fitness profile data. The incident involved credential theft and unauthorized data exfiltration, compromising personal information of 26.5 million users. Yazio should immediately investigate the breach, notify affected users, and enforce stronger access controls, monitoring, and comprehensive incident response procedures.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:33:51 GMT</pubDate>
+      <source url="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
       <link>https://secubuzz.com/news/vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b</link>
@@ -26,6 +53,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4</title>
+      <link>https://secubuzz.com/news/samba-vulnerability-cve-2026-125632-affects-versio-c77d9738</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/samba-vulnerability-cve-2026-125632-affects-versio-c77d9738</guid>
+      <description><![CDATA[Samba versions prior to 4.25.4, 4.24.11, 4.23.15, and 4.22 contain CVE-2026-125632, a critical flaw affecting the SMB protocol implementation. The vulnerability permits remote attackers to execute arbitrary code via crafted SMB packets, potentially compromising affected servers without authentication. Administrators should update Samba to the latest release and review the advisory’s links for detailed patch instructions.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:30:17 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>UK PM Urges Faster AI Cyber Defense Response</title>
       <link>https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</guid>
@@ -33,6 +69,24 @@
       <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
       <source url="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Chrome WebRTC Use-After-Free CVE-2026-141858</title>
+      <link>https://secubuzz.com/news/chrome-webrtc-use-after-free-cve-2026-141858-68eeaa5e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-webrtc-use-after-free-cve-2026-141858-68eeaa5e</guid>
+      <description><![CDATA[Google Chrome’s WebRTC component contains CVE-2026-141858, a use-after-free flaw that can be triggered by malicious web content. The vulnerability allows attackers to execute arbitrary code in the browser process, potentially compromising the user’s system. Google has released a patch in Chrome 120; users should update immediately and disable WebRTC if possible.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome FileSystem API Authorization Flaw CVE-2026-141800</title>
+      <link>https://secubuzz.com/news/chrome-filesystem-api-authorization-flaw-cve-2026-08f40041</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-filesystem-api-authorization-flaw-cve-2026-08f40041</guid>
+      <description><![CDATA[A flaw in Google Chrome's FileSystem API permits unauthorized access to local files. The vulnerability, identified as CVE-2026-141800, arises from improper authorization checks, potentially enabling local data exposure; no active exploitation reported. Microsoft and Google have released an update; users should install the latest Chrome version to mitigate the risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Chrome Writing Assistance Use-After-Free CVE-2026-141751</title>
@@ -87,6 +141,15 @@
       <pubDate>Tue, 22 Dec 2026 15:30:00 GMT</pubDate>
       <source url="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Updates JBoss Data Grid 8.6 on RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d</guid>
+      <description><![CDATA[Red Hat released an important update for JBoss Data Grid 8.6 container images on RHEL 9. The update addresses multiple vulnerabilities with a CVSS base score indicating significant risk; the advisory lists several CVE references. Users should pull the latest container images and redeploy to ensure protection against the identified flaws.]]></description>
+      <pubDate>Tue, 22 Dec 2026 15:18:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121543">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
@@ -188,6 +251,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Cyberattack Halts Russian Pharmacy Chains</title>
+      <link>https://secubuzz.com/news/cyberattack-halts-russian-pharmacy-chains-beb6c1fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyberattack-halts-russian-pharmacy-chains-beb6c1fd</guid>
+      <description><![CDATA[A suspected cyberattack halted operations at Russian pharmacy chains, preventing customers in Moscow and St. Petersburg from purchasing medications or ordering online. The incident disrupted supply chains and exposed the chains' reliance on digital ordering systems, though no data breach has been confirmed. Pharmacy operators should conduct forensic investigations, patch vulnerable systems, and reinforce network segmentation to mitigate future disruptions.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:15:00 GMT</pubDate>
+      <source url="https://therecord.media/russia-pharmacies-cyberattack-outage">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</title>
       <link>https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</link>
       <guid isPermaLink="true">https://secubuzz.com/news/indian-govt-warns-iphone-users-to-update-your-devi-3b402f56</guid>
@@ -287,6 +359,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Fake Muse Apps Hijack Facebook Accounts Despite 2FA</title>
+      <link>https://secubuzz.com/news/fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228</guid>
+      <description><![CDATA[Five counterfeit Muse apps on Apple’s App Store were found to hijack Facebook accounts even after two-factor authentication. The apps spoofed Meta’s Muse AI branding and captured session tokens via a deceptive sign-in page, bypassing 2FA. Apple removed the apps; Facebook urged users to review permissions and enable app-specific passwords, and teams should monitor for similar phishing.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:40:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-muse-apps/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>iPhone Exploit Kits Hidden on Hundreds of Webpages</title>
       <link>https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b</guid>
@@ -374,87 +455,6 @@
       <description><![CDATA[Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain-specific large language model designed for authorized red-team operations and penetration testing. The architecture incorporates dual-use safeguards that limit malicious exploitation while enabling automated binary and web vulnerability validation. Security teams can deploy the preview model on internal infrastructure; no public release is available yet.]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Google Cloud Node.js RCE Vulnerability CVE-2026-143945</title>
-      <link>https://secubuzz.com/news/google-cloud-node-js-rce-vulnerability-cve-2026-14-93aac283</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-cloud-node-js-rce-vulnerability-cve-2026-14-93aac283</guid>
-      <description><![CDATA[Google Cloud disclosed a critical Node.js flaw (CVE-2026-143945) enabling unauthenticated remote attackers to crash or execute code. The flaw exists in Node.js 26 releases before 26.15.1 and allows remote code execution without authentication. Google Cloud released patches for all affected products; customers should upgrade to Node.js 26.15.1 or later and apply the update.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:59:07 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>US Charges Two ShinyHunters Hackers in France</title>
-      <link>https://secubuzz.com/news/us-charges-two-shinyhunters-hackers-in-france-6fdce9e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-charges-two-shinyhunters-hackers-in-france-6fdce9e5</guid>
-      <description><![CDATA[The United States has charged Adel Zohair El Mainy and Rafael Lenoir, alleged ShinyHunters operatives, with cybercrime offenses. The defendants are accused of participating in ShinyHunters campaigns since 2020 and founding BreachForums v2 in 2023. Charges were filed under U.S. federal law; the suspects remain in French custody pending extradition.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:52:33 GMT</pubDate>
-      <source url="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Hackers Gain Admin Access to Defense Supplier Server</title>
-      <link>https://secubuzz.com/news/ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2</guid>
-      <description><![CDATA[AI-powered attackers targeted 130 defense and aerospace organizations, gaining administrator access to a European aerospace manufacturer’s JFrog Artifactory server. The breach exploited misconfigured access controls and weak authentication, allowing attackers to execute commands and potentially exfiltrate repository artifacts. Security teams should enforce multi-factor authentication, review Artifactory permissions, and monitor for unauthorized activity to prevent further compromise.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:35:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/defense-suppliers/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Tightens Safeguards on Claude Opus 5.6</title>
-      <link>https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-tightens-safeguards-on-claude-opus-5-6-7bc1950d</guid>
-      <description><![CDATA[Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:20:48 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for insights-core</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-insights-core-4accf101</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-insights-core-4accf101</guid>
-      <description><![CDATA[Red Hat released an important security update for the insights-core component on RHEL9. The update addresses multiple vulnerabilities, each with a CVSS base score, but no specific CVE identifiers are disclosed. Red Hat recommends applying the patch immediately to mitigate potential exploitation and protect system integrity across all affected deployments.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:12:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121418">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PyMilvus 3.0.6 Compromises AWS and AI Credentials</title>
-      <link>https://secubuzz.com/news/pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a</guid>
-      <description><![CDATA[A malicious PyMilvus 3.0.6 release on PyPI targeted AWS credentials, GitHub tokens, and AI developer authentication data. The compromised SDK executed credential-stealing code immediately upon import, potentially exposing cloud and source-control accounts; no public exploit was disclosed. Users should uninstall the package, replace it with a verified version, and rotate compromised credentials; Red Hat and AWS recommend monitoring for anomalies.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:11:33 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ubuntu PHP Update Fixes Multiple CVEs</title>
-      <link>https://secubuzz.com/news/ubuntu-php-update-fixes-multiple-cves-8d708e0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-php-update-fixes-multiple-cves-8d708e0c</guid>
-      <description><![CDATA[Ubuntu Security Notices USN-9888-2 addresses three PHP vulnerabilities affecting Ubuntu 14.04 through 20.04 LTS. CVE-2024-8928 allows disk-space exhaustion via CGI/FPM/SAPIs, CVE-2026-128988 enables arbitrary command execution by mishandling multibyte characters, and CVE-2026-150387 permits XSS through unsanitized status page values. All affected releases should install the PHP update immediately to prevent denial-of-service, remote code execution, and cross-site scripting attacks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:09:11 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9888-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Top 10 Enterprise WAFs for 2027</title>
-      <link>https://secubuzz.com/news/top-10-enterprise-wafs-for-2027-e7ec99dc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-enterprise-wafs-for-2027-e7ec99dc</guid>
-      <description><![CDATA[The article surveys the leading enterprise web application firewalls for 2027, noting their integration with broader WAAP capabilities. It evaluates each vendor on latency impact, coverage of OWASP Top 10, credential stuffing mitigation, and API abuse protection. The ranking guides security teams in selecting solutions that balance performance and comprehensive threat defense.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:02:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-solutions-for-enterprises/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top Ten WAFs for Small Businesses in 2027</title>
-      <link>https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-ten-wafs-for-small-businesses-in-2027-2f518755</guid>
-      <description><![CDATA[The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.]]></description>
-      <pubDate>Tue, 22 Dec 2026 10:57:18 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-solutions-for-small-businesses/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>

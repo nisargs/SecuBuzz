@@ -11,6 +11,60 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
+    "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
+    "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "publishedAt": "2026-12-22T17:10:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-attacks-surge-3-000-incident-calls",
+      "article-a8d89a7e",
+      "a8d89a7e",
+      "ai-powered-attacks-surge-3-000-incident-calls-77902f"
+    ]
+  },
+  {
+    "slug": "imagemagick-update-released-for-rhel7-els-d95ad0b5",
+    "title": "ImageMagick Update Released for RHEL7 ELS",
+    "summary": "An ImageMagick flaw affecting Red Hat Enterprise Linux 7 ELS has triggered an urgent security update. Red Hat rates the issue as Important, documents a CVSS base score in the advisory, but no public CVE is listed. Administrators should apply the patch immediately and review the advisory’s links for the latest ImageMagick update.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121584",
+    "publishedAt": "2026-12-22T17:06:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "imagemagick-update-released-for-rhel7-els",
+      "article-d95ad0b5",
+      "d95ad0b5",
+      "imagemagick-update-released-for-rhel7-els-2efd24"
+    ]
+  },
+  {
+    "slug": "yazio-breach-exposes-26-5-million-user-records-254842fd",
+    "title": "Yazio Breach Exposes 26.5 Million User Records",
+    "summary": "Hackers breached Yazio’s internal systems, accessing names, email addresses, and nutrition and fitness profile data. The incident involved credential theft and unauthorized data exfiltration, compromising personal information of 26.5 million users. Yazio should immediately investigate the breach, notify affected users, and enforce stronger access controls, monitoring, and comprehensive incident response procedures.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+    "publishedAt": "2026-12-22T16:33:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yazio-breach-exposes-26-5-million-user-records",
+      "article-254842fd",
+      "254842fd",
+      "yazio-breach-exposes-26-5-million-user-records-3965ee"
+    ]
+  },
+  {
     "slug": "vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b",
     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
     "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
@@ -49,6 +103,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "samba-vulnerability-cve-2026-125632-affects-versio-c77d9738",
+    "title": "Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4",
+    "summary": "Samba versions prior to 4.25.4, 4.24.11, 4.23.15, and 4.22 contain CVE-2026-125632, a critical flaw affecting the SMB protocol implementation. The vulnerability permits remote attackers to execute arbitrary code via crafted SMB packets, potentially compromising affected servers without authentication. Administrators should update Samba to the latest release and review the advisory’s links for detailed patch instructions.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+    "publishedAt": "2026-12-22T16:30:17.000Z",
+    "cves": [
+      "CVE-2026-125632"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "samba-vulnerability-cve-2026-125632-affects-versio",
+      "article-c77d9738",
+      "c77d9738",
+      "samba-vulnerability-cve-2026-125632-affects-versio-3fdfb9",
+      "samba-vulnerability-cve-2026-125632-affects-versions-4-25-4"
+    ]
+  },
+  {
     "slug": "uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2",
     "title": "UK PM Urges Faster AI Cyber Defense Response",
     "summary": "Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.",
@@ -64,6 +139,47 @@ export const news: NewsBrief[] = [
       "article-45fc1fe2",
       "45fc1fe2",
       "uk-pm-urges-faster-ai-cyber-defense-response-269370"
+    ]
+  },
+  {
+    "slug": "chrome-webrtc-use-after-free-cve-2026-141858-68eeaa5e",
+    "title": "Chrome WebRTC Use-After-Free CVE-2026-141858",
+    "summary": "Google Chrome’s WebRTC component contains CVE-2026-141858, a use-after-free flaw that can be triggered by malicious web content. The vulnerability allows attackers to execute arbitrary code in the browser process, potentially compromising the user’s system. Google has released a patch in Chrome 120; users should update immediately and disable WebRTC if possible.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-141858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-webrtc-use-after-free-cve-2026-141858",
+      "article-68eeaa5e",
+      "68eeaa5e",
+      "chrome-webrtc-use-after-free-cve-2026-141858-1fc1f1"
+    ]
+  },
+  {
+    "slug": "chrome-filesystem-api-authorization-flaw-cve-2026-08f40041",
+    "title": "Chrome FileSystem API Authorization Flaw CVE-2026-141800",
+    "summary": "A flaw in Google Chrome's FileSystem API permits unauthorized access to local files. The vulnerability, identified as CVE-2026-141800, arises from improper authorization checks, potentially enabling local data exposure; no active exploitation reported. Microsoft and Google have released an update; users should install the latest Chrome version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-141800"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-filesystem-api-authorization-flaw-cve-2026",
+      "article-08f40041",
+      "08f40041",
+      "chrome-filesystem-api-authorization-flaw-cve-2026-1fc1f1",
+      "chrome-filesystem-api-authorization-flaw-cve-2026-141800"
     ]
   },
   {
@@ -178,6 +294,24 @@ export const news: NewsBrief[] = [
       "article-dbc3b604",
       "dbc3b604",
       "usps-reports-cyberattack-detected-on-servers-74c982"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d",
+    "title": "Red Hat Updates JBoss Data Grid 8.6 on RHEL 9",
+    "summary": "Red Hat released an important update for JBoss Data Grid 8.6 container images on RHEL 9. The update addresses multiple vulnerabilities with a CVSS base score indicating significant risk; the advisory lists several CVE references. Users should pull the latest container images and redeploy to ensure protection against the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121543",
+    "publishedAt": "2026-12-22T15:18:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-jboss-data-grid-8-6-on-rhel-9",
+      "article-28154e5d",
+      "28154e5d",
+      "red-hat-updates-jboss-data-grid-8-6-on-rhel-9-2efd24"
     ]
   },
   {
@@ -385,6 +519,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cyberattack-halts-russian-pharmacy-chains-beb6c1fd",
+    "title": "Cyberattack Halts Russian Pharmacy Chains",
+    "summary": "A suspected cyberattack halted operations at Russian pharmacy chains, preventing customers in Moscow and St. Petersburg from purchasing medications or ordering online. The incident disrupted supply chains and exposed the chains' reliance on digital ordering systems, though no data breach has been confirmed. Pharmacy operators should conduct forensic investigations, patch vulnerable systems, and reinforce network segmentation to mitigate future disruptions.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+    "publishedAt": "2026-12-22T14:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyberattack-halts-russian-pharmacy-chains",
+      "article-beb6c1fd",
+      "beb6c1fd",
+      "cyberattack-halts-russian-pharmacy-chains-1e9876"
+    ]
+  },
+  {
     "slug": "indian-govt-warns-iphone-users-to-update-your-devi-3b402f56",
     "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
     "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day.",
@@ -585,6 +737,25 @@ export const news: NewsBrief[] = [
       "article-f1f382cf",
       "f1f382cf",
       "brava-voyage-integrates-real-world-secops-into-ctf-61eae3"
+    ]
+  },
+  {
+    "slug": "fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228",
+    "title": "Fake Muse Apps Hijack Facebook Accounts Despite 2FA",
+    "summary": "Five counterfeit Muse apps on Apple’s App Store were found to hijack Facebook accounts even after two-factor authentication. The apps spoofed Meta’s Muse AI branding and captured session tokens via a deceptive sign-in page, bypassing 2FA. Apple removed the apps; Facebook urged users to review permissions and enable app-specific passwords, and teams should monitor for similar phishing.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-muse-apps/",
+    "publishedAt": "2026-12-22T12:40:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-muse-apps-hijack-facebook-accounts-despite-2f",
+      "article-d7a1d228",
+      "d7a1d228",
+      "fake-muse-apps-hijack-facebook-accounts-despite-2f-740f89",
+      "fake-muse-apps-hijack-facebook-accounts-despite-2fa"
     ]
   },
   {
@@ -883,6 +1054,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ivanti-shuts-itsm-cloud-after-ai-driven-attack-9be15498",
+    "title": "Ivanti Shuts ITSM Cloud After AI-Driven Attack",
+    "summary": "Ivanti halted all IT Service Management cloud environments following an AI-powered cyberattack that initially struck its Washington data center region. The attack used automated credential-guessing and lateral movement scripts, exploiting misconfigured access controls to gain unauthorized tenant access. Ivanti issued a disruption notice, applied patches, and urged customers to review IAM policies and enable MFA to prevent similar attacks.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "publishedAt": "2026-12-22T11:11:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-shuts-itsm-cloud-after-ai-driven-attack",
+      "article-9be15498",
+      "9be15498",
+      "ivanti-shuts-itsm-cloud-after-ai-driven-attack-5d2a34"
+    ]
+  },
+  {
+    "slug": "top-10-startup-grade-wafs-for-2027-565f07de",
+    "title": "Top 10 Startup-Grade WAFs for 2027",
+    "summary": "The article ranks ten startup-grade web application firewalls, focusing on low cost, quick deployment, and scalability. It highlights features like automated rule sets, API protection, and cloud-native integration, noting many offer free tiers or pay-as-you-go pricing. Security teams should assess these options against threat models and existing infrastructure to select the most suitable solution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-startups/",
+    "publishedAt": "2026-12-22T11:09:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-startup-grade-wafs-for-2027",
+      "article-565f07de",
+      "565f07de",
+      "top-10-startup-grade-wafs-for-2027-5bdcf4"
+    ]
+  },
+  {
     "slug": "ubuntu-php-update-fixes-multiple-cves-8d708e0c",
     "title": "Ubuntu PHP Update Fixes Multiple CVEs",
     "summary": "Ubuntu Security Notices USN-9888-2 addresses three PHP vulnerabilities affecting Ubuntu 14.04 through 20.04 LTS. CVE-2024-8928 allows disk-space exhaustion via CGI/FPM/SAPIs, CVE-2026-128988 enables arbitrary command execution by mishandling multibyte characters, and CVE-2026-150387 permits XSS through unsanitized status page values. All affected releases should install the PHP update immediately to prevent denial-of-service, remote code execution, and cross-site scripting attacks.",
@@ -959,6 +1166,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nadella-criticizes-ai-labs-cyber-defense-pricing-7bcdc59f",
+    "title": "Nadella Criticizes AI Labs’ Cyber Defense Pricing",
+    "summary": "Microsoft CEO Satya Nadella publicly criticized the pricing models of AI-driven cyber defense labs, citing concerns over the low barrier to sophisticated attacks. He argued that high costs for advanced threat detection tools could deter smaller organizations from adopting necessary security measures. The statement underscores the need for more affordable, accessible AI security solutions to protect enterprises across all sizes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+    "publishedAt": "2026-12-22T10:50:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nadella-criticizes-ai-labs-cyber-defense-pricing",
+      "article-7bcdc59f",
+      "7bcdc59f",
+      "nadella-criticizes-ai-labs-cyber-defense-pricing-4dd994"
+    ]
+  },
+  {
     "slug": "firewall-pricing-comparison-reveals-hidden-costs-b5053aab",
     "title": "Firewall Pricing Comparison Reveals Hidden Costs",
     "summary": "A 2027 review compares ten firewall solutions, highlighting how vendors bundle appliances with multi-year security-service subscriptions rather than hardware. The analysis shows that sticker prices can mask differences in total cost of ownership due to varying licensing, managed services, support tiers, and discount structures. Buyers should evaluate full cost components and negotiate terms to avoid overpaying for bundled services.",
@@ -1032,6 +1257,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-121437-important-webkit2gtk3-security-up-1f35b46d",
+    "title": "RHSA-2026:121437: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121437",
+    "publishedAt": "2026-12-22T10:37:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121437-important-webkit2gtk3-security-up",
+      "article-1f35b46d",
+      "1f35b46d",
+      "rhsa-2026-121437-important-webkit2gtk3-security-up-2efd20",
+      "rhsa-2026-121437-important-webkit2gtk3-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8",
     "title": "Red Hat Kernel Update for RHEL 9.6 Addresses Flaws",
     "summary": "Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
@@ -1084,6 +1328,25 @@ export const news: NewsBrief[] = [
       "f5cf6996",
       "apple-fixes-mobilebackup-zero-day-exploited-in-att-31ffa3",
       "apple-fixes-mobilebackup-zero-day-exploited-in-attacks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121401-important-gstreamer1-security-upd-7a13deed",
+    "title": "RHSA-2026:121401: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121401",
+    "publishedAt": "2026-12-22T09:59:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121401-important-gstreamer1-security-upd",
+      "article-7a13deed",
+      "7a13deed",
+      "rhsa-2026-121401-important-gstreamer1-security-upd-2efd20",
+      "rhsa-2026-121401-important-gstreamer1-security-update"
     ]
   },
   {
@@ -9127,274 +9390,6 @@ export const news: NewsBrief[] = [
       "a1464ef6",
       "pingam-self-hosted-vulnerability-grants-elevated-a-1931f0",
       "pingam-self-hosted-vulnerability-grants-elevated-access"
-    ]
-  },
-  {
-    "slug": "suspected-iranian-hackers-use-fake-atlantic-counci-ff23813f",
-    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-    "publishedAt": "2026-12-18T11:37:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "suspected-iranian-hackers-use-fake-atlantic-counci",
-      "article-ff23813f",
-      "ff23813f",
-      "suspected-iranian-hackers-use-fake-atlantic-counci-7e7b56",
-      "suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-"
-    ]
-  },
-  {
-    "slug": "validate-ai-guardrails-with-real-prompt-injection-19d5bd09",
-    "title": "Validate AI Guardrails with Real Prompt Injection Tests",
-    "summary": "Security teams test firewalls, EDR, and email gateways on a schedule, but AI application controls often remain unverified. Many AI guardrails are configured but not exercised against real prompt injection or jailbreak attacks, leaving gaps in protection. Regularly validate AI guardrails by simulating real attacks to ensure controls effectively block malicious prompts and prevent data leakage.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-    "publishedAt": "2026-12-18T11:25:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "validate-ai-guardrails-with-real-prompt-injection",
-      "article-19d5bd09",
-      "19d5bd09",
-      "validate-ai-guardrails-with-real-prompt-injection-48141d",
-      "validate-ai-guardrails-with-real-prompt-injection-tests"
-    ]
-  },
-  {
-    "slug": "barracuda-esg-command-injection-exploited-in-zero-1a12da58",
-    "title": "Barracuda ESG Command Injection Exploited in Zero-Day Attacks",
-    "summary": "Barracuda Networks’ Email Security Gateway (ESG) suffered a command injection vulnerability exploited in zero-day attacks. The flaw allows unauthenticated attackers to execute arbitrary commands on the ESG appliance, potentially compromising network traffic and data integrity. Barracuda released patches for all supported ESG firmware versions; administrators should apply the update immediately and verify command-execution restrictions.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "publishedAt": "2026-12-18T11:24:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-esg-command-injection-exploited-in-zero",
-      "article-1a12da58",
-      "1a12da58",
-      "barracuda-esg-command-injection-exploited-in-zero-1c4bd4",
-      "barracuda-esg-command-injection-exploited-in-zero-day-attack"
-    ]
-  },
-  {
-    "slug": "apache-traffic-server-issues-39-vulnerability-patc-e4530702",
-    "title": "Apache Traffic Server Issues 39 Vulnerability Patches, Including Critical Flaws",
-    "summary": "Apache Traffic Server released a security update addressing 39 vulnerabilities that could allow attackers to execute arbitrary code or bypass proxy request filtering. The critical flaws, rated CVSS 10.0, enable attackers to evade IP-based access controls and compromise memory integrity. Administrators should upgrade to the latest ATS releases and disable legacy proxy features to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-    "publishedAt": "2026-12-18T11:13:35.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
-      }
-    ],
-    "aliases": [
-      "apache-traffic-server-issues-39-vulnerability-patc",
-      "article-e4530702",
-      "e4530702",
-      "apache-traffic-server-issues-39-vulnerability-patc-75bb3a",
-      "apache-traffic-server-issues-39-vulnerability-patches-includ"
-    ]
-  },
-  {
-    "slug": "persona-adds-voice-attestation-to-counter-phishing-95e4faf8",
-    "title": "Persona Adds Voice Attestation to Counter Phishing",
-    "summary": "Persona has launched automated Voice Attestation, a spoken authorization feature that builds on its existing identity verification and liveness detection. During a short video selfie, users recite randomized digits and confirm the action, allowing businesses to verify presence and intent before proceeding. This capability helps detect phishing and injection attempts, giving users a chance to spot scams before authorization.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-    "publishedAt": "2026-12-18T11:05:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "persona-adds-voice-attestation-to-counter-phishing",
-      "article-95e4faf8",
-      "95e4faf8",
-      "persona-adds-voice-attestation-to-counter-phishing-12db63"
-    ]
-  },
-  {
-    "slug": "drupal-json-api-data-leak-exploited-via-cve-2026-1-e8883add",
-    "title": "Drupal JSON:API Data Leak Exploited via CVE-2026-154269",
-    "summary": "Drupal’s JSON:API module is compromised by CVE-2026-154269, enabling unauthenticated attackers to read restricted data. The flaw bypasses authentication checks, exposing sensitive content such as user profiles and configuration files without requiring credentials. Drupal maintainers have issued a patch; site administrators should update to the latest release and restrict API access.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-    "publishedAt": "2026-12-18T11:04:15.000Z",
-    "cves": [
-      "CVE-2026-154269"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-json-api-data-leak-exploited-via-cve-2026-1",
-      "article-e8883add",
-      "e8883add",
-      "drupal-json-api-data-leak-exploited-via-cve-2026-1-5fe9a8",
-      "drupal-json-api-data-leak-exploited-via-cve-2026-154269"
-    ]
-  },
-  {
-    "slug": "red-hat-offers-free-pqc-readiness-review-5f5d0430",
-    "title": "Red Hat Offers Free PQC Readiness Review",
-    "summary": "Red Hat offers a free global PQC Readiness Review to help enterprises evaluate their infrastructure for quantum-ready security. The engagement identifies PQC gaps, outlines a migration path, and addresses the “harvest-now, decrypt-later” threat that lets adversaries capture encrypted traffic for future decryption. Organizations should book the free review to plan quantum-resistant controls before quantum computers become operational.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-    "publishedAt": "2026-12-18T10:56:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-offers-free-pqc-readiness-review",
-      "article-5f5d0430",
-      "5f5d0430",
-      "red-hat-offers-free-pqc-readiness-review-12c63d"
-    ]
-  },
-  {
-    "slug": "russian-cybercriminal-sentenced-for-scada-attack-f-44c4857d",
-    "title": "Russian Cybercriminal Sentenced for SCADA Attack Funding",
-    "summary": "Artem Vladimirovich Revenskii, a Russian cybercriminal, paid a state-backed group to breach SCADA systems at oil and gas sites and attempted to sell the attack to buyers. He pleaded guilty in May to wire-fraud conspiracy and is serving a 100-month U.S. federal prison sentence. The case underscores legal risks for those enabling industrial sabotage and the need for supply-chain vigilance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-    "publishedAt": "2026-12-18T10:55:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-cybercriminal-sentenced-for-scada-attack-f",
-      "article-44c4857d",
-      "44c4857d",
-      "russian-cybercriminal-sentenced-for-scada-attack-f-5c3914",
-      "russian-cybercriminal-sentenced-for-scada-attack-funding"
-    ]
-  },
-  {
-    "slug": "fiorano-launches-ai-shield-to-block-malicious-requ-aaebd324",
-    "title": "Fiorano Launches AI Shield to Block Malicious Requests",
-    "summary": "Fiorano Software announced Fiorano AI Shield, an on-premise AI cybersecurity product that sits beside API gateways, AI agents, and applications. It blocks prompt injection, jailbreaks, data leakage, suspicious logins, and covers the full OWASP Top 10, including injection and XSS. Deploying the shield alongside existing gateways adds a defensive layer that stops malicious requests before they reach critical business systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-    "publishedAt": "2026-12-18T10:49:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fiorano-launches-ai-shield-to-block-malicious-requ",
-      "article-aaebd324",
-      "aaebd324",
-      "fiorano-launches-ai-shield-to-block-malicious-requ-697ec2",
-      "fiorano-launches-ai-shield-to-block-malicious-requests"
-    ]
-  },
-  {
-    "slug": "gitlab-19-7-adds-agent-development-safeguards-2ceb5b7c",
-    "title": "GitLab 19.7 Adds Agent Development Safeguards",
-    "summary": "GitLab 19.7 introduces over 270 new capabilities to secure agent-driven software development at scale. New features govern agent coding skills, detect breaking changes before merges, uncover leaked secrets with a detection engine, and control daily agent spend. Teams should enable these safeguards, enforce code reviews, and monitor agent usage to maintain security and cost efficiency.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-    "publishedAt": "2026-12-18T10:40:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-19-7-adds-agent-development-safeguards",
-      "article-2ceb5b7c",
-      "2ceb5b7c",
-      "gitlab-19-7-adds-agent-development-safeguards-20491a"
-    ]
-  },
-  {
-    "slug": "prioritizing-patches-cost-vs-severity-98f0ae59",
-    "title": "Prioritizing Patches: Cost vs Severity",
-    "summary": "ESET WeLiveSecurity discusses the patching dilemma, questioning which vulnerabilities businesses should address first. The article notes that decisions hinge on balancing operational disruption costs against vulnerability severity. Readers are encouraged to evaluate risk, prioritize high-impact flaws, and implement patches while minimizing business downtime and ensuring compliance with regulatory standards today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
-    "publishedAt": "2026-12-18T10:30:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "prioritizing-patches-cost-vs-severity",
-      "article-98f0ae59",
-      "98f0ae59",
-      "prioritizing-patches-cost-vs-severity-74558b"
-    ]
-  },
-  {
-    "slug": "ironscales-blocks-prompt-injection-attacks-before-b64efe29",
-    "title": "Ironscales blocks prompt injection attacks before AI assistants read emails",
-    "summary": "Ironscales has announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/18/ironscales-agentic-shield/",
-    "publishedAt": "2026-12-18T10:29:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ironscales-blocks-prompt-injection-attacks-before",
-      "article-b64efe29",
-      "b64efe29",
-      "ironscales-blocks-prompt-injection-attacks-before-407a9d",
-      "ironscales-blocks-prompt-injection-attacks-before-ai-assista"
-    ]
-  },
-  {
-    "slug": "windows-11-update-fails-at-99-reinstall-may-be-nee-73f87306",
-    "title": "Windows 11 Update Fails at 99 %, Reinstall May Be Needed",
-    "summary": "Microsoft Windows 11 PCs fail to install the December 2026 security update, reaching 99 % progress. The failure triggers error 0x800f081f; affected PCs initiate automatic repair via Windows Update, but some may require a full reinstall. Microsoft recommends automatic repair, and if unsuccessful, reinstalling the current Windows 11 to resolve the update failure; KB5135566 notes the issue.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/windows-11-update-fails/",
-    "publishedAt": "2026-12-18T10:29:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-11-update-fails-at-99-reinstall-may-be-nee",
-      "article-73f87306",
-      "73f87306",
-      "windows-11-update-fails-at-99-reinstall-may-be-nee-25f398",
-      "windows-11-update-fails-at-99-reinstall-may-be-needed"
-    ]
-  },
-  {
-    "slug": "deloitte-exposes-payroll-data-of-390-000-employees-3156699d",
-    "title": "Deloitte Exposes Payroll Data of 390,000 Employees",
-    "summary": "In September, attackers breached Deloitte’s systems, exfiltrating payroll data of nearly 390,000 employees. The breach leveraged undisclosed vulnerabilities in Deloitte’s internal access controls, exposing sensitive personal and financial information; no evidence of credential theft was reported. Deloitte has notified affected staff and is conducting a forensic investigation, urging employees to monitor accounts and change passwords.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "publishedAt": "2026-12-18T10:20:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deloitte-exposes-payroll-data-of-390-000-employees",
-      "article-3156699d",
-      "3156699d",
-      "deloitte-exposes-payroll-data-of-390-000-employees-67c1d3"
     ]
   }
 ];
