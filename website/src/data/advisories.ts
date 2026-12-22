@@ -52,6 +52,195 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-59261",
+    "cveID": "CVE-2026-59261",
+    "slug": "cve-2026-59261",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw : Workspace dotenv files could override provider credentials",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-184",
+    "ransomware": false,
+    "description": "Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This advisory is scoped to the named feature and configuration.",
+    "requiredAction": "Upgrade openclaw to version 2026.5.28 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59261"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100597",
+    "cveID": "CVE-2026-100597",
+    "slug": "cve-2026-100597",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw : OpenShell filesystem mutations could race path validation",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-367",
+    "ransomware": false,
+    "description": "OpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-safety check. This advisory is scoped to OpenShell local mirror mutations during a concurrent path change. It does not rely on an operator intentionally granting host filesystem access outside the sandbox.",
+    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100597"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100593",
+    "cveID": "CVE-2026-100593",
+    "slug": "cve-2026-100593",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw: Group activation changes could omit owner authorization",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "Group activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation. This advisory is scoped to persistent /activation policy changes.",
+    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100593"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100580",
+    "cveID": "CVE-2026-100580",
+    "slug": "cve-2026-100580",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw : Cron tool could accept mixed-case command payloads",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-178",
+    "ransomware": false,
+    "description": "Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job. This advisory is scoped to cron jobs created or edited through the model-facing cron tool. Direct CLI and authorized Gateway scheduling surfaces remain trusted operator controls.",
+    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100580"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100579",
+    "cveID": "CVE-2026-100579",
+    "slug": "cve-2026-100579",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw : message.action could trust spoofed requester provenance",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.6,
+    "severity": "High",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "message.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks. This advisory is scoped to Gateway authentication modes that honor caller identity and narrower operator scopes.",
+    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100579"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100574",
+    "cveID": "CVE-2026-100574",
+    "slug": "cve-2026-100574",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "Trusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw's SSRF destination checks. This advisory is scoped to fetches that use the trusted-host DNS recheck.",
+    "requiredAction": "Upgrade openclaw to version 2026.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100574"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-100570",
+    "cveID": "CVE-2026-100570",
+    "slug": "cve-2026-100570",
+    "vendor": "npm",
+    "product": "openclaw",
+    "name": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when starting gcloud, whose launcher passed it as arguments to Python. This advisory is scoped to operators who started OpenClaw in attacker-controlled workspace content and then invoked the Gmail setup flow.",
+    "requiredAction": "Upgrade openclaw to version 2026.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100570"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-150361",
     "cveID": "CVE-2026-150361",
     "slug": "cve-2026-150361",
@@ -1208,195 +1397,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141598"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141323",
-    "cveID": "CVE-2026-141323",
-    "slug": "cve-2026-141323",
-    "vendor": "npm",
-    "product": "better-auth",
-    "name": "better-auth: Phone numbers can be claimed before they are verified",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "Unverified numbers. Sign-up and other flows could save a phone number on an account before anyone proved they own it. Phone sign-in then picked whichever account held the number. A one-time code (OTP) proves who controls the phone, not who owns that account. Shared codes. Phone verification codes were stored next to codes from other flows without a separate namespace.",
-    "requiredAction": "Upgrade better-auth to version 1.7.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q747-mqgr-4gh7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141323"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139876",
-    "cveID": "CVE-2026-139876",
-    "slug": "cve-2026-139876",
-    "vendor": "npm",
-    "product": "axios",
-    "name": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "axios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a real AbortSignal.",
-    "requiredAction": "Upgrade axios to version 1.21.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6746-99mh-37fc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137952",
-    "cveID": "CVE-2026-137952",
-    "slug": "cve-2026-137952",
-    "vendor": "Pip",
-    "product": "svglib",
-    "name": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "In svglib <= 2.4.0 (HEAD commit b1f78e7), SvgRenderer.renderNode() (src/svglib/svglib.py:1636-1652) allows <image xlink:href=\"#...\"> / <image href=\"#...\"> elements to resolve and recursively render arbitrary internal document fragments (self.renderNode(target)) without enforcing any of the resource limits (MAX_USE_EXPANSIONS = 1000, MAX_USE_CLONED_ELEMENTS = 10000) or cycle-detection...",
-    "requiredAction": "Upgrade svglib to version 2.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137952"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-112307",
-    "cveID": "CVE-2026-112307",
-    "slug": "cve-2026-112307",
-    "vendor": "Pip",
-    "product": "sqlparse",
-    "name": "sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.2,
-    "severity": "Medium",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "The fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two output languages are not symmetric. A Python single-quoted string can only be escaped from via ' or a raw newline. A PHP double-quoted string additionally performs variable interpolation.",
-    "requiredAction": "Upgrade sqlparse to version 0.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xmww-55xg-h3vc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112307"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-93606",
-    "cveID": "CVE-2026-93606",
-    "slug": "cve-2026-93606",
-    "vendor": "npm",
-    "product": "vm2",
-    "name": "vm2 host Promise species handling allows sandbox escape",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 10,
-    "severity": "Critical",
-    "cwe": "CWE-693",
-    "ransomware": false,
-    "description": "When the embedder hands the sandbox a host-realm Promise (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that: 1.",
-    "requiredAction": "Upgrade vm2 to version 3.12.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93606"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-93603",
-    "cveID": "CVE-2026-93603",
-    "slug": "cve-2026-93603",
-    "vendor": "npm",
-    "product": "vm2",
-    "name": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 10,
-    "severity": "Critical",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "If the host exposes an ordinary function into the sandbox and sandboxed code calls it without a receiver, V8 binds this to the host's global object. vm2 passes that global straight back, so the sandbox can read this.process and run arbitrary commands on the host. Exposing functions is vm2's normal use case, so this breaks the sandbox's core guarantee.",
-    "requiredAction": "Upgrade vm2 to version 3.12.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93603"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-149638",
-    "cveID": "CVE-2026-149638",
-    "slug": "cve-2026-149638",
-    "vendor": "Java (Maven)",
-    "product": "com.vaadin:vaadin",
-    "name": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an UploadHandler or on the legacy StreamReceiver, were only enforced for multipart/form-data requests. An upload sent as the raw request body was not checked against them.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149638"
       }
     ],
     "source": "GITHUB"

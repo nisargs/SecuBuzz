@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:09:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:44:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Node.js 22 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-node-js-22-security-update-f5f36a28</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-node-js-22-security-update-f5f36a28</guid>
+      <description><![CDATA[Red Hat released a security update for nodejs:22 on Enterprise Linux 8, fixing JavaScript engine vulnerabilities. The update carries an Important impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity but no active exploitation reported. Apply the nodejs:22 patch promptly and verify runtime integrity to prevent privilege escalation or denial-of-service attacks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 23:28:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121965">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DNSSEC Cache Flaws Enable Forged Authenticated Answers</title>
+      <link>https://secubuzz.com/news/dnssec-cache-flaws-enable-forged-authenticated-ans-dc7449b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dnssec-cache-flaws-enable-forged-authenticated-ans-dc7449b7</guid>
+      <description><![CDATA[Analysts uncovered cache flaws in DNSSEC that enable attackers to forge authenticated DNS responses. The flaw, identified through RFC analysis from ACM CCS 2026, DNS-OARC 47, and IETF 127, bypasses zone signature checks, allowing malicious answers without detection; no active exploitation reported. Major resolver vendors have released patches; security teams should apply updates and monitor DNS traffic for anomalies.]]></description>
+      <pubDate>Tue, 22 Dec 2026 23:00:48 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">Unit 42</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sompo Exposes 27.6 Million Customer Records</title>
+      <link>https://secubuzz.com/news/sompo-exposes-27-6-million-customer-records-101a1113</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sompo-exposes-27-6-million-customer-records-101a1113</guid>
+      <description><![CDATA[Sompo Japan Insurance disclosed a cybersecurity incident that may have exposed up to 27.57 million customer data records. The breach involved personal information, but no exploitation details or data types were specified in the public statement. Sompo urged affected customers to monitor accounts, change credentials, and report suspicious activity while conducting a full forensic investigation.]]></description>
+      <pubDate>Tue, 22 Dec 2026 22:32:06 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>French Nationals Indicted for ShinyHunters and BreachForums</title>
+      <link>https://secubuzz.com/news/french-nationals-indicted-for-shinyhunters-and-bre-a7c8bcc2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/french-nationals-indicted-for-shinyhunters-and-bre-a7c8bcc2</guid>
+      <description><![CDATA[Two French nationals have been indicted for leading ShinyHunters' extortion operations and operating the BreachForums cybercrime marketplace. The indictment alleges they orchestrated ransomware campaigns and facilitated credential theft, but no breach data has been disclosed. Law enforcement will prosecute the defendants; security teams should monitor for related threat activity and update threat intelligence feeds.]]></description>
+      <pubDate>Tue, 22 Dec 2026 22:27:55 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Hackers Breach Dicker Data Microsoft CSP Environments</title>
       <link>https://secubuzz.com/news/hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f</link>
@@ -116,6 +152,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Kernel-RT Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-8dd53948</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-8dd53948</guid>
+      <description><![CDATA[Red Hat issued a kernel-rt security update for Enterprise Linux 9.2 SAP Solutions. The update has an Important impact rating, with CVSS scores linked to each CVE, indicating moderate to high severity but no active exploitation. Apply the kernel-rt patch immediately and verify kernel integrity to mitigate privilege escalation or denial-of-service risks.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:44:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121663">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues dbus Security Update for RHEL 9.2</title>
       <link>https://secubuzz.com/news/red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72</guid>
@@ -176,6 +221,15 @@
       <description><![CDATA[The FTC sued Roblox, alleging the platform failed to protect children from predators via its in-game chat. The complaint claims unsupervised chat interactions could expose minors to sexual predators, violating child-protection laws. Roblox must enhance moderation, enforce stricter age verification, and adopt comprehensive robust industry safeguards to meet FTC requirements.]]></description>
       <pubDate>Tue, 22 Dec 2026 18:14:00 GMT</pubDate>
       <source url="https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases macOS 27.4 Beta 1 v2</title>
+      <link>https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</guid>
+      <description><![CDATA[Apple released macOS 27.4 beta 1 v2 (26D5036l), offering new features and performance improvements. The beta includes updates to system libraries, security modules, and user interface components, but no critical vulnerabilities are reported. Users should install the beta through the official Apple Developer portal and monitor release notes for subsequent latest patches.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261222d/">Apple Security Updates</source>
       <category>General</category>
     </item>
     <item>
@@ -314,6 +368,24 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Chromium CVE-2026-141908 Exploits FedCM Use-After-Free</title>
+      <link>https://secubuzz.com/news/chromium-cve-2026-141908-exploits-fedcm-use-after-250eafb2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141908-exploits-fedcm-use-after-250eafb2</guid>
+      <description><![CDATA[CVE-2026-141908 is a use-after-free flaw in Chromium’s FedCM component, potentially allowing memory corruption. The vulnerability is rated Important by Chrome, with a CVSS base score linked to the CVE, but no active exploitation has been reported. Microsoft Edge users should install the latest Chromium-based update, and Chrome users should apply the security patch to mitigate potential remote code execution.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome FileSystem API Bypass CVE-2026-141842</title>
+      <link>https://secubuzz.com/news/chrome-filesystem-api-bypass-cve-2026-141842-d4826772</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-filesystem-api-bypass-cve-2026-141842-d4826772</guid>
+      <description><![CDATA[A flaw in Google Chrome's FileSystem API permits unauthorized access to protected files. The vulnerability, identified as CVE-2026-141842, bypasses Chrome's authorization checks, potentially exposing local data to malicious web content; no active exploitation reported. Google has released a patch in the latest Chrome update; users should upgrade to the newest version to mitigate the issue.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Microsoft Addresses CVE-2026-96321 Remote Desktop Disclosure</title>
       <link>https://secubuzz.com/news/microsoft-addresses-cve-2026-96321-remote-desktop-228ccbbd</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-addresses-cve-2026-96321-remote-desktop-228ccbbd</guid>
@@ -384,78 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 15:53:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121563">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USPS Confirms Data Theft by The Cabal</title>
-      <link>https://secubuzz.com/news/usps-confirms-data-theft-by-the-cabal-b6f11139</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usps-confirms-data-theft-by-the-cabal-b6f11139</guid>
-      <description><![CDATA[The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data. The breach involved unauthorized access to sensitive personal and financial information, potentially exposing millions to identity theft. USPS is investigating and has notified affected parties, while the group demands payment for the stolen data.]]></description>
-      <pubDate>Tue, 22 Dec 2026 15:36:47 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USPS Reports Cyberattack Detected on Servers</title>
-      <link>https://secubuzz.com/news/usps-reports-cyberattack-detected-on-servers-dbc3b604</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usps-reports-cyberattack-detected-on-servers-dbc3b604</guid>
-      <description><![CDATA[The United States Postal Service identified suspicious activity on its servers, indicating a cyberattack had occurred. USPS stated it investigated, contained, and remediated the activity, but no data exfiltration or system compromise was reported. The incident underscores the importance of continuous monitoring and rapid incident response for critical infrastructure ongoing.]]></description>
-      <pubDate>Tue, 22 Dec 2026 15:30:00 GMT</pubDate>
-      <source url="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Updates JBoss Data Grid 8.6 on RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d</guid>
-      <description><![CDATA[Red Hat released an important update for JBoss Data Grid 8.6 container images on RHEL 9. The update addresses multiple vulnerabilities with a CVSS base score indicating significant risk; the advisory lists several CVE references. Users should pull the latest container images and redeploy to ensure protection against the identified flaws.]]></description>
-      <pubDate>Tue, 22 Dec 2026 15:18:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121543">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
-      <link>https://secubuzz.com/news/hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e</guid>
-      <description><![CDATA[Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:53:38 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Archetyp Market Founder Sentenced to Nine Years</title>
-      <link>https://secubuzz.com/news/archetyp-market-founder-sentenced-to-nine-years-a9659c0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/archetyp-market-founder-sentenced-to-nine-years-a9659c0c</guid>
-      <description><![CDATA[The founder of the Archetyp Market, a dark web drug platform that processed over two million orders, received a nine-year prison sentence in Germany. Court proceedings ordered the defendant to forfeit about €176 million in criminal proceeds, reflecting the market’s scale. The market was shut down by police in June 2025, highlighting law enforcement’s focus on dismantling large-scale drug marketplaces.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:48:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases awscli2 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-awscli2-security-update-88c7989d</guid>
-      <description><![CDATA[Red Hat has issued an important security update for awscli2 on Red Enterprise Linux 10.0 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score available via the referenced CVE links, but no active exploitation is reported. Users should apply the awscli2 update promptly to mitigate potential risks and maintain compliance with Red Hat's security guidance.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:46:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121562">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu Kernel Patch Addresses Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f</guid>
-      <description><![CDATA[Ubuntu Linux kernel (NVIDIA BaseOS) includes multiple vulnerabilities in subsystems such as USB Gadget, memory management, and several architectures. These flaws could allow attackers to compromise the system, though no active exploitation has been reported and CVSS scores are unspecified. Ubuntu has issued a kernel update that patches all affected subsystems; users should apply the update promptly.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:44:19 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9892-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Abstract Launches AI-Driven Threat Detection Platform</title>
-      <link>https://secubuzz.com/news/abstract-launches-ai-driven-threat-detection-platf-5f0041eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/abstract-launches-ai-driven-threat-detection-platf-5f0041eb</guid>
-      <description><![CDATA[Abstract launched its Agentic Detection and Response platform to identify and stop AI-driven attacks in real time. It captures evidence from initial compromise, analyzes data streams before storage, and uses Astro AI to investigate and contain incidents within customer policies. No vulnerabilities are disclosed; the platform integrates with existing tools without migration, adding a defensive layer against AI-driven attacks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 14:34:10 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
