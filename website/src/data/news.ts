@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "us-charges-shinyhunters-members-for-breachforums-f38daf07",
+    "title": "US Charges ShinyHunters Members for BreachForums",
+    "summary": "The U.S. Department of Justice filed charges against two French nationals for operating the BreachForums cybercrime forum. The indictment alleges the defendants coordinated extortion campaigns, managed forum operations, and facilitated the distribution of stolen credentials and ransomware tools. The case underscores ongoing efforts to dismantle transnational cybercrime networks and highlights the legal accountability of forum operators.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "publishedAt": "2026-12-22T09:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-charges-shinyhunters-members-for-breachforums",
+      "article-f38daf07",
+      "f38daf07",
+      "us-charges-shinyhunters-members-for-breachforums-77b4d2"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-libtalloc-security-update-811296b5",
+    "title": "Red Hat Issues libtalloc Security Update",
+    "summary": "Red Hat released a libtalloc security update for Red Enterprise Linux 9, addressing multiple memory-corruption vulnerabilities. Each fix corresponds to a CVE-linked flaw with a documented CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch via the standard RHEL package repositories to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121381",
+    "publishedAt": "2026-12-22T08:54:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-libtalloc-security-update",
+      "article-811296b5",
+      "811296b5",
+      "red-hat-issues-libtalloc-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "android-updates-rolled-out-biweekly-after-process-1dc3bb6f",
+    "title": "Android Updates Rolled Out Biweekly After Process Refinement",
+    "summary": "Malwarebytes Labs refined its Android update pipeline, enabling biweekly releases after resolving onboarding screen issues. The update cadence improvement stems from automated testing and streamlined deployment, reducing manual intervention and mitigating potential regression risks. Security teams should monitor release notes for configuration changes and validate compatibility across device variants globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks",
+    "publishedAt": "2026-12-22T08:49:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-updates-rolled-out-biweekly-after-process",
+      "article-1dc3bb6f",
+      "1dc3bb6f",
+      "android-updates-rolled-out-biweekly-after-process-12c605",
+      "android-updates-rolled-out-biweekly-after-process-refinement"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-rt-security-update-a63e1aa5",
+    "title": "Red Hat Issues Kernel-RT Security Update",
+    "summary": "Red Hat released a kernel-rt security update for Red Enterprise Linux 7 Extended Lifecycle Support, addressing multiple kernel vulnerabilities. The update contains fixes for several CVE-linked flaws, each with a CVSS base score documented in the references, but no active exploitation has been reported. Red Hat recommends applying the patch; the update is available through the standard RHEL package repositories.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121396",
+    "publishedAt": "2026-12-22T08:46:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-rt-security-update",
+      "article-a63e1aa5",
+      "a63e1aa5",
+      "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "us-indicts-two-shinyhunters-members-over-data-thef-0629bc60",
+    "title": "US Indicts Two ShinyHunters Members Over Data Theft",
+    "summary": "U.S. prosecutors unsealed an indictment against two French nationals linked to ShinyHunters, a hacking and extortion group. The indictment alleges their participation in cyberattacks that stole data from more than 60 companies and operated a BreachForums marketplace for stolen information. The case underscores the DOJ's focus on dismantling cybercriminal networks and may prompt further investigations into related data-theft operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/us-indicts-two-shinyhunters-and-breachforums-founders/",
+    "publishedAt": "2026-12-22T08:25:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-indicts-two-shinyhunters-members-over-data-thef",
+      "article-0629bc60",
+      "0629bc60",
+      "us-indicts-two-shinyhunters-members-over-data-thef-1b5b0b",
+      "us-indicts-two-shinyhunters-members-over-data-theft"
+    ]
+  },
+  {
+    "slug": "google-messages-zero-click-rcs-code-execution-flaw-7aa4c42b",
+    "title": "Google Messages Zero-Click RCS Code Execution Flaw",
+    "summary": "Google discovered a zero-click flaw in Google Messages that lets attackers deliver malicious RCS attachments to execute native code. The vulnerability chains multiple flaws, enabling code execution on affected devices, and was demonstrated on a Pixel 9 during testing. Google patched the attachment handling logic and altered spam-protection loading, and recommends users install the Messages update to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
+    "publishedAt": "2026-12-22T08:04:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-messages-zero-click-rcs-code-execution-flaw",
+      "article-7aa4c42b",
+      "7aa4c42b",
+      "google-messages-zero-click-rcs-code-execution-flaw-1a0770"
+    ]
+  },
+  {
     "slug": "rhsa-2026-121372-important-gstreamer1-security-upd-3438a461",
     "title": "RHSA-2026:121372: Important: gstreamer1 security update",
     "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -27,6 +137,25 @@ export const news: NewsBrief[] = [
       "3438a461",
       "rhsa-2026-121372-important-gstreamer1-security-upd-2efd1d",
       "rhsa-2026-121372-important-gstreamer1-security-update"
+    ]
+  },
+  {
+    "slug": "us-unseals-shinyhunters-indictment-over-60-company-45d6171d",
+    "title": "US Unseals ShinyHunters Indictment Over 60-Company Hacks",
+    "summary": "The U.S. Department of Justice unsealed an indictment naming two French nationals as ShinyHunters members. The indictment accuses Adel Zohair El Mainy and Rafael Lenoir of hacking more than 60 companies and running a BreachForums marketplace. The action underscores DOJ efforts to prosecute cybercriminals and may prompt further investigations into related data-theft schemes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "publishedAt": "2026-12-22T07:33:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-unseals-shinyhunters-indictment-over-60-company",
+      "article-45d6171d",
+      "45d6171d",
+      "us-unseals-shinyhunters-indictment-over-60-company-2a89f5",
+      "us-unseals-shinyhunters-indictment-over-60-company-hacks"
     ]
   },
   {
@@ -1128,6 +1257,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-ios-27-3-1-security-update-5bf9c6b3",
+    "title": "Apple Releases iOS 27.3.1 Security Update",
+    "summary": "Apple issued iOS 27.3.1 (24C101) to address multiple security issues in the operating system. The update resolves several vulnerabilities, including memory corruption and privilege escalation flaws, though specific CVE identifiers are not disclosed. Users should install the update promptly to mitigate potential exploitation and maintain device integrity for all users globally.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221k/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ios-27-3-1-security-update",
+      "article-5bf9c6b3",
+      "5bf9c6b3",
+      "apple-releases-ios-27-3-1-security-update-2889ca"
+    ]
+  },
+  {
     "slug": "silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9",
     "title": "Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT",
     "summary": "Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.",
@@ -1219,6 +1366,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-networkmanager-security-update-43e9a862",
+    "title": "Red Hat releases NetworkManager security update",
+    "summary": "Red Hat issued a NetworkManager update for RHEL 8, addressing a flaw that could allow attackers to gain elevated privileges. The vulnerability, rated Moderate by Red Hat Product Security, carries a CVSS base score indicating medium severity; CVE identifiers are listed in the advisory references.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120605",
+    "publishedAt": "2026-12-21T17:12:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-networkmanager-security-update",
+      "article-43e9a862",
+      "43e9a862",
+      "red-hat-releases-networkmanager-security-update-2efcb3"
+    ]
+  },
+  {
     "slug": "ivanti-suspends-cloud-itsm-after-security-incident-b5111a90",
     "title": "Ivanti Suspends Cloud ITSM After Security Incident",
     "summary": "Ivanti halted its cloud IT Service Management service on December 21 to contain an undisclosed security incident. The company issued a status page notice at 03:22 UTC, repeating containment updates throughout the day without specifying data access or restoration timelines. Security teams should monitor Ivanti’s communications, verify service availability, and assess potential impact on customer data before resuming operations.",
@@ -1234,6 +1399,24 @@ export const news: NewsBrief[] = [
       "article-b5111a90",
       "b5111a90",
       "ivanti-suspends-cloud-itsm-after-security-incident-617553"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-haproxy-security-update-c803942b",
+    "title": "Red Hat releases haproxy security update",
+    "summary": "Red Hat released a haproxy update for RHEL 9.6 EUS, fixing a flaw that could let attackers exploit the load balancer. The issue, rated Important by Red Hat Product Security, has a high CVSS base score; CVE identifiers are listed in the advisory references.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120637",
+    "publishedAt": "2026-12-21T17:03:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-haproxy-security-update",
+      "article-c803942b",
+      "c803942b",
+      "red-hat-releases-haproxy-security-update-2efcb3"
     ]
   },
   {
@@ -9370,202 +9553,6 @@ export const news: NewsBrief[] = [
       "article-20899598",
       "20899598",
       "redis-breach-exposes-customer-database-backups-8cad46"
-    ]
-  },
-  {
-    "slug": "chromeos-lts-150-update-addresses-multiple-cves-3f64c275",
-    "title": "ChromeOS LTS-150 Update Addresses Multiple CVEs",
-    "summary": "Google Chrome released LTS-150 update for ChromeOS devices, addressing multiple BackgroundFetch and other component vulnerabilities. The update mitigates several high-severity CVEs, including CVE-2026-153100 and CVE-2026-153285 use-after-free bugs, CVE-2026-121107 incorrect authorization, and CVE-2026-153272 PDF flaw, all potentially enabling code execution or information disclosure. ChromeOS users should install the LTS-150 version 150.0.7871.323 to apply the patches; no additional workarounds are required.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
-    "publishedAt": "2026-12-17T19:23:17.976Z",
-    "cves": [
-      "CVE-2026-153100",
-      "CVE-2026-153285",
-      "CVE-2026-121107",
-      "CVE-2026-153272"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-lts-150-update-addresses-multiple-cves",
-      "article-3f64c275",
-      "3f64c275",
-      "chromeos-lts-150-update-addresses-multiple-cves-edc12a"
-    ]
-  },
-  {
-    "slug": "vmware-advises-on-multiple-vulnerabilities-in-esxi-617402df",
-    "title": "VMware Advises on Multiple Vulnerabilities in ESXi, Workstation, Fusion",
-    "summary": "VMware issued advisory AV26-1279, warning of multiple vulnerabilities affecting ESXi, vCenter, Workstation, Fusion, and Remote Console. The flaws, identified by CVE-2026-149556, CVE-2026-149557, and others, could allow authenticated attackers to gain elevated privileges or execute code. VMware recommends applying the VMSA-2026-0012 updates immediately to mitigate the identified security risks and monitor for related alerts.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
-    "publishedAt": "2026-12-17T19:22:43.000Z",
-    "cves": [
-      "CVE-2026-149556",
-      "CVE-2026-149557"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-advises-on-multiple-vulnerabilities-in-esxi",
-      "article-617402df",
-      "617402df",
-      "vmware-advises-on-multiple-vulnerabilities-in-esxi-785300",
-      "vmware-advises-on-multiple-vulnerabilities-in-esxi-workstati"
-    ]
-  },
-  {
-    "slug": "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-5fcfdd25",
-    "title": "Cisco ASA/FTD VPN RCE Exploited, 88,000 Hosts at Risk",
-    "summary": "Cisco reports exploitation of CVE-2026-131524, a CVSS 10.0 remote code execution flaw in ASA/FTD VPN, affecting up to 88,000 exposed hosts. The vulnerability permits unauthenticated attackers to execute arbitrary code on the VPN appliance, potentially compromising network traffic and internal resources. Cisco has released a patch; administrators should apply the update immediately and verify VPN configuration integrity to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-131524-cisco-asa-ftd-vpn-rce-patch",
-    "publishedAt": "2026-12-17T19:15:20.000Z",
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri",
-      "article-5fcfdd25",
-      "5fcfdd25",
-      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-ri-34f695",
-      "cisco-asa-ftd-vpn-rce-exploited-88-000-hosts-at-risk"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-apicurio-registry-3-3-4-container-6deee958",
-    "title": "Red Hat Releases Apicurio Registry 3.3.4 Container Images",
-    "summary": "Red Hat publishes new container images for Apicurio Registry version 3.3.4, including OpenShift-ready builds. The release incorporates upstream updates, security patches, and performance improvements, and is available through Red Hat’s container registry. Users should pull the latest images and redeploy to benefit from the updated components, ensuring compatibility with existing registry deployments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118052",
-    "publishedAt": "2026-12-17T19:05:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-apicurio-registry-3-3-4-container",
-      "article-6deee958",
-      "6deee958",
-      "red-hat-releases-apicurio-registry-3-3-4-container-2ef228",
-      "red-hat-releases-apicurio-registry-3-3-4-container-images"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openshift-4-14-81-security-update-5f4eac3f",
-    "title": "Red Hat Releases OpenShift 4.14.81 Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.14.81 with security updates addressing multiple vulnerabilities in the platform. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should upgrade to 4.14.81 or apply the provided patches to mitigate the identified issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113725",
-    "publishedAt": "2026-12-17T19:01:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-openshift-4-14-81-security-update",
-      "article-5f4eac3f",
-      "5f4eac3f",
-      "red-hat-releases-openshift-4-14-81-security-update-2eeffd"
-    ]
-  },
-  {
-    "slug": "aof-based-attacks-incident-response-insights-1a7d1e9e",
-    "title": "AOF-Based Attacks: Incident Response Insights",
-    "summary": "The newsletter discusses the growing prevalence of AOF-based attacks and their impact on incident response teams. It outlines mitigation strategies, tooling recommendations, and best practices for detecting and neutralizing such attacks, emphasizing the need for updated playbooks. Responders are encouraged to review current defenses and maintain situational awareness to preserve operational stability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-    "publishedAt": "2026-12-17T19:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aof-based-attacks-incident-response-insights",
-      "article-1a7d1e9e",
-      "1a7d1e9e",
-      "aof-based-attacks-incident-response-insights-1777da"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-postgresql-odbc-driver-b2aada21",
-    "title": "Red Hat Updates PostgreSQL-ODBC Driver",
-    "summary": "Red Hat issued a security update for the postgresql-odbc driver on Enterprise Linux 10. The update addresses vulnerabilities that could enable unauthorized access to database credentials, with CVSS scores linked via CVE references, though no exploitation has been reported. Deploy the new driver version to eliminate the identified risks immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118184",
-    "publishedAt": "2026-12-17T18:56:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-postgresql-odbc-driver",
-      "article-b2aada21",
-      "b2aada21",
-      "red-hat-updates-postgresql-odbc-driver-2ef22d"
-    ]
-  },
-  {
-    "slug": "threatsday-highlights-rapid-account-hijacks-and-ai-8d2a0a4d",
-    "title": "ThreatsDay Highlights Rapid Account Hijacks and AI-Driven Bank Hacks",
-    "summary": "ThreatsDay reports that attackers can hijack accounts in 18 seconds, leveraging AI to automate bank hacks and exploit over 100 critical flaws. The report emphasizes that many attacks rely on legacy vulnerabilities, with attackers using automated tools to identify and exploit weak servers. Security teams should prioritize patching known flaws, enable multi-factor authentication, and monitor for anomalous login activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "publishedAt": "2026-12-17T18:55:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "threatsday-highlights-rapid-account-hijacks-and-ai",
-      "article-8d2a0a4d",
-      "8d2a0a4d",
-      "threatsday-highlights-rapid-account-hijacks-and-ai-4ad42a",
-      "threatsday-highlights-rapid-account-hijacks-and-ai-driven-ba"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115811-important-openshift-container-pla-33548aa5",
-    "title": "RHSA-2026:115811: Important: OpenShift Container Platform 4.18.64 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115811",
-    "publishedAt": "2026-12-17T18:55:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115811-important-openshift-container-pla",
-      "article-33548aa5",
-      "33548aa5",
-      "rhsa-2026-115811-important-openshift-container-pla-2ef0e9",
-      "rhsa-2026-115811-important-openshift-container-platform-4-18"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-113726-critical-openshift-container-plat-89f307ae",
-    "title": "RHSA-2026:113726: Critical: OpenShift Container Platform 4.14.81 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.14.81 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113726",
-    "publishedAt": "2026-12-17T18:53:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-113726-critical-openshift-container-plat",
-      "article-89f307ae",
-      "89f307ae",
-      "rhsa-2026-113726-critical-openshift-container-plat-2eeffd",
-      "rhsa-2026-113726-critical-openshift-container-platform-4-14-"
     ]
   }
 ];
