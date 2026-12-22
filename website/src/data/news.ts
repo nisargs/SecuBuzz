@@ -438,6 +438,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-microshift-4-19-59-security-updat-495df206",
+    "title": "Red Hat Releases MicroShift 4.19.59 Security Update",
+    "summary": "Red Hat released a security update for its MicroShift 4.19.59 build, addressing vulnerabilities in the container platform. The update patches multiple issues identified by Red Hat Product Security, each assigned a CVSS score. Users should download the updated packages and images from the Red Hat repository to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114144",
+    "publishedAt": "2026-12-21T18:00:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-microshift-4-19-59-security-updat",
+      "article-495df206",
+      "495df206",
+      "red-hat-releases-microshift-4-19-59-security-updat-2ef05b",
+      "red-hat-releases-microshift-4-19-59-security-update"
+    ]
+  },
+  {
     "slug": "silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9",
     "title": "Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT",
     "summary": "Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.",
@@ -454,6 +473,24 @@ export const news: NewsBrief[] = [
       "5ec43ab9",
       "silver-fox-targets-belarus-via-telegram-phishing-w-77e2b0",
       "silver-fox-targets-belarus-via-telegram-phishing-with-valley"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-net-10-0-security-update-0fdf2bc3",
+    "title": "Red Hat Issues .NET 10.0 Security Update",
+    "summary": "Red Hat released a security update for .NET 10.0 on Red Hat Enterprise Linux 9.8 Extended Update Support, addressing identified vulnerabilities in the runtime. The advisory lists multiple CVSS scores for each issue, but does not publish explicit CVE identifiers in the text. Users should apply the update from the Red Hat repository to ensure the runtime remains secure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120649",
+    "publishedAt": "2026-12-21T17:40:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-net-10-0-security-update",
+      "article-0fdf2bc3",
+      "0fdf2bc3",
+      "red-hat-issues-net-10-0-security-update-2efcb3"
     ]
   },
   {
@@ -777,6 +814,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-libvirt-security-update-7a4b718d",
+    "title": "Red Hat Issues Libvirt Security Update",
+    "summary": "A vulnerability in Red Hat Enterprise Linux 9.8 Extended Update Support’s libvirt daemon could allow attackers to gain unauthorized VM access. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via privileged API calls. A patch is available; administrators should upgrade libvirt to the latest release or apply the vendor’s workaround.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120432",
+    "publishedAt": "2026-12-21T15:13:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-libvirt-security-update",
+      "article-7a4b718d",
+      "7a4b718d",
+      "red-hat-issues-libvirt-security-update-2efcac"
+    ]
+  },
+  {
     "slug": "recap-wechat-0-click-microsoft-365-spoofing-redis-76348102",
     "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
     "summary": "Somewhere in an old database, a security bug survived for 24 years. A job interview can end in a company breach. An official software download can come with malware.",
@@ -1035,6 +1090,24 @@ export const news: NewsBrief[] = [
       "a921656d",
       "ibm-sdk-java-websphere-affected-by-multiple-vulner-4d932e",
       "ibm-sdk-java-websphere-affected-by-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-buildah-security-update-ac29e9ac",
+    "title": "Red Hat Releases Buildah Security Update",
+    "summary": "A vulnerability in Red Hat Enterprise Linux 9’s buildah container image builder could enable arbitrary code execution during image construction. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via untrusted images.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119900",
+    "publishedAt": "2026-12-21T14:11:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-buildah-security-update",
+      "article-ac29e9ac",
+      "ac29e9ac",
+      "red-hat-releases-buildah-security-update-2ef2be"
     ]
   },
   {
@@ -9569,80 +9642,6 @@ export const news: NewsBrief[] = [
       "article-804a86d3",
       "804a86d3",
       "fontforge-update-addresses-important-vulnerability-2ef229"
-    ]
-  },
-  {
-    "slug": "nemesiis-escalates-to-ransomware-via-iis-servers-c6ba9001",
-    "title": "NemesIIS Escalates to Ransomware via IIS Servers",
-    "summary": "NemesIIS has progressed from reconnaissance to ransomware deployment on compromised IIS servers, exposing organizations that restore unpatched machines to risk. The vulnerability, identified as CVE-2026-142748, allows attackers to execute malicious code after initial reconnaissance, leading to data encryption and extortion. Security teams should verify IIS patches, isolate affected servers, and apply the latest NemesIIS mitigations to prevent ransomware spread.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "publishedAt": "2026-12-17T15:01:11.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-escalates-to-ransomware-via-iis-servers",
-      "article-c6ba9001",
-      "c6ba9001",
-      "nemesiis-escalates-to-ransomware-via-iis-servers-600302"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-mdr-protects-customers-in-ai-era-679ee5d1",
-    "title": "Arctic Wolf MDR Protects Customers in AI Era",
-    "summary": "Arctic Wolf’s Aurora Managed Detection and Response (MDR) counters modern AI-era threats by offering broad visibility, agent-led investigations, and automated response. Human experts analyze alerts, orchestrate containment, and reduce attack impact across customer environments. Deploying Aurora MDR enhances detection, accelerates incident response, and maintains continuous protection for customers in dynamic environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolf-delivers-managed-detection-and-response-with-broad-visibility-and-proactive-security/",
-    "publishedAt": "2026-12-17T15:00:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-mdr-protects-customers-in-ai-era",
-      "article-679ee5d1",
-      "679ee5d1",
-      "arctic-wolf-mdr-protects-customers-in-ai-era-4f8a8e"
-    ]
-  },
-  {
-    "slug": "huntress-identifies-everyday-pests-threats-1d157d3e",
-    "title": "Huntress Identifies Everyday Pests Threats",
-    "summary": "Huntress reports that exposed edge devices, ClickFix malware, and malicious attachments occupy the Everyday Pests quadrant of its threat taxonomy. These low-impact threats lack a single technical flaw but collectively increase attack surface by enabling credential theft and lateral movement. Security teams should apply timely firmware updates, enforce strict device hardening, and monitor for suspicious attachments to mitigate exposure.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
-    "publishedAt": "2026-12-17T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-identifies-everyday-pests-threats",
-      "article-1d157d3e",
-      "1d157d3e",
-      "huntress-identifies-everyday-pests-threats-173ad7"
-    ]
-  },
-  {
-    "slug": "house-approves-section-702-reauthorization-fb945551",
-    "title": "House Approves Section 702 Reauthorization",
-    "summary": "The U.S. House of Representatives passed a six-month reauthorization of Section 702 of FISA with a 333-88 vote, extending the law’s surveillance powers. The extension grants intelligence agencies expanded data-collection authority, raising concerns about privacy and civil-liberties oversight. Senate opposition now threatens a delayed or modified reauthorization, prompting lawmakers to negotiate safeguards before next year’s vote.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-    "publishedAt": "2026-12-17T14:59:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "house-approves-section-702-reauthorization",
-      "article-fb945551",
-      "fb945551",
-      "house-approves-section-702-reauthorization-75dc13"
     ]
   }
 ];

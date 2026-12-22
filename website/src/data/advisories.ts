@@ -2,6 +2,114 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-137940",
+    "cveID": "CVE-2026-137940",
+    "slug": "cve-2026-137940",
+    "vendor": "Pip",
+    "product": "pillow",
+    "name": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-190",
+    "ransomware": false,
+    "description": "ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32_MIN divided by -1, which overflows and raises a hardware divide exception. A mode-I image carrying INT32_MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137940"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-149639",
+    "cveID": "CVE-2026-149639",
+    "slug": "cve-2026-149639",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 2.1,
+    "severity": "Low",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of Element.executeJs, callJsFunction or a JsFunction capture. An application that passes a JsonNode, a Map or a bean whose keys come from data lets whoever wrote that data send specially crafted JSON structures that the browser interprets as Flow's own.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149639"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-120326",
+    "cveID": "CVE-2026-120326",
+    "slug": "cve-2026-120326",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:flow-server",
+    "name": "Vaadin Flow allows Content-Disposition parameter injection through download filenames",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 2,
+    "severity": "Low",
+    "cwe": "CWE-116",
+    "ransomware": false,
+    "description": "DownloadEvent.setFileName(String) writes the download file name into the Content-Disposition header without escaping it. For a pure US-ASCII name the header is built as attachment; filename=\"<name>\" with the name inserted verbatim, so a double quote in the name closes the quoted string early and the rest is read by the browser as further header parameters.",
+    "requiredAction": "Upgrade com.vaadin:flow-server to version 24.9.31 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120326"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-107588",
+    "cveID": "CVE-2026-107588",
+    "slug": "cve-2026-107588",
+    "vendor": "Java (Maven)",
+    "product": "com.vaadin:vaadin",
+    "name": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+    "dateAdded": "2026-12-22",
+    "dueDate": "",
+    "cvss": 2.1,
+    "severity": "Low",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own.",
+    "requiredAction": "Upgrade com.vaadin:vaadin to version 23.6.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107588"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-149205",
     "cveID": "CVE-2026-149205",
     "slug": "cve-2026-149205",
@@ -2054,102 +2162,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-qw8j-4xj7-6f28",
-    "cveID": "GHSA-qw8j-4xj7-6f28",
-    "slug": "ghsa-qw8j-4xj7-6f28",
-    "vendor": "npm",
-    "product": "convex",
-    "name": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-346",
-    "ransomware": false,
-    "description": "Fix: update to convex@1.48.0 or later and restart npx convex dev. In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerable to DNS rebinding. A malicious website could read the deployment's admin key from the dashboard server, then deploy code to the local deployment and run it on the developer's computer.",
-    "requiredAction": "Upgrade convex to version 1.48.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-p8mc-r577-q897",
-    "cveID": "GHSA-p8mc-r577-q897",
-    "slug": "ghsa-p8mc-r577-q897",
-    "vendor": "npm",
-    "product": "convex",
-    "name": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-522",
-    "ransomware": false,
-    "description": "Fix: update to convex@1.48.0 or later and restart npx convex dev. From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned the URL and admin key of every anonymous deployment, with Access-Control-Allow-Origin: *.",
-    "requiredAction": "Upgrade convex to version 1.41.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p8mc-r577-q897"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-gmj2-gq3j-vqmj",
-    "cveID": "GHSA-gmj2-gq3j-vqmj",
-    "slug": "ghsa-gmj2-gq3j-vqmj",
-    "vendor": "Swift",
-    "product": "Sparkle · sparkle-project",
-    "name": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "The CVE-2026-47121 fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal and bspatch then truncates the target outside the destination tree.",
-    "requiredAction": "Upgrade Sparkle · sparkle-project to version 2.9.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-130175",
-    "cveID": "CVE-2026-130175",
-    "slug": "cve-2026-130175",
-    "vendor": "Composer",
-    "product": "snipe/snipe-it",
-    "name": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-    "dateAdded": "2026-12-12",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "An authorization regression introduced in v8.7.0 allows any active user with no company membership (empty company_user pivot) to pass the canonical FMCS instance-authorization gate Company::isCurrentUserHasAccess() for targets belonging to any other company, while identically-permissioned company-scoped users are correctly denied.",
-    "requiredAction": "Upgrade snipe/snipe-it to version 8.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175"
       }
     ],
     "source": "GITHUB"

@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:47:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:47:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Releases Kernel Security Update for RHEL 10.0</title>
@@ -215,6 +215,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases MicroShift 4.19.59 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-microshift-4-19-59-security-updat-495df206</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-microshift-4-19-59-security-updat-495df206</guid>
+      <description><![CDATA[Red Hat released a security update for its MicroShift 4.19.59 build, addressing vulnerabilities in the container platform. The update patches multiple issues identified by Red Hat Product Security, each assigned a CVSS score. Users should download the updated packages and images from the Red Hat repository to mitigate the identified risks.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:00:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114144">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT</title>
       <link>https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9</guid>
@@ -222,6 +231,15 @@
       <pubDate>Mon, 21 Dec 2026 17:56:57 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html">The Hacker News</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Issues .NET 10.0 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-net-10-0-security-update-0fdf2bc3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-net-10-0-security-update-0fdf2bc3</guid>
+      <description><![CDATA[Red Hat released a security update for .NET 10.0 on Red Hat Enterprise Linux 9.8 Extended Update Support, addressing identified vulnerabilities in the runtime. The advisory lists multiple CVSS scores for each issue, but does not publish explicit CVE identifiers in the text. Users should apply the update from the Red Hat repository to ensure the runtime remains secure.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:40:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120649">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Kernel-rt Update for RHEL 7 ELS</title>
@@ -377,6 +395,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Libvirt Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-libvirt-security-update-7a4b718d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libvirt-security-update-7a4b718d</guid>
+      <description><![CDATA[A vulnerability in Red Hat Enterprise Linux 9.8 Extended Update Support’s libvirt daemon could allow attackers to gain unauthorized VM access. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via privileged API calls. A patch is available; administrators should upgrade libvirt to the latest release or apply the vendor’s workaround.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:13:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:120432">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://secubuzz.com/news/recap-wechat-0-click-microsoft-365-spoofing-redis-76348102</link>
       <guid isPermaLink="true">https://secubuzz.com/news/recap-wechat-0-click-microsoft-365-spoofing-redis-76348102</guid>
@@ -428,33 +455,6 @@
       <description><![CDATA[Ubuntu releases patch for jq, addressing multiple vulnerabilities affecting Ubuntu 24.04 and 26.04 LTS. The flaws stem from improper recursion depth limits, mishandled long numeric literals, and oversized strings on 32-bit systems, potentially causing crashes or arbitrary code execution. Security teams should apply the USN-9782-2 update immediately, ensuring jq is upgraded to the patched version on all affected releases.]]></description>
       <pubDate>Mon, 21 Dec 2026 14:53:19 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9782-2">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:120405: Important: kernel security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-120405-important-kernel-security-update-2d0ecce3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120405-important-kernel-security-update-2d0ecce3</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:46:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120405">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:120433: Important: libvirt security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615</guid>
-      <description><![CDATA[An update for libvirt is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:43:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120433">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Advises on Multiple Product Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806</guid>
-      <description><![CDATA[Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:37:35 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
   </channel>
