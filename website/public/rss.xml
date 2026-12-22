@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:44:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:44:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:121372: Important: gstreamer1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121372-important-gstreamer1-security-upd-3438a461</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121372-important-gstreamer1-security-upd-3438a461</guid>
+      <description><![CDATA[An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 22 Dec 2026 07:57:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121372">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases libimobiledevice Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-libimobiledevice-security-update-1193e44f</link>
@@ -96,6 +105,15 @@
       <pubDate>Tue, 22 Dec 2026 06:34:20 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121340">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:121337: Important: tigervnc security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f</guid>
+      <description><![CDATA[An update for tigervnc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:31:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121337">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>AI Agents Install Packages With Known Security Holes</title>
@@ -269,6 +287,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>NIX United Audits AI-Generated Products for Security</title>
+      <link>https://secubuzz.com/news/nix-united-audits-ai-generated-products-for-securi-e0fc8068</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nix-united-audits-ai-generated-products-for-securi-e0fc8068</guid>
+      <description><![CDATA[NIX United audits AI-generated MVPs built with Lovable, Cursor, or Claude Code to assess readiness for customer data and payments. The audit uncovers security and business logic gaps that may arise when prototyping bypasses rigorous testing, exposing risks to data integrity and payment processing. NIX United recommends reviews, code reviews, and load testing before production deployment to mitigate identified weaknesses.]]></description>
+      <pubDate>Tue, 22 Dec 2026 01:39:00 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Reflectiz Detects Skimmer in ArrowPOS JavaScript</title>
       <link>https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</link>
       <guid isPermaLink="true">https://secubuzz.com/news/reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304</guid>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 19:11:51 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:120675">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Haproxy Patch for Security Vulnerability</title>
-      <link>https://secubuzz.com/news/red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a</guid>
-      <description><![CDATA[A haproxy security update for Red Hat Enterprise Linux 9.4 SAP Solutions addresses a vulnerability that could enable unauthorized access to load balancer functions. Multiple CVE references provide a CVSS base score indicating an Important impact, with no active exploitation reported. Red Hat has released the patch; administrators should apply it promptly to mitigate potential exploitation.]]></description>
-      <pubDate>Mon, 21 Dec 2026 19:07:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:120677">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ARTEX Framework Targets US Chipmakers, Federal Agencies</title>
-      <link>https://secubuzz.com/news/artex-framework-targets-us-chipmakers-federal-agen-05f55a00</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-framework-targets-us-chipmakers-federal-agen-05f55a00</guid>
-      <description><![CDATA[The ARTEX offensive framework, believed to serve China, has been used to target U.S. semiconductor manufacturers, federal agencies, and media entities. The attacks employ AI-driven techniques to craft spear-phishing emails, deliver malicious payloads, and exfiltrate sensitive data, with no public exploit disclosed. Security teams should implement email filtering, user training, and endpoint detection to mitigate ARTEX-based phishing campaigns.]]></description>
-      <pubDate>Mon, 21 Dec 2026 19:02:59 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/">BleepingComputer</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Ivanti Suspends Cloud ITSM After Stolen M365 Credentials</title>
-      <link>https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66</guid>
-      <description><![CDATA[Ivanti Cloud ITSM was compromised when stolen integration credentials were used to access Microsoft 365 apps, prompting an immediate service suspension. The breach involved credential theft via compromised API keys, exposing potential access to tenant data and administrative controls. Security teams should rotate secrets, block the 23 malicious IPs identified, and hunt Entra logs for anomalous activity.]]></description>
-      <pubDate>Mon, 21 Dec 2026 19:00:35 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/ivanti-cloud-itsm-offline-stolen-m365-credentials-hunt">CyberNews AI</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-121372-important-gstreamer1-security-upd-3438a461",
+    "title": "RHSA-2026:121372: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121372",
+    "publishedAt": "2026-12-22T07:57:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121372-important-gstreamer1-security-upd",
+      "article-3438a461",
+      "3438a461",
+      "rhsa-2026-121372-important-gstreamer1-security-upd-2efd1d",
+      "rhsa-2026-121372-important-gstreamer1-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-libimobiledevice-security-update-1193e44f",
     "title": "Red Hat Releases libimobiledevice Security Update",
     "summary": "Red Hat issued a security update for libimobiledevice on RHEL 7 ELS to address a critical flaw in the library. The update contains a patch for an unspecified vulnerability referenced by CVE links, with a CVSS score indicating a moderate risk. Users should apply the RHSA-2026-121370 update immediately to mitigate potential exploitation.",
@@ -191,6 +210,25 @@ export const news: NewsBrief[] = [
       "article-ef92875b",
       "ef92875b",
       "red-hat-issues-tigervnc-update-for-rhel-8-6-2efd1c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f",
+    "title": "RHSA-2026:121337: Important: tigervnc security update",
+    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121337",
+    "publishedAt": "2026-12-22T06:31:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-121337-important-tigervnc-security-updat",
+      "article-9e93d08f",
+      "9e93d08f",
+      "rhsa-2026-121337-important-tigervnc-security-updat-2efd1c",
+      "rhsa-2026-121337-important-tigervnc-security-update"
     ]
   },
   {
@@ -544,6 +582,25 @@ export const news: NewsBrief[] = [
       "7526c3d2",
       "microsoft-introduces-defenses-against-artex-attack-36f5bc",
       "microsoft-introduces-defenses-against-artex-attacks"
+    ]
+  },
+  {
+    "slug": "nix-united-audits-ai-generated-products-for-securi-e0fc8068",
+    "title": "NIX United Audits AI-Generated Products for Security",
+    "summary": "NIX United audits AI-generated MVPs built with Lovable, Cursor, or Claude Code to assess readiness for customer data and payments. The audit uncovers security and business logic gaps that may arise when prototyping bypasses rigorous testing, exposing risks to data integrity and payment processing. NIX United recommends reviews, code reviews, and load testing before production deployment to mitigate identified weaknesses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/",
+    "publishedAt": "2026-12-22T01:39:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nix-united-audits-ai-generated-products-for-securi",
+      "article-e0fc8068",
+      "e0fc8068",
+      "nix-united-audits-ai-generated-products-for-securi-8a083d",
+      "nix-united-audits-ai-generated-products-for-security"
     ]
   },
   {
@@ -1195,6 +1252,42 @@ export const news: NewsBrief[] = [
       "article-180aad58",
       "180aad58",
       "meta-microsoft-accelerate-post-quantum-migration-22bbc5"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-perl-http-daemon-on-rhel-7-els-35ea6063",
+    "title": "Red Hat Updates perl-HTTP-Daemon on RHEL 7 ELS",
+    "summary": "Red Hat released a perl-HTTP-Daemon update for RHEL 7 ELS, fixing a vulnerability that could let attackers compromise web services. The flaw is rated Important by Red Hat Product Security, with a CVSS base score in the CVE references, indicating moderate to high risk. The update is available via RHEL update channels; admins should apply it promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120620",
+    "publishedAt": "2026-12-21T16:56:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-perl-http-daemon-on-rhel-7-els",
+      "article-35ea6063",
+      "35ea6063",
+      "red-hat-updates-perl-http-daemon-on-rhel-7-els-2efcb3"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-update-for-criu-component-f3a0baf4",
+    "title": "Red Hat Issues Critical Update for criu Component",
+    "summary": "Red Hat released a security update for the criu component in Enterprise Linux 9 to address vulnerabilities. The update mitigates flaws that could allow attackers to escape container checkpoints or gain elevated privileges, with CVSS scores indicating severity. Administrators should apply the criu package and verify the system runs the patched version to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120231",
+    "publishedAt": "2026-12-21T16:49:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-update-for-criu-component",
+      "article-f3a0baf4",
+      "f3a0baf4",
+      "red-hat-issues-critical-update-for-criu-component-2efca4"
     ]
   },
   {
@@ -9473,99 +9566,6 @@ export const news: NewsBrief[] = [
       "89f307ae",
       "rhsa-2026-113726-critical-openshift-container-plat-2eeffd",
       "rhsa-2026-113726-critical-openshift-container-platform-4-14-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-php-8-3-security-update-1fff4500",
-    "title": "Red Hat Releases php:8.3 Security Update",
-    "summary": "Red Hat released a security update for php:8.3 on RHEL9, fixing vulnerabilities that could enable remote code execution. The update is rated Important, with CVSS scores linked via CVE references, indicating moderate to high risk. Apply the patch immediately through standard RHEL9 repositories; no workarounds are available for all users.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118121",
-    "publishedAt": "2026-12-17T18:42:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-php-8-3-security-update",
-      "article-1fff4500",
-      "1fff4500",
-      "red-hat-releases-php-8-3-security-update-2ef22c"
-    ]
-  },
-  {
-    "slug": "php-releases-patch-for-five-critical-code-executio-072056f3",
-    "title": "PHP Releases Patch for Five Critical Code Execution Flaws",
-    "summary": "The latest PHP releases address five critical code-execution defects, three high-severity issues, and seven moderate flaws. These vulnerabilities, lacking active exploitation reports, could allow attackers to execute arbitrary code if unpatched. Users should upgrade to the new PHP version immediately; no work-arounds are available, and the patch mitigates all identified issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-    "publishedAt": "2026-12-17T18:35:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-releases-patch-for-five-critical-code-executio",
-      "article-072056f3",
-      "072056f3",
-      "php-releases-patch-for-five-critical-code-executio-2b5a7e",
-      "php-releases-patch-for-five-critical-code-execution-flaws"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-satellite-6-16-eus-security-update-40e6ae70",
-    "title": "Red Hat Issues Satellite 6.16 EUS Security Update",
-    "summary": "Red Hat released a security update for Satellite 6.16 EUS, addressing multiple vulnerabilities and adding enhancements. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation has been reported. Security teams should apply the update promptly; no work-arounds are required, and the patch mitigates all listed issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118191",
-    "publishedAt": "2026-12-17T18:34:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-satellite-6-16-eus-security-update",
-      "article-40e6ae70",
-      "40e6ae70",
-      "red-hat-issues-satellite-6-16-eus-security-update-2ef22d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118189-important-satellite-6-18-security-46b7cf5c",
-    "title": "RHSA-2026:118189: Important: Satellite 6.18 security update",
-    "summary": "A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118189",
-    "publishedAt": "2026-12-17T18:33:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118189-important-satellite-6-18-security",
-      "article-46b7cf5c",
-      "46b7cf5c",
-      "rhsa-2026-118189-important-satellite-6-18-security-2ef22d",
-      "rhsa-2026-118189-important-satellite-6-18-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-17-receives-important-security-08bc9330",
-    "title": "Red Hat Satellite 6.17 Receives Important Security Update",
-    "summary": "Red Hat released an important security update for Satellite 6.17, addressing multiple vulnerabilities identified in the product. The update mitigates potential remote code execution and privilege escalation flaws, though specific CVE identifiers are not disclosed. Administrators should apply the update immediately and review the CVE links for detailed severity information.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118188",
-    "publishedAt": "2026-12-17T18:32:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-17-receives-important-security",
-      "article-08bc9330",
-      "08bc9330",
-      "red-hat-satellite-6-17-receives-important-security-2ef22d",
-      "red-hat-satellite-6-17-receives-important-security-update"
     ]
   }
 ];
