@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:43:53 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes &amp; Noble</title>
+      <link>https://secubuzz.com/news/quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb</guid>
+      <description><![CDATA[Hackers linked to QuickFetch skimming campaign targeted DigiCert, Gap, Lowe’s, and Barnes & Noble in December 2026. Sansec discovered malicious code in DigiCert’s shopping cart and a tampered Barnes & Noble vendor script designed to steal card details. Security teams should remove the injected code, patch affected scripts, and monitor transaction logs for anomalous activity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 03:58:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/quickfetch-payment-card-attacks/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</title>
       <link>https://secubuzz.com/news/node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5</link>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 16:33:51 GMT</pubDate>
       <source url="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
-      <link>https://secubuzz.com/news/vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vercel-removes-9-100-malicious-ai-skills-stealing-9eb0d89b</guid>
-      <description><![CDATA[Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:32:08 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

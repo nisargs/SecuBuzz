@@ -10437,5 +10437,10 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-  "https://access.redhat.com/errata/RHSA-2026:121604"
+  "https://access.redhat.com/errata/RHSA-2026:121604",
+  "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882"
 ]

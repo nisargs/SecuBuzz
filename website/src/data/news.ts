@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb",
+    "title": "QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes & Noble",
+    "summary": "Hackers linked to QuickFetch skimming campaign targeted DigiCert, Gap, Lowe’s, and Barnes & Noble in December 2026. Sansec discovered malicious code in DigiCert’s shopping cart and a tampered Barnes & Noble vendor script designed to steal card details. Security teams should remove the injected code, patch affected scripts, and monitor transaction logs for anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+    "publishedAt": "2026-12-23T03:58:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quickfetch-skimming-targets-digicert-gap-lowe-s-ba",
+      "article-d1cef5eb",
+      "d1cef5eb",
+      "quickfetch-skimming-targets-digicert-gap-lowe-s-ba-1ea9e3",
+      "quickfetch-skimming-targets-digicert-gap-lowe-s-barnes-noble"
+    ]
+  },
+  {
     "slug": "node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5",
     "title": "Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution",
     "summary": "CVE-2026-143945 is a critical Node.js JSON.parse flaw that lets unauthenticated attackers crash apps and run code. The flaw arises from input validation gaps during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft advises applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.",
@@ -1023,6 +1042,47 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155248-use-after-free-in-filesyste-44b780fd",
+    "title": "Chrome CVE-2026-155248: Use-After-Free in FileSystem",
+    "summary": "Chrome CVE-2026-155248, a use-after-free flaw in the FileSystem module, was identified in Google Chrome. The vulnerability, assigned by Chrome, allows attackers to trigger memory corruption, potentially leading to remote code execution, and is documented with a CVE identifier. Microsoft Edge, which incorporates Chromium, has incorporated the fix; users should update to the latest release via Chrome or Edge update channels.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155248"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155248-use-after-free-in-filesyste",
+      "article-44b780fd",
+      "44b780fd",
+      "chrome-cve-2026-155248-use-after-free-in-filesyste-1fb21e",
+      "chrome-cve-2026-155248-use-after-free-in-filesystem"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155247-use-after-free-in-prerender-492d7044",
+    "title": "Chrome CVE-2026-155247: Use-After-Free in Prerender",
+    "summary": "Chrome CVE-2026-155247, a use-after-free flaw in the Prerender component, was identified in Google Chrome. The flaw, assigned by Chrome, permits attackers to corrupt memory and potentially execute arbitrary code, and is documented with a CVE identifier. Microsoft Edge, which incorporates Chromium, has applied the fix; users should update to the latest release via Chrome or Edge update channels.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155247"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155247-use-after-free-in-prerender",
+      "article-492d7044",
+      "492d7044",
+      "chrome-cve-2026-155247-use-after-free-in-prerender-1fb21e"
     ]
   },
   {
@@ -2975,6 +3035,46 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chrome-input-use-after-free-cve-2026-141882-22dde37d",
+    "title": "Chrome Input Use-After-Free CVE-2026-141882",
+    "summary": "A use-after-free flaw in Chromium’s input handling (CVE-2026-141882) lets attackers corrupt memory during text input in Chrome. The flaw arises from unsafe pointer handling, potentially enabling arbitrary code execution when a crafted input is processed; no exploit disclosed. Microsoft and Google released patches; users should install the latest Chrome update or apply the vendor-provided hotfix to close the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
+    "publishedAt": "2026-12-22T08:29:27.000Z",
+    "cves": [
+      "CVE-2026-141882"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-input-use-after-free-cve-2026-141882",
+      "article-22dde37d",
+      "22dde37d",
+      "chrome-input-use-after-free-cve-2026-141882-1fc1f0"
+    ]
+  },
+  {
+    "slug": "chrome-animation-use-after-free-cve-2026-141881-fb05741f",
+    "title": "Chrome Animation Use-After-Free CVE-2026-141881",
+    "summary": "A use-after-free flaw in Chromium’s animation engine (CVE-2026-141881) lets attackers corrupt memory during page rendering in Google Chrome. The bug stems from improper reference counting, potentially enabling arbitrary code execution if a malicious web page is loaded; no public exploit exists. Microsoft and Google have issued patches; users should update Chrome to the latest version or apply the vendor-provided hotfix.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
+    "publishedAt": "2026-12-22T08:29:21.000Z",
+    "cves": [
+      "CVE-2026-141881"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-animation-use-after-free-cve-2026-141881",
+      "article-fb05741f",
+      "fb05741f",
+      "chrome-animation-use-after-free-cve-2026-141881-1fc1f0"
     ]
   },
   {
@@ -9181,105 +9281,6 @@ export const news: NewsBrief[] = [
       "1a9f80e8",
       "rust-backdoor-suomirat-deployed-via-clickfix-attac-318991",
       "rust-backdoor-suomirat-deployed-via-clickfix-attacks"
-    ]
-  },
-  {
-    "slug": "mitel-micollab-vulnerabilities-exploited-including-b48d5e90",
-    "title": "Mitel MiCollab Vulnerabilities Exploited, Including CVE-2026-146888 RCE",
-    "summary": "Mitel's MiCollab collaboration platform was compromised by attackers exploiting eight vulnerabilities, including CVE-2026-146888, targeting both audio and web components. The CVE-2026-146888 flaw allows unauthenticated remote code execution, enabling attackers to run arbitrary commands and potentially disrupt communications. Mitel issued a hardening script and patch, urging users to apply it immediately and monitor for anomalous activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-    "publishedAt": "2026-12-18T17:44:35.000Z",
-    "cves": [
-      "CVE-2026-146888"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-      }
-    ],
-    "aliases": [
-      "mitel-micollab-vulnerabilities-exploited-including",
-      "article-b48d5e90",
-      "b48d5e90",
-      "mitel-micollab-vulnerabilities-exploited-including-4f4d36",
-      "mitel-micollab-vulnerabilities-exploited-including-cve-2026-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-php-security-update-for-rhel-9-4-c4940716",
-    "title": "Red Hat Releases PHP Security Update for RHEL 9.4",
-    "summary": "Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update carries an Important impact rating, though specific CVE identifiers and CVSS scores are referenced in the advisory's links. Security teams should apply the patch immediately to mitigate the identified weaknesses and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118811",
-    "publishedAt": "2026-12-18T17:17:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-php-security-update-for-rhel-9-4",
-      "article-c4940716",
-      "c4940716",
-      "red-hat-releases-php-security-update-for-rhel-9-4-2ef246"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-php-security-update-for-rhel-9-8-ab466d84",
-    "title": "Red Hat Releases PHP Security Update for RHEL 9.8",
-    "summary": "Red Hat issued a PHP security update for Red Hat Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The advisory rates the update as Important, with CVE references and CVSS scores available in the links. Applying the patch promptly is recommended to close the identified security gaps and ensure system stability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118808",
-    "publishedAt": "2026-12-18T17:16:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-php-security-update-for-rhel-9-8",
-      "article-ab466d84",
-      "ab466d84",
-      "red-hat-releases-php-security-update-for-rhel-9-8-2ef246"
-    ]
-  },
-  {
-    "slug": "govee-devices-vulnerable-to-remote-takeover-via-de-9bf52ecb",
-    "title": "Govee Devices Vulnerable to Remote Takeover via Default Key",
-    "summary": "A hard-coded default key in Govee’s firmware allowed remote takeover of all 37.6 million devices, from smart lights to kettles. The flaw permits unauthenticated attackers to execute arbitrary commands, potentially compromising device control and user privacy, with a public PoC. Govee released a firmware update that removes the default key; users should upgrade immediately and disable remote management.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
-    "publishedAt": "2026-12-18T17:10:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "govee-devices-vulnerable-to-remote-takeover-via-de",
-      "article-9bf52ecb",
-      "9bf52ecb",
-      "govee-devices-vulnerable-to-remote-takeover-via-de-768eed",
-      "govee-devices-vulnerable-to-remote-takeover-via-default-key"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118809-important-php-security-update-6def5194",
-    "title": "RHSA-2026:118809: Important: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118809",
-    "publishedAt": "2026-12-18T17:01:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118809-important-php-security-update",
-      "article-6def5194",
-      "6def5194",
-      "rhsa-2026-118809-important-php-security-update-2ef246"
     ]
   }
 ];
