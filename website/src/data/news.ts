@@ -29,6 +29,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "servicenow-ai-platform-zero-day-exploited-4e7b6686",
+    "title": "ServiceNow AI Platform Zero-Day Exploited",
+    "summary": "ServiceNow disclosed a critical-severity zero-day flaw in its AI Platform that attackers have exploited in the wild. The vulnerability allows remote code execution via malformed input, and public PoC code enables attackers to run arbitrary commands on affected AI Platform instances. ServiceNow released an urgent patch; customers must apply it immediately to secure AI Platform instances.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "publishedAt": "2026-12-23T09:34:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "servicenow-ai-platform-zero-day-exploited",
+      "article-4e7b6686",
+      "4e7b6686",
+      "servicenow-ai-platform-zero-day-exploited-e143ae"
+    ]
+  },
+  {
     "slug": "cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19",
     "title": "Crédit Mutuel Arkéa Breached via IT Provider, €220M Theft",
     "summary": "Hackers breached Crédit Mutuel Arkéa by compromising an external IT services provider, enabling unauthorized fund transfers. The attack leveraged the provider’s privileged access to initiate internal payment processes, diverting roughly €220 million in early November and exposing customer account data. Regulators and the bank’s security team are investigating the provider’s controls while tightening third-party access policies and deploying enhanced monitoring.",
@@ -9228,24 +9246,6 @@ export const news: NewsBrief[] = [
       "article-b9587d3a",
       "b9587d3a",
       "rhsa-2026-119046-important-php-8-2-security-update-2ef29d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119028-important-php-8-2-security-update-b2699caa",
-    "title": "RHSA-2026:119028: Important: php:8.2 security update",
-    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119028",
-    "publishedAt": "2026-12-19T04:34:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119028-important-php-8-2-security-update",
-      "article-b2699caa",
-      "b2699caa",
-      "rhsa-2026-119028-important-php-8-2-security-update-2ef29c"
     ]
   }
 ];

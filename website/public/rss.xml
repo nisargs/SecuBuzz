@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:21:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ShinyHunters Accused of Ransoming 60+ Companies</title>
@@ -15,6 +15,15 @@
       <pubDate>Wed, 23 Dec 2026 09:58:27 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/">Help Net Security</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>ServiceNow AI Platform Zero-Day Exploited</title>
+      <link>https://secubuzz.com/news/servicenow-ai-platform-zero-day-exploited-4e7b6686</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-ai-platform-zero-day-exploited-4e7b6686</guid>
+      <description><![CDATA[ServiceNow disclosed a critical-severity zero-day flaw in its AI Platform that attackers have exploited in the wild. The vulnerability allows remote code execution via malformed input, and public PoC code enables attackers to run arbitrary commands on affected AI Platform instances. ServiceNow released an urgent patch; customers must apply it immediately to secure AI Platform instances.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:34:17 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Crédit Mutuel Arkéa Breached via IT Provider, €220M Theft</title>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 20:08:42 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important D-Bus Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-d-bus-security-update-cff0e528</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-d-bus-security-update-cff0e528</guid>
-      <description><![CDATA[Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.]]></description>
-      <pubDate>Tue, 22 Dec 2026 20:03:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121649">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
