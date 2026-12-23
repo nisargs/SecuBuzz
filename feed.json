@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "headline": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-23T12:16:48.000Z",
+    "ingestedAt": "2026-12-23T13:43:13.685Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "title": "Redis Confirms Stolen Credentials Used for Unauthorized Access",
+    "headline": "Redis Confirms Stolen Credentials Used for Unauthorized Access",
+    "summary": "Redis confirmed that credentials exposed in a recent development-systems breach were used to gain unauthorized access to its infrastructure. The company noted ongoing attempts to reuse the stolen credentials, but has not identified additional affected customers or systems unlocked. Redis restricted the compromised accounts, applied additional monitoring, and urged customers to reset passwords and review access logs.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-23T12:09:21.000Z",
+    "ingestedAt": "2026-12-23T13:43:26.612Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
     "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
     "title": "Anthropic Proposes Funding for AI-Driven Biology Research",
@@ -648,9 +681,9 @@
   {
     "id": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
     "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "title": "Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution",
-    "headline": "Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution",
-    "summary": "CVE-2026-143945 is a critical Node.js JSON.parse flaw that lets unauthenticated attackers crash apps and run code. The flaw arises from input validation gaps during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft advises applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.",
+    "title": "Critical Node.js JSON.parse Vulnerability (CVE-2026-143945) Enables Remote Code Execution",
+    "headline": "Critical Node.js JSON.parse Vulnerability (CVE-2026-143945) Enables Remote Code Execution",
+    "summary": "A critical Node.js JSON.parse flaw (CVE-2026-143945) allows unauthenticated attackers to crash applications and execute code remotely. The vulnerability stems from insufficient input validation during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft recommends applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Microsoft Security",
@@ -659,7 +692,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-143945"
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/w3c-html-validator-breach/",
@@ -776,9 +817,9 @@
   {
     "id": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
     "sourceUrl": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-    "title": "DNSSEC Cache Flaws Enable Forged Authenticated Answers",
-    "headline": "DNSSEC Cache Flaws Enable Forged Authenticated Answers",
-    "summary": "Analysts uncovered cache flaws in DNSSEC that enable attackers to forge authenticated DNS responses. The flaw, identified through RFC analysis from ACM CCS 2026, DNS-OARC 47, and IETF 127, bypasses zone signature checks, allowing malicious answers without detection; no active exploitation reported. Major resolver vendors have released patches; security teams should apply updates and monitor DNS traffic for anomalies.",
+    "title": "DNSSEC Flaw in BIND, Knot, and PowerDNS Enables Forged Authenticated DNS Responses",
+    "headline": "DNSSEC Flaw in BIND, Knot, and PowerDNS Enables Forged Authenticated DNS Responses",
+    "summary": "A DNSSEC flaw in BIND, Knot Resolver, and PowerDNS Recursor lets attackers forge authenticated responses for nonexistent domain names, undermining DNS integrity. The flaw arises from improper handling of signed parent zone records, bypassing zone signature checks and enabling malicious DNS traffic undetected. Vendor patches have been released; security teams should apply updates immediately and monitor DNS logs for anomalies.",
     "category": "VULNERABILITY",
     "severity": "HIGH",
     "source": "Unit 42",
@@ -787,7 +828,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+      }
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:121964",
@@ -808,9 +854,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "title": "Sompo Exposes 27.6 Million Customer Records",
-    "headline": "Sompo Exposes 27.6 Million Customer Records",
-    "summary": "Sompo Japan Insurance disclosed a cybersecurity incident that may have exposed up to 27.57 million customer data records. The breach involved personal information, but no exploitation details or data types were specified in the public statement. Sompo urged affected customers to monitor accounts, change credentials, and report suspicious activity while conducting a full forensic investigation.",
+    "title": "Sompo Japan Insurance Exposes 27.6 Million Customer Records via Compromised Survey Platform",
+    "headline": "Sompo Japan Insurance Exposes 27.6 Million Customer Records via Compromised Survey Platform",
+    "summary": "Sompo Japan Insurance suffered a data breach exposing approximately 27.6 million customer records through the compromised i-entry survey platform operated by Scala Communications. The breach allowed unauthorized access to personal data and sensitive survey responses, potentially compromising identity and financial information. Sompo and Scala are conducting forensic investigations, notifying affected individuals, and tightening access controls to prevent future incidents.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -819,7 +865,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+      }
+    ]
   },
   {
     "id": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
@@ -3052,18 +3103,23 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "title": "Apple Fixes MobileBackup Zero-Day Exploited in Attacks",
-    "headline": "Apple Fixes MobileBackup Zero-Day Exploited in Attacks",
-    "summary": "Apple released updates to patch a high-severity zero-day flaw in MobileBackup that was exploited in targeted iOS attacks. The flaw allowed arbitrary code execution on affected devices, potentially compromising user data and system integrity, and was flagged as a critical threat. Apple urges users to install the latest iOS update immediately; no workarounds exist until the patch is applied.",
+    "title": "Apple Patches Exploited MobileBackup Zero-Day Vulnerability in iOS Devices",
+    "headline": "Apple Patches Exploited MobileBackup Zero-Day Vulnerability in iOS Devices",
+    "summary": "Apple issued a critical patch for a zero-day flaw in its iOS MobileBackup component that was exploited in targeted attacks against iPhone users. The vulnerability allowed attackers to execute arbitrary code, potentially compromising device data and system integrity across iPhone, iPad, and Mac. Users must install the latest firmware update immediately, as no workarounds exist until the patch is applied.",
     "category": "VULNERABILITY",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "BleepingComputer",
     "publishedAt": "2026-12-22T10:05:05.000Z",
     "ingestedAt": "2026-12-22T10:43:17.424Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Malwarebytes Labs",
+        "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update"
+      }
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:121401",
@@ -8075,43 +8131,5 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-    "sourceUrl": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-    "title": "Vite Flaw Used to Steal OpenAI Credentials",
-    "headline": "Vite Flaw Used to Steal OpenAI Credentials",
-    "summary": "A flaw in Vite’s development server is exploited to deploy a backdoor targeting OpenAI’s Claude Code, Codex, and cloud credentials. The flaw permits code injection into the server process, enabling credential harvesting; attackers released multiple attack-kit versions within hours of detection. No patch has yet been issued; teams should disable Vite servers, enforce segmentation, and monitor for suspicious credential requests.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-20T06:07:55.000Z",
-    "ingestedAt": "2026-12-20T07:43:12.370Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-    "title": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
-    "headline": "Threat Actors Post Fake GitHub Fixes to Push Malware in OpenAI Codex and Claude Code",
-    "summary": "Threat actors target GitHub bug reports in OpenAI Codex and Anthropic Claude Code, posting fake fixes that lure users into running a malicious PowerShell command. The command installs malware, compromising system confidentiality, integrity, and availability while bypassing standard controls. GitHub and vendors issued advisories, urging users to verify fixes and update repositories to mitigate the threat.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-19T15:26:32.000Z",
-    "ingestedAt": "2026-12-19T15:43:49.612Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-      }
-    ],
-    "isFallback": true
   }
 ]

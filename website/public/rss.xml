@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:44:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:45:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
+      <link>https://secubuzz.com/news/548-linux-kernel-cves-land-in-one-day-led-by-14-ye-4a718faf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/548-linux-kernel-cves-land-in-one-day-led-by-14-ye-4a718faf</guid>
+      <description><![CDATA[The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:16:48 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Redis Confirms Stolen Credentials Used for Unauthorized Access</title>
+      <link>https://secubuzz.com/news/redis-confirms-stolen-credentials-used-for-unautho-1101babb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/redis-confirms-stolen-credentials-used-for-unautho-1101babb</guid>
+      <description><![CDATA[Redis confirmed that credentials exposed in a recent development-systems breach were used to gain unauthorized access to its infrastructure. The company noted ongoing attempts to reuse the stolen credentials, but has not identified additional affected customers or systems unlocked. Redis restricted the compromised accounts, applied additional monitoring, and urged customers to reset passwords and review access logs.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:09:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Anthropic Proposes Funding for AI-Driven Biology Research</title>
       <link>https://secubuzz.com/news/anthropic-proposes-funding-for-ai-driven-biology-r-9867a866</link>
@@ -368,10 +386,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</title>
-      <link>https://secubuzz.com/news/node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5</guid>
-      <description><![CDATA[CVE-2026-143945 is a critical Node.js JSON.parse flaw that lets unauthenticated attackers crash apps and run code. The flaw arises from input validation gaps during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft advises applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.]]></description>
+      <title>Critical Node.js JSON.parse Vulnerability (CVE-2026-143945) Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/critical-node-js-json-parse-vulnerability-cve-2026-b68b4ece</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-node-js-json-parse-vulnerability-cve-2026-b68b4ece</guid>
+      <description><![CDATA[A critical Node.js JSON.parse flaw (CVE-2026-143945) allows unauthenticated attackers to crash applications and execute code remotely. The vulnerability stems from insufficient input validation during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft recommends applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.]]></description>
       <pubDate>Wed, 23 Dec 2026 02:43:08 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Microsoft Security</source>
       <category>CVE</category>
@@ -437,24 +455,6 @@
       <description><![CDATA[Red Hat released a security update for nodejs:22 on Enterprise Linux 8, fixing JavaScript engine vulnerabilities. The update carries an Important impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity but no active exploitation reported. Apply the nodejs:22 patch promptly and verify runtime integrity to prevent privilege escalation or denial-of-service attacks.]]></description>
       <pubDate>Tue, 22 Dec 2026 23:28:19 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121965">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DNSSEC Cache Flaws Enable Forged Authenticated Answers</title>
-      <link>https://secubuzz.com/news/dnssec-cache-flaws-enable-forged-authenticated-ans-dc7449b7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dnssec-cache-flaws-enable-forged-authenticated-ans-dc7449b7</guid>
-      <description><![CDATA[Analysts uncovered cache flaws in DNSSEC that enable attackers to forge authenticated DNS responses. The flaw, identified through RFC analysis from ACM CCS 2026, DNS-OARC 47, and IETF 127, bypasses zone signature checks, allowing malicious answers without detection; no active exploitation reported. Major resolver vendors have released patches; security teams should apply updates and monitor DNS traffic for anomalies.]]></description>
-      <pubDate>Tue, 22 Dec 2026 23:00:48 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">Unit 42</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Node.js 26 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-node-js-26-security-update-298f6447</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-node-js-26-security-update-298f6447</guid>
-      <description><![CDATA[The nodejs:26 module on Red Hat Enterprise Linux 8 receives a security update that fixes a critical bug and adds enhancements. The flaw, rated Important by Red Hat Product Security, could enable unauthorized code execution through a buffer overflow in the module's runtime. Red Hat has issued a patch; users should install nodejs:26 promptly.]]></description>
-      <pubDate>Tue, 22 Dec 2026 22:55:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121964">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
