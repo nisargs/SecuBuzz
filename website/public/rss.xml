@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:45:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:35:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Nodejs:26 Update Addresses Security Flaws on RHEL9</title>
@@ -152,6 +152,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues dbus Update for RHEL 9.8 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-9-8-eus-aaddde76</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-9-8-eus-aaddde76</guid>
+      <description><![CDATA[Red Hat released a dbus update for RHEL 9.8 EUS, fixing a critical flaw that could allow unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:25:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121645">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Google Messages Zero-Click RCE Chain Exposes Devices</title>
       <link>https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</link>
       <guid isPermaLink="true">https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</guid>
@@ -260,6 +269,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues dbus Update for RHEL 8.8 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-8-8-sap-cbeea6bf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-8-8-sap-cbeea6bf</guid>
+      <description><![CDATA[Red Hat released a dbus update for RHEL 8.8 SAP and Telecom, addressing a critical flaw that could enable unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:06:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121642">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Apple Releases macOS 27.4 Beta 1 v2</title>
       <link>https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</guid>
@@ -332,6 +350,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues nss Security and Bug Fix Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-nss-security-and-bug-fix-update-84004ac1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-nss-security-and-bug-fix-update-84004ac1</guid>
+      <description><![CDATA[Red Hat released a security update for the nss library, fixing vulnerabilities that could allow exploitation via malformed input. The patch corrects memory handling and input validation flaws that could lead to remote code execution or privilege escalation, with no public exploit reported. Red Hat advises applying the update via yum or dnf immediately and verifying the nss version.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:09:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121553">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>ImageMagick Update Released for RHEL7 ELS</title>
       <link>https://secubuzz.com/news/imagemagick-update-released-for-rhel7-els-d95ad0b5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/imagemagick-update-released-for-rhel7-els-d95ad0b5</guid>
@@ -348,6 +375,15 @@
       <pubDate>Tue, 22 Dec 2026 16:44:27 GMT</pubDate>
       <source url="https://cybersecuritynews.com/att-59-million-settlement/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat NSS Security Update Addresses Memory Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-nss-security-update-addresses-memory-flaws-e88b7ea9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-nss-security-update-addresses-memory-flaws-e88b7ea9</guid>
+      <description><![CDATA[Red Hat issued an update for the NSS library, fixing multiple security and bug issues. The patch addresses memory safety flaws that could cause crashes or information leaks, with no active exploitation reported in the next update cycle. Apply RHSA-2026:121554 to all supported RHEL 8 and 9 systems immediately to mitigate the risk.]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:36:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121554">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Yazio Breach Exposes 26.5 Million User Records</title>
@@ -413,48 +449,12 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Chromium CVE-2026-153241: Tint Buffer Overflow in Chrome Android</title>
-      <link>https://secubuzz.com/news/chromium-cve-2026-153241-tint-buffer-overflow-in-c-065269c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-153241-tint-buffer-overflow-in-c-065269c4</guid>
-      <description><![CDATA[A buffer overflow in the Tint component of Google Chrome on Android, identified as CVE-2026-153241, allows potential remote code execution. The flaw arises from improper bounds checking during image processing, and Microsoft Edge (Chromium-based) incorporates the same fix as Chrome to mitigate the issue. Users should update to the latest Chrome or Edge releases; no additional workarounds are documented.]]></description>
+      <title>Chromium CVE-2026-141762: Input Authorization Flaw</title>
+      <link>https://secubuzz.com/news/chromium-cve-2026-141762-input-authorization-flaw-980fc6a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141762-input-authorization-flaw-980fc6a4</guid>
+      <description><![CDATA[CVE-2026-141762 exposes an incorrect authorization flaw in Chromium's input handling, potentially allowing privilege escalation on affected browsers. The vulnerability, lacking a public CVSS score, was identified by Chrome and is considered a high-severity flaw due to its impact on user data integrity. Google has released a patch in the latest Chrome update; administrators should upgrade immediately to prevent exploitation.]]></description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-141702: PageInfo Use-After-Free</title>
-      <link>https://secubuzz.com/news/chromium-cve-2026-141702-pageinfo-use-after-free-80339236</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141702-pageinfo-use-after-free-80339236</guid>
-      <description><![CDATA[Chromium's PageInfo component in Google Chrome contains a use-after-free flaw identified as CVE-2026-141702. The bug allows an attacker to trigger a memory corruption by manipulating the page information structure, potentially leading to arbitrary code execution if exploited. Google has released a patch; users should update Chrome to the latest version to mitigate the risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-153237: V8 Concurrency Bug</title>
-      <link>https://secubuzz.com/news/chromium-cve-2026-153237-v8-concurrency-bug-46e3cf3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-153237-v8-concurrency-bug-46e3cf3a</guid>
-      <description><![CDATA[Chromium's V8 engine suffers a concurrency bug, CVE-2026-153237, caused by improper synchronization when multiple threads access a shared resource. The flaw can lead to race conditions that corrupt internal state, potentially enabling denial-of-service or arbitrary code execution. Google has issued a patch; updating Chrome or Edge to the newest release resolves the issue.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-141908 Exploits FedCM Use-After-Free</title>
-      <link>https://secubuzz.com/news/chromium-cve-2026-141908-exploits-fedcm-use-after-250eafb2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141908-exploits-fedcm-use-after-250eafb2</guid>
-      <description><![CDATA[CVE-2026-141908 is a use-after-free flaw in Chromium’s FedCM component, potentially allowing memory corruption. The vulnerability is rated Important by Chrome, with a CVSS base score linked to the CVE, but no active exploitation has been reported. Microsoft Edge users should install the latest Chromium-based update, and Chrome users should apply the security patch to mitigate potential remote code execution.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome FileSystem API Bypass CVE-2026-141842</title>
-      <link>https://secubuzz.com/news/chrome-filesystem-api-bypass-cve-2026-141842-d4826772</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-filesystem-api-bypass-cve-2026-141842-d4826772</guid>
-      <description><![CDATA[A flaw in Google Chrome's FileSystem API permits unauthorized access to protected files. The vulnerability, identified as CVE-2026-141842, bypasses Chrome's authorization checks, potentially exposing local data to malicious web content; no active exploitation reported. Google has released a patch in the latest Chrome update; users should upgrade to the newest version to mitigate the issue.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842">Microsoft MSRC</source>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
   </channel>
