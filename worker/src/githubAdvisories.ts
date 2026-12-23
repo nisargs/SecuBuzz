@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-f37j-mqhm-fvh9",
+    "cveID": "GHSA-f37j-mqhm-fvh9",
+    "slug": "ghsa-f37j-mqhm-fvh9",
+    "vendor": "npm",
+    "product": "@novu/application-generic",
+    "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+    "dateAdded": "2026-12-23",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the environment-scope guard that the integrations endpoints enforce.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-112148",
     "cveID": "CVE-2026-112148",
     "slug": "cve-2026-112148",
@@ -1318,33 +1341,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144776"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144684",
-    "cveID": "CVE-2026-144684",
-    "slug": "cve-2026-144684",
-    "vendor": "npm",
-    "product": "postcss-selector-parser",
-    "name": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Four code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untrusted selectors synchronously are exposed. Build-time use on trusted CSS is not affected.",
-    "requiredAction": "Upgrade postcss-selector-parser to version 6.1.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-67xj-gfww-g738"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
       }
     ],
     "source": "GITHUB"

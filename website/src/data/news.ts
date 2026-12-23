@@ -29,6 +29,72 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "linux-kernel-tegra-subsystems-vulnerabilities-patc-9be90cf0",
+    "title": "Linux Kernel Tegra Subsystems Vulnerabilities Patched",
+    "summary": "Multiple Linux kernel subsystems, including NVIDIA Tegra drivers, were found vulnerable to potential exploitation via memory corruption. The flaws could allow attackers to compromise affected systems across multiple architectures, but no active exploitation was reported. Ubuntu recommends installing the latest kernel update to mitigate the risks and ensure system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9922-1",
+    "publishedAt": "2026-12-23T18:09:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-tegra-subsystems-vulnerabilities-patc",
+      "article-9be90cf0",
+      "9be90cf0",
+      "linux-kernel-tegra-subsystems-vulnerabilities-patc-7e09f7",
+      "linux-kernel-tegra-subsystems-vulnerabilities-patched"
+    ]
+  },
+  {
+    "slug": "linux-kernel-cve-2022-49349-cve-2025-39743-cve-202-44f1f380",
+    "title": "Linux Kernel CVE-2022-49349, CVE-2025-39743, CVE-2026-68121 Patched",
+    "summary": "Ubuntu identified three kernel CVEs-CVE-2022-49349, CVE-2025-39743, and CVE-2026-68121-affecting network drivers and ext4/JFS file systems. These flaws could enable attackers to compromise systems via malformed network packets or file system operations, though no active exploitation was reported. Ubuntu advises applying the latest kernel update to address the vulnerabilities and prevent potential compromise.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9921-1",
+    "publishedAt": "2026-12-23T18:08:03.000Z",
+    "cves": [
+      "CVE-2022-49349",
+      "CVE-2025-39743",
+      "CVE-2026-68121"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-cve-2022-49349-cve-2025-39743-cve-202",
+      "article-44f1f380",
+      "44f1f380",
+      "linux-kernel-cve-2022-49349-cve-2025-39743-cve-202-7e09fb",
+      "linux-kernel-cve-2022-49349-cve-2025-39743-cve-2026-68121-pa"
+    ]
+  },
+  {
+    "slug": "linux-kernel-cve-2022-49349-cve-2026-139281-cve-20-380ce70e",
+    "title": "Linux Kernel CVE-2022-49349, CVE-2026-139281, CVE-2026-68121, CVE-2026-99362 Patched",
+    "summary": "Ubuntu disclosed four kernel CVEs-CVE-2022-49349, CVE-2026-139281, CVE-2026-68121, and CVE-2026-99362-impacting network drivers, ext4, NFS, and IPv6 subsystems. The vulnerabilities could allow attackers to compromise systems through malformed network traffic or file system operations, but no active exploitation was observed. Ubuntu recommends installing the latest kernel update to mitigate the risks and secure affected subsystems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9920-1",
+    "publishedAt": "2026-12-23T18:07:49.000Z",
+    "cves": [
+      "CVE-2022-49349",
+      "CVE-2026-139281",
+      "CVE-2026-68121",
+      "CVE-2026-99362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-cve-2022-49349-cve-2026-139281-cve-20",
+      "article-380ce70e",
+      "380ce70e",
+      "linux-kernel-cve-2022-49349-cve-2026-139281-cve-20-7e09ff",
+      "linux-kernel-cve-2022-49349-cve-2026-139281-cve-2026-68121-c"
+    ]
+  },
+  {
     "slug": "digicert-barnes-noble-scripts-compromised-card-dat-77ada855",
     "title": "DigiCert, Barnes & Noble Scripts Compromised, Card Data Stolen",
     "summary": "Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.",
@@ -64,6 +130,25 @@ export const news: NewsBrief[] = [
       "b2d59de6",
       "linux-kernel-issues-552-security-advisories-over-t-661eaf",
       "linux-kernel-issues-552-security-advisories-over-two-days"
+    ]
+  },
+  {
+    "slug": "syncpress-campaign-targets-wordpress-admins-and-us-35f20644",
+    "title": "SyncPress Campaign Targets WordPress Admins and Users",
+    "summary": "SyncPress merges credential-stealing malware, ClickFix phishing, and payment-skimming modules to target WordPress admins, visitors, and shoppers. Attackers harvest admin credentials, inject malicious scripts into dashboards, and hijack payment flows, exploiting WordPress’s default trust model and weak two-factor enforcement. Users should enforce strong passwords, enable two-factor authentication, and apply core and plugin updates to mitigate credential theft and script injection.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "publishedAt": "2026-12-23T17:05:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "syncpress-campaign-targets-wordpress-admins-and-us",
+      "article-35f20644",
+      "35f20644",
+      "syncpress-campaign-targets-wordpress-admins-and-us-bc837f",
+      "syncpress-campaign-targets-wordpress-admins-and-users"
     ]
   },
   {
@@ -316,6 +401,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "grafana-patches-critical-sql-expression-rce-vulner-08d9570f",
+    "title": "Grafana Patches Critical SQL Expression RCE Vulnerability",
+    "summary": "Grafana Labs patched a critical flaw that allowed arbitrary code execution via SQL expressions by users with Viewer role or unauthenticated visitors. The flaw could crash the Grafana process and grant attackers persistence on the host, exposing dashboards to high-risk exploitation. Grafana released an update; administrators should apply the patch or limit Viewer access to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "publishedAt": "2026-12-23T15:43:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "grafana-patches-critical-sql-expression-rce-vulner",
+      "article-08d9570f",
+      "08d9570f",
+      "grafana-patches-critical-sql-expression-rce-vulner-532110",
+      "grafana-patches-critical-sql-expression-rce-vulnerability"
+    ]
+  },
+  {
     "slug": "php-group-security-advisory-av26-1299-5697f09e",
     "title": "PHP Group security advisory (AV26-1299)",
     "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -331,6 +435,24 @@ export const news: NewsBrief[] = [
       "article-5697f09e",
       "5697f09e",
       "php-group-security-advisory-av26-1299-1a35b3"
+    ]
+  },
+  {
+    "slug": "hpe-ilo-authentication-bypass-vulnerability-fixed-090ba713",
+    "title": "HPE iLO Authentication Bypass Vulnerability Fixed",
+    "summary": "HPE identified an authentication bypass flaw in Integrated Lights-Out versions up to 1.25.02, 1.79, and 3.22, allowing attackers to gain unauthorized IPMI access. The vulnerability could enable attackers to execute privileged commands on affected systems, potentially compromising management interfaces, though no active exploitation was reported. HPE recommends applying the latest iLO firmware update or disabling IPMI to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+    "publishedAt": "2026-12-23T15:30:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hpe-ilo-authentication-bypass-vulnerability-fixed",
+      "article-090ba713",
+      "090ba713",
+      "hpe-ilo-authentication-bypass-vulnerability-fixed-8635b2"
     ]
   },
   {
@@ -9195,125 +9317,6 @@ export const news: NewsBrief[] = [
       "7da2adae",
       "rolex-australia-reports-data-breach-warns-of-phish-3da75c",
       "rolex-australia-reports-data-breach-warns-of-phishing"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-httpd-2-4-security-update-8272bfb9",
-    "title": "Red Hat Releases httpd:2.4 Security Update",
-    "summary": "An update for the httpd:2.4 module on Red Hat Enterprise Linux 8 addresses a security flaw. The vulnerability, rated Important by Red Hat Product Security, is documented with CVSS scores linked via CVE references, but no exploitation status is disclosed. Red Hat recommends applying the httpd:2.4 update immediately; the patch is available through the standard RHEL update channels.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119836",
-    "publishedAt": "2026-12-21T04:08:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-httpd-2-4-security-update",
-      "article-8272bfb9",
-      "8272bfb9",
-      "red-hat-releases-httpd-2-4-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-update-for-rhel-8-cd2e4298",
-    "title": "Red Hat Releases gstreamer1 Update for RHEL 8",
-    "summary": "Red Hat issued an important security update for gstreamer1 on RHEL 8 that mitigates a remote code execution flaw. The advisory references multiple CVE entries with a high CVSS base score, though no single CVE ID is named. Security teams should apply the gstreamer1 update via the standard RHEL package manager; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119863",
-    "publishedAt": "2026-12-21T04:05:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-update-for-rhel-8",
-      "article-cd2e4298",
-      "cd2e4298",
-      "red-hat-releases-gstreamer1-update-for-rhel-8-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gstreamer1-plugins-bad-free-vulner-38e5c649",
-    "title": "Red Hat Updates GStreamer1-Plugins-Bad-Free Vulnerabilities",
-    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free targeting RHEL 10.2 Extended Update Support. The patch fixes several vulnerabilities with CVSS scores provided in the CVE references, classified as Important by Red Hat Product Security. Apply the update promptly to prevent exploitation of the multimedia codecs bundled in the package.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119855",
-    "publishedAt": "2026-12-21T04:01:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gstreamer1-plugins-bad-free-vulner",
-      "article-38e5c649",
-      "38e5c649",
-      "red-hat-updates-gstreamer1-plugins-bad-free-vulner-2ef2bb",
-      "red-hat-updates-gstreamer1-plugins-bad-free-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gstreamer1-plugins-good-vulnerabil-14e83d2d",
-    "title": "Red Hat Updates GStreamer1-Plugins-Good Vulnerabilities",
-    "summary": "Red Hat released a security update for gstreamer1-plugins-good affecting RHEL 8.6 Advanced Mission Critical and Extended Update Support releases. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, rated as Important by Red Hat Product Security. Security teams should apply the patch immediately to mitigate potential exploitation of the affected media handling components.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119841",
-    "publishedAt": "2026-12-21T03:58:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gstreamer1-plugins-good-vulnerabil",
-      "article-14e83d2d",
-      "14e83d2d",
-      "red-hat-updates-gstreamer1-plugins-good-vulnerabil-2ef2bb",
-      "red-hat-updates-gstreamer1-plugins-good-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "critical-keycloak-authentication-bypass-allows-adm-2d445f5b",
-    "title": "Critical Keycloak Authentication Bypass Allows Admin Account Hijack Without Password or MFA",
-    "summary": "A critical authentication bypass in Red Hat’s Keycloak on OpenShift lets attackers hijack realm administrator accounts without passwords or MFA. The flaw, identified as CVE-2026-127227, scores 9.6 on CVSS and is actively exploited in the wild. Red Hat has released a patch; organizations must apply it immediately and verify MFA enforcement today.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-    "publishedAt": "2026-12-21T03:53:54.000Z",
-    "cves": [
-      "CVE-2026-127227"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/critical-keycloak-flaw/"
-      }
-    ],
-    "aliases": [
-      "critical-keycloak-authentication-bypass-allows-adm",
-      "article-2d445f5b",
-      "2d445f5b",
-      "critical-keycloak-authentication-bypass-allows-adm-7118a7",
-      "critical-keycloak-authentication-bypass-allows-admin-account"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-container-tools-rhel8-security-pa-14392c20",
-    "title": "Red Hat Releases container-tools:rhel8 Security Patch",
-    "summary": "A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's container-tools:rhel8 module. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected module; administrators should apply the update via the standard update channels to ensure protection.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119832",
-    "publishedAt": "2026-12-21T03:49:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-container-tools-rhel8-security-pa",
-      "article-14392c20",
-      "14392c20",
-      "red-hat-releases-container-tools-rhel8-security-pa-2ef2bb",
-      "red-hat-releases-container-tools-rhel8-security-patch"
     ]
   }
 ];

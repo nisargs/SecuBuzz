@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:45:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:19:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>W3C Resets Passwords After Security Breach</title>
@@ -15,6 +15,33 @@
       <pubDate>Wed, 23 Dec 2026 18:33:14 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Linux Kernel Tegra Subsystems Vulnerabilities Patched</title>
+      <link>https://secubuzz.com/news/linux-kernel-tegra-subsystems-vulnerabilities-patc-9be90cf0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-tegra-subsystems-vulnerabilities-patc-9be90cf0</guid>
+      <description><![CDATA[Multiple Linux kernel subsystems, including NVIDIA Tegra drivers, were found vulnerable to potential exploitation via memory corruption. The flaws could allow attackers to compromise affected systems across multiple architectures, but no active exploitation was reported. Ubuntu recommends installing the latest kernel update to mitigate the risks and ensure system integrity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:09:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9922-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux Kernel CVE-2022-49349, CVE-2025-39743, CVE-2026-68121 Patched</title>
+      <link>https://secubuzz.com/news/linux-kernel-cve-2022-49349-cve-2025-39743-cve-202-44f1f380</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-cve-2022-49349-cve-2025-39743-cve-202-44f1f380</guid>
+      <description><![CDATA[Ubuntu identified three kernel CVEs-CVE-2022-49349, CVE-2025-39743, and CVE-2026-68121-affecting network drivers and ext4/JFS file systems. These flaws could enable attackers to compromise systems via malformed network packets or file system operations, though no active exploitation was reported. Ubuntu advises applying the latest kernel update to address the vulnerabilities and prevent potential compromise.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:08:03 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9921-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Linux Kernel CVE-2022-49349, CVE-2026-139281, CVE-2026-68121, CVE-2026-99362 Patched</title>
+      <link>https://secubuzz.com/news/linux-kernel-cve-2022-49349-cve-2026-139281-cve-20-380ce70e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-cve-2022-49349-cve-2026-139281-cve-20-380ce70e</guid>
+      <description><![CDATA[Ubuntu disclosed four kernel CVEs-CVE-2022-49349, CVE-2026-139281, CVE-2026-68121, and CVE-2026-99362-impacting network drivers, ext4, NFS, and IPv6 subsystems. The vulnerabilities could allow attackers to compromise systems through malformed network traffic or file system operations, but no active exploitation was observed. Ubuntu recommends installing the latest kernel update to mitigate the risks and secure affected subsystems.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:07:49 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9920-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>DigiCert, Barnes &amp; Noble Scripts Compromised, Card Data Stolen</title>
@@ -33,6 +60,15 @@
       <pubDate>Wed, 23 Dec 2026 17:22:49 GMT</pubDate>
       <source url="https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/">Cyber Security News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SyncPress Campaign Targets WordPress Admins and Users</title>
+      <link>https://secubuzz.com/news/syncpress-campaign-targets-wordpress-admins-and-us-35f20644</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/syncpress-campaign-targets-wordpress-admins-and-us-35f20644</guid>
+      <description><![CDATA[SyncPress merges credential-stealing malware, ClickFix phishing, and payment-skimming modules to target WordPress admins, visitors, and shoppers. Attackers harvest admin credentials, inject malicious scripts into dashboards, and hijack payment flows, exploiting WordPress’s default trust model and weak two-factor enforcement. Users should enforce strong passwords, enable two-factor authentication, and apply core and plugin updates to mitigate credential theft and script injection.]]></description>
+      <pubDate>Wed, 23 Dec 2026 17:05:31 GMT</pubDate>
+      <source url="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords</title>
@@ -152,12 +188,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Grafana Patches Critical SQL Expression RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/grafana-patches-critical-sql-expression-rce-vulner-08d9570f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/grafana-patches-critical-sql-expression-rce-vulner-08d9570f</guid>
+      <description><![CDATA[Grafana Labs patched a critical flaw that allowed arbitrary code execution via SQL expressions by users with Viewer role or unauthenticated visitors. The flaw could crash the Grafana process and grant attackers persistence on the host, exposing dashboards to high-risk exploitation. Grafana released an update; administrators should apply the patch or limit Viewer access to mitigate the vulnerability.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:43:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>PHP Group security advisory (AV26-1299)</title>
       <link>https://secubuzz.com/news/php-group-security-advisory-av26-1299-5697f09e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/php-group-security-advisory-av26-1299-5697f09e</guid>
       <description><![CDATA[Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:40:47 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HPE iLO Authentication Bypass Vulnerability Fixed</title>
+      <link>https://secubuzz.com/news/hpe-ilo-authentication-bypass-vulnerability-fixed-090ba713</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hpe-ilo-authentication-bypass-vulnerability-fixed-090ba713</guid>
+      <description><![CDATA[HPE identified an authentication bypass flaw in Integrated Lights-Out versions up to 1.25.02, 1.79, and 3.22, allowing attackers to gain unauthorized IPMI access. The vulnerability could enable attackers to execute privileged commands on affected systems, potentially compromising management interfaces, though no active exploitation was reported. HPE recommends applying the latest iLO firmware update or disabling IPMI to mitigate the risk.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:30:27 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 09:34:17 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/">BleepingComputer</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Crédit Mutuel Arkéa Breached via IT Provider, €220M Theft</title>
-      <link>https://secubuzz.com/news/cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19</guid>
-      <description><![CDATA[Hackers breached Crédit Mutuel Arkéa by compromising an external IT services provider, enabling unauthorized fund transfers. The attack leveraged the provider’s privileged access to initiate internal payment processes, diverting roughly €220 million in early November and exposing customer account data. Regulators and the bank’s security team are investigating the provider’s controls while tightening third-party access policies and deploying enhanced monitoring.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:25:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ServiceNow Zero-Day Sandbox Escape Urgently Patched</title>
-      <link>https://secubuzz.com/news/servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4</guid>
-      <description><![CDATA[A sandbox escape flaw in ServiceNow instances enabled remote, unauthenticated attackers to execute arbitrary code. The zero-day flaw permits unauthenticated code execution, exposing enterprise data; the exploit is active in the wild. CISA urges immediate patching; ServiceNow has released an out-of-band update that addresses the flaw, and security teams should apply it without delay.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:22:29 GMT</pubDate>
-      <source url="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Voya Financial Breach Exposes Thousands of Advisor Credentials and Personal Data</title>
-      <link>https://secubuzz.com/news/voya-financial-breach-exposes-thousands-of-advisor-745124f3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/voya-financial-breach-exposes-thousands-of-advisor-745124f3</guid>
-      <description><![CDATA[Voya Financial suffered a breach that compromised the portals of thousands of financial advisors, exposing their credentials and sensitive personal data. Attackers accessed internal systems, exfiltrated data including Social Security numbers, likely using phishing or credential-stuffing to gain entry. Voya patched portal systems, notified affected advisors, and is conducting a forensic investigation while cooperating with regulators to mitigate identity-theft risks.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:15:10 GMT</pubDate>
-      <source url="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>DeepMind Adds AI Oversight for Agent Actions</title>
-      <link>https://secubuzz.com/news/deepmind-adds-ai-oversight-for-agent-actions-f796f5ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deepmind-adds-ai-oversight-for-agent-actions-f796f5ad</guid>
-      <description><![CDATA[Google DeepMind released an AI oversight agent that reviews autonomous agent actions before execution, targeting Gemini and Antigravity’s Auto mode. The agent blends predefined security policies, environmental checks, and AI reasoning to block prompt injection attacks and unauthorized operations. The rollout is underway; security teams should monitor integration guidance and assess the agent’s policy framework for their AI deployments.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:06:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI-Powered ARTEX Becomes Credential Theft Assembly Line</title>
-      <link>https://secubuzz.com/news/ai-powered-artex-becomes-credential-theft-assembly-65c72293</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-artex-becomes-credential-theft-assembly-65c72293</guid>
-      <description><![CDATA[Operators employed the AI-powered ARTEX framework to automate credential harvesting, treating collection as a production line. The system monitored task counts, hourly findings, and credential volume, while dynamically scaling worker capacity across virtual environments, enabling efficient large-scale credential accumulation. Security teams should monitor for ARTEX activity, block its command-and-control endpoints, and enforce strict credential hygiene and multi-factor authentication.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:49:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/artex-credential-theft/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Defendant Pleads Guilty to Laundering $3 Million Crypto</title>
-      <link>https://secubuzz.com/news/defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c</guid>
-      <description><![CDATA[A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge DeFi heist, one of the largest cryptocurrency thefts. The defendant admitted transferring the illicit funds through multiple exchanges and mixers to obscure their origin. Law enforcement has seized assets and is pursuing further restitution.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:30:49 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
