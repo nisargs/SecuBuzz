@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "scam-leader-extradited-to-u-s-from-japan-5886b596",
+    "title": "Scam Leader Extradited to U.S. from Japan",
+    "summary": "A Chinese national suspected of leading a Southeast Asian scam operation, Su Yuanmiao, was extradited from Japan to the United States for prosecution. The move underscores cross-border collaboration to target organized cyber-fraud networks. Law enforcement agencies should continue to pursue extradition agreements and strengthen intelligence sharing to disrupt similar schemes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+    "publishedAt": "2026-12-23T15:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scam-leader-extradited-to-u-s-from-japan",
+      "article-5886b596",
+      "5886b596",
+      "scam-leader-extradited-to-u-s-from-japan-6a365a"
+    ]
+  },
+  {
+    "slug": "infratrust-warns-of-exploited-network-device-flaws-3b223fd4",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "publishedAt": "2026-12-23T15:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "infratrust-warns-of-exploited-network-device-flaws",
+      "article-3b223fd4",
+      "3b223fd4",
+      "infratrust-warns-of-exploited-network-device-flaws-166a1f",
+      "infratrust-warns-of-exploited-network-device-flaws-ai-powere"
+    ]
+  },
+  {
     "slug": "hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330",
     "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
     "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
@@ -30,6 +67,61 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "iphone-data-theft-via-news-site-exploit-traps-931844e3",
+    "title": "iPhone Data Theft via News Site Exploit Traps",
+    "summary": "Hackers embed exploit delivery code in legitimate news sites to target vulnerable iPhones before user interaction. The code exploits a zero-day iOS flaw to exfiltrate device data, with the attack vector being a malicious script injected into the page. Apple released a patch in the latest iOS update; users should install it and site owners must remove the malicious code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/steal-data-from-iphones/",
+    "publishedAt": "2026-12-23T14:27:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iphone-data-theft-via-news-site-exploit-traps",
+      "article-931844e3",
+      "931844e3",
+      "iphone-data-theft-via-news-site-exploit-traps-1bc0d9"
+    ]
+  },
+  {
+    "slug": "sony-issues-playstation-account-security-alert-aft-97167254",
+    "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
+    "summary": "Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/playstation-account-security-alert/",
+    "publishedAt": "2026-12-23T14:12:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sony-issues-playstation-account-security-alert-aft",
+      "article-97167254",
+      "97167254",
+      "sony-issues-playstation-account-security-alert-aft-4e5d55",
+      "sony-issues-playstation-account-security-alert-after-reporte"
+    ]
+  },
+  {
+    "slug": "itch-io-data-breach-exposes-early-user-accounts-acb551c4",
+    "title": "itch.io Data Breach Exposes Early User Accounts",
+    "summary": "The indie game marketplace itch.io confirmed a data breach that exposed account information for users registered before April 2015. Hackers accessed the older server hosting the site’s source code, compromising credentials and potentially enabling further exploitation of the platform. itch.io has notified affected users and is investigating the incident; affected accounts should reset passwords and monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "publishedAt": "2026-12-23T13:54:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "itch-io-data-breach-exposes-early-user-accounts",
+      "article-acb551c4",
+      "acb551c4",
+      "itch-io-data-breach-exposes-early-user-accounts-6eb2ac"
+    ]
+  },
+  {
     "slug": "ai-assisted-campaign-targets-aerospace-and-defense-df4d404e",
     "title": "AI-Assisted Campaign Targets Aerospace and Defense",
     "summary": "An AI-assisted threat campaign targeted over 130 aerospace and defense organizations across the United States and Europe, including component suppliers, weapons manufacturers, and policy institutions. Attackers used automated reconnaissance and credential-guessing tools to compromise privileged accounts via known software vulnerabilities and social engineering. Teams should enforce MFA, patch exposed services promptly, and monitor for lateral movement.",
@@ -45,6 +137,25 @@ export const news: NewsBrief[] = [
       "article-df4d404e",
       "df4d404e",
       "ai-assisted-campaign-targets-aerospace-and-defense-464ebd"
+    ]
+  },
+  {
+    "slug": "teamviewer-clients-vulnerable-across-multiple-vers-f5f185df",
+    "title": "TeamViewer Clients Vulnerable Across Multiple Versions",
+    "summary": "The Canadian Centre for Cyber Security advisory AV26-1297 flags TeamViewer Full Client and Host on Linux and Windows as vulnerable before 15.85.6, 15.64.14, and earlier releases. The flaws let attackers gain elevated privileges and execute arbitrary code on affected systems, threatening remote support. Users should upgrade to the latest TeamViewer releases or apply vendor patches promptly to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+    "publishedAt": "2026-12-23T12:58:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teamviewer-clients-vulnerable-across-multiple-vers",
+      "article-f5f185df",
+      "f5f185df",
+      "teamviewer-clients-vulnerable-across-multiple-vers-64a44c",
+      "teamviewer-clients-vulnerable-across-multiple-versions"
     ]
   },
   {
@@ -9152,117 +9263,6 @@ export const news: NewsBrief[] = [
       "article-95f1f80d",
       "95f1f80d",
       "red-enterprise-linux-8-8-gdm-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-security-update-for-rhel-8-6-9ce7ce35",
-    "title": "Red Hat Issues gdm Security Update for RHEL 8.6",
-    "summary": "Red Hat released a gdm update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119825",
-    "publishedAt": "2026-12-21T01:30:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-security-update-for-rhel-8-6",
-      "article-9ce7ce35",
-      "9ce7ce35",
-      "red-hat-issues-gdm-security-update-for-rhel-8-6-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-security-update-for-rhel-9-2-385d2454",
-    "title": "Red Hat Issues gdm Security Update for RHEL 9.2",
-    "summary": "Red Hat released a gdm update for RHEL 9.2 Update Services for SAP Solutions, addressing security issues in the GDM component. The advisory rates the update as Important, with CVSS base scores linked to each referenced CVE. Apply the gdm update promptly and review the advisory for detailed CVE information.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119827",
-    "publishedAt": "2026-12-21T01:29:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-security-update-for-rhel-9-2",
-      "article-385d2454",
-      "385d2454",
-      "red-hat-issues-gdm-security-update-for-rhel-9-2-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-libreswan-update-for-rhel-54a238ff",
-    "title": "Red Hat Issues Moderate Libreswan Update for RHEL 9",
-    "summary": "Red Hat released a moderate update for libreswan on RHEL 9, addressing CVE-linked vulnerabilities in the Fast Datapath component. The flaw involves improper packet parsing that could lead to denial of service or privilege escalation, with CVSS scores up to 7.5. Apply the latest libreswan package via yum to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119818",
-    "publishedAt": "2026-12-21T00:11:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-libreswan-update-for-rhel",
-      "article-54a238ff",
-      "54a238ff",
-      "red-hat-issues-moderate-libreswan-update-for-rhel-2ef2ba",
-      "red-hat-issues-moderate-libreswan-update-for-rhel-9"
-    ]
-  },
-  {
-    "slug": "greynoise-adds-unlimited-alerts-across-all-plans-6381e09d",
-    "title": "GreyNoise Adds Unlimited Alerts Across All Plans",
-    "summary": "GreyNoise has expanded its alerting capabilities to include unlimited scheduled alerts on every plan and a redesigned alerts experience. The update enables users to monitor every CVE, IP range, and tag of interest without tier restrictions, improving threat visibility. Customers should enable the new alerting features in the GreyNoise console and review alert configurations for optimal coverage.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GreyNoise Labs",
-    "sourceUrl": "https://www.greynoise.io/blog/scheduled-and-real-time-alerts",
-    "publishedAt": "2026-12-21T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "greynoise-adds-unlimited-alerts-across-all-plans",
-      "article-6381e09d",
-      "6381e09d",
-      "greynoise-adds-unlimited-alerts-across-all-plans-3c2a60"
-    ]
-  },
-  {
-    "slug": "anthropic-unveils-rattle-rust-like-language-for-ai-1e56a274",
-    "title": "Anthropic Unveils Rattle, Rust-like Language for AI Code",
-    "summary": "Anthropic released Rattle, a Rust-like language enabling formal verification of AI-generated code down to x86. Rattle includes a proof assistant and formal x86 model, but authors warn it is a research preview unsuitable for deployment. Developers should treat Rattle as research, avoid production use, and rely on proven languages for secure deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-    "publishedAt": "2026-12-20T23:12:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-unveils-rattle-rust-like-language-for-ai",
-      "article-1e56a274",
-      "1e56a274",
-      "anthropic-unveils-rattle-rust-like-language-for-ai-ef6098",
-      "anthropic-unveils-rattle-rust-like-language-for-ai-code"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-updated-hawtio-4-4-2-container-im-4781ab47",
-    "title": "Red Hat Releases Updated HawtIO 4.4.2 Container Images",
-    "summary": "Red Hat released updated container images for HawtIO 4.4.2, the Red Hat build of Apache Camel 4, to fix a security issue. The update resolves a vulnerability that could allow remote code execution via malformed configuration files, with no public exploit reported. Users should pull the new images, redeploy, and verify their orchestration platform uses the latest container tags.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119602",
-    "publishedAt": "2026-12-20T19:44:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-updated-hawtio-4-4-2-container-im",
-      "article-4781ab47",
-      "4781ab47",
-      "red-hat-releases-updated-hawtio-4-4-2-container-im-2ef2b3",
-      "red-hat-releases-updated-hawtio-4-4-2-container-images"
     ]
   }
 ];

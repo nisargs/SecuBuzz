@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:45:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scam Leader Extradited to U.S. from Japan</title>
+      <link>https://secubuzz.com/news/scam-leader-extradited-to-u-s-from-japan-5886b596</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scam-leader-extradited-to-u-s-from-japan-5886b596</guid>
+      <description><![CDATA[A Chinese national suspected of leading a Southeast Asian scam operation, Su Yuanmiao, was extradited from Japan to the United States for prosecution. The move underscores cross-border collaboration to target organized cyber-fraud networks. Law enforcement agencies should continue to pursue extradition agreements and strengthen intelligence sharing to disrupt similar schemes.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:20:00 GMT</pubDate>
+      <source url="https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
+      <link>https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</guid>
+      <description><![CDATA[Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:00:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Hackers test bank accounts after cyberattack on French accounting software firm</title>
       <link>https://secubuzz.com/news/hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330</link>
@@ -17,6 +35,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>iPhone Data Theft via News Site Exploit Traps</title>
+      <link>https://secubuzz.com/news/iphone-data-theft-via-news-site-exploit-traps-931844e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iphone-data-theft-via-news-site-exploit-traps-931844e3</guid>
+      <description><![CDATA[Hackers embed exploit delivery code in legitimate news sites to target vulnerable iPhones before user interaction. The code exploits a zero-day iOS flaw to exfiltrate device data, with the attack vector being a malicious script injected into the page. Apple released a patch in the latest iOS update; users should install it and site owners must remove the malicious code.]]></description>
+      <pubDate>Wed, 23 Dec 2026 14:27:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/steal-data-from-iphones/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers</title>
+      <link>https://secubuzz.com/news/sony-issues-playstation-account-security-alert-aft-97167254</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sony-issues-playstation-account-security-alert-aft-97167254</guid>
+      <description><![CDATA[Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email.]]></description>
+      <pubDate>Wed, 23 Dec 2026 14:12:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/playstation-account-security-alert/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>itch.io Data Breach Exposes Early User Accounts</title>
+      <link>https://secubuzz.com/news/itch-io-data-breach-exposes-early-user-accounts-acb551c4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/itch-io-data-breach-exposes-early-user-accounts-acb551c4</guid>
+      <description><![CDATA[The indie game marketplace itch.io confirmed a data breach that exposed account information for users registered before April 2015. Hackers accessed the older server hosting the site’s source code, compromising credentials and potentially enabling further exploitation of the platform. itch.io has notified affected users and is investigating the incident; affected accounts should reset passwords and monitor for suspicious activity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 13:54:39 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>AI-Assisted Campaign Targets Aerospace and Defense</title>
       <link>https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</guid>
@@ -24,6 +69,15 @@
       <pubDate>Wed, 23 Dec 2026 13:49:52 GMT</pubDate>
       <source url="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>TeamViewer Clients Vulnerable Across Multiple Versions</title>
+      <link>https://secubuzz.com/news/teamviewer-clients-vulnerable-across-multiple-vers-f5f185df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-clients-vulnerable-across-multiple-vers-f5f185df</guid>
+      <description><![CDATA[The Canadian Centre for Cyber Security advisory AV26-1297 flags TeamViewer Full Client and Host on Linux and Windows as vulnerable before 15.85.6, 15.64.14, and earlier releases. The flaws let attackers gain elevated privileges and execute arbitrary code on affected systems, threatening remote support. Users should upgrade to the latest TeamViewer releases or apply vendor patches promptly to mitigate the risk.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:58:44 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[A recent Apricorn survey found that 60% of U.S. organizations experienced incomplete data recovery after backup restoration. The findings suggest that backup integrity verification and versioned storage are often neglected, increasing data loss risk. Security teams should routinely test full restores, enforce immutable backup policies, and monitor restoration success to mitigate recovery gaps.]]></description>
       <pubDate>Wed, 23 Dec 2026 05:00:01 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic Scanner Reports 85,000 OSS Issues</title>
-      <link>https://secubuzz.com/news/anthropic-scanner-reports-85-000-oss-issues-ef2b6b67</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-scanner-reports-85-000-oss-issues-ef2b6b67</guid>
-      <description><![CDATA[Anthropic’s AI-powered OSS scanner submitted 85,077 vulnerability reports to maintainers of 594 open-source projects by December 15, 2026. Maintainers addressed 21,337 of those findings, roughly a quarter, while the remainder were advisory suggestions to harden code. The scan demonstrates the value of automated analysis for identifying potential weaknesses, but the findings are not independently verified vulnerabilities.]]></description>
-      <pubDate>Wed, 23 Dec 2026 04:22:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/anthropic-oss-scanner-flags/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes &amp; Noble</title>
-      <link>https://secubuzz.com/news/quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb</guid>
-      <description><![CDATA[Hackers linked to QuickFetch skimming campaign targeted DigiCert, Gap, Lowe’s, and Barnes & Noble in December 2026. Sansec discovered malicious code in DigiCert’s shopping cart and a tampered Barnes & Noble vendor script designed to steal card details. Security teams should remove the injected code, patch affected scripts, and monitor transaction logs for anomalous activity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 03:58:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/quickfetch-payment-card-attacks/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Storm-3429 Exploits Ivanti Credentials for Microsoft Graph Access</title>
-      <link>https://secubuzz.com/news/storm-3429-exploits-ivanti-credentials-for-microso-2ebbaf1c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/storm-3429-exploits-ivanti-credentials-for-microso-2ebbaf1c</guid>
-      <description><![CDATA[Storm-3429 leveraged valid Ivanti integration secrets to authenticate into Microsoft Entra tenants and enumerate mailbox contents via Microsoft Graph. The technique abuses cross-application credential reuse, allowing attackers to bypass tenant-level controls and read mailboxes without additional privileges. Security teams should revoke compromised Ivanti app secrets, enforce least-privilege scopes, and monitor Graph API activity for anomalous mailbox queries.]]></description>
-      <pubDate>Wed, 23 Dec 2026 03:35:12 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Microsoft Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Critical Node.js JSON.parse Vulnerability (CVE-2026-143945) Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/critical-node-js-json-parse-vulnerability-cve-2026-b68b4ece</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-node-js-json-parse-vulnerability-cve-2026-b68b4ece</guid>
-      <description><![CDATA[A critical Node.js JSON.parse flaw (CVE-2026-143945) allows unauthenticated attackers to crash applications and execute code remotely. The vulnerability stems from insufficient input validation during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft recommends applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.]]></description>
-      <pubDate>Wed, 23 Dec 2026 02:43:08 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Microsoft Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>W3C Breached via Critical HTML Validator Vulnerability</title>
-      <link>https://secubuzz.com/news/w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca</guid>
-      <description><![CDATA[An attacker exploited a critical flaw in W3C’s public HTML validator, breaching internal infrastructure and stealing password hashes. The vulnerability enabled unauthenticated remote code execution via crafted HTML, allowing access to sensitive records for about 32 hours. W3C detected the breach, revoked compromised credentials, reset all passwords, and patched the validator to block further attacks.]]></description>
-      <pubDate>Wed, 23 Dec 2026 02:25:23 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/w3c-html-validator-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ISC Stormcast: December 23, 2026 Overview</title>
-      <link>https://secubuzz.com/news/isc-stormcast-december-23-2026-overview-24cd5656</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-december-23-2026-overview-24cd5656</guid>
-      <description><![CDATA[The ISC Stormcast podcast for December 23, 2026 provides a weekly overview of emerging cyber threats, trends, and incident response insights. The episode covers recent ransomware activity, supply chain attacks, and defensive best practices. Listeners can access the full recording and supporting materials via the ISC website for download today.]]></description>
-      <pubDate>Wed, 23 Dec 2026 02:00:02 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33652">SANS Internet Storm Center</source>
       <category>General</category>
     </item>
   </channel>
