@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "shinyhunters-accused-of-ransoming-60-companies-c15e8154",
+    "title": "ShinyHunters Accused of Ransoming 60+ Companies",
+    "summary": "Two French nationals, Adel Zohair El Mainy and Rafael Lenoir, were indicted for hacking over 60 companies under ShinyHunters and founding BreachForums. They extracted data, demanded ransom payments exceeding $6.9 million, and in some cases retained stolen information after victims paid, compromising confidentiality. U.S.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+    "publishedAt": "2026-12-23T09:58:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "shinyhunters-accused-of-ransoming-60-companies",
+      "article-c15e8154",
+      "c15e8154",
+      "shinyhunters-accused-of-ransoming-60-companies-3b224c"
+    ]
+  },
+  {
+    "slug": "cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19",
+    "title": "Crédit Mutuel Arkéa Breached via IT Provider, €220M Theft",
+    "summary": "Hackers breached Crédit Mutuel Arkéa by compromising an external IT services provider, enabling unauthorized fund transfers. The attack leveraged the provider’s privileged access to initiate internal payment processes, diverting roughly €220 million in early November and exposing customer account data. Regulators and the bank’s security team are investigating the provider’s controls while tightening third-party access policies and deploying enhanced monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+    "publishedAt": "2026-12-23T09:25:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cr-dit-mutuel-ark-a-breached-via-it-provider-220m",
+      "article-ed008d19",
+      "ed008d19",
+      "cr-dit-mutuel-ark-a-breached-via-it-provider-220m-4de505",
+      "cr-dit-mutuel-ark-a-breached-via-it-provider-220m-theft"
+    ]
+  },
+  {
     "slug": "servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4",
     "title": "ServiceNow Zero-Day Sandbox Escape Urgently Patched",
     "summary": "A sandbox escape flaw in ServiceNow instances enabled remote, unauthenticated attackers to execute arbitrary code. The zero-day flaw permits unauthenticated code execution, exposing enterprise data; the exploit is active in the wild. CISA urges immediate patching; ServiceNow has released an out-of-band update that addresses the flaw, and security teams should apply it without delay.",
@@ -63,6 +100,25 @@ export const news: NewsBrief[] = [
       "article-f796f5ad",
       "f796f5ad",
       "deepmind-adds-ai-oversight-for-agent-actions-4d1b5f"
+    ]
+  },
+  {
+    "slug": "ai-powered-artex-becomes-credential-theft-assembly-65c72293",
+    "title": "AI-Powered ARTEX Becomes Credential Theft Assembly Line",
+    "summary": "Operators employed the AI-powered ARTEX framework to automate credential harvesting, treating collection as a production line. The system monitored task counts, hourly findings, and credential volume, while dynamically scaling worker capacity across virtual environments, enabling efficient large-scale credential accumulation. Security teams should monitor for ARTEX activity, block its command-and-control endpoints, and enforce strict credential hygiene and multi-factor authentication.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-credential-theft/",
+    "publishedAt": "2026-12-23T08:49:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-artex-becomes-credential-theft-assembly",
+      "article-65c72293",
+      "65c72293",
+      "ai-powered-artex-becomes-credential-theft-assembly-641152",
+      "ai-powered-artex-becomes-credential-theft-assembly-line"
     ]
   },
   {
@@ -230,6 +286,24 @@ export const news: NewsBrief[] = [
       "article-f40ff1db",
       "f40ff1db",
       "red-hat-releases-kernel-update-for-nvidia-rhel-10-2efd86"
+    ]
+  },
+  {
+    "slug": "top-wafs-for-indian-businesses-2027-1ec6f85e",
+    "title": "Top WAFs for Indian Businesses 2027",
+    "summary": "The article ranks web application firewalls for Indian enterprises in 2027, noting rapid digitization, fintech growth, and expanding government services. It highlights regulatory pressure from CERT-In reporting and the DPDP Act, stressing data-residency compliance and cost-effective security for SMBs. The piece advises evaluating vendors on performance, local support, and pricing to align WAF choices with regulatory and operational needs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-in-india/",
+    "publishedAt": "2026-12-23T07:48:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-wafs-for-indian-businesses-2027",
+      "article-1ec6f85e",
+      "1ec6f85e",
+      "top-wafs-for-indian-businesses-2027-254d6c"
     ]
   },
   {
@@ -9172,78 +9246,6 @@ export const news: NewsBrief[] = [
       "article-b2699caa",
       "b2699caa",
       "rhsa-2026-119028-important-php-8-2-security-update-2ef29c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119027-important-php-8-2-security-update-134fd91e",
-    "title": "RHSA-2026:119027: Important: php:8.2 security update",
-    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119027",
-    "publishedAt": "2026-12-19T04:02:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119027-important-php-8-2-security-update",
-      "article-134fd91e",
-      "134fd91e",
-      "rhsa-2026-119027-important-php-8-2-security-update-2ef29c"
-    ]
-  },
-  {
-    "slug": "microsoft-scan-causes-azure-storage-outage-e8168b46",
-    "title": "Microsoft Scan Causes Azure Storage Outage",
-    "summary": "A Microsoft-authorized security scan on December 13-14, 2026 triggered a widespread Azure Storage outage that disrupted virtual machines, databases, and other services across multiple public regions. The defect caused certain storage servers to stop handling requests, leading to cascading failures. Microsoft released a patch and is deploying a firmware upgrade, urging customers to apply the fix promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-    "publishedAt": "2026-12-19T02:49:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-scan-causes-azure-storage-outage",
-      "article-e8168b46",
-      "e8168b46",
-      "microsoft-scan-causes-azure-storage-outage-4a3a2a"
-    ]
-  },
-  {
-    "slug": "new-zealand-issues-household-cyberattack-advisory-3a2acf22",
-    "title": "New Zealand Issues Household Cyberattack Advisory",
-    "summary": "New Zealand’s National Emergency Management Agency issued a household advisory warning of potential cyber disruptions that could interrupt banking, shopping, and communications. The guidance urges residents to stockpile at least three days of food, water, and essential supplies to mitigate service outages. Compliance with the advisory is voluntary, but authorities recommend immediate preparation to reduce impact.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-    "publishedAt": "2026-12-19T02:40:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-zealand-issues-household-cyberattack-advisory",
-      "article-3a2acf22",
-      "3a2acf22",
-      "new-zealand-issues-household-cyberattack-advisory-2db8a2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119021-important-php-security-update-9a11f770",
-    "title": "RHSA-2026:119021: Important: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119021",
-    "publishedAt": "2026-12-19T02:27:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119021-important-php-security-update",
-      "article-9a11f770",
-      "9a11f770",
-      "rhsa-2026-119021-important-php-security-update-2ef29c"
     ]
   }
 ];

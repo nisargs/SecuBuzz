@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:44:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:21:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ShinyHunters Accused of Ransoming 60+ Companies</title>
+      <link>https://secubuzz.com/news/shinyhunters-accused-of-ransoming-60-companies-c15e8154</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/shinyhunters-accused-of-ransoming-60-companies-c15e8154</guid>
+      <description><![CDATA[Two French nationals, Adel Zohair El Mainy and Rafael Lenoir, were indicted for hacking over 60 companies under ShinyHunters and founding BreachForums. They extracted data, demanded ransom payments exceeding $6.9 million, and in some cases retained stolen information after victims paid, compromising confidentiality. U.S.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:58:27 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/">Help Net Security</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Crédit Mutuel Arkéa Breached via IT Provider, €220M Theft</title>
+      <link>https://secubuzz.com/news/cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cr-dit-mutuel-ark-a-breached-via-it-provider-220m-ed008d19</guid>
+      <description><![CDATA[Hackers breached Crédit Mutuel Arkéa by compromising an external IT services provider, enabling unauthorized fund transfers. The attack leveraged the provider’s privileged access to initiate internal payment processes, diverting roughly €220 million in early November and exposing customer account data. Regulators and the bank’s security team are investigating the provider’s controls while tightening third-party access policies and deploying enhanced monitoring.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:25:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>ServiceNow Zero-Day Sandbox Escape Urgently Patched</title>
       <link>https://secubuzz.com/news/servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4</link>
@@ -33,6 +51,15 @@
       <pubDate>Wed, 23 Dec 2026 09:06:57 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>AI-Powered ARTEX Becomes Credential Theft Assembly Line</title>
+      <link>https://secubuzz.com/news/ai-powered-artex-becomes-credential-theft-assembly-65c72293</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-artex-becomes-credential-theft-assembly-65c72293</guid>
+      <description><![CDATA[Operators employed the AI-powered ARTEX framework to automate credential harvesting, treating collection as a production line. The system monitored task counts, hourly findings, and credential volume, while dynamically scaling worker capacity across virtual environments, enabling efficient large-scale credential accumulation. Security teams should monitor for ARTEX activity, block its command-and-control endpoints, and enforce strict credential hygiene and multi-factor authentication.]]></description>
+      <pubDate>Wed, 23 Dec 2026 08:49:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/artex-credential-theft/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Defendant Pleads Guilty to Laundering $3 Million Crypto</title>
@@ -114,6 +141,15 @@
       <pubDate>Wed, 23 Dec 2026 07:59:59 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122069">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Top WAFs for Indian Businesses 2027</title>
+      <link>https://secubuzz.com/news/top-wafs-for-indian-businesses-2027-1ec6f85e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-wafs-for-indian-businesses-2027-1ec6f85e</guid>
+      <description><![CDATA[The article ranks web application firewalls for Indian enterprises in 2027, noting rapid digitization, fintech growth, and expanding government services. It highlights regulatory pressure from CERT-In reporting and the DPDP Act, stressing data-residency compliance and cost-effective security for SMBs. The piece advises evaluating vendors on performance, local support, and pricing to align WAF choices with regulatory and operational needs.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:48:35 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/waf-solutions-in-india/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>WAF Pricing Models Compared for 2027</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.]]></description>
       <pubDate>Tue, 22 Dec 2026 20:03:20 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121649">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Gstreamer1 Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer1-update-6191adb8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-gstreamer1-update-6191adb8</guid>
-      <description><![CDATA[Red Hat released an important security update for gstreamer1 on RHEL 10.2 EUS. The update fixes multiple gstreamer1 vulnerabilities rated Important, though no CVE IDs are disclosed, and addresses potential remote code execution. Apply the gstreamer1 update promptly and confirm the latest package is installed to prevent exploitation and mitigate risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 19:59:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121895">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Webmin Vulnerability Affects Versions ≤2.680</title>
-      <link>https://secubuzz.com/news/webmin-vulnerability-affects-versions-2-680-917b231e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/webmin-vulnerability-affects-versions-2-680-917b231e</guid>
-      <description><![CDATA[A vulnerability in Webmin versions up to 2.680 and Usermin up to 2.580 allows attackers to exploit the software via the web interface. The flaw arises from unspecified input handling errors, potentially enabling remote code execution. Webmin 2.680 and Usermin 2.580 releases address the issue; administrators should apply the updates promptly.]]></description>
-      <pubDate>Tue, 22 Dec 2026 19:38:44 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Dbus Update Fixes Local Privilege Escalation</title>
-      <link>https://secubuzz.com/news/dbus-update-fixes-local-privilege-escalation-067cec27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dbus-update-fixes-local-privilege-escalation-067cec27</guid>
-      <description><![CDATA[Red Hat released a dbus update for RHEL 7 Extended Lifecycle Support, fixing local privilege escalation flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the dbus patch immediately via standard update channels to mitigate the risks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 19:34:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121668">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues dbus Update for RHEL 9.8 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-9-8-eus-aaddde76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-dbus-update-for-rhel-9-8-eus-aaddde76</guid>
-      <description><![CDATA[Red Hat released a dbus update for RHEL 9.8 EUS, fixing a critical flaw that could allow unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.]]></description>
-      <pubDate>Tue, 22 Dec 2026 19:25:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121645">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
