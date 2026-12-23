@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "casio-confirms-yotpo-breach-exposes-1-35m-records-a69a1296",
+    "title": "Casio Confirms Yotpo Breach Exposes 1.35M Records",
+    "summary": "A data breach at Yotpo, a third-party service provider for Casio, exposed customer records. The breach compromised personal data for approximately 1.35 million users, including names, addresses, and purchase histories, but no payment card information was reported. Casio notified affected customers and is working with Yotpo to investigate the incident, while customers are advised to monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "publishedAt": "2026-12-23T20:56:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "casio-confirms-yotpo-breach-exposes-1-35m-records",
+      "article-a69a1296",
+      "a69a1296",
+      "casio-confirms-yotpo-breach-exposes-1-35m-records-323ceb"
+    ]
+  },
+  {
+    "slug": "australian-agencies-suspend-online-services-for-ho-1f4ea472",
+    "title": "Australian Agencies Suspend Online Services for Holiday Security",
+    "summary": "Several Australian agencies temporarily disabled online services during the Christmas and New Year holidays as a cybersecurity precaution. The shutdown aimed to mitigate exploitation of known vulnerabilities in web applications and reduce exposure to phishing and ransomware attacks during holiday traffic. Services are scheduled to resume after the holidays, with agencies implementing monitoring and patch management to maintain operational resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "publishedAt": "2026-12-23T20:19:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australian-agencies-suspend-online-services-for-ho",
+      "article-1f4ea472",
+      "1f4ea472",
+      "australian-agencies-suspend-online-services-for-ho-350753",
+      "australian-agencies-suspend-online-services-for-holiday-secu"
+    ]
+  },
+  {
     "slug": "tepd-disaggregation-enhances-multimodal-llm-scalin-e76f2fc8",
     "title": "TEPD Disaggregation Enhances Multimodal LLM Scaling",
     "summary": "The Cloudflare Security team introduced TEPD disaggregation, separating the tokenizer and vision encoder to improve routing efficiency for open-weight multimodal large language models. This approach addresses the bottleneck of standard prefill-decode disaggregation, enabling higher throughput and lower latency in production deployments. The technique demonstrates scalable architecture for multimodal inference, offering a blueprint for future LLM service optimization.",
@@ -45,6 +82,27 @@ export const news: NewsBrief[] = [
       "article-b2bb61da",
       "b2bb61da",
       "omaha-city-ransomware-extortion-confirmed-7865f6"
+    ]
+  },
+  {
+    "slug": "linux-kernel-xilinx-vulnerabilities-exploit-hyperv-0cea9391",
+    "title": "Linux Kernel Xilinx Vulnerabilities Exploit Hypervisor Privileges",
+    "summary": "A Linux kernel flaw in Xilinx drivers lets a local hypervisor attacker bypass AMD Reverse Map Table checks, potentially corrupting SEV-SNP guest memory. The update also fixes an Arm TLB race that permits a local attacker to write after permission revocation, enabling privilege escalation (CVE-2025-10263).",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9905-1",
+    "publishedAt": "2026-12-23T19:55:16.000Z",
+    "cves": [
+      "CVE-2025-10263"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-xilinx-vulnerabilities-exploit-hyperv",
+      "article-0cea9391",
+      "0cea9391",
+      "linux-kernel-xilinx-vulnerabilities-exploit-hyperv-7e0ad5",
+      "linux-kernel-xilinx-vulnerabilities-exploit-hypervisor-privi"
     ]
   },
   {
@@ -208,6 +266,32 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "azure-linux-kernel-vulnerabilities-threaten-networ-ed5fa818",
+    "title": "Azure Linux Kernel Vulnerabilities Threaten Network and Filesystems",
+    "summary": "Azure Linux kernel flaws let a local attacker compromise critical network, JFS, NFS, OCFS2, and IPv6 subsystems. The CVEs (CVE-2025-39743, CVE-2026-100081, CVE-2026-139281, CVE-2026-68121, CVE-2026-74350, CVE-2026-99362) expose authentication bypasses and privilege escalation, though no active exploitation is known. Apply the latest kernel patches to mitigate the vulnerabilities and prevent potential privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9919-1",
+    "publishedAt": "2026-12-23T18:07:07.000Z",
+    "cves": [
+      "CVE-2025-39743",
+      "CVE-2026-100081",
+      "CVE-2026-139281",
+      "CVE-2026-68121",
+      "CVE-2026-74350",
+      "CVE-2026-99362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-linux-kernel-vulnerabilities-threaten-networ",
+      "article-ed5fa818",
+      "ed5fa818",
+      "azure-linux-kernel-vulnerabilities-threaten-networ-7e0a51",
+      "azure-linux-kernel-vulnerabilities-threaten-network-and-file"
+    ]
+  },
+  {
     "slug": "digicert-barnes-noble-scripts-compromised-card-dat-77ada855",
     "title": "DigiCert, Barnes & Noble Scripts Compromised, Card Data Stolen",
     "summary": "Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.",
@@ -356,6 +440,33 @@ export const news: NewsBrief[] = [
       "c46e2d76",
       "red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-2efd8d",
       "red-hat-releases-kpatch-patch-4-18-0-553-109-1-update"
+    ]
+  },
+  {
+    "slug": "ubuntu-kernel-patch-addresses-ax-25-use-after-free-25b2d8fe",
+    "title": "Ubuntu Kernel Patch Addresses AX.25 Use-After-Free Vulnerabilities",
+    "summary": "Ubuntu released a kernel update to fix use-after-free flaws in the AX.25 amateur radio protocol and other subsystems, exposing local attackers to potential denial-of-service. The patch addresses CVE-2022-1205, CVE-2025-38604, CVE-2025-38697, CVE-2026-100081, CVE-2026-139281, CVE-2026-68121, and CVE-2026-99362, none currently exploited. Apply the kernel update immediately; no workaround exists, and disabling AX.25 is not advised.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9915-1",
+    "publishedAt": "2026-12-23T16:10:37.000Z",
+    "cves": [
+      "CVE-2022-1205",
+      "CVE-2025-38604",
+      "CVE-2025-38697",
+      "CVE-2026-100081",
+      "CVE-2026-139281",
+      "CVE-2026-68121",
+      "CVE-2026-99362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-kernel-patch-addresses-ax-25-use-after-free",
+      "article-25b2d8fe",
+      "25b2d8fe",
+      "ubuntu-kernel-patch-addresses-ax-25-use-after-free-7e0a60",
+      "ubuntu-kernel-patch-addresses-ax-25-use-after-free-vulnerabi"
     ]
   },
   {
@@ -9231,97 +9342,6 @@ export const news: NewsBrief[] = [
       "article-dc3c4b30",
       "dc3c4b30",
       "red-hat-issues-openssl-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-postgresql-security-update-0a960fdd",
-    "title": "Red Hat Releases PostgreSQL Security Update",
-    "summary": "A security update for PostgreSQL on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions addresses multiple vulnerabilities. The update, rated Important by Red Hat Product Security, contains fixes for unspecified flaws that could allow unauthorized database access or privilege escalation, though no public exploit is reported.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119876",
-    "publishedAt": "2026-12-21T06:22:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-postgresql-security-update",
-      "article-0a960fdd",
-      "0a960fdd",
-      "red-hat-releases-postgresql-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-grub2-security-update-for-rhel9-3596a13f",
-    "title": "Red Hat Releases Grub2 Security Update for RHEL9",
-    "summary": "Red Hat released a security update for grub2 on RHEL9, fixing a bootloader flaw that could enable privilege escalation during startup. The advisory rates the issue as Important and lists CVSS base scores for each vulnerability, though no CVE IDs appear. Systems should install the updated grub2 package via yum/dnf and reboot to apply the patch.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119879",
-    "publishedAt": "2026-12-21T06:19:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-grub2-security-update-for-rhel9",
-      "article-3596a13f",
-      "3596a13f",
-      "red-hat-releases-grub2-security-update-for-rhel9-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-security-update-for-postgresql-od-a20ec601",
-    "title": "Red Hat Releases Security Update for PostgreSQL-ODBC",
-    "summary": "Red Hat releases a security update for the postgresql-odbc driver affecting Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses one or more vulnerabilities rated as Important, with CVSS base scores linked via the CVE references. Security teams should apply the patch immediately and verify driver functionality to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119889",
-    "publishedAt": "2026-12-21T06:17:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-security-update-for-postgresql-od",
-      "article-a20ec601",
-      "a20ec601",
-      "red-hat-releases-security-update-for-postgresql-od-2ef2bb",
-      "red-hat-releases-security-update-for-postgresql-odbc"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-postgresql-odbc-security-patch-18afd804",
-    "title": "Red Hat Issues PostgreSQL-ODBC Security Patch",
-    "summary": "Red Hat released a security update for the postgresql-odbc driver on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution via malformed ODBC strings. The update addresses several CVE-linked flaws, each rated with a CVSS base score, though no active exploitation has been reported.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119888",
-    "publishedAt": "2026-12-21T06:12:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-postgresql-odbc-security-patch",
-      "article-18afd804",
-      "18afd804",
-      "red-hat-issues-postgresql-odbc-security-patch-2ef2bb"
-    ]
-  },
-  {
-    "slug": "gpuscope-reveals-cross-tab-gpu-side-channel-leak-7d6efb3d",
-    "title": "GPUScope Reveals Cross-Tab GPU Side-Channel Leak",
-    "summary": "Researchers unveiled GPUScope, a JavaScript side-channel that lets a page deduce other tabs’ content by monitoring shared GPU activity. The attack leverages cross-tab GPU resource sharing, allowing identification of visited sites or videos without elevated privileges. Google, Mozilla, and Apple acknowledged the issue and are prioritizing other fixes, but users should update browsers and consider disabling GPU acceleration.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
-    "publishedAt": "2026-12-21T06:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gpuscope-reveals-cross-tab-gpu-side-channel-leak",
-      "article-7d6efb3d",
-      "7d6efb3d",
-      "gpuscope-reveals-cross-tab-gpu-side-channel-leak-929924"
     ]
   }
 ];
