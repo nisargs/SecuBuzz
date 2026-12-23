@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "financial-services-waf-power-rankings-2027-81e86019",
+    "title": "Financial Services WAF Power Rankings 2027",
+    "summary": "The 2027 WAF power rankings assess firewalls for banks, mobile banking, card-payment flows, trading front ends, and open-banking interfaces. These applications expose money and personal data to public view, attracting criminals and regulatory scrutiny, making robust WAF protection essential. The rankings evaluate WAFs against OWASP threat categories, guiding institutions to choose solutions that mitigate common web vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-for-financial-services/",
+    "publishedAt": "2026-12-23T07:31:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "financial-services-waf-power-rankings-2027",
+      "article-81e86019",
+      "81e86019",
+      "financial-services-waf-power-rankings-2027-3a89e0"
+    ]
+  },
+  {
+    "slug": "top-10-healthcare-wafs-ranked-for-2027-5bcd0333",
+    "title": "Top 10 Healthcare WAFs Ranked for 2027",
+    "summary": "A 2027 ranking lists the leading web application firewall solutions for healthcare portals, telehealth, and API services. The article outlines how these WAFs mitigate OWASP Top 10 threats, bot-driven account abuse, and API attacks, emphasizing the need to protect protected health information. Security teams should evaluate the listed WAFs for compliance, performance, and integration with existing healthcare infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-healthcare/",
+    "publishedAt": "2026-12-23T07:27:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-healthcare-wafs-ranked-for-2027",
+      "article-5bcd0333",
+      "5bcd0333",
+      "top-10-healthcare-wafs-ranked-for-2027-14c7bd"
+    ]
+  },
+  {
+    "slug": "demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d",
+    "title": "Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365",
+    "summary": "Demon Cookies phishing emails masqueraded as Adobe Sign, attaching a PDF and Outlook invite that led users to a fake sign-in page. The subject “e-Sign Delivered” and dual attachments routed to the same malicious site, enabling credential theft while bypassing MFA. Microsoft advises verifying sign-in URLs, enforcing MFA, and reporting suspicious emails; admins should deploy filtering and training to mitigate.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-365/",
+    "publishedAt": "2026-12-23T07:17:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "demon-cookies-phishing-kit-bypasses-mfa-for-micros",
+      "article-4e51912d",
+      "4e51912d",
+      "demon-cookies-phishing-kit-bypasses-mfa-for-micros-660bab",
+      "demon-cookies-phishing-kit-bypasses-mfa-for-microsoft-365"
+    ]
+  },
+  {
+    "slug": "handling-confidential-data-pasted-into-chatbots-d54e5210",
+    "title": "Handling Confidential Data Pasted into Chatbots",
+    "summary": "An interview with IO CEO Chris Newton-Smith outlines steps for investigating employees who paste confidential data into unapproved AI chatbots. The discussion stresses starting with internal records to trace data exposure, noting vendors provide limited visibility, and recommends specific questions and terminology to avoid. Security teams should limit unapproved AI tool use and monitor data flows to prevent accidental disclosure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+    "publishedAt": "2026-12-23T07:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "handling-confidential-data-pasted-into-chatbots",
+      "article-d54e5210",
+      "d54e5210",
+      "handling-confidential-data-pasted-into-chatbots-aa111e"
+    ]
+  },
+  {
+    "slug": "trellix-hx-flaws-linked-to-zero-day-exploits-d5f832c3",
+    "title": "Trellix HX Flaws Linked to Zero-Day Exploits",
+    "summary": "Three Trellix HX appliance vulnerabilities were patched, but the extent of exploitation remains uncertain. The flaws, classified as critical, were linked to zero-day attacks, indicating potential remote code execution or privilege escalation, though no confirmed in-the-wild exploitation was reported. Trellix released patches for all affected HX appliances; security teams should verify installation and monitor for anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "publishedAt": "2026-12-23T06:47:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trellix-hx-flaws-linked-to-zero-day-exploits",
+      "article-d5f832c3",
+      "d5f832c3",
+      "trellix-hx-flaws-linked-to-zero-day-exploits-6f1a2b"
+    ]
+  },
+  {
+    "slug": "ghosts-open-source-user-simulation-for-cyber-range-cfd154b0",
+    "title": "GHOSTS: Open-Source User Simulation for Cyber Ranges",
+    "summary": "Carnegie Mellon’s Software Engineering Institute released GHOSTS, a free, open-source framework that populates a cyber range with simulated users. The fake users perform typical office tasks, browse the web, and connect to remote machines, creating realistic human activity for training. Security teams can use GHOSTS to enhance cyber range realism, test detection, and study attacker-defender interactions without real staff.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+    "publishedAt": "2026-12-23T06:30:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghosts-open-source-user-simulation-for-cyber-range",
+      "article-cfd154b0",
+      "cfd154b0",
+      "ghosts-open-source-user-simulation-for-cyber-range-72705e",
+      "ghosts-open-source-user-simulation-for-cyber-ranges"
+    ]
+  },
+  {
     "slug": "90-day-plan-to-secure-enterprise-ai-systems-eea5493a",
     "title": "90-Day Plan to Secure Enterprise AI Systems",
     "summary": "Ben Pietrabella of AI-Z Group outlines a 90-day plan to secure enterprise AI, covering chat assistants, coding assistants, and AI agents. The plan targets shadow AI, data leakage, prompt injection, and AI agents, stressing risks from unregulated public tools and weak data-retention. Teams should restrict public tools, enforce data-retention policies, and monitor AI activity to reduce exposure.",
@@ -178,6 +288,24 @@ export const news: NewsBrief[] = [
       "42b4dbca",
       "w3c-breached-via-critical-html-validator-vulnerabi-8b77d8",
       "w3c-breached-via-critical-html-validator-vulnerability"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-december-23-2026-overview-24cd5656",
+    "title": "ISC Stormcast: December 23, 2026 Overview",
+    "summary": "The ISC Stormcast podcast for December 23, 2026 provides a weekly overview of emerging cyber threats, trends, and incident response insights. The episode covers recent ransomware activity, supply chain attacks, and defensive best practices. Listeners can access the full recording and supporting materials via the ISC website for download today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33652",
+    "publishedAt": "2026-12-23T02:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-december-23-2026-overview",
+      "article-24cd5656",
+      "24cd5656",
+      "isc-stormcast-december-23-2026-overview-57dd85"
     ]
   },
   {
@@ -365,6 +493,24 @@ export const news: NewsBrief[] = [
       "37df9e5f",
       "hackers-breach-dicker-data-microsoft-csp-environme-476dad",
       "hackers-breach-dicker-data-microsoft-csp-environments"
+    ]
+  },
+  {
+    "slug": "windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94",
+    "title": "Windows Server 2028 Adds krbdsvc Kerberos Service",
+    "summary": "Windows Server 2028 introduces krbdsvc, a new Kerberos service account that enables global Kerberos SPN support. An analyst enabled the feature, forged a ticket, and demonstrated potential misuse vectors and monitoring indicators. Administrators should review krbdsvc configuration, monitor ticket issuance, and apply least-privilege controls to mitigate abuse, and enforce strict SPN assignment policies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+    "publishedAt": "2026-12-22T21:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-server-2028-adds-krbdsvc-kerberos-service",
+      "article-3ced5d94",
+      "3ced5d94",
+      "windows-server-2028-adds-krbdsvc-kerberos-service-58d5c8"
     ]
   },
   {
@@ -916,25 +1062,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308",
-    "title": "Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365",
-    "summary": "Researchers uncovered Demon Cookies, an adversary-in-the-middle phishing kit that bypasses MFA to compromise Microsoft 365 accounts. The kit intercepts authentication flows, captures credentials, and injects malicious payloads, granting attackers persistent access without MFA alerts. Security teams should enforce conditional access, monitor anomalous sign-ins, and deploy MFA-exclusion mitigations; Microsoft recommends applying the latest updates and enabling secure score.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "publishedAt": "2026-12-22T17:31:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "demon-cookies-phishing-kit-bypasses-mfa-for-micros",
-      "article-b7cb0308",
-      "b7cb0308",
-      "demon-cookies-phishing-kit-bypasses-mfa-for-micros-19d707",
-      "demon-cookies-phishing-kit-bypasses-mfa-for-microsoft-365"
-    ]
-  },
-  {
     "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
     "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
     "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
@@ -1153,6 +1280,47 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155257-scroll-authorization-flaw-4fe32f45",
+    "title": "Chrome CVE-2026-155257: Scroll Authorization Flaw",
+    "summary": "Chrome CVE-2026-155257 exposes an incorrect authorization check in the scroll component of Google Chrome. The flaw allows privileged actions to be performed without proper authentication, but no public exploit or CVSS score is disclosed, limiting its immediate risk. Microsoft Edge, built on Chromium, incorporates the same fix; users should update to the latest browser version to mitigate the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155257"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155257-scroll-authorization-flaw",
+      "article-4fe32f45",
+      "4fe32f45",
+      "chrome-cve-2026-155257-scroll-authorization-flaw-1fb21e"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155256-animation-ui-misrepresentat-7ae7fae9",
+    "title": "Chrome CVE-2026-155256: Animation UI Misrepresentation",
+    "summary": "Chrome CVE-2026-155256 reveals a UI misrepresentation flaw in the animation subsystem of Google Chrome. The vulnerability causes visual inconsistencies that could mislead users, but it does not provide a direct attack vector or exploit, and no CVSS score is provided. Microsoft Edge inherits the same fix; updating to the latest Chromium-based release resolves the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155256"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155256-animation-ui-misrepresentat",
+      "article-7ae7fae9",
+      "7ae7fae9",
+      "chrome-cve-2026-155256-animation-ui-misrepresentat-1fb21e",
+      "chrome-cve-2026-155256-animation-ui-misrepresentation"
     ]
   },
   {
@@ -2897,6 +3065,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "attack-surface-management-explained-af8a59c6",
+    "title": "Attack Surface Management Explained",
+    "summary": "Attack surface management (ASM) is a proactive approach to continuously identify and mitigate exposed attack vectors across an organization’s digital footprint. ASM tools map assets, detect changes, and prioritize risks, enabling security teams to focus on high-impact vulnerabilities before exploitation. Implementing ASM requires integration with asset discovery, vulnerability scanning, and threat intelligence feeds to maintain an up-to-date attack surface map.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
+    "publishedAt": "2026-12-22T09:51:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attack-surface-management-explained",
+      "article-af8a59c6",
+      "af8a59c6",
+      "attack-surface-management-explained-72a239"
+    ]
+  },
+  {
     "slug": "error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62",
     "title": "Error.pm Regex Exploit Causes CPU Denial of Service",
     "summary": "A flaw in Perl's Error.pm module lets attackers craft exception messages that trigger an inefficient regular expression, exhausting CPU resources. The regex inefficiency can cause applications using Error to consume excessive CPU, leading to denial of service when exception messages are influenced. Users should update to the latest Error.pm release or apply the vendor patch to mitigate the denial-of-service risk.",
@@ -3208,6 +3394,27 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chrome-filesystem-out-of-bounds-read-cve-2026-1419-af3ea170",
+    "title": "Chrome FileSystem Out-of-Bounds Read CVE-2026-141906",
+    "summary": "Chromium’s FileSystem component contains an out-of-bounds read flaw, CVE-2026-141906, that lets attackers read arbitrary memory during file operations in Google Chrome. The vulnerability stems from missing bounds checks on file metadata, enabling information disclosure but not remote code execution. Google released a patch in Chrome 120.0.6281.0; users should update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
+    "publishedAt": "2026-12-22T08:30:02.000Z",
+    "cves": [
+      "CVE-2026-141906"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-filesystem-out-of-bounds-read-cve-2026-1419",
+      "article-af3ea170",
+      "af3ea170",
+      "chrome-filesystem-out-of-bounds-read-cve-2026-1419-1fc1ed",
+      "chrome-filesystem-out-of-bounds-read-cve-2026-141906"
     ]
   },
   {
@@ -9061,235 +9268,6 @@ export const news: NewsBrief[] = [
       "b4d89bde",
       "rhsa-2026-115812-critical-openshift-container-plat-2ef0e9",
       "rhsa-2026-115812-critical-openshift-container-platform-4-18-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-116565-critical-openshift-container-plat-752b6bca",
-    "title": "RHSA-2026:116565: Critical: OpenShift Container Platform 4.17.62 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.17.62 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.17. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116565",
-    "publishedAt": "2026-12-18T21:03:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-116565-critical-openshift-container-plat",
-      "article-752b6bca",
-      "752b6bca",
-      "rhsa-2026-116565-critical-openshift-container-plat-2ef153",
-      "rhsa-2026-116565-critical-openshift-container-platform-4-17-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115935-critical-openshift-container-plat-654228a2",
-    "title": "RHSA-2026:115935: Critical: OpenShift Container Platform 4.16.79 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.16.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115935",
-    "publishedAt": "2026-12-18T21:03:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115935-critical-openshift-container-plat",
-      "article-654228a2",
-      "654228a2",
-      "rhsa-2026-115935-critical-openshift-container-plat-2ef0ed",
-      "rhsa-2026-115935-critical-openshift-container-platform-4-16-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-1f102a28",
-    "title": "RHSA-2026:118888: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118888",
-    "publishedAt": "2026-12-18T21:01:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570",
-      "article-1f102a28",
-      "1f102a28",
-      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-2ef247",
-      "rhsa-2026-118888-critical-kpatch-patch-5-14-0-570-116-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-baabe6d3",
-    "title": "RHSA-2026:118892: Critical: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
-    "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118892",
-    "publishedAt": "2026-12-18T21:01:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211",
-      "article-baabe6d3",
-      "baabe6d3",
-      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-2ef247",
-      "rhsa-2026-118892-critical-kpatch-patch-6-12-0-211-16-1-kpatc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-00fb1bfd",
-    "title": "RHSA-2026:118889: Critical: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118889",
-    "publishedAt": "2026-12-18T20:58:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687",
-      "article-00fb1bfd",
-      "00fb1bfd",
-      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-2ef247",
-      "rhsa-2026-118889-critical-kpatch-patch-5-14-0-687-10-1-kpatc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118859-important-php-security-update-08bf1de0",
-    "title": "RHSA-2026:118859: Important: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118859",
-    "publishedAt": "2026-12-18T20:52:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118859-important-php-security-update",
-      "article-08bf1de0",
-      "08bf1de0",
-      "rhsa-2026-118859-important-php-security-update-2ef247"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-6c77a715",
-    "title": "RHSA-2026:118887: Critical: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118887",
-    "publishedAt": "2026-12-18T20:51:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427",
-      "article-6c77a715",
-      "6c77a715",
-      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-2ef247",
-      "rhsa-2026-118887-critical-kpatch-patch-5-14-0-427-100-1-kpat"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-058fd2ca",
-    "title": "RHSA-2026:118886: Critical: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118886",
-    "publishedAt": "2026-12-18T20:46:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284",
-      "article-058fd2ca",
-      "058fd2ca",
-      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-2ef247",
-      "rhsa-2026-118886-critical-kpatch-patch-5-14-0-284-148-1-kpat"
-    ]
-  },
-  {
-    "slug": "chromeos-update-addresses-multiple-high-severity-c-22e730c1",
-    "title": "ChromeOS Update Addresses Multiple High-Severity CVEs",
-    "summary": "Google ChromeOS stable channel received an OS update to version 16868.42.0, delivering browser 158.0.8127.138 and patching multiple high-severity vulnerabilities. The update addresses CVE-2026-155246 (missing WebUI authorization), CVE-2026-153148, CVE-2026-153097, CVE-2026-153178, and other use-after-free flaws, mitigating potential remote code execution risks. Administrators should apply the stable channel update immediately; no additional workarounds are required beyond installing the latest OS image.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
-    "publishedAt": "2026-12-18T20:33:17.542Z",
-    "cves": [
-      "CVE-2026-155246",
-      "CVE-2026-153148",
-      "CVE-2026-153097",
-      "CVE-2026-153178"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-update-addresses-multiple-high-severity-c",
-      "article-22e730c1",
-      "22e730c1",
-      "chromeos-update-addresses-multiple-high-severity-c-4cd69e",
-      "chromeos-update-addresses-multiple-high-severity-cves"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118858-important-php8-4-security-update-175942f5",
-    "title": "RHSA-2026:118858: Important: php8.4 security update",
-    "summary": "An update for php8.4 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118858",
-    "publishedAt": "2026-12-18T20:29:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118858-important-php8-4-security-update",
-      "article-175942f5",
-      "175942f5",
-      "rhsa-2026-118858-important-php8-4-security-update-2ef247"
-    ]
-  },
-  {
-    "slug": "polish-energy-firms-hit-by-cyberattacks-d1de5ffb",
-    "title": "Polish Energy Firms Hit by Cyberattacks",
-    "summary": "Polish energy companies Orlen and Tauron experienced cyberattacks that disrupted gas station sales operations and may have compromised internal data. Attackers leveraged phishing and credential theft to gain access to corporate networks, causing temporary shutdowns of point-of-sale systems. Both firms are conducting forensic investigations and have applied security patches to restore full functionality and protect customer transactions.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "publishedAt": "2026-12-18T20:12:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-energy-firms-hit-by-cyberattacks",
-      "article-d1de5ffb",
-      "d1de5ffb",
-      "polish-energy-firms-hit-by-cyberattacks-487faf"
-    ]
-  },
-  {
-    "slug": "cisos-accelerate-post-quantum-migration-ceac80c6",
-    "title": "CISOs Accelerate Post-Quantum Migration",
-    "summary": "Security leaders are speeding up post-quantum cryptography migration plans amid warnings of cryptographic weaknesses. The shift addresses potential quantum-era vulnerabilities in current asymmetric algorithms, which could enable attackers to break encryption if quantum computers mature. CISOs must balance rapid deployment with operational stability, adopting hybrid schemes and phased rollouts to mitigate disruption.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-    "publishedAt": "2026-12-18T20:11:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisos-accelerate-post-quantum-migration",
-      "article-ceac80c6",
-      "ceac80c6",
-      "cisos-accelerate-post-quantum-migration-2e5f1e"
     ]
   }
 ];

@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:32:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:45:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Financial Services WAF Power Rankings 2027</title>
+      <link>https://secubuzz.com/news/financial-services-waf-power-rankings-2027-81e86019</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/financial-services-waf-power-rankings-2027-81e86019</guid>
+      <description><![CDATA[The 2027 WAF power rankings assess firewalls for banks, mobile banking, card-payment flows, trading front ends, and open-banking interfaces. These applications expose money and personal data to public view, attracting criminals and regulatory scrutiny, making robust WAF protection essential. The rankings evaluate WAFs against OWASP threat categories, guiding institutions to choose solutions that mitigate common web vulnerabilities.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:31:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/waf-for-financial-services/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top 10 Healthcare WAFs Ranked for 2027</title>
+      <link>https://secubuzz.com/news/top-10-healthcare-wafs-ranked-for-2027-5bcd0333</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-healthcare-wafs-ranked-for-2027-5bcd0333</guid>
+      <description><![CDATA[A 2027 ranking lists the leading web application firewall solutions for healthcare portals, telehealth, and API services. The article outlines how these WAFs mitigate OWASP Top 10 threats, bot-driven account abuse, and API attacks, emphasizing the need to protect protected health information. Security teams should evaluate the listed WAFs for compliance, performance, and integration with existing healthcare infrastructure.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:27:01 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/waf-solutions-for-healthcare/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365</title>
+      <link>https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d</guid>
+      <description><![CDATA[Demon Cookies phishing emails masqueraded as Adobe Sign, attaching a PDF and Outlook invite that led users to a fake sign-in page. The subject “e-Sign Delivered” and dual attachments routed to the same malicious site, enabling credential theft while bypassing MFA. Microsoft advises verifying sign-in URLs, enforcing MFA, and reporting suspicious emails; admins should deploy filtering and training to mitigate.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:17:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-365/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Handling Confidential Data Pasted into Chatbots</title>
+      <link>https://secubuzz.com/news/handling-confidential-data-pasted-into-chatbots-d54e5210</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/handling-confidential-data-pasted-into-chatbots-d54e5210</guid>
+      <description><![CDATA[An interview with IO CEO Chris Newton-Smith outlines steps for investigating employees who paste confidential data into unapproved AI chatbots. The discussion stresses starting with internal records to trace data exposure, noting vendors provide limited visibility, and recommends specific questions and terminology to avoid. Security teams should limit unapproved AI tool use and monitor data flows to prevent accidental disclosure.]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:00:10 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Trellix HX Flaws Linked to Zero-Day Exploits</title>
+      <link>https://secubuzz.com/news/trellix-hx-flaws-linked-to-zero-day-exploits-d5f832c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trellix-hx-flaws-linked-to-zero-day-exploits-d5f832c3</guid>
+      <description><![CDATA[Three Trellix HX appliance vulnerabilities were patched, but the extent of exploitation remains uncertain. The flaws, classified as critical, were linked to zero-day attacks, indicating potential remote code execution or privilege escalation, though no confirmed in-the-wild exploitation was reported. Trellix released patches for all affected HX appliances; security teams should verify installation and monitor for anomalous activity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:47:22 GMT</pubDate>
+      <source url="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GHOSTS: Open-Source User Simulation for Cyber Ranges</title>
+      <link>https://secubuzz.com/news/ghosts-open-source-user-simulation-for-cyber-range-cfd154b0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ghosts-open-source-user-simulation-for-cyber-range-cfd154b0</guid>
+      <description><![CDATA[Carnegie Mellon’s Software Engineering Institute released GHOSTS, a free, open-source framework that populates a cyber range with simulated users. The fake users perform typical office tasks, browse the web, and connect to remote machines, creating realistic human activity for training. Security teams can use GHOSTS to enhance cyber range realism, test detection, and study attacker-defender interactions without real staff.]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:30:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>90-Day Plan to Secure Enterprise AI Systems</title>
       <link>https://secubuzz.com/news/90-day-plan-to-secure-enterprise-ai-systems-eea5493a</link>
@@ -87,6 +141,15 @@
       <pubDate>Wed, 23 Dec 2026 02:25:23 GMT</pubDate>
       <source url="https://cybersecuritynews.com/w3c-html-validator-breach/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>ISC Stormcast: December 23, 2026 Overview</title>
+      <link>https://secubuzz.com/news/isc-stormcast-december-23-2026-overview-24cd5656</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-december-23-2026-overview-24cd5656</guid>
+      <description><![CDATA[The ISC Stormcast podcast for December 23, 2026 provides a weekly overview of emerging cyber threats, trends, and incident response insights. The episode covers recent ransomware activity, supply chain attacks, and defensive best practices. Listeners can access the full recording and supporting materials via the ISC website for download today.]]></description>
+      <pubDate>Wed, 23 Dec 2026 02:00:02 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33652">SANS Internet Storm Center</source>
+      <category>General</category>
     </item>
     <item>
       <title>Nodejs:26 Update Addresses Security Flaws on RHEL9</title>
@@ -177,6 +240,15 @@
       <pubDate>Tue, 22 Dec 2026 21:25:12 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Windows Server 2028 Adds krbdsvc Kerberos Service</title>
+      <link>https://secubuzz.com/news/windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94</guid>
+      <description><![CDATA[Windows Server 2028 introduces krbdsvc, a new Kerberos service account that enables global Kerberos SPN support. An analyst enabled the feature, forged a ticket, and demonstrated potential misuse vectors and monitoring indicators. Administrators should review krbdsvc configuration, monitor ticket issuance, and apply least-privilege controls to mitigate abuse, and enforce strict SPN assignment policies.]]></description>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/global-kerberos-spn-krbdsvc">Huntress</source>
+      <category>General</category>
     </item>
     <item>
       <title>Cloudflare Launches Autonomous WAF to Detect Pattern Attacks</title>
@@ -384,78 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 18:01:26 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121681">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases macOS 27.4 Beta 1 v2</title>
-      <link>https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</guid>
-      <description><![CDATA[Apple released macOS 27.4 beta 1 v2 (26D5036l), offering new features and performance improvements. The beta includes updates to system libraries, security modules, and user interface components, but no critical vulnerabilities are reported. Users should install the beta through the official Apple Developer portal and monitor release notes for subsequent latest patches.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261222d/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Unveils iOS 27.4 Beta 1</title>
-      <link>https://secubuzz.com/news/apple-unveils-ios-27-4-beta-1-5a18f89c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-unveils-ios-27-4-beta-1-5a18f89c</guid>
-      <description><![CDATA[Apple released iOS 27.4 beta 1 version 2 (24D5036l) as part of its ongoing beta program. The update contains unspecified changes and improvements, with release notes available for download. Beta testers should install the build to evaluate new functionality and report any issues to Apple.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261222f/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases iPadOS 27.4 Beta 1</title>
-      <link>https://secubuzz.com/news/apple-releases-ipados-27-4-beta-1-b16ff20a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-27-4-beta-1-b16ff20a</guid>
-      <description><![CDATA[Apple released iPadOS 27.4 beta 1 version 2 (24D5036l) as part of its beta testing cycle, preparing for the next upcoming release in the next. The build includes unspecified changes and enhancements, with release notes available for download. Users should install the beta to evaluate new features and report any issues to Apple.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261222e/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Shadow-Utils Privilege Escalation Fix</title>
-      <link>https://secubuzz.com/news/shadow-utils-privilege-escalation-fix-dd1bbc99</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/shadow-utils-privilege-escalation-fix-dd1bbc99</guid>
-      <description><![CDATA[Red Hat released an important security update for shadow-utils on RHEL 8, addressing privilege escalation flaws. The advisory references multiple CVEs with CVSS scores, but no specific identifiers are listed; the flaws involve improper handling of user-supplied data during authentication. Users should apply the latest shadow-utils update via yum or dnf to mitigate the risk; no workarounds are currently recommended.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:45:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121604">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>W3C Breach via HTML Validator Flaw</title>
-      <link>https://secubuzz.com/news/w3c-breach-via-html-validator-flaw-d8a728e9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/w3c-breach-via-html-validator-flaw-d8a728e9</guid>
-      <description><![CDATA[An attacker exploited a critical flaw in the W3C HTML validator, gaining network access and moving through internal systems. The intruder copied hashed account passwords and accessed other internal data, leading W3C to reset all passwords. W3C issued a security advisory and urges immediate patching of the validator flaw and enhanced monitoring.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:42:41 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>UK Labour Party Data Accessed in Cyber Incident</title>
-      <link>https://secubuzz.com/news/uk-labour-party-data-accessed-in-cyber-incident-22cc1521</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-labour-party-data-accessed-in-cyber-incident-22cc1521</guid>
-      <description><![CDATA[The UK Labour Party confirmed that personal data of members and supporters was accessed during a cyber incident. The breach involved unspecified personal information, with no evidence of data exfiltration or credential theft reported. Labour should conduct a forensic investigation, notify affected individuals, and strengthen security controls to prevent recurrence.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:39:00 GMT</pubDate>
-      <source url="https://therecord.media/uk-labor-party-data-breach">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Vercel Warns of 10,000 Malicious AI Coding Skills</title>
-      <link>https://secubuzz.com/news/vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458</guid>
-      <description><![CDATA[Vercel warned that roughly 10,000 malicious AI coding skills on skills.sh lured developers into malware harvesting Windows passwords and crypto wallets. The LeaderboardCoup campaign pushed fake add-ons to the directory’s Hot and Trending lists, boosting download rates. Developers should avoid unknown AI skills, verify source authenticity, and apply security patches to prevent credential theft.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:31:22 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/malicious-ai-coding-skills/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365</title>
-      <link>https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-b7cb0308</guid>
-      <description><![CDATA[Researchers uncovered Demon Cookies, an adversary-in-the-middle phishing kit that bypasses MFA to compromise Microsoft 365 accounts. The kit intercepts authentication flows, captures credentials, and injects malicious payloads, granting attackers persistent access without MFA alerts. Security teams should enforce conditional access, monitor anomalous sign-ins, and deploy MFA-exclusion mitigations; Microsoft recommends applying the latest updates and enabling secure score.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:31:20 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
