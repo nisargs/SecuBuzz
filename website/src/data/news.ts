@@ -11,6 +11,136 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-proposes-funding-for-ai-driven-biology-r-9867a866",
+    "title": "Anthropic Proposes Funding for AI-Driven Biology Research",
+    "summary": "Anthropic announced a proposal to fund biology research, claiming its AI models have identified potential breakthroughs in biological concepts, mechanisms, and technologies. The essay argues that AI can uncover hypotheses from public datasets, but stresses that biological validation requires human experimentation. The initiative seeks to bridge the gap between computational predictions and laboratory testing, accelerating discovery in the life sciences.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+    "publishedAt": "2026-12-23T12:01:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-proposes-funding-for-ai-driven-biology-r",
+      "article-9867a866",
+      "9867a866",
+      "anthropic-proposes-funding-for-ai-driven-biology-r-72df80",
+      "anthropic-proposes-funding-for-ai-driven-biology-research"
+    ]
+  },
+  {
+    "slug": "dns-security-flaws-let-hackers-make-fake-website-a-57334380",
+    "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+    "summary": "A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/dns-security-flaws/",
+    "publishedAt": "2026-12-23T11:53:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dns-security-flaws-let-hackers-make-fake-website-a",
+      "article-57334380",
+      "57334380",
+      "dns-security-flaws-let-hackers-make-fake-website-a-5444fa",
+      "dns-security-flaws-let-hackers-make-fake-website-addresses-l"
+    ]
+  },
+  {
+    "slug": "helpdesk-verification-must-be-mutual-to-prevent-so-a9c83e85",
+    "title": "Helpdesk Verification Must Be Mutual to Prevent Social Engineering",
+    "summary": "The article warns that helpdesk verification must be mutual, citing a Teams message from an external IT Service Desk requesting Quick Assist for a mailbox fix. Such requests exploit time pressure and social engineering, exposing employees to credential theft or malware. Teams should enforce two-factor authentication, verify requester identity, and limit remote access to approved channels.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "publishedAt": "2026-12-23T11:43:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "helpdesk-verification-must-be-mutual-to-prevent-so",
+      "article-a9c83e85",
+      "a9c83e85",
+      "helpdesk-verification-must-be-mutual-to-prevent-so-48b011",
+      "helpdesk-verification-must-be-mutual-to-prevent-social-engin"
+    ]
+  },
+  {
+    "slug": "darksword-exploit-targets-iphone-credentials-on-ne-d59fe98d",
+    "title": "DarkSword Exploit Targets iPhone Credentials on News Sites",
+    "summary": "Hackers deployed DarkSword on nine news sites, including Khaleej Times, to target iPhone users. The chain exploits a zero-day iOS flaw to exfiltrate passwords, text messages, and crypto wallet data, with active exploitation observed. Vendors must patch affected iOS components and advise users to update, while security teams should monitor for credential theft indicators.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "publishedAt": "2026-12-23T11:41:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "darksword-exploit-targets-iphone-credentials-on-ne",
+      "article-d59fe98d",
+      "d59fe98d",
+      "darksword-exploit-targets-iphone-credentials-on-ne-45cfac",
+      "darksword-exploit-targets-iphone-credentials-on-news-sites"
+    ]
+  },
+  {
+    "slug": "openwrt-router-root-access-flaw-fixed-a86945cc",
+    "title": "OpenWrt Router Root Access Flaw Fixed",
+    "summary": "A critical flaw in OpenWrt routers let attackers gain root access via the web management interface without authentication, targeting local network devices. The vulnerability requires only reachability to the router’s HTTP/HTTPS service, enabling full control and arbitrary code execution without credentials. OpenWrt released patch 25.12.7; administrators should upgrade immediately, disable remote management if unused, and monitor for unauthorized access.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openwrt-router-vulnerability/",
+    "publishedAt": "2026-12-23T11:17:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openwrt-router-root-access-flaw-fixed",
+      "article-a86945cc",
+      "a86945cc",
+      "openwrt-router-root-access-flaw-fixed-59b26e"
+    ]
+  },
+  {
+    "slug": "russian-operator-hijacks-game-sites-for-malware-cff53a83",
+    "title": "Russian Operator Hijacks Game Sites for Malware",
+    "summary": "A Russian-speaking operator hijacked download links on five gaming and software sites, redirecting users from familiar buttons to Windows malware payloads. The campaign exploited user trust, delivering malware without credentials and enabling widespread infection through simple click-through. Security teams should verify download sources, enforce content-security policies, and monitor anomalous traffic to these sites.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/game-download-sites/",
+    "publishedAt": "2026-12-23T10:56:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-operator-hijacks-game-sites-for-malware",
+      "article-cff53a83",
+      "cff53a83",
+      "russian-operator-hijacks-game-sites-for-malware-79900b"
+    ]
+  },
+  {
+    "slug": "scylla-cloud-breach-via-revoked-credential-reuse-7c35b8d7",
+    "title": "Scylla Cloud Breach via Revoked Credential Reuse",
+    "summary": "An attacker re-entered Scylla Cloud on Saturday by reusing stolen credentials that ScyllaDB had already revoked from its Jenkins build server. The credential service continued to accept the revoked tokens, exposing the cloud database to unauthorized access and potential data exposure. ScyllaDB has issued a patch to enforce immediate revocation and recommends updating credential policies and monitoring for anomalous logins.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "publishedAt": "2026-12-23T10:00:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scylla-cloud-breach-via-revoked-credential-reuse",
+      "article-7c35b8d7",
+      "7c35b8d7",
+      "scylla-cloud-breach-via-revoked-credential-reuse-6aa73d"
+    ]
+  },
+  {
     "slug": "shinyhunters-accused-of-ransoming-60-companies-c15e8154",
     "title": "ShinyHunters Accused of Ransoming 60+ Companies",
     "summary": "Two French nationals, Adel Zohair El Mainy and Rafael Lenoir, were indicted for hacking over 60 companies under ShinyHunters and founding BreachForums. They extracted data, demanded ransom payments exceeding $6.9 million, and in some cases retained stolen information after victims paid, compromising confidentiality. U.S.",
@@ -85,21 +215,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "voya-exposes-thousands-of-advisors-personal-data-364bbcbc",
-    "title": "Voya Exposes Thousands of Advisors' Personal Data",
-    "summary": "Voya Financial disclosed that attackers accessed two internal portals in October and exfiltrated personal data of financial advisors. The breach compromised sensitive information, including Social Security numbers, exposing advisors to identity theft risks; no specific vulnerability was cited. Voya has notified affected individuals and is cooperating with regulators; customers should monitor credit reports and consider identity protection services.",
+    "slug": "voya-financial-breach-exposes-thousands-of-advisor-745124f3",
+    "title": "Voya Financial Breach Exposes Thousands of Advisor Credentials and Personal Data",
+    "summary": "Voya Financial suffered a breach that compromised the portals of thousands of financial advisors, exposing their credentials and sensitive personal data. Attackers accessed internal systems, exfiltrated data including Social Security numbers, likely using phishing or credential-stuffing to gain entry. Voya patched portal systems, notified affected advisors, and is conducting a forensic investigation while cooperating with regulators to mitigate identity-theft risks.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "SecurityWeek",
     "sourceUrl": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
     "publishedAt": "2026-12-23T09:15:10.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+      }
+    ],
     "aliases": [
-      "voya-exposes-thousands-of-advisors-personal-data",
-      "article-364bbcbc",
-      "364bbcbc",
-      "voya-exposes-thousands-of-advisors-personal-data-7f711d"
+      "voya-financial-breach-exposes-thousands-of-advisor",
+      "article-745124f3",
+      "745124f3",
+      "voya-financial-breach-exposes-thousands-of-advisor-7f711d",
+      "voya-financial-breach-exposes-thousands-of-advisor-credentia"
     ]
   },
   {
@@ -9111,141 +9247,6 @@ export const news: NewsBrief[] = [
       "2e088dd9",
       "threat-actors-post-fake-github-fixes-to-push-malwa-61b98e",
       "threat-actors-post-fake-github-fixes-to-push-malware-in-open"
-    ]
-  },
-  {
-    "slug": "konami-style-online-service-breach-exposes-over-2-3b081843",
-    "title": "Konami Style Online Service Breach Exposes Over 2.2 Million Accounts",
-    "summary": "Konami's Konami Style online service suffered a data breach that exposed the account information of more than 2.2 million users. The attackers accessed the Konami Style database, retrieving usernames, passwords, emails, device identifiers, and legacy records dating back to 2003. Konami urged affected users to change passwords immediately, enabled multi-factor authentication, and is monitoring accounts for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "publishedAt": "2026-12-19T15:17:34.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
-      }
-    ],
-    "aliases": [
-      "konami-style-online-service-breach-exposes-over-2",
-      "article-3b081843",
-      "3b081843",
-      "konami-style-online-service-breach-exposes-over-2-5e9b59",
-      "konami-style-online-service-breach-exposes-over-2-2-million-"
-    ]
-  },
-  {
-    "slug": "russian-hacker-jailed-in-us-for-sector16-operation-9f58befe",
-    "title": "Russian Hacker Jailed in US for Sector16 Operations",
-    "summary": "Artem Revenskii, a member of Russian government-sponsored Sector16, was arrested in the United States for attacks on industrial control and SCADA systems. Sector16 used credential theft and remote code execution to compromise critical infrastructure, but no large-scale data breach was reported. U.S. authorities charged Revenskii, highlighting the importance of monitoring supply-chain and industrial control system security.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-    "publishedAt": "2026-12-19T12:24:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-hacker-jailed-in-us-for-sector16-operation",
-      "article-9f58befe",
-      "9f58befe",
-      "russian-hacker-jailed-in-us-for-sector16-operation-2de2e2",
-      "russian-hacker-jailed-in-us-for-sector16-operations"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119053-important-php-7-4-security-update-8aeb78a5",
-    "title": "RHSA-2026:119053: Important: php:7.4 security update",
-    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119053",
-    "publishedAt": "2026-12-19T08:56:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119053-important-php-7-4-security-update",
-      "article-8aeb78a5",
-      "8aeb78a5",
-      "rhsa-2026-119053-important-php-7-4-security-update-2ef29d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119052-important-php-8-3-security-update-c5f166ed",
-    "title": "RHSA-2026:119052: Important: php:8.3 security update",
-    "summary": "An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119052",
-    "publishedAt": "2026-12-19T08:11:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119052-important-php-8-3-security-update",
-      "article-c5f166ed",
-      "c5f166ed",
-      "rhsa-2026-119052-important-php-8-3-security-update-2ef29d"
-    ]
-  },
-  {
-    "slug": "google-finds-new-way-to-trigger-critical-linux-ker-3ac42a82",
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "publishedAt": "2026-12-19T07:23:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-finds-new-way-to-trigger-critical-linux-ker",
-      "article-3ac42a82",
-      "3ac42a82",
-      "google-finds-new-way-to-trigger-critical-linux-ker-540051",
-      "google-finds-new-way-to-trigger-critical-linux-kernel-flaw-w"
-    ]
-  },
-  {
-    "slug": "five-fake-meta-muse-apps-on-apple-s-app-store-hija-61bb95ae",
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "publishedAt": "2026-12-19T06:57:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "five-fake-meta-muse-apps-on-apple-s-app-store-hija",
-      "article-61bb95ae",
-      "61bb95ae",
-      "five-fake-meta-muse-apps-on-apple-s-app-store-hija-21ff5c",
-      "five-fake-meta-muse-apps-on-apple-s-app-store-hijack-faceboo"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119046-important-php-8-2-security-update-b9587d3a",
-    "title": "RHSA-2026:119046: Important: php:8.2 security update",
-    "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119046",
-    "publishedAt": "2026-12-19T06:46:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119046-important-php-8-2-security-update",
-      "article-b9587d3a",
-      "b9587d3a",
-      "rhsa-2026-119046-important-php-8-2-security-update-2ef29d"
     ]
   }
 ];

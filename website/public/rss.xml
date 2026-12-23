@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:43:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:44:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Proposes Funding for AI-Driven Biology Research</title>
+      <link>https://secubuzz.com/news/anthropic-proposes-funding-for-ai-driven-biology-r-9867a866</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-proposes-funding-for-ai-driven-biology-r-9867a866</guid>
+      <description><![CDATA[Anthropic announced a proposal to fund biology research, claiming its AI models have identified potential breakthroughs in biological concepts, mechanisms, and technologies. The essay argues that AI can uncover hypotheses from public datasets, but stresses that biological validation requires human experimentation. The initiative seeks to bridge the gap between computational predictions and laboratory testing, accelerating discovery in the life sciences.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate</title>
+      <link>https://secubuzz.com/news/dns-security-flaws-let-hackers-make-fake-website-a-57334380</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dns-security-flaws-let-hackers-make-fake-website-a-57334380</guid>
+      <description><![CDATA[A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated.]]></description>
+      <pubDate>Wed, 23 Dec 2026 11:53:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/dns-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Helpdesk Verification Must Be Mutual to Prevent Social Engineering</title>
+      <link>https://secubuzz.com/news/helpdesk-verification-must-be-mutual-to-prevent-so-a9c83e85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/helpdesk-verification-must-be-mutual-to-prevent-so-a9c83e85</guid>
+      <description><![CDATA[The article warns that helpdesk verification must be mutual, citing a Teams message from an external IT Service Desk requesting Quick Assist for a mailbox fix. Such requests exploit time pressure and social engineering, exposing employees to credential theft or malware. Teams should enforce two-factor authentication, verify requester identity, and limit remote access to approved channels.]]></description>
+      <pubDate>Wed, 23 Dec 2026 11:43:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>DarkSword Exploit Targets iPhone Credentials on News Sites</title>
+      <link>https://secubuzz.com/news/darksword-exploit-targets-iphone-credentials-on-ne-d59fe98d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/darksword-exploit-targets-iphone-credentials-on-ne-d59fe98d</guid>
+      <description><![CDATA[Hackers deployed DarkSword on nine news sites, including Khaleej Times, to target iPhone users. The chain exploits a zero-day iOS flaw to exfiltrate passwords, text messages, and crypto wallet data, with active exploitation observed. Vendors must patch affected iOS components and advise users to update, while security teams should monitor for credential theft indicators.]]></description>
+      <pubDate>Wed, 23 Dec 2026 11:41:17 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>OpenWrt Router Root Access Flaw Fixed</title>
+      <link>https://secubuzz.com/news/openwrt-router-root-access-flaw-fixed-a86945cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openwrt-router-root-access-flaw-fixed-a86945cc</guid>
+      <description><![CDATA[A critical flaw in OpenWrt routers let attackers gain root access via the web management interface without authentication, targeting local network devices. The vulnerability requires only reachability to the router’s HTTP/HTTPS service, enabling full control and arbitrary code execution without credentials. OpenWrt released patch 25.12.7; administrators should upgrade immediately, disable remote management if unused, and monitor for unauthorized access.]]></description>
+      <pubDate>Wed, 23 Dec 2026 11:17:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openwrt-router-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Russian Operator Hijacks Game Sites for Malware</title>
+      <link>https://secubuzz.com/news/russian-operator-hijacks-game-sites-for-malware-cff53a83</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-operator-hijacks-game-sites-for-malware-cff53a83</guid>
+      <description><![CDATA[A Russian-speaking operator hijacked download links on five gaming and software sites, redirecting users from familiar buttons to Windows malware payloads. The campaign exploited user trust, delivering malware without credentials and enabling widespread infection through simple click-through. Security teams should verify download sources, enforce content-security policies, and monitor anomalous traffic to these sites.]]></description>
+      <pubDate>Wed, 23 Dec 2026 10:56:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/game-download-sites/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Scylla Cloud Breach via Revoked Credential Reuse</title>
+      <link>https://secubuzz.com/news/scylla-cloud-breach-via-revoked-credential-reuse-7c35b8d7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scylla-cloud-breach-via-revoked-credential-reuse-7c35b8d7</guid>
+      <description><![CDATA[An attacker re-entered Scylla Cloud on Saturday by reusing stolen credentials that ScyllaDB had already revoked from its Jenkins build server. The credential service continued to accept the revoked tokens, exposing the cloud database to unauthorized access and potential data exposure. ScyllaDB has issued a patch to enforce immediate revocation and recommends updating credential policies and monitoring for anomalous logins.]]></description>
+      <pubDate>Wed, 23 Dec 2026 10:00:46 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>ShinyHunters Accused of Ransoming 60+ Companies</title>
       <link>https://secubuzz.com/news/shinyhunters-accused-of-ransoming-60-companies-c15e8154</link>
@@ -44,10 +107,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Voya Exposes Thousands of Advisors&apos; Personal Data</title>
-      <link>https://secubuzz.com/news/voya-exposes-thousands-of-advisors-personal-data-364bbcbc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/voya-exposes-thousands-of-advisors-personal-data-364bbcbc</guid>
-      <description><![CDATA[Voya Financial disclosed that attackers accessed two internal portals in October and exfiltrated personal data of financial advisors. The breach compromised sensitive information, including Social Security numbers, exposing advisors to identity theft risks; no specific vulnerability was cited. Voya has notified affected individuals and is cooperating with regulators; customers should monitor credit reports and consider identity protection services.]]></description>
+      <title>Voya Financial Breach Exposes Thousands of Advisor Credentials and Personal Data</title>
+      <link>https://secubuzz.com/news/voya-financial-breach-exposes-thousands-of-advisor-745124f3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/voya-financial-breach-exposes-thousands-of-advisor-745124f3</guid>
+      <description><![CDATA[Voya Financial suffered a breach that compromised the portals of thousands of financial advisors, exposing their credentials and sensitive personal data. Attackers accessed internal systems, exfiltrated data including Social Security numbers, likely using phishing or credential-stuffing to gain entry. Voya patched portal systems, notified affected advisors, and is conducting a forensic investigation while cooperating with regulators to mitigate identity-theft risks.]]></description>
       <pubDate>Wed, 23 Dec 2026 09:15:10 GMT</pubDate>
       <source url="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/">SecurityWeek</source>
       <category>Breach</category>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 22:55:03 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121964">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sompo Exposes 27.6 Million Customer Records</title>
-      <link>https://secubuzz.com/news/sompo-exposes-27-6-million-customer-records-101a1113</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sompo-exposes-27-6-million-customer-records-101a1113</guid>
-      <description><![CDATA[Sompo Japan Insurance disclosed a cybersecurity incident that may have exposed up to 27.57 million customer data records. The breach involved personal information, but no exploitation details or data types were specified in the public statement. Sompo urged affected customers to monitor accounts, change credentials, and report suspicious activity while conducting a full forensic investigation.]]></description>
-      <pubDate>Tue, 22 Dec 2026 22:32:06 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>French Nationals Indicted for ShinyHunters and BreachForums</title>
-      <link>https://secubuzz.com/news/french-nationals-indicted-for-shinyhunters-and-bre-a7c8bcc2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/french-nationals-indicted-for-shinyhunters-and-bre-a7c8bcc2</guid>
-      <description><![CDATA[Two French nationals have been indicted for leading ShinyHunters' extortion operations and operating the BreachForums cybercrime marketplace. The indictment alleges they orchestrated ransomware campaigns and facilitated credential theft, but no breach data has been disclosed. Law enforcement will prosecute the defendants; security teams should monitor for related threat activity and update threat intelligence feeds.]]></description>
-      <pubDate>Tue, 22 Dec 2026 22:27:55 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Breach Dicker Data Microsoft CSP Environments</title>
-      <link>https://secubuzz.com/news/hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f</guid>
-      <description><![CDATA[Hackers breached Dicker Data’s Microsoft Cloud Solution Provider management environments, accessing several tenant accounts. The breach stemmed from misconfigured CSP access controls, enabling attackers to enumerate tenant data without a public exploit or CVE. Dicker Data notified affected tenants and is investigating; Microsoft advises tightening CSP authentication and applying the latest security patches.]]></description>
-      <pubDate>Tue, 22 Dec 2026 21:25:12 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Windows Server 2028 Adds krbdsvc Kerberos Service</title>
-      <link>https://secubuzz.com/news/windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94</guid>
-      <description><![CDATA[Windows Server 2028 introduces krbdsvc, a new Kerberos service account that enables global Kerberos SPN support. An analyst enabled the feature, forged a ticket, and demonstrated potential misuse vectors and monitoring indicators. Administrators should review krbdsvc configuration, monitor ticket issuance, and apply least-privilege controls to mitigate abuse, and enforce strict SPN assignment policies.]]></description>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/global-kerberos-spn-krbdsvc">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare Launches Autonomous WAF to Detect Pattern Attacks</title>
-      <link>https://secubuzz.com/news/cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f</guid>
-      <description><![CDATA[Cloudflare introduced Autonomous WAF, a feature that monitors traffic patterns to detect attack campaigns. The system uses AI agents to probe applications with seemingly harmless requests, then analyzes traffic over minutes to spot anomalies. Available in closed beta, it will become an optional component of Cloudflare WAF, offering rule recommendations to block identified threats.]]></description>
-      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/autonomous-waf/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important GStreamer Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-gstreamer-security-update-21978037</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-gstreamer-security-update-21978037</guid>
-      <description><![CDATA[Red Hat released an important security update for GStreamer on Red Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities in GStreamer, each with a CVSS base score indicating significant risk, but no active exploitation has been reported. Users should apply the available patch immediately to mitigate potential exploitation of the identified flaws.]]></description>
-      <pubDate>Tue, 22 Dec 2026 20:25:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121816">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DJL Model Loading CVE Enables Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/djl-model-loading-cve-enables-arbitrary-code-execu-df146213</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/djl-model-loading-cve-enables-arbitrary-code-execu-df146213</guid>
-      <description><![CDATA[CVE-2026-158040 permits attackers to run arbitrary code when DJL loads a model package with precompiled classes or JAR files. The flaw exists in DJL 0.7.0-0.38.0’s model loader, enabling unauthenticated code execution that can compromise the host process. AWS advises upgrading to DJL 0.39.0 or later, or applying the vendor’s patch to block exploitation.]]></description>
-      <pubDate>Tue, 22 Dec 2026 20:08:42 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
