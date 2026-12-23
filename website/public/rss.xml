@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:47:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DigiCert, Barnes &amp; Noble Scripts Compromised, Card Data Stolen</title>
+      <link>https://secubuzz.com/news/digicert-barnes-noble-scripts-compromised-card-dat-77ada855</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/digicert-barnes-noble-scripts-compromised-card-dat-77ada855</guid>
+      <description><![CDATA[Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.]]></description>
+      <pubDate>Wed, 23 Dec 2026 17:40:49 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords</title>
+      <link>https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</guid>
+      <description><![CDATA[A new WA Sync malware variant captures WhatsApp Web sessions, browser cookies, and saved passwords from infected systems. The malware uses a single corrupted agent to hijack corporate WhatsApp accounts, send fake invoices, and exfiltrate email, cloud, and bank credentials. Security teams should block the malicious agent, enforce multi-factor authentication for WhatsApp, and monitor outbound traffic for credential exfiltration.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Red Hat Releases kpatch-patch-5_14_0-741_27_1 Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-531789b1</link>
@@ -26,12 +44,39 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
+      <link>https://secubuzz.com/news/critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f</guid>
+      <description><![CDATA[A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:09:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:122208: Important: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-122208-important-kpatch-patch-6-12-0-211-9518f67e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122208-important-kpatch-patch-6-12-0-211-9518f67e</guid>
+      <description><![CDATA[An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:04:13 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122208">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Adobe Issues Vulnerability Advisory for Multiple Products</title>
       <link>https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</guid>
       <description><![CDATA[Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:53:14 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:122203: Important: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-122203-important-kpatch-patch-4-18-0-477-3e409f08</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122203-important-kpatch-patch-4-18-0-477-3e409f08</guid>
+      <description><![CDATA[An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:47:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122203">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 07:44:39 GMT</pubDate>
       <source url="https://cybersecuritynews.com/waf-pricing-comparison/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Imperva Alternatives Ranked for 2027</title>
-      <link>https://secubuzz.com/news/imperva-alternatives-ranked-for-2027-324552ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/imperva-alternatives-ranked-for-2027-324552ef</guid>
-      <description><![CDATA[The article lists 10 Imperva alternatives, ranking them by power for 2027 and noting deployment and feature differences. It examines criteria such as cloud-native delivery, cloud integration, API-first design, and performance-led edge, highlighting trade-offs between lightweight and comprehensive protection. The piece helps teams evaluate vendor fit and cost implications when choosing lighter or more specialized application security solutions.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:39:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/imperva-alternatives/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Stolen Ivanti Credentials Enable Microsoft 365 Email Access</title>
-      <link>https://secubuzz.com/news/stolen-ivanti-credentials-enable-microsoft-365-ema-a6931829</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/stolen-ivanti-credentials-enable-microsoft-365-ema-a6931829</guid>
-      <description><![CDATA[Hackers used stolen Ivanti credentials to read Microsoft 365 emails and harvest Azure storage keys and Kubernetes admin credentials. They authenticated as trusted apps, bypassing user sign-in and MFA, exposing privileged data via a credential-reuse flaw that allowed remote access. Ivanti must enforce MFA for application credentials, rotate compromised keys, and customers should apply patches and monitor for anomalous activity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:37:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Financial Services WAF Power Rankings 2027</title>
-      <link>https://secubuzz.com/news/financial-services-waf-power-rankings-2027-81e86019</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/financial-services-waf-power-rankings-2027-81e86019</guid>
-      <description><![CDATA[The 2027 WAF power rankings assess firewalls for banks, mobile banking, card-payment flows, trading front ends, and open-banking interfaces. These applications expose money and personal data to public view, attracting criminals and regulatory scrutiny, making robust WAF protection essential. The rankings evaluate WAFs against OWASP threat categories, guiding institutions to choose solutions that mitigate common web vulnerabilities.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:31:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-for-financial-services/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top 10 Healthcare WAFs Ranked for 2027</title>
-      <link>https://secubuzz.com/news/top-10-healthcare-wafs-ranked-for-2027-5bcd0333</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-healthcare-wafs-ranked-for-2027-5bcd0333</guid>
-      <description><![CDATA[A 2027 ranking lists the leading web application firewall solutions for healthcare portals, telehealth, and API services. The article outlines how these WAFs mitigate OWASP Top 10 threats, bot-driven account abuse, and API attacks, emphasizing the need to protect protected health information. Security teams should evaluate the listed WAFs for compliance, performance, and integration with existing healthcare infrastructure.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:27:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-solutions-for-healthcare/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365</title>
-      <link>https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d</guid>
-      <description><![CDATA[Demon Cookies phishing emails masqueraded as Adobe Sign, attaching a PDF and Outlook invite that led users to a fake sign-in page. The subject “e-Sign Delivered” and dual attachments routed to the same malicious site, enabling credential theft while bypassing MFA. Microsoft advises verifying sign-in URLs, enforcing MFA, and reporting suspicious emails; admins should deploy filtering and training to mitigate.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:17:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-365/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

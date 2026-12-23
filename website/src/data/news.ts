@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "digicert-barnes-noble-scripts-compromised-card-dat-77ada855",
+    "title": "DigiCert, Barnes & Noble Scripts Compromised, Card Data Stolen",
+    "summary": "Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "publishedAt": "2026-12-23T17:40:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "digicert-barnes-noble-scripts-compromised-card-dat",
+      "article-77ada855",
+      "77ada855",
+      "digicert-barnes-noble-scripts-compromised-card-dat-3ab656",
+      "digicert-barnes-noble-scripts-compromised-card-data-stolen"
+    ]
+  },
+  {
+    "slug": "wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7",
+    "title": "WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords",
+    "summary": "A new WA Sync malware variant captures WhatsApp Web sessions, browser cookies, and saved passwords from infected systems. The malware uses a single corrupted agent to hijack corporate WhatsApp accounts, send fake invoices, and exfiltrate email, cloud, and bank credentials. Security teams should block the malicious agent, enforce multi-factor authentication for WhatsApp, and monitor outbound traffic for credential exfiltration.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "publishedAt": "2026-12-23T16:50:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wa-sync-malware-steals-whatsapp-sessions-cookies-p",
+      "article-2c350ef7",
+      "2c350ef7",
+      "wa-sync-malware-steals-whatsapp-sessions-cookies-p-4c255a",
+      "wa-sync-malware-steals-whatsapp-sessions-cookies-passwords"
+    ]
+  },
+  {
     "slug": "red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-531789b1",
     "title": "Red Hat Releases kpatch-patch-5_14_0-741_27_1 Update",
     "summary": "Red Hat issued a security update for the kpatch-patch-5_14_0-741_27_1 kernel patch on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating potential remote code execution or privilege escalation risks. Customers should apply the patch immediately to maintain system integrity and comply with Red Hat’s security guidance.",
@@ -49,6 +87,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "publishedAt": "2026-12-23T16:09:00.000Z",
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-mongodb-ops-manager-flaw-lets-unauthentic",
+      "article-bb9df94f",
+      "bb9df94f",
+      "critical-mongodb-ops-manager-flaw-lets-unauthentic-7e4504",
+      "critical-mongodb-ops-manager-flaw-lets-unauthenticated-attac"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-122208-important-kpatch-patch-6-12-0-211-9518f67e",
+    "title": "RHSA-2026:122208: Important: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
+    "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122208",
+    "publishedAt": "2026-12-23T16:04:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122208-important-kpatch-patch-6-12-0-211",
+      "article-9518f67e",
+      "9518f67e",
+      "rhsa-2026-122208-important-kpatch-patch-6-12-0-211-2efd8d",
+      "rhsa-2026-122208-important-kpatch-patch-6-12-0-211-16-1-kpat"
+    ]
+  },
+  {
     "slug": "adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2",
     "title": "Adobe Issues Vulnerability Advisory for Multiple Products",
     "summary": "Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.",
@@ -65,6 +143,25 @@ export const news: NewsBrief[] = [
       "6a4492d2",
       "adobe-issues-vulnerability-advisory-for-multiple-p-4e96f3",
       "adobe-issues-vulnerability-advisory-for-multiple-products"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-122203-important-kpatch-patch-4-18-0-477-3e409f08",
+    "title": "RHSA-2026:122203: Important: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
+    "summary": "An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122203",
+    "publishedAt": "2026-12-23T15:47:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122203-important-kpatch-patch-4-18-0-477",
+      "article-3e409f08",
+      "3e409f08",
+      "rhsa-2026-122203-important-kpatch-patch-4-18-0-477-2efd8d",
+      "rhsa-2026-122203-important-kpatch-patch-4-18-0-477-120-1-kpa"
     ]
   },
   {
@@ -1371,6 +1468,24 @@ export const news: NewsBrief[] = [
       "a7c8bcc2",
       "french-nationals-indicted-for-shinyhunters-and-bre-1848eb",
       "french-nationals-indicted-for-shinyhunters-and-breachforums"
+    ]
+  },
+  {
+    "slug": "identity-security-2027-predictions-718a92a4",
+    "title": "Identity Security 2027 Predictions",
+    "summary": "The article outlines four identity security predictions for 2027, including increased agentic AI adoption, mid-market IGA expansion, SOC-identity team collaboration, and platform consolidation. It highlights the need for robust governance and integration of AI-driven identity controls to mitigate emerging threats. The author recommends adopting scalable identity solutions and continuous monitoring to prepare for the evolving threat landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+    "publishedAt": "2026-12-22T21:30:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "identity-security-2027-predictions",
+      "article-718a92a4",
+      "718a92a4",
+      "identity-security-2027-predictions-5c671d"
     ]
   },
   {
@@ -9175,119 +9290,6 @@ export const news: NewsBrief[] = [
       "article-fc859846",
       "fc859846",
       "red-hat-releases-gdm-security-update-for-rhel-9-8-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-plugins-good-update-fo-1033005d",
-    "title": "Red Hat Releases gstreamer1-plugins-good Update for RHEL 10.2",
-    "summary": "Red Hat published a security update for gstreamer1-plugins-good on Red Enterprise Linux 10.2 Extended Update Support, fixing several vulnerabilities. The update is marked Important; CVSS base scores for each vulnerability are provided via the CVE links in the references. Users should install the gstreamer1-plugins-good patch immediately and consult the CVE entries for detailed mitigation steps.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119846",
-    "publishedAt": "2026-12-21T03:01:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-plugins-good-update-fo",
-      "article-1033005d",
-      "1033005d",
-      "red-hat-releases-gstreamer1-plugins-good-update-fo-2ef2bb",
-      "red-hat-releases-gstreamer1-plugins-good-update-for-rhel-10-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119829-important-gstreamer1-plugins-good-f0b9a56f",
-    "title": "RHSA-2026:119829: Important: gstreamer1-plugins-good security update",
-    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119829",
-    "publishedAt": "2026-12-21T03:01:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119829-important-gstreamer1-plugins-good",
-      "article-f0b9a56f",
-      "f0b9a56f",
-      "rhsa-2026-119829-important-gstreamer1-plugins-good-2ef2bb",
-      "rhsa-2026-119829-important-gstreamer1-plugins-good-security-"
-    ]
-  },
-  {
-    "slug": "eurostar-supplier-breach-exposes-passenger-persona-bb85997f",
-    "title": "Eurostar Supplier Breach Exposes Passenger Personal Data",
-    "summary": "Eurostar confirmed a December 17, 2026 incident involving a supplier’s software that potentially exposed passengers’ personal information and booking details. No payment data, passport details, or passwords were reported compromised, and Eurostar issued a warning to affected passengers. The operator recommends monitoring personal accounts and changing credentials, while the incident remains under investigation by security teams.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/eurostar-hacked/",
-    "publishedAt": "2026-12-21T02:46:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eurostar-supplier-breach-exposes-passenger-persona",
-      "article-bb85997f",
-      "bb85997f",
-      "eurostar-supplier-breach-exposes-passenger-persona-567612",
-      "eurostar-supplier-breach-exposes-passenger-personal-data"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119842-important-gstreamer1-plugins-good-d177c7a3",
-    "title": "RHSA-2026:119842: Important: gstreamer1-plugins-good security update",
-    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119842",
-    "publishedAt": "2026-12-21T02:40:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119842-important-gstreamer1-plugins-good",
-      "article-d177c7a3",
-      "d177c7a3",
-      "rhsa-2026-119842-important-gstreamer1-plugins-good-2ef2bb",
-      "rhsa-2026-119842-important-gstreamer1-plugins-good-security-"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-net-snmp-security-update-03f03038",
-    "title": "Red Hat Issues Net-SNMP Security Update",
-    "summary": "Red Hat released a net-snmp security update for RHEL9, fixing vulnerabilities that could let remote attackers gain elevated privileges. Improper input validation in the SNMP daemon could allow remote code execution (CVSS 7.5), though no public exploits exist. Red Hat recommends installing the updated net-snmp package immediately via the standard RHEL9 repositories, which include all relevant CVE patches.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119824",
-    "publishedAt": "2026-12-21T02:39:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-net-snmp-security-update",
-      "article-03f03038",
-      "03f03038",
-      "red-hat-issues-net-snmp-security-update-2ef2ba"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119840-important-qt6-qt3d-security-updat-bbfeaf3d",
-    "title": "RHSA-2026:119840: Important: qt6-qt3d security update",
-    "summary": "An update for qt6-qt3d is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119840",
-    "publishedAt": "2026-12-21T02:30:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119840-important-qt6-qt3d-security-updat",
-      "article-bbfeaf3d",
-      "bbfeaf3d",
-      "rhsa-2026-119840-important-qt6-qt3d-security-updat-2ef2bb",
-      "rhsa-2026-119840-important-qt6-qt3d-security-update"
     ]
   }
 ];
