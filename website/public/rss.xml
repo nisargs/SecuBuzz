@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:43:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:46:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agent Misbehavior Blame Shared Between Vendors and Staff</title>
+      <link>https://secubuzz.com/news/ai-agent-misbehavior-blame-shared-between-vendors-25163b24</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-misbehavior-blame-shared-between-vendors-25163b24</guid>
+      <description><![CDATA[More than half of organizations using AI agents reported confirmed or suspected security incidents involving those agents in the past year. A Gravitee survey of 900 UK and US leaders found only about a quarter formally assigned responsibility to one individual. These results show blame is shared between vendors and staff, underscoring the need for governance and incident response protocols.]]></description>
+      <pubDate>Wed, 23 Dec 2026 05:30:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Dicker Data MFA Bypass Creates Admin Accounts</title>
+      <link>https://secubuzz.com/news/dicker-data-mfa-bypass-creates-admin-accounts-c9bf5156</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dicker-data-mfa-bypass-creates-admin-accounts-c9bf5156</guid>
+      <description><![CDATA[Dicker Data’s Microsoft CSP systems were breached on Dec 19-20, 2026 when attackers used stolen credentials and Temporary Access Passes to bypass MFA. They exploited partner permissions to create admin accounts, grant rights, and reset passwords, giving attackers full platform control. Teams should enforce stricter MFA, revoke unused Temporary Access Passes, and monitor for anomalous account creation to mitigate exploitation.]]></description>
+      <pubDate>Wed, 23 Dec 2026 05:22:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Anthropic Scanner Reports 85,000 OSS Issues</title>
+      <link>https://secubuzz.com/news/anthropic-scanner-reports-85-000-oss-issues-ef2b6b67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-scanner-reports-85-000-oss-issues-ef2b6b67</guid>
+      <description><![CDATA[Anthropic’s AI-powered OSS scanner submitted 85,077 vulnerability reports to maintainers of 594 open-source projects by December 15, 2026. Maintainers addressed 21,337 of those findings, roughly a quarter, while the remainder were advisory suggestions to harden code. The scan demonstrates the value of automated analysis for identifying potential weaknesses, but the findings are not independently verified vulnerabilities.]]></description>
+      <pubDate>Wed, 23 Dec 2026 04:22:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/anthropic-oss-scanner-flags/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes &amp; Noble</title>
       <link>https://secubuzz.com/news/quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb</link>
@@ -429,33 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 17:06:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121584">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AT&amp;T Settles Two Breaches, Pays $59M</title>
-      <link>https://secubuzz.com/news/at-t-settles-two-breaches-pays-59m-12632fd8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/at-t-settles-two-breaches-pays-59m-12632fd8</guid>
-      <description><![CDATA[AT&T faced two separate data breaches exposing millions of customers, prompting 43 state attorneys general to file claims. The breaches revealed inadequate data protection controls, leading to a $59 million settlement and mandates to overhaul data security, vendor management, and incident disclosure. AT&T must implement new security protocols and reporting procedures to comply with the settlement.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:44:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/att-59-million-settlement/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat NSS Security Update Addresses Memory Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-nss-security-update-addresses-memory-flaws-e88b7ea9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-nss-security-update-addresses-memory-flaws-e88b7ea9</guid>
-      <description><![CDATA[Red Hat issued an update for the NSS library, fixing multiple security and bug issues. The patch addresses memory safety flaws that could cause crashes or information leaks, with no active exploitation reported in the next update cycle. Apply RHSA-2026:121554 to all supported RHEL 8 and 9 systems immediately to mitigate the risk.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:36:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121554">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Yazio Breach Exposes 26.5 Million User Records</title>
-      <link>https://secubuzz.com/news/yazio-breach-exposes-26-5-million-user-records-254842fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-exposes-26-5-million-user-records-254842fd</guid>
-      <description><![CDATA[Hackers breached Yazio’s internal systems, accessing names, email addresses, and nutrition and fitness profile data. The incident involved credential theft and unauthorized data exfiltration, compromising personal information of 26.5 million users. Yazio should immediately investigate the breach, notify affected users, and enforce stronger access controls, monitoring, and comprehensive incident response procedures.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:33:51 GMT</pubDate>
-      <source url="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

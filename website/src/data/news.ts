@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agent-misbehavior-blame-shared-between-vendors-25163b24",
+    "title": "AI Agent Misbehavior Blame Shared Between Vendors and Staff",
+    "summary": "More than half of organizations using AI agents reported confirmed or suspected security incidents involving those agents in the past year. A Gravitee survey of 900 UK and US leaders found only about a quarter formally assigned responsibility to one individual. These results show blame is shared between vendors and staff, underscoring the need for governance and incident response protocols.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+    "publishedAt": "2026-12-23T05:30:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-misbehavior-blame-shared-between-vendors",
+      "article-25163b24",
+      "25163b24",
+      "ai-agent-misbehavior-blame-shared-between-vendors-1ab05b",
+      "ai-agent-misbehavior-blame-shared-between-vendors-and-staff"
+    ]
+  },
+  {
+    "slug": "dicker-data-mfa-bypass-creates-admin-accounts-c9bf5156",
+    "title": "Dicker Data MFA Bypass Creates Admin Accounts",
+    "summary": "Dicker Data’s Microsoft CSP systems were breached on Dec 19-20, 2026 when attackers used stolen credentials and Temporary Access Passes to bypass MFA. They exploited partner permissions to create admin accounts, grant rights, and reset passwords, giving attackers full platform control. Teams should enforce stricter MFA, revoke unused Temporary Access Passes, and monitor for anomalous account creation to mitigate exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
+    "publishedAt": "2026-12-23T05:22:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dicker-data-mfa-bypass-creates-admin-accounts",
+      "article-c9bf5156",
+      "c9bf5156",
+      "dicker-data-mfa-bypass-creates-admin-accounts-3cf487"
+    ]
+  },
+  {
+    "slug": "anthropic-scanner-reports-85-000-oss-issues-ef2b6b67",
+    "title": "Anthropic Scanner Reports 85,000 OSS Issues",
+    "summary": "Anthropic’s AI-powered OSS scanner submitted 85,077 vulnerability reports to maintainers of 594 open-source projects by December 15, 2026. Maintainers addressed 21,337 of those findings, roughly a quarter, while the remainder were advisory suggestions to harden code. The scan demonstrates the value of automated analysis for identifying potential weaknesses, but the findings are not independently verified vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+    "publishedAt": "2026-12-23T04:22:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-scanner-reports-85-000-oss-issues",
+      "article-ef2b6b67",
+      "ef2b6b67",
+      "anthropic-scanner-reports-85-000-oss-issues-279a10"
+    ]
+  },
+  {
     "slug": "quickfetch-skimming-targets-digicert-gap-lowe-s-ba-d1cef5eb",
     "title": "QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes & Noble",
     "summary": "Hackers linked to QuickFetch skimming campaign targeted DigiCert, Gap, Lowe’s, and Barnes & Noble in December 2026. Sansec discovered malicious code in DigiCert’s shopping cart and a tampered Barnes & Noble vendor script designed to steal card details. Security teams should remove the injected code, patch affected scripts, and monitor transaction logs for anomalous activity.",
@@ -1042,6 +1097,48 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "chrome-storage-improper-state-validation-cve-2026-08fb46d0",
+    "title": "Chrome Storage Improper State Validation CVE-2026-155250",
+    "summary": "The CVE-2026-155250 flaw in Google Chrome’s Storage component allows improper state validation, enabling malicious content to manipulate storage data. If exploited, an attacker could read or modify stored data, potentially leaking sensitive information or altering application behavior. Microsoft Edge, built on Chromium, incorporates the fix; users should update to the latest Chrome or Edge release to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155250"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-storage-improper-state-validation-cve-2026",
+      "article-08fb46d0",
+      "08fb46d0",
+      "chrome-storage-improper-state-validation-cve-2026-1fb21e",
+      "chrome-storage-improper-state-validation-cve-2026-155250"
+    ]
+  },
+  {
+    "slug": "chrome-android-trustedwebactivities-data-transform-3fd41f5b",
+    "title": "Chrome Android TrustedWebActivities Data Transformation CVE-2026-155255",
+    "summary": "CVE-2026-155255 exposes a non-equivalent data transformation flaw in Chrome’s TrustedWebActivities on Android, allowing malicious apps to manipulate data flows. Exploitation could enable attackers to read or alter data intended for other applications, potentially compromising user privacy or app integrity. Google has released a patch in Chrome for Android; users should update to the newest version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155255"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-android-trustedwebactivities-data-transform",
+      "article-3fd41f5b",
+      "3fd41f5b",
+      "chrome-android-trustedwebactivities-data-transform-1fb21e",
+      "chrome-android-trustedwebactivities-data-transformation-cve-"
     ]
   },
   {
@@ -3035,6 +3132,46 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chromium-plugin-use-after-free-vulnerability-6cc249d7",
+    "title": "Chromium Plugin Use-After-Free Vulnerability",
+    "summary": "A use-after-free vulnerability in Chromium’s plugin subsystem allows attackers to potentially execute code in Google Chrome. Identified as CVE-2026-141889, the flaw occurs when the browser mishandles plugin memory references, enabling corruption that could lead to remote code execution if an attacker supplies crafted plugin data. Microsoft and Google have issued patches; users should update Chrome promptly to address the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
+    "publishedAt": "2026-12-22T08:29:39.000Z",
+    "cves": [
+      "CVE-2026-141889"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-plugin-use-after-free-vulnerability",
+      "article-6cc249d7",
+      "6cc249d7",
+      "chromium-plugin-use-after-free-vulnerability-1fc1f0"
+    ]
+  },
+  {
+    "slug": "chromium-fedcm-use-after-free-exploit-ae86ea71",
+    "title": "Chromium FedCM Use-After-Free Exploit",
+    "summary": "A use-after-free flaw in Chromium’s FedCM component lets attackers potentially execute code in Google Chrome. The flaw, CVE-2026-141884, arises when the browser mishandles credential manager callbacks, enabling memory corruption that could lead to remote code execution if crafted input is supplied. Microsoft and Google have released patches; users should update Chrome immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
+    "publishedAt": "2026-12-22T08:29:33.000Z",
+    "cves": [
+      "CVE-2026-141884"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-fedcm-use-after-free-exploit",
+      "article-ae86ea71",
+      "ae86ea71",
+      "chromium-fedcm-use-after-free-exploit-1fc1f0"
     ]
   },
   {
@@ -9151,136 +9288,6 @@ export const news: NewsBrief[] = [
       "e905a724",
       "spring-components-vulnerability-affects-multiple-v-7742fa",
       "spring-components-vulnerability-affects-multiple-versions"
-    ]
-  },
-  {
-    "slug": "google-chrome-vulnerability-affects-stable-channel-b3389395",
-    "title": "Google Chrome Vulnerability Affects Stable Channel Versions",
-    "summary": "Google Chrome users face a vulnerability affecting stable channel versions prior to 159.0.8154.112 on Windows and Mac, and 159.0.8154.112 on Linux. The flaw allows attackers to execute arbitrary code via a crafted web page, potentially compromising user data. Google has released patches for affected builds; administrators should update Chrome immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
-    "publishedAt": "2026-12-18T18:43:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-chrome-vulnerability-affects-stable-channel",
-      "article-b3389395",
-      "b3389395",
-      "google-chrome-vulnerability-affects-stable-channel-170ca7",
-      "google-chrome-vulnerability-affects-stable-channel-versions"
-    ]
-  },
-  {
-    "slug": "cisco-barracuda-edge-devices-targeted-by-exploited-6d9c2fc1",
-    "title": "Cisco, Barracuda Edge Devices Targeted by Exploited Flaws",
-    "summary": "Cisco and Barracuda edge devices are currently exploited through multiple high-severity vulnerabilities listed in CISA’s Known Exploited Vulnerabilities catalog. The flaws allow attackers to bypass authentication or run arbitrary code, potentially compromising traffic and device configuration; no CVE IDs are disclosed. Administrators should immediately apply vendor patches or replace affected devices, following CISA guidance and monitoring for related exploit activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-    "publishedAt": "2026-12-18T18:38:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-barracuda-edge-devices-targeted-by-exploited",
-      "article-6d9c2fc1",
-      "6d9c2fc1",
-      "cisco-barracuda-edge-devices-targeted-by-exploited-3fede1",
-      "cisco-barracuda-edge-devices-targeted-by-exploited-flaws"
-    ]
-  },
-  {
-    "slug": "italy-bans-social-media-for-children-under-13-34148ff4",
-    "title": "Italy Bans Social Media for Children Under 13",
-    "summary": "Italy enacted a law banning social media access for users under 13, aligning with Turkey, Australia, Indonesia, and Malaysia. The regulation prohibits platforms from allowing minors to create accounts or view content, requiring age verification and parental consent. Tech firms must update their age-verification processes and adjust terms of service to comply with the new law.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/italy-social-media-ban-children",
-    "publishedAt": "2026-12-18T18:32:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "italy-bans-social-media-for-children-under-13",
-      "article-34148ff4",
-      "34148ff4",
-      "italy-bans-social-media-for-children-under-13-675c45"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-php-security-update-for-rhel-9-6-68d28b34",
-    "title": "Red Hat Issues PHP Security Update for RHEL 9.6",
-    "summary": "Red Hat released a PHP security update for Red Hat Enterprise Linux 9.6 Extended Update Support, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws with varying CVSS scores, though specific identifiers are listed in the advisory references. Customers should apply the update immediately to maintain system security and comply with Red Hat’s extended support policy.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118840",
-    "publishedAt": "2026-12-18T18:23:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-php-security-update-for-rhel-9-6",
-      "article-68d28b34",
-      "68d28b34",
-      "red-hat-issues-php-security-update-for-rhel-9-6-2ef246"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-shadow-utils-security-update-812a7817",
-    "title": "Red Hat Issues Shadow-Utils Security Update",
-    "summary": "Red Hat released a security update for shadow-utils on Red Hat Enterprise Linux 10, addressing multiple critical vulnerabilities. The patch fixes several CVE-identified issues with varying CVSS scores, detailed in the advisory references. Users should apply the update promptly to ensure system integrity and comply with Red Hat’s support guidelines.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118837",
-    "publishedAt": "2026-12-18T18:21:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-shadow-utils-security-update",
-      "article-812a7817",
-      "812a7817",
-      "red-hat-issues-shadow-utils-security-update-2ef246"
-    ]
-  },
-  {
-    "slug": "police-disrupt-akira-ta393-phishes-gulf-targets-do-a9e0d6e4",
-    "title": "Police Disrupt Akira, TA393 Phishes Gulf Targets, DoJ Breached",
-    "summary": "Police disrupted Akira's infrastructure, TA393 built rapport with Gulf targets before phishing, and AI-assisted attackers breached the DoJ via NemesIIS. The NemesIIS worm exploits a zero-day IIS flaw, enabling remote code execution and credential theft, while phishing emails deliver malicious attachments. Law enforcement dismantled Akira's command-and-control servers; the DoJ should apply Microsoft patches, enable MFA, and monitor outbound traffic.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/",
-    "publishedAt": "2026-12-18T18:06:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "police-disrupt-akira-ta393-phishes-gulf-targets-do",
-      "article-a9e0d6e4",
-      "a9e0d6e4",
-      "police-disrupt-akira-ta393-phishes-gulf-targets-do-720580",
-      "police-disrupt-akira-ta393-phishes-gulf-targets-doj-breached"
-    ]
-  },
-  {
-    "slug": "rust-backdoor-suomirat-deployed-via-clickfix-attac-1a9f80e8",
-    "title": "Rust Backdoor SUOMIRAT Deployed via ClickFix Attacks",
-    "summary": "A Rust-based backdoor, SUOMIRAT, is deployed via ClickFix social-engineering that serves malicious DLL loaders from compromised WordPress sites through KongTuke traffic distribution. The loader decrypts, decompresses, and maps an embedded Rust agent into memory, enabling stealthy persistence and command-and-control. Block KongTuke domains, update web-application firewalls, and monitor DLL injection patterns to mitigate SUOMIRAT.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "publishedAt": "2026-12-18T17:45:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rust-backdoor-suomirat-deployed-via-clickfix-attac",
-      "article-1a9f80e8",
-      "1a9f80e8",
-      "rust-backdoor-suomirat-deployed-via-clickfix-attac-318991",
-      "rust-backdoor-suomirat-deployed-via-clickfix-attacks"
     ]
   }
 ];
