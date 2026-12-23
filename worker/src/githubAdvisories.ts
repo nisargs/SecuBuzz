@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-112148",
+    "cveID": "CVE-2026-112148",
+    "slug": "cve-2026-112148",
+    "vendor": "npm",
+    "product": "@line/liff",
+    "name": "line/liff: DOM-based cross-site scripting",
+    "dateAdded": "2026-12-23",
+    "dueDate": "",
+    "cvss": 5.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "LIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.",
+    "requiredAction": "Upgrade @line/liff to version 2.31.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112148"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-59261",
     "cveID": "CVE-2026-59261",
     "slug": "cve-2026-59261",
@@ -1318,33 +1345,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141598",
-    "cveID": "CVE-2026-141598",
-    "slug": "cve-2026-141598",
-    "vendor": "Pip",
-    "product": "wcmatch",
-    "name": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "When the GLOBSTAR flag is enabled, matching a long path against a pattern that has three or more separated by other text, such as /src//test//.py, takes time that grows as a high power of the path length. A path of a few kilobytes can keep one CPU core busy for seconds to minutes.",
-    "requiredAction": "Upgrade wcmatch to version 13.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141598"
       }
     ],
     "source": "GITHUB"

@@ -11,6 +11,119 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-531789b1",
+    "title": "Red Hat Releases kpatch-patch-5_14_0-741_27_1 Update",
+    "summary": "Red Hat issued a security update for the kpatch-patch-5_14_0-741_27_1 kernel patch on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating potential remote code execution or privilege escalation risks. Customers should apply the patch immediately to maintain system integrity and comply with Red Hat’s security guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122207",
+    "publishedAt": "2026-12-23T16:14:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda",
+      "article-531789b1",
+      "531789b1",
+      "red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-2efd8d",
+      "red-hat-releases-kpatch-patch-5-14-0-741-27-1-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-c46e2d76",
+    "title": "Red Hat Releases kpatch-patch-4_18_0-553_109_1 Update",
+    "summary": "Red Hat published a security update for the kpatch-patch-4_18_0-553_109_1 kernel patch on RHEL 8, covering several critical vulnerabilities. The update is rated Important, with CVSS scores linked to CVE references, suggesting potential remote code execution or privilege escalation. Systems should install the patch promptly to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122204",
+    "publishedAt": "2026-12-23T16:10:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd",
+      "article-c46e2d76",
+      "c46e2d76",
+      "red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-2efd8d",
+      "red-hat-releases-kpatch-patch-4-18-0-553-109-1-update"
+    ]
+  },
+  {
+    "slug": "adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2",
+    "title": "Adobe Issues Vulnerability Advisory for Multiple Products",
+    "summary": "Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+    "publishedAt": "2026-12-23T15:53:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-issues-vulnerability-advisory-for-multiple-p",
+      "article-6a4492d2",
+      "6a4492d2",
+      "adobe-issues-vulnerability-advisory-for-multiple-p-4e96f3",
+      "adobe-issues-vulnerability-advisory-for-multiple-products"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-122206-important-kpatch-patch-5-14-0-284-bb9c4299",
+    "title": "RHSA-2026:122206: Important: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122206",
+    "publishedAt": "2026-12-23T15:46:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122206-important-kpatch-patch-5-14-0-284",
+      "article-bb9c4299",
+      "bb9c4299",
+      "rhsa-2026-122206-important-kpatch-patch-5-14-0-284-2efd8d",
+      "rhsa-2026-122206-important-kpatch-patch-5-14-0-284-148-1-kpa"
+    ]
+  },
+  {
+    "slug": "php-group-security-advisory-av26-1299-5697f09e",
+    "title": "PHP Group security advisory (AV26-1299)",
+    "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+    "publishedAt": "2026-12-23T15:40:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-group-security-advisory-av26-1299",
+      "article-5697f09e",
+      "5697f09e",
+      "php-group-security-advisory-av26-1299-1a35b3"
+    ]
+  },
+  {
+    "slug": "attacker-uses-ai-to-hijack-five-gaming-and-softwar-947f7d5b",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "publishedAt": "2026-12-23T15:29:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attacker-uses-ai-to-hijack-five-gaming-and-softwar",
+      "article-947f7d5b",
+      "947f7d5b",
+      "attacker-uses-ai-to-hijack-five-gaming-and-softwar-40ec6a",
+      "attacker-uses-ai-to-hijack-five-gaming-and-software-download"
+    ]
+  },
+  {
     "slug": "scam-leader-extradited-to-u-s-from-japan-5886b596",
     "title": "Scam Leader Extradited to U.S. from Japan",
     "summary": "A Chinese national suspected of leading a Southeast Asian scam operation, Su Yuanmiao, was extradited from Japan to the United States for prosecution. The move underscores cross-border collaboration to target organized cyber-fraud networks. Law enforcement agencies should continue to pursue extradition agreements and strengthen intelligence sharing to disrupt similar schemes.",
@@ -326,6 +439,27 @@ export const news: NewsBrief[] = [
       "d59fe98d",
       "darksword-exploit-targets-iphone-credentials-on-ne-45cfac",
       "darksword-exploit-targets-iphone-credentials-on-news-sites"
+    ]
+  },
+  {
+    "slug": "servicenow-ai-platform-vulnerability-enables-code-6d86d269",
+    "title": "ServiceNow AI Platform Vulnerability Enables Code Execution Without Login",
+    "summary": "A critical vulnerability in ServiceNow’s AI Platform, identified as CVE-2026-138442, allows attackers to execute code on an instance without authentication. The flaw permits remote code execution via unauthenticated requests, with limited exploitation observed after the company’s December 17 disclosure; no widespread attacks reported.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+    "publishedAt": "2026-12-23T11:25:13.000Z",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "servicenow-ai-platform-vulnerability-enables-code",
+      "article-6d86d269",
+      "6d86d269",
+      "servicenow-ai-platform-vulnerability-enables-code-7c42b0",
+      "servicenow-ai-platform-vulnerability-enables-code-execution-"
     ]
   },
   {
@@ -9154,115 +9288,6 @@ export const news: NewsBrief[] = [
       "bbfeaf3d",
       "rhsa-2026-119840-important-qt6-qt3d-security-updat-2ef2bb",
       "rhsa-2026-119840-important-qt6-qt3d-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gdm-security-update-f1e33bd6",
-    "title": "Red Hat Releases GDM Security Update",
-    "summary": "A vulnerability in Red Hat Enterprise Linux 9.4’s gdm could allow attackers to gain unauthorized access to the graphical login manager. The advisory references CVSS base scores in its CVE links, yet no active exploitation has been reported, suggesting a moderate threat level. Red Hat recommends applying the patch via RHEL 9.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119828",
-    "publishedAt": "2026-12-21T02:30:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gdm-security-update",
-      "article-f1e33bd6",
-      "f1e33bd6",
-      "red-hat-releases-gdm-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gstreamer-plugins-for-rhel-8-4-ebed02fb",
-    "title": "Red Hat Updates GStreamer Plugins for RHEL 8.4",
-    "summary": "Red Hat issued a security update for the gstreamer1-plugins-good package on RHEL 8.4, addressing vulnerabilities in multimedia processing components. Each flaw carries a CVSS base score per Red Hat Product Security, but no CVE ID or public exploit is referenced in the advisory. Apply the gstreamer1-plugins-good update promptly to maintain secure media handling.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119847",
-    "publishedAt": "2026-12-21T02:29:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gstreamer-plugins-for-rhel-8-4",
-      "article-ebed02fb",
-      "ebed02fb",
-      "red-hat-updates-gstreamer-plugins-for-rhel-8-4-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-container-tools-for-rhel-8-4-2ec1a504",
-    "title": "Red Hat Updates Container Tools for RHEL 8.4",
-    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.4, addressing vulnerabilities affecting container runtime components. The update mitigates issues identified by Red Hat Product Security, with each flaw assigned a CVSS base score; no public exploit or CVE ID is disclosed in the advisory. Security teams should apply the container-tools:rhel8 update immediately to ensure container operations.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119831",
-    "publishedAt": "2026-12-21T02:27:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-container-tools-for-rhel-8-4",
-      "article-2ec1a504",
-      "2ec1a504",
-      "red-hat-updates-container-tools-for-rhel-8-4-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-7-gstreamer1-plugins-good-upd-84bdce62",
-    "title": "Red Enterprise Linux 7 gstreamer1-plugins-good Update",
-    "summary": "Red Enterprise Linux 7 Extended Lifecycle users face vulnerabilities in gstreamer1-plugins-good that allow potential exploitation via media processing. The flaws carry CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat has released a security update; users should apply the patch immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119830",
-    "publishedAt": "2026-12-21T02:08:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-7-gstreamer1-plugins-good-upd",
-      "article-84bdce62",
-      "84bdce62",
-      "red-enterprise-linux-7-gstreamer1-plugins-good-upd-2ef2bb",
-      "red-enterprise-linux-7-gstreamer1-plugins-good-update"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-release-for-december-21-2026-99890477",
-    "title": "ISC Stormcast Release for December 21, 2026",
-    "summary": "The ISC Stormcast podcast for Monday, December 21, 2026, delivers a concise overview of the latest cyber threat landscape. It covers emerging malware trends, vulnerability disclosures, and notable incidents observed during the preceding week, providing analysts with actionable intelligence. Listeners are encouraged to review the episode and incorporate the highlighted mitigations into their defensive posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33642",
-    "publishedAt": "2026-12-21T02:05:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-release-for-december-21-2026",
-      "article-99890477",
-      "99890477",
-      "isc-stormcast-release-for-december-21-2026-57dd85"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-8-8-gdm-update-95f1f80d",
-    "title": "Red Enterprise Linux 8.8 gdm Update",
-    "summary": "Red Enterprise Linux 8.8 users encounter vulnerabilities in the gdm display manager that could enable unauthorized access to graphical sessions. The issues are documented with CVSS scores in the CVE references, yet no active exploitation has been observed. Red Hat has issued a patch; administrators should install it promptly to secure the display environment.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119826",
-    "publishedAt": "2026-12-21T01:58:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-8-8-gdm-update",
-      "article-95f1f80d",
-      "95f1f80d",
-      "red-enterprise-linux-8-8-gdm-update-2ef2bb"
     ]
   }
 ];
