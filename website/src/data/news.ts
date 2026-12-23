@@ -87,6 +87,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-122205-important-kpatch-patch-5-14-0-570-d68aee13",
+    "title": "RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122205",
+    "publishedAt": "2026-12-23T16:09:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122205-important-kpatch-patch-5-14-0-570",
+      "article-d68aee13",
+      "d68aee13",
+      "rhsa-2026-122205-important-kpatch-patch-5-14-0-570-2efd8d",
+      "rhsa-2026-122205-important-kpatch-patch-5-14-0-570-116-1-kpa"
+    ]
+  },
+  {
     "slug": "critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f",
     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
     "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.",
@@ -127,6 +146,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-122202-important-kpatch-patch-5-14-0-687-e6b2a480",
+    "title": "RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122202",
+    "publishedAt": "2026-12-23T16:00:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122202-important-kpatch-patch-5-14-0-687",
+      "article-e6b2a480",
+      "e6b2a480",
+      "rhsa-2026-122202-important-kpatch-patch-5-14-0-687-2efd8d",
+      "rhsa-2026-122202-important-kpatch-patch-5-14-0-687-10-1-kpat"
+    ]
+  },
+  {
     "slug": "adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2",
     "title": "Adobe Issues Vulnerability Advisory for Multiple Products",
     "summary": "Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.",
@@ -143,6 +181,25 @@ export const news: NewsBrief[] = [
       "6a4492d2",
       "adobe-issues-vulnerability-advisory-for-multiple-p-4e96f3",
       "adobe-issues-vulnerability-advisory-for-multiple-products"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154",
+    "title": "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122201",
+    "publishedAt": "2026-12-23T15:50:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-122201-important-kpatch-patch-5-14-0-427",
+      "article-c469d154",
+      "c469d154",
+      "rhsa-2026-122201-important-kpatch-patch-5-14-0-427-2efd8d",
+      "rhsa-2026-122201-important-kpatch-patch-5-14-0-427-100-1-kpa"
     ]
   },
   {
@@ -9234,62 +9291,6 @@ export const news: NewsBrief[] = [
       "article-94690d38",
       "94690d38",
       "red-hat-issues-important-cockpit-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-plugins-bad-free-secur-26f8d797",
-    "title": "Red Hat Releases gstreamer1-plugins-bad-free Security Patch",
-    "summary": "A flaw in gstreamer1-plugins-bad-free on RHEL 8.6 allows potential exploitation via media components. Red Hat rates the issue as Important, assigns a CVSS base score, but no public exploit is known. A security update is available for both Advanced Mission Critical and Extended Update Support; apply it promptly to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119857",
-    "publishedAt": "2026-12-21T03:05:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-plugins-bad-free-secur",
-      "article-26f8d797",
-      "26f8d797",
-      "red-hat-releases-gstreamer1-plugins-bad-free-secur-2ef2bb",
-      "red-hat-releases-gstreamer1-plugins-bad-free-security-patch"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-plugins-good-security-pa-f6763565",
-    "title": "Red Hat Issues gstreamer1-plugins-good Security Patch",
-    "summary": "A vulnerability in gstreamer1-plugins-good on RHEL 9.6 permits potential exploitation through media handling routines. Red Hat classifies the flaw as Important, provides a CVSS base score, and no public exploit has been disclosed. The vendor has issued a patch for Extended Update Support; administrators should install it promptly to reduce risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119843",
-    "publishedAt": "2026-12-21T03:04:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-plugins-good-security-pa",
-      "article-f6763565",
-      "f6763565",
-      "red-hat-issues-gstreamer1-plugins-good-security-pa-2ef2bb",
-      "red-hat-issues-gstreamer1-plugins-good-security-patch"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gdm-security-update-for-rhel-9-8-fc859846",
-    "title": "Red Hat Releases gdm Security Update for RHEL 9.8",
-    "summary": "Red Hat issued a gdm security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating; CVSS base scores for each flaw are listed in the referenced CVE links. Administrators should apply the gdm update promptly to mitigate the identified weaknesses and review the CVE details for remediation guidance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119850",
-    "publishedAt": "2026-12-21T03:02:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gdm-security-update-for-rhel-9-8",
-      "article-fc859846",
-      "fc859846",
-      "red-hat-releases-gdm-security-update-for-rhel-9-8-2ef2bb"
     ]
   }
 ];

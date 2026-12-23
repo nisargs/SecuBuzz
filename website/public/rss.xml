@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:47:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:59:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>DigiCert, Barnes &amp; Noble Scripts Compromised, Card Data Stolen</title>
@@ -44,6 +44,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-122205-important-kpatch-patch-5-14-0-570-d68aee13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122205-important-kpatch-patch-5-14-0-570-d68aee13</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:09:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122205">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
       <link>https://secubuzz.com/news/critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/critical-mongodb-ops-manager-flaw-lets-unauthentic-bb9df94f</guid>
@@ -62,12 +71,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-122202-important-kpatch-patch-5-14-0-687-e6b2a480</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122202-important-kpatch-patch-5-14-0-687-e6b2a480</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:00:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122202">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Adobe Issues Vulnerability Advisory for Multiple Products</title>
       <link>https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</guid>
       <description><![CDATA[Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:53:14 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</guid>
+      <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:50:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 08:06:30 GMT</pubDate>
       <source url="https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Update for NVIDIA RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-nvidia-rhel-10-f40ff1db</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-nvidia-rhel-10-f40ff1db</guid>
-      <description><![CDATA[Red Hat released a kernel update for NVIDIA on RHEL 10, fixing a critical kernel flaw. The advisory cites several CVEs with CVSS scores, but no active exploitation has been reported, and the patch is rated Important. Teams should apply the kernel patch promptly to mitigate the vulnerability and preserve system stability.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:59:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122069">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Top WAFs for Indian Businesses 2027</title>
-      <link>https://secubuzz.com/news/top-wafs-for-indian-businesses-2027-1ec6f85e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-wafs-for-indian-businesses-2027-1ec6f85e</guid>
-      <description><![CDATA[The article ranks web application firewalls for Indian enterprises in 2027, noting rapid digitization, fintech growth, and expanding government services. It highlights regulatory pressure from CERT-In reporting and the DPDP Act, stressing data-residency compliance and cost-effective security for SMBs. The piece advises evaluating vendors on performance, local support, and pricing to align WAF choices with regulatory and operational needs.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:48:35 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-solutions-in-india/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WAF Pricing Models Compared for 2027</title>
-      <link>https://secubuzz.com/news/waf-pricing-models-compared-for-2027-4c7726c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/waf-pricing-models-compared-for-2027-4c7726c2</guid>
-      <description><![CDATA[The article ranks 10 WAF solutions for 2027, comparing pricing models like per-request, per-application, bandwidth, and rule count. It highlights hidden costs like overage charges during traffic spikes, tuning services, and tier upgrades for higher performance. The piece advises teams to factor total cost of ownership and operational overhead when selecting a WAF to avoid surprises.]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:44:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/waf-pricing-comparison/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

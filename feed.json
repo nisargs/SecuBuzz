@@ -64,6 +64,23 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:122205",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122205",
+    "title": "RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+    "headline": "RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-23T16:09:03.000Z",
+    "ingestedAt": "2026-12-23T17:56:37.893Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
     "sourceUrl": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -100,6 +117,23 @@
     "isFallback": true
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:122202",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122202",
+    "title": "RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+    "headline": "RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-23T16:00:08.000Z",
+    "ingestedAt": "2026-12-23T17:56:37.895Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
     "title": "Adobe Issues Vulnerability Advisory for Multiple Products",
@@ -114,6 +148,23 @@
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
     "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:122201",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122201",
+    "title": "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+    "headline": "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-23T15:50:20.000Z",
+    "ingestedAt": "2026-12-23T17:57:48.642Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:122203",
@@ -8090,54 +8141,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:119851",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119857",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119857",
-    "title": "Red Hat Releases gstreamer1-plugins-bad-free Security Patch",
-    "headline": "Red Hat Releases gstreamer1-plugins-bad-free Security Patch",
-    "summary": "A flaw in gstreamer1-plugins-bad-free on RHEL 8.6 allows potential exploitation via media components. Red Hat rates the issue as Important, assigns a CVSS base score, but no public exploit is known. A security update is available for both Advanced Mission Critical and Extended Update Support; apply it promptly to mitigate risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T03:05:02.000Z",
-    "ingestedAt": "2026-12-21T03:43:17.339Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119857",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119843",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119843",
-    "title": "Red Hat Issues gstreamer1-plugins-good Security Patch",
-    "headline": "Red Hat Issues gstreamer1-plugins-good Security Patch",
-    "summary": "A vulnerability in gstreamer1-plugins-good on RHEL 9.6 permits potential exploitation through media handling routines. Red Hat classifies the flaw as Important, provides a CVSS base score, and no public exploit has been disclosed. The vendor has issued a patch for Extended Update Support; administrators should install it promptly to reduce risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T03:04:05.000Z",
-    "ingestedAt": "2026-12-21T03:43:17.340Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119843",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119850",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119850",
-    "title": "Red Hat Releases gdm Security Update for RHEL 9.8",
-    "headline": "Red Hat Releases gdm Security Update for RHEL 9.8",
-    "summary": "Red Hat issued a gdm security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating; CVSS base scores for each flaw are listed in the referenced CVE links. Administrators should apply the gdm update promptly to mitigate the identified weaknesses and review the CVE details for remediation guidance.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T03:02:29.000Z",
-    "ingestedAt": "2026-12-21T04:43:13.670Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119850",
     "additionalSources": []
   }
 ]
