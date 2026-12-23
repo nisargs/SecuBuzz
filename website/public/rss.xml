@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:48:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</title>
+      <link>https://secubuzz.com/news/node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5</guid>
+      <description><![CDATA[CVE-2026-143945 is a critical Node.js JSON.parse flaw that lets unauthenticated attackers crash apps and run code. The flaw arises from input validation gaps during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft advises applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.]]></description>
+      <pubDate>Wed, 23 Dec 2026 02:43:08 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Microsoft Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>W3C Breached via Critical HTML Validator Vulnerability</title>
+      <link>https://secubuzz.com/news/w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca</guid>
+      <description><![CDATA[An attacker exploited a critical flaw in W3C’s public HTML validator, breaching internal infrastructure and stealing password hashes. The vulnerability enabled unauthenticated remote code execution via crafted HTML, allowing access to sensitive records for about 32 hours. W3C detected the breach, revoked compromised credentials, reset all passwords, and patched the validator to block further attacks.]]></description>
+      <pubDate>Wed, 23 Dec 2026 02:25:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/w3c-html-validator-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Nodejs:26 Update Addresses Security Flaws on RHEL9</title>
       <link>https://secubuzz.com/news/nodejs-26-update-addresses-security-flaws-on-rhel9-a3a2dc6e</link>
@@ -24,6 +42,15 @@
       <pubDate>Wed, 23 Dec 2026 01:39:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121970">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Adds ServiceNow and Apple MobileBackup CVEs to KEV</title>
+      <link>https://secubuzz.com/news/cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a</guid>
+      <description><![CDATA[CISA added two exploited vulnerabilities, ServiceNow CVE-2026-138442 and Apple MobileBackup CVE-2026-145459, to the KEV list. Both flaws enable unauthenticated remote code execution via insecure AI modules and backup data handling, respectively, and have public proof-of-concept exploits. CISA recommends applying the vendor patches, following the provided PoC audit, and monitoring for anomalous activity to mitigate the risks.]]></description>
+      <pubDate>Wed, 23 Dec 2026 01:25:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/cisa-kev-servicenow-cve-2026-138442-apple-cve-2026-145459">CyberNews AI</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Releases Node.js 24 Security Update</title>
@@ -278,6 +305,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases dbus Security Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-releases-dbus-security-update-for-rhel-10-f09c1663</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-dbus-security-update-for-rhel-10-f09c1663</guid>
+      <description><![CDATA[Red Hat released a dbus security update for Red Hat Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available via the referenced CVE links. Users should apply the patch immediately and verify that dbus is running the latest version to mitigate potential exploitation.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:03:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121626">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Kafka 3.2.2 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kafka-3-2-2-security-update-5c68bd98</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kafka-3-2-2-security-update-5c68bd98</guid>
+      <description><![CDATA[Red Hat released Streams for Apache Kafka 3.2.2, fixing multiple security issues in the product. The update is rated Important, with CVSS base scores linked to each CVE in the advisory, indicating moderate to high severity. Apply the update promptly via the Red Hat Customer Portal to mitigate the identified vulnerabilities.]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:01:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121681">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Apple Releases macOS 27.4 Beta 1 v2</title>
       <link>https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-4-beta-1-v2-8949d20d</guid>
@@ -303,6 +348,15 @@
       <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
       <source url="https://developer.apple.com/news/releases/release-20261222e/">Apple Security Updates</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Shadow-Utils Privilege Escalation Fix</title>
+      <link>https://secubuzz.com/news/shadow-utils-privilege-escalation-fix-dd1bbc99</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/shadow-utils-privilege-escalation-fix-dd1bbc99</guid>
+      <description><![CDATA[Red Hat released an important security update for shadow-utils on RHEL 8, addressing privilege escalation flaws. The advisory references multiple CVEs with CVSS scores, but no specific identifiers are listed; the flaws involve improper handling of user-supplied data during authentication. Users should apply the latest shadow-utils update via yum or dnf to mitigate the risk; no workarounds are currently recommended.]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:45:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:121604">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>W3C Breach via HTML Validator Flaw</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 22 Dec 2026 16:32:08 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:121578: Important: rust-sequoia-sqv security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000</guid>
-      <description><![CDATA[An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:30:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121578">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4</title>
-      <link>https://secubuzz.com/news/samba-vulnerability-cve-2026-125632-affects-versio-c77d9738</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/samba-vulnerability-cve-2026-125632-affects-versio-c77d9738</guid>
-      <description><![CDATA[Samba versions prior to 4.25.4, 4.24.11, 4.23.15, and 4.22 contain CVE-2026-125632, a critical flaw affecting the SMB protocol implementation. The vulnerability permits remote attackers to execute arbitrary code via crafted SMB packets, potentially compromising affected servers without authentication. Administrators should update Samba to the latest release and review the advisory’s links for detailed patch instructions.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:30:17 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat NSS Security Bug Fix (RHSA-2026:121541)</title>
-      <link>https://secubuzz.com/news/red-hat-nss-security-bug-fix-rhsa-2026-121541-3af5dec4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-nss-security-bug-fix-rhsa-2026-121541-3af5dec4</guid>
-      <description><![CDATA[Red Hat issued RHSA-2026:121541, fixing a flaw in the NSS library that could enable memory corruption or privilege escalation via malformed certificates. The flaw stems from improper validation of certificate fields; no public exploit is known, but local attackers could potentially exploit it. Red Hat advises installing the updated NSS package from the latest RHSA release to mitigate the vulnerability.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:26:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121541">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>UK PM Urges Faster AI Cyber Defense Response</title>
-      <link>https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2</guid>
-      <description><![CDATA[Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
-      <source url="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Yazio Breach Exposes 26.5M Users&apos; Personal Data</title>
-      <link>https://secubuzz.com/news/yazio-breach-exposes-26-5m-users-personal-data-c78f24fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yazio-breach-exposes-26-5m-users-personal-data-c78f24fa</guid>
-      <description><![CDATA[A data breach at Yazio exposed personal information for about 26.5 million users, including names, emails, body measurements, and subscription records. Passwords, full credit card numbers, and bank account numbers were not affected, but the unauthorized access began on November 15, 2026. Yazio discovered the breach, notified users, and is working to secure its systems and prevent future incidents.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/yazio-hacked-users-data-exposed/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-141762: Input Authorization Flaw</title>
-      <link>https://secubuzz.com/news/chromium-cve-2026-141762-input-authorization-flaw-980fc6a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-cve-2026-141762-input-authorization-flaw-980fc6a4</guid>
-      <description><![CDATA[CVE-2026-141762 exposes an incorrect authorization flaw in Chromium's input handling, potentially allowing privilege escalation on affected browsers. The vulnerability, lacking a public CVSS score, was identified by Chrome and is considered a high-severity flaw due to its impact on user data integrity. Google has released a patch in the latest Chrome update; administrators should upgrade immediately to prevent exploitation.]]></description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762">Microsoft MSRC</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

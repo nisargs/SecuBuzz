@@ -11354,5 +11354,15 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
   "https://access.redhat.com/errata/RHSA-2026:121554",
-  "https://access.redhat.com/errata/RHSA-2026:121553"
+  "https://access.redhat.com/errata/RHSA-2026:121553",
+  "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+  "https://cybersecuritynews.com/w3c-html-validator-breach/",
+  "https://www.cybernewsai.com/blog/cisa-kev-servicenow-cve-2026-138442-apple-cve-2026-145459",
+  "https://access.redhat.com/errata/RHSA-2026:121626",
+  "https://access.redhat.com/errata/RHSA-2026:121681",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
+  "https://access.redhat.com/errata/RHSA-2026:121604"
 ]

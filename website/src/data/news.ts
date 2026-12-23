@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "node-js-json-parse-vulnerability-allows-unauthenti-28bd8fc5",
+    "title": "Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution",
+    "summary": "CVE-2026-143945 is a critical Node.js JSON.parse flaw that lets unauthenticated attackers crash apps and run code. The flaw arises from input validation gaps during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft advises applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "publishedAt": "2026-12-23T02:43:08.000Z",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-json-parse-vulnerability-allows-unauthenti",
+      "article-28bd8fc5",
+      "28bd8fc5",
+      "node-js-json-parse-vulnerability-allows-unauthenti-f01ae0",
+      "node-js-json-parse-vulnerability-allows-unauthenticated-code"
+    ]
+  },
+  {
+    "slug": "w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca",
+    "title": "W3C Breached via Critical HTML Validator Vulnerability",
+    "summary": "An attacker exploited a critical flaw in W3C’s public HTML validator, breaching internal infrastructure and stealing password hashes. The vulnerability enabled unauthenticated remote code execution via crafted HTML, allowing access to sensitive records for about 32 hours. W3C detected the breach, revoked compromised credentials, reset all passwords, and patched the validator to block further attacks.",
+    "category": "Breach",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+    "publishedAt": "2026-12-23T02:25:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "w3c-breached-via-critical-html-validator-vulnerabi",
+      "article-42b4dbca",
+      "42b4dbca",
+      "w3c-breached-via-critical-html-validator-vulnerabi-8b77d8",
+      "w3c-breached-via-critical-html-validator-vulnerability"
+    ]
+  },
+  {
     "slug": "nodejs-26-update-addresses-security-flaws-on-rhel9-a3a2dc6e",
     "title": "Nodejs:26 Update Addresses Security Flaws on RHEL9",
     "summary": "A security update for the nodejs:26 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update mitigates unspecified bugs that could allow attackers to execute arbitrary code, with CVSS scores available via linked CVE references, and is classified as Important by Red Hat Product Security. Red Hat recommends applying the nodejs:26 update immediately; no additional workarounds are required.",
@@ -44,6 +84,28 @@ export const news: NewsBrief[] = [
       "article-fff2d724",
       "fff2d724",
       "nodejs-24-update-fixes-security-issues-on-rhel9-2efd33"
+    ]
+  },
+  {
+    "slug": "cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a",
+    "title": "CISA Adds ServiceNow and Apple MobileBackup CVEs to KEV",
+    "summary": "CISA added two exploited vulnerabilities, ServiceNow CVE-2026-138442 and Apple MobileBackup CVE-2026-145459, to the KEV list. Both flaws enable unauthenticated remote code execution via insecure AI modules and backup data handling, respectively, and have public proof-of-concept exploits. CISA recommends applying the vendor patches, following the provided PoC audit, and monitoring for anomalous activity to mitigate the risks.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-servicenow-cve-2026-138442-apple-cve-2026-145459",
+    "publishedAt": "2026-12-23T01:25:00.000Z",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-servicenow-and-apple-mobilebackup-cves-t",
+      "article-c8b7999a",
+      "c8b7999a",
+      "cisa-adds-servicenow-and-apple-mobilebackup-cves-t-764663",
+      "cisa-adds-servicenow-and-apple-mobilebackup-cves-to-kev"
     ]
   },
   {
@@ -561,6 +623,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-dbus-security-update-for-rhel-10-f09c1663",
+    "title": "Red Hat Releases dbus Security Update for RHEL 10.2",
+    "summary": "Red Hat released a dbus security update for Red Hat Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available via the referenced CVE links. Users should apply the patch immediately and verify that dbus is running the latest version to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121626",
+    "publishedAt": "2026-12-22T18:03:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-dbus-security-update-for-rhel-10",
+      "article-f09c1663",
+      "f09c1663",
+      "red-hat-releases-dbus-security-update-for-rhel-10-2efd28",
+      "red-hat-releases-dbus-security-update-for-rhel-10-2"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kafka-3-2-2-security-update-5c68bd98",
+    "title": "Red Hat Releases Kafka 3.2.2 Security Update",
+    "summary": "Red Hat released Streams for Apache Kafka 3.2.2, fixing multiple security issues in the product. The update is rated Important, with CVSS base scores linked to each CVE in the advisory, indicating moderate to high severity. Apply the update promptly via the Red Hat Customer Portal to mitigate the identified vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121681",
+    "publishedAt": "2026-12-22T18:01:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kafka-3-2-2-security-update",
+      "article-5c68bd98",
+      "5c68bd98",
+      "red-hat-releases-kafka-3-2-2-security-update-2efd28"
+    ]
+  },
+  {
     "slug": "apple-releases-macos-27-4-beta-1-v2-8949d20d",
     "title": "Apple Releases macOS 27.4 Beta 1 v2",
     "summary": "Apple released macOS 27.4 beta 1 v2 (26D5036l), offering new features and performance improvements. The beta includes updates to system libraries, security modules, and user interface components, but no critical vulnerabilities are reported. Users should install the beta through the official Apple Developer portal and monitor release notes for subsequent latest patches.",
@@ -612,6 +711,24 @@ export const news: NewsBrief[] = [
       "article-b16ff20a",
       "b16ff20a",
       "apple-releases-ipados-27-4-beta-1-2889c7"
+    ]
+  },
+  {
+    "slug": "shadow-utils-privilege-escalation-fix-dd1bbc99",
+    "title": "Shadow-Utils Privilege Escalation Fix",
+    "summary": "Red Hat released an important security update for shadow-utils on RHEL 8, addressing privilege escalation flaws. The advisory references multiple CVEs with CVSS scores, but no specific identifiers are listed; the flaws involve improper handling of user-supplied data during authentication. Users should apply the latest shadow-utils update via yum or dnf to mitigate the risk; no workarounds are currently recommended.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121604",
+    "publishedAt": "2026-12-22T17:45:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "shadow-utils-privilege-escalation-fix",
+      "article-dd1bbc99",
+      "dd1bbc99",
+      "shadow-utils-privilege-escalation-fix-2efd27"
     ]
   },
   {
@@ -906,6 +1023,48 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155251-improper-synchronization-in-e57061a8",
+    "title": "Chrome CVE-2026-155251: Improper Synchronization in Interstitials",
+    "summary": "Chromium’s CVE-2026-155251 exposes a race condition in Interstitials, allowing concurrent execution on a shared resource due to improper synchronization. The flaw could enable attackers to manipulate page rendering or trigger denial-of-service, though no active exploitation has been reported. Microsoft Edge and Google Chrome have released patches; users should update to the latest version to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155251"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155251-improper-synchronization-in",
+      "article-e57061a8",
+      "e57061a8",
+      "chrome-cve-2026-155251-improper-synchronization-in-1fb21e",
+      "chrome-cve-2026-155251-improper-synchronization-in-interstit"
+    ]
+  },
+  {
+    "slug": "chrome-cve-2026-155244-incorrect-authorization-in-2f5c5452",
+    "title": "Chrome CVE-2026-155244: Incorrect Authorization in Downloads",
+    "summary": "Chromium’s CVE-2026-155244 reveals an authorization bypass in the Downloads module, permitting users to access or modify files without proper permission checks. This flaw could allow attackers to download malicious content or tamper with user data, but no exploitation evidence has surfaced. Google Chrome and Microsoft Edge have issued patches; updating to the latest release is recommended to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155244"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-cve-2026-155244-incorrect-authorization-in",
+      "article-2f5c5452",
+      "2f5c5452",
+      "chrome-cve-2026-155244-incorrect-authorization-in-1fb21e",
+      "chrome-cve-2026-155244-incorrect-authorization-in-downloads"
     ]
   },
   {
@@ -2816,6 +2975,46 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chrome-garbagecollection-use-after-free-671dad41",
+    "title": "Chrome GarbageCollection Use-After-Free",
+    "summary": "A use-after-free flaw in Chrome’s GarbageCollection routine enables attackers to execute arbitrary code. CVE-2026-141879 arises from improper reference counting during object cleanup, potentially exploitable via crafted web content, though no active exploitation has been observed. Microsoft issued a patch; users should upgrade Chrome to the latest release to address the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
+    "publishedAt": "2026-12-22T08:29:16.000Z",
+    "cves": [
+      "CVE-2026-141879"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-garbagecollection-use-after-free",
+      "article-671dad41",
+      "671dad41",
+      "chrome-garbagecollection-use-after-free-1fc1f0"
+    ]
+  },
+  {
+    "slug": "chrome-v8-buffer-overflow-exposed-9438e496",
+    "title": "Chrome V8 Buffer Overflow Exposed",
+    "summary": "A buffer overflow in Chrome’s V8 engine lets attackers execute arbitrary code. CVE-2026-141872 stems from unchecked bounds during object allocation, potentially exploitable via crafted web content in the wild, though no active attacks are reported. Microsoft released a patch; users should update Chrome to the latest version to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
+    "publishedAt": "2026-12-22T08:29:10.000Z",
+    "cves": [
+      "CVE-2026-141872"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-v8-buffer-overflow-exposed",
+      "article-9438e496",
+      "9438e496",
+      "chrome-v8-buffer-overflow-exposed-1fc1f0"
     ]
   },
   {
@@ -9081,203 +9280,6 @@ export const news: NewsBrief[] = [
       "article-6def5194",
       "6def5194",
       "rhsa-2026-118809-important-php-security-update-2ef246"
-    ]
-  },
-  {
-    "slug": "microsoft-accelerates-post-quantum-cryptography-tr-e70b8ab2",
-    "title": "Microsoft Accelerates Post-Quantum Cryptography Transition",
-    "summary": "Microsoft outlines a strategy to accelerate the industry’s shift toward post-quantum cryptography, addressing the impending threat of quantum-enabled attacks. The article explains the technical challenges of replacing legacy asymmetric algorithms with quantum-resistant primitives, noting performance trade-offs and interoperability constraints. It recommends phased adoption, standardization participation, and ongoing monitoring of emerging PQC algorithms to ensure secure deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-    "publishedAt": "2026-12-18T17:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-accelerates-post-quantum-cryptography-tr",
-      "article-e70b8ab2",
-      "e70b8ab2",
-      "microsoft-accelerates-post-quantum-cryptography-tr-19e6d7",
-      "microsoft-accelerates-post-quantum-cryptography-transition"
-    ]
-  },
-  {
-    "slug": "mdash-detects-cryptographic-weaknesses-in-source-c-151da717",
-    "title": "MDASH Detects Cryptographic Weaknesses in Source Code",
-    "summary": "Microsoft introduces MDASH, a static analysis tool that scans source code for cryptographic primitives and flags insecure or deprecated algorithms. The engine flags legacy ciphers, weak key lengths, and quantum-resistant gaps, offering a security impact assessment. Users can apply remediation steps, update to PQC-ready libraries, and integrate MDASH into CI pipelines to maintain cryptographic hygiene.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-    "publishedAt": "2026-12-18T17:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mdash-detects-cryptographic-weaknesses-in-source-c",
-      "article-151da717",
-      "151da717",
-      "mdash-detects-cryptographic-weaknesses-in-source-c-102302",
-      "mdash-detects-cryptographic-weaknesses-in-source-code"
-    ]
-  },
-  {
-    "slug": "chrome-dev-channel-updated-to-162-0-8222-0-6c06f90a",
-    "title": "Chrome Dev Channel Updated to 162.0.8222.0",
-    "summary": "Google Chrome’s Dev channel received an update to version 162.0.8222.0 for Windows, macOS, and Linux platforms. The release includes various bug fixes and performance improvements, with a detailed change log available in the project’s Git repository. Users on the Dev channel should install the update promptly and report any new issues through the Chrome bug-tracking system or community forum.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html",
-    "publishedAt": "2026-12-18T16:58:32.345Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-channel-updated-to-162-0-8222-0",
-      "article-6c06f90a",
-      "6c06f90a",
-      "chrome-dev-channel-updated-to-162-0-8222-0-6d7c9f"
-    ]
-  },
-  {
-    "slug": "rpki-trust-anchor-outage-affects-bgp-routing-eaa250b1",
-    "title": "RPKI Trust Anchor Outage Affects BGP Routing",
-    "summary": "On November 18, 2026, a renewed RPKI Trust Anchor from RIPE NCC caused an outage that disrupted validation for several networks, destabilizing BGP. The incident exposed the fragility of a single trust anchor and showed how missing ROAs can lead to route hijacks. The article recommends deploying multiple trust anchors, fallback validation, and RPKI status monitoring to mitigate future outages.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-    "publishedAt": "2026-12-18T16:45:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rpki-trust-anchor-outage-affects-bgp-routing",
-      "article-eaa250b1",
-      "eaa250b1",
-      "rpki-trust-anchor-outage-affects-bgp-routing-663070"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-single-http-request-for-system-a-1dcbb896",
-    "title": "NemesIIS Exploits Single HTTP Request for SYSTEM Access",
-    "summary": "NemesIIS lets attackers inject ASP.NET code via a single unauthenticated HTTP request against vulnerable web servers. The flaw grants attackers access to machine keys, deploys web shells, and escalates privileges to SYSTEM, enabling full control over the compromised host. Administrators should patch affected IIS installations, restrict anonymous access, and monitor for anomalous code execution or unauthorized key usage.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
-    "publishedAt": "2026-12-18T16:08:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploits-single-http-request-for-system-a",
-      "article-1dcbb896",
-      "1dcbb896",
-      "nemesiis-exploits-single-http-request-for-system-a-c9ac18",
-      "nemesiis-exploits-single-http-request-for-system-access"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153122-use-after-free-in-chrome-e581dd0b",
-    "title": "Chromium CVE-2026-153122: Use After Free in Chrome Scroll",
-    "summary": "A use-after-free flaw (CVE-2026-153122) in Chrome’s Scroll component can corrupt memory during complex page rendering. The bug stems from improper reference counting when deallocating scroll buffers, potentially enabling arbitrary code execution. Google released a patch in Chrome 2026.12.1; Microsoft Edge users should update to the latest Chromium-based build to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153122",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153122"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153122-use-after-free-in-chrome",
-      "article-e581dd0b",
-      "e581dd0b",
-      "chromium-cve-2026-153122-use-after-free-in-chrome-1fb30b",
-      "chromium-cve-2026-153122-use-after-free-in-chrome-scroll"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153123-use-after-free-in-chrome-7f9c1a8d",
-    "title": "Chromium CVE-2026-153123: Use After Free in Chrome WebAppInstalls",
-    "summary": "A use-after-free flaw (CVE-2026-153123) in Chrome’s WebAppInstalls module can corrupt memory when installing web applications. The vulnerability arises from unsafe handling of installation callbacks, allowing attackers to trigger arbitrary code execution. Google patched the issue in Chrome 2026.12.1; Microsoft Edge users should install the latest Chromium-based update to mitigate the flaw.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153123",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153123"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153123-use-after-free-in-chrome",
-      "article-7f9c1a8d",
-      "7f9c1a8d",
-      "chromium-cve-2026-153123-use-after-free-in-chrome-1fb30b",
-      "chromium-cve-2026-153123-use-after-free-in-chrome-webappinst"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153293-incomplete-cleanup-in-gue-dd59796c",
-    "title": "Chromium CVE-2026-153293: Incomplete Cleanup in GuestView",
-    "summary": "An incomplete cleanup flaw (CVE-2026-153293) in Chrome’s GuestView component can leave residual data after a guest session ends. The bug results from missing deallocation of shared memory buffers, potentially exposing sensitive information to subsequent users. Google released a patch in Chrome 2026.12.1; Microsoft Edge users should update to the latest Chromium-based build to prevent data leakage.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153293",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153293"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153293-incomplete-cleanup-in-gue",
-      "article-dd59796c",
-      "dd59796c",
-      "chromium-cve-2026-153293-incomplete-cleanup-in-gue-1fb306",
-      "chromium-cve-2026-153293-incomplete-cleanup-in-guestview"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153294-memory-corruption-in-shap-21635883",
-    "title": "Chromium CVE-2026-153294: Memory Corruption in ShapeDetection",
-    "summary": "A memory corruption flaw (CVE-2026-153294) in Chrome’s ShapeDetection module can corrupt internal buffers during image analysis. The issue stems from unchecked bounds checks on shape data arrays, allowing attackers to trigger arbitrary code execution. Google patched the vulnerability in Chrome 2026.12.1; Microsoft Edge users should install the latest Chromium-based update to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153294",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153294"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153294-memory-corruption-in-shap",
-      "article-21635883",
-      "21635883",
-      "chromium-cve-2026-153294-memory-corruption-in-shap-1fb306",
-      "chromium-cve-2026-153294-memory-corruption-in-shapedetection"
-    ]
-  },
-  {
-    "slug": "chromium-buffer-overflow-in-v8-cve-2026-153244-c70c649f",
-    "title": "Chromium Buffer Overflow in V8 (CVE-2026-153244)",
-    "summary": "A buffer overflow in Chrome's V8 engine (CVE-2026-153244) permits arbitrary code execution via crafted input. The flaw stems from unchecked bounds during string concatenation, enabling memory corruption that could lead to remote code execution. Microsoft Edge (Chromium-based) includes the same patch; users should update to the latest Edge or Chrome release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153244"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-buffer-overflow-in-v8-cve-2026-153244",
-      "article-c70c649f",
-      "c70c649f",
-      "chromium-buffer-overflow-in-v8-cve-2026-153244-1fb307"
     ]
   }
 ];
