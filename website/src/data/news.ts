@@ -11,6 +11,172 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c",
+    "title": "Defendant Pleads Guilty to Laundering $3 Million Crypto",
+    "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge DeFi heist, one of the largest cryptocurrency thefts. The defendant admitted transferring the illicit funds through multiple exchanges and mixers to obscure their origin. Law enforcement has seized assets and is pursuing further restitution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "publishedAt": "2026-12-23T08:30:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "defendant-pleads-guilty-to-laundering-3-million-cr",
+      "article-6b2b4c7c",
+      "6b2b4c7c",
+      "defendant-pleads-guilty-to-laundering-3-million-cr-6a5af0",
+      "defendant-pleads-guilty-to-laundering-3-million-crypto"
+    ]
+  },
+  {
+    "slug": "wireshark-adds-process-metadata-capture-feature-d54552c8",
+    "title": "Wireshark Adds Process Metadata Capture Feature",
+    "summary": "Wireshark has introduced a new process metadata capture feature that records process identifiers, names, and command lines during packet capture sessions. The enhancement enables analysts to correlate network traffic with originating processes, improving troubleshooting and forensic investigations. Users should upgrade to Wireshark 4.0 or later to access the feature and consult the release notes for configuration guidance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33650",
+    "publishedAt": "2026-12-23T08:24:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-adds-process-metadata-capture-feature",
+      "article-d54552c8",
+      "d54552c8",
+      "wireshark-adds-process-metadata-capture-feature-57dd85"
+    ]
+  },
+  {
+    "slug": "whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9",
+    "title": "WhatsApp Deploys Hybrid Post-Quantum Encryption",
+    "summary": "WhatsApp is rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, pairing current E2E encryption with quantum-resistant algorithms. The upgrade mitigates the risk that future quantum computers could decrypt recorded chats, preserving long-term confidentiality. Users should update to the latest WhatsApp version to receive the new protection and ensure compatibility with existing contacts.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "publishedAt": "2026-12-23T08:21:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-deploys-hybrid-post-quantum-encryption",
+      "article-9bbd1de9",
+      "9bbd1de9",
+      "whatsapp-deploys-hybrid-post-quantum-encryption-ea368f"
+    ]
+  },
+  {
+    "slug": "defending-against-agentic-attacks-without-stack-re-c3508f55",
+    "title": "Defending Against Agentic Attacks Without Stack Replacement",
+    "summary": "AI-driven attacks are evolving into agentic threats that autonomously adapt and move through the attack lifecycle faster than traditional security operations. These attackers can reason, adjust strategies, and exploit weaknesses without human-speed decisions, straining detection systems and incident response. Teams should deploy adaptive defenses, continuous monitoring, and automated response to counter agentic behavior without replacing their existing security stack.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+    "publishedAt": "2026-12-23T08:08:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "defending-against-agentic-attacks-without-stack-re",
+      "article-c3508f55",
+      "c3508f55",
+      "defending-against-agentic-attacks-without-stack-re-540353",
+      "defending-against-agentic-attacks-without-stack-replacement"
+    ]
+  },
+  {
+    "slug": "trellix-confirms-0-day-exploitation-of-hx-applianc-2822d292",
+    "title": "Trellix Confirms 0-Day Exploitation of HX Appliances",
+    "summary": "Trellix confirmed attackers exploited a zero-day flaw in its HX security appliances, enabling remote takeover of internet-facing devices without authentication. The vulnerability allowed unauthenticated remote code execution, granting full control, and was actively leveraged by a few customers before a patch. Trellix issued an emergency patch on December 5, 2026; teams should apply it immediately and verify appliance integrity.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
+    "publishedAt": "2026-12-23T08:06:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trellix-confirms-0-day-exploitation-of-hx-applianc",
+      "article-2822d292",
+      "2822d292",
+      "trellix-confirms-0-day-exploitation-of-hx-applianc-1c96f1",
+      "trellix-confirms-0-day-exploitation-of-hx-appliances"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-update-for-nvidia-rhel-10-f40ff1db",
+    "title": "Red Hat Releases Kernel Update for NVIDIA RHEL 10",
+    "summary": "Red Hat released a kernel update for NVIDIA on RHEL 10, fixing a critical kernel flaw. The advisory cites several CVEs with CVSS scores, but no active exploitation has been reported, and the patch is rated Important. Teams should apply the kernel patch promptly to mitigate the vulnerability and preserve system stability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122069",
+    "publishedAt": "2026-12-23T07:59:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-update-for-nvidia-rhel-10",
+      "article-f40ff1db",
+      "f40ff1db",
+      "red-hat-releases-kernel-update-for-nvidia-rhel-10-2efd86"
+    ]
+  },
+  {
+    "slug": "waf-pricing-models-compared-for-2027-4c7726c2",
+    "title": "WAF Pricing Models Compared for 2027",
+    "summary": "The article ranks 10 WAF solutions for 2027, comparing pricing models like per-request, per-application, bandwidth, and rule count. It highlights hidden costs like overage charges during traffic spikes, tuning services, and tier upgrades for higher performance. The piece advises teams to factor total cost of ownership and operational overhead when selecting a WAF to avoid surprises.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/waf-pricing-comparison/",
+    "publishedAt": "2026-12-23T07:44:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "waf-pricing-models-compared-for-2027",
+      "article-4c7726c2",
+      "4c7726c2",
+      "waf-pricing-models-compared-for-2027-42ee9b"
+    ]
+  },
+  {
+    "slug": "imperva-alternatives-ranked-for-2027-324552ef",
+    "title": "Imperva Alternatives Ranked for 2027",
+    "summary": "The article lists 10 Imperva alternatives, ranking them by power for 2027 and noting deployment and feature differences. It examines criteria such as cloud-native delivery, cloud integration, API-first design, and performance-led edge, highlighting trade-offs between lightweight and comprehensive protection. The piece helps teams evaluate vendor fit and cost implications when choosing lighter or more specialized application security solutions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/imperva-alternatives/",
+    "publishedAt": "2026-12-23T07:39:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "imperva-alternatives-ranked-for-2027",
+      "article-324552ef",
+      "324552ef",
+      "imperva-alternatives-ranked-for-2027-10f718"
+    ]
+  },
+  {
+    "slug": "stolen-ivanti-credentials-enable-microsoft-365-ema-a6931829",
+    "title": "Stolen Ivanti Credentials Enable Microsoft 365 Email Access",
+    "summary": "Hackers used stolen Ivanti credentials to read Microsoft 365 emails and harvest Azure storage keys and Kubernetes admin credentials. They authenticated as trusted apps, bypassing user sign-in and MFA, exposing privileged data via a credential-reuse flaw that allowed remote access. Ivanti must enforce MFA for application credentials, rotate compromised keys, and customers should apply patches and monitor for anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/",
+    "publishedAt": "2026-12-23T07:37:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stolen-ivanti-credentials-enable-microsoft-365-ema",
+      "article-a6931829",
+      "a6931829",
+      "stolen-ivanti-credentials-enable-microsoft-365-ema-41f7af",
+      "stolen-ivanti-credentials-enable-microsoft-365-email-access"
+    ]
+  },
+  {
     "slug": "financial-services-waf-power-rankings-2027-81e86019",
     "title": "Financial Services WAF Power Rankings 2027",
     "summary": "The 2027 WAF power rankings assess firewalls for banks, mobile banking, card-payment flows, trading front ends, and open-banking interfaces. These applications expose money and personal data to public view, attracting criminals and regulatory scrutiny, making robust WAF protection essential. The rankings evaluate WAFs against OWASP threat categories, guiding institutions to choose solutions that mitigate common web vulnerabilities.",
@@ -9088,186 +9254,6 @@ export const news: NewsBrief[] = [
       "53524703",
       "aws-freertos-plus-tcp-cves-threaten-network-stabil-510c8b",
       "aws-freertos-plus-tcp-cves-threaten-network-stability"
-    ]
-  },
-  {
-    "slug": "issue-with-aws-lambda-deploy-github-action-credent-5661e347",
-    "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
-    "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
-    "publishedAt": "2026-12-18T22:21:48.000Z",
-    "cves": [
-      "CVE-2026-155687",
-      "CVE-2026-155688"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "issue-with-aws-lambda-deploy-github-action-credent",
-      "article-5661e347",
-      "5661e347",
-      "issue-with-aws-lambda-deploy-github-action-credent-4f57b3",
-      "issue-with-aws-lambda-deploy-github-action-credential-disclo"
-    ]
-  },
-  {
-    "slug": "issue-with-deep-java-library-djl-model-loading-and-05fbf003",
-    "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
-    "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
-    "publishedAt": "2026-12-18T22:21:35.000Z",
-    "cves": [
-      "CVE-2026-155221",
-      "CVE-2026-155222"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "issue-with-deep-java-library-djl-model-loading-and",
-      "article-05fbf003",
-      "05fbf003",
-      "issue-with-deep-java-library-djl-model-loading-and-4da2da",
-      "issue-with-deep-java-library-djl-model-loading-and-remote-ur"
-    ]
-  },
-  {
-    "slug": "acronis-backup-plugin-vulnerabilities-exploited-on-9f4c4651",
-    "title": "Acronis Backup Plugin Vulnerabilities Exploited on Linux Servers; CISA Adds to KEV List",
-    "summary": "Acronis Backup plugin for cPanel and WHM on Linux servers suffered two high-severity vulnerabilities that were actively exploited, enabling unauthenticated remote code execution. The flaws stem from improper input handling, allowing attackers to gain root privileges and compromise server integrity. CISA added the incidents to its KEV list and urged administrators to apply December patches and harden configurations.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-mitel-micollab-acronis-dec18-exploits",
-    "publishedAt": "2026-12-18T22:10:15.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-      }
-    ],
-    "aliases": [
-      "acronis-backup-plugin-vulnerabilities-exploited-on",
-      "article-9f4c4651",
-      "9f4c4651",
-      "acronis-backup-plugin-vulnerabilities-exploited-on-6c651b",
-      "acronis-backup-plugin-vulnerabilities-exploited-on-linux-ser"
-    ]
-  },
-  {
-    "slug": "polish-energy-firms-hit-by-disruptive-hackers-6db320d4",
-    "title": "Polish Energy Firms Hit by Disruptive Hackers",
-    "summary": "Hackers targeted two Polish energy companies, disrupting operations and causing service interruptions. The attacks leveraged compromised credentials and malicious scripts to disable key network components, but no data exfiltration was reported. Polish authorities are investigating the incident, and operators are advised to review access controls and apply the latest firmware updates.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-    "publishedAt": "2026-12-18T21:36:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-energy-firms-hit-by-disruptive-hackers",
-      "article-6db320d4",
-      "6db320d4",
-      "polish-energy-firms-hit-by-disruptive-hackers-64c1fb"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-ea753cbc",
-    "title": "RHSA-2026:118890: Critical: kpatch-patch-5_14_0-741_27_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118890",
-    "publishedAt": "2026-12-18T21:18:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741",
-      "article-ea753cbc",
-      "ea753cbc",
-      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-2ef247",
-      "rhsa-2026-118890-critical-kpatch-patch-5-14-0-741-27-1-secur"
-    ]
-  },
-  {
-    "slug": "freshbooks-shuts-down-after-security-threat-6549c69c",
-    "title": "FreshBooks Shuts Down After Security Threat",
-    "summary": "FreshBooks, a cloud accounting platform, disabled its services after detecting a security threat, leaving customers unable to access accounts for over 24 hours. The incident stemmed from an unidentified attack vector that prompted the platform to shut down to prevent potential compromise. FreshBooks has since restored operations and advised users to verify account integrity and monitor for suspicious activity.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "publishedAt": "2026-12-18T21:11:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "freshbooks-shuts-down-after-security-threat",
-      "article-6549c69c",
-      "6549c69c",
-      "freshbooks-shuts-down-after-security-threat-17b9a2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118913-important-red-hat-ansible-automat-ab127821",
-    "title": "RHSA-2026:118913: Important: Red Hat Ansible Automation Platform 2.6 Product Security and Bug Fix Update",
-    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.6 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118913",
-    "publishedAt": "2026-12-18T21:08:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118913-important-red-hat-ansible-automat",
-      "article-ab127821",
-      "ab127821",
-      "rhsa-2026-118913-important-red-hat-ansible-automat-2ef24a",
-      "rhsa-2026-118913-important-red-hat-ansible-automation-platfo"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-b0dbe1a1",
-    "title": "RHSA-2026:118891: Critical: kpatch-patch-6_12_0-264_20_1 security update",
-    "summary": "An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118891",
-    "publishedAt": "2026-12-18T21:07:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264",
-      "article-b0dbe1a1",
-      "b0dbe1a1",
-      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-2ef247",
-      "rhsa-2026-118891-critical-kpatch-patch-6-12-0-264-20-1-secur"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-115812-critical-openshift-container-plat-b4d89bde",
-    "title": "RHSA-2026:115812: Critical: OpenShift Container Platform 4.18.64 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.18.64 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115812",
-    "publishedAt": "2026-12-18T21:04:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-115812-critical-openshift-container-plat",
-      "article-b4d89bde",
-      "b4d89bde",
-      "rhsa-2026-115812-critical-openshift-container-plat-2ef0e9",
-      "rhsa-2026-115812-critical-openshift-container-platform-4-18-"
     ]
   }
 ];
