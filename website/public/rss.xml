@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:44:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:44:59 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ServiceNow Zero-Day Sandbox Escape Urgently Patched</title>
+      <link>https://secubuzz.com/news/servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4</guid>
+      <description><![CDATA[A sandbox escape flaw in ServiceNow instances enabled remote, unauthenticated attackers to execute arbitrary code. The zero-day flaw permits unauthenticated code execution, exposing enterprise data; the exploit is active in the wild. CISA urges immediate patching; ServiceNow has released an out-of-band update that addresses the flaw, and security teams should apply it without delay.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:22:29 GMT</pubDate>
+      <source url="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Voya Exposes Thousands of Advisors&apos; Personal Data</title>
+      <link>https://secubuzz.com/news/voya-exposes-thousands-of-advisors-personal-data-364bbcbc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/voya-exposes-thousands-of-advisors-personal-data-364bbcbc</guid>
+      <description><![CDATA[Voya Financial disclosed that attackers accessed two internal portals in October and exfiltrated personal data of financial advisors. The breach compromised sensitive information, including Social Security numbers, exposing advisors to identity theft risks; no specific vulnerability was cited. Voya has notified affected individuals and is cooperating with regulators; customers should monitor credit reports and consider identity protection services.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:15:10 GMT</pubDate>
+      <source url="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>DeepMind Adds AI Oversight for Agent Actions</title>
+      <link>https://secubuzz.com/news/deepmind-adds-ai-oversight-for-agent-actions-f796f5ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deepmind-adds-ai-oversight-for-agent-actions-f796f5ad</guid>
+      <description><![CDATA[Google DeepMind released an AI oversight agent that reviews autonomous agent actions before execution, targeting Gemini and Antigravity’s Auto mode. The agent blends predefined security policies, environmental checks, and AI reasoning to block prompt injection attacks and unauthorized operations. The rollout is underway; security teams should monitor integration guidance and assess the agent’s policy framework for their AI deployments.]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:06:57 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Defendant Pleads Guilty to Laundering $3 Million Crypto</title>
       <link>https://secubuzz.com/news/defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c</link>
@@ -26,6 +53,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Cloudflare Alerts AI Attacks on Non-Production Sites</title>
+      <link>https://secubuzz.com/news/cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7</guid>
+      <description><![CDATA[Cloudflare warns attackers use AI to target staging, development, test, and QA sites lacking production protections. These environments often hold production code, active credentials, or customer data, making them attractive for credential theft or code injection. Teams should extend monitoring, patching, and access controls to non-production sites and deploy AI-based threat detection.]]></description>
+      <pubDate>Wed, 23 Dec 2026 08:23:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>WhatsApp Deploys Hybrid Post-Quantum Encryption</title>
       <link>https://secubuzz.com/news/whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9</guid>
@@ -35,6 +71,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Meta Muse AI Reads Others’ Emails on WhatsApp</title>
+      <link>https://secubuzz.com/news/meta-muse-ai-reads-others-emails-on-whatsapp-9b144664</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/meta-muse-ai-reads-others-emails-on-whatsapp-9b144664</guid>
+      <description><![CDATA[Meta’s Muse AI on WhatsApp can read emails sent to a user who links their inbox, even if the sender does not use Muse. A December 22 Consumentenbond review found the feature exposes emails, urging users to avoid it until a fix is released. Meta has not yet issued a patch; teams should disable Muse integration and await official updates.]]></description>
+      <pubDate>Wed, 23 Dec 2026 08:10:58 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Defending Against Agentic Attacks Without Stack Replacement</title>
       <link>https://secubuzz.com/news/defending-against-agentic-attacks-without-stack-re-c3508f55</link>
       <guid isPermaLink="true">https://secubuzz.com/news/defending-against-agentic-attacks-without-stack-re-c3508f55</guid>
@@ -42,6 +87,15 @@
       <pubDate>Wed, 23 Dec 2026 08:08:56 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ivanti Breach Enables Attackers to Sign Into Microsoft</title>
+      <link>https://secubuzz.com/news/ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0</guid>
+      <description><![CDATA[After the Ivanti breach, attackers used stolen credentials to create application secrets and sign into customers' Microsoft tenants. The compromised secrets enabled persistent Microsoft access, showing that credential replacement alone does not eliminate threat; attackers leveraged stolen Ivanti credentials to bypass authentication. Microsoft recommends revoking compromised secrets and monitoring sign-in logs; Ivanti advises enforcing multi-factor authentication.]]></description>
+      <pubDate>Wed, 23 Dec 2026 08:06:55 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">The Hacker News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Trellix Confirms 0-Day Exploitation of HX Appliances</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[Red Hat released a dbus update for RHEL 9.8 EUS, fixing a critical flaw that could allow unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.]]></description>
       <pubDate>Tue, 22 Dec 2026 19:25:08 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:121645">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Messages Zero-Click RCE Chain Exposes Devices</title>
-      <link>https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-messages-zero-click-rce-chain-exposes-devic-e6abc939</guid>
-      <description><![CDATA[A researcher chained a path traversal flaw with multiple issues in Google Messages to enable remote code execution on affected devices. The flaw lets an attacker supply a crafted message that triggers path traversal, loading malicious code without user interaction, potentially compromising device integrity.]]></description>
-      <pubDate>Tue, 22 Dec 2026 19:22:06 GMT</pubDate>
-      <source url="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Guitar Center Exposes 4.3M Payment Cards</title>
-      <link>https://secubuzz.com/news/guitar-center-exposes-4-3m-payment-cards-3528b3b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/guitar-center-exposes-4-3m-payment-cards-3528b3b6</guid>
-      <description><![CDATA[An e-commerce system breach at Guitar Center on November 27 exposed payment card data for approximately 4.3 million customers. The compromised records included card numbers, expiration dates, and cardholder names, though most cards had already expired. Guitar Center notified affected states and advised customers to monitor accounts and consider new card issuance.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:51:00 GMT</pubDate>
-      <source url="https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Teen Operates AI-Built Darkweb Drug Marketplace</title>
-      <link>https://secubuzz.com/news/teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0</guid>
-      <description><![CDATA[German police investigate a teenager suspected of running the Prime Market darkweb platform, which sells drugs and was built using AI agents. The platform uses automated AI agents to streamline listings and payments, potentially bypassing moderation and expanding illicit trade. Authorities are gathering evidence, monitoring traffic, and coordinating with law enforcement to shut down the site and prosecute the operator.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:50:58 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Kernel-rt Update Addresses Privilege Escalation Flaws</title>
-      <link>https://secubuzz.com/news/kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae</guid>
-      <description><![CDATA[Red Hat released a kernel-rt update for RHEL 9.2 SAP Solutions, fixing privilege escalation and denial-of-service flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the kernel-rt patch immediately via standard update channels, covering all affected modules.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:46:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121704">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel-RT Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-8dd53948</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-8dd53948</guid>
-      <description><![CDATA[Red Hat issued a kernel-rt security update for Enterprise Linux 9.2 SAP Solutions. The update has an Important impact rating, with CVSS scores linked to each CVE, indicating moderate to high severity but no active exploitation. Apply the kernel-rt patch immediately and verify kernel integrity to mitigate privilege escalation or denial-of-service risks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:44:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121663">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues dbus Security Update for RHEL 9.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72</guid>
-      <description><![CDATA[Red Hat released a dbus security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple interprocess communication vulnerabilities. The advisory lists CVE identifiers and CVSS base scores, but no active exploitation has been reported. Apply the update promptly to prevent potential information disclosure or privilege escalation from the affected dbus components.]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:44:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121646">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "servicenow-zero-day-sandbox-escape-urgently-patche-0a8518f4",
+    "title": "ServiceNow Zero-Day Sandbox Escape Urgently Patched",
+    "summary": "A sandbox escape flaw in ServiceNow instances enabled remote, unauthenticated attackers to execute arbitrary code. The zero-day flaw permits unauthenticated code execution, exposing enterprise data; the exploit is active in the wild. CISA urges immediate patching; ServiceNow has released an out-of-band update that addresses the flaw, and security teams should apply it without delay.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "publishedAt": "2026-12-23T09:22:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "servicenow-zero-day-sandbox-escape-urgently-patche",
+      "article-0a8518f4",
+      "0a8518f4",
+      "servicenow-zero-day-sandbox-escape-urgently-patche-4e5238",
+      "servicenow-zero-day-sandbox-escape-urgently-patched"
+    ]
+  },
+  {
+    "slug": "voya-exposes-thousands-of-advisors-personal-data-364bbcbc",
+    "title": "Voya Exposes Thousands of Advisors' Personal Data",
+    "summary": "Voya Financial disclosed that attackers accessed two internal portals in October and exfiltrated personal data of financial advisors. The breach compromised sensitive information, including Social Security numbers, exposing advisors to identity theft risks; no specific vulnerability was cited. Voya has notified affected individuals and is cooperating with regulators; customers should monitor credit reports and consider identity protection services.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+    "publishedAt": "2026-12-23T09:15:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "voya-exposes-thousands-of-advisors-personal-data",
+      "article-364bbcbc",
+      "364bbcbc",
+      "voya-exposes-thousands-of-advisors-personal-data-7f711d"
+    ]
+  },
+  {
+    "slug": "deepmind-adds-ai-oversight-for-agent-actions-f796f5ad",
+    "title": "DeepMind Adds AI Oversight for Agent Actions",
+    "summary": "Google DeepMind released an AI oversight agent that reviews autonomous agent actions before execution, targeting Gemini and Antigravity’s Auto mode. The agent blends predefined security policies, environmental checks, and AI reasoning to block prompt injection attacks and unauthorized operations. The rollout is underway; security teams should monitor integration guidance and assess the agent’s policy framework for their AI deployments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+    "publishedAt": "2026-12-23T09:06:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deepmind-adds-ai-oversight-for-agent-actions",
+      "article-f796f5ad",
+      "f796f5ad",
+      "deepmind-adds-ai-oversight-for-agent-actions-4d1b5f"
+    ]
+  },
+  {
     "slug": "defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c",
     "title": "Defendant Pleads Guilty to Laundering $3 Million Crypto",
     "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge DeFi heist, one of the largest cryptocurrency thefts. The defendant admitted transferring the illicit funds through multiple exchanges and mixers to obscure their origin. Law enforcement has seized assets and is pursuing further restitution.",
@@ -48,6 +103,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7",
+    "title": "Cloudflare Alerts AI Attacks on Non-Production Sites",
+    "summary": "Cloudflare warns attackers use AI to target staging, development, test, and QA sites lacking production protections. These environments often hold production code, active credentials, or customer data, making them attractive for credential theft or code injection. Teams should extend monitoring, patching, and access controls to non-production sites and deploy AI-based threat detection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
+    "publishedAt": "2026-12-23T08:23:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-alerts-ai-attacks-on-non-production-sit",
+      "article-9bc7d2c7",
+      "9bc7d2c7",
+      "cloudflare-alerts-ai-attacks-on-non-production-sit-271af0",
+      "cloudflare-alerts-ai-attacks-on-non-production-sites"
+    ]
+  },
+  {
     "slug": "whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9",
     "title": "WhatsApp Deploys Hybrid Post-Quantum Encryption",
     "summary": "WhatsApp is rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, pairing current E2E encryption with quantum-resistant algorithms. The upgrade mitigates the risk that future quantum computers could decrypt recorded chats, preserving long-term confidentiality. Users should update to the latest WhatsApp version to receive the new protection and ensure compatibility with existing contacts.",
@@ -63,6 +137,24 @@ export const news: NewsBrief[] = [
       "article-9bbd1de9",
       "9bbd1de9",
       "whatsapp-deploys-hybrid-post-quantum-encryption-ea368f"
+    ]
+  },
+  {
+    "slug": "meta-muse-ai-reads-others-emails-on-whatsapp-9b144664",
+    "title": "Meta Muse AI Reads Others’ Emails on WhatsApp",
+    "summary": "Meta’s Muse AI on WhatsApp can read emails sent to a user who links their inbox, even if the sender does not use Muse. A December 22 Consumentenbond review found the feature exposes emails, urging users to avoid it until a fix is released. Meta has not yet issued a patch; teams should disable Muse integration and await official updates.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
+    "publishedAt": "2026-12-23T08:10:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-muse-ai-reads-others-emails-on-whatsapp",
+      "article-9b144664",
+      "9b144664",
+      "meta-muse-ai-reads-others-emails-on-whatsapp-2ac64b"
     ]
   },
   {
@@ -82,6 +174,25 @@ export const news: NewsBrief[] = [
       "c3508f55",
       "defending-against-agentic-attacks-without-stack-re-540353",
       "defending-against-agentic-attacks-without-stack-replacement"
+    ]
+  },
+  {
+    "slug": "ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0",
+    "title": "Ivanti Breach Enables Attackers to Sign Into Microsoft",
+    "summary": "After the Ivanti breach, attackers used stolen credentials to create application secrets and sign into customers' Microsoft tenants. The compromised secrets enabled persistent Microsoft access, showing that credential replacement alone does not eliminate threat; attackers leveraged stolen Ivanti credentials to bypass authentication. Microsoft recommends revoking compromised secrets and monitoring sign-in logs; Ivanti advises enforcing multi-factor authentication.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "publishedAt": "2026-12-23T08:06:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-breach-enables-attackers-to-sign-into-micro",
+      "article-f93ab5a0",
+      "f93ab5a0",
+      "ivanti-breach-enables-attackers-to-sign-into-micro-2f93de",
+      "ivanti-breach-enables-attackers-to-sign-into-microsoft"
     ]
   },
   {
@@ -2880,21 +2991,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "ivanti-shuts-itsm-cloud-after-ai-driven-attack-9be15498",
-    "title": "Ivanti Shuts ITSM Cloud After AI-Driven Attack",
-    "summary": "Ivanti halted all IT Service Management cloud environments following an AI-powered cyberattack that initially struck its Washington data center region. The attack used automated credential-guessing and lateral movement scripts, exploiting misconfigured access controls to gain unauthorized tenant access. Ivanti issued a disruption notice, applied patches, and urged customers to review IAM policies and enable MFA to prevent similar attacks.",
+    "slug": "ivanti-shuts-itsm-cloud-after-ai-driven-credential-b445cbb7",
+    "title": "Ivanti Shuts ITSM Cloud After AI-Driven Credential Breach",
+    "summary": "Ivanti shut down all ITSM cloud environments after an AI-driven credential-guessing attack exposed customer login data. The breach leveraged misconfigured access controls, allowing attackers to harvest email, login, and business app credentials and attempt exploitation. Ivanti disabled affected services, applied patches, urged customers to revoke compromised credentials, enable MFA, and monitor activity.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
     "publishedAt": "2026-12-22T11:11:31.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+      }
+    ],
     "aliases": [
-      "ivanti-shuts-itsm-cloud-after-ai-driven-attack",
-      "article-9be15498",
-      "9be15498",
-      "ivanti-shuts-itsm-cloud-after-ai-driven-attack-5d2a34"
+      "ivanti-shuts-itsm-cloud-after-ai-driven-credential",
+      "article-b445cbb7",
+      "b445cbb7",
+      "ivanti-shuts-itsm-cloud-after-ai-driven-credential-5d2a34",
+      "ivanti-shuts-itsm-cloud-after-ai-driven-credential-breach"
     ]
   },
   {
@@ -9127,133 +9244,6 @@ export const news: NewsBrief[] = [
       "article-9a11f770",
       "9a11f770",
       "rhsa-2026-119021-important-php-security-update-2ef29c"
-    ]
-  },
-  {
-    "slug": "mitel-flaws-exploited-cve-2026-146888-patch-urgent-ab599a04",
-    "title": "Mitel Flaws Exploited; CVE-2026-146888 Patch Urgent",
-    "summary": "Mitel confirmed active exploitation of eight MiCollab and MiVB SVI flaws, with CVSS scores reaching 9.9, identified under MISA-2026-0015. The associated CVE-2026-146888 indicates a use-after-free or type-confusion vulnerability that could allow remote code execution if exploited. Users should upgrade to Mitel 10.3 HF1 or R2.1.0.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/mitel-misa-2026-0015-8-exploited-micollab-mivb-flaws",
-    "publishedAt": "2026-12-19T00:35:35.000Z",
-    "cves": [
-      "CVE-2026-146888"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-flaws-exploited-cve-2026-146888-patch-urgent",
-      "article-ab599a04",
-      "ab599a04",
-      "mitel-flaws-exploited-cve-2026-146888-patch-urgent-71e721"
-    ]
-  },
-  {
-    "slug": "barracuda-esg-cve-enables-root-access-and-log-dele-6981479f",
-    "title": "Barracuda ESG CVE Enables Root Access and Log Deletion",
-    "summary": "Barracuda confirmed active exploitation of ESG flaw CVE-2026-151754 (CVSS 9.2), delivering root access and log deletion, while a critical Cisco edge firewall RCE was also observed. The CVE exploits a privilege-escalation flaw in ESG’s web interface, enabling arbitrary system commands. Apply the latest Barracuda ESG patch and Cisco firmware update, and enforce strict logging of privileged actions.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cve-2026-151754-barracuda-esg-root-rce-edge-defense",
-    "publishedAt": "2026-12-18T23:20:25.000Z",
-    "cves": [
-      "CVE-2026-151754"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "barracuda-esg-cve-enables-root-access-and-log-dele",
-      "article-6981479f",
-      "6981479f",
-      "barracuda-esg-cve-enables-root-access-and-log-dele-1f8e21",
-      "barracuda-esg-cve-enables-root-access-and-log-deletion"
-    ]
-  },
-  {
-    "slug": "jws-operator-v2-3-5-released-for-openshift-28d1a26d",
-    "title": "JWS Operator v2.3.5 Released for OpenShift",
-    "summary": "Red Hat Security Advisory RHSA-2026:118609 announces the availability of the jboss-webserver/jws-rhel9-operator:2.3.5 container image for OpenShift. The update includes security fixes and performance improvements, ensuring compatibility with the latest OpenShift releases. Users should pull the new image and redeploy their JWS Operator to benefit from the enhancements in their production clusters.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118609",
-    "publishedAt": "2026-12-18T22:59:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jws-operator-v2-3-5-released-for-openshift",
-      "article-28d1a26d",
-      "28d1a26d",
-      "jws-operator-v2-3-5-released-for-openshift-2ef23e"
-    ]
-  },
-  {
-    "slug": "quest-diagnostics-breach-exposes-2-45m-patient-rec-ba797893",
-    "title": "Quest Diagnostics Breach Exposes 2.45M Patient Records",
-    "summary": "Quest Diagnostics disclosed a data breach affecting 2.45 million patient records, including lab results, Social Security numbers, and health insurance information. The incident involved unauthorized access to the company’s secure database, though the specific vulnerability remains unspecified, compromising sensitive identifiers. Quest has notified affected patients, engaged forensic investigators, and is implementing additional security controls to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "publishedAt": "2026-12-18T22:41:27.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Malwarebytes Labs",
-        "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified"
-      }
-    ],
-    "aliases": [
-      "quest-diagnostics-breach-exposes-2-45m-patient-rec",
-      "article-ba797893",
-      "ba797893",
-      "quest-diagnostics-breach-exposes-2-45m-patient-rec-2de158",
-      "quest-diagnostics-breach-exposes-2-45m-patient-records"
-    ]
-  },
-  {
-    "slug": "cve-2026-144287-use-after-free-in-the-tcp-listen-h-e3eea83f",
-    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
-    "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
-    "publishedAt": "2026-12-18T22:22:05.000Z",
-    "cves": [
-      "CVE-2026-144287"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-144287-use-after-free-in-the-tcp-listen-h",
-      "article-e3eea83f",
-      "e3eea83f",
-      "cve-2026-144287-use-after-free-in-the-tcp-listen-h-52c164",
-      "cve-2026-144287-use-after-free-in-the-tcp-listen-handler-in-"
-    ]
-  },
-  {
-    "slug": "aws-freertos-plus-tcp-cves-threaten-network-stabil-53524703",
-    "title": "AWS FreeRTOS-Plus-TCP CVEs Threaten Network Stability",
-    "summary": "AWS Security Bulletin reports three CVE-2026-154233, CVE-2026-154234, and CVE-2026-154235 affecting FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. CVE-2026-154233 allows a remote unauthenticated actor to corrupt heap memory adjacent to a network buffer via crafted IPv6 TCP segments, potentially halting the device’s networking task. AWS recommends upgrading to the latest FreeRTOS-Plus-TCP release or applying the vendor-issued patch to restore normal operation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
-    "publishedAt": "2026-12-18T22:21:56.000Z",
-    "cves": [
-      "CVE-2026-154233",
-      "CVE-2026-154234",
-      "CVE-2026-154235"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-freertos-plus-tcp-cves-threaten-network-stabil",
-      "article-53524703",
-      "53524703",
-      "aws-freertos-plus-tcp-cves-threaten-network-stabil-510c8b",
-      "aws-freertos-plus-tcp-cves-threaten-network-stability"
     ]
   }
 ];
