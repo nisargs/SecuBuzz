@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "unit-42-recaps-2026-insights-and-2027-strategies-a0565a49",
+    "title": "Unit 42 Recaps 2026 Insights and 2027 Strategies",
+    "summary": "Unit 42 summarizes its five most popular Insights blogs from 2026, covering emerging threat trends. The recap highlights key attack vectors such as supply chain compromises, ransomware evolution, and AI-driven phishing. The post offers security teams actionable strategies for 2027, including threat intelligence integration, automated response frameworks, and proactive monitoring.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "publishedAt": "2026-12-23T23:00:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unit-42-recaps-2026-insights-and-2027-strategies",
+      "article-a0565a49",
+      "a0565a49",
+      "unit-42-recaps-2026-insights-and-2027-strategies-54dc1d"
+    ]
+  },
+  {
+    "slug": "moneygram-settles-5m-after-2024-cyberattack-bc64af8f",
+    "title": "MoneyGram Settles $5M After 2024 Cyberattack",
+    "summary": "MoneyGram faced a 2024 cyberattack that violated cybersecurity regulations in 2024. The attack exposed regulatory non-compliance and potentially compromised customer data, though specifics remain undisclosed; the incident triggered a lawsuit by New York's Department of Financial Services. MoneyGram agreed to a $5 million settlement and pledged to strengthen security controls, including enhanced monitoring and compliance audits.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "publishedAt": "2026-12-23T21:25:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "moneygram-settles-5m-after-2024-cyberattack",
+      "article-bc64af8f",
+      "bc64af8f",
+      "moneygram-settles-5m-after-2024-cyberattack-5392f1"
+    ]
+  },
+  {
     "slug": "openshift-serverless-logic-1-37-3-security-update-83a7edcc",
     "title": "OpenShift Serverless Logic 1.37.3 Security Update Released",
     "summary": "Red Hat released OpenShift Serverless Logic 1.37.3 with an important security update addressing multiple vulnerabilities. The update includes fixes for several CVEs, each with a CVSS base score indicating significant risk, though specific IDs are not listed. Security teams should apply the update promptly; no workaround is available, and the fix mitigates the identified weaknesses.",
@@ -83,6 +119,25 @@ export const news: NewsBrief[] = [
       "e76f2fc8",
       "tepd-disaggregation-enhances-multimodal-llm-scalin-23b080",
       "tepd-disaggregation-enhances-multimodal-llm-scaling"
+    ]
+  },
+  {
+    "slug": "carnegie-mellon-duke-targeted-by-ai-assisted-attac-a7f75dd3",
+    "title": "Carnegie Mellon, Duke Targeted by AI-Assisted Attacks",
+    "summary": "Carnegie Mellon and Duke University experienced AI-assisted cyberattacks that exploited institutional security gaps. Attackers leveraged automated reconnaissance and credential-guessing tools to compromise research networks, causing service disruptions and data exposure; the campaigns highlighted weaknesses in default security postures. Both institutions overhauled defenses, implementing stricter access controls, continuous monitoring, and AI-driven threat detection to mitigate future attacks.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+    "publishedAt": "2026-12-23T20:00:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "carnegie-mellon-duke-targeted-by-ai-assisted-attac",
+      "article-a7f75dd3",
+      "a7f75dd3",
+      "carnegie-mellon-duke-targeted-by-ai-assisted-attac-68cd6d",
+      "carnegie-mellon-duke-targeted-by-ai-assisted-attacks"
     ]
   },
   {
@@ -2645,6 +2700,24 @@ export const news: NewsBrief[] = [
       "article-5c68bd98",
       "5c68bd98",
       "red-hat-releases-kafka-3-2-2-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "apple-releases-watchos-27-4-beta-1-security-update-f5961fa6",
+    "title": "Apple Releases watchOS 27.4 Beta 1 Security Update",
+    "summary": "Apple issued a watchOS 27.4 beta 1 v2 update addressing multiple security issues in Apple Watch firmware. The update patches unspecified vulnerabilities that could allow privilege escalation or unauthorized data access; no CVE is listed, but the fix mitigates potential exploitation vectors.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222a/",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-watchos-27-4-beta-1-security-update",
+      "article-f5961fa6",
+      "f5961fa6",
+      "apple-releases-watchos-27-4-beta-1-security-update-2889c7"
     ]
   },
   {
@@ -9297,80 +9370,6 @@ export const news: NewsBrief[] = [
       "8be70fc4",
       "microsoft-accelerates-quantum-safe-encryption-roll-63d629",
       "microsoft-accelerates-quantum-safe-encryption-rollout"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-rhel-8-6-e7611c37",
-    "title": "Red Hat Releases Kernel Update for RHEL 8.6",
-    "summary": "Red Hat issued a kernel security update for Red Enterprise Linux 8.6 Advanced Mission Critical and Extended Update Support Long-Life Add-On platforms. The update addresses multiple kernel vulnerabilities rated as Important, with CVSS base scores available via CVE links in the advisory references. Security teams should apply the patch immediately to mitigate potential exploitation of the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119993",
-    "publishedAt": "2026-12-21T07:37:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-rhel-8-6",
-      "article-e7611c37",
-      "e7611c37",
-      "red-hat-releases-kernel-update-for-rhel-8-6-2ef2bf"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-thunderbird-security-upda-6495159e",
-    "title": "Red Hat Issues Important Thunderbird Security Update",
-    "summary": "Red Hat released a security update for Thunderbird on RHEL 10, addressing an important-impact vulnerability. The flaw permits authenticated users to execute arbitrary code within Thunderbird, potentially leading to system compromise, and a public PoC has been demonstrated. Users should install the update promptly and restrict Thunderbird usage to trusted accounts.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119881",
-    "publishedAt": "2026-12-21T07:33:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-thunderbird-security-upda",
-      "article-6495159e",
-      "6495159e",
-      "red-hat-issues-important-thunderbird-security-upda-2ef2bb",
-      "red-hat-issues-important-thunderbird-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-4-97d2d3c9",
-    "title": "Red Hat Issues Kernel Update for RHEL 8.4",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 8.4 Advanced Mission Critical and Extended Update Support Long-Life Add-On editions. The advisory lists several kernel flaws rated as Important, with CVSS base scores linked to CVE references for detailed severity. Applying the patch is recommended to prevent exploitation of the identified vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119951",
-    "publishedAt": "2026-12-21T07:32:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8-4",
-      "article-97d2d3c9",
-      "97d2d3c9",
-      "red-hat-issues-kernel-update-for-rhel-8-4-2ef2bf"
-    ]
-  },
-  {
-    "slug": "red-hat-freerdp-update-addresses-multiple-vulnerab-3d058409",
-    "title": "Red Hat Freerdp Update Addresses Multiple Vulnerabilities",
-    "summary": "Red Hat issued an Important freerdp update for Enterprise Linux 10.0 Extended Update Support, fixing several remote desktop protocol vulnerabilities. The patch includes bug fixes and enhancements, with CVSS base scores for each vulnerability listed in the references, though no active exploits are known. Teams should apply the update promptly and review the CVSS scores to prioritize remediation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119849",
-    "publishedAt": "2026-12-21T07:31:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-freerdp-update-addresses-multiple-vulnerab",
-      "article-3d058409",
-      "3d058409",
-      "red-hat-freerdp-update-addresses-multiple-vulnerab-2ef2bb",
-      "red-hat-freerdp-update-addresses-multiple-vulnerabilities"
     ]
   }
 ];

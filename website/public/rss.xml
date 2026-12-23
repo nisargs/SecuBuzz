@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:44:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:11:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Unit 42 Recaps 2026 Insights and 2027 Strategies</title>
+      <link>https://secubuzz.com/news/unit-42-recaps-2026-insights-and-2027-strategies-a0565a49</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unit-42-recaps-2026-insights-and-2027-strategies-a0565a49</guid>
+      <description><![CDATA[Unit 42 summarizes its five most popular Insights blogs from 2026, covering emerging threat trends. The recap highlights key attack vectors such as supply chain compromises, ransomware evolution, and AI-driven phishing. The post offers security teams actionable strategies for 2027, including threat intelligence integration, automated response frameworks, and proactive monitoring.]]></description>
+      <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">Unit 42</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>MoneyGram Settles $5M After 2024 Cyberattack</title>
+      <link>https://secubuzz.com/news/moneygram-settles-5m-after-2024-cyberattack-bc64af8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/moneygram-settles-5m-after-2024-cyberattack-bc64af8f</guid>
+      <description><![CDATA[MoneyGram faced a 2024 cyberattack that violated cybersecurity regulations in 2024. The attack exposed regulatory non-compliance and potentially compromised customer data, though specifics remain undisclosed; the incident triggered a lawsuit by New York's Department of Financial Services. MoneyGram agreed to a $5 million settlement and pledged to strengthen security controls, including enhanced monitoring and compliance audits.]]></description>
+      <pubDate>Wed, 23 Dec 2026 21:25:00 GMT</pubDate>
+      <source url="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>OpenShift Serverless Logic 1.37.3 Security Update Released</title>
       <link>https://secubuzz.com/news/openshift-serverless-logic-1-37-3-security-update-83a7edcc</link>
@@ -42,6 +60,15 @@
       <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
       <source url="https://blog.cloudflare.com/tepd-disaggregation/">Cloudflare Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Carnegie Mellon, Duke Targeted by AI-Assisted Attacks</title>
+      <link>https://secubuzz.com/news/carnegie-mellon-duke-targeted-by-ai-assisted-attac-a7f75dd3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/carnegie-mellon-duke-targeted-by-ai-assisted-attac-a7f75dd3</guid>
+      <description><![CDATA[Carnegie Mellon and Duke University experienced AI-assisted cyberattacks that exploited institutional security gaps. Attackers leveraged automated reconnaissance and credential-guessing tools to compromise research networks, causing service disruptions and data exposure; the campaigns highlighted weaknesses in default security postures. Both institutions overhauled defenses, implementing stricter access controls, continuous monitoring, and AI-driven threat detection to mitigate future attacks.]]></description>
+      <pubDate>Wed, 23 Dec 2026 20:00:16 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Omaha City Ransomware Extortion Confirmed</title>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 14:27:23 GMT</pubDate>
       <source url="https://cybersecuritynews.com/steal-data-from-iphones/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers</title>
-      <link>https://secubuzz.com/news/sony-issues-playstation-account-security-alert-aft-97167254</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sony-issues-playstation-account-security-alert-aft-97167254</guid>
-      <description><![CDATA[Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email.]]></description>
-      <pubDate>Wed, 23 Dec 2026 14:12:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/playstation-account-security-alert/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>itch.io Data Breach Exposes Early User Accounts</title>
-      <link>https://secubuzz.com/news/itch-io-data-breach-exposes-early-user-accounts-acb551c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/itch-io-data-breach-exposes-early-user-accounts-acb551c4</guid>
-      <description><![CDATA[The indie game marketplace itch.io confirmed a data breach that exposed account information for users registered before April 2015. Hackers accessed the older server hosting the site’s source code, compromising credentials and potentially enabling further exploitation of the platform. itch.io has notified affected users and is investigating the incident; affected accounts should reset passwords and monitor for suspicious activity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 13:54:39 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Assisted Campaign Targets Aerospace and Defense</title>
-      <link>https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</guid>
-      <description><![CDATA[An AI-assisted threat campaign targeted over 130 aerospace and defense organizations across the United States and Europe, including component suppliers, weapons manufacturers, and policy institutions. Attackers used automated reconnaissance and credential-guessing tools to compromise privileged accounts via known software vulnerabilities and social engineering. Teams should enforce MFA, patch exposed services promptly, and monitor for lateral movement.]]></description>
-      <pubDate>Wed, 23 Dec 2026 13:49:52 GMT</pubDate>
-      <source url="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
