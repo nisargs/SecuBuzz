@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:45:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hackers test bank accounts after cyberattack on French accounting software firm</title>
+      <link>https://secubuzz.com/news/hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330</guid>
+      <description><![CDATA[Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem" affecting two of its services.]]></description>
+      <pubDate>Wed, 23 Dec 2026 14:33:00 GMT</pubDate>
+      <source url="https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI-Assisted Campaign Targets Aerospace and Defense</title>
+      <link>https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-campaign-targets-aerospace-and-defense-df4d404e</guid>
+      <description><![CDATA[An AI-assisted threat campaign targeted over 130 aerospace and defense organizations across the United States and Europe, including component suppliers, weapons manufacturers, and policy institutions. Attackers used automated reconnaissance and credential-guessing tools to compromise privileged accounts via known software vulnerabilities and social engineering. Teams should enforce MFA, patch exposed services promptly, and monitor for lateral movement.]]></description>
+      <pubDate>Wed, 23 Dec 2026 13:49:52 GMT</pubDate>
+      <source url="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
       <link>https://secubuzz.com/news/548-linux-kernel-cves-land-in-one-day-led-by-14-ye-4a718faf</link>
@@ -17,12 +35,39 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Fidelity Breach Exposes UK Personal Investing Data</title>
+      <link>https://secubuzz.com/news/fidelity-breach-exposes-uk-personal-investing-data-991ad58e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fidelity-breach-exposes-uk-personal-investing-data-991ad58e</guid>
+      <description><![CDATA[A breach at Fidelity International exposed UK Personal Investing customers’ names, emails, dates of birth, and postcodes via a third-party email platform. Unauthorized access occurred through the email service, separate from core systems, and was discovered after a security notice. Fidelity urges affected customers to monitor activity, change passwords, and patched the email platform.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:16:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fidelity-international-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Redis Confirms Stolen Credentials Used for Unauthorized Access</title>
       <link>https://secubuzz.com/news/redis-confirms-stolen-credentials-used-for-unautho-1101babb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/redis-confirms-stolen-credentials-used-for-unautho-1101babb</guid>
       <description><![CDATA[Redis confirmed that credentials exposed in a recent development-systems breach were used to gain unauthorized access to its infrastructure. The company noted ongoing attempts to reuse the stolen credentials, but has not identified additional affected customers or systems unlocked. Redis restricted the compromised accounts, applied additional monitoring, and urged customers to reset passwords and review access logs.]]></description>
       <pubDate>Wed, 23 Dec 2026 12:09:21 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Meta Deploys Post-Quantum Encryption for WhatsApp Chats</title>
+      <link>https://secubuzz.com/news/meta-deploys-post-quantum-encryption-for-whatsapp-16e8c4ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/meta-deploys-post-quantum-encryption-for-whatsapp-16e8c4ae</guid>
+      <description><![CDATA[Meta is rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and web to protect messages from future quantum attacks. The upgrade uses lattice-based key exchange and signatures, ensuring forward secrecy even if traffic is recorded today. The feature will roll out automatically; developers should monitor for compatibility with existing end-to-end encryption.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:08:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/whatsapp-post-quantum-encryption/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Deploy Browser Stealers via Endpoint Central</title>
+      <link>https://secubuzz.com/news/hackers-deploy-browser-stealers-via-endpoint-centr-8456b38f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-deploy-browser-stealers-via-endpoint-centr-8456b38f</guid>
+      <description><![CDATA[Hackers used ManageEngine Endpoint Central on Windows machines infected with ValleyRAT to deploy browser data stealers targeting Google Chrome and Microsoft Edge. The tactic abuses remote-management software to bypass host defenses, enabling credential harvesting and cookie theft without detection, with no CVE disclosed. Defenders should block or isolate Endpoint Central on compromised hosts, apply patches, and monitor outbound traffic.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:05:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/valleyrat-hackers/">Cyber Security News</source>
       <category>Breach</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 02:00:02 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33652">SANS Internet Storm Center</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Nodejs:26 Update Addresses Security Flaws on RHEL9</title>
-      <link>https://secubuzz.com/news/nodejs-26-update-addresses-security-flaws-on-rhel9-a3a2dc6e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nodejs-26-update-addresses-security-flaws-on-rhel9-a3a2dc6e</guid>
-      <description><![CDATA[A security update for the nodejs:26 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update mitigates unspecified bugs that could allow attackers to execute arbitrary code, with CVSS scores available via linked CVE references, and is classified as Important by Red Hat Product Security. Red Hat recommends applying the nodejs:26 update immediately; no additional workarounds are required.]]></description>
-      <pubDate>Wed, 23 Dec 2026 01:39:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121963">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nodejs:24 Update Fixes Security Issues on RHEL9</title>
-      <link>https://secubuzz.com/news/nodejs-24-update-fixes-security-issues-on-rhel9-fff2d724</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nodejs-24-update-fixes-security-issues-on-rhel9-fff2d724</guid>
-      <description><![CDATA[Red Hat released a security update for the nodejs:24 module on Enterprise Linux 9 to address multiple vulnerabilities. The patch resolves bugs that could enable remote code execution, with CVSS scores linked to CVE references, and is rated Important by Red Hat Product Security. Deploy the nodejs:24 update promptly; no further mitigations are required.]]></description>
-      <pubDate>Wed, 23 Dec 2026 01:39:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121970">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Adds ServiceNow and Apple MobileBackup CVEs to KEV</title>
-      <link>https://secubuzz.com/news/cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a</guid>
-      <description><![CDATA[CISA added two exploited vulnerabilities, ServiceNow CVE-2026-138442 and Apple MobileBackup CVE-2026-145459, to the KEV list. Both flaws enable unauthenticated remote code execution via insecure AI modules and backup data handling, respectively, and have public proof-of-concept exploits. CISA recommends applying the vendor patches, following the provided PoC audit, and monitoring for anomalous activity to mitigate the risks.]]></description>
-      <pubDate>Wed, 23 Dec 2026 01:25:00 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cisa-kev-servicenow-cve-2026-138442-apple-cve-2026-145459">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Node.js 24 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-node-js-24-security-update-105b0605</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-node-js-24-security-update-105b0605</guid>
-      <description><![CDATA[An update for the nodejs:24 module on Red Hat Enterprise Linux 8 addresses a security flaw identified by Red Hat Product Security. The vulnerability involves an unspecified memory corruption that could allow local privilege escalation, as indicated by the Important impact rating. Red Hat has released a patch; administrators should apply the nodejs:24 update immediately.]]></description>
-      <pubDate>Wed, 23 Dec 2026 00:06:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121966">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Node.js 22 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-node-js-22-security-update-f5f36a28</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-node-js-22-security-update-f5f36a28</guid>
-      <description><![CDATA[Red Hat released a security update for nodejs:22 on Enterprise Linux 8, fixing JavaScript engine vulnerabilities. The update carries an Important impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity but no active exploitation reported. Apply the nodejs:22 patch promptly and verify runtime integrity to prevent privilege escalation or denial-of-service attacks.]]></description>
-      <pubDate>Tue, 22 Dec 2026 23:28:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:121965">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

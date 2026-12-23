@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330",
+    "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+    "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+    "publishedAt": "2026-12-23T14:33:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-test-bank-accounts-after-cyberattack-on-fr",
+      "article-0980f330",
+      "0980f330",
+      "hackers-test-bank-accounts-after-cyberattack-on-fr-420264",
+      "hackers-test-bank-accounts-after-cyberattack-on-french-accou"
+    ]
+  },
+  {
+    "slug": "ai-assisted-campaign-targets-aerospace-and-defense-df4d404e",
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense",
+    "summary": "An AI-assisted threat campaign targeted over 130 aerospace and defense organizations across the United States and Europe, including component suppliers, weapons manufacturers, and policy institutions. Attackers used automated reconnaissance and credential-guessing tools to compromise privileged accounts via known software vulnerabilities and social engineering. Teams should enforce MFA, patch exposed services promptly, and monitor for lateral movement.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "publishedAt": "2026-12-23T13:49:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-assisted-campaign-targets-aerospace-and-defense",
+      "article-df4d404e",
+      "df4d404e",
+      "ai-assisted-campaign-targets-aerospace-and-defense-464ebd"
+    ]
+  },
+  {
     "slug": "548-linux-kernel-cves-land-in-one-day-led-by-14-ye-4a718faf",
     "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
     "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.",
@@ -30,6 +67,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fidelity-breach-exposes-uk-personal-investing-data-991ad58e",
+    "title": "Fidelity Breach Exposes UK Personal Investing Data",
+    "summary": "A breach at Fidelity International exposed UK Personal Investing customers’ names, emails, dates of birth, and postcodes via a third-party email platform. Unauthorized access occurred through the email service, separate from core systems, and was discovered after a security notice. Fidelity urges affected customers to monitor activity, change passwords, and patched the email platform.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+    "publishedAt": "2026-12-23T12:16:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fidelity-breach-exposes-uk-personal-investing-data",
+      "article-991ad58e",
+      "991ad58e",
+      "fidelity-breach-exposes-uk-personal-investing-data-372e88"
+    ]
+  },
+  {
     "slug": "redis-confirms-stolen-credentials-used-for-unautho-1101babb",
     "title": "Redis Confirms Stolen Credentials Used for Unauthorized Access",
     "summary": "Redis confirmed that credentials exposed in a recent development-systems breach were used to gain unauthorized access to its infrastructure. The company noted ongoing attempts to reuse the stolen credentials, but has not identified additional affected customers or systems unlocked. Redis restricted the compromised accounts, applied additional monitoring, and urged customers to reset passwords and review access logs.",
@@ -46,6 +101,44 @@ export const news: NewsBrief[] = [
       "1101babb",
       "redis-confirms-stolen-credentials-used-for-unautho-4d41e7",
       "redis-confirms-stolen-credentials-used-for-unauthorized-acce"
+    ]
+  },
+  {
+    "slug": "meta-deploys-post-quantum-encryption-for-whatsapp-16e8c4ae",
+    "title": "Meta Deploys Post-Quantum Encryption for WhatsApp Chats",
+    "summary": "Meta is rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and web to protect messages from future quantum attacks. The upgrade uses lattice-based key exchange and signatures, ensuring forward secrecy even if traffic is recorded today. The feature will roll out automatically; developers should monitor for compatibility with existing end-to-end encryption.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/",
+    "publishedAt": "2026-12-23T12:08:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-deploys-post-quantum-encryption-for-whatsapp",
+      "article-16e8c4ae",
+      "16e8c4ae",
+      "meta-deploys-post-quantum-encryption-for-whatsapp-48f763",
+      "meta-deploys-post-quantum-encryption-for-whatsapp-chats"
+    ]
+  },
+  {
+    "slug": "hackers-deploy-browser-stealers-via-endpoint-centr-8456b38f",
+    "title": "Hackers Deploy Browser Stealers via Endpoint Central",
+    "summary": "Hackers used ManageEngine Endpoint Central on Windows machines infected with ValleyRAT to deploy browser data stealers targeting Google Chrome and Microsoft Edge. The tactic abuses remote-management software to bypass host defenses, enabling credential harvesting and cookie theft without detection, with no CVE disclosed. Defenders should block or isolate Endpoint Central on compromised hosts, apply patches, and monitor outbound traffic.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/valleyrat-hackers/",
+    "publishedAt": "2026-12-23T12:05:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-deploy-browser-stealers-via-endpoint-centr",
+      "article-8456b38f",
+      "8456b38f",
+      "hackers-deploy-browser-stealers-via-endpoint-centr-451f3d",
+      "hackers-deploy-browser-stealers-via-endpoint-central"
     ]
   },
   {
@@ -9170,100 +9263,6 @@ export const news: NewsBrief[] = [
       "4781ab47",
       "red-hat-releases-updated-hawtio-4-4-2-container-im-2ef2b3",
       "red-hat-releases-updated-hawtio-4-4-2-container-images"
-    ]
-  },
-  {
-    "slug": "senate-reauthorizes-fisa-section-702-f60d281f",
-    "title": "Senate Reauthorizes FISA Section 702",
-    "summary": "The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, extending U.S. foreign-intelligence surveillance authority. The renewal permits continued collection of non-public communications from foreign targets, subject to existing oversight and judicial review. Lawmakers will send the bill to President Trump for signature, completing the legislative process before the next congressional session.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-    "publishedAt": "2026-12-20T16:43:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "senate-reauthorizes-fisa-section-702",
-      "article-f60d281f",
-      "f60d281f",
-      "senate-reauthorizes-fisa-section-702-1293b7"
-    ]
-  },
-  {
-    "slug": "wireshark-5-0-1-fixes-17-vulnerabilities-including-e8e907de",
-    "title": "Wireshark 5.0.1 Fixes 17 Vulnerabilities, Including Code Execution",
-    "summary": "Wireshark 5.0.1 addresses 17 vulnerabilities, including one that permits untrusted code execution and another that leaks Windows NTLM credentials. The code execution flaw arises from insufficient input sanitization during packet parsing, while the NTLM leak results from improper authentication header handling. Users of Wireshark 5.0.0 or earlier should upgrade to 5.0.1 and restrict packet capture permissions to mitigate exposure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
-    "publishedAt": "2026-12-20T16:42:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wireshark-5-0-1-fixes-17-vulnerabilities-including",
-      "article-e8e907de",
-      "e8e907de",
-      "wireshark-5-0-1-fixes-17-vulnerabilities-including-fd2f4e",
-      "wireshark-5-0-1-fixes-17-vulnerabilities-including-code-exec"
-    ]
-  },
-  {
-    "slug": "congress-adjourns-without-confirming-national-cybe-532a0b95",
-    "title": "Congress Adjourns Without Confirming National Cyber Director Nominee",
-    "summary": "Kirsten Davies's nomination for National Cyber Director stalled as Congress adjourned for the year without holding a confirmation vote. The White House cybersecurity leadership vacancy remains unfilled pending future congressional action after Democrats retake the majority in January. No technical patch or mitigation applies to this executive appointment and legislative scheduling delay.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-    "publishedAt": "2026-12-20T16:22:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "congress-adjourns-without-confirming-national-cybe",
-      "article-532a0b95",
-      "532a0b95",
-      "congress-adjourns-without-confirming-national-cybe-218b8c",
-      "congress-adjourns-without-confirming-national-cyber-director"
-    ]
-  },
-  {
-    "slug": "hacker-sentenced-for-russian-backed-energy-sector-21a8392b",
-    "title": "Hacker Sentenced for Russian-Backed Energy Sector Attacks",
-    "summary": "A hacker received a 100-month sentence for working with a Russian state-sponsored group that breached and disrupted U.S. oil and gas infrastructure systems. The attacks leveraged privileged credentials to gain unauthorized control over SCADA and operational technology networks, causing service outages and exposing sensitive data. Enforce strict access controls and apply vendor patches to mitigate.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "publishedAt": "2026-12-20T15:26:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hacker-sentenced-for-russian-backed-energy-sector",
-      "article-21a8392b",
-      "21a8392b",
-      "hacker-sentenced-for-russian-backed-energy-sector-388e58",
-      "hacker-sentenced-for-russian-backed-energy-sector-attacks"
-    ]
-  },
-  {
-    "slug": "anthropic-limits-claude-research-to-prevent-cybera-718eaa4f",
-    "title": "Anthropic Limits Claude Research to Prevent Cyberattack Models",
-    "summary": "Anthropic restricts research on its upcoming Claude Opus model to curb potential misuse by preventing pretraining of high-capability systems. The decision stems from concerns that unguarded pretraining could enable adversaries to construct powerful LLMs that facilitate cyberattacks, potentially bypassing existing safeguards. Anthropic will block specific pretraining research avenues, limiting model capabilities until safeguards are implemented, and will monitor for compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
-    "publishedAt": "2026-12-20T07:30:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-limits-claude-research-to-prevent-cybera",
-      "article-718eaa4f",
-      "718eaa4f",
-      "anthropic-limits-claude-research-to-prevent-cybera-f5eab2",
-      "anthropic-limits-claude-research-to-prevent-cyberattack-mode"
     ]
   }
 ];
