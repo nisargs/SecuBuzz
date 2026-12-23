@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:59:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:45:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>W3C Resets Passwords After Security Breach</title>
+      <link>https://secubuzz.com/news/w3c-resets-passwords-after-security-breach-2252a4bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/w3c-resets-passwords-after-security-breach-2252a4bd</guid>
+      <description><![CDATA[The World Wide Web Consortium disclosed a breach that exposed account credentials, internal databases, emails, confidential documents, and source code. The incident involved unauthorized access to W3C systems, compromising sensitive data but no evidence of external data exfiltration or credential theft reported. W3C reset all account passwords, applied additional monitoring, and is reviewing its security controls to prevent future incidents.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:33:14 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>DigiCert, Barnes &amp; Noble Scripts Compromised, Card Data Stolen</title>
       <link>https://secubuzz.com/news/digicert-barnes-noble-scripts-compromised-card-dat-77ada855</link>
@@ -17,12 +26,30 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Linux Kernel Issues 552 Security Advisories Over Two Days</title>
+      <link>https://secubuzz.com/news/linux-kernel-issues-552-security-advisories-over-t-b2d59de6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-issues-552-security-advisories-over-t-b2d59de6</guid>
+      <description><![CDATA[Linux kernel released 552 advisories on Dec 22-23, 2026, covering networking, file systems, security modules, device drivers, and memory. The advisories list multiple CVE-identified flaws with CVSS scores from moderate to high, none reported as actively exploited. Vendors have issued patches; security teams should apply the latest kernel updates and monitor for new advisories.]]></description>
+      <pubDate>Wed, 23 Dec 2026 17:22:49 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords</title>
       <link>https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</guid>
       <description><![CDATA[A new WA Sync malware variant captures WhatsApp Web sessions, browser cookies, and saved passwords from infected systems. The malware uses a single corrupted agent to hijack corporate WhatsApp accounts, send fake invoices, and exfiltrate email, cloud, and bank credentials. Security teams should block the malicious agent, enforce multi-factor authentication for WhatsApp, and monitor outbound traffic for credential exfiltration.]]></description>
       <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Fidelity Reports Data Breach Amid UK Investment Platform Outbreak</title>
+      <link>https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</guid>
+      <description><![CDATA[Fidelity International’s UK arm announced a data breach, joining Hargreaves Lansdown and AJ Bell in a wave of incidents targeting investment platforms. The breach exposed customer account information and financial data, though no evidence of financial loss or credential theft was reported. Fidelity has applied patches, increased monitoring, and notified affected customers while reviewing its security posture.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
+      <source url="https://therecord.media/fidelity-uk-investment-platform-data-breach">The Record</source>
       <category>Breach</category>
     </item>
     <item>
@@ -89,6 +116,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases kpatch Security Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kpatch-security-update-for-rhel-1-c8860798</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kpatch-security-update-for-rhel-1-c8860798</guid>
+      <description><![CDATA[Red Hat issued an important security update for the kpatch-patch-6_12_0-264_20_1 component in Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with CVSS scores indicating significant risk, though no active exploitation was reported. Security teams should apply the patch immediately and verify kernel integrity in order to mitigate potential privilege escalation.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:50:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122199">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</guid>
@@ -143,6 +179,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Releases Apicurio Registry 3.3.4 Container Images</title>
+      <link>https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-24500525</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-24500525</guid>
+      <description><![CDATA[Red Hat released Apicurio Registry 3.3.4 container images for OpenShift, correcting earlier build inconsistencies and addressing reported runtime issues. The update incorporates patched dependencies, enhanced image signing, and updated configuration defaults, eliminating known build-time errors that could lead to deployment failures. Deployers should pull the new images, redeploy services, and verify compatibility with existing clusters to maintain operational security.]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:02:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122195">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
       <link>https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</guid>
@@ -194,6 +239,15 @@
       <description><![CDATA[An AI-assisted threat campaign targeted over 130 aerospace and defense organizations across the United States and Europe, including component suppliers, weapons manufacturers, and policy institutions. Attackers used automated reconnaissance and credential-guessing tools to compromise privileged accounts via known software vulnerabilities and social engineering. Teams should enforce MFA, patch exposed services promptly, and monitor for lateral movement.]]></description>
       <pubDate>Wed, 23 Dec 2026 13:49:52 GMT</pubDate>
       <source url="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Wiz Analyzes AI Agents for Holiday Security</title>
+      <link>https://secubuzz.com/news/wiz-analyzes-ai-agents-for-holiday-security-491c012c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-analyzes-ai-agents-for-holiday-security-491c012c</guid>
+      <description><![CDATA[Wiz Research released a report evaluating AI agents' security posture during the holiday season, cataloguing common misconfigurations. The study highlights potential exploitation vectors in popular AI tools, including unauthorized data access and privilege escalation risks. Security teams should review agent configurations, apply recommended hardening guidelines, and monitor for anomalous behavior to mitigate exposure.]]></description>
+      <pubDate>Wed, 23 Dec 2026 13:45:55 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/naughty-nice-list-ai-agents">Wiz Research</source>
       <category>General</category>
     </item>
     <item>
@@ -258,6 +312,15 @@
       <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Schneier on Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://secubuzz.com/news/cisa-adds-four-known-exploited-vulnerabilities-to-e775c1b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-four-known-exploited-vulnerabilities-to-e775c1b7</guid>
+      <description><![CDATA[BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-125615, CVE-2026-144980, CVE-2026-156441.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate</title>
@@ -393,69 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 08:30:49 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Wireshark Adds Process Metadata Capture Feature</title>
-      <link>https://secubuzz.com/news/wireshark-adds-process-metadata-capture-feature-d54552c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-adds-process-metadata-capture-feature-d54552c8</guid>
-      <description><![CDATA[Wireshark has introduced a new process metadata capture feature that records process identifiers, names, and command lines during packet capture sessions. The enhancement enables analysts to correlate network traffic with originating processes, improving troubleshooting and forensic investigations. Users should upgrade to Wireshark 4.0 or later to access the feature and consult the release notes for configuration guidance.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:24:03 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33650">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare Alerts AI Attacks on Non-Production Sites</title>
-      <link>https://secubuzz.com/news/cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7</guid>
-      <description><![CDATA[Cloudflare warns attackers use AI to target staging, development, test, and QA sites lacking production protections. These environments often hold production code, active credentials, or customer data, making them attractive for credential theft or code injection. Teams should extend monitoring, patching, and access controls to non-production sites and deploy AI-based threat detection.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:23:36 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WhatsApp Deploys Hybrid Post-Quantum Encryption</title>
-      <link>https://secubuzz.com/news/whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9</guid>
-      <description><![CDATA[WhatsApp is rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, pairing current E2E encryption with quantum-resistant algorithms. The upgrade mitigates the risk that future quantum computers could decrypt recorded chats, preserving long-term confidentiality. Users should update to the latest WhatsApp version to receive the new protection and ensure compatibility with existing contacts.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:21:46 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Meta Muse AI Reads Others’ Emails on WhatsApp</title>
-      <link>https://secubuzz.com/news/meta-muse-ai-reads-others-emails-on-whatsapp-9b144664</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-muse-ai-reads-others-emails-on-whatsapp-9b144664</guid>
-      <description><![CDATA[Meta’s Muse AI on WhatsApp can read emails sent to a user who links their inbox, even if the sender does not use Muse. A December 22 Consumentenbond review found the feature exposes emails, urging users to avoid it until a fix is released. Meta has not yet issued a patch; teams should disable Muse integration and await official updates.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:10:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Defending Against Agentic Attacks Without Stack Replacement</title>
-      <link>https://secubuzz.com/news/defending-against-agentic-attacks-without-stack-re-c3508f55</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/defending-against-agentic-attacks-without-stack-re-c3508f55</guid>
-      <description><![CDATA[AI-driven attacks are evolving into agentic threats that autonomously adapt and move through the attack lifecycle faster than traditional security operations. These attackers can reason, adjust strategies, and exploit weaknesses without human-speed decisions, straining detection systems and incident response. Teams should deploy adaptive defenses, continuous monitoring, and automated response to counter agentic behavior without replacing their existing security stack.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:08:56 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ivanti Breach Enables Attackers to Sign Into Microsoft</title>
-      <link>https://secubuzz.com/news/ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0</guid>
-      <description><![CDATA[After the Ivanti breach, attackers used stolen credentials to create application secrets and sign into customers' Microsoft tenants. The compromised secrets enabled persistent Microsoft access, showing that credential replacement alone does not eliminate threat; attackers leveraged stolen Ivanti credentials to bypass authentication. Microsoft recommends revoking compromised secrets and monitoring sign-in logs; Ivanti advises enforcing multi-factor authentication.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:06:55 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Trellix Confirms 0-Day Exploitation of HX Appliances</title>
-      <link>https://secubuzz.com/news/trellix-confirms-0-day-exploitation-of-hx-applianc-2822d292</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trellix-confirms-0-day-exploitation-of-hx-applianc-2822d292</guid>
-      <description><![CDATA[Trellix confirmed attackers exploited a zero-day flaw in its HX security appliances, enabling remote takeover of internet-facing devices without authentication. The vulnerability allowed unauthenticated remote code execution, granting full control, and was actively leveraged by a few customers before a patch. Trellix issued an emergency patch on December 5, 2026; teams should apply it immediately and verify appliance integrity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 08:06:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

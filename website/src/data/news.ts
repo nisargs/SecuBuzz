@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "w3c-resets-passwords-after-security-breach-2252a4bd",
+    "title": "W3C Resets Passwords After Security Breach",
+    "summary": "The World Wide Web Consortium disclosed a breach that exposed account credentials, internal databases, emails, confidential documents, and source code. The incident involved unauthorized access to W3C systems, compromising sensitive data but no evidence of external data exfiltration or credential theft reported. W3C reset all account passwords, applied additional monitoring, and is reviewing its security controls to prevent future incidents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "publishedAt": "2026-12-23T18:33:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "w3c-resets-passwords-after-security-breach",
+      "article-2252a4bd",
+      "2252a4bd",
+      "w3c-resets-passwords-after-security-breach-75623d"
+    ]
+  },
+  {
     "slug": "digicert-barnes-noble-scripts-compromised-card-dat-77ada855",
     "title": "DigiCert, Barnes & Noble Scripts Compromised, Card Data Stolen",
     "summary": "Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.",
@@ -30,6 +48,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "linux-kernel-issues-552-security-advisories-over-t-b2d59de6",
+    "title": "Linux Kernel Issues 552 Security Advisories Over Two Days",
+    "summary": "Linux kernel released 552 advisories on Dec 22-23, 2026, covering networking, file systems, security modules, device drivers, and memory. The advisories list multiple CVE-identified flaws with CVSS scores from moderate to high, none reported as actively exploited. Vendors have issued patches; security teams should apply the latest kernel updates and monitor for new advisories.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/",
+    "publishedAt": "2026-12-23T17:22:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-issues-552-security-advisories-over-t",
+      "article-b2d59de6",
+      "b2d59de6",
+      "linux-kernel-issues-552-security-advisories-over-t-661eaf",
+      "linux-kernel-issues-552-security-advisories-over-two-days"
+    ]
+  },
+  {
     "slug": "wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7",
     "title": "WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords",
     "summary": "A new WA Sync malware variant captures WhatsApp Web sessions, browser cookies, and saved passwords from infected systems. The malware uses a single corrupted agent to hijack corporate WhatsApp accounts, send fake invoices, and exfiltrate email, cloud, and bank credentials. Security teams should block the malicious agent, enforce multi-factor authentication for WhatsApp, and monitor outbound traffic for credential exfiltration.",
@@ -46,6 +83,25 @@ export const news: NewsBrief[] = [
       "2c350ef7",
       "wa-sync-malware-steals-whatsapp-sessions-cookies-p-4c255a",
       "wa-sync-malware-steals-whatsapp-sessions-cookies-passwords"
+    ]
+  },
+  {
+    "slug": "fidelity-reports-data-breach-amid-uk-investment-pl-390b869a",
+    "title": "Fidelity Reports Data Breach Amid UK Investment Platform Outbreak",
+    "summary": "Fidelity International’s UK arm announced a data breach, joining Hargreaves Lansdown and AJ Bell in a wave of incidents targeting investment platforms. The breach exposed customer account information and financial data, though no evidence of financial loss or credential theft was reported. Fidelity has applied patches, increased monitoring, and notified affected customers while reviewing its security posture.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "publishedAt": "2026-12-23T16:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fidelity-reports-data-breach-amid-uk-investment-pl",
+      "article-390b869a",
+      "390b869a",
+      "fidelity-reports-data-breach-amid-uk-investment-pl-adfa1e",
+      "fidelity-reports-data-breach-amid-uk-investment-platform-out"
     ]
   },
   {
@@ -184,6 +240,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-kpatch-security-update-for-rhel-1-c8860798",
+    "title": "Red Hat Releases kpatch Security Update for RHEL 10",
+    "summary": "Red Hat issued an important security update for the kpatch-patch-6_12_0-264_20_1 component in Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with CVSS scores indicating significant risk, though no active exploitation was reported. Security teams should apply the patch immediately and verify kernel integrity in order to mitigate potential privilege escalation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122199",
+    "publishedAt": "2026-12-23T15:50:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kpatch-security-update-for-rhel-1",
+      "article-c8860798",
+      "c8860798",
+      "red-hat-releases-kpatch-security-update-for-rhel-1-2efd8a",
+      "red-hat-releases-kpatch-security-update-for-rhel-10"
+    ]
+  },
+  {
     "slug": "rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154",
     "title": "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
     "summary": "An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -296,6 +371,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-apicurio-registry-3-3-4-container-24500525",
+    "title": "Red Hat Releases Apicurio Registry 3.3.4 Container Images",
+    "summary": "Red Hat released Apicurio Registry 3.3.4 container images for OpenShift, correcting earlier build inconsistencies and addressing reported runtime issues. The update incorporates patched dependencies, enhanced image signing, and updated configuration defaults, eliminating known build-time errors that could lead to deployment failures. Deployers should pull the new images, redeploy services, and verify compatibility with existing clusters to maintain operational security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122195",
+    "publishedAt": "2026-12-23T15:02:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-apicurio-registry-3-3-4-container",
+      "article-24500525",
+      "24500525",
+      "red-hat-releases-apicurio-registry-3-3-4-container-2efd8a",
+      "red-hat-releases-apicurio-registry-3-3-4-container-images"
+    ]
+  },
+  {
     "slug": "infratrust-warns-of-exploited-network-device-flaws-3b223fd4",
     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
     "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
@@ -404,6 +498,24 @@ export const news: NewsBrief[] = [
       "article-df4d404e",
       "df4d404e",
       "ai-assisted-campaign-targets-aerospace-and-defense-464ebd"
+    ]
+  },
+  {
+    "slug": "wiz-analyzes-ai-agents-for-holiday-security-491c012c",
+    "title": "Wiz Analyzes AI Agents for Holiday Security",
+    "summary": "Wiz Research released a report evaluating AI agents' security posture during the holiday season, cataloguing common misconfigurations. The study highlights potential exploitation vectors in popular AI tools, including unauthorized data access and privilege escalation risks. Security teams should review agent configurations, apply recommended hardening guidelines, and monitor for anomalous behavior to mitigate exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
+    "publishedAt": "2026-12-23T13:45:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-analyzes-ai-agents-for-holiday-security",
+      "article-491c012c",
+      "491c012c",
+      "wiz-analyzes-ai-agents-for-holiday-security-1c974b"
     ]
   },
   {
@@ -536,6 +648,30 @@ export const news: NewsBrief[] = [
       "9867a866",
       "anthropic-proposes-funding-for-ai-driven-biology-r-72df80",
       "anthropic-proposes-funding-for-ai-driven-biology-research"
+    ]
+  },
+  {
+    "slug": "cisa-adds-four-known-exploited-vulnerabilities-to-e775c1b7",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-125615, CVE-2026-144980, CVE-2026-156441.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-125615",
+      "CVE-2026-144980",
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-four-known-exploited-vulnerabilities-to",
+      "article-e775c1b7",
+      "e775c1b7",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-764600",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-catalog"
     ]
   },
   {
@@ -2002,6 +2138,42 @@ export const news: NewsBrief[] = [
       "article-5c68bd98",
       "5c68bd98",
       "red-hat-releases-kafka-3-2-2-security-update-2efd28"
+    ]
+  },
+  {
+    "slug": "apple-releases-tvos-27-4-beta-1-v2-91dd5ab1",
+    "title": "Apple Releases tvOS 27.4 Beta 1 v2",
+    "summary": "Apple released tvOS 27.4 beta 1 v2, adding new features, refining user interface elements, and addressing reported stability issues. The update includes performance improvements, enhanced media handling, minor security patches, and updated documentation for beta developers. Developers should download the beta, test compatibility with existing apps, and report any issues through the Apple Developer portal to expedite fixes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222c/",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-tvos-27-4-beta-1-v2",
+      "article-91dd5ab1",
+      "91dd5ab1",
+      "apple-releases-tvos-27-4-beta-1-v2-2889c7"
+    ]
+  },
+  {
+    "slug": "apple-releases-visionos-27-4-beta-1-v2-1d0be6aa",
+    "title": "Apple Releases visionOS 27.4 Beta 1 v2",
+    "summary": "Apple released visionOS 27.4 beta 1 v2, introducing updated AR features, refined gesture controls, and interface refinements. The beta includes performance optimizations, bug fixes, minor security updates, and updated documentation for AR developers. Developers should download the beta, test AR experiences, and report issues via the Apple Developer portal to accelerate improvements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222b/",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-visionos-27-4-beta-1-v2",
+      "article-1d0be6aa",
+      "1d0be6aa",
+      "apple-releases-visionos-27-4-beta-1-v2-2889c7"
     ]
   },
   {
@@ -9142,155 +9314,6 @@ export const news: NewsBrief[] = [
       "14392c20",
       "red-hat-releases-container-tools-rhel8-security-pa-2ef2bb",
       "red-hat-releases-container-tools-rhel8-security-patch"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-plugins-good-security-2206ab0c",
-    "title": "Red Hat Releases gstreamer1-plugins-good Security Patch",
-    "summary": "A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8's gstreamer1-plugins-good package. The update mitigates multiple vulnerabilities rated as Important, though no CVE IDs are listed, and no active exploitation has been reported. Red Hat has released the patch for the affected modules; administrators should apply the update via the standard update channels to ensure protection.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119848",
-    "publishedAt": "2026-12-21T03:47:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-plugins-good-security",
-      "article-2206ab0c",
-      "2206ab0c",
-      "red-hat-releases-gstreamer1-plugins-good-security-2ef2bb",
-      "red-hat-releases-gstreamer1-plugins-good-security-patch"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-plugins-bad-free-update-d99d34b3",
-    "title": "Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 8",
-    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 8.8, addressing media-processing flaws that could enable remote code execution. The advisory lists CVSS scores but does not provide CVE identifiers, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest gstreamer1-plugins-bad-free package.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119858",
-    "publishedAt": "2026-12-21T03:47:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-plugins-bad-free-update",
-      "article-d99d34b3",
-      "d99d34b3",
-      "red-hat-issues-gstreamer1-plugins-bad-free-update-2ef2bb",
-      "red-hat-issues-gstreamer1-plugins-bad-free-update-for-rhel-8"
-    ]
-  },
-  {
-    "slug": "gpt-6-3-astra-claims-bitlocker-unlock-without-key-d2d4497d",
-    "title": "GPT-6.3 Astra Claims BitLocker Unlock Without Key",
-    "summary": "A report claims GPT-6.3 Astra can unlock a BitLocker-protected ASUS laptop without the recovery key by resetting the BIOS. The claim lacks disclosed technical details and does not show the tool exploits a Microsoft encryption flaw or a zero-day vulnerability. Until verification or a patch is released, teams should treat the claim as unverified and keep standard BitLocker protections.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/",
-    "publishedAt": "2026-12-21T03:46:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gpt-6-3-astra-claims-bitlocker-unlock-without-key",
-      "article-d2d4497d",
-      "d2d4497d",
-      "gpt-6-3-astra-claims-bitlocker-unlock-without-key-1990dd"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-plugins-bad-free-update-e29d42de",
-    "title": "Red Hat Issues gstreamer1-plugins-bad-free Update for RHEL 10",
-    "summary": "Red Hat released a security update for gstreamer1-plugins-bad-free on RHEL 10.0, fixing media-processing flaws that could allow remote code execution. The advisory lists CVSS scores but omits CVE IDs, indicating the update mitigates potential exploitation paths. Apply the patch via the Red Hat Customer Portal or run yum/dnf to install the latest package.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119853",
-    "publishedAt": "2026-12-21T03:42:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-plugins-bad-free-update",
-      "article-e29d42de",
-      "e29d42de",
-      "red-hat-issues-gstreamer1-plugins-bad-free-update-2ef2bb",
-      "red-hat-issues-gstreamer1-plugins-bad-free-update-for-rhel-1"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-gstreamer1-bad-free-vulnerabilitie-3d995f4f",
-    "title": "Red Hat Patches Gstreamer1-Bad-Free Vulnerabilities",
-    "summary": "Red Enterprise Linux 9.2 Update Services for SAP Solutions users face vulnerabilities in gstreamer1-plugins-bad-free, exposing media handling components to exploitation. The flaws arise from improper input validation, with CVSS scores up to 7.5, indicating high-severity risks but no confirmed in-the-wild exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119839",
-    "publishedAt": "2026-12-21T03:37:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-gstreamer1-bad-free-vulnerabilitie",
-      "article-3d995f4f",
-      "3d995f4f",
-      "red-hat-patches-gstreamer1-bad-free-vulnerabilitie-2ef2bb",
-      "red-hat-patches-gstreamer1-bad-free-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "github-ai-scan-flags-weak-cryptography-by-default-71c533b8",
-    "title": "GitHub AI Scan Flags Weak Cryptography by Default",
-    "summary": "GitHub has enabled AI Scan to flag weak and classical cryptography by default in repositories that already use the feature. Each alert identifies the code or configuration, explains the vulnerability reason, and recommends remediation actions. A search across repositories lists algorithm occurrences, but does not determine if the code employs them for secure connections or signatures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
-    "publishedAt": "2026-12-21T03:34:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-ai-scan-flags-weak-cryptography-by-default",
-      "article-71c533b8",
-      "71c533b8",
-      "github-ai-scan-flags-weak-cryptography-by-default-53932b"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-update-for-gstreamer1-p-f4079a15",
-    "title": "Red Hat Releases Important Update for GStreamer1-Plugins-Good",
-    "summary": "Red Hat released a security update for gstreamer1-plugins-good on RHEL 9.8, fixing vulnerabilities that could allow remote code execution. The advisory rates the update as Important, with CVSS scores up to 8.5 for the referenced CVEs, indicating high-severity flaws exploitable without authentication. Red Hat recommends applying the patch via standard RHEL update channels; no workarounds are needed.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119845",
-    "publishedAt": "2026-12-21T03:31:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-update-for-gstreamer1-p",
-      "article-f4079a15",
-      "f4079a15",
-      "red-hat-releases-important-update-for-gstreamer1-p-2ef2bb",
-      "red-hat-releases-important-update-for-gstreamer1-plugins-goo"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-cockpit-security-update-94690d38",
-    "title": "Red Hat Issues Important Cockpit Security Update",
-    "summary": "Red Hat released an Important security update for cockpit on RHEL 10.0 Extended Update Support, addressing vulnerabilities identified in the product. The update carries a CVSS base score, with each vulnerability linked to a CVE reference in the advisory’s references section. Security teams should apply the cockpit update promptly to mitigate the identified risks and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119851",
-    "publishedAt": "2026-12-21T03:14:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-cockpit-security-update",
-      "article-94690d38",
-      "94690d38",
-      "red-hat-issues-important-cockpit-security-update-2ef2bb"
     ]
   }
 ];
