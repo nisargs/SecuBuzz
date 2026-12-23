@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:19:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:44:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TEPD Disaggregation Enhances Multimodal LLM Scaling</title>
+      <link>https://secubuzz.com/news/tepd-disaggregation-enhances-multimodal-llm-scalin-e76f2fc8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tepd-disaggregation-enhances-multimodal-llm-scalin-e76f2fc8</guid>
+      <description><![CDATA[The Cloudflare Security team introduced TEPD disaggregation, separating the tokenizer and vision encoder to improve routing efficiency for open-weight multimodal large language models. This approach addresses the bottleneck of standard prefill-decode disaggregation, enabling higher throughput and lower latency in production deployments. The technique demonstrates scalable architecture for multimodal inference, offering a blueprint for future LLM service optimization.]]></description>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/tepd-disaggregation/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Omaha City Ransomware Extortion Confirmed</title>
+      <link>https://secubuzz.com/news/omaha-city-ransomware-extortion-confirmed-b2bb61da</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/omaha-city-ransomware-extortion-confirmed-b2bb61da</guid>
+      <description><![CDATA[A ransomware attack on the City of Omaha, Nebraska, has been confirmed, with attackers exfiltrating data on nearly 500,000 residents. The attackers leveraged compromised administrative credentials to encrypt municipal systems and demand payment, exposing personal data but causing no immediate downtime. Officials declared a cyber emergency, coordinating with federal agencies to contain the breach, apply patches, and restore services.]]></description>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://therecord.media/omaha-cyberattack-ransomware-nebraska">The Record</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Anthropic Scanner Reports 21,337 Open-Source Fixes</title>
+      <link>https://secubuzz.com/news/anthropic-scanner-reports-21-337-open-source-fixes-cb3424b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-scanner-reports-21-337-open-source-fixes-cb3424b6</guid>
+      <description><![CDATA[Anthropic released an updated OSS Scanner version, noting that maintainers fixed 21,337 vulnerabilities identified by the tool since its October 2026 launch. The scanner generated 85,077 vulnerability reports by December 15, 2026, with a median remediation time of 6.6 days across all patches. This update demonstrates the scanner’s effectiveness in accelerating open-source security maintenance and encourages continued community participation.]]></description>
+      <pubDate>Wed, 23 Dec 2026 19:36:16 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>MongoDB Ops Manager CVE-2026-155101 Vulnerability Disclosed</title>
+      <link>https://secubuzz.com/news/mongodb-ops-manager-cve-2026-155101-vulnerability-75539f2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mongodb-ops-manager-cve-2026-155101-vulnerability-75539f2d</guid>
+      <description><![CDATA[MongoDB issued advisory AV26-1301, revealing CVE-2026-155101, a flaw affecting Ops Manager versions up to 8.0.29 and 9.0.3. The vulnerability permits unauthorized access to administrative interfaces, potentially allowing attackers to modify configuration or retrieve sensitive data. MongoDB recommends applying the latest patch or upgrading to supported releases to mitigate the risk.]]></description>
+      <pubDate>Wed, 23 Dec 2026 19:33:12 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>W3C Resets Passwords After Security Breach</title>
       <link>https://secubuzz.com/news/w3c-resets-passwords-after-security-breach-2252a4bd</link>
@@ -15,6 +51,24 @@
       <pubDate>Wed, 23 Dec 2026 18:33:14 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Chrome Extensions Steal Steam Sessions in Rust</title>
+      <link>https://secubuzz.com/news/chrome-extensions-steal-steam-sessions-in-rust-6272290a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extensions-steal-steam-sessions-in-rust-6272290a</guid>
+      <description><![CDATA[Six malicious Chrome extensions masquerade as Rust game companions, targeting Rust players to capture Steam session cookies. The extensions inject hidden scripts that harvest session tokens, enabling unauthorized trades and potential account hijacking; no public exploit code is known. Users should uninstall the extensions, revoke compromised Steam sessions, and enable two-factor authentication; security teams must monitor for suspicious trade activity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:30:17 GMT</pubDate>
+      <source url="https://socket.dev/blog/rust-steam-chrome-extensions">Socket.dev</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cyber Risks Rising in Six Industries, SOCs Can Mitigate</title>
+      <link>https://secubuzz.com/news/cyber-risks-rising-in-six-industries-socs-can-miti-814b2044</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyber-risks-rising-in-six-industries-socs-can-miti-814b2044</guid>
+      <description><![CDATA[2026 Threat Report shows financial fraud detections tripling in banking, surveillance dominating government attacks, and ransom detections up 79% in tech. The analysis uses 5.9 million sandbox runs to map evolving tactics across six sectors, highlighting increased targeting of high-value assets.]]></description>
+      <pubDate>Wed, 23 Dec 2026 18:10:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cyber-risks-across-6-industries/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Linux Kernel Tegra Subsystems Vulnerabilities Patched</title>
@@ -80,6 +134,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>AI-Enabled Attack Surge Vetted by Wiz Research</title>
+      <link>https://secubuzz.com/news/ai-enabled-attack-surge-vetted-by-wiz-research-28b4133a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-enabled-attack-surge-vetted-by-wiz-research-28b4133a</guid>
+      <description><![CDATA[Wiz Research and CIRT analyze the acceleration of cyber incidents driven by AI-enabled attackers, correlating public data with telemetry. The study maps AI capability release timelines against observed attack patterns, revealing a trend toward automated, rapid exploitation across sectors. Security teams should integrate AI-behavioral analytics, update detection rules, and maintain situational awareness to counter the heightened incident velocity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:46:14 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/ai-cyber-incident-trends-data">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Fidelity Reports Data Breach Amid UK Investment Platform Outbreak</title>
       <link>https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</guid>
@@ -105,6 +168,15 @@
       <pubDate>Wed, 23 Dec 2026 16:10:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122204">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux Kernel Vulnerabilities in USN-9914-1</title>
+      <link>https://secubuzz.com/news/linux-kernel-vulnerabilities-in-usn-9914-1-c1805fea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerabilities-in-usn-9914-1-c1805fea</guid>
+      <description><![CDATA[A race condition in the Linux kernel’s AX.25 amateur radio protocol lets local attackers trigger use-after-free bugs, potentially crashing the system. The flaw, CVE-2022-1205, causes denial-of-service; other kernel subsystems, such as ARM64, NFS, and IPv6, contain related CVEs (CVE-2025-38604, CVE-2025-38697, CVE-2026-100041). Ubuntu’s USN-9914-1 patch addresses the race condition and all listed CVEs; administrators should update kernel packages immediately.]]></description>
+      <pubDate>Wed, 23 Dec 2026 16:10:04 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9914-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated.]]></description>
       <pubDate>Wed, 23 Dec 2026 11:53:27 GMT</pubDate>
       <source url="https://cybersecuritynews.com/dns-security-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Helpdesk Verification Must Be Mutual to Prevent Social Engineering</title>
-      <link>https://secubuzz.com/news/helpdesk-verification-must-be-mutual-to-prevent-so-a9c83e85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/helpdesk-verification-must-be-mutual-to-prevent-so-a9c83e85</guid>
-      <description><![CDATA[The article warns that helpdesk verification must be mutual, citing a Teams message from an external IT Service Desk requesting Quick Assist for a mailbox fix. Such requests exploit time pressure and social engineering, exposing employees to credential theft or malware. Teams should enforce two-factor authentication, verify requester identity, and limit remote access to approved channels.]]></description>
-      <pubDate>Wed, 23 Dec 2026 11:43:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>DarkSword Exploit Targets iPhone Credentials on News Sites</title>
-      <link>https://secubuzz.com/news/darksword-exploit-targets-iphone-credentials-on-ne-d59fe98d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/darksword-exploit-targets-iphone-credentials-on-ne-d59fe98d</guid>
-      <description><![CDATA[Hackers deployed DarkSword on nine news sites, including Khaleej Times, to target iPhone users. The chain exploits a zero-day iOS flaw to exfiltrate passwords, text messages, and crypto wallet data, with active exploitation observed. Vendors must patch affected iOS components and advise users to update, while security teams should monitor for credential theft indicators.]]></description>
-      <pubDate>Wed, 23 Dec 2026 11:41:17 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ServiceNow AI Platform Vulnerability Enables Code Execution Without Login</title>
-      <link>https://secubuzz.com/news/servicenow-ai-platform-vulnerability-enables-code-6d86d269</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-ai-platform-vulnerability-enables-code-6d86d269</guid>
-      <description><![CDATA[A critical vulnerability in ServiceNow’s AI Platform, identified as CVE-2026-138442, allows attackers to execute code on an instance without authentication. The flaw permits remote code execution via unauthenticated requests, with limited exploitation observed after the company’s December 17 disclosure; no widespread attacks reported.]]></description>
-      <pubDate>Wed, 23 Dec 2026 11:25:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/servicenow-ai-zero-day/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenWrt Router Root Access Flaw Fixed</title>
-      <link>https://secubuzz.com/news/openwrt-router-root-access-flaw-fixed-a86945cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openwrt-router-root-access-flaw-fixed-a86945cc</guid>
-      <description><![CDATA[A critical flaw in OpenWrt routers let attackers gain root access via the web management interface without authentication, targeting local network devices. The vulnerability requires only reachability to the router’s HTTP/HTTPS service, enabling full control and arbitrary code execution without credentials. OpenWrt released patch 25.12.7; administrators should upgrade immediately, disable remote management if unused, and monitor for unauthorized access.]]></description>
-      <pubDate>Wed, 23 Dec 2026 11:17:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openwrt-router-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Russian Operator Hijacks Game Sites for Malware</title>
-      <link>https://secubuzz.com/news/russian-operator-hijacks-game-sites-for-malware-cff53a83</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-operator-hijacks-game-sites-for-malware-cff53a83</guid>
-      <description><![CDATA[A Russian-speaking operator hijacked download links on five gaming and software sites, redirecting users from familiar buttons to Windows malware payloads. The campaign exploited user trust, delivering malware without credentials and enabling widespread infection through simple click-through. Security teams should verify download sources, enforce content-security policies, and monitor anomalous traffic to these sites.]]></description>
-      <pubDate>Wed, 23 Dec 2026 10:56:04 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/game-download-sites/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Scylla Cloud Breach via Revoked Credential Reuse</title>
-      <link>https://secubuzz.com/news/scylla-cloud-breach-via-revoked-credential-reuse-7c35b8d7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/scylla-cloud-breach-via-revoked-credential-reuse-7c35b8d7</guid>
-      <description><![CDATA[An attacker re-entered Scylla Cloud on Saturday by reusing stolen credentials that ScyllaDB had already revoked from its Jenkins build server. The credential service continued to accept the revoked tokens, exposing the cloud database to unauthorized access and potential data exposure. ScyllaDB has issued a patch to enforce immediate revocation and recommends updating credential policies and monitoring for anomalous logins.]]></description>
-      <pubDate>Wed, 23 Dec 2026 10:00:46 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ShinyHunters Accused of Ransoming 60+ Companies</title>
-      <link>https://secubuzz.com/news/shinyhunters-accused-of-ransoming-60-companies-c15e8154</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/shinyhunters-accused-of-ransoming-60-companies-c15e8154</guid>
-      <description><![CDATA[Two French nationals, Adel Zohair El Mainy and Rafael Lenoir, were indicted for hacking over 60 companies under ShinyHunters and founding BreachForums. They extracted data, demanded ransom payments exceeding $6.9 million, and in some cases retained stolen information after victims paid, compromising confidentiality. U.S.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:58:27 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/">Help Net Security</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>ServiceNow AI Platform Zero-Day Exploited</title>
-      <link>https://secubuzz.com/news/servicenow-ai-platform-zero-day-exploited-4e7b6686</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/servicenow-ai-platform-zero-day-exploited-4e7b6686</guid>
-      <description><![CDATA[ServiceNow disclosed a critical-severity zero-day flaw in its AI Platform that attackers have exploited in the wild. The vulnerability allows remote code execution via malformed input, and public PoC code enables attackers to run arbitrary commands on affected AI Platform instances. ServiceNow released an urgent patch; customers must apply it immediately to secure AI Platform instances.]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:34:17 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/">BleepingComputer</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "tepd-disaggregation-enhances-multimodal-llm-scalin-e76f2fc8",
+    "title": "TEPD Disaggregation Enhances Multimodal LLM Scaling",
+    "summary": "The Cloudflare Security team introduced TEPD disaggregation, separating the tokenizer and vision encoder to improve routing efficiency for open-weight multimodal large language models. This approach addresses the bottleneck of standard prefill-decode disaggregation, enabling higher throughput and lower latency in production deployments. The technique demonstrates scalable architecture for multimodal inference, offering a blueprint for future LLM service optimization.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "publishedAt": "2026-12-23T20:11:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tepd-disaggregation-enhances-multimodal-llm-scalin",
+      "article-e76f2fc8",
+      "e76f2fc8",
+      "tepd-disaggregation-enhances-multimodal-llm-scalin-23b080",
+      "tepd-disaggregation-enhances-multimodal-llm-scaling"
+    ]
+  },
+  {
+    "slug": "omaha-city-ransomware-extortion-confirmed-b2bb61da",
+    "title": "Omaha City Ransomware Extortion Confirmed",
+    "summary": "A ransomware attack on the City of Omaha, Nebraska, has been confirmed, with attackers exfiltrating data on nearly 500,000 residents. The attackers leveraged compromised administrative credentials to encrypt municipal systems and demand payment, exposing personal data but causing no immediate downtime. Officials declared a cyber emergency, coordinating with federal agencies to contain the breach, apply patches, and restore services.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "omaha-city-ransomware-extortion-confirmed",
+      "article-b2bb61da",
+      "b2bb61da",
+      "omaha-city-ransomware-extortion-confirmed-7865f6"
+    ]
+  },
+  {
+    "slug": "anthropic-scanner-reports-21-337-open-source-fixes-cb3424b6",
+    "title": "Anthropic Scanner Reports 21,337 Open-Source Fixes",
+    "summary": "Anthropic released an updated OSS Scanner version, noting that maintainers fixed 21,337 vulnerabilities identified by the tool since its October 2026 launch. The scanner generated 85,077 vulnerability reports by December 15, 2026, with a median remediation time of 6.6 days across all patches. This update demonstrates the scanner’s effectiveness in accelerating open-source security maintenance and encourages continued community participation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "publishedAt": "2026-12-23T19:36:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-scanner-reports-21-337-open-source-fixes",
+      "article-cb3424b6",
+      "cb3424b6",
+      "anthropic-scanner-reports-21-337-open-source-fixes-3ccdf2"
+    ]
+  },
+  {
+    "slug": "mongodb-ops-manager-cve-2026-155101-vulnerability-75539f2d",
+    "title": "MongoDB Ops Manager CVE-2026-155101 Vulnerability Disclosed",
+    "summary": "MongoDB issued advisory AV26-1301, revealing CVE-2026-155101, a flaw affecting Ops Manager versions up to 8.0.29 and 9.0.3. The vulnerability permits unauthorized access to administrative interfaces, potentially allowing attackers to modify configuration or retrieve sensitive data. MongoDB recommends applying the latest patch or upgrading to supported releases to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+    "publishedAt": "2026-12-23T19:33:12.000Z",
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mongodb-ops-manager-cve-2026-155101-vulnerability",
+      "article-75539f2d",
+      "75539f2d",
+      "mongodb-ops-manager-cve-2026-155101-vulnerability-399fb3",
+      "mongodb-ops-manager-cve-2026-155101-vulnerability-disclosed"
+    ]
+  },
+  {
     "slug": "w3c-resets-passwords-after-security-breach-2252a4bd",
     "title": "W3C Resets Passwords After Security Breach",
     "summary": "The World Wide Web Consortium disclosed a breach that exposed account credentials, internal databases, emails, confidential documents, and source code. The incident involved unauthorized access to W3C systems, compromising sensitive data but no evidence of external data exfiltration or credential theft reported. W3C reset all account passwords, applied additional monitoring, and is reviewing its security controls to prevent future incidents.",
@@ -26,6 +102,43 @@ export const news: NewsBrief[] = [
       "article-2252a4bd",
       "2252a4bd",
       "w3c-resets-passwords-after-security-breach-75623d"
+    ]
+  },
+  {
+    "slug": "chrome-extensions-steal-steam-sessions-in-rust-6272290a",
+    "title": "Chrome Extensions Steal Steam Sessions in Rust",
+    "summary": "Six malicious Chrome extensions masquerade as Rust game companions, targeting Rust players to capture Steam session cookies. The extensions inject hidden scripts that harvest session tokens, enabling unauthorized trades and potential account hijacking; no public exploit code is known. Users should uninstall the extensions, revoke compromised Steam sessions, and enable two-factor authentication; security teams must monitor for suspicious trade activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/rust-steam-chrome-extensions",
+    "publishedAt": "2026-12-23T18:30:17.797Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-extensions-steal-steam-sessions-in-rust",
+      "article-6272290a",
+      "6272290a",
+      "chrome-extensions-steal-steam-sessions-in-rust-77063e"
+    ]
+  },
+  {
+    "slug": "cyber-risks-rising-in-six-industries-socs-can-miti-814b2044",
+    "title": "Cyber Risks Rising in Six Industries, SOCs Can Mitigate",
+    "summary": "2026 Threat Report shows financial fraud detections tripling in banking, surveillance dominating government attacks, and ransom detections up 79% in tech. The analysis uses 5.9 million sandbox runs to map evolving tactics across six sectors, highlighting increased targeting of high-value assets.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
+    "publishedAt": "2026-12-23T18:10:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyber-risks-rising-in-six-industries-socs-can-miti",
+      "article-814b2044",
+      "814b2044",
+      "cyber-risks-rising-in-six-industries-socs-can-miti-5cf70d",
+      "cyber-risks-rising-in-six-industries-socs-can-mitigate"
     ]
   },
   {
@@ -171,6 +284,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-enabled-attack-surge-vetted-by-wiz-research-28b4133a",
+    "title": "AI-Enabled Attack Surge Vetted by Wiz Research",
+    "summary": "Wiz Research and CIRT analyze the acceleration of cyber incidents driven by AI-enabled attackers, correlating public data with telemetry. The study maps AI capability release timelines against observed attack patterns, revealing a trend toward automated, rapid exploitation across sectors. Security teams should integrate AI-behavioral analytics, update detection rules, and maintain situational awareness to counter the heightened incident velocity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+    "publishedAt": "2026-12-23T16:46:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-enabled-attack-surge-vetted-by-wiz-research",
+      "article-28b4133a",
+      "28b4133a",
+      "ai-enabled-attack-surge-vetted-by-wiz-research-13e0fe"
+    ]
+  },
+  {
     "slug": "fidelity-reports-data-breach-amid-uk-investment-pl-390b869a",
     "title": "Fidelity Reports Data Breach Amid UK Investment Platform Outbreak",
     "summary": "Fidelity International’s UK arm announced a data breach, joining Hargreaves Lansdown and AJ Bell in a wave of incidents targeting investment platforms. The breach exposed customer account information and financial data, though no evidence of financial loss or credential theft was reported. Fidelity has applied patches, increased monitoring, and notified affected customers while reviewing its security posture.",
@@ -225,6 +356,29 @@ export const news: NewsBrief[] = [
       "c46e2d76",
       "red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-2efd8d",
       "red-hat-releases-kpatch-patch-4-18-0-553-109-1-update"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vulnerabilities-in-usn-9914-1-c1805fea",
+    "title": "Linux Kernel Vulnerabilities in USN-9914-1",
+    "summary": "A race condition in the Linux kernel’s AX.25 amateur radio protocol lets local attackers trigger use-after-free bugs, potentially crashing the system. The flaw, CVE-2022-1205, causes denial-of-service; other kernel subsystems, such as ARM64, NFS, and IPv6, contain related CVEs (CVE-2025-38604, CVE-2025-38697, CVE-2026-100041). Ubuntu’s USN-9914-1 patch addresses the race condition and all listed CVEs; administrators should update kernel packages immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9914-1",
+    "publishedAt": "2026-12-23T16:10:04.000Z",
+    "cves": [
+      "CVE-2022-1205",
+      "CVE-2025-38604",
+      "CVE-2025-38697",
+      "CVE-2026-100041"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vulnerabilities-in-usn-9914-1",
+      "article-c1805fea",
+      "c1805fea",
+      "linux-kernel-vulnerabilities-in-usn-9914-1-7e0a64"
     ]
   },
   {
@@ -9168,155 +9322,6 @@ export const news: NewsBrief[] = [
       "article-7d6efb3d",
       "7d6efb3d",
       "gpuscope-reveals-cross-tab-gpu-side-channel-leak-929924"
-    ]
-  },
-  {
-    "slug": "real-account-hijacking-surpasses-synthetic-identit-74f5b5e5",
-    "title": "Real Account Hijacking Surpasses Synthetic Identity Fraud",
-    "summary": "Fraudsters are increasingly breaking into real customers’ accounts or persuading owners to transfer money, per a recent Alloy Harris Poll. The poll surveyed 508 decision-makers across banks, credit unions and fintechs, ranking account hijacking as the top fraud type, while synthetic identity fraud fell to fifth. These results imply institutions should reinforce authentication and monitoring to stop real account takeover.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
-    "publishedAt": "2026-12-21T05:30:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "real-account-hijacking-surpasses-synthetic-identit",
-      "article-74f5b5e5",
-      "74f5b5e5",
-      "real-account-hijacking-surpasses-synthetic-identit-64cbbf",
-      "real-account-hijacking-surpasses-synthetic-identity-fraud"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-grub2-security-patch-d6e9f098",
-    "title": "Red Hat Issues Grub2 Security Patch",
-    "summary": "Red Hat released a security update for the GRUB2 bootloader on RHEL 10, addressing multiple vulnerabilities that could allow privilege escalation during system boot. The fixes cover several CVE-linked flaws, each assigned a CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately to prevent potential boot-time compromise and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119878",
-    "publishedAt": "2026-12-21T05:29:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-grub2-security-patch",
-      "article-d6e9f098",
-      "d6e9f098",
-      "red-hat-issues-grub2-security-patch-2ef2bb"
-    ]
-  },
-  {
-    "slug": "sensitive-data-appears-in-workplace-ai-prompts-a311aba6",
-    "title": "Sensitive Data Appears in Workplace AI Prompts",
-    "summary": "Employees upload a quarter of workplace AI files to free or personal accounts, exposing sensitive data. NROC Security analyzed 280,000 AI interactions and found less than one in 20 uploads met effective usage standards, indicating a widespread leakage risk. Teams should enforce enterprise AI policies, restrict uploads to vetted platforms, and monitor interactions to prevent accidental data exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
-    "publishedAt": "2026-12-21T05:00:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sensitive-data-appears-in-workplace-ai-prompts",
-      "article-a311aba6",
-      "a311aba6",
-      "sensitive-data-appears-in-workplace-ai-prompts-5a98b2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119844-important-gstreamer1-plugins-good-c8009cb3",
-    "title": "RHSA-2026:119844: Important: gstreamer1-plugins-good security update",
-    "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119844",
-    "publishedAt": "2026-12-21T04:49:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119844-important-gstreamer1-plugins-good",
-      "article-c8009cb3",
-      "c8009cb3",
-      "rhsa-2026-119844-important-gstreamer1-plugins-good-2ef2bb",
-      "rhsa-2026-119844-important-gstreamer1-plugins-good-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-119835-moderate-speech-tools-security-up-9c134aeb",
-    "title": "RHSA-2026:119835: Moderate: speech-tools security update",
-    "summary": "An update for speech-tools is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119835",
-    "publishedAt": "2026-12-21T04:41:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-119835-moderate-speech-tools-security-up",
-      "article-9c134aeb",
-      "9c134aeb",
-      "rhsa-2026-119835-moderate-speech-tools-security-up-2ef2bb",
-      "rhsa-2026-119835-moderate-speech-tools-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openssh-security-patch-7b0eae85",
-    "title": "Red Hat Releases Openssh Security Patch",
-    "summary": "Red Hat issued an important security update for OpenSSH on RHEL 9.6 EUS, fixing vulnerabilities that could allow remote code execution or privilege escalation. The CVSS base scores for the affected CVEs are listed in the advisory, reflecting moderate severity. System administrators should install RHSA-2026:119837 promptly to secure OpenSSH services.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119837",
-    "publishedAt": "2026-12-21T04:20:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-openssh-security-patch",
-      "article-7b0eae85",
-      "7b0eae85",
-      "red-hat-releases-openssh-security-patch-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-security-update-for-gstreamer-plugi-80b9bdd7",
-    "title": "Red Hat Issues Security Update for Gstreamer Plugins",
-    "summary": "Red Hat released an important security update for gstreamer1-plugins-bad-free on RHEL 9.8 EUS, addressing one or more vulnerabilities that could enable remote code execution or privilege escalation. The update’s CVSS base scores are available via the referenced CVE links, indicating moderate to high severity. Administrators should apply RHSA-2026:119854 immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119854",
-    "publishedAt": "2026-12-21T04:18:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-security-update-for-gstreamer-plugi",
-      "article-80b9bdd7",
-      "80b9bdd7",
-      "red-hat-issues-security-update-for-gstreamer-plugi-2ef2bb",
-      "red-hat-issues-security-update-for-gstreamer-plugins"
-    ]
-  },
-  {
-    "slug": "rolex-australia-reports-data-breach-warns-of-phish-7da2adae",
-    "title": "Rolex Australia Reports Data Breach, Warns of Phishing",
-    "summary": "Rolex Australia announced that an unknown third party accessed Rolex SA systems, extracting personal data including names, phone numbers, addresses, and emails. No passwords or banking data were reported compromised, but the breach could facilitate targeted phishing against affected customers. Customers should monitor accounts, change passwords, and watch for suspicious messages while Rolex investigates the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/rolex-australia-data-breach/",
-    "publishedAt": "2026-12-21T04:15:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rolex-australia-reports-data-breach-warns-of-phish",
-      "article-7da2adae",
-      "7da2adae",
-      "rolex-australia-reports-data-breach-warns-of-phish-3da75c",
-      "rolex-australia-reports-data-breach-warns-of-phishing"
     ]
   }
 ];
