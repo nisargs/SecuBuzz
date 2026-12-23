@@ -10412,5 +10412,12 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
   "https://access.redhat.com/errata/RHSA-2026:121552",
-  "https://access.redhat.com/errata/RHSA-2026:121539"
+  "https://access.redhat.com/errata/RHSA-2026:121539",
+  "https://access.redhat.com/errata/RHSA-2026:121963",
+  "https://access.redhat.com/errata/RHSA-2026:121970",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
+  "https://access.redhat.com/errata/RHSA-2026:121540",
+  "https://access.redhat.com/errata/RHSA-2026:121541"
 ]
