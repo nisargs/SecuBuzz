@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "90-day-plan-to-secure-enterprise-ai-systems-eea5493a",
+    "title": "90-Day Plan to Secure Enterprise AI Systems",
+    "summary": "Ben Pietrabella of AI-Z Group outlines a 90-day plan to secure enterprise AI, covering chat assistants, coding assistants, and AI agents. The plan targets shadow AI, data leakage, prompt injection, and AI agents, stressing risks from unregulated public tools and weak data-retention. Teams should restrict public tools, enforce data-retention policies, and monitor AI activity to reduce exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+    "publishedAt": "2026-12-23T06:00:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "90-day-plan-to-secure-enterprise-ai-systems",
+      "article-eea5493a",
+      "eea5493a",
+      "90-day-plan-to-secure-enterprise-ai-systems-43e23d"
+    ]
+  },
+  {
     "slug": "ai-agent-misbehavior-blame-shared-between-vendors-25163b24",
     "title": "AI Agent Misbehavior Blame Shared Between Vendors and Staff",
     "summary": "More than half of organizations using AI agents reported confirmed or suspected security incidents involving those agents in the past year. A Gravitee survey of 900 UK and US leaders found only about a quarter formally assigned responsibility to one individual. These results show blame is shared between vendors and staff, underscoring the need for governance and incident response protocols.",
@@ -48,6 +66,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apricorn-survey-60-of-u-s-firms-face-backup-failur-562303ad",
+    "title": "Apricorn Survey: 60% of U.S. Firms Face Backup Failures",
+    "summary": "A recent Apricorn survey found that 60% of U.S. organizations experienced incomplete data recovery after backup restoration. The findings suggest that backup integrity verification and versioned storage are often neglected, increasing data loss risk. Security teams should routinely test full restores, enforce immutable backup policies, and monitor restoration success to mitigate recovery gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+    "publishedAt": "2026-12-23T05:00:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apricorn-survey-60-of-u-s-firms-face-backup-failur",
+      "article-562303ad",
+      "562303ad",
+      "apricorn-survey-60-of-u-s-firms-face-backup-failur-65ee2b",
+      "apricorn-survey-60-of-u-s-firms-face-backup-failures"
+    ]
+  },
+  {
     "slug": "anthropic-scanner-reports-85-000-oss-issues-ef2b6b67",
     "title": "Anthropic Scanner Reports 85,000 OSS Issues",
     "summary": "Anthropic’s AI-powered OSS scanner submitted 85,077 vulnerability reports to maintainers of 594 open-source projects by December 15, 2026. Maintainers addressed 21,337 of those findings, roughly a quarter, while the remainder were advisory suggestions to harden code. The scan demonstrates the value of automated analysis for identifying potential weaknesses, but the findings are not independently verified vulnerabilities.",
@@ -82,6 +119,25 @@ export const news: NewsBrief[] = [
       "d1cef5eb",
       "quickfetch-skimming-targets-digicert-gap-lowe-s-ba-1ea9e3",
       "quickfetch-skimming-targets-digicert-gap-lowe-s-barnes-noble"
+    ]
+  },
+  {
+    "slug": "storm-3429-exploits-ivanti-credentials-for-microso-2ebbaf1c",
+    "title": "Storm-3429 Exploits Ivanti Credentials for Microsoft Graph Access",
+    "summary": "Storm-3429 leveraged valid Ivanti integration secrets to authenticate into Microsoft Entra tenants and enumerate mailbox contents via Microsoft Graph. The technique abuses cross-application credential reuse, allowing attackers to bypass tenant-level controls and read mailboxes without additional privileges. Security teams should revoke compromised Ivanti app secrets, enforce least-privilege scopes, and monitor Graph API activity for anomalous mailbox queries.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "publishedAt": "2026-12-23T03:35:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "storm-3429-exploits-ivanti-credentials-for-microso",
+      "article-2ebbaf1c",
+      "2ebbaf1c",
+      "storm-3429-exploits-ivanti-credentials-for-microso-5186af",
+      "storm-3429-exploits-ivanti-credentials-for-microsoft-graph-a"
     ]
   },
   {
@@ -1097,6 +1153,26 @@ export const news: NewsBrief[] = [
       "article-c78f24fa",
       "c78f24fa",
       "yazio-breach-exposes-26-5m-users-personal-data-6453f3"
+    ]
+  },
+  {
+    "slug": "integer-overflow-in-chrome-scroll-component-4d86af0b",
+    "title": "Integer Overflow in Chrome Scroll Component",
+    "summary": "CVE-2026-155252 is an integer overflow in Chrome’s Scroll component, affecting Chromium-based browsers. The flaw can trigger a buffer overflow during scrolling in the browser, potentially causing memory corruption or denial-of-service. Microsoft Edge, which uses the same code, has issued a patch; users should update to the latest release for all users.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-155252"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "integer-overflow-in-chrome-scroll-component",
+      "article-4d86af0b",
+      "4d86af0b",
+      "integer-overflow-in-chrome-scroll-component-1fb21e"
     ]
   },
   {
@@ -3132,6 +3208,46 @@ export const news: NewsBrief[] = [
       "article-a63e1aa5",
       "a63e1aa5",
       "red-hat-issues-kernel-rt-security-update-2efd1d"
+    ]
+  },
+  {
+    "slug": "chrome-network-overflow-cve-2026-141900-2ab890bc",
+    "title": "Chrome Network Overflow CVE-2026-141900",
+    "summary": "A buffer overflow in Google Chrome’s Network stack permits out-of-bounds reads during packet parsing, exposing data to local processes. CVE-2026-141900 arises from an unchecked pointer dereference in the HTTP parser, allowing attackers to read memory beyond the intended buffer without authentication. Chrome version 124.0.6422.60 includes a fix; users should upgrade or apply the vendor’s patch to prevent data exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
+    "publishedAt": "2026-12-22T08:29:53.000Z",
+    "cves": [
+      "CVE-2026-141900"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-network-overflow-cve-2026-141900",
+      "article-2ab890bc",
+      "2ab890bc",
+      "chrome-network-overflow-cve-2026-141900-1fc1ed"
+    ]
+  },
+  {
+    "slug": "chrome-input-leak-cve-2026-141891-7b1c90bb",
+    "title": "Chrome Input Leak CVE-2026-141891",
+    "summary": "An information leak vulnerability in Google Chrome’s Input module allows attackers to read sensitive data from memory during text entry. The flaw, identified as CVE-2026-141891, exploits a missing bounds check in the input handling code, potentially exposing user credentials and clipboard contents without authentication. Google has released patch 124.0.6422.60 for Chrome, and users should update immediately to mitigate the leak.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
+    "publishedAt": "2026-12-22T08:29:46.000Z",
+    "cves": [
+      "CVE-2026-141891"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-input-leak-cve-2026-141891",
+      "article-7b1c90bb",
+      "7b1c90bb",
+      "chrome-input-leak-cve-2026-141891-1fc1f0"
     ]
   },
   {
@@ -9174,120 +9290,6 @@ export const news: NewsBrief[] = [
       "article-ceac80c6",
       "ceac80c6",
       "cisos-accelerate-post-quantum-migration-2e5f1e"
-    ]
-  },
-  {
-    "slug": "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f-34dbd9dc",
-    "title": "Ubuntu Kerberos KDC Vulnerabilities Allow Ticket Forgery",
-    "summary": "Ubuntu’s Kerberos KDC contains flaws that let remote attackers forge service tickets and bypass authentication. CVE-2026-131918 skips TGS authenticator checksum validation, enabling attacker-chosen parameters and false S4U2Proxy evidence; CVE-2026-137717 fails to limit preauthentication data elements, risking denial of service and lockout bypass. Canonical released patches for both CVEs; administrators should apply updates promptly and audit Kerberos logs for anomalous tickets.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9887-1",
-    "publishedAt": "2026-12-18T19:56:39.000Z",
-    "cves": [
-      "CVE-2026-131918",
-      "CVE-2026-137717"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f",
-      "article-34dbd9dc",
-      "34dbd9dc",
-      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-f-7e1542",
-      "ubuntu-kerberos-kdc-vulnerabilities-allow-ticket-forgery"
-    ]
-  },
-  {
-    "slug": "1password-extension-side-channel-could-leak-vault-89a1e185",
-    "title": "1Password Extension Side-Channel Could Leak Vault Data",
-    "summary": "The 1Password extension has a side-channel flaw that leaks users' email, name, and credit card data to any site visited while the vault is unlocked. The leak occurs via content scripts that bypass sandboxing, letting malicious sites capture sensitive information without user consent. Updating to the latest extension or disabling it when not needed mitigates the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "publishedAt": "2026-12-18T19:54:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-extension-side-channel-could-leak-vault",
-      "article-89a1e185",
-      "89a1e185",
-      "1password-extension-side-channel-could-leak-vault-723c98",
-      "1password-extension-side-channel-could-leak-vault-data"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118854-important-php-7-4-security-update-db3fe8ed",
-    "title": "RHSA-2026:118854: Important: php:7.4 security update",
-    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118854",
-    "publishedAt": "2026-12-18T19:33:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118854-important-php-7-4-security-update",
-      "article-db3fe8ed",
-      "db3fe8ed",
-      "rhsa-2026-118854-important-php-7-4-security-update-2ef246"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-118855-important-php-7-4-security-update-4ecc75b1",
-    "title": "RHSA-2026:118855: Important: php:7.4 security update",
-    "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:118855",
-    "publishedAt": "2026-12-18T19:33:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-118855-important-php-7-4-security-update",
-      "article-4ecc75b1",
-      "4ecc75b1",
-      "rhsa-2026-118855-important-php-7-4-security-update-2ef246"
-    ]
-  },
-  {
-    "slug": "sonicwall-sma-1000-api-authentication-bypass-a248c89f",
-    "title": "SonicWall SMA 1000 API Authentication Bypass",
-    "summary": "SonicWall SMA 1000 Series (6210, 7210, 8200v) has an authentication bypass in its management API, letting attackers gain privileged access without credentials. The flaw stems from missing credential checks, letting remote attackers run privileged commands; no public exploit yet, but lateral movement possible. SonicWall advises applying the 12.4.3-04052 hot-fix or newer firmware and reviewing the advisory for patch details.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-    "publishedAt": "2026-12-18T19:01:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sonicwall-sma-1000-api-authentication-bypass",
-      "article-a248c89f",
-      "a248c89f",
-      "sonicwall-sma-1000-api-authentication-bypass-4a3d75"
-    ]
-  },
-  {
-    "slug": "spring-components-vulnerability-affects-multiple-v-e905a724",
-    "title": "Spring Components Vulnerability Affects Multiple Versions",
-    "summary": "A vulnerability impacts multiple Spring components, including Spring AI, Spring Data Elasticsearch, and Spring LDAP, with affected versions listed in the advisory. Root cause details are not disclosed, but the flaw could enable attackers to exploit application logic or configuration weaknesses, leading to unauthorized access.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
-    "publishedAt": "2026-12-18T18:53:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "spring-components-vulnerability-affects-multiple-v",
-      "article-e905a724",
-      "e905a724",
-      "spring-components-vulnerability-affects-multiple-v-7742fa",
-      "spring-components-vulnerability-affects-multiple-versions"
     ]
   }
 ];
