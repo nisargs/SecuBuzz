@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "openshift-serverless-logic-1-37-3-security-update-83a7edcc",
+    "title": "OpenShift Serverless Logic 1.37.3 Security Update Released",
+    "summary": "Red Hat released OpenShift Serverless Logic 1.37.3 with an important security update addressing multiple vulnerabilities. The update includes fixes for several CVEs, each with a CVSS base score indicating significant risk, though specific IDs are not listed. Security teams should apply the update promptly; no workaround is available, and the fix mitigates the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122503",
+    "publishedAt": "2026-12-23T21:18:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openshift-serverless-logic-1-37-3-security-update",
+      "article-83a7edcc",
+      "83a7edcc",
+      "openshift-serverless-logic-1-37-3-security-update-2efd98",
+      "openshift-serverless-logic-1-37-3-security-update-released"
+    ]
+  },
+  {
     "slug": "casio-confirms-yotpo-breach-exposes-1-35m-records-a69a1296",
     "title": "Casio Confirms Yotpo Breach Exposes 1.35M Records",
     "summary": "A data breach at Yotpo, a third-party service provider for Casio, exposed customer records. The breach compromised personal data for approximately 1.35 million users, including names, addresses, and purchase histories, but no payment card information was reported. Casio notified affected customers and is working with Yotpo to investigate the incident, while customers are advised to monitor accounts for suspicious activity.",
@@ -292,6 +311,65 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "linux-kernel-aws-fips-vulnerabilities-patched-27b15716",
+    "title": "Linux Kernel AWS FIPS Vulnerabilities Patched",
+    "summary": "Ubuntu released a kernel update addressing AWS FIPS-enabled vulnerabilities that could let attackers compromise affected systems. The patch fixes flaws in ARM64, network drivers, JFS, NFS, OCFS2, Bluetooth, and IPv6 subsystems, covering CVE-2023-53305, CVE-2025-39743, CVE-2026-100041, CVE-2026-100081, CVE-2026-139281, CVE-2026-146224, CVE-2026-146225, CVE-2026-146227, CVE-2026-68121, CVE-2026-74350, and CVE-2026-99362. Apply the update immediately; no workaround exists, and the fix restores proper subsystem handling.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9918-1",
+    "publishedAt": "2026-12-23T18:06:29.000Z",
+    "cves": [
+      "CVE-2023-53305",
+      "CVE-2025-39743",
+      "CVE-2026-100041",
+      "CVE-2026-100081",
+      "CVE-2026-139281",
+      "CVE-2026-146224",
+      "CVE-2026-146225",
+      "CVE-2026-146227",
+      "CVE-2026-68121",
+      "CVE-2026-74350",
+      "CVE-2026-99362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-aws-fips-vulnerabilities-patched",
+      "article-27b15716",
+      "27b15716",
+      "linux-kernel-aws-fips-vulnerabilities-patched-7e0a55"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vulnerabilities-patched-by-ubuntu-37e7557a",
+    "title": "Linux Kernel Vulnerabilities Patched by Ubuntu",
+    "summary": "Ubuntu issued a kernel patch to fix vulnerabilities that could let attackers compromise systems. The update addresses flaws in ARM64, network drivers, JFS, NFS, OCFS2, and IPv6 subsystems, covering CVE-2025-39743, CVE-2026-100041, CVE-2026-100081, CVE-2026-139281, CVE-2026-146224, CVE-2026-146225, CVE-2026-146227, CVE-2026-68121, CVE-2026-74350, and CVE-2026-99362. Security teams should apply the update promptly; no workaround is available, and the fix restores proper subsystem handling.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9917-1",
+    "publishedAt": "2026-12-23T18:06:17.000Z",
+    "cves": [
+      "CVE-2025-39743",
+      "CVE-2026-100041",
+      "CVE-2026-100081",
+      "CVE-2026-139281",
+      "CVE-2026-146224",
+      "CVE-2026-146225",
+      "CVE-2026-146227",
+      "CVE-2026-68121",
+      "CVE-2026-74350",
+      "CVE-2026-99362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vulnerabilities-patched-by-ubuntu",
+      "article-37e7557a",
+      "37e7557a",
+      "linux-kernel-vulnerabilities-patched-by-ubuntu-7e0a59"
+    ]
+  },
+  {
     "slug": "digicert-barnes-noble-scripts-compromised-card-dat-77ada855",
     "title": "DigiCert, Barnes & Noble Scripts Compromised, Card Data Stolen",
     "summary": "Hackers injected malicious code into third-party scripts on DigiCert and Barnes & Noble, targeting DigiCert’s checkout page. The code exfiltrated payment card data, including numbers and CVV, exploiting a supply-chain compromise without user interaction. Sites must remove compromised scripts, update libraries, and monitor transaction logs for anomalies in affected systems.",
@@ -421,6 +499,27 @@ export const news: NewsBrief[] = [
       "531789b1",
       "red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-2efd8d",
       "red-hat-releases-kpatch-patch-5-14-0-741-27-1-update"
+    ]
+  },
+  {
+    "slug": "kernel-race-conditions-exploit-denial-of-service-8127320c",
+    "title": "Kernel Race Conditions Exploit Denial of Service",
+    "summary": "Ubuntu released a kernel update to fix race-condition use-after-free flaws that could let local attackers crash systems. The patch addresses AX.25 protocol and Chelsio T4/T5/T6 driver vulnerabilities (CVE-2022-1205, CVE-2023-4133) and other subsystems, preventing denial of service. Apply the update immediately; no workaround exists, and the fix restores proper memory handling in affected subsystems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9912-1",
+    "publishedAt": "2026-12-23T16:11:09.000Z",
+    "cves": [
+      "CVE-2022-1205",
+      "CVE-2023-4133"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-race-conditions-exploit-denial-of-service",
+      "article-8127320c",
+      "8127320c",
+      "kernel-race-conditions-exploit-denial-of-service-7e0a6c"
     ]
   },
   {
@@ -568,6 +667,27 @@ export const news: NewsBrief[] = [
       "e6b2a480",
       "rhsa-2026-122202-important-kpatch-patch-5-14-0-687-2efd8d",
       "rhsa-2026-122202-important-kpatch-patch-5-14-0-687-10-1-kpat"
+    ]
+  },
+  {
+    "slug": "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-b620a60c",
+    "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+    "summary": "Microsoft is developing a security update. Install the Microsoft security update when it is released, then review whether each mitigation should remain in place. ### Frequently asked questions **What might an attacker use this vulnerability to do?** An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+    "publishedAt": "2026-12-23T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-126983"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202",
+      "article-b620a60c",
+      "b620a60c",
+      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-4140b5",
+      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-2026-126983"
     ]
   },
   {
@@ -9251,97 +9371,6 @@ export const news: NewsBrief[] = [
       "3d058409",
       "red-hat-freerdp-update-addresses-multiple-vulnerab-2ef2bb",
       "red-hat-freerdp-update-addresses-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "fbi-exposes-north-korea-linked-scam-behind-binance-7fab0581",
-    "title": "FBI Exposes North Korea-Linked Scam Behind Binance Heist",
-    "summary": "The FBI uncovered a fake blockchain firm used by North Korea-linked TraderTraitor actors to target DevOps staff at cryptocurrency firms. The social engineering campaign aimed to harvest credentials and transfer $6.3 billion in virtual assets, exploiting trust in vendor relationships. Security teams should verify vendor identities, enforce MFA for DevOps accounts, and monitor anomalous credential usage.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "publishedAt": "2026-12-21T07:27:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-exposes-north-korea-linked-scam-behind-binance",
-      "article-7fab0581",
-      "7fab0581",
-      "fbi-exposes-north-korea-linked-scam-behind-binance-36059e",
-      "fbi-exposes-north-korea-linked-scam-behind-binance-heist"
-    ]
-  },
-  {
-    "slug": "red-hat-tuned-update-fixes-privilege-issues-cc1d139c",
-    "title": "Red Hat Tuned Update Fixes Privilege Issues",
-    "summary": "Red Hat released an Important security update for tuned on Enterprise Linux 8, addressing multiple configuration and privilege escalation issues. The update contains bug fixes and enhancements, with CVSS base scores for each vulnerability provided in the references, but no active exploitation has been reported.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119890",
-    "publishedAt": "2026-12-21T07:22:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-tuned-update-fixes-privilege-issues",
-      "article-cc1d139c",
-      "cc1d139c",
-      "red-hat-tuned-update-fixes-privilege-issues-2ef2bb"
-    ]
-  },
-  {
-    "slug": "detecting-compromised-ai-agents-ae308e59",
-    "title": "Detecting Compromised AI Agents",
-    "summary": "Akto CEO Ankita Gupta explains how teams can spot attacks by compromised AI agents that appear normal. She notes that human habits disappear, dwell time alone is insufficient, and logs must capture agent identity and system changes. Practitioners should enforce unique identities per agent, monitor detailed logs, and map actions to affected systems to detect malicious activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
-    "publishedAt": "2026-12-21T07:00:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "detecting-compromised-ai-agents",
-      "article-ae308e59",
-      "ae308e59",
-      "detecting-compromised-ai-agents-4bd1d9"
-    ]
-  },
-  {
-    "slug": "redamon-ai-powered-pen-testing-framework-5dbc3698",
-    "title": "RedAmon AI-Powered Pen Testing Framework",
-    "summary": "RedAmon is an open-source AI-driven penetration testing framework that automatically identifies weaknesses, attempts exploitation, and suggests remediation code. The tool is distributed under the MIT license, runs in Docker containers, and allows users to select local AI models for scanning. Security teams can deploy RedAmon to automate vulnerability discovery and generate patch recommendations without manual analysis.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
-    "publishedAt": "2026-12-21T06:30:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redamon-ai-powered-pen-testing-framework",
-      "article-5dbc3698",
-      "5dbc3698",
-      "redamon-ai-powered-pen-testing-framework-6d285d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openssl-security-update-dc3c4b30",
-    "title": "Red Hat Issues OpenSSL Security Update",
-    "summary": "Red Hat released an important security update for OpenSSL on Enterprise Linux 10.2 Extended Update Support to address multiple vulnerabilities. The update, rated Important, contains patches for unspecified OpenSSL flaws that could enable remote code execution or privilege escalation, but no active exploitation is documented. Customers should apply the RHSA-2026:119891 update promptly to protect against the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119891",
-    "publishedAt": "2026-12-21T06:26:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openssl-security-update",
-      "article-dc3c4b30",
-      "dc3c4b30",
-      "red-hat-issues-openssl-security-update-2ef2bb"
     ]
   }
 ];

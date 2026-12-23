@@ -10557,5 +10557,10 @@
   "https://ubuntu.com/security/notices/USN-9919-1",
   "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
   "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-  "https://ubuntu.com/security/notices/USN-9915-1"
+  "https://ubuntu.com/security/notices/USN-9915-1",
+  "https://ubuntu.com/security/notices/USN-9918-1",
+  "https://ubuntu.com/security/notices/USN-9917-1",
+  "https://ubuntu.com/security/notices/USN-9912-1",
+  "https://access.redhat.com/errata/RHSA-2026:122503",
+  "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
 ]

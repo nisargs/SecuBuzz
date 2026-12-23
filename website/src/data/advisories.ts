@@ -102,6 +102,33 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-55560",
+    "cveID": "CVE-2026-55560",
+    "slug": "cve-2026-55560",
+    "vendor": "Pip",
+    "product": "wsgidav",
+    "name": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+    "dateAdded": "2026-12-23",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-59",
+    "ransomware": false,
+    "description": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link.",
+    "requiredAction": "Upgrade wsgidav to version 4.3.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55560"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-f37j-mqhm-fvh9",
     "cveID": "GHSA-f37j-mqhm-fvh9",
     "slug": "ghsa-f37j-mqhm-fvh9",
@@ -1466,33 +1493,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144776",
-    "cveID": "CVE-2026-144776",
-    "slug": "cve-2026-144776",
-    "vendor": "npm",
-    "product": "es-toolkit",
-    "name": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "template in es-toolkit/compat assembles the body of a JavaScript function as a string and compiles it with new Function. Three separate values taken from the caller's options object are spliced into that source with no validation: 1. options.variable — spliced into the generated function's parameter list 2. the keys of options.imports — passed to new Function as parameter names 3.",
-    "requiredAction": "Upgrade es-toolkit to version 1.53.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144776"
       }
     ],
     "source": "GITHUB"
