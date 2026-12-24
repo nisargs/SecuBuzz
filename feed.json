@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
+    "sourceUrl": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
+    "title": "Fujifilm Cloud Tokens Exposed in Unauthorized Access",
+    "headline": "Fujifilm Cloud Tokens Exposed in Unauthorized Access",
+    "summary": "A third-party intrusion accessed Fujifilm’s cloud authentication systems, potentially exposing 15,761 tokens and 684 client secrets. The breach involved unauthorized read access to token storage, but Fujifilm has not confirmed any data exfiltration or misuse. Fujifilm advised customers to rotate affected tokens and secrets and monitor for anomalous activity while investigating the intrusion vector.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T03:53:36.000Z",
+    "ingestedAt": "2026-12-24T04:43:15.130Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/",
+    "title": "Microsoft IIS Servers Targeted by 400,000 Exploit Attempts",
+    "headline": "Microsoft IIS Servers Targeted by 400,000 Exploit Attempts",
+    "summary": "Shadowserver Foundation logged 406,697 attempts to exploit Microsoft’s NemesIIS flaw (CVE-2026-142748) against IIS servers over a 12-day period ending December 20, 2026. The vulnerability, rated CVSS 9.8, allows unauthenticated remote code execution via a malformed ASP.NET request, but no successful breaches were reported. Microsoft released a patch for NemesIIS and recommends applying the update immediately to mitigate the high-severity risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T03:49:20.000Z",
+    "ingestedAt": "2026-12-24T04:43:15.130Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+    "sourceUrl": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+    "title": "Xerox Shares Surge 136% Amid AI Cyberattack Fears",
+    "headline": "Xerox Shares Surge 136% Amid AI Cyberattack Fears",
+    "summary": "Xerox Holdings shares spiked 136% on December 22 as investors linked AI-assisted cyberattack fears to a potential resurgence in demand for printed records. The intraday peak reached $1.36, surpassing the December 16 close, though the stock closed at $1.25. The rally reflects market speculation rather than a confirmed security incident, and no remedial action is required.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T03:45:33.000Z",
+    "ingestedAt": "2026-12-24T04:43:23.275Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+    "additionalSources": []
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:122538",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122538",
     "title": "OpenShift Serverless Logic 1.39.1 Receives Important Security Update",
@@ -6438,9 +6486,9 @@
   {
     "id": "https://cybersecuritynews.com/ikea-customer-data-breach/",
     "sourceUrl": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-    "title": "IKEA Customers Exposed in Yotpo Review Platform Breach",
-    "headline": "IKEA Customers Exposed in Yotpo Review Platform Breach",
-    "summary": "A cyberattack on Yotpo, the review platform used by IKEA, exposed customer names, nicknames, and email addresses, with some Singapore customers also revealing order details. The breach, confirmed by Ingka Group on December 17, compromised data of millions of IKEA shoppers across multiple countries. Affected customers should monitor accounts for suspicious activity, and IKEA recommends updating passwords and reviewing settings.",
+    "title": "Yotpo Review Platform Breach Exposes Millions of Customers",
+    "headline": "Yotpo Review Platform Breach Exposes Millions of Customers",
+    "summary": "A breach of Yotpo’s review platform exposed personal data of millions of customers from brands such as Casio and IKEA. The unauthorized access compromised names, email addresses, order details, and other sensitive information, enabling potential phishing and fraud. Affected customers are advised to monitor accounts, change passwords, and review privacy settings while Yotpo implements stronger access controls.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "Cyber Security News",
@@ -6449,7 +6497,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/casio-yotpo-data-breach/"
+      }
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:120630",
@@ -8092,54 +8145,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:119898",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
-    "sourceUrl": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
-    "title": "Samba Issues 15 Vulnerability Fixes for Domain Takeover",
-    "headline": "Samba Issues 15 Vulnerability Fixes for Domain Takeover",
-    "summary": "Samba released updates on December 17, 2026, patching 15 vulnerabilities that could allow Active Directory domain takeover, root-level remote code execution, or credential theft from server memory. Fixes are included in Samba 4.25.4, 4.24.11, and 4.23.15; earlier releases such as 4.25.3 remain vulnerable. Administrators should upgrade to the latest Samba versions immediately to prevent domain compromise and unauthorized code execution.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T08:17:22.000Z",
-    "ingestedAt": "2026-12-21T09:14:22.603Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119997",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119997",
-    "title": "Red Hat Issues Important GStreamer Bad-Free Update",
-    "headline": "Red Hat Issues Important GStreamer Bad-Free Update",
-    "summary": "Red Hat released an Important security update for gstreamer1-plugins-bad-free on Red Enterprise Linux 9.6 EUS. The update patches vulnerabilities with CVSS base scores listed in the CVE references, signifying high-severity weaknesses that could enable remote code execution. System administrators should apply the gstreamer1-plugins-bad-free update promptly to prevent exploitation of the identified flaws.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T08:15:30.000Z",
-    "ingestedAt": "2026-12-21T08:43:13.498Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119997",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-    "title": "Malwarebytes Labs Weekly Security Roundup",
-    "headline": "Malwarebytes Labs Weekly Security Roundup",
-    "summary": "Malwarebytes Labs publishes a weekly security roundup that aggregates the significant threats, vulnerabilities, and defensive insights observed over the past seven days. The December 14-20 edition spotlights new malware families, sophisticated phishing campaigns, and critical vulnerability disclosures affecting enterprise software. Security teams should review the detailed analysis, apply the recommended mitigations, and update detection rules to counter the highlighted threats.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "publishedAt": "2026-12-21T08:01:00.000Z",
-    "ingestedAt": "2026-12-21T16:44:10.139Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
     "additionalSources": []
   }
 ]
