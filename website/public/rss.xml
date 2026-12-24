@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:15:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:44:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Singapore NHG Health Breach Exposes 1.1 Million Records</title>
+      <link>https://secubuzz.com/news/singapore-nhg-health-breach-exposes-1-1-million-re-10e4134d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/singapore-nhg-health-breach-exposes-1-1-million-re-10e4134d</guid>
+      <description><![CDATA[A breach at Singapore's NHG Health exposed personal data of roughly 1.1 million residents, including health records and contact details. Investigators suspect attackers used AI-driven methods to automate credential harvesting and data exfiltration, though the exact vector remains unclear. NHG Health has notified the public, advised users to monitor accounts, and is collaborating with Singapore’s Cyber Security Agency on remediation.]]></description>
+      <pubDate>Thu, 24 Dec 2026 20:35:45 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>CSB Bank Detects Unauthorized Transactions After Cyber Incident</title>
       <link>https://secubuzz.com/news/csb-bank-detects-unauthorized-transactions-after-c-9ccb28c9</link>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
       <source url="https://blog.cloudflare.com/tepd-disaggregation/">Cloudflare Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Carnegie Mellon, Duke Targeted by AI-Assisted Attacks</title>
-      <link>https://secubuzz.com/news/carnegie-mellon-duke-targeted-by-ai-assisted-attac-a7f75dd3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/carnegie-mellon-duke-targeted-by-ai-assisted-attac-a7f75dd3</guid>
-      <description><![CDATA[Carnegie Mellon and Duke University experienced AI-assisted cyberattacks that exploited institutional security gaps. Attackers leveraged automated reconnaissance and credential-guessing tools to compromise research networks, causing service disruptions and data exposure; the campaigns highlighted weaknesses in default security postures. Both institutions overhauled defenses, implementing stricter access controls, continuous monitoring, and AI-driven threat detection to mitigate future attacks.]]></description>
-      <pubDate>Wed, 23 Dec 2026 20:00:16 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks">Dark Reading</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

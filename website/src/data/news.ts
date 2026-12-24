@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "singapore-nhg-health-breach-exposes-1-1-million-re-10e4134d",
+    "title": "Singapore NHG Health Breach Exposes 1.1 Million Records",
+    "summary": "A breach at Singapore's NHG Health exposed personal data of roughly 1.1 million residents, including health records and contact details. Investigators suspect attackers used AI-driven methods to automate credential harvesting and data exfiltration, though the exact vector remains unclear. NHG Health has notified the public, advised users to monitor accounts, and is collaborating with Singapore’s Cyber Security Agency on remediation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "publishedAt": "2026-12-24T20:35:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "singapore-nhg-health-breach-exposes-1-1-million-re",
+      "article-10e4134d",
+      "10e4134d",
+      "singapore-nhg-health-breach-exposes-1-1-million-re-651ff0",
+      "singapore-nhg-health-breach-exposes-1-1-million-records"
+    ]
+  },
+  {
     "slug": "csb-bank-detects-unauthorized-transactions-after-c-9ccb28c9",
     "title": "CSB Bank Detects Unauthorized Transactions After Cyber Incident",
     "summary": "CSB Bank detected unauthorized transactions in customer accounts, attributing them to a suspected cyber incident that temporarily halted banking services. The breach involved credential misuse and financial fraud, with no data exfiltration reported, and investigations are ongoing to identify the attack vector. CSB Bank restored services after adding monitoring controls and notified the Bombay Stock Exchange and regulators for transparency.",
@@ -9410,25 +9429,6 @@ export const news: NewsBrief[] = [
       "article-fef99de9",
       "fef99de9",
       "red-hat-issues-important-webkit2gtk3-update-2efca5"
-    ]
-  },
-  {
-    "slug": "fake-ai-skills-spread-windows-infostealer-via-skil-b78e664f",
-    "title": "Fake AI Skills Spread Windows Infostealer via skills.sh",
-    "summary": "Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "publishedAt": "2026-12-21T12:29:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-ai-skills-spread-windows-infostealer-via-skil",
-      "article-b78e664f",
-      "b78e664f",
-      "fake-ai-skills-spread-windows-infostealer-via-skil-382af2",
-      "fake-ai-skills-spread-windows-infostealer-via-skills-sh"
     ]
   }
 ];

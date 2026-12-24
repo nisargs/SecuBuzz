@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "title": "Singapore NHG Health Breach Exposes 1.1 Million Records",
+    "headline": "Singapore NHG Health Breach Exposes 1.1 Million Records",
+    "summary": "A breach at Singapore's NHG Health exposed personal data of roughly 1.1 million residents, including health records and contact details. Investigators suspect attackers used AI-driven methods to automate credential harvesting and data exfiltration, though the exact vector remains unclear. NHG Health has notified the public, advised users to monitor accounts, and is collaborating with Singapore’s Cyber Security Agency on remediation.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-24T20:35:45.000Z",
+    "ingestedAt": "2026-12-24T20:43:13.183Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
     "sourceUrl": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
     "title": "CSB Bank Detects Unauthorized Transactions After Cyber Incident",
@@ -8167,22 +8183,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120259",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "title": "Fake AI Skills Spread Windows Infostealer via skills.sh",
-    "headline": "Fake AI Skills Spread Windows Infostealer via skills.sh",
-    "summary": "Thousands of counterfeit AI coding agent skills were uploaded to the skills.sh directory, aiming to install a Windows information stealer on users' systems. The malicious skills manipulate the skills.sh ranking algorithm, inflating install counts to trick developers into deploying them, enabling credential theft. Security teams should verify skill provenance, remove unverified skills, and monitor for unauthorized credential collection processes.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-21T12:29:54.000Z",
-    "ingestedAt": "2026-12-21T13:43:17.354Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
     "additionalSources": []
   }
 ]
