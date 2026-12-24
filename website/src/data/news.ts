@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "enterprise-vpn-rankings-for-2027-e628dc4d",
+    "title": "Enterprise VPN Rankings for 2027",
+    "summary": "The article ranks ten enterprise VPN solutions for 2027, evaluating performance, policy enforcement, and auditability across thousands of users. It stresses the shift from standalone tunnels to integrated zero-trust and SASE architectures, requiring centralized control and secure remote access. Security teams should assess vendors for scalability, compliance, and compatibility with emerging zero-trust frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+    "publishedAt": "2026-12-24T07:49:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "enterprise-vpn-rankings-for-2027",
+      "article-e628dc4d",
+      "e628dc4d",
+      "enterprise-vpn-rankings-for-2027-5cea24"
+    ]
+  },
+  {
+    "slug": "small-business-vpn-rankings-2027-c1963bb8",
+    "title": "Small Business VPN Rankings 2027",
+    "summary": "The piece ranks business VPNs suitable for small companies in 2027, focusing on secure remote access and cloud-delivered zero-trust models. It notes the transition from single office tunnels to cloud-based solutions that enforce policy centrally and integrate with zero-trust ecosystems. Decision makers should evaluate vendors for scalability, ease of deployment, and alignment with zero-trust principles.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+    "publishedAt": "2026-12-24T07:43:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "small-business-vpn-rankings-2027",
+      "article-c1963bb8",
+      "c1963bb8",
+      "small-business-vpn-rankings-2027-46397c"
+    ]
+  },
+  {
     "slug": "ai-enhances-android-malware-capabilities-6f0afe22",
     "title": "AI Enhances Android Malware Capabilities",
     "summary": "Cybercriminals embed generative AI into Android malware, enabling dynamic decision-making and device control. Zscaler’s ThreatLabz 2026 Mobile Report shows PromptSpy uses AI to choose actions on infected devices, blocking 22 million malware transactions from September 2025 to August 2026. Security teams should monitor AI-driven malware signatures, update endpoint protection, and block suspicious traffic to mitigate evolving threats.",
@@ -9363,42 +9399,6 @@ export const news: NewsBrief[] = [
       "article-8e74d6f8",
       "8e74d6f8",
       "samba-security-update-issued-for-rhel-8-4-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-2-sap-387842a5",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120003",
-    "publishedAt": "2026-12-21T08:52:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-2-sap",
-      "article-387842a5",
-      "387842a5",
-      "red-hat-issues-kernel-update-for-rhel-9-2-sap-2efc9c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-container-tools-update-for-rhel-8-5b63be69",
-    "title": "Red Hat Releases Container-Tools Update for RHEL 8",
-    "summary": "Red Hat issued a security update for the container-tools:rhel8 module on RHEL 8, addressing multiple vulnerabilities that could enable privilege escalation. The patch covers several flaws with CVSS base scores ranging from 7.0 to 8.9, indicating high severity, though no active exploitation has been observed. Red Hat advises applying the update immediately via the standard RHEL update mechanism.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119882",
-    "publishedAt": "2026-12-21T08:47:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-container-tools-update-for-rhel-8",
-      "article-5b63be69",
-      "5b63be69",
-      "red-hat-releases-container-tools-update-for-rhel-8-2ef2bb"
     ]
   }
 ];

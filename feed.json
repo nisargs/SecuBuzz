@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+    "sourceUrl": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+    "title": "Enterprise VPN Rankings for 2027",
+    "headline": "Enterprise VPN Rankings for 2027",
+    "summary": "The article ranks ten enterprise VPN solutions for 2027, evaluating performance, policy enforcement, and auditability across thousands of users. It stresses the shift from standalone tunnels to integrated zero-trust and SASE architectures, requiring centralized control and secure remote access. Security teams should assess vendors for scalability, compliance, and compatibility with emerging zero-trust frameworks.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T07:49:40.000Z",
+    "ingestedAt": "2026-12-24T08:43:20.831Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+    "sourceUrl": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+    "title": "Small Business VPN Rankings 2027",
+    "headline": "Small Business VPN Rankings 2027",
+    "summary": "The piece ranks business VPNs suitable for small companies in 2027, focusing on secure remote access and cloud-delivered zero-trust models. It notes the transition from single office tunnels to cloud-based solutions that enforce policy centrally and integrate with zero-trust ecosystems. Decision makers should evaluate vendors for scalability, ease of deployment, and alignment with zero-trust principles.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T07:43:27.000Z",
+    "ingestedAt": "2026-12-24T08:43:20.832Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
     "title": "AI Enhances Android Malware Capabilities",
@@ -8124,37 +8156,5 @@
         "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121280"
       }
     ]
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120003",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120003",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
-    "headline": "Red Hat Issues Kernel Update for RHEL 9.2 SAP",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple kernel vulnerabilities. The update covers several CVEs, each with a CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the new kernel package immediately to mitigate potential exploitation and maintain system integrity.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T08:52:36.000Z",
-    "ingestedAt": "2026-12-21T09:14:22.603Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120003",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119882",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119882",
-    "title": "Red Hat Releases Container-Tools Update for RHEL 8",
-    "headline": "Red Hat Releases Container-Tools Update for RHEL 8",
-    "summary": "Red Hat issued a security update for the container-tools:rhel8 module on RHEL 8, addressing multiple vulnerabilities that could enable privilege escalation. The patch covers several flaws with CVSS base scores ranging from 7.0 to 8.9, indicating high severity, though no active exploitation has been observed. Red Hat advises applying the update immediately via the standard RHEL update mechanism.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T08:47:02.000Z",
-    "ingestedAt": "2026-12-21T10:43:48.654Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119882",
-    "additionalSources": []
   }
 ]

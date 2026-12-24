@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:44:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:44:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Enterprise VPN Rankings for 2027</title>
+      <link>https://secubuzz.com/news/enterprise-vpn-rankings-for-2027-e628dc4d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/enterprise-vpn-rankings-for-2027-e628dc4d</guid>
+      <description><![CDATA[The article ranks ten enterprise VPN solutions for 2027, evaluating performance, policy enforcement, and auditability across thousands of users. It stresses the shift from standalone tunnels to integrated zero-trust and SASE architectures, requiring centralized control and secure remote access. Security teams should assess vendors for scalability, compliance, and compatibility with emerging zero-trust frameworks.]]></description>
+      <pubDate>Thu, 24 Dec 2026 07:49:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-enterprise-business-vpn/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Small Business VPN Rankings 2027</title>
+      <link>https://secubuzz.com/news/small-business-vpn-rankings-2027-c1963bb8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/small-business-vpn-rankings-2027-c1963bb8</guid>
+      <description><![CDATA[The piece ranks business VPNs suitable for small companies in 2027, focusing on secure remote access and cloud-delivered zero-trust models. It notes the transition from single office tunnels to cloud-based solutions that enforce policy centrally and integrate with zero-trust ecosystems. Decision makers should evaluate vendors for scalability, ease of deployment, and alignment with zero-trust principles.]]></description>
+      <pubDate>Thu, 24 Dec 2026 07:43:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/business-vpn-for-small-business/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Enhances Android Malware Capabilities</title>
       <link>https://secubuzz.com/news/ai-enhances-android-malware-capabilities-6f0afe22</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Wed, 23 Dec 2026 16:00:08 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122202">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Issues Warning on Unpatched SMB Signing Flaw (CVE-2026-126983) Affecting Windows 11 and Server</title>
-      <link>https://secubuzz.com/news/microsoft-issues-warning-on-unpatched-smb-signing-818b998d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-warning-on-unpatched-smb-signing-818b998d</guid>
-      <description><![CDATA[Microsoft warns that Windows 11 and Windows Server are vulnerable to an unpatched SMB signing flaw (CVE-2026-126983) that undermines authentication for file-sharing traffic. The flaw lets attackers reuse a nonce in AES-GMAC signing, forging SMB messages and potentially tampering with data. Microsoft is developing a patch; users should install it promptly and review mitigations to protect against forged SMB traffic.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adobe Issues Vulnerability Advisory for Multiple Products</title>
-      <link>https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-issues-vulnerability-advisory-for-multiple-p-6a4492d2</guid>
-      <description><![CDATA[Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:53:14 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
   </channel>
