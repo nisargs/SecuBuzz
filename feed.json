@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+    "title": "Healthcare Lagging in Identity Recovery Testing",
+    "headline": "Healthcare Lagging in Identity Recovery Testing",
+    "summary": "Healthcare organizations face the lowest success rate in identity recovery testing, with 65% struggling to monitor non-human identities. The difficulty stems from service accounts, application identities, API keys, and AI agents that grant automated processes cross-network access, expanding the attack surface. The Quest State of ITDR 2027 report recommends strengthening monitoring and recovery controls for non-human identities to reduce exposure.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-24T05:30:29.000Z",
+    "ingestedAt": "2026-12-24T05:43:14.789Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+    "title": "Mobile Phishing on Employee Devices Rises 380%",
+    "headline": "Mobile Phishing on Employee Devices Rises 380%",
+    "summary": "Mobile phishing on employee devices has risen 380% since January 2025, per Zimperium’s 2026 Global Mobile Threat Report. The report lists 12 scams that exploit user actions to breach corporate systems, with malicious link clicks up 110%. Defenders should enforce multi-factor authentication, deploy mobile threat defense, and conduct user training to counter these evolving vectors.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-24T05:00:27.000Z",
+    "ingestedAt": "2026-12-24T05:43:14.789Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
     "sourceUrl": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
     "title": "Fujifilm Cloud Tokens Exposed in Unauthorized Access",
@@ -8113,38 +8145,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/braodo-stealer/",
-    "sourceUrl": "https://cybersecuritynews.com/braodo-stealer/",
-    "title": "Braodo Stealer Targets Browser Credentials via GitHub",
-    "headline": "Braodo Stealer Targets Browser Credentials via GitHub",
-    "summary": "Braodo Stealer deploys GitHub-hosted Python malware to harvest browser passwords and credit card data from Windows PCs. The payload bundles its own Python runtime, collects saved passwords, session cookies, credit cards, and checks for Meta accounts, exfiltrating data via Telegram. Defenders should block the malicious GitHub archives, monitor for Python execution, and enforce privilege on Windows to curb credential theft.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T08:27:54.000Z",
-    "ingestedAt": "2026-12-21T09:14:33.650Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/braodo-stealer/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119898",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119898",
-    "title": "Red Hat Issues Important Buildah Security Update",
-    "headline": "Red Hat Issues Important Buildah Security Update",
-    "summary": "Red Hat released an Important security update for buildah on Red Enterprise Linux 10. The update addresses vulnerabilities whose CVSS base scores are listed in the CVE references, indicating high-severity flaws that could allow remote code execution. Administrators should apply the buildah update immediately to mitigate potential exploitation of the identified weaknesses.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T08:22:30.000Z",
-    "ingestedAt": "2026-12-21T08:43:13.498Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119898",
     "additionalSources": []
   }
 ]

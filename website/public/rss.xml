@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:44:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Healthcare Lagging in Identity Recovery Testing</title>
+      <link>https://secubuzz.com/news/healthcare-lagging-in-identity-recovery-testing-2a9f3b67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-lagging-in-identity-recovery-testing-2a9f3b67</guid>
+      <description><![CDATA[Healthcare organizations face the lowest success rate in identity recovery testing, with 65% struggling to monitor non-human identities. The difficulty stems from service accounts, application identities, API keys, and AI agents that grant automated processes cross-network access, expanding the attack surface. The Quest State of ITDR 2027 report recommends strengthening monitoring and recovery controls for non-human identities to reduce exposure.]]></description>
+      <pubDate>Thu, 24 Dec 2026 05:30:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Mobile Phishing on Employee Devices Rises 380%</title>
+      <link>https://secubuzz.com/news/mobile-phishing-on-employee-devices-rises-380-79d019f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mobile-phishing-on-employee-devices-rises-380-79d019f5</guid>
+      <description><![CDATA[Mobile phishing on employee devices has risen 380% since January 2025, per Zimperium’s 2026 Global Mobile Threat Report. The report lists 12 scams that exploit user actions to breach corporate systems, with malicious link clicks up 110%. Defenders should enforce multi-factor authentication, deploy mobile threat defense, and conduct user training to counter these evolving vectors.]]></description>
+      <pubDate>Thu, 24 Dec 2026 05:00:27 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Fujifilm Cloud Tokens Exposed in Unauthorized Access</title>
       <link>https://secubuzz.com/news/fujifilm-cloud-tokens-exposed-in-unauthorized-acce-91aef8ef</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:50:20 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122201">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:122203: Important: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-122203-important-kpatch-patch-4-18-0-477-3e409f08</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122203-important-kpatch-patch-4-18-0-477-3e409f08</guid>
-      <description><![CDATA[An update for kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:47:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122203">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:122206: Important: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-122206-important-kpatch-patch-5-14-0-284-bb9c4299</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122206-important-kpatch-patch-5-14-0-284-bb9c4299</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:46:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122206">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
