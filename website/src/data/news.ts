@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "papercut-servers-targeted-by-ai-assisted-zero-day-11a95118",
+    "title": "PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks",
+    "summary": "PaperCut NG and MF servers are being targeted by attackers using AI tools to chain exploit vulnerabilities. The attackers exploit undisclosed zero-day flaws in the servers’ web interfaces, chaining weaknesses to gain unauthenticated remote code execution and compromise print job data. PaperCut has issued emergency patches; security teams should apply them immediately and monitor for anomalous traffic.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "publishedAt": "2026-12-24T13:02:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-servers-targeted-by-ai-assisted-zero-day",
+      "article-11a95118",
+      "11a95118",
+      "papercut-servers-targeted-by-ai-assisted-zero-day-4009c8",
+      "papercut-servers-targeted-by-ai-assisted-zero-day-attacks"
+    ]
+  },
+  {
     "slug": "quantum-catdv-zero-days-prompt-cisa-urgent-fixes-9cffa540",
     "title": "Quantum CatDV Zero-Days Prompt CISA Urgent Fixes",
     "summary": "CISA ordered urgent patches for two Quantum CatDV zero-days that could let attackers create admin accounts and access the application. The flaws, identified as CVE-2026-156441, allow unauthenticated privilege escalation by forging administrator credentials, potentially exposing sensitive data. Quantum released patches for both issues; security teams should apply them immediately and verify account integrity.",
@@ -85,6 +104,24 @@ export const news: NewsBrief[] = [
       "b0efcfea",
       "anthropic-publishes-222-cryptography-research-pape-61e9a3",
       "anthropic-publishes-222-cryptography-research-papers"
+    ]
+  },
+  {
+    "slug": "secure-new-phone-setup-for-christmas-29b2bd70",
+    "title": "Secure New Phone Setup for Christmas",
+    "summary": "The first hour after acquiring a new phone determines its security posture. The guide recommends transferring data securely, configuring device encryption, and enabling two-factor authentication before installing apps. It also advises setting up parental controls for a child’s first phone and regularly updating the operating system to mitigate emerging threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+    "publishedAt": "2026-12-24T11:49:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "secure-new-phone-setup-for-christmas",
+      "article-29b2bd70",
+      "29b2bd70",
+      "secure-new-phone-setup-for-christmas-647745"
     ]
   },
   {
@@ -9383,44 +9420,6 @@ export const news: NewsBrief[] = [
       "article-a4591a65",
       "a4591a65",
       "installfix-poisoned-bing-results-steal-passwords-323a7a"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-postgresql-odbc-security-update-f-07f4b0b9",
-    "title": "Red Hat releases postgresql-odbc security update for RHEL 9.8",
-    "summary": "Red Hat released a security update for the postgresql-odbc driver on RHEL 9.8, addressing unspecified vulnerabilities that could affect database connectivity. The update is rated Important, with a CVSS base score available via referenced CVE links, indicating a high exploitation risk if unpatched. Apply the update promptly through the Red Hat Customer Portal or subscription manager to mitigate potential threats.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120168",
-    "publishedAt": "2026-12-21T10:48:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-postgresql-odbc-security-update-f",
-      "article-07f4b0b9",
-      "07f4b0b9",
-      "red-hat-releases-postgresql-odbc-security-update-f-2efca1",
-      "red-hat-releases-postgresql-odbc-security-update-for-rhel-9-"
-    ]
-  },
-  {
-    "slug": "konami-style-breach-may-expose-2-24-million-accoun-2ad7b520",
-    "title": "Konami Style Breach May Expose 2.24 Million Accounts",
-    "summary": "Konami Style, the Japanese publisher’s online store, suffered a breach on December 16 that may have exposed up to 2.24 million accounts. Exposed data includes names, birth dates, and contact details for users from 2003 to the attack, with no financial info. Konami notified affected customers and is working with security teams to investigate the breach and strengthen data protection.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-    "publishedAt": "2026-12-21T10:38:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "konami-style-breach-may-expose-2-24-million-accoun",
-      "article-2ad7b520",
-      "2ad7b520",
-      "konami-style-breach-may-expose-2-24-million-accoun-37e482",
-      "konami-style-breach-may-expose-2-24-million-accounts"
     ]
   }
 ];

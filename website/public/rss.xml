@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:46:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks</title>
+      <link>https://secubuzz.com/news/papercut-servers-targeted-by-ai-assisted-zero-day-11a95118</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-servers-targeted-by-ai-assisted-zero-day-11a95118</guid>
+      <description><![CDATA[PaperCut NG and MF servers are being targeted by attackers using AI tools to chain exploit vulnerabilities. The attackers exploit undisclosed zero-day flaws in the servers’ web interfaces, chaining weaknesses to gain unauthenticated remote code execution and compromise print job data. PaperCut has issued emergency patches; security teams should apply them immediately and monitor for anomalous traffic.]]></description>
+      <pubDate>Thu, 24 Dec 2026 13:02:50 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Quantum CatDV Zero-Days Prompt CISA Urgent Fixes</title>
       <link>https://secubuzz.com/news/quantum-catdv-zero-days-prompt-cisa-urgent-fixes-9cffa540</link>
@@ -41,6 +50,15 @@
       <description><![CDATA[Anthropic released a GitHub repository containing 222 cryptography research papers, covering both theoretical and applied topics. Initial reviews indicate that many theoretical results are impractical, while applied notes include flawed public-key constructions and inefficient quantum reductions. The collection demonstrates the limits of AI-assisted theorem proving and highlights gaps between volume-driven headlines and engineering reality.]]></description>
       <pubDate>Thu, 24 Dec 2026 12:07:46 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Secure New Phone Setup for Christmas</title>
+      <link>https://secubuzz.com/news/secure-new-phone-setup-for-christmas-29b2bd70</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/secure-new-phone-setup-for-christmas-29b2bd70</guid>
+      <description><![CDATA[The first hour after acquiring a new phone determines its security posture. The guide recommends transferring data securely, configuring device encryption, and enabling two-factor authentication before installing apps. It also advises setting up parental controls for a child’s first phone and regularly updating the operating system to mitigate emerging threats.]]></description>
+      <pubDate>Thu, 24 Dec 2026 11:49:33 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas">Malwarebytes Labs</source>
       <category>General</category>
     </item>
     <item>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 17:22:49 GMT</pubDate>
       <source url="https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SyncPress Campaign Targets WordPress Admins and Users</title>
-      <link>https://secubuzz.com/news/syncpress-campaign-targets-wordpress-admins-and-us-35f20644</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/syncpress-campaign-targets-wordpress-admins-and-us-35f20644</guid>
-      <description><![CDATA[SyncPress merges credential-stealing malware, ClickFix phishing, and payment-skimming modules to target WordPress admins, visitors, and shoppers. Attackers harvest admin credentials, inject malicious scripts into dashboards, and hijack payment flows, exploiting WordPress’s default trust model and weak two-factor enforcement. Users should enforce strong passwords, enable two-factor authentication, and apply core and plugin updates to mitigate credential theft and script injection.]]></description>
-      <pubDate>Wed, 23 Dec 2026 17:05:31 GMT</pubDate>
-      <source url="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>WA Sync Malware Steals WhatsApp Sessions, Cookies, Passwords</title>
-      <link>https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wa-sync-malware-steals-whatsapp-sessions-cookies-p-2c350ef7</guid>
-      <description><![CDATA[A new WA Sync malware variant captures WhatsApp Web sessions, browser cookies, and saved passwords from infected systems. The malware uses a single corrupted agent to hijack corporate WhatsApp accounts, send fake invoices, and exfiltrate email, cloud, and bank credentials. Security teams should block the malicious agent, enforce multi-factor authentication for WhatsApp, and monitor outbound traffic for credential exfiltration.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

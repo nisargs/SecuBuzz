@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "title": "PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks",
+    "headline": "PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks",
+    "summary": "PaperCut NG and MF servers are being targeted by attackers using AI tools to chain exploit vulnerabilities. The attackers exploit undisclosed zero-day flaws in the servers’ web interfaces, chaining weaknesses to gain unauthenticated remote code execution and compromise print job data. PaperCut has issued emergency patches; security teams should apply them immediately and monitor for anomalous traffic.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-24T13:02:50.000Z",
+    "ingestedAt": "2026-12-24T13:43:11.331Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
     "sourceUrl": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
     "title": "Quantum CatDV Zero-Days Prompt CISA Urgent Fixes",
@@ -61,6 +77,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+    "sourceUrl": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+    "title": "Secure New Phone Setup for Christmas",
+    "headline": "Secure New Phone Setup for Christmas",
+    "summary": "The first hour after acquiring a new phone determines its security posture. The guide recommends transferring data securely, configuring device encryption, and enabling two-factor authentication before installing apps. It also advises setting up parental controls for a child’s first phone and regularly updating the operating system to mitigate emerging threats.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "publishedAt": "2026-12-24T11:49:33.000Z",
+    "ingestedAt": "2026-12-24T13:43:11.333Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
     "additionalSources": []
   },
   {
@@ -8144,38 +8176,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/installfix-campaign/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120168",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120168",
-    "title": "Red Hat releases postgresql-odbc security update for RHEL 9.8",
-    "headline": "Red Hat releases postgresql-odbc security update for RHEL 9.8",
-    "summary": "Red Hat released a security update for the postgresql-odbc driver on RHEL 9.8, addressing unspecified vulnerabilities that could affect database connectivity. The update is rated Important, with a CVSS base score available via referenced CVE links, indicating a high exploitation risk if unpatched. Apply the update promptly through the Red Hat Customer Portal or subscription manager to mitigate potential threats.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T10:48:04.000Z",
-    "ingestedAt": "2026-12-21T21:17:47.546Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120168",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-    "title": "Konami Style Breach May Expose 2.24 Million Accounts",
-    "headline": "Konami Style Breach May Expose 2.24 Million Accounts",
-    "summary": "Konami Style, the Japanese publisher’s online store, suffered a breach on December 16 that may have exposed up to 2.24 million accounts. Exposed data includes names, birth dates, and contact details for users from 2003 to the attack, with no financial info. Konami notified affected customers and is working with security teams to investigate the breach and strengthen data protection.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-21T10:38:11.000Z",
-    "ingestedAt": "2026-12-21T11:43:25.156Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
     "additionalSources": []
   }
 ]
