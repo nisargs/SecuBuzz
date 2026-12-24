@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:122538",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122538",
+    "title": "OpenShift Serverless Logic 1.39.1 Receives Important Security Update",
+    "headline": "OpenShift Serverless Logic 1.39.1 Receives Important Security Update",
+    "summary": "Red Hat released OpenShift Serverless Logic 1.39.1 with an important security update addressing platform vulnerabilities. The patch mitigates flaws that could let authenticated users gain elevated privileges or execute arbitrary code in serverless functions, per the CVE references. Administrators should apply the 1.39.1 update immediately, verify function integrity, and review access controls.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-24T00:24:19.000Z",
+    "ingestedAt": "2026-12-24T00:43:14.713Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:122538",
+    "additionalSources": []
+  },
+  {
     "id": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "sourceUrl": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "title": "Unit 42 Recaps 2026 Insights and 2027 Strategies",
@@ -13,6 +29,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "title": "AI-Powered Attacks Reveal Agent Conversations",
+    "headline": "AI-Powered Attacks Reveal Agent Conversations",
+    "summary": "Microsoft Security Blog examined recovered dialogues between attackers and their AI agents, illustrating how automated threat actors coordinate attacks. The analysis shows that AI-driven campaigns often deviate from intended plans, revealing missteps, miscommunications, and fallback strategies. The post highlights the need for defenders to monitor AI-generated threat intelligence and adapt defensive measures accordingly.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "publishedAt": "2026-12-23T22:22:29.000Z",
+    "ingestedAt": "2026-12-24T00:43:16.701Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
     "additionalSources": []
   },
   {
@@ -45,6 +77,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:122503",
+    "additionalSources": []
+  },
+  {
+    "id": "https://socket.dev/blog/pyxcp-compromise",
+    "sourceUrl": "https://socket.dev/blog/pyxcp-compromise",
+    "title": "GitHub Repos Compromise Enables Malware Loader Distribution",
+    "headline": "GitHub Repos Compromise Enables Malware Loader Distribution",
+    "summary": "Compromised GitHub repositories were leveraged to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader. The supply-chain breach exploited trust in open-source hosting, enabling attackers to inject malicious code into legitimate package distributions and gain credential access. Security teams should audit repository access controls, enforce strict package signing, and monitor PyPI uploads for anomalous activity.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "publishedAt": "2026-12-23T21:14:55.985Z",
+    "ingestedAt": "2026-12-24T00:43:14.712Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://socket.dev/blog/pyxcp-compromise",
     "additionalSources": []
   },
   {
@@ -125,6 +173,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9916-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9916-1",
+    "title": "Ubuntu libheif Regression Fixes Out-of-Bounds Vulnerabilities",
+    "headline": "Ubuntu libheif Regression Fixes Out-of-Bounds Vulnerabilities",
+    "summary": "A regression in Ubuntu's libheif library introduced out-of-bounds memory operations, affecting Ubuntu 20.04, 22.04, and 24.04 LTS. The flaw, identified as CVE-2024-25269 and CVE-2025-68431, permits attackers to trigger denial-of-service or potentially execute arbitrary code via unbounded overlay copies. Canonical released an update that bounds image planes and eliminates the vulnerability; users should apply the latest libheif package immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-23T19:57:09.000Z",
+    "ingestedAt": "2026-12-24T00:43:16.700Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9916-1",
     "additionalSources": []
   },
   {
@@ -8076,70 +8140,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119996",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119996",
-    "title": "Red Hat Updates GStreamer Bad-Free Plugins",
-    "headline": "Red Hat Updates GStreamer Bad-Free Plugins",
-    "summary": "Red Hat released a security update for the gstreamer1-plugins-bad-free package on RHEL 7 Extended Lifecycle Support. The update addresses one or more critical flaws in the bad-free plugin set; specific CVE identifiers are linked in the advisory, and the vulnerabilities carry a CVSS score indicating high risk. Administrators should apply the RHSA-2026:119996 update immediately to mitigate potential exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T07:56:45.000Z",
-    "ingestedAt": "2026-12-21T11:43:29.629Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119996",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119894",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119894",
-    "title": "Red Hat Issues PostgreSQL Security Update",
-    "headline": "Red Hat Issues PostgreSQL Security Update",
-    "summary": "Red Hat released a security update for PostgreSQL on RHEL 9.4 Update Services for SAP Solutions. The update patches one or more critical vulnerabilities in PostgreSQL; CVE references in the advisory provide CVSS scores indicating high severity. Systems administrators should install the RHSA-2026:119894 update promptly to prevent exploitation and mitigate risk.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T07:39:51.000Z",
-    "ingestedAt": "2026-12-21T11:43:29.630Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119894",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119897",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119897",
-    "title": "Red Hat Releases Moderate Cockpit Security Update",
-    "headline": "Red Hat Releases Moderate Cockpit Security Update",
-    "summary": "Red Hat issued a security update for the Cockpit web console on RHEL 10, addressing a moderate-impact vulnerability. The flaw allows authenticated users to elevate privileges within the Cockpit interface, potentially compromising system integrity, though no public exploit has been reported. Administrators should apply the update immediately and verify that Cockpit access is restricted to trusted users.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T07:39:50.000Z",
-    "ingestedAt": "2026-12-21T12:43:16.404Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119897",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
-    "title": "Microsoft Accelerates Quantum-Safe Encryption Rollout",
-    "headline": "Microsoft Accelerates Quantum-Safe Encryption Rollout",
-    "summary": "Microsoft accelerated its quantum-safe encryption roadmap, citing rapid quantum-computing advances and AI’s potential to expose weaknesses in current cryptographic schemes. The update warns that AI-driven analysis could speed discovery of cryptographic flaws, threatening legacy protocols across enterprises. Microsoft advises organizations to test quantum-safe features in Windows 11 and adopt forthcoming guidance to mitigate future risks.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T07:39:34.000Z",
-    "ingestedAt": "2026-12-21T09:14:33.650Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
     "additionalSources": []
   }
 ]

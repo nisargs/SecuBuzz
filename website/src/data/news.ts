@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "openshift-serverless-logic-1-39-1-receives-importa-33f528a7",
+    "title": "OpenShift Serverless Logic 1.39.1 Receives Important Security Update",
+    "summary": "Red Hat released OpenShift Serverless Logic 1.39.1 with an important security update addressing platform vulnerabilities. The patch mitigates flaws that could let authenticated users gain elevated privileges or execute arbitrary code in serverless functions, per the CVE references. Administrators should apply the 1.39.1 update immediately, verify function integrity, and review access controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122538",
+    "publishedAt": "2026-12-24T00:24:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openshift-serverless-logic-1-39-1-receives-importa",
+      "article-33f528a7",
+      "33f528a7",
+      "openshift-serverless-logic-1-39-1-receives-importa-2efd98",
+      "openshift-serverless-logic-1-39-1-receives-important-securit"
+    ]
+  },
+  {
     "slug": "unit-42-recaps-2026-insights-and-2027-strategies-a0565a49",
     "title": "Unit 42 Recaps 2026 Insights and 2027 Strategies",
     "summary": "Unit 42 summarizes its five most popular Insights blogs from 2026, covering emerging threat trends. The recap highlights key attack vectors such as supply chain compromises, ransomware evolution, and AI-driven phishing. The post offers security teams actionable strategies for 2027, including threat intelligence integration, automated response frameworks, and proactive monitoring.",
@@ -26,6 +45,24 @@ export const news: NewsBrief[] = [
       "article-a0565a49",
       "a0565a49",
       "unit-42-recaps-2026-insights-and-2027-strategies-54dc1d"
+    ]
+  },
+  {
+    "slug": "ai-powered-attacks-reveal-agent-conversations-c856d502",
+    "title": "AI-Powered Attacks Reveal Agent Conversations",
+    "summary": "Microsoft Security Blog examined recovered dialogues between attackers and their AI agents, illustrating how automated threat actors coordinate attacks. The analysis shows that AI-driven campaigns often deviate from intended plans, revealing missteps, miscommunications, and fallback strategies. The post highlights the need for defenders to monitor AI-generated threat intelligence and adapt defensive measures accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "publishedAt": "2026-12-23T22:22:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-attacks-reveal-agent-conversations",
+      "article-c856d502",
+      "c856d502",
+      "ai-powered-attacks-reveal-agent-conversations-11123d"
     ]
   },
   {
@@ -63,6 +100,25 @@ export const news: NewsBrief[] = [
       "83a7edcc",
       "openshift-serverless-logic-1-37-3-security-update-2efd98",
       "openshift-serverless-logic-1-37-3-security-update-released"
+    ]
+  },
+  {
+    "slug": "github-repos-compromise-enables-malware-loader-dis-727210f1",
+    "title": "GitHub Repos Compromise Enables Malware Loader Distribution",
+    "summary": "Compromised GitHub repositories were leveraged to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader. The supply-chain breach exploited trust in open-source hosting, enabling attackers to inject malicious code into legitimate package distributions and gain credential access. Security teams should audit repository access controls, enforce strict package signing, and monitor PyPI uploads for anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/pyxcp-compromise",
+    "publishedAt": "2026-12-23T21:14:55.985Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-repos-compromise-enables-malware-loader-dis",
+      "article-727210f1",
+      "727210f1",
+      "github-repos-compromise-enables-malware-loader-dis-668333",
+      "github-repos-compromise-enables-malware-loader-distribution"
     ]
   },
   {
@@ -156,6 +212,28 @@ export const news: NewsBrief[] = [
       "article-b2bb61da",
       "b2bb61da",
       "omaha-city-ransomware-extortion-confirmed-7865f6"
+    ]
+  },
+  {
+    "slug": "ubuntu-libheif-regression-fixes-out-of-bounds-vuln-02ba63c2",
+    "title": "Ubuntu libheif Regression Fixes Out-of-Bounds Vulnerabilities",
+    "summary": "A regression in Ubuntu's libheif library introduced out-of-bounds memory operations, affecting Ubuntu 20.04, 22.04, and 24.04 LTS. The flaw, identified as CVE-2024-25269 and CVE-2025-68431, permits attackers to trigger denial-of-service or potentially execute arbitrary code via unbounded overlay copies. Canonical released an update that bounds image planes and eliminates the vulnerability; users should apply the latest libheif package immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9916-1",
+    "publishedAt": "2026-12-23T19:57:09.000Z",
+    "cves": [
+      "CVE-2024-25269",
+      "CVE-2025-68431"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-libheif-regression-fixes-out-of-bounds-vuln",
+      "article-02ba63c2",
+      "02ba63c2",
+      "ubuntu-libheif-regression-fixes-out-of-bounds-vuln-7e0a5d",
+      "ubuntu-libheif-regression-fixes-out-of-bounds-vulnerabilitie"
     ]
   },
   {
@@ -9297,79 +9375,6 @@ export const news: NewsBrief[] = [
       "article-6ce6b7f3",
       "6ce6b7f3",
       "huntress-calls-for-human-oversight-of-ai-agents-7cb081"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gstreamer-bad-free-plugins-fcc51d01",
-    "title": "Red Hat Updates GStreamer Bad-Free Plugins",
-    "summary": "Red Hat released a security update for the gstreamer1-plugins-bad-free package on RHEL 7 Extended Lifecycle Support. The update addresses one or more critical flaws in the bad-free plugin set; specific CVE identifiers are linked in the advisory, and the vulnerabilities carry a CVSS score indicating high risk. Administrators should apply the RHSA-2026:119996 update immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119996",
-    "publishedAt": "2026-12-21T07:56:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gstreamer-bad-free-plugins",
-      "article-fcc51d01",
-      "fcc51d01",
-      "red-hat-updates-gstreamer-bad-free-plugins-2ef2bf"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-postgresql-security-update-94c4b1c3",
-    "title": "Red Hat Issues PostgreSQL Security Update",
-    "summary": "Red Hat released a security update for PostgreSQL on RHEL 9.4 Update Services for SAP Solutions. The update patches one or more critical vulnerabilities in PostgreSQL; CVE references in the advisory provide CVSS scores indicating high severity. Systems administrators should install the RHSA-2026:119894 update promptly to prevent exploitation and mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119894",
-    "publishedAt": "2026-12-21T07:39:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-postgresql-security-update",
-      "article-94c4b1c3",
-      "94c4b1c3",
-      "red-hat-issues-postgresql-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-cockpit-security-update-3297fa1f",
-    "title": "Red Hat Releases Moderate Cockpit Security Update",
-    "summary": "Red Hat issued a security update for the Cockpit web console on RHEL 10, addressing a moderate-impact vulnerability. The flaw allows authenticated users to elevate privileges within the Cockpit interface, potentially compromising system integrity, though no public exploit has been reported. Administrators should apply the update immediately and verify that Cockpit access is restricted to trusted users.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119897",
-    "publishedAt": "2026-12-21T07:39:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-cockpit-security-update",
-      "article-3297fa1f",
-      "3297fa1f",
-      "red-hat-releases-moderate-cockpit-security-update-2ef2bb"
-    ]
-  },
-  {
-    "slug": "microsoft-accelerates-quantum-safe-encryption-roll-8be70fc4",
-    "title": "Microsoft Accelerates Quantum-Safe Encryption Rollout",
-    "summary": "Microsoft accelerated its quantum-safe encryption roadmap, citing rapid quantum-computing advances and AI’s potential to expose weaknesses in current cryptographic schemes. The update warns that AI-driven analysis could speed discovery of cryptographic flaws, threatening legacy protocols across enterprises. Microsoft advises organizations to test quantum-safe features in Windows 11 and adopt forthcoming guidance to mitigate future risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
-    "publishedAt": "2026-12-21T07:39:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-accelerates-quantum-safe-encryption-roll",
-      "article-8be70fc4",
-      "8be70fc4",
-      "microsoft-accelerates-quantum-safe-encryption-roll-63d629",
-      "microsoft-accelerates-quantum-safe-encryption-rollout"
     ]
   }
 ];

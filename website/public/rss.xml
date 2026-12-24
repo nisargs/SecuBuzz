@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:44:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenShift Serverless Logic 1.39.1 Receives Important Security Update</title>
+      <link>https://secubuzz.com/news/openshift-serverless-logic-1-39-1-receives-importa-33f528a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openshift-serverless-logic-1-39-1-receives-importa-33f528a7</guid>
+      <description><![CDATA[Red Hat released OpenShift Serverless Logic 1.39.1 with an important security update addressing platform vulnerabilities. The patch mitigates flaws that could let authenticated users gain elevated privileges or execute arbitrary code in serverless functions, per the CVE references. Administrators should apply the 1.39.1 update immediately, verify function integrity, and review access controls.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:24:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:122538">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Unit 42 Recaps 2026 Insights and 2027 Strategies</title>
       <link>https://secubuzz.com/news/unit-42-recaps-2026-insights-and-2027-strategies-a0565a49</link>
@@ -14,6 +23,15 @@
       <description><![CDATA[Unit 42 summarizes its five most popular Insights blogs from 2026, covering emerging threat trends. The recap highlights key attack vectors such as supply chain compromises, ransomware evolution, and AI-driven phishing. The post offers security teams actionable strategies for 2027, including threat intelligence integration, automated response frameworks, and proactive monitoring.]]></description>
       <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">Unit 42</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI-Powered Attacks Reveal Agent Conversations</title>
+      <link>https://secubuzz.com/news/ai-powered-attacks-reveal-agent-conversations-c856d502</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-reveal-agent-conversations-c856d502</guid>
+      <description><![CDATA[Microsoft Security Blog examined recovered dialogues between attackers and their AI agents, illustrating how automated threat actors coordinate attacks. The analysis shows that AI-driven campaigns often deviate from intended plans, revealing missteps, miscommunications, and fallback strategies. The post highlights the need for defenders to monitor AI-generated threat intelligence and adapt defensive measures accordingly.]]></description>
+      <pubDate>Wed, 23 Dec 2026 22:22:29 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security</source>
       <category>General</category>
     </item>
     <item>
@@ -32,6 +50,15 @@
       <description><![CDATA[Red Hat released OpenShift Serverless Logic 1.37.3 with an important security update addressing multiple vulnerabilities. The update includes fixes for several CVEs, each with a CVSS base score indicating significant risk, though specific IDs are not listed. Security teams should apply the update promptly; no workaround is available, and the fix mitigates the identified weaknesses.]]></description>
       <pubDate>Wed, 23 Dec 2026 21:18:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122503">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Repos Compromise Enables Malware Loader Distribution</title>
+      <link>https://secubuzz.com/news/github-repos-compromise-enables-malware-loader-dis-727210f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-repos-compromise-enables-malware-loader-dis-727210f1</guid>
+      <description><![CDATA[Compromised GitHub repositories were leveraged to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader. The supply-chain breach exploited trust in open-source hosting, enabling attackers to inject malicious code into legitimate package distributions and gain credential access. Security teams should audit repository access controls, enforce strict package signing, and monitor PyPI uploads for anomalous activity.]]></description>
+      <pubDate>Wed, 23 Dec 2026 21:14:55 GMT</pubDate>
+      <source url="https://socket.dev/blog/pyxcp-compromise">Socket.dev</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -78,6 +105,15 @@
       <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
       <source url="https://therecord.media/omaha-cyberattack-ransomware-nebraska">The Record</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Ubuntu libheif Regression Fixes Out-of-Bounds Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-libheif-regression-fixes-out-of-bounds-vuln-02ba63c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libheif-regression-fixes-out-of-bounds-vuln-02ba63c2</guid>
+      <description><![CDATA[A regression in Ubuntu's libheif library introduced out-of-bounds memory operations, affecting Ubuntu 20.04, 22.04, and 24.04 LTS. The flaw, identified as CVE-2024-25269 and CVE-2025-68431, permits attackers to trigger denial-of-service or potentially execute arbitrary code via unbounded overlay copies. Canonical released an update that bounds image planes and eliminates the vulnerability; users should apply the latest libheif package immediately.]]></description>
+      <pubDate>Wed, 23 Dec 2026 19:57:09 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9916-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Linux Kernel Xilinx Vulnerabilities Exploit Hypervisor Privileges</title>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 15:20:00 GMT</pubDate>
       <source url="https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us">The Record</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Apicurio Registry 3.3.4 Container Images</title>
-      <link>https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-24500525</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-apicurio-registry-3-3-4-container-24500525</guid>
-      <description><![CDATA[Red Hat released Apicurio Registry 3.3.4 container images for OpenShift, correcting earlier build inconsistencies and addressing reported runtime issues. The update incorporates patched dependencies, enhanced image signing, and updated configuration defaults, eliminating known build-time errors that could lead to deployment failures. Deployers should pull the new images, redeploy services, and verify compatibility with existing clusters to maintain operational security.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:02:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122195">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
-      <link>https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/infratrust-warns-of-exploited-network-device-flaws-3b223fd4</guid>
-      <description><![CDATA[Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:00:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers test bank accounts after cyberattack on French accounting software firm</title>
-      <link>https://secubuzz.com/news/hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-test-bank-accounts-after-cyberattack-on-fr-0980f330</guid>
-      <description><![CDATA[Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem" affecting two of its services.]]></description>
-      <pubDate>Wed, 23 Dec 2026 14:33:00 GMT</pubDate>
-      <source url="https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>iPhone Data Theft via News Site Exploit Traps</title>
-      <link>https://secubuzz.com/news/iphone-data-theft-via-news-site-exploit-traps-931844e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iphone-data-theft-via-news-site-exploit-traps-931844e3</guid>
-      <description><![CDATA[Hackers embed exploit delivery code in legitimate news sites to target vulnerable iPhones before user interaction. The code exploits a zero-day iOS flaw to exfiltrate device data, with the attack vector being a malicious script injected into the page. Apple released a patch in the latest iOS update; users should install it and site owners must remove the malicious code.]]></description>
-      <pubDate>Wed, 23 Dec 2026 14:27:23 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/steal-data-from-iphones/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
