@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "title": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
+    "headline": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
+    "summary": "PaperCut issued a warning that threat actors are employing AI tools to craft sophisticated attacks against internet-exposed PaperCut NG/MF servers. These AI-generated multi-step attacks target known server misconfigurations and unpatched vulnerabilities, potentially enabling remote code execution or data exfiltration. PaperCut recommends applying the latest security patches, disabling unnecessary services, and monitoring logs for anomalous activity to mitigate the evolving threat.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-24T16:02:30.000Z",
+    "ingestedAt": "2026-12-24T16:44:52.503Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
     "sourceUrl": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
     "title": "Pentagon Outsources Offensive Cyber Capabilities to Private Sector",
@@ -13,6 +29,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/new-sourcekit/",
+    "sourceUrl": "https://cybersecuritynews.com/new-sourcekit/",
+    "title": "SOURCEKIT Phishing Kit Targets Gmail, Outlook",
+    "headline": "SOURCEKIT Phishing Kit Targets Gmail, Outlook",
+    "summary": "A newly disclosed phishing kit named SOURCEKIT uses a browser-in-the-middle technique to target Gmail and Outlook accounts. The kit harvests credentials and signed-in sessions, also supporting Yahoo, AOL, and custom targets, with its infrastructure identified but no confirmed exploitation. Security teams should monitor phishing URLs, enforce MFA on Gmail and Outlook, and block SOURCEKIT domains to mitigate credential theft.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T14:54:38.000Z",
+    "ingestedAt": "2026-12-24T16:44:59.496Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/new-sourcekit/",
     "additionalSources": []
   },
   {
@@ -79,6 +111,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "title": "KFC Japan Reports 17.45M Customer Data Breach",
+    "headline": "KFC Japan Reports 17.45M Customer Data Breach",
+    "summary": "KFC Japan disclosed a breach of a third-party cloud analytics service that handled data for its mobile app users. The compromise exposed personal identifiers, contact details, and transaction records for up to 17.45 million customers, with no financial data reported.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-24T14:00:43.000Z",
+    "ingestedAt": "2026-12-24T16:44:52.502Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "additionalSources": []
   },
   {
@@ -774,6 +822,22 @@
     "cves": [
       "CVE-2026-155101"
     ]
+  },
+  {
+    "id": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "title": "Coalition for Health AI Releases New AI Playbooks",
+    "headline": "Coalition for Health AI Releases New AI Playbooks",
+    "summary": "The Coalition for Health AI has published two new playbooks designed to help healthcare organizations defend against AI-driven attacks. The playbooks outline threat scenarios, detection techniques, and response procedures for AI-based intrusion attempts that could compromise patient data or disrupt clinical operations. Healthcare providers should review the playbooks, integrate controls into security operations, and conduct exercises to validate readiness.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-23T18:49:38.000Z",
+    "ingestedAt": "2026-12-24T16:44:52.503Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "additionalSources": []
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -8113,71 +8177,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
-    "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
-    "headline": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
-    "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion.",
-    "category": "NATION STATE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T11:34:19.000Z",
-    "ingestedAt": "2026-12-21T14:45:11.116Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-    "title": "OT Air Gaps No Longer Effective",
-    "headline": "OT Air Gaps No Longer Effective",
-    "summary": "Hollie Hennessy of Omdia argues that traditional air-gapping fails to secure operational technology environments. She attributes the erosion of OT defenses to AI-driven attacks, limited visibility, and slow identity-management adoption, which collectively widen attack surfaces. The article recommends modernizing OT security with enhanced monitoring, AI-enabled threat detection, and accelerated identity-management deployment.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "publishedAt": "2026-12-21T11:30:35.000Z",
-    "ingestedAt": "2026-12-21T11:43:29.630Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "title": "AuroraEx Distributes GhostBroker and DarkSwordBroker Malware",
-    "headline": "AuroraEx Distributes GhostBroker and DarkSwordBroker Malware",
-    "summary": "AuroraEx, a fraudulent investment platform, distributes GhostBroker for Android and DarkSwordBroker for iOS, targeting over 150 crypto wallet apps. The malware abuses app permissions to root Android devices and gain privileged iOS access, potentially exfiltrating wallet credentials, though no confirmed exploitation reports exist. Users should block AuroraEx domains, update wallet apps, and monitor devices for unauthorized rooting or credential theft.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-21T11:30:25.000Z",
-    "ingestedAt": "2026-12-21T12:43:16.404Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "title": "NIST, Chrome Set Earlier Post-Quantum Deadlines",
-    "headline": "NIST, Chrome Set Earlier Post-Quantum Deadlines",
-    "summary": "Post-quantum migration deadlines shift earlier as NIST and Chrome set new dates, with Chrome March 15 2027. Anthropic's theoretical quantum attack on ML-KEM and ML-DSA math does not compromise the standards, and NIST remains confident. Security teams should monitor NIST updates and plan migration before the new deadlines, ensuring compliance with updated cryptographic requirements globally.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-21T11:30:00.000Z",
-    "ingestedAt": "2026-12-21T12:43:18.942Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
     "additionalSources": []
   }
 ]

@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-0f7030d4",
+    "title": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
+    "summary": "PaperCut issued a warning that threat actors are employing AI tools to craft sophisticated attacks against internet-exposed PaperCut NG/MF servers. These AI-generated multi-step attacks target known server misconfigurations and unpatched vulnerabilities, potentially enabling remote code execution or data exfiltration. PaperCut recommends applying the latest security patches, disabling unnecessary services, and monitoring logs for anomalous activity to mitigate the evolving threat.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "publishedAt": "2026-12-24T16:02:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s",
+      "article-0f7030d4",
+      "0f7030d4",
+      "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-438141",
+      "papercut-alerts-to-ai-generated-attacks-on-ng-mf-servers"
+    ]
+  },
+  {
     "slug": "pentagon-outsources-offensive-cyber-capabilities-t-d9e7423a",
     "title": "Pentagon Outsources Offensive Cyber Capabilities to Private Sector",
     "summary": "The Pentagon has announced a partnership with private sector firms to enhance its offensive cyber capabilities. The decision reflects a shift from the previous administration’s restrained approach, driven by concerns over geopolitical blowback and online escalation. The policy aims to accelerate development of cyber weapons, but its impact on international cyber norms remains uncertain.",
@@ -27,6 +46,24 @@ export const news: NewsBrief[] = [
       "d9e7423a",
       "pentagon-outsources-offensive-cyber-capabilities-t-14be25",
       "pentagon-outsources-offensive-cyber-capabilities-to-private-"
+    ]
+  },
+  {
+    "slug": "sourcekit-phishing-kit-targets-gmail-outlook-9069e492",
+    "title": "SOURCEKIT Phishing Kit Targets Gmail, Outlook",
+    "summary": "A newly disclosed phishing kit named SOURCEKIT uses a browser-in-the-middle technique to target Gmail and Outlook accounts. The kit harvests credentials and signed-in sessions, also supporting Yahoo, AOL, and custom targets, with its infrastructure identified but no confirmed exploitation. Security teams should monitor phishing URLs, enforce MFA on Gmail and Outlook, and block SOURCEKIT domains to mitigate credential theft.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-sourcekit/",
+    "publishedAt": "2026-12-24T14:54:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sourcekit-phishing-kit-targets-gmail-outlook",
+      "article-9069e492",
+      "9069e492",
+      "sourcekit-phishing-kit-targets-gmail-outlook-566cf2"
     ]
   },
   {
@@ -102,6 +139,24 @@ export const news: NewsBrief[] = [
       "article-c2545c25",
       "c2545c25",
       "newsroom-tip-line-hijacked-by-unknown-actors-8d64d7"
+    ]
+  },
+  {
+    "slug": "kfc-japan-reports-17-45m-customer-data-breach-799f7cca",
+    "title": "KFC Japan Reports 17.45M Customer Data Breach",
+    "summary": "KFC Japan disclosed a breach of a third-party cloud analytics service that handled data for its mobile app users. The compromise exposed personal identifiers, contact details, and transaction records for up to 17.45 million customers, with no financial data reported.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "publishedAt": "2026-12-24T14:00:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kfc-japan-reports-17-45m-customer-data-breach",
+      "article-799f7cca",
+      "799f7cca",
+      "kfc-japan-reports-17-45m-customer-data-breach-393f0a"
     ]
   },
   {
@@ -919,6 +974,24 @@ export const news: NewsBrief[] = [
       "75539f2d",
       "mongodb-ops-manager-cve-2026-155101-vulnerability-399fb3",
       "mongodb-ops-manager-cve-2026-155101-vulnerability-allows-adm"
+    ]
+  },
+  {
+    "slug": "coalition-for-health-ai-releases-new-ai-playbooks-9d250b10",
+    "title": "Coalition for Health AI Releases New AI Playbooks",
+    "summary": "The Coalition for Health AI has published two new playbooks designed to help healthcare organizations defend against AI-driven attacks. The playbooks outline threat scenarios, detection techniques, and response procedures for AI-based intrusion attempts that could compromise patient data or disrupt clinical operations. Healthcare providers should review the playbooks, integrate controls into security operations, and conduct exercises to validate readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "publishedAt": "2026-12-23T18:49:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coalition-for-health-ai-releases-new-ai-playbooks",
+      "article-9d250b10",
+      "9d250b10",
+      "coalition-for-health-ai-releases-new-ai-playbooks-1feee5"
     ]
   },
   {
@@ -9349,80 +9422,6 @@ export const news: NewsBrief[] = [
       "article-623766f6",
       "623766f6",
       "eurostar-confirms-customer-data-breach-7b9997"
-    ]
-  },
-  {
-    "slug": "microsoft-ceo-warns-anyone-could-launch-nation-sta-4dded31c",
-    "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
-    "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
-    "publishedAt": "2026-12-21T11:34:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-ceo-warns-anyone-could-launch-nation-sta",
-      "article-4dded31c",
-      "4dded31c",
-      "microsoft-ceo-warns-anyone-could-launch-nation-sta-256b28",
-      "microsoft-ceo-warns-anyone-could-launch-nation-state-level-c"
-    ]
-  },
-  {
-    "slug": "ot-air-gaps-no-longer-effective-5761d143",
-    "title": "OT Air Gaps No Longer Effective",
-    "summary": "Hollie Hennessy of Omdia argues that traditional air-gapping fails to secure operational technology environments. She attributes the erosion of OT defenses to AI-driven attacks, limited visibility, and slow identity-management adoption, which collectively widen attack surfaces. The article recommends modernizing OT security with enhanced monitoring, AI-enabled threat detection, and accelerated identity-management deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-    "publishedAt": "2026-12-21T11:30:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ot-air-gaps-no-longer-effective",
-      "article-5761d143",
-      "5761d143",
-      "ot-air-gaps-no-longer-effective-b9e0bb"
-    ]
-  },
-  {
-    "slug": "auroraex-distributes-ghostbroker-and-darkswordbrok-28e05011",
-    "title": "AuroraEx Distributes GhostBroker and DarkSwordBroker Malware",
-    "summary": "AuroraEx, a fraudulent investment platform, distributes GhostBroker for Android and DarkSwordBroker for iOS, targeting over 150 crypto wallet apps. The malware abuses app permissions to root Android devices and gain privileged iOS access, potentially exfiltrating wallet credentials, though no confirmed exploitation reports exist. Users should block AuroraEx domains, update wallet apps, and monitor devices for unauthorized rooting or credential theft.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "publishedAt": "2026-12-21T11:30:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "auroraex-distributes-ghostbroker-and-darkswordbrok",
-      "article-28e05011",
-      "28e05011",
-      "auroraex-distributes-ghostbroker-and-darkswordbrok-40e31f",
-      "auroraex-distributes-ghostbroker-and-darkswordbroker-malware"
-    ]
-  },
-  {
-    "slug": "nist-chrome-set-earlier-post-quantum-deadlines-342da32a",
-    "title": "NIST, Chrome Set Earlier Post-Quantum Deadlines",
-    "summary": "Post-quantum migration deadlines shift earlier as NIST and Chrome set new dates, with Chrome March 15 2027. Anthropic's theoretical quantum attack on ML-KEM and ML-DSA math does not compromise the standards, and NIST remains confident. Security teams should monitor NIST updates and plan migration before the new deadlines, ensuring compliance with updated cryptographic requirements globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "publishedAt": "2026-12-21T11:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nist-chrome-set-earlier-post-quantum-deadlines",
-      "article-342da32a",
-      "342da32a",
-      "nist-chrome-set-earlier-post-quantum-deadlines-64be61"
     ]
   }
 ];
