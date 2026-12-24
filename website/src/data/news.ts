@@ -978,24 +978,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-b620a60c",
-    "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
-    "summary": "Microsoft is developing a security update. Install the Microsoft security update when it is released, then review whether each mitigation should remain in place. ### Frequently asked questions **What might an attacker use this vulnerability to do?** An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session.",
+    "slug": "microsoft-issues-warning-on-unpatched-smb-signing-818b998d",
+    "title": "Microsoft Issues Warning on Unpatched SMB Signing Flaw (CVE-2026-126983) Affecting Windows 11 and Server",
+    "summary": "Microsoft warns that Windows 11 and Windows Server are vulnerable to an unpatched SMB signing flaw (CVE-2026-126983) that undermines authentication for file-sharing traffic. The flaw lets attackers reuse a nonce in AES-GMAC signing, forging SMB messages and potentially tampering with data. Microsoft is developing a patch; users should install it promptly and review mitigations to protect against forged SMB traffic.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Microsoft MSRC",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
     "publishedAt": "2026-12-23T16:00:00.000Z",
     "cves": [
       "CVE-2026-126983"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      }
+    ],
     "aliases": [
-      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202",
-      "article-b620a60c",
-      "b620a60c",
-      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-4140b5",
-      "adv260003-smb-aes-gmac-signing-nonce-reuse-cve-2026-126983"
+      "microsoft-issues-warning-on-unpatched-smb-signing",
+      "article-818b998d",
+      "818b998d",
+      "microsoft-issues-warning-on-unpatched-smb-signing-4140b5",
+      "microsoft-issues-warning-on-unpatched-smb-signing-flaw-cve-2"
     ]
   },
   {

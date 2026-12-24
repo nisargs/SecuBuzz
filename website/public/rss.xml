@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:43:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:44:44 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>AI Enhances Android Malware Capabilities</title>
@@ -440,10 +440,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)</title>
-      <link>https://secubuzz.com/news/adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-b620a60c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adv260003-smb-aes-gmac-signing-nonce-reuse-cve-202-b620a60c</guid>
-      <description><![CDATA[Microsoft is developing a security update. Install the Microsoft security update when it is released, then review whether each mitigation should remain in place. ### Frequently asked questions **What might an attacker use this vulnerability to do?** An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session.]]></description>
+      <title>Microsoft Issues Warning on Unpatched SMB Signing Flaw (CVE-2026-126983) Affecting Windows 11 and Server</title>
+      <link>https://secubuzz.com/news/microsoft-issues-warning-on-unpatched-smb-signing-818b998d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-warning-on-unpatched-smb-signing-818b998d</guid>
+      <description><![CDATA[Microsoft warns that Windows 11 and Windows Server are vulnerable to an unpatched SMB signing flaw (CVE-2026-126983) that undermines authentication for file-sharing traffic. The flaw lets attackers reuse a nonce in AES-GMAC signing, forging SMB messages and potentially tampering with data. Microsoft is developing a patch; users should install it promptly and review mitigations to protect against forged SMB traffic.]]></description>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">Microsoft MSRC</source>
       <category>CVE</category>
