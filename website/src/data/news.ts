@@ -11,6 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-enhances-android-malware-capabilities-6f0afe22",
+    "title": "AI Enhances Android Malware Capabilities",
+    "summary": "Cybercriminals embed generative AI into Android malware, enabling dynamic decision-making and device control. Zscaler’s ThreatLabz 2026 Mobile Report shows PromptSpy uses AI to choose actions on infected devices, blocking 22 million malware transactions from September 2025 to August 2026. Security teams should monitor AI-driven malware signatures, update endpoint protection, and block suspicious traffic to mitigate evolving threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+    "publishedAt": "2026-12-24T06:00:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-enhances-android-malware-capabilities",
+      "article-6f0afe22",
+      "6f0afe22",
+      "ai-enhances-android-malware-capabilities-255856"
+    ]
+  },
+  {
+    "slug": "quantum-catdv-zero-days-exploited-for-admin-creati-102eba49",
+    "title": "Quantum CatDV Zero-Days Exploited for Admin Creation",
+    "summary": "Hackers exploited two Quantum CatDV Server zero-days, creating admin accounts and writing files. The flaws, including CVE-2026-156441 with CVSS 9.1, stem from missing authentication in a critical function, enabling unauthenticated remote code execution and data modification. CISA listed the vulnerabilities in its KEV catalog, and vendors should apply the latest patches or disable the affected functions immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "publishedAt": "2026-12-24T05:48:28.000Z",
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-catdv-zero-days-exploited-for-admin-creati",
+      "article-102eba49",
+      "102eba49",
+      "quantum-catdv-zero-days-exploited-for-admin-creati-4347a1",
+      "quantum-catdv-zero-days-exploited-for-admin-creation"
+    ]
+  },
+  {
     "slug": "healthcare-lagging-in-identity-recovery-testing-2a9f3b67",
     "title": "Healthcare Lagging in Identity Recovery Testing",
     "summary": "Healthcare organizations face the lowest success rate in identity recovery testing, with 65% struggling to monitor non-human identities. The difficulty stems from service accounts, application identities, API keys, and AI agents that grant automated processes cross-network access, expanding the attack surface. The Quest State of ITDR 2027 report recommends strengthening monitoring and recovery controls for non-human identities to reduce exposure.",
@@ -2068,6 +2107,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-agents-exploit-open-source-vulnerabilities-98bf8bab",
+    "title": "AI Agents Exploit Open Source Vulnerabilities",
+    "summary": "A benchmark of 157 tasks demonstrates that frontier AI agents can exploit open-source vulnerabilities to perform routine operations. The study shows that agent persistence amplifies exploitation opportunities and alters the risk profile of vulnerable dependencies, often without disclosure. Security teams should assess AI-driven threat models, monitor dependency updates, and implement runtime protection to mitigate autonomous exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities",
+    "publishedAt": "2026-12-23T06:26:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-exploit-open-source-vulnerabilities",
+      "article-98bf8bab",
+      "98bf8bab",
+      "ai-agents-exploit-open-source-vulnerabilities-2b52df"
+    ]
+  },
+  {
     "slug": "90-day-plan-to-secure-enterprise-ai-systems-eea5493a",
     "title": "90-Day Plan to Secure Enterprise AI Systems",
     "summary": "Ben Pietrabella of AI-Z Group outlines a 90-day plan to secure enterprise AI, covering chat assistants, coding assistants, and AI agents. The plan targets shadow AI, data leakage, prompt injection, and AI agents, stressing risks from unregulated public tools and weak data-retention. Teams should restrict public tools, enforce data-retention policies, and monitor AI activity to reduce exposure.",
@@ -2142,21 +2199,45 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "anthropic-scanner-reports-85-000-oss-issues-ef2b6b67",
-    "title": "Anthropic Scanner Reports 85,000 OSS Issues",
-    "summary": "Anthropic’s AI-powered OSS scanner submitted 85,077 vulnerability reports to maintainers of 594 open-source projects by December 15, 2026. Maintainers addressed 21,337 of those findings, roughly a quarter, while the remainder were advisory suggestions to harden code. The scan demonstrates the value of automated analysis for identifying potential weaknesses, but the findings are not independently verified vulnerabilities.",
+    "slug": "artex-exploits-your-access-debt-fb189631",
+    "title": "ARTEX Exploits Your Access Debt",
+    "summary": "ARTEX has called in your access debt, indicating the threat actor is leveraging previously granted credentials to initiate exploitation. The incident does not disclose a specific vulnerability or CVE, but suggests an active exploitation of privileged access. Security teams should review access controls, enforce least privilege, and monitor for anomalous activity to mitigate potential compromise.",
     "category": "General",
     "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-exploits-your-access-debt",
+      "article-fb189631",
+      "fb189631",
+      "artex-exploits-your-access-debt-494c2d"
+    ]
+  },
+  {
+    "slug": "anthropic-s-oss-scanner-identifies-85-077-potentia-1c4d9450",
+    "title": "Anthropic’s OSS Scanner Identifies 85,077 Potential Vulnerabilities Across 594 Projects",
+    "summary": "Anthropic’s AI-powered OSS scanner identified 85,077 potential vulnerabilities across 594 open-source projects, prompting maintainers to address 21,337 findings. The scan highlights the prevalence of unverified security gaps, underscoring the need for automated analysis to surface and remediate code weaknesses. Maintainers are urged to review scanner findings, apply patches promptly, and configure continuous scanning to sustain secure codebases.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
     "publishedAt": "2026-12-23T04:22:08.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+      }
+    ],
     "aliases": [
-      "anthropic-scanner-reports-85-000-oss-issues",
-      "article-ef2b6b67",
-      "ef2b6b67",
-      "anthropic-scanner-reports-85-000-oss-issues-279a10"
+      "anthropic-s-oss-scanner-identifies-85-077-potentia",
+      "article-1c4d9450",
+      "1c4d9450",
+      "anthropic-s-oss-scanner-identifies-85-077-potentia-279a10",
+      "anthropic-s-oss-scanner-identifies-85-077-potential-vulnerab"
     ]
   },
   {
@@ -9313,81 +9394,6 @@ export const news: NewsBrief[] = [
       "article-5b63be69",
       "5b63be69",
       "red-hat-releases-container-tools-update-for-rhel-8-2ef2bb"
-    ]
-  },
-  {
-    "slug": "google-gemini-fixes-privacy-leak-exposing-chat-tit-51f10297",
-    "title": "Google Gemini Fixes Privacy Leak Exposing Chat Titles",
-    "summary": "Google patched a privacy flaw in Gemini that let unauthenticated users view private chat titles from other accounts. The issue arose because live task notifications transmitted conversation titles across accounts, sometimes before task completion, without user interaction. Users should update to the latest Gemini release and disable live task notifications to eliminate the exposure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/",
-    "publishedAt": "2026-12-21T08:45:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-gemini-fixes-privacy-leak-exposing-chat-tit",
-      "article-51f10297",
-      "51f10297",
-      "google-gemini-fixes-privacy-leak-exposing-chat-tit-77f78d",
-      "google-gemini-fixes-privacy-leak-exposing-chat-titles"
-    ]
-  },
-  {
-    "slug": "congress-tightens-ai-export-controls-after-nvidia-ef11b59a",
-    "title": "Congress Tightens AI Export Controls After Nvidia Leak",
-    "summary": "Congress has accelerated AI export controls after investigations revealed Nvidia technology was transferred to China. The move addresses national security concerns over advanced GPU and AI model components that could enhance adversary capabilities. The legislation expands the Commerce Department’s jurisdiction, imposes stricter licensing requirements, and mandates reporting of suspicious transfers.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-    "publishedAt": "2026-12-21T08:37:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "congress-tightens-ai-export-controls-after-nvidia",
-      "article-ef11b59a",
-      "ef11b59a",
-      "congress-tightens-ai-export-controls-after-nvidia-78cb4f",
-      "congress-tightens-ai-export-controls-after-nvidia-leak"
-    ]
-  },
-  {
-    "slug": "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-232f3d02",
-    "title": "7-Zip ZS Vulnerabilities Threaten Memory Leaks, Code Execution",
-    "summary": "GitHub Security Lab disclosed five 7-Zip ZS vulnerabilities that can crash the archive tool, leak memory contents, or enable code execution. The affected 7-Zip version adds new compression methods, and the flaws lack authentication checks, allowing local users to trigger the exploits. Users should upgrade to v26.05-v1.5.7-R1 or later to mitigate the memory leak and execution risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/",
-    "publishedAt": "2026-12-21T08:32:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod",
-      "article-232f3d02",
-      "232f3d02",
-      "7-zip-zs-vulnerabilities-threaten-memory-leaks-cod-5f5001",
-      "7-zip-zs-vulnerabilities-threaten-memory-leaks-code-executio"
-    ]
-  },
-  {
-    "slug": "native-instruments-breach-via-unrevoked-credential-0e41be9b",
-    "title": "Native Instruments Breach via Unrevoked Credential",
-    "summary": "Native Instruments disclosed a data breach on 1 December 2026 where a related party’s active credential was used to copy limited customer account data. The flaw arose because the credential remained unrevoked after the party’s departure, enabling unauthenticated data extraction. Native Instruments is emailing affected customers and has revoked the credential, advising users to monitor account activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-    "publishedAt": "2026-12-21T08:28:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "native-instruments-breach-via-unrevoked-credential",
-      "article-0e41be9b",
-      "0e41be9b",
-      "native-instruments-breach-via-unrevoked-credential-2db551"
     ]
   }
 ];

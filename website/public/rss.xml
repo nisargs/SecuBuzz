@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:44:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:43:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Enhances Android Malware Capabilities</title>
+      <link>https://secubuzz.com/news/ai-enhances-android-malware-capabilities-6f0afe22</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-enhances-android-malware-capabilities-6f0afe22</guid>
+      <description><![CDATA[Cybercriminals embed generative AI into Android malware, enabling dynamic decision-making and device control. Zscaler’s ThreatLabz 2026 Mobile Report shows PromptSpy uses AI to choose actions on infected devices, blocking 22 million malware transactions from September 2025 to August 2026. Security teams should monitor AI-driven malware signatures, update endpoint protection, and block suspicious traffic to mitigate evolving threats.]]></description>
+      <pubDate>Thu, 24 Dec 2026 06:00:09 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Quantum CatDV Zero-Days Exploited for Admin Creation</title>
+      <link>https://secubuzz.com/news/quantum-catdv-zero-days-exploited-for-admin-creati-102eba49</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-catdv-zero-days-exploited-for-admin-creati-102eba49</guid>
+      <description><![CDATA[Hackers exploited two Quantum CatDV Server zero-days, creating admin accounts and writing files. The flaws, including CVE-2026-156441 with CVSS 9.1, stem from missing authentication in a critical function, enabling unauthenticated remote code execution and data modification. CISA listed the vulnerabilities in its KEV catalog, and vendors should apply the latest patches or disable the affected functions immediately.]]></description>
+      <pubDate>Thu, 24 Dec 2026 05:48:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Healthcare Lagging in Identity Recovery Testing</title>
       <link>https://secubuzz.com/news/healthcare-lagging-in-identity-recovery-testing-2a9f3b67</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[Adobe issued advisory AV26-1300, identifying a vulnerability in multiple Experience Manager, DNG SDK, and Photoshop releases. Affected versions include AEM 6.5 SP26, AEM 6.5 LTS SP3, and Photoshop 2027 SP28, with potential for remote code execution. Adobe advises users to review the advisory and apply the listed patches or updates to mitigate the risk.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:53:14 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases kpatch Security Update for RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kpatch-security-update-for-rhel-1-c8860798</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kpatch-security-update-for-rhel-1-c8860798</guid>
-      <description><![CDATA[Red Hat issued an important security update for the kpatch-patch-6_12_0-264_20_1 component in Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with CVSS scores indicating significant risk, though no active exploitation was reported. Security teams should apply the patch immediately and verify kernel integrity in order to mitigate potential privilege escalation.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:50:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122199">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-122201-important-kpatch-patch-5-14-0-427-c469d154</guid>
-      <description><![CDATA[An update for kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 23 Dec 2026 15:50:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
