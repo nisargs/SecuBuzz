@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:40:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:46:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quantum CatDV Zero-Days Prompt CISA Urgent Fixes</title>
+      <link>https://secubuzz.com/news/quantum-catdv-zero-days-prompt-cisa-urgent-fixes-9cffa540</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-catdv-zero-days-prompt-cisa-urgent-fixes-9cffa540</guid>
+      <description><![CDATA[CISA ordered urgent patches for two Quantum CatDV zero-days that could let attackers create admin accounts and access the application. The flaws, identified as CVE-2026-156441, allow unauthenticated privilege escalation by forging administrator credentials, potentially exposing sensitive data. Quantum released patches for both issues; security teams should apply them immediately and verify account integrity.]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:34:14 GMT</pubDate>
+      <source url="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Movable Type Vulnerabilities Exploited for OS Command Execution</title>
+      <link>https://secubuzz.com/news/movable-type-vulnerabilities-exploited-for-os-comm-d36c5867</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/movable-type-vulnerabilities-exploited-for-os-comm-d36c5867</guid>
+      <description><![CDATA[Attackers exploited three undisclosed vulnerabilities in Movable Type CMS, enabling OS command execution and data exfiltration. The flaws allow code execution via the CMS’s file upload and template modules, with no authentication required, and have been leveraged in the wild to harvest credentials. Movable Type released patch 4.5.2; administrators should update immediately or disable vulnerable modules to mitigate risk.]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:25:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ScyllaDB Cloud Breach Exposes Customer Data, Source Code</title>
+      <link>https://secubuzz.com/news/scylladb-cloud-breach-exposes-customer-data-source-f2b782a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scylladb-cloud-breach-exposes-customer-data-source-f2b782a8</guid>
+      <description><![CDATA[A threat actor exploited a zero-day vulnerability in ScyllaDB Cloud, gaining access to development, CI/CD, and production environments. The breach exposed customer data and internal source code, compromising confidentiality and potentially enabling further attacks on client infrastructure. ScyllaDB has issued a patch and is conducting a forensic investigation; customers should verify credentials and apply the update.]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:19:04 GMT</pubDate>
+      <source url="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Anthropic Publishes 222 Cryptography Research Papers</title>
+      <link>https://secubuzz.com/news/anthropic-publishes-222-cryptography-research-pape-b0efcfea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-publishes-222-cryptography-research-pape-b0efcfea</guid>
+      <description><![CDATA[Anthropic released a GitHub repository containing 222 cryptography research papers, covering both theoretical and applied topics. Initial reviews indicate that many theoretical results are impractical, while applied notes include flawed public-key constructions and inefficient quantum reductions. The collection demonstrates the limits of AI-assisted theorem proving and highlights gaps between volume-driven headlines and engineering reality.]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:07:46 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</title>
       <link>https://secubuzz.com/news/hackers-exploit-wordpress-file-upload-plugins-flaw-ae227caa</link>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Enabled Attack Surge Vetted by Wiz Research</title>
-      <link>https://secubuzz.com/news/ai-enabled-attack-surge-vetted-by-wiz-research-28b4133a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-enabled-attack-surge-vetted-by-wiz-research-28b4133a</guid>
-      <description><![CDATA[Wiz Research and CIRT analyze the acceleration of cyber incidents driven by AI-enabled attackers, correlating public data with telemetry. The study maps AI capability release timelines against observed attack patterns, revealing a trend toward automated, rapid exploitation across sectors. Security teams should integrate AI-behavioral analytics, update detection rules, and maintain situational awareness to counter the heightened incident velocity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:46:14 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/ai-cyber-incident-trends-data">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fidelity Reports Data Breach Amid UK Investment Platform Outbreak</title>
-      <link>https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fidelity-reports-data-breach-amid-uk-investment-pl-390b869a</guid>
-      <description><![CDATA[Fidelity International’s UK arm announced a data breach, joining Hargreaves Lansdown and AJ Bell in a wave of incidents targeting investment platforms. The breach exposed customer account information and financial data, though no evidence of financial loss or credential theft was reported. Fidelity has applied patches, increased monitoring, and notified affected customers while reviewing its security posture.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
-      <source url="https://therecord.media/fidelity-uk-investment-platform-data-breach">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases kpatch-patch-5_14_0-741_27_1 Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-531789b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kpatch-patch-5-14-0-741-27-1-upda-531789b1</guid>
-      <description><![CDATA[Red Hat issued a security update for the kpatch-patch-5_14_0-741_27_1 kernel patch on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating potential remote code execution or privilege escalation risks. Customers should apply the patch immediately to maintain system integrity and comply with Red Hat’s security guidance.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:14:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122207">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kernel Race Conditions Exploit Denial of Service</title>
-      <link>https://secubuzz.com/news/kernel-race-conditions-exploit-denial-of-service-8127320c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-race-conditions-exploit-denial-of-service-8127320c</guid>
-      <description><![CDATA[Ubuntu released a kernel update to fix race-condition use-after-free flaws that could let local attackers crash systems. The patch addresses AX.25 protocol and Chelsio T4/T5/T6 driver vulnerabilities (CVE-2022-1205, CVE-2023-4133) and other subsystems, preventing denial of service. Apply the update immediately; no workaround exists, and the fix restores proper memory handling in affected subsystems.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:11:09 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9912-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

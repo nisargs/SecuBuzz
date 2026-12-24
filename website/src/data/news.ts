@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "quantum-catdv-zero-days-prompt-cisa-urgent-fixes-9cffa540",
+    "title": "Quantum CatDV Zero-Days Prompt CISA Urgent Fixes",
+    "summary": "CISA ordered urgent patches for two Quantum CatDV zero-days that could let attackers create admin accounts and access the application. The flaws, identified as CVE-2026-156441, allow unauthenticated privilege escalation by forging administrator credentials, potentially exposing sensitive data. Quantum released patches for both issues; security teams should apply them immediately and verify account integrity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "publishedAt": "2026-12-24T12:34:14.000Z",
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-catdv-zero-days-prompt-cisa-urgent-fixes",
+      "article-9cffa540",
+      "9cffa540",
+      "quantum-catdv-zero-days-prompt-cisa-urgent-fixes-141e5a"
+    ]
+  },
+  {
+    "slug": "movable-type-vulnerabilities-exploited-for-os-comm-d36c5867",
+    "title": "Movable Type Vulnerabilities Exploited for OS Command Execution",
+    "summary": "Attackers exploited three undisclosed vulnerabilities in Movable Type CMS, enabling OS command execution and data exfiltration. The flaws allow code execution via the CMS’s file upload and template modules, with no authentication required, and have been leveraged in the wild to harvest credentials. Movable Type released patch 4.5.2; administrators should update immediately or disable vulnerable modules to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "publishedAt": "2026-12-24T12:25:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "movable-type-vulnerabilities-exploited-for-os-comm",
+      "article-d36c5867",
+      "d36c5867",
+      "movable-type-vulnerabilities-exploited-for-os-comm-42c09c",
+      "movable-type-vulnerabilities-exploited-for-os-command-execut"
+    ]
+  },
+  {
+    "slug": "scylladb-cloud-breach-exposes-customer-data-source-f2b782a8",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data, Source Code",
+    "summary": "A threat actor exploited a zero-day vulnerability in ScyllaDB Cloud, gaining access to development, CI/CD, and production environments. The breach exposed customer data and internal source code, compromising confidentiality and potentially enabling further attacks on client infrastructure. ScyllaDB has issued a patch and is conducting a forensic investigation; customers should verify credentials and apply the update.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "publishedAt": "2026-12-24T12:19:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scylladb-cloud-breach-exposes-customer-data-source",
+      "article-f2b782a8",
+      "f2b782a8",
+      "scylladb-cloud-breach-exposes-customer-data-source-24f7d7",
+      "scylladb-cloud-breach-exposes-customer-data-source-code"
+    ]
+  },
+  {
+    "slug": "anthropic-publishes-222-cryptography-research-pape-b0efcfea",
+    "title": "Anthropic Publishes 222 Cryptography Research Papers",
+    "summary": "Anthropic released a GitHub repository containing 222 cryptography research papers, covering both theoretical and applied topics. Initial reviews indicate that many theoretical results are impractical, while applied notes include flawed public-key constructions and inefficient quantum reductions. The collection demonstrates the limits of AI-assisted theorem proving and highlights gaps between volume-driven headlines and engineering reality.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "publishedAt": "2026-12-24T12:07:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-publishes-222-cryptography-research-pape",
+      "article-b0efcfea",
+      "b0efcfea",
+      "anthropic-publishes-222-cryptography-research-pape-61e9a3",
+      "anthropic-publishes-222-cryptography-research-papers"
+    ]
+  },
+  {
     "slug": "hackers-exploit-wordpress-file-upload-plugins-flaw-ae227caa",
     "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
     "summary": "WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor.",
@@ -7538,6 +7615,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-tvos-27-3-1-update-a3d2cfbc",
+    "title": "Apple Releases tvOS 27.3.1 Update",
+    "summary": "Apple has released tvOS version 27.3.1, identified by build number 24K330, as part of its regular update cycle. The update contains unspecified bug fixes and performance improvements for the Apple TV platform, with no security vulnerabilities disclosed. Users are advised to download and install the new build to ensure device stability and maintain compatibility with the latest apps and services.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221h/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-tvos-27-3-1-update",
+      "article-a3d2cfbc",
+      "a3d2cfbc",
+      "apple-releases-tvos-27-3-1-update-2889ca"
+    ]
+  },
+  {
     "slug": "apple-releases-ipados-27-3-1-security-update-7b8764f7",
     "title": "Apple Releases iPadOS 27.3.1 Security Update",
     "summary": "Apple issued iPadOS 27.3.1 (24C101) to address multiple security issues affecting the operating system. The update includes fixes for memory corruption, privilege escalation, and other vulnerabilities identified in the latest code review, though no specific CVE identifiers are disclosed. Users should download and install the patch via the device’s Software Update feature to maintain system integrity.",
@@ -9326,99 +9421,6 @@ export const news: NewsBrief[] = [
       "2ad7b520",
       "konami-style-breach-may-expose-2-24-million-accoun-37e482",
       "konami-style-breach-may-expose-2-24-million-accounts"
-    ]
-  },
-  {
-    "slug": "hackers-hide-password-stealing-malware-in-fake-ai-965bd00d",
-    "title": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
-    "summary": "Hackers disguised password-stealing Windows malware as improved versions of popular AI coding skills, then used a stolen GitHub token to push malicious changes to 20 legitimate repositories. The campaign, tracked as TrojanPony, distributed MopsStealer through add-ons that appeared to offer useful features for coding agents.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/password-stealing-malware-fake/",
-    "publishedAt": "2026-12-21T10:30:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-hide-password-stealing-malware-in-fake-ai",
-      "article-965bd00d",
-      "965bd00d",
-      "hackers-hide-password-stealing-malware-in-fake-ai-12e566",
-      "hackers-hide-password-stealing-malware-in-fake-ai-coding-ski"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-freerdp-security-update-for-rhel7-031e231f",
-    "title": "Red Hat Issues freerdp Security Update for RHEL7",
-    "summary": "Red Hat released a freerdp security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support to address several vulnerabilities. The update carries an Important impact rating, with CVSS base scores available for each flaw, though no exploitation reports are known. Administrators should apply the patch immediately; no workarounds are provided, and the update is recommended for all affected installations.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120185",
-    "publishedAt": "2026-12-21T10:19:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-freerdp-security-update-for-rhel7",
-      "article-031e231f",
-      "031e231f",
-      "red-hat-issues-freerdp-security-update-for-rhel7-2efca1"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-samba-security-update-for-rhel10-d08d3a93",
-    "title": "Red Hat Releases Samba Security Update for RHEL10",
-    "summary": "Red Hat released a Samba security update for Red Hat Enterprise Linux 10 to fix multiple vulnerabilities. The update is rated Important, with CVSS base scores listed for each flaw, but no active exploitation has been reported. Apply the patch promptly; no workarounds are available, and the update should be deployed across all affected systems.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119886",
-    "publishedAt": "2026-12-21T10:16:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-samba-security-update-for-rhel10",
-      "article-d08d3a93",
-      "d08d3a93",
-      "red-hat-releases-samba-security-update-for-rhel10-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-thunderbird-update-for-enterprise-l-3f75f03c",
-    "title": "Red Hat Issues thunderbird Update for Enterprise Linux 9",
-    "summary": "Red Hat released a thunderbird security update for Enterprise Linux 9, addressing a vulnerability that could be exploited by attackers. The advisory indicates an Important security impact and provides CVE references, though no public exploit has been reported. Apply the thunderbird update promptly and confirm all affected packages are patched to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119883",
-    "publishedAt": "2026-12-21T10:15:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-thunderbird-update-for-enterprise-l",
-      "article-3f75f03c",
-      "3f75f03c",
-      "red-hat-issues-thunderbird-update-for-enterprise-l-2ef2bb",
-      "red-hat-issues-thunderbird-update-for-enterprise-linux-9"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-update-for-enterprise-79dfc207",
-    "title": "Red Hat Releases gstreamer1 Update for Enterprise Linux 9",
-    "summary": "Red Hat issued a gstreamer1 security update for Enterprise Linux 9, addressing a vulnerability that could be exploited by attackers. The advisory notes an Important security impact and references CVE identifiers in the documentation, but no public exploit has been disclosed. Security teams should apply the gstreamer1 update immediately and verify that all affected packages are patched to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119865",
-    "publishedAt": "2026-12-21T10:12:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-update-for-enterprise",
-      "article-79dfc207",
-      "79dfc207",
-      "red-hat-releases-gstreamer1-update-for-enterprise-2ef2bb",
-      "red-hat-releases-gstreamer1-update-for-enterprise-linux-9"
     ]
   }
 ];

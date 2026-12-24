@@ -10598,5 +10598,10 @@
   "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
   "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
   "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-  "https://ubuntu.com/security/notices/USN-9888-3"
+  "https://ubuntu.com/security/notices/USN-9888-3",
+  "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+  "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+  "https://developer.apple.com/news/releases/release-20261221h/",
+  "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
 ]
