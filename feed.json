@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "headline": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-24T14:09:37.000Z",
+    "ingestedAt": "2026-12-24T14:44:00.369Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "title": "Newsroom Tip Line Hijacked by Unknown Actors",
+    "headline": "Newsroom Tip Line Hijacked by Unknown Actors",
+    "summary": "A newsroom’s confidential tip line was hijacked by unknown actors, exposing internal communications. The attackers leveraged a misconfigured authentication mechanism, allowing them to intercept tip submissions and monitor response times, revealing operational patterns. The vendor should enforce multi-factor authentication, audit access logs, and apply the latest security patches to prevent further exploitation.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-24T14:06:20.000Z",
+    "ingestedAt": "2026-12-24T14:44:10.649Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "title": "PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks",
@@ -414,6 +447,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+    "sourceUrl": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+    "title": "F5 Acquires Zenity to Control AI Agent Intent",
+    "headline": "F5 Acquires Zenity to Control AI Agent Intent",
+    "summary": "F5 announced acquisition of Zenity to govern AI agent intent, positioning the vendor to manage AI agent permissions. The deal reflects growing industry focus on AI agent governance, as competitors acquire similar tools to control AI permissions. F5's move signals a shift toward embedding AI intent controls in network security appliances, prompting vendors to evaluate similar capabilities.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-23T22:51:14.000Z",
+    "ingestedAt": "2026-12-24T14:44:12.064Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
     "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
     "title": "AI-Powered Attacks Reveal Agent Conversations",
@@ -664,18 +713,23 @@
   {
     "id": "https://socket.dev/blog/rust-steam-chrome-extensions",
     "sourceUrl": "https://socket.dev/blog/rust-steam-chrome-extensions",
-    "title": "Chrome Extensions Steal Steam Sessions in Rust",
-    "headline": "Chrome Extensions Steal Steam Sessions in Rust",
-    "summary": "Six malicious Chrome extensions masquerade as Rust game companions, targeting Rust players to capture Steam session cookies. The extensions inject hidden scripts that harvest session tokens, enabling unauthorized trades and potential account hijacking; no public exploit code is known. Users should uninstall the extensions, revoke compromised Steam sessions, and enable two-factor authentication; security teams must monitor for suspicious trade activity.",
+    "title": "Malicious Chrome Extensions Steal Steam Sessions from Rust Players",
+    "headline": "Malicious Chrome Extensions Steal Steam Sessions from Rust Players",
+    "summary": "Six malicious Chrome extensions targeting Rust players stole Steam session cookies, enabling attackers to hijack accounts and conduct unauthorized trades. The extensions exploited Chrome’s credential storage API, silently capturing session tokens and redirecting trade approvals to attackers. Users should uninstall the extensions, revoke compromised Steam sessions, enable two-factor authentication, and security teams must monitor for suspicious activity.",
     "category": "BREACH",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Socket.dev",
     "publishedAt": "2026-12-23T18:30:17.797Z",
     "ingestedAt": "2026-12-23T20:43:41.936Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://socket.dev/blog/rust-steam-chrome-extensions",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/six-malicious-chrome-extensions/"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
@@ -8123,59 +8177,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120002",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-    "title": "AI’s Dual Impact on Cybersecurity and 2027 Risks",
-    "headline": "AI’s Dual Impact on Cybersecurity and 2027 Risks",
-    "summary": "Rik Turner, Chief Analyst at Omdia, discusses AI’s dual role as both a cybersecurity force multiplier and a threat. He highlights emerging digital sovereignty concerns and quantum computing risks that CISOs should prepare for in 2027. The analysis underscores the need for balanced AI governance and proactive risk mitigation strategies worldwide.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "publishedAt": "2026-12-21T11:05:15.000Z",
-    "ingestedAt": "2026-12-21T11:43:39.940Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120207",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120207",
-    "title": "Red Hat Releases Kernel Patch for RHEL 8.8 to Fix Multiple Vulnerabilities",
-    "headline": "Red Hat Releases Kernel Patch for RHEL 8.8 to Fix Multiple Vulnerabilities",
-    "summary": "Red Hat has issued a kernel patch for Red Enterprise Linux 8.8, addressing several critical kernel vulnerabilities that could allow privilege escalation. The update, rated Important, includes CVSS scores and CVE references for each flaw. Security teams are urged to apply the patch immediately to prevent exploitation in the affected systems.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T11:01:30.000Z",
-    "ingestedAt": "2026-12-21T14:43:11.225Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120207",
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120187"
-      }
-    ]
-  },
-  {
-    "id": "https://cybersecuritynews.com/installfix-campaign/",
-    "sourceUrl": "https://cybersecuritynews.com/installfix-campaign/",
-    "title": "InstallFix Poisoned Bing Results Steal Passwords",
-    "headline": "InstallFix Poisoned Bing Results Steal Passwords",
-    "summary": "InstallFix uses poisoned Bing results to redirect users to fake installation pages for tools like Claude Code, Codex CLI, and Gemini CLI. The fake pages replace legitimate instructions with commands that download and execute attacker-controlled scripts, enabling credential theft on Windows systems, as shown in the researchers' chain. Defenders should block malicious URLs and deploy endpoint protection to stop InstallFix.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T11:00:59.000Z",
-    "ingestedAt": "2026-12-21T14:44:43.472Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/installfix-campaign/",
     "additionalSources": []
   }
 ]
