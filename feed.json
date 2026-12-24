@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:122505",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122505",
+    "title": "Red Hat Releases OpenShift Serverless Logic 1.38.1 Update",
+    "headline": "Red Hat Releases OpenShift Serverless Logic 1.38.1 Update",
+    "summary": "Red Hat released OpenShift Serverless Logic 1.38.1 update addressing multiple security issues. The update patches vulnerabilities identified in the product, each assigned a CVSS score and CVE identifiers referenced in the advisory, ensuring improved resilience for containerized workloads. Red Hat recommends applying the update immediately to mitigate potential exploitation and maintain secure operations.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-23T23:51:25.000Z",
+    "ingestedAt": "2026-12-24T01:43:12.026Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:122505",
+    "additionalSources": []
+  },
+  {
     "id": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "sourceUrl": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "title": "Unit 42 Recaps 2026 Insights and 2027 Strategies",
@@ -93,6 +109,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://socket.dev/blog/pyxcp-compromise",
+    "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9923-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9923-1",
+    "title": "Ubuntu Addresses Multiple GNU C Library Vulnerabilities",
+    "headline": "Ubuntu Addresses Multiple GNU C Library Vulnerabilities",
+    "summary": "Ubuntu released USN-9923-1 patching three GNU C Library flaws affecting catopen, character set handling, and DNS response parsing. The CVEs, CVE-2026-146837, CVE-2026-146838, and CVE-2026-148716, enable arbitrary code execution or denial of service via crafted inputs, with CVSS scores up to 9.0. Apply the update immediately on Ubuntu 24.04 LTS, 26.04 LTS, and 26.10 to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-23T21:12:00.000Z",
+    "ingestedAt": "2026-12-24T01:43:12.026Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9923-1",
     "additionalSources": []
   },
   {
@@ -8108,38 +8140,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
-    "sourceUrl": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
-    "title": "Cybercrime 2026: Business-Scale Threats Rise",
-    "headline": "Cybercrime 2026: Business-Scale Threats Rise",
-    "summary": "In 2026, organized cybercrime grew into a business-like enterprise, scaling operations through AI, specialization, and social engineering. The trend enabled more sophisticated attacks, increasing the frequency and impact of phishing, credential stuffing, and ransomware campaigns. Defenders are advised to adopt advanced threat intelligence, automate detection, and strengthen user training to counter the evolving threat landscape.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Huntress",
-    "publishedAt": "2026-12-21T08:00:00.000Z",
-    "ingestedAt": "2026-12-21T20:44:25.932Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
-    "sourceUrl": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
-    "title": "Huntress Calls for Human Oversight of AI Agents",
-    "headline": "Huntress Calls for Human Oversight of AI Agents",
-    "summary": "Huntress highlights the lack of human oversight in AI agent deployments, stressing the need for clear limits, audit trails, and intervention points. The absence of defined governance can lead to uncontrolled AI behavior, potentially bypassing security controls and exposing organizations to unintended actions. Huntress recommends a governance test framework for organizations to establish audit trails and human intervention safeguards.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Huntress",
-    "publishedAt": "2026-12-21T08:00:00.000Z",
-    "ingestedAt": "2026-12-21T12:43:26.633Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
     "additionalSources": []
   }
 ]
