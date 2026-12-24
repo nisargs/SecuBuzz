@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "csb-bank-detects-unauthorized-transactions-after-c-9ccb28c9",
+    "title": "CSB Bank Detects Unauthorized Transactions After Cyber Incident",
+    "summary": "CSB Bank detected unauthorized transactions in customer accounts, attributing them to a suspected cyber incident that temporarily halted banking services. The breach involved credential misuse and financial fraud, with no data exfiltration reported, and investigations are ongoing to identify the attack vector. CSB Bank restored services after adding monitoring controls and notified the Bombay Stock Exchange and regulators for transparency.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
+    "publishedAt": "2026-12-24T17:33:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "csb-bank-detects-unauthorized-transactions-after-c",
+      "article-9ccb28c9",
+      "9ccb28c9",
+      "csb-bank-detects-unauthorized-transactions-after-c-56a17b",
+      "csb-bank-detects-unauthorized-transactions-after-cyber-incid"
+    ]
+  },
+  {
+    "slug": "usn-9925-1-expat-vulnerability-57e99e9a",
+    "title": "USN-9925-1: Expat vulnerability",
+    "summary": "It was discovered that Expat incorrectly shared element declaration state between a parser and its external entity subparsers. An attacker could use this issue to craft a malicious XML document that causes an out-of-bounds write, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9925-1",
+    "publishedAt": "2026-12-24T17:04:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9925-1-expat-vulnerability",
+      "article-57e99e9a",
+      "57e99e9a",
+      "usn-9925-1-expat-vulnerability-7e09ec"
+    ]
+  },
+  {
     "slug": "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-0f7030d4",
     "title": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
     "summary": "PaperCut issued a warning that threat actors are employing AI tools to craft sophisticated attacks against internet-exposed PaperCut NG/MF servers. These AI-generated multi-step attacks target known server misconfigurations and unpatched vulnerabilities, potentially enabling remote code execution or data exfiltration. PaperCut recommends applying the latest security patches, disabling unnecessary services, and monitoring logs for anomalous activity to mitigate the evolving threat.",
@@ -27,6 +64,25 @@ export const news: NewsBrief[] = [
       "0f7030d4",
       "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-438141",
       "papercut-alerts-to-ai-generated-attacks-on-ng-mf-servers"
+    ]
+  },
+  {
+    "slug": "tanium-issues-advisory-for-multiple-vulnerabilitie-4d768df4",
+    "title": "Tanium Issues Advisory for Multiple Vulnerabilities",
+    "summary": "Tanium advisory AV26-1302, issued Dec 24 2026, flags vulnerabilities in Cloud Workloads, Endpoint Configuration Toolset, Tanium Server, TanOS, Threat Response, Comply, Enforce Client Extension. Root cause undisclosed, but flaws could enable unauthorized access or remote code execution, jeopardizing data integrity and system availability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+    "publishedAt": "2026-12-24T15:29:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tanium-issues-advisory-for-multiple-vulnerabilitie",
+      "article-4d768df4",
+      "4d768df4",
+      "tanium-issues-advisory-for-multiple-vulnerabilitie-420fd5",
+      "tanium-issues-advisory-for-multiple-vulnerabilities"
     ]
   },
   {
@@ -9367,61 +9423,6 @@ export const news: NewsBrief[] = [
       "46334443",
       "wordpress-admin-accounts-persist-post-malware-remo-42244a",
       "wordpress-admin-accounts-persist-post-malware-removal"
-    ]
-  },
-  {
-    "slug": "script-converts-honeypot-events-to-attack-observat-f7568b3f",
-    "title": "Script Converts Honeypot Events to Attack Observations",
-    "summary": "Alain Jesulus describes how a single script transformed thousands of honeypot events into actionable attack observations. The script aggregates raw honeypot logs, normalizes data, and correlates events to identify patterns, enabling faster threat detection. The approach demonstrates the value of automated data processing for security analysts and can be adapted to other honeypot deployments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33644",
-    "publishedAt": "2026-12-21T12:07:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "script-converts-honeypot-events-to-attack-observat",
-      "article-f7568b3f",
-      "f7568b3f",
-      "script-converts-honeypot-events-to-attack-observat-57dd85",
-      "script-converts-honeypot-events-to-attack-observations"
-    ]
-  },
-  {
-    "slug": "meta-introduces-interests-data-sharing-feature-bd2aebec",
-    "title": "Meta Introduces 'Interests' Data Sharing Feature",
-    "summary": "Meta introduces 'Interests' connector enabling Muse to share user interests with Meta apps. This data sharing expands advertising targeting, potentially exposing Muse conversation content to Instagram and Facebook, with default on for new users and hidden controls. Users should review privacy settings and disable 'Interests' to limit data sharing; Meta provides optional toggle.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-    "publishedAt": "2026-12-21T12:02:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-introduces-interests-data-sharing-feature",
-      "article-bd2aebec",
-      "bd2aebec",
-      "meta-introduces-interests-data-sharing-feature-570f6c"
-    ]
-  },
-  {
-    "slug": "eurostar-confirms-customer-data-breach-623766f6",
-    "title": "Eurostar Confirms Customer Data Breach",
-    "summary": "Eurostar, operator of Western Europe's largest high-speed rail network, confirmed a data breach after attackers exfiltrated customer data. The breach affected an undisclosed number of customers, potentially exposing names, travel details, and contact information, though no financial theft was reported. Eurostar notified affected users and is collaborating with security teams to investigate the incident and enhance its data protection measures.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-    "publishedAt": "2026-12-21T11:38:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eurostar-confirms-customer-data-breach",
-      "article-623766f6",
-      "623766f6",
-      "eurostar-confirms-customer-data-breach-7b9997"
     ]
   }
 ];
