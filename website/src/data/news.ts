@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "40-hugging-face-repos-exploited-for-ai-attacks-dd63fbd5",
+    "title": "40+ Hugging Face Repos Exploited for AI Attacks",
+    "summary": "Researchers identified over 40 Hugging Face repositories used to craft attacks against AI model infrastructure. The malicious repos contain pickle payloads, crafted model files, malformed SafeTensors objects, and probing scripts designed to exploit serialization and model loading weaknesses. Security teams should audit model repositories, enforce strict input validation, and monitor for anomalous model loading activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "publishedAt": "2026-12-24T09:24:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "40-hugging-face-repos-exploited-for-ai-attacks",
+      "article-dd63fbd5",
+      "dd63fbd5",
+      "40-hugging-face-repos-exploited-for-ai-attacks-2e1565"
+    ]
+  },
+  {
+    "slug": "malwarebytes-secures-level-1-certification-across-0e1bb0d5",
+    "title": "Malwarebytes Secures Level 1 Certification Across All Effitas Tests",
+    "summary": "Malwarebytes Premium Security achieved Level 1 certification in all six MRG Effitas consumer security assessments for 2026. The tests evaluate protection against malware, ransomware, phishing, and zero-day exploits, indicating the product’s robust threat detection and response capabilities. Organizations can adopt Malwarebytes Premium to strengthen endpoint security and meet compliance requirements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+    "publishedAt": "2026-12-24T09:06:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-secures-level-1-certification-across",
+      "article-0e1bb0d5",
+      "0e1bb0d5",
+      "malwarebytes-secures-level-1-certification-across-3f8f14",
+      "malwarebytes-secures-level-1-certification-across-all-effita"
+    ]
+  },
+  {
+    "slug": "palo-alto-to-acquire-terra-security-for-500m-8a01b9df",
+    "title": "Palo Alto to Acquire Terra Security for $500M",
+    "summary": "Palo Alto Networks announced a $500 million acquisition of Terra Security, a firm specializing in AI-powered penetration testing and red teaming. The deal will integrate Terra’s advanced threat simulation tools into Palo Alto’s Cortex platform, expanding automated security testing capabilities. Security teams should evaluate the new integrated features for enhanced testing workflows and update their security posture accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "publishedAt": "2026-12-24T08:59:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-to-acquire-terra-security-for-500m",
+      "article-8a01b9df",
+      "8a01b9df",
+      "palo-alto-to-acquire-terra-security-for-500m-67014d"
+    ]
+  },
+  {
     "slug": "enterprise-vpn-rankings-for-2027-e628dc4d",
     "title": "Enterprise VPN Rankings for 2027",
     "summary": "The article ranks ten enterprise VPN solutions for 2027, evaluating performance, policy enforcement, and auditability across thousands of users. It stresses the shift from standalone tunnels to integrated zero-trust and SASE architectures, requiring centralized control and secure remote access. Security teams should assess vendors for scalability, compliance, and compatibility with emerging zero-trust frameworks.",
@@ -196,6 +251,25 @@ export const news: NewsBrief[] = [
       "33f528a7",
       "openshift-serverless-logic-1-39-1-receives-importa-2efd98",
       "openshift-serverless-logic-1-39-1-receives-important-securit"
+    ]
+  },
+  {
+    "slug": "spacex-enforces-speed-limit-on-ukrainian-drone-int-b2c24099",
+    "title": "SpaceX Enforces Speed Limit on Ukrainian Drone Internet",
+    "summary": "SpaceX imposed a speed limit on satellite internet links to fast-moving Ukrainian military drones in October. The throttling reduces bandwidth for drones exceeding a threshold, disabling real-time data transmission and limiting operational effectiveness. The action followed U.S. guidance; operators should monitor link performance and adjust mission parameters accordingly, in real time.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "spacex-enforces-speed-limit-on-ukrainian-drone-int",
+      "article-b2c24099",
+      "b2c24099",
+      "spacex-enforces-speed-limit-on-ukrainian-drone-int-2e2ad4",
+      "spacex-enforces-speed-limit-on-ukrainian-drone-internet"
     ]
   },
   {
@@ -1321,6 +1395,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "msp-incident-response-playbook-in-practice-76b8fe54",
+    "title": "MSP Incident Response Playbook in Practice",
+    "summary": "The article outlines how managed service providers should activate their incident response plans during real incidents. It details step-by-step actions, communication protocols, and post-incident analysis to reduce downtime and data loss. Security teams should review the playbook regularly, test scenarios, and update procedures to align with evolving threats and ensure compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+    "publishedAt": "2026-12-23T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "msp-incident-response-playbook-in-practice",
+      "article-76b8fe54",
+      "76b8fe54",
+      "msp-incident-response-playbook-in-practice-69b82a"
+    ]
+  },
+  {
     "slug": "itch-io-data-breach-exposes-early-user-accounts-acb551c4",
     "title": "itch.io Data Breach Exposes Early User Accounts",
     "summary": "The indie game marketplace itch.io confirmed a data breach that exposed account information for users registered before April 2015. Hackers accessed the older server hosting the site’s source code, compromising credentials and potentially enabling further exploitation of the platform. itch.io has notified affected users and is investigating the incident; affected accounts should reset passwords and monitor for suspicious activity.",
@@ -1928,22 +2020,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "trellix-confirms-0-day-exploitation-of-hx-applianc-2822d292",
-    "title": "Trellix Confirms 0-Day Exploitation of HX Appliances",
-    "summary": "Trellix confirmed attackers exploited a zero-day flaw in its HX security appliances, enabling remote takeover of internet-facing devices without authentication. The vulnerability allowed unauthenticated remote code execution, granting full control, and was actively leveraged by a few customers before a patch. Trellix issued an emergency patch on December 5, 2026; teams should apply it immediately and verify appliance integrity.",
+    "slug": "trellix-hx-appliances-hit-by-zero-day-remote-code-64abe3e2",
+    "title": "Trellix HX Appliances Hit by Zero-Day Remote Code Execution Exploit",
+    "summary": "Trellix HX security appliances were targeted by attackers exploiting a zero-day remote-code-execution flaw, allowing unauthenticated takeover of internet-facing devices. The vulnerability, rated CVSS 10.0, enabled full control over protected data and was actively leveraged by several customers before a patch. Trellix issued an emergency patch on December 5, 2026; security teams must apply it immediately and verify appliance integrity.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
     "publishedAt": "2026-12-23T08:06:30.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+      }
+    ],
     "aliases": [
-      "trellix-confirms-0-day-exploitation-of-hx-applianc",
-      "article-2822d292",
-      "2822d292",
-      "trellix-confirms-0-day-exploitation-of-hx-applianc-1c96f1",
-      "trellix-confirms-0-day-exploitation-of-hx-appliances"
+      "trellix-hx-appliances-hit-by-zero-day-remote-code",
+      "article-64abe3e2",
+      "64abe3e2",
+      "trellix-hx-appliances-hit-by-zero-day-remote-code-1c96f1",
+      "trellix-hx-appliances-hit-by-zero-day-remote-code-execution-"
     ]
   },
   {
@@ -9302,103 +9399,6 @@ export const news: NewsBrief[] = [
       "article-3ea8315d",
       "3ea8315d",
       "900-000-ai-skills-reviewed-3-000-malicious-406e09"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-microshift-4-20-50-security-updat-113ab33a",
-    "title": "Red Hat Releases MicroShift 4.20.50 Security Update",
-    "summary": "Red Hat released a security update for its MicroShift 4.20.50 build, addressing multiple vulnerabilities that could allow privilege escalation or code execution. The update carries an Important impact rating, with CVSS base scores available for each CVE referenced in the advisory’s links.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114143",
-    "publishedAt": "2026-12-21T09:58:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-microshift-4-20-50-security-updat",
-      "article-113ab33a",
-      "113ab33a",
-      "red-hat-releases-microshift-4-20-50-security-updat-2ef05b",
-      "red-hat-releases-microshift-4-20-50-security-update"
-    ]
-  },
-  {
-    "slug": "guitar-center-exposes-4-4-million-payment-cards-42b47ef5",
-    "title": "Guitar Center Exposes 4.4 Million Payment Cards",
-    "summary": "A data breach at Guitar Center exposed payment card information of approximately 4.4 million customers. The incident involved unauthorized disclosure of cardholder data, potentially enabling fraud and identity theft; no specific vulnerability was cited, but the breach compromised sensitive financial records. Guitar Center notified Oregon regulators and is investigating; affected customers should monitor accounts, replacement, and review statements for fraud.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-    "publishedAt": "2026-12-21T09:50:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "guitar-center-exposes-4-4-million-payment-cards",
-      "article-42b47ef5",
-      "42b47ef5",
-      "guitar-center-exposes-4-4-million-payment-cards-7028cd"
-    ]
-  },
-  {
-    "slug": "npm-packages-deliver-crybound-rat-via-svg-logo-8d5569c3",
-    "title": "npm Packages Deliver CryBound RAT via SVG Logo",
-    "summary": "A malicious npm campaign embedded a CryBound RAT installer inside an SVG logo, targeting Windows users. The RAT harvests browser passwords, Discord credentials, and cryptocurrency wallet information, and the campaign is tracked as CryRaster. Security teams should audit npm packages, remove the malicious artifacts, and enforce strict package signing policies.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/crybound-rat/",
-    "publishedAt": "2026-12-21T09:10:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "npm-packages-deliver-crybound-rat-via-svg-logo",
-      "article-8d5569c3",
-      "8d5569c3",
-      "npm-packages-deliver-crybound-rat-via-svg-logo-54360b"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-microshift-4-18-64-security-updat-1b4f984d",
-    "title": "Red Hat Releases MicroShift 4.18.64 Security Update",
-    "summary": "Red Hat issued a security update for its MicroShift 4.18.64 build, addressing multiple vulnerabilities in the container orchestration platform. Each vulnerability has an associated CVSS base score, and the product security team rated the overall impact as Important. Administrators should apply the updated MicroShift image or package immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:116865",
-    "publishedAt": "2026-12-21T09:00:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-microshift-4-18-64-security-updat",
-      "article-1b4f984d",
-      "1b4f984d",
-      "red-hat-releases-microshift-4-18-64-security-updat-2ef15e",
-      "red-hat-releases-microshift-4-18-64-security-update"
-    ]
-  },
-  {
-    "slug": "samba-security-update-issued-for-rhel-8-4-8e74d6f8",
-    "title": "Samba Security Update Issued for RHEL 8.4",
-    "summary": "Samba on Red Hat Enterprise Linux 8.4 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121280 immediately to mitigate risks today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119885",
-    "publishedAt": "2026-12-21T08:56:26.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121280"
-      }
-    ],
-    "aliases": [
-      "samba-security-update-issued-for-rhel-8-4",
-      "article-8e74d6f8",
-      "8e74d6f8",
-      "samba-security-update-issued-for-rhel-8-4-2ef2bb"
     ]
   }
 ];
