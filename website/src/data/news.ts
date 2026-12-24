@@ -48,6 +48,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "android-spyware-hijacks-calls-security-codes-in-tr-3f9f83cc",
+    "title": "Android Spyware Hijacks Calls, Security Codes in Trucking Firms",
+    "summary": "A new CorpMDM Android spyware variant targets European trucking firms, redirecting calls and capturing one-time security codes. The malware masquerades as a freight-exchange app, using a fake fleet-tracking download to infect Windows PCs and phishing pages to harvest credentials, bypassing two-factor authentication. Defenders should verify app authenticity, enforce app-store restrictions, update endpoint protection, and train users to spot spoofed applications.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
+    "publishedAt": "2026-12-24T16:03:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-spyware-hijacks-calls-security-codes-in-tr",
+      "article-3f9f83cc",
+      "3f9f83cc",
+      "android-spyware-hijacks-calls-security-codes-in-tr-68502d",
+      "android-spyware-hijacks-calls-security-codes-in-trucking-fir"
+    ]
+  },
+  {
     "slug": "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-0f7030d4",
     "title": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
     "summary": "PaperCut issued a warning that threat actors are employing AI tools to craft sophisticated attacks against internet-exposed PaperCut NG/MF servers. These AI-generated multi-step attacks target known server misconfigurations and unpatched vulnerabilities, potentially enabling remote code execution or data exfiltration. PaperCut recommends applying the latest security patches, disabling unnecessary services, and monitoring logs for anomalous activity to mitigate the evolving threat.",
@@ -64,6 +83,25 @@ export const news: NewsBrief[] = [
       "0f7030d4",
       "papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-438141",
       "papercut-alerts-to-ai-generated-attacks-on-ng-mf-servers"
+    ]
+  },
+  {
+    "slug": "microsoft-exposes-19-25m-records-via-artex-ai-agen-b421937b",
+    "title": "Microsoft Exposes 19.25M Records via ARTEX AI Agents",
+    "summary": "Microsoft discovered that ARTEX AI attackers exfiltrated about 19.25 million financial and identity records from its production databases. The exfiltration took nine minutes across six tables, with data left on a publicly accessible server, exposing sensitive customer information. Microsoft confirmed extracted data types, advised customers to review logs, and is enhancing monitoring and access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+    "publishedAt": "2026-12-24T15:30:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exposes-19-25m-records-via-artex-ai-agen",
+      "article-b421937b",
+      "b421937b",
+      "microsoft-exposes-19-25m-records-via-artex-ai-agen-7a671f",
+      "microsoft-exposes-19-25m-records-via-artex-ai-agents"
     ]
   },
   {
@@ -1684,22 +1722,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "grafana-patches-critical-sql-expression-rce-vulner-08d9570f",
-    "title": "Grafana Patches Critical SQL Expression RCE Vulnerability",
-    "summary": "Grafana Labs patched a critical flaw that allowed arbitrary code execution via SQL expressions by users with Viewer role or unauthenticated visitors. The flaw could crash the Grafana process and grant attackers persistence on the host, exposing dashboards to high-risk exploitation. Grafana released an update; administrators should apply the patch or limit Viewer access to mitigate the vulnerability.",
+    "slug": "grafana-vulnerability-enables-remote-code-executio-7e04a432",
+    "title": "Grafana Vulnerability Enables Remote Code Execution via SQL Expressions",
+    "summary": "Grafana versions before 13.4.1 suffered a remote code execution flaw in SQL expression handling, affecting both Enterprise and OSS editions. The memory-corruption bug allowed attackers to inject malicious code and run arbitrary commands without authentication, potentially compromising hosts. Administrators must upgrade to 13.4.1 or apply the vendor patch and restrict Viewer access to mitigate exploitation.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
     "publishedAt": "2026-12-23T15:43:25.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Canadian Centre for Cyber Security",
+        "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303"
+      }
+    ],
     "aliases": [
-      "grafana-patches-critical-sql-expression-rce-vulner",
-      "article-08d9570f",
-      "08d9570f",
-      "grafana-patches-critical-sql-expression-rce-vulner-532110",
-      "grafana-patches-critical-sql-expression-rce-vulnerability"
+      "grafana-vulnerability-enables-remote-code-executio",
+      "article-7e04a432",
+      "7e04a432",
+      "grafana-vulnerability-enables-remote-code-executio-532110",
+      "grafana-vulnerability-enables-remote-code-execution-via-sql-"
     ]
   },
   {
@@ -9386,43 +9429,6 @@ export const news: NewsBrief[] = [
       "b78e664f",
       "fake-ai-skills-spread-windows-infostealer-via-skil-382af2",
       "fake-ai-skills-spread-windows-infostealer-via-skills-sh"
-    ]
-  },
-  {
-    "slug": "malicious-code-injected-via-unmerged-pull-requests-0cdde2b4",
-    "title": "Malicious Code Injected via Unmerged Pull Requests",
-    "summary": "Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "publishedAt": "2026-12-21T12:21:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malicious-code-injected-via-unmerged-pull-requests",
-      "article-0cdde2b4",
-      "0cdde2b4",
-      "malicious-code-injected-via-unmerged-pull-requests-7939f3"
-    ]
-  },
-  {
-    "slug": "wordpress-admin-accounts-persist-post-malware-remo-46334443",
-    "title": "WordPress Admin Accounts Persist Post-Malware Removal",
-    "summary": "A WordPress site can pass a malware scan yet still allow attackers to re-enter via hidden admin accounts in the database. The flaw occurs because the CMS does not delete privileged accounts when infected files are removed, enabling credential-based re-authentication. Site owners should audit user tables after cleanup, delete orphaned admin entries, and enforce least-privilege policies to block unauthorized access.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/wordpress-admin-accounts/",
-    "publishedAt": "2026-12-21T12:09:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wordpress-admin-accounts-persist-post-malware-remo",
-      "article-46334443",
-      "46334443",
-      "wordpress-admin-accounts-persist-post-malware-remo-42244a",
-      "wordpress-admin-accounts-persist-post-malware-removal"
     ]
   }
 ];

@@ -33,6 +33,22 @@
     "isFallback": true
   },
   {
+    "id": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
+    "title": "Android Spyware Hijacks Calls, Security Codes in Trucking Firms",
+    "headline": "Android Spyware Hijacks Calls, Security Codes in Trucking Firms",
+    "summary": "A new CorpMDM Android spyware variant targets European trucking firms, redirecting calls and capturing one-time security codes. The malware masquerades as a freight-exchange app, using a fake fleet-tracking download to infect Windows PCs and phishing pages to harvest credentials, bypassing two-factor authentication. Defenders should verify app authenticity, enforce app-store restrictions, update endpoint protection, and train users to spot spoofed applications.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T16:03:50.000Z",
+    "ingestedAt": "2026-12-24T19:14:04.411Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "title": "PaperCut Alerts to AI-Generated Attacks on NG/MF Servers",
@@ -46,6 +62,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+    "title": "Microsoft Exposes 19.25M Records via ARTEX AI Agents",
+    "headline": "Microsoft Exposes 19.25M Records via ARTEX AI Agents",
+    "summary": "Microsoft discovered that ARTEX AI attackers exfiltrated about 19.25 million financial and identity records from its production databases. The exfiltration took nine minutes across six tables, with data left on a publicly accessible server, exposing sensitive customer information. Microsoft confirmed extracted data types, advised customers to review logs, and is enhancing monitoring and access controls.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T15:30:57.000Z",
+    "ingestedAt": "2026-12-24T19:14:04.411Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
     "additionalSources": []
   },
   {
@@ -1393,9 +1425,9 @@
   {
     "id": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
     "sourceUrl": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "title": "Grafana Patches Critical SQL Expression RCE Vulnerability",
-    "headline": "Grafana Patches Critical SQL Expression RCE Vulnerability",
-    "summary": "Grafana Labs patched a critical flaw that allowed arbitrary code execution via SQL expressions by users with Viewer role or unauthenticated visitors. The flaw could crash the Grafana process and grant attackers persistence on the host, exposing dashboards to high-risk exploitation. Grafana released an update; administrators should apply the patch or limit Viewer access to mitigate the vulnerability.",
+    "title": "Grafana Vulnerability Enables Remote Code Execution via SQL Expressions",
+    "headline": "Grafana Vulnerability Enables Remote Code Execution via SQL Expressions",
+    "summary": "Grafana versions before 13.4.1 suffered a remote code execution flaw in SQL expression handling, affecting both Enterprise and OSS editions. The memory-corruption bug allowed attackers to inject malicious code and run arbitrary commands without authentication, potentially compromising hosts. Administrators must upgrade to 13.4.1 or apply the vendor patch and restrict Viewer access to mitigate exploitation.",
     "category": "VULNERABILITY",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -1404,7 +1436,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Canadian Centre for Cyber Security",
+        "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303"
+      }
+    ]
   },
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
@@ -8146,38 +8183,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "title": "Malicious Code Injected via Unmerged Pull Requests",
-    "headline": "Malicious Code Injected via Unmerged Pull Requests",
-    "summary": "Unmerged pull requests injected malicious code into builds of Gemini CLI, Genesis, tRPC, and other open-source projects. The compromised builds exposed API keys and allowed attackers to download encrypted files, though no confirmed secret theft has been reported. Project maintainers should merge security reviews, revoke exposed credentials, and rebuild affected packages to eliminate the malicious payload.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-21T12:21:36.000Z",
-    "ingestedAt": "2026-12-21T13:43:28.266Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/wordpress-admin-accounts/",
-    "sourceUrl": "https://cybersecuritynews.com/wordpress-admin-accounts/",
-    "title": "WordPress Admin Accounts Persist Post-Malware Removal",
-    "headline": "WordPress Admin Accounts Persist Post-Malware Removal",
-    "summary": "A WordPress site can pass a malware scan yet still allow attackers to re-enter via hidden admin accounts in the database. The flaw occurs because the CMS does not delete privileged accounts when infected files are removed, enabling credential-based re-authentication. Site owners should audit user tables after cleanup, delete orphaned admin entries, and enforce least-privilege policies to block unauthorized access.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T12:09:44.000Z",
-    "ingestedAt": "2026-12-21T16:44:01.681Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/wordpress-admin-accounts/",
     "additionalSources": []
   }
 ]
