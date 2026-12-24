@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+    "sourceUrl": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+    "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+    "headline": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+    "summary": "WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T09:52:07.000Z",
+    "ingestedAt": "2026-12-24T10:43:54.529Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
+    "sourceUrl": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
+    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+    "headline": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+    "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. The flaw is tracked as CVE-2026-126983.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-24T09:26:42.000Z",
+    "ingestedAt": "2026-12-24T10:43:54.530Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-126983"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
     "sourceUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
     "title": "40+ Hugging Face Repos Exploited for AI Attacks",
@@ -34,9 +70,9 @@
   {
     "id": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
     "sourceUrl": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-    "title": "Palo Alto to Acquire Terra Security for $500M",
-    "headline": "Palo Alto to Acquire Terra Security for $500M",
-    "summary": "Palo Alto Networks announced a $500 million acquisition of Terra Security, a firm specializing in AI-powered penetration testing and red teaming. The deal will integrate Terra’s advanced threat simulation tools into Palo Alto’s Cortex platform, expanding automated security testing capabilities. Security teams should evaluate the new integrated features for enhanced testing workflows and update their security posture accordingly.",
+    "title": "Palo Alto Networks Acquires Terra Security for AI-Driven Penetration Testing",
+    "headline": "Palo Alto Networks Acquires Terra Security for AI-Driven Penetration Testing",
+    "summary": "Palo Alto Networks announced the acquisition of Terra Security, a firm specializing in AI-powered penetration testing. The $500 million deal will integrate Terra’s threat simulation tools into Palo Alto’s Cortex platform, expanding automated security testing. The deal will close in fiscal Q3 2027, pending approval, and lets Terra customers keep using its tech in a unified platform.",
     "category": "GENERAL",
     "severity": "LOW",
     "source": "SecurityWeek",
@@ -45,7 +81,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
@@ -466,18 +507,26 @@
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
-    "title": "MongoDB Ops Manager CVE-2026-155101 Vulnerability Disclosed",
-    "headline": "MongoDB Ops Manager CVE-2026-155101 Vulnerability Disclosed",
-    "summary": "MongoDB issued advisory AV26-1301, revealing CVE-2026-155101, a flaw affecting Ops Manager versions up to 8.0.29 and 9.0.3. The vulnerability permits unauthorized access to administrative interfaces, potentially allowing attackers to modify configuration or retrieve sensitive data. MongoDB recommends applying the latest patch or upgrading to supported releases to mitigate the risk.",
+    "title": "MongoDB Ops Manager CVE-2026-155101 Vulnerability Allows Admin Password Reset",
+    "headline": "MongoDB Ops Manager CVE-2026-155101 Vulnerability Allows Admin Password Reset",
+    "summary": "MongoDB's Ops Manager suffered a critical vulnerability (CVE-2026-155101) that permits attackers to reset the Global Owner account password and gain full administrative control. The flaw affects Ops Manager versions up to 8.0.29 and 9.0.3, enabling unauthorized access to administrative interfaces and potential data exfiltration. MongoDB recommends applying the latest patch or upgrading to supported releases to mitigate the risk.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
     "publishedAt": "2026-12-23T19:33:12.000Z",
     "ingestedAt": "2026-12-23T20:43:33.062Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-155101"
+    ]
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -8123,38 +8172,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120186",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/10-leading-open-source-firewall-solutions-for-2027-power-rankings/",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-open-source-firewall-solutions-for-2027-power-rankings/",
-    "title": "Open-Source Firewall Rankings for 2027 Highlight Transparency",
-    "headline": "Open-Source Firewall Rankings for 2027 Highlight Transparency",
-    "summary": "The article ranks ten open-source firewall solutions projected for 2027, emphasizing transparency and control over cost. It notes that users can audit source code, modify packet handling logic, and deploy on chosen hardware, thereby avoiding vendor lock-in and ensuring compliance with internal security policies.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T10:04:33.000Z",
-    "ingestedAt": "2026-12-21T11:43:36.922Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/10-leading-open-source-firewall-solutions-for-2027-power-rankings/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
-    "title": "900,000 AI Skills Reviewed; 3,000 Malicious",
-    "headline": "900,000 AI Skills Reviewed; 3,000 Malicious",
-    "summary": "A study examined 900,000 AI skill modules, identifying 3,000 that contain malicious code designed to compromise systems. The malicious skills exploit common integration points, such as voice assistants and smart home devices, enabling unauthorized data exfiltration and remote execution. Security teams should vet AI skills before deployment, enforce strict code reviews, and monitor for anomalous behavior to mitigate exploitation.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "publishedAt": "2026-12-21T10:00:00.000Z",
-    "ingestedAt": "2026-12-22T05:44:17.634Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
     "additionalSources": []
   }
 ]
