@@ -30,24 +30,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-warns-of-unpatched-windows-11-smb-flaw-l-2d32ff9b",
-    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
-    "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. The flaw is tracked as CVE-2026-126983.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
+    "slug": "microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-20-5040f543",
+    "title": "Microsoft Warns of Unpatched SMB 3.1.1 Flaw (CVE-2026-126983) Allowing Unauthorized File Access",
+    "summary": "Microsoft disclosed a critical SMB 3.1.1 flaw (CVE-2026-126983) that lets unauthenticated attackers read, modify, or delete shared files on Windows 11. The flaw stems from a missing authentication check, enabling attackers to forge SMB traffic accepted by the OS. Microsoft issued mitigations and urged customers to apply the pending patch before the official update is released.",
+    "category": "CVE",
+    "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
     "publishedAt": "2026-12-24T09:26:42.000Z",
     "cves": [
       "CVE-2026-126983"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      }
+    ],
     "aliases": [
-      "microsoft-warns-of-unpatched-windows-11-smb-flaw-l",
-      "article-2d32ff9b",
-      "2d32ff9b",
-      "microsoft-warns-of-unpatched-windows-11-smb-flaw-l-7915e8",
-      "microsoft-warns-of-unpatched-windows-11-smb-flaw-letting-att"
+      "microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-20",
+      "article-5040f543",
+      "5040f543",
+      "microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-20-7915e8",
+      "microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-2026-126983-"
     ]
   },
   {
@@ -278,6 +283,26 @@ export const news: NewsBrief[] = [
       "article-095023db",
       "095023db",
       "xerox-shares-surge-136-amid-ai-cyberattack-fears-122c83"
+    ]
+  },
+  {
+    "slug": "php-regression-crashes-soap-extension-c9b83fb4",
+    "title": "PHP Regression Crashes SOAP Extension",
+    "summary": "Ubuntu Security Notices identified a regression in PHP that crashes the SOAP extension when loading WSDL files, caused by a missing hashtable initialization in the backported CVE-2026-151056 fix. The flaw permits attackers to trigger a denial-of-service by repeatedly loading malformed WSDLs, exploiting the incomplete initialization that bypasses error handling. USN-9888-3 patches the regression; install latest PHP.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-3",
+    "publishedAt": "2026-12-24T02:19:47.000Z",
+    "cves": [
+      "CVE-2026-151056"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "php-regression-crashes-soap-extension",
+      "article-c9b83fb4",
+      "c9b83fb4",
+      "php-regression-crashes-soap-extension-7e153e"
     ]
   },
   {
@@ -9394,25 +9419,6 @@ export const news: NewsBrief[] = [
       "79dfc207",
       "red-hat-releases-gstreamer1-update-for-enterprise-2ef2bb",
       "red-hat-releases-gstreamer1-update-for-enterprise-linux-9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-security-update-for-rhel-ee7e940f",
-    "title": "Red Hat Issues Kernel-rt Security Update for RHEL 8",
-    "summary": "Red Hat released a kernel-rt update for RHEL 8 addressing security issues. The update fixes multiple kernel-rt bugs that could allow privilege escalation or denial of service, including race conditions in the real-time scheduler, with CVSS scores indicated in the advisory. Users should apply the RHSA-2026:120186 update immediately to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120186",
-    "publishedAt": "2026-12-21T10:08:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-security-update-for-rhel",
-      "article-ee7e940f",
-      "ee7e940f",
-      "red-hat-issues-kernel-rt-security-update-for-rhel-2efca1",
-      "red-hat-issues-kernel-rt-security-update-for-rhel-8"
     ]
   }
 ];

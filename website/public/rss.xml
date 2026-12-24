@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:47:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:40:53 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</title>
@@ -17,13 +17,13 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files</title>
-      <link>https://secubuzz.com/news/microsoft-warns-of-unpatched-windows-11-smb-flaw-l-2d32ff9b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-of-unpatched-windows-11-smb-flaw-l-2d32ff9b</guid>
-      <description><![CDATA[Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. The flaw is tracked as CVE-2026-126983.]]></description>
+      <title>Microsoft Warns of Unpatched SMB 3.1.1 Flaw (CVE-2026-126983) Allowing Unauthorized File Access</title>
+      <link>https://secubuzz.com/news/microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-20-5040f543</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-20-5040f543</guid>
+      <description><![CDATA[Microsoft disclosed a critical SMB 3.1.1 flaw (CVE-2026-126983) that lets unauthenticated attackers read, modify, or delete shared files on Windows 11. The flaw stems from a missing authentication check, enabling attackers to forge SMB traffic accepted by the OS. Microsoft issued mitigations and urged customers to apply the pending patch before the official update is released.]]></description>
       <pubDate>Thu, 24 Dec 2026 09:26:42 GMT</pubDate>
       <source url="https://cybersecuritynews.com/windows-11-smb-security-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
+      <category>CVE</category>
     </item>
     <item>
       <title>40+ Hugging Face Repos Exploited for AI Attacks</title>
@@ -132,6 +132,15 @@
       <pubDate>Thu, 24 Dec 2026 03:45:33 GMT</pubDate>
       <source url="https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>PHP Regression Crashes SOAP Extension</title>
+      <link>https://secubuzz.com/news/php-regression-crashes-soap-extension-c9b83fb4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/php-regression-crashes-soap-extension-c9b83fb4</guid>
+      <description><![CDATA[Ubuntu Security Notices identified a regression in PHP that crashes the SOAP extension when loading WSDL files, caused by a missing hashtable initialization in the backported CVE-2026-151056 fix. The flaw permits attackers to trigger a denial-of-service by repeatedly loading malformed WSDLs, exploiting the incomplete initialization that bypasses error handling. USN-9888-3 patches the regression; install latest PHP.]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:19:47 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9888-3">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>OpenShift Serverless Logic 1.39.1 Receives Important Security Update</title>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 16:11:09 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9912-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases kpatch-patch-4_18_0-553_109_1 Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-c46e2d76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kpatch-patch-4-18-0-553-109-1-upd-c46e2d76</guid>
-      <description><![CDATA[Red Hat published a security update for the kpatch-patch-4_18_0-553_109_1 kernel patch on RHEL 8, covering several critical vulnerabilities. The update is rated Important, with CVSS scores linked to CVE references, suggesting potential remote code execution or privilege escalation. Systems should install the patch promptly to mitigate the identified risks.]]></description>
-      <pubDate>Wed, 23 Dec 2026 16:10:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122204">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

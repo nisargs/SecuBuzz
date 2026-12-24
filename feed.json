@@ -19,11 +19,11 @@
   {
     "id": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
     "sourceUrl": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
-    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
-    "headline": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
-    "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. The flaw is tracked as CVE-2026-126983.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
+    "title": "Microsoft Warns of Unpatched SMB 3.1.1 Flaw (CVE-2026-126983) Allowing Unauthorized File Access",
+    "headline": "Microsoft Warns of Unpatched SMB 3.1.1 Flaw (CVE-2026-126983) Allowing Unauthorized File Access",
+    "summary": "Microsoft disclosed a critical SMB 3.1.1 flaw (CVE-2026-126983) that lets unauthenticated attackers read, modify, or delete shared files on Windows 11. The flaw stems from a missing authentication check, enabling attackers to forge SMB traffic accepted by the OS. Microsoft issued mitigations and urged customers to apply the pending patch before the official update is released.",
+    "category": "CVE",
+    "severity": "HIGH",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-24T09:26:42.000Z",
     "ingestedAt": "2026-12-24T10:43:54.530Z",
@@ -32,7 +32,12 @@
     "cves": [
       "CVE-2026-126983"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -230,6 +235,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9888-3",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-3",
+    "title": "PHP Regression Crashes SOAP Extension",
+    "headline": "PHP Regression Crashes SOAP Extension",
+    "summary": "Ubuntu Security Notices identified a regression in PHP that crashes the SOAP extension when loading WSDL files, caused by a missing hashtable initialization in the backported CVE-2026-151056 fix. The flaw permits attackers to trigger a denial-of-service by repeatedly loading malformed WSDLs, exploiting the incomplete initialization that bypasses error handling. USN-9888-3 patches the regression; install latest PHP.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-24T02:19:47.000Z",
+    "ingestedAt": "2026-12-24T11:39:12.904Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9888-3",
     "additionalSources": []
   },
   {
@@ -8156,22 +8177,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:119865",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120186",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120186",
-    "title": "Red Hat Issues Kernel-rt Security Update for RHEL 8",
-    "headline": "Red Hat Issues Kernel-rt Security Update for RHEL 8",
-    "summary": "Red Hat released a kernel-rt update for RHEL 8 addressing security issues. The update fixes multiple kernel-rt bugs that could allow privilege escalation or denial of service, including race conditions in the real-time scheduler, with CVSS scores indicated in the advisory. Users should apply the RHSA-2026:120186 update immediately to mitigate the vulnerabilities.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T10:08:01.000Z",
-    "ingestedAt": "2026-12-21T14:44:43.472Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120186",
     "additionalSources": []
   }
 ]
