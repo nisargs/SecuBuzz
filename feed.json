@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+    "sourceUrl": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+    "title": "SentinelOne Reviews 2026 Cybersecurity Highlights",
+    "headline": "SentinelOne Reviews 2026 Cybersecurity Highlights",
+    "summary": "SentinelOne released a retrospective of the most impactful cybersecurity events of 2026, labeling them as the best, worst, and ugliest. The review covers a range of incidents, from data breaches to ransomware campaigns, highlighting trends and lessons for security professionals. The article serves as a yearly industry recap, offering context for emerging threats and defensive priorities.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "publishedAt": "2026-12-25T14:00:00.000Z",
+    "ingestedAt": "2026-12-25T14:43:10.976Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+    "sourceUrl": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+    "title": "KFC Japan Breach Exposes Customer Data and PINs",
+    "headline": "KFC Japan Breach Exposes Customer Data and PINs",
+    "summary": "A breach exposed stolen customer details and prepaid KFC Card PINs after unauthorized access to a cloud analytics service run by an external vendor. Up to 17.45 million KFC app members were affected, exposing personal data and payment credentials. KFC Japan is reviewing the data and has not yet released a patch; teams should monitor for reuse and enforce MFA.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-25T12:45:18.000Z",
+    "ingestedAt": "2026-12-25T14:43:10.974Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
     "sourceUrl": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
     "title": "RSA Research, Polish Energy Hack, SMB Flaw Reported",
@@ -8134,58 +8166,5 @@
     "isFutureSkew": false,
     "url": "https://blog.cloudflare.com/global-rate-limiting/",
     "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9888-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-1",
-    "title": "USN-9888-1: PHP vulnerabilities",
-    "headline": "USN-9888-1: PHP vulnerabilities",
-    "summary": "An attacker could possibly use this issue to exhaust disk space, resulting in a denial of service. (CVE-2024-8928) It was discovered that PHP incorrectly handled multibyte characters when escaping shell command arguments. An attacker could possibly use this issue to conduct a cross-site scripting attack. (CVE-2026-150387) It was discovered that PHP incorrectly handled aborted included scripts when running as an Apache module.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-21T13:49:55.000Z",
-    "ingestedAt": "2026-12-21T15:46:11.238Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2024-8928",
-      "CVE-2026-150387",
-      "CVE-2026-128988",
-      "CVE-2026-150630",
-      "CVE-2026-150690",
-      "CVE-2026-150691",
-      "CVE-2026-150728",
-      "CVE-2026-150739",
-      "CVE-2026-151055",
-      "CVE-2026-151056",
-      "CVE-2026-151070",
-      "CVE-2026-151083",
-      "CVE-2026-151112",
-      "CVE-2026-151113"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "title": "Quest Diagnostics Breach Exposes 2.45 Million Records",
-    "headline": "Quest Diagnostics Breach Exposes 2.45 Million Records",
-    "summary": "Quest Diagnostics suffered a data breach that exposed personal identifiers and health information of approximately 2.45 million individuals. The attackers accessed the Quanum Lab Services Manager system, harvesting sensitive health and insurance data without reported financial theft. Quest notified the SEC, advised affected users to monitor accounts, change passwords, and implemented additional safeguards to prevent future incidents.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-21T13:45:35.000Z",
-    "ingestedAt": "2026-12-21T16:43:56.717Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "additionalSources": [
-      {
-        "source": "The Record",
-        "sourceUrl": "https://therecord.media/quest-cyberattack-data-sec"
-      }
-    ]
   }
 ]

@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sentinelone-reviews-2026-cybersecurity-highlights-01a5b820",
+    "title": "SentinelOne Reviews 2026 Cybersecurity Highlights",
+    "summary": "SentinelOne released a retrospective of the most impactful cybersecurity events of 2026, labeling them as the best, worst, and ugliest. The review covers a range of incidents, from data breaches to ransomware campaigns, highlighting trends and lessons for security professionals. The article serves as a yearly industry recap, offering context for emerging threats and defensive priorities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+    "publishedAt": "2026-12-25T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sentinelone-reviews-2026-cybersecurity-highlights",
+      "article-01a5b820",
+      "01a5b820",
+      "sentinelone-reviews-2026-cybersecurity-highlights-1423d3"
+    ]
+  },
+  {
+    "slug": "kfc-japan-breach-exposes-customer-data-and-pins-9c55cadb",
+    "title": "KFC Japan Breach Exposes Customer Data and PINs",
+    "summary": "A breach exposed stolen customer details and prepaid KFC Card PINs after unauthorized access to a cloud analytics service run by an external vendor. Up to 17.45 million KFC app members were affected, exposing personal data and payment credentials. KFC Japan is reviewing the data and has not yet released a patch; teams should monitor for reuse and enforce MFA.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+    "publishedAt": "2026-12-25T12:45:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kfc-japan-breach-exposes-customer-data-and-pins",
+      "article-9c55cadb",
+      "9c55cadb",
+      "kfc-japan-breach-exposes-customer-data-and-pins-310055"
+    ]
+  },
+  {
     "slug": "rsa-research-polish-energy-hack-smb-flaw-reported-032bbef7",
     "title": "RSA Research, Polish Energy Hack, SMB Flaw Reported",
     "summary": "The article reports on RSA's quantum research, a hack of Polish energy firms, and an unpatched Windows SMB flaw, alongside other incidents. The Windows SMB vulnerability allows unauthenticated remote code execution via SMBv1, potentially exposing enterprise networks to exploitation. Microsoft has released a patch for the SMB flaw, and security teams should apply the update and disable SMBv1 immediately.",
@@ -9376,63 +9412,6 @@ export const news: NewsBrief[] = [
       "article-765eee33",
       "765eee33",
       "cloudflare-launches-global-rate-limiting-feature-2c5132"
-    ]
-  },
-  {
-    "slug": "usn-9888-1-php-vulnerabilities-64dc34b4",
-    "title": "USN-9888-1: PHP vulnerabilities",
-    "summary": "An attacker could possibly use this issue to exhaust disk space, resulting in a denial of service. (CVE-2024-8928) It was discovered that PHP incorrectly handled multibyte characters when escaping shell command arguments. An attacker could possibly use this issue to conduct a cross-site scripting attack. (CVE-2026-150387) It was discovered that PHP incorrectly handled aborted included scripts when running as an Apache module.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-1",
-    "publishedAt": "2026-12-21T13:49:55.000Z",
-    "cves": [
-      "CVE-2024-8928",
-      "CVE-2026-150387",
-      "CVE-2026-128988",
-      "CVE-2026-150630",
-      "CVE-2026-150690",
-      "CVE-2026-150691",
-      "CVE-2026-150728",
-      "CVE-2026-150739",
-      "CVE-2026-151055",
-      "CVE-2026-151056",
-      "CVE-2026-151070",
-      "CVE-2026-151083",
-      "CVE-2026-151112",
-      "CVE-2026-151113"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9888-1-php-vulnerabilities",
-      "article-64dc34b4",
-      "64dc34b4",
-      "usn-9888-1-php-vulnerabilities-7e153e"
-    ]
-  },
-  {
-    "slug": "quest-diagnostics-breach-exposes-2-45-million-reco-ed6672ab",
-    "title": "Quest Diagnostics Breach Exposes 2.45 Million Records",
-    "summary": "Quest Diagnostics suffered a data breach that exposed personal identifiers and health information of approximately 2.45 million individuals. The attackers accessed the Quanum Lab Services Manager system, harvesting sensitive health and insurance data without reported financial theft. Quest notified the SEC, advised affected users to monitor accounts, change passwords, and implemented additional safeguards to prevent future incidents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "publishedAt": "2026-12-21T13:45:35.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Record",
-        "sourceUrl": "https://therecord.media/quest-cyberattack-data-sec"
-      }
-    ],
-    "aliases": [
-      "quest-diagnostics-breach-exposes-2-45-million-reco",
-      "article-ed6672ab",
-      "ed6672ab",
-      "quest-diagnostics-breach-exposes-2-45-million-reco-21858f",
-      "quest-diagnostics-breach-exposes-2-45-million-records"
     ]
   }
 ];
