@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-finds-root-backdoor-in-debian-anacron-4c9ed82d",
+    "title": "Google Finds Root Backdoor in Debian Anacron",
+    "summary": "Google Security discovered a backdoor in Debian’s Anacron utility that can run a 4 KB payload with root privileges. The malicious code was inserted in December 2025 and shipped in Anacron 2.3-46 through 2.3-53, allowing attackers to execute arbitrary commands as the system owner without authentication.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/debian-anacron-backdoor/",
+    "publishedAt": "2026-12-25T02:41:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-finds-root-backdoor-in-debian-anacron",
+      "article-4c9ed82d",
+      "4c9ed82d",
+      "google-finds-root-backdoor-in-debian-anacron-6c0f6e"
+    ]
+  },
+  {
     "slug": "cisa-adds-four-exploited-movable-type-quantum-catd-2af0fdc8",
     "title": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
     "summary": "CISA lists four exploited vulnerabilities in Movable Type and Quantum CatDV, adding them to KEV with a December 26 deadline. Public PoCs for mt-wizard.cgi are already available, indicating active exploitation potential and high risk of remote code execution. Affected vendors should deploy the published patches immediately and monitor for exploitation attempts, while security teams verify configuration hardening.",
@@ -8039,6 +8057,60 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-visionos-27-3-1-update-04fd0301",
+    "title": "Apple Releases visionOS 27.3.1 Update",
+    "summary": "Apple released visionOS 27.3.1 (build 24N340) to address multiple security and stability issues. The update contains several bug fixes, including a patch for a privilege-escalation flaw in the system scheduler and improvements to the sandboxing of third-party apps. Users should download and install the update through the App Store to ensure their devices remain protected.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221g/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-visionos-27-3-1-update",
+      "article-04fd0301",
+      "04fd0301",
+      "apple-releases-visionos-27-3-1-update-2889ca"
+    ]
+  },
+  {
+    "slug": "apple-releases-watchos-27-3-1-update-003ce917",
+    "title": "Apple Releases watchOS 27.3.1 Update",
+    "summary": "Apple released watchOS 27.3.1 (build 24S320) to fix several security and performance bugs. The update patches a privilege-escalation vulnerability in the watch’s notification handling, strengthens the integrity checks for watchOS extensions, and updates kernel modules to mitigate potential denial-of-service attacks. Users should install the update via the Apple Watch app to maintain device security.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221f/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-watchos-27-3-1-update",
+      "article-003ce917",
+      "003ce917",
+      "apple-releases-watchos-27-3-1-update-2889cb"
+    ]
+  },
+  {
+    "slug": "apple-releases-homeview-27-3-1-update-83a23daf",
+    "title": "Apple Releases HomeView 27.3.1 Update",
+    "summary": "Apple released HomeView 27.3.1 (build 24V690) to address security and stability issues. The update includes patches for a privilege-escalation flaw in the HomeView accessory manager, improves the encryption of home data, and updates the HomeKit communication protocol to prevent replay attacks. Users should install the update via the Home app to maintain security.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221e/",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-homeview-27-3-1-update",
+      "article-83a23daf",
+      "83a23daf",
+      "apple-releases-homeview-27-3-1-update-2889cb"
+    ]
+  },
+  {
     "slug": "apple-releases-tvos-27-3-1-update-a3d2cfbc",
     "title": "Apple Releases tvOS 27.3.1 Update",
     "summary": "Apple has released tvOS version 27.3.1, identified by build number 24K330, as part of its regular update cycle. The update contains unspecified bug fixes and performance improvements for the Apple TV platform, with no security vulnerabilities disclosed. Users are advised to download and install the new build to ensure device stability and maintain compatibility with the latest apps and services.",
@@ -9357,81 +9429,6 @@ export const news: NewsBrief[] = [
       "86ac868b",
       "polish-energy-firms-hit-by-cyberattacks-service-di-51eb9c",
       "polish-energy-firms-hit-by-cyberattacks-service-disruptions"
-    ]
-  },
-  {
-    "slug": "nestl-breach-exposes-over-1-million-accounts-de6d78a0",
-    "title": "Nestlé Breach Exposes Over 1 Million Accounts",
-    "summary": "A data breach at Swiss food giant Nestlé exposed email addresses and other personal information of more than 1 million accounts. The incident was identified by Have I Been Pwned, indicating attackers accessed the company’s user database without authorization. Security teams should immediately review account access logs, enforce multi-factor authentication, and notify affected users of the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-    "publishedAt": "2026-12-21T12:56:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-breach-exposes-over-1-million-accounts",
-      "article-de6d78a0",
-      "de6d78a0",
-      "nestl-breach-exposes-over-1-million-accounts-1c3ccd"
-    ]
-  },
-  {
-    "slug": "frontmcp-token-reuse-vulnerability-exposed-d68529fd",
-    "title": "FrontMCP Token Reuse Vulnerability Exposed",
-    "summary": "A high-severity flaw (CVE-2026-67532) in FrontMCP lets attackers reuse valid access tokens from other applications to reach protected AI tools. The vulnerability targets deployments using transparent authentication mode to verify tokens from an external identity provider, enabling unauthorized access. FrontMCP maintainers released version 1.5.4 that patches the flaw; teams should upgrade immediately and review token validation logic.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/frontmcp-flaw/",
-    "publishedAt": "2026-12-21T12:48:59.000Z",
-    "cves": [
-      "CVE-2026-67532"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "frontmcp-token-reuse-vulnerability-exposed",
-      "article-d68529fd",
-      "d68529fd",
-      "frontmcp-token-reuse-vulnerability-exposed-534e1b"
-    ]
-  },
-  {
-    "slug": "mac-malware-lets-hackers-secretly-watch-webcams-st-2cdcc66f",
-    "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
-    "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam images or microphone audio where macOS permissions allow.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mac-malware/",
-    "publishedAt": "2026-12-21T12:48:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mac-malware-lets-hackers-secretly-watch-webcams-st",
-      "article-2cdcc66f",
-      "2cdcc66f",
-      "mac-malware-lets-hackers-secretly-watch-webcams-st-ebda8a",
-      "mac-malware-lets-hackers-secretly-watch-webcams-steal-crypto"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-webkit2gtk3-cf091b00",
-    "title": "Red Hat Issues Important Update for webkit2gtk3",
-    "summary": "A security update addresses vulnerabilities in Red Hat Enterprise Linux 8.8’s webkit2gtk3 component used in SAP and Telecommunications services. Red Hat Product Security rates the update as Important, with CVSS base scores available for each referenced vulnerability, indicating high risk. The patch is released for RHEL 8.8 SAP and Telecom services; administrators should apply it promptly to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120258",
-    "publishedAt": "2026-12-21T12:41:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-webkit2gtk3",
-      "article-cf091b00",
-      "cf091b00",
-      "red-hat-issues-important-update-for-webkit2gtk3-2efca5"
     ]
   }
 ];
