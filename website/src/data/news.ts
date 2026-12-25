@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "zero-click-airdrop-exploit-compromises-iphones-in-1c064c19",
+    "title": "Zero-Click AirDrop Exploit Compromises iPhones in Contacts-Only Mode",
+    "summary": "A zero-click AirDrop attack showed an iPhone 18 Pro on iOS 27.3 could be compromised even when set to Contacts Only, as the device opened a malicious PDF. The flaw exploits the PDF renderer, bypassing Contacts-Only to enable remote code execution without user interaction.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
+    "publishedAt": "2026-12-25T03:56:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zero-click-airdrop-exploit-compromises-iphones-in",
+      "article-1c064c19",
+      "1c064c19",
+      "zero-click-airdrop-exploit-compromises-iphones-in-725983",
+      "zero-click-airdrop-exploit-compromises-iphones-in-contacts-o"
+    ]
+  },
+  {
     "slug": "google-finds-root-backdoor-in-debian-anacron-4c9ed82d",
     "title": "Google Finds Root Backdoor in Debian Anacron",
     "summary": "Google Security discovered a backdoor in Debian’s Anacron utility that can run a 4 KB payload with root privileges. The malicious code was inserted in December 2025 and shipped in Anacron 2.3-46 through 2.3-53, allowing attackers to execute arbitrary commands as the system owner without authentication.",
@@ -9410,25 +9429,6 @@ export const news: NewsBrief[] = [
       "article-a86c31b5",
       "a86c31b5",
       "red-hat-releases-important-criu-security-update-2efca4"
-    ]
-  },
-  {
-    "slug": "polish-energy-firms-hit-by-cyberattacks-service-di-86ac868b",
-    "title": "Polish Energy Firms Hit by Cyberattacks, Service Disruptions",
-    "summary": "Cyberattacks targeted Polish energy firms Orlen and Tauron, disrupting fuel delivery and card payment services. The incidents may have exposed customer data, though no confirmed exfiltration has been reported, and the attacks leveraged unknown vectors to compromise operational systems. Security teams should review access controls, monitor for anomalous data transfers, and apply any vendor-issued patches to mitigate similar threats.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
-    "publishedAt": "2026-12-21T12:59:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-energy-firms-hit-by-cyberattacks-service-di",
-      "article-86ac868b",
-      "86ac868b",
-      "polish-energy-firms-hit-by-cyberattacks-service-di-51eb9c",
-      "polish-energy-firms-hit-by-cyberattacks-service-disruptions"
     ]
   }
 ];

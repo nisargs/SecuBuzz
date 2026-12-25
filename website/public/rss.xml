@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:44:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:43:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zero-Click AirDrop Exploit Compromises iPhones in Contacts-Only Mode</title>
+      <link>https://secubuzz.com/news/zero-click-airdrop-exploit-compromises-iphones-in-1c064c19</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zero-click-airdrop-exploit-compromises-iphones-in-1c064c19</guid>
+      <description><![CDATA[A zero-click AirDrop attack showed an iPhone 18 Pro on iOS 27.3 could be compromised even when set to Contacts Only, as the device opened a malicious PDF. The flaw exploits the PDF renderer, bypassing Contacts-Only to enable remote code execution without user interaction.]]></description>
+      <pubDate>Fri, 25 Dec 2026 03:56:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/zero-click-airdrop-attack/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Google Finds Root Backdoor in Debian Anacron</title>
       <link>https://secubuzz.com/news/google-finds-root-backdoor-in-debian-anacron-4c9ed82d</link>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 21:14:55 GMT</pubDate>
       <source url="https://socket.dev/blog/pyxcp-compromise">Socket.dev</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu Addresses Multiple GNU C Library Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-addresses-multiple-gnu-c-library-vulnerabil-4dfb9619</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-addresses-multiple-gnu-c-library-vulnerabil-4dfb9619</guid>
-      <description><![CDATA[Ubuntu released USN-9923-1 patching three GNU C Library flaws affecting catopen, character set handling, and DNS response parsing. The CVEs, CVE-2026-146837, CVE-2026-146838, and CVE-2026-148716, enable arbitrary code execution or denial of service via crafted inputs, with CVSS scores up to 9.0. Apply the update immediately on Ubuntu 24.04 LTS, 26.04 LTS, and 26.10 to mitigate exploitation.]]></description>
-      <pubDate>Wed, 23 Dec 2026 21:12:00 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9923-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
