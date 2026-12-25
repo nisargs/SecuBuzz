@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "university-firewall-used-to-scan-351-000-wordpress-c78e02ca",
+    "title": "University Firewall Used to Scan 351,000 WordPress Sites",
+    "summary": "An attacker used a FreeBSD-based OPNsense firewall in an Indonesian university to launch a large-scale WordPress scanning campaign. The compromised firewall acted as a proxy, letting the actor probe over 351,000 sites for vulnerabilities without exposing university systems; no exfiltration was reported. The university should isolate the firewall, apply OPNsense updates, and monitor outbound traffic for scanning.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "publishedAt": "2026-12-25T18:28:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "university-firewall-used-to-scan-351-000-wordpress",
+      "article-c78e02ca",
+      "c78e02ca",
+      "university-firewall-used-to-scan-351-000-wordpress-3c5f37",
+      "university-firewall-used-to-scan-351-000-wordpress-sites"
+    ]
+  },
+  {
+    "slug": "coinbase-corporate-funds-stolen-via-deposit-bug-471f7b75",
+    "title": "Coinbase Corporate Funds Stolen via Deposit Bug",
+    "summary": "Attackers exploited a deposit-processing bug in Coinbase’s internal system to siphon corporate funds. The flaw enabled unauthorized balance adjustments, but did not expose customer accounts or external access; the loss was limited to a small amount of corporate cash. Coinbase patched the defect immediately and confirmed no further exploitation; teams should verify the update and monitor transaction logs.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "publishedAt": "2026-12-25T17:19:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-corporate-funds-stolen-via-deposit-bug",
+      "article-471f7b75",
+      "471f7b75",
+      "coinbase-corporate-funds-stolen-via-deposit-bug-251feb"
+    ]
+  },
+  {
+    "slug": "selective-electroplating-cuts-precious-metal-costs-1c9d121d",
+    "title": "Selective Electroplating Cuts Precious Metal Costs in Connectors",
+    "summary": "Manufacturers use selective reel-to-reel electroplating to cut gold, palladium, and silver on connector contacts. Limiting plating to critical contact surfaces eliminates excess metal usage, lowering costs while preserving reliability over thousands of mating cycles; it also mitigates margin erosion during price spikes. Selective plating needs precise control but delivers significant cost savings for connector lines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
+    "publishedAt": "2026-12-25T17:15:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "selective-electroplating-cuts-precious-metal-costs",
+      "article-1c9d121d",
+      "1c9d121d",
+      "selective-electroplating-cuts-precious-metal-costs-20a8b8",
+      "selective-electroplating-cuts-precious-metal-costs-in-connec"
+    ]
+  },
+  {
     "slug": "adminer-releases-patch-docker-image-still-vulnerab-654a8ef8",
     "title": "Adminer Releases Patch, Docker Image Still Vulnerable",
     "summary": "Adminer version 6.3.4 addresses a critical pre-authentication RCE that allowed unauthenticated visitors to execute code via the login page on the web server. The flaw originates in the PostgreSQL connection handling code, rated 9.8/10 CVSS, and remains exploitable in the default Docker image shipped by the maintainer. Administrators should upgrade to v6.3.",
@@ -9364,61 +9420,6 @@ export const news: NewsBrief[] = [
       "e0a99d77",
       "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a-2cd2e8",
       "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-agents"
-    ]
-  },
-  {
-    "slug": "ibm-sdk-java-websphere-affected-by-multiple-vulner-a921656d",
-    "title": "IBM SDK, Java, WebSphere Affected by Multiple Vulnerabilities",
-    "summary": "IBM disclosed multiple vulnerabilities affecting SDK, Java Technology Edition up to 7.1.5.33 and 8.0.8.75, and WebSphere Extreme Scale up to 8.6.2.2. The advisory references multiple CVEs and recommends reviewing the provided links to apply available updates for the affected components. Security teams should promptly install the patches or follow vendor guidance to mitigate potential exploitation of the disclosed flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
-    "publishedAt": "2026-12-21T14:13:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ibm-sdk-java-websphere-affected-by-multiple-vulner",
-      "article-a921656d",
-      "a921656d",
-      "ibm-sdk-java-websphere-affected-by-multiple-vulner-4d932e",
-      "ibm-sdk-java-websphere-affected-by-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-buildah-security-update-ac29e9ac",
-    "title": "Red Hat Releases Buildah Security Update",
-    "summary": "A vulnerability in Red Hat Enterprise Linux 9’s buildah container image builder could enable arbitrary code execution during image construction. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via untrusted images.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119900",
-    "publishedAt": "2026-12-21T14:11:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-buildah-security-update",
-      "article-ac29e9ac",
-      "ac29e9ac",
-      "red-hat-releases-buildah-security-update-2ef2be"
-    ]
-  },
-  {
-    "slug": "us-cybersecurity-community-urged-to-act-15141caa",
-    "title": "US Cybersecurity Community Urged to Act",
-    "summary": "The article frames the US cybersecurity community's response to escalating threats as a wake-up call. It calls for translating expertise into actionable solutions in the public and private sectors, emphasizing collaboration, investment, and policy alignment. Readers are urged to adopt proactive measures, share best practices, and strengthen national cyber defenses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-    "publishedAt": "2026-12-21T14:00:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-cybersecurity-community-urged-to-act",
-      "article-15141caa",
-      "15141caa",
-      "us-cybersecurity-community-urged-to-act-5ec056"
     ]
   }
 ];
