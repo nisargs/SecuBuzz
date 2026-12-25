@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anacron-backdoor-enables-local-code-execution-0f408923",
+    "title": "Anacron Backdoor Enables Local Code Execution",
+    "summary": "Anacron contains a hidden backdoor in its job script hash verification routine, discovered by Charlie Schaezlein. The flaw permits a local attacker to execute arbitrary code with administrative privileges, potentially compromising system integrity. Ubuntu Security Notices recommends applying the official patch immediately to eliminate the backdoor and prevent privilege escalation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
+    "publishedAt": "2026-12-25T10:15:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anacron-backdoor-enables-local-code-execution",
+      "article-0f408923",
+      "0f408923",
+      "anacron-backdoor-enables-local-code-execution-7e09e8"
+    ]
+  },
+  {
     "slug": "wireshark-adds-distribution-statistics-440a3997",
     "title": "Wireshark Adds Distribution Statistics",
     "summary": "Wireshark has introduced a distribution statistics feature, enabling users to view packet distribution across interfaces. The new tool aggregates packet counts and sizes, providing visual histograms and percentile data without requiring external scripts. Users can enable the feature via the Statistics menu, and the output can be exported for further analysis.",
@@ -9415,25 +9433,6 @@ export const news: NewsBrief[] = [
       "article-d699ac80",
       "d699ac80",
       "ai-adoption-brings-dual-security-challenges-a14af3"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-plans-rad-security-acquisition-for-age-142e270c",
-    "title": "Arctic Wolf Plans RAD Security Acquisition for Agentic AI",
-    "summary": "Arctic Wolf announced a definitive agreement to acquire RAD Security, aiming to strengthen its Aurora Superintelligence Platform. The acquisition will expand Arctic Wolf’s agentic security capabilities, adding AI visibility, governance, and protection for organizations adopting AI. The deal is expected to close in the coming months, with RAD Security’s team integrating into Arctic Wolf’s existing security operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
-    "publishedAt": "2026-12-21T13:45:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-plans-rad-security-acquisition-for-age",
-      "article-142e270c",
-      "142e270c",
-      "arctic-wolf-plans-rad-security-acquisition-for-age-19d386",
-      "arctic-wolf-plans-rad-security-acquisition-for-agentic-ai"
     ]
   }
 ];

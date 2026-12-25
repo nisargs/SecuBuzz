@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:46:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anacron Backdoor Enables Local Code Execution</title>
+      <link>https://secubuzz.com/news/anacron-backdoor-enables-local-code-execution-0f408923</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anacron-backdoor-enables-local-code-execution-0f408923</guid>
+      <description><![CDATA[Anacron contains a hidden backdoor in its job script hash verification routine, discovered by Charlie Schaezlein. The flaw permits a local attacker to execute arbitrary code with administrative privileges, potentially compromising system integrity. Ubuntu Security Notices recommends applying the official patch immediately to eliminate the backdoor and prevent privilege escalation.]]></description>
+      <pubDate>Fri, 25 Dec 2026 10:15:48 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9926-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Wireshark Adds Distribution Statistics</title>
       <link>https://secubuzz.com/news/wireshark-adds-distribution-statistics-440a3997</link>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 23:51:25 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122505">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Unit 42 Recaps 2026 Insights and 2027 Strategies</title>
-      <link>https://secubuzz.com/news/unit-42-recaps-2026-insights-and-2027-strategies-a0565a49</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unit-42-recaps-2026-insights-and-2027-strategies-a0565a49</guid>
-      <description><![CDATA[Unit 42 summarizes its five most popular Insights blogs from 2026, covering emerging threat trends. The recap highlights key attack vectors such as supply chain compromises, ransomware evolution, and AI-driven phishing. The post offers security teams actionable strategies for 2027, including threat intelligence integration, automated response frameworks, and proactive monitoring.]]></description>
-      <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">Unit 42</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
