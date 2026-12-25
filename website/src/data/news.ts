@@ -11,6 +11,60 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "wireshark-adds-distribution-statistics-440a3997",
+    "title": "Wireshark Adds Distribution Statistics",
+    "summary": "Wireshark has introduced a distribution statistics feature, enabling users to view packet distribution across interfaces. The new tool aggregates packet counts and sizes, providing visual histograms and percentile data without requiring external scripts. Users can enable the feature via the Statistics menu, and the output can be exported for further analysis.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33654",
+    "publishedAt": "2026-12-25T10:15:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-adds-distribution-statistics",
+      "article-440a3997",
+      "440a3997",
+      "wireshark-adds-distribution-statistics-57dd85"
+    ]
+  },
+  {
+    "slug": "lazarus-deploys-rewritten-blindingcan-backdoor-cfbdcd58",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN Backdoor",
+    "summary": "A rewritten BLINDINGCAN backdoor, deployed by Lazarus Group, targeted a Japanese machine in November 2026 to harvest Chrome and Edge credentials. The code, rebuilt, uses X25519 key agreement, ChaCha20 encryption, and LZMA compression to create command channels that evade detection. Security teams should monitor outbound traffic, apply browser patches, and deploy endpoint detection to uncover persistence.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "publishedAt": "2026-12-25T10:01:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lazarus-deploys-rewritten-blindingcan-backdoor",
+      "article-cfbdcd58",
+      "cfbdcd58",
+      "lazarus-deploys-rewritten-blindingcan-backdoor-3ea25c"
+    ]
+  },
+  {
+    "slug": "wolfssl-client-certificate-bypass-discovered-31530c34",
+    "title": "wolfSSL Client Certificate Bypass Discovered",
+    "summary": "A researcher uncovered three ways to bypass client certificate authentication in wolfSSL, exploiting a trust anchor change after a failed handshake. The flaw lets an attacker present a valid certificate on a subsequent request, bypassing mutual TLS and granting unauthorized access. All three bypasses have been patched by wolfSSL; users should update to the latest release to mitigate the issue.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "publishedAt": "2026-12-25T09:15:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wolfssl-client-certificate-bypass-discovered",
+      "article-31530c34",
+      "31530c34",
+      "wolfssl-client-certificate-bypass-discovered-3d16f1"
+    ]
+  },
+  {
     "slug": "ios-certificate-flaw-forces-airdrop-pdf-auto-open-ddac529e",
     "title": "iOS Certificate Flaw Forces AirDrop PDF Auto-Open",
     "summary": "A certificate flaw in iOS let nearby attackers pose as an iPhone owner via AirDrop and deliver a PDF that opened automatically. The flaw, CVE-2026-114015, bypasses certificate validation, allowing the transfer without user interaction and exposing the device to traffic interception. Apple patched the issue in iOS 27.3.1; users should update immediately to mitigate the risk.",
@@ -9380,62 +9434,6 @@ export const news: NewsBrief[] = [
       "142e270c",
       "arctic-wolf-plans-rad-security-acquisition-for-age-19d386",
       "arctic-wolf-plans-rad-security-acquisition-for-agentic-ai"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-criu-update-for-rhel-9-8-4e20c0f4",
-    "title": "Red Hat Issues Important criu Update for RHEL 9.8",
-    "summary": "A security update addresses vulnerabilities in the criu checkpoint/restore utility on Red Hat Enterprise Linux 9.8, rated Important by Product Security. The update mitigates unspecified critical flaws that could allow local privilege escalation or denial of service, as indicated by CVSS scores linked to CVE references. Red Hat recommends applying the criu update immediately; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120307",
-    "publishedAt": "2026-12-21T13:38:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-criu-update-for-rhel-9-8",
-      "article-4e20c0f4",
-      "4e20c0f4",
-      "red-hat-issues-important-criu-update-for-rhel-9-8-2efca8"
-    ]
-  },
-  {
-    "slug": "hackers-target-iphone-and-windows-users-through-co-07418526",
-    "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
-    "summary": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social engineering technique that tricks visitors into running a command on their own computer.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/compromised-website/",
-    "publishedAt": "2026-12-21T13:38:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-target-iphone-and-windows-users-through-co",
-      "article-07418526",
-      "07418526",
-      "hackers-target-iphone-and-windows-users-through-co-e40fcd",
-      "hackers-target-iphone-and-windows-users-through-compromised-"
-    ]
-  },
-  {
-    "slug": "kaspersky-blocks-threats-on-19-of-industrial-contr-88d30515",
-    "title": "Kaspersky Blocks Threats on 19% of Industrial Control Systems",
-    "summary": "Kaspersky security software detected and blocked malicious objects on 19.17% of industrial control system computers monitored in Q3 2026. The blocked threats represented a mix of malware and exploit attempts targeting industrial control system firmware and network protocols, but no confirmed breaches were reported. Security teams should maintain up-to-date Kaspersky signatures, apply vendor firmware updates, and monitor for similar activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/industrial-computers/",
-    "publishedAt": "2026-12-21T13:20:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kaspersky-blocks-threats-on-19-of-industrial-contr",
-      "article-88d30515",
-      "88d30515",
-      "kaspersky-blocks-threats-on-19-of-industrial-contr-4c0968",
-      "kaspersky-blocks-threats-on-19-of-industrial-control-systems"
     ]
   }
 ];

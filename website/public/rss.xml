@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:43:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wireshark Adds Distribution Statistics</title>
+      <link>https://secubuzz.com/news/wireshark-adds-distribution-statistics-440a3997</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-adds-distribution-statistics-440a3997</guid>
+      <description><![CDATA[Wireshark has introduced a distribution statistics feature, enabling users to view packet distribution across interfaces. The new tool aggregates packet counts and sizes, providing visual histograms and percentile data without requiring external scripts. Users can enable the feature via the Statistics menu, and the output can be exported for further analysis.]]></description>
+      <pubDate>Fri, 25 Dec 2026 10:15:10 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33654">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Lazarus Deploys Rewritten BLINDINGCAN Backdoor</title>
+      <link>https://secubuzz.com/news/lazarus-deploys-rewritten-blindingcan-backdoor-cfbdcd58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lazarus-deploys-rewritten-blindingcan-backdoor-cfbdcd58</guid>
+      <description><![CDATA[A rewritten BLINDINGCAN backdoor, deployed by Lazarus Group, targeted a Japanese machine in November 2026 to harvest Chrome and Edge credentials. The code, rebuilt, uses X25519 key agreement, ChaCha20 encryption, and LZMA compression to create command channels that evade detection. Security teams should monitor outbound traffic, apply browser patches, and deploy endpoint detection to uncover persistence.]]></description>
+      <pubDate>Fri, 25 Dec 2026 10:01:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html">The Hacker News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>wolfSSL Client Certificate Bypass Discovered</title>
+      <link>https://secubuzz.com/news/wolfssl-client-certificate-bypass-discovered-31530c34</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wolfssl-client-certificate-bypass-discovered-31530c34</guid>
+      <description><![CDATA[A researcher uncovered three ways to bypass client certificate authentication in wolfSSL, exploiting a trust anchor change after a failed handshake. The flaw lets an attacker present a valid certificate on a subsequent request, bypassing mutual TLS and granting unauthorized access. All three bypasses have been patched by wolfSSL; users should update to the latest release to mitigate the issue.]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:15:38 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>iOS Certificate Flaw Forces AirDrop PDF Auto-Open</title>
       <link>https://secubuzz.com/news/ios-certificate-flaw-forces-airdrop-pdf-auto-open-ddac529e</link>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">Unit 42</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>F5 Acquires Zenity to Control AI Agent Intent</title>
-      <link>https://secubuzz.com/news/f5-acquires-zenity-to-control-ai-agent-intent-dfeff922</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-acquires-zenity-to-control-ai-agent-intent-dfeff922</guid>
-      <description><![CDATA[F5 announced acquisition of Zenity to govern AI agent intent, positioning the vendor to manage AI agent permissions. The deal reflects growing industry focus on AI agent governance, as competitors acquire similar tools to control AI permissions. F5's move signals a shift toward embedding AI intent controls in network security appliances, prompting vendors to evaluate similar capabilities.]]></description>
-      <pubDate>Wed, 23 Dec 2026 22:51:14 GMT</pubDate>
-      <source url="https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI-Powered Attacks Reveal Agent Conversations</title>
-      <link>https://secubuzz.com/news/ai-powered-attacks-reveal-agent-conversations-c856d502</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-attacks-reveal-agent-conversations-c856d502</guid>
-      <description><![CDATA[Microsoft Security Blog examined recovered dialogues between attackers and their AI agents, illustrating how automated threat actors coordinate attacks. The analysis shows that AI-driven campaigns often deviate from intended plans, revealing missteps, miscommunications, and fallback strategies. The post highlights the need for defenders to monitor AI-generated threat intelligence and adapt defensive measures accordingly.]]></description>
-      <pubDate>Wed, 23 Dec 2026 22:22:29 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>MoneyGram Settles $5M After 2024 Cyberattack</title>
-      <link>https://secubuzz.com/news/moneygram-settles-5m-after-2024-cyberattack-bc64af8f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/moneygram-settles-5m-after-2024-cyberattack-bc64af8f</guid>
-      <description><![CDATA[MoneyGram faced a 2024 cyberattack that violated cybersecurity regulations in 2024. The attack exposed regulatory non-compliance and potentially compromised customer data, though specifics remain undisclosed; the incident triggered a lawsuit by New York's Department of Financial Services. MoneyGram agreed to a $5 million settlement and pledged to strengthen security controls, including enhanced monitoring and compliance audits.]]></description>
-      <pubDate>Wed, 23 Dec 2026 21:25:00 GMT</pubDate>
-      <source url="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
