@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "sourceUrl": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "title": "RSA Research, Polish Energy Hack, SMB Flaw Reported",
+    "headline": "RSA Research, Polish Energy Hack, SMB Flaw Reported",
+    "summary": "The article reports on RSA's quantum research, a hack of Polish energy firms, and an unpatched Windows SMB flaw, alongside other incidents. The Windows SMB vulnerability allows unauthenticated remote code execution via SMBv1, potentially exposing enterprise networks to exploitation. Microsoft has released a patch for the SMB flaw, and security teams should apply the update and disable SMBv1 immediately.",
+    "category": "GENERAL",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-25T12:33:46.000Z",
+    "ingestedAt": "2026-12-25T13:43:08.926Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "additionalSources": []
+  },
+  {
     "id": "https://ubuntu.com/security/notices/USN-9926-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
     "title": "Anacron Backdoor Enables Local Code Execution",
@@ -8171,21 +8187,5 @@
         "sourceUrl": "https://therecord.media/quest-cyberattack-data-sec"
       }
     ]
-  },
-  {
-    "id": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/",
-    "title": "AI Adoption Brings Dual Security Challenges",
-    "headline": "AI Adoption Brings Dual Security Challenges",
-    "summary": "Arctic Wolf warns that AI adoption exposes organizations to two fronts: attackers using AI to accelerate phishing and internal AI systems that can leak data. AI-driven attacks increase speed and scale, complicating detection, while poorly governed AI deployments risk sensitive data exposure. Arctic Wolf recommends AI governance, continuous monitoring, and staff training to mitigate both external and internal AI threats.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "publishedAt": "2026-12-21T13:45:31.000Z",
-    "ingestedAt": "2026-12-21T14:44:33.901Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/",
-    "additionalSources": []
   }
 ]

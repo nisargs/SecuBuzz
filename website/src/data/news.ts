@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rsa-research-polish-energy-hack-smb-flaw-reported-032bbef7",
+    "title": "RSA Research, Polish Energy Hack, SMB Flaw Reported",
+    "summary": "The article reports on RSA's quantum research, a hack of Polish energy firms, and an unpatched Windows SMB flaw, alongside other incidents. The Windows SMB vulnerability allows unauthenticated remote code execution via SMBv1, potentially exposing enterprise networks to exploitation. Microsoft has released a patch for the SMB flaw, and security teams should apply the update and disable SMBv1 immediately.",
+    "category": "General",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "publishedAt": "2026-12-25T12:33:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rsa-research-polish-energy-hack-smb-flaw-reported",
+      "article-032bbef7",
+      "032bbef7",
+      "rsa-research-polish-energy-hack-smb-flaw-reported-1bb891"
+    ]
+  },
+  {
     "slug": "anacron-backdoor-enables-local-code-execution-0f408923",
     "title": "Anacron Backdoor Enables Local Code Execution",
     "summary": "Anacron contains a hidden backdoor in its job script hash verification routine, discovered by Charlie Schaezlein. The flaw permits a local attacker to execute arbitrary code with administrative privileges, potentially compromising system integrity. Ubuntu Security Notices recommends applying the official patch immediately to eliminate the backdoor and prevent privilege escalation.",
@@ -9415,24 +9433,6 @@ export const news: NewsBrief[] = [
       "ed6672ab",
       "quest-diagnostics-breach-exposes-2-45-million-reco-21858f",
       "quest-diagnostics-breach-exposes-2-45-million-records"
-    ]
-  },
-  {
-    "slug": "ai-adoption-brings-dual-security-challenges-d699ac80",
-    "title": "AI Adoption Brings Dual Security Challenges",
-    "summary": "Arctic Wolf warns that AI adoption exposes organizations to two fronts: attackers using AI to accelerate phishing and internal AI systems that can leak data. AI-driven attacks increase speed and scale, complicating detection, while poorly governed AI deployments risk sensitive data exposure. Arctic Wolf recommends AI governance, continuous monitoring, and staff training to mitigate both external and internal AI threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/",
-    "publishedAt": "2026-12-21T13:45:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-adoption-brings-dual-security-challenges",
-      "article-d699ac80",
-      "d699ac80",
-      "ai-adoption-brings-dual-security-challenges-a14af3"
     ]
   }
 ];

@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:46:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:44:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RSA Research, Polish Energy Hack, SMB Flaw Reported</title>
+      <link>https://secubuzz.com/news/rsa-research-polish-energy-hack-smb-flaw-reported-032bbef7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rsa-research-polish-energy-hack-smb-flaw-reported-032bbef7</guid>
+      <description><![CDATA[The article reports on RSA's quantum research, a hack of Polish energy firms, and an unpatched Windows SMB flaw, alongside other incidents. The Windows SMB vulnerability allows unauthenticated remote code execution via SMBv1, potentially exposing enterprise networks to exploitation. Microsoft has released a patch for the SMB flaw, and security teams should apply the update and disable SMBv1 immediately.]]></description>
+      <pubDate>Fri, 25 Dec 2026 12:33:46 GMT</pubDate>
+      <source url="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Anacron Backdoor Enables Local Code Execution</title>
       <link>https://secubuzz.com/news/anacron-backdoor-enables-local-code-execution-0f408923</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits">The Record</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases OpenShift Serverless Logic 1.38.1 Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openshift-serverless-logic-1-38-1-25c99793</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-serverless-logic-1-38-1-25c99793</guid>
-      <description><![CDATA[Red Hat released OpenShift Serverless Logic 1.38.1 update addressing multiple security issues. The update patches vulnerabilities identified in the product, each assigned a CVSS score and CVE identifiers referenced in the advisory, ensuring improved resilience for containerized workloads. Red Hat recommends applying the update immediately to mitigate potential exploitation and maintain secure operations.]]></description>
-      <pubDate>Wed, 23 Dec 2026 23:51:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:122505">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
