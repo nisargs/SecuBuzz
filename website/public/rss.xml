@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:43:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:44:46 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Japan My Number Portal Breach Exposes 300k Records</title>
+      <link>https://secubuzz.com/news/japan-my-number-portal-breach-exposes-300k-records-32f6943f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/japan-my-number-portal-breach-exposes-300k-records-32f6943f</guid>
+      <description><![CDATA[A cyberattack on two application systems linked to Japan’s My Number Portal may have exposed data of ~300,000 people. The breach appears to stem from an unknown vulnerability that enabled unauthorized extraction of records, including national ID numbers for ~9,000 individuals. The Digital Agency has issued an incident notice; affected users should monitor activity and change credentials.]]></description>
+      <pubDate>Fri, 25 Dec 2026 15:23:10 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/japan-my-number-portal-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>SentinelOne Reviews 2026 Cybersecurity Highlights</title>
       <link>https://secubuzz.com/news/sentinelone-reviews-2026-cybersecurity-highlights-01a5b820</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 03:45:33 GMT</pubDate>
       <source url="https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>PHP Regression Crashes SOAP Extension</title>
-      <link>https://secubuzz.com/news/php-regression-crashes-soap-extension-c9b83fb4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-regression-crashes-soap-extension-c9b83fb4</guid>
-      <description><![CDATA[Ubuntu Security Notices identified a regression in PHP that crashes the SOAP extension when loading WSDL files, caused by a missing hashtable initialization in the backported CVE-2026-151056 fix. The flaw permits attackers to trigger a denial-of-service by repeatedly loading malformed WSDLs, exploiting the incomplete initialization that bypasses error handling. USN-9888-3 patches the regression; install latest PHP.]]></description>
-      <pubDate>Thu, 24 Dec 2026 02:19:47 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9888-3">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

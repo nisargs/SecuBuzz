@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "japan-my-number-portal-breach-exposes-300k-records-32f6943f",
+    "title": "Japan My Number Portal Breach Exposes 300k Records",
+    "summary": "A cyberattack on two application systems linked to Japan’s My Number Portal may have exposed data of ~300,000 people. The breach appears to stem from an unknown vulnerability that enabled unauthorized extraction of records, including national ID numbers for ~9,000 individuals. The Digital Agency has issued an incident notice; affected users should monitor activity and change credentials.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+    "publishedAt": "2026-12-25T15:23:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "japan-my-number-portal-breach-exposes-300k-records",
+      "article-32f6943f",
+      "32f6943f",
+      "japan-my-number-portal-breach-exposes-300k-records-1c25c2"
+    ]
+  },
+  {
     "slug": "sentinelone-reviews-2026-cybersecurity-highlights-01a5b820",
     "title": "SentinelOne Reviews 2026 Cybersecurity Highlights",
     "summary": "SentinelOne released a retrospective of the most impactful cybersecurity events of 2026, labeling them as the best, worst, and ugliest. The review covers a range of incidents, from data breaches to ransomware campaigns, highlighting trends and lessons for security professionals. The article serves as a yearly industry recap, offering context for emerging threats and defensive priorities.",
@@ -9400,24 +9418,6 @@ export const news: NewsBrief[] = [
       "article-85a14a78",
       "85a14a78",
       "2026-cybersecurity-speed-shift-4e68c7"
-    ]
-  },
-  {
-    "slug": "cloudflare-launches-global-rate-limiting-feature-765eee33",
-    "title": "Cloudflare Launches Global Rate Limiting Feature",
-    "summary": "Cloudflare introduced a global rate limiting feature to shield origin servers from distributed attacks. The system uses a tiered, push-based replication architecture that synchronizes counters across the edge network, maintaining performance while scaling to high traffic volumes. The feature is available to all customers; no additional configuration is required beyond enabling the rate-limit policy in the dashboard.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/global-rate-limiting/",
-    "publishedAt": "2026-12-21T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-launches-global-rate-limiting-feature",
-      "article-765eee33",
-      "765eee33",
-      "cloudflare-launches-global-rate-limiting-feature-2c5132"
     ]
   }
 ];
