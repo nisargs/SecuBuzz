@@ -46,7 +46,7 @@ export function CookieConsentBanner() {
     >
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-subtle">
-          We use cookies solely for site traffic stats. Analyst Toolkit (<span className="font-mono text-ink">/toolkit</span>) is excluded from analytics.
+          We use cookies to count site traffic stats. Press Decline to opt out. Analyst Toolkit (<span className="font-mono text-ink">/toolkit</span>) is excluded from analytics.
         </p>
         <div className="flex shrink-0 items-center gap-2">
           <button

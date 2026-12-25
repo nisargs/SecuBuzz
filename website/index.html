@@ -63,7 +63,7 @@
         gtag('config', 'G-Y6CQE1QZ9M');
       };
       try {
-        if (localStorage.getItem('secubuzz_cookie_consent') === 'accepted') {
+        if (localStorage.getItem('secubuzz_cookie_consent') !== 'declined') {
           window.__enableSecuBuzzAnalytics();
         }
       } catch (e) {}
