@@ -11,6 +11,26 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ios-certificate-flaw-forces-airdrop-pdf-auto-open-ddac529e",
+    "title": "iOS Certificate Flaw Forces AirDrop PDF Auto-Open",
+    "summary": "A certificate flaw in iOS let nearby attackers pose as an iPhone owner via AirDrop and deliver a PDF that opened automatically. The flaw, CVE-2026-114015, bypasses certificate validation, allowing the transfer without user interaction and exposing the device to traffic interception. Apple patched the issue in iOS 27.3.1; users should update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "publishedAt": "2026-12-25T06:53:34.000Z",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ios-certificate-flaw-forces-airdrop-pdf-auto-open",
+      "article-ddac529e",
+      "ddac529e",
+      "ios-certificate-flaw-forces-airdrop-pdf-auto-open-49f7e5"
+    ]
+  },
+  {
     "slug": "adoptium-key-leak-alters-temurin-17-marketplace-li-04999397",
     "title": "Adoptium Key Leak Alters Temurin 17 Marketplace Listing",
     "summary": "A leaked Eclipse Adoptium signing key was used to sign a Temurin 17 marketplace listing that redirected to an external host. The compromised key, active for just over four minutes, let the altered listing appear legitimate, potentially enabling malicious downloads. Researchers identified the misuse; Adoptium should revoke the key, issue a new signing key, and audit CI pipelines.",
@@ -9416,25 +9436,6 @@ export const news: NewsBrief[] = [
       "88d30515",
       "kaspersky-blocks-threats-on-19-of-industrial-contr-4c0968",
       "kaspersky-blocks-threats-on-19-of-industrial-control-systems"
-    ]
-  },
-  {
-    "slug": "eurostar-breach-involves-third-party-software-prov-92713ec0",
-    "title": "Eurostar Breach Involves Third-Party Software Provider",
-    "summary": "Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/eurostar-cyberattack-europe-trains",
-    "publishedAt": "2026-12-21T13:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eurostar-breach-involves-third-party-software-prov",
-      "article-92713ec0",
-      "92713ec0",
-      "eurostar-breach-involves-third-party-software-prov-535550",
-      "eurostar-breach-involves-third-party-software-provider"
     ]
   }
 ];

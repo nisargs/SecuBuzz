@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "title": "iOS Certificate Flaw Forces AirDrop PDF Auto-Open",
+    "headline": "iOS Certificate Flaw Forces AirDrop PDF Auto-Open",
+    "summary": "A certificate flaw in iOS let nearby attackers pose as an iPhone owner via AirDrop and deliver a PDF that opened automatically. The flaw, CVE-2026-114015, bypasses certificate validation, allowing the transfer without user interaction and exposing the device to traffic interception. Apple patched the issue in iOS 27.3.1; users should update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-25T06:53:34.000Z",
+    "ingestedAt": "2026-12-25T07:44:00.442Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
     "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
     "title": "Adoptium Key Leak Alters Temurin 17 Marketplace Listing",
@@ -8171,22 +8187,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/industrial-computers/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://therecord.media/eurostar-cyberattack-europe-trains",
-    "sourceUrl": "https://therecord.media/eurostar-cyberattack-europe-trains",
-    "title": "Eurostar Breach Involves Third-Party Software Provider",
-    "headline": "Eurostar Breach Involves Third-Party Software Provider",
-    "summary": "Eurostar disclosed that customer data may have been exposed during an incident with a third-party software provider. The breach resulted from weak access controls in the provider’s platform, enabling unauthorized extraction of passenger records. Eurostar urged affected customers to monitor accounts, change credentials, and notified regulators while the provider applied security patches and tightened data governance.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "The Record",
-    "publishedAt": "2026-12-21T13:15:00.000Z",
-    "ingestedAt": "2026-12-21T13:43:17.354Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
     "additionalSources": []
   }
 ]
