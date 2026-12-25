@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:43:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:22:08 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Adoptium Key Leak Alters Temurin 17 Marketplace Listing</title>
+      <link>https://secubuzz.com/news/adoptium-key-leak-alters-temurin-17-marketplace-li-04999397</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adoptium-key-leak-alters-temurin-17-marketplace-li-04999397</guid>
+      <description><![CDATA[A leaked Eclipse Adoptium signing key was used to sign a Temurin 17 marketplace listing that redirected to an external host. The compromised key, active for just over four minutes, let the altered listing appear legitimate, potentially enabling malicious downloads. Researchers identified the misuse; Adoptium should revoke the key, issue a new signing key, and audit CI pipelines.]]></description>
+      <pubDate>Fri, 25 Dec 2026 06:09:38 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Zero-Click AirDrop Exploit Compromises iPhones in Contacts-Only Mode</title>
       <link>https://secubuzz.com/news/zero-click-airdrop-exploit-compromises-iphones-in-1c064c19</link>
@@ -17,10 +26,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Google Finds Root Backdoor in Debian Anacron</title>
-      <link>https://secubuzz.com/news/google-finds-root-backdoor-in-debian-anacron-4c9ed82d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-finds-root-backdoor-in-debian-anacron-4c9ed82d</guid>
-      <description><![CDATA[Google Security discovered a backdoor in Debian’s Anacron utility that can run a 4 KB payload with root privileges. The malicious code was inserted in December 2025 and shipped in Anacron 2.3-46 through 2.3-53, allowing attackers to execute arbitrary commands as the system owner without authentication.]]></description>
+      <title>Debian Anacron Backdoor Enables Root Execution</title>
+      <link>https://secubuzz.com/news/debian-anacron-backdoor-enables-root-execution-8464ba18</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/debian-anacron-backdoor-enables-root-execution-8464ba18</guid>
+      <description><![CDATA[A hidden backdoor in Debian’s anacron package (versions 2.3-46 through 2.3-53) allows attackers to execute arbitrary code with root privileges. The flaw, triggered by scheduled jobs, was inserted in December 2025 and can run a 4 KB payload without authentication. Debian has released a patch and users should upgrade immediately to mitigate the high-privilege threat.]]></description>
       <pubDate>Fri, 25 Dec 2026 02:41:25 GMT</pubDate>
       <source url="https://cybersecuritynews.com/debian-anacron-backdoor/">Cyber Security News</source>
       <category>Vulnerability</category>
@@ -446,15 +455,6 @@
       <description><![CDATA[Red Hat released OpenShift Serverless Logic 1.37.3 with an important security update addressing multiple vulnerabilities. The update includes fixes for several CVEs, each with a CVSS base score indicating significant risk, though specific IDs are not listed. Security teams should apply the update promptly; no workaround is available, and the fix mitigates the identified weaknesses.]]></description>
       <pubDate>Wed, 23 Dec 2026 21:18:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:122503">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Repos Compromise Enables Malware Loader Distribution</title>
-      <link>https://secubuzz.com/news/github-repos-compromise-enables-malware-loader-dis-727210f1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-repos-compromise-enables-malware-loader-dis-727210f1</guid>
-      <description><![CDATA[Compromised GitHub repositories were leveraged to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader. The supply-chain breach exploited trust in open-source hosting, enabling attackers to inject malicious code into legitimate package distributions and gain credential access. Security teams should audit repository access controls, enforce strict package signing, and monitor PyPI uploads for anomalous activity.]]></description>
-      <pubDate>Wed, 23 Dec 2026 21:14:55 GMT</pubDate>
-      <source url="https://socket.dev/blog/pyxcp-compromise">Socket.dev</source>
       <category>Vulnerability</category>
     </item>
   </channel>

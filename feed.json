@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "title": "Adoptium Key Leak Alters Temurin 17 Marketplace Listing",
+    "headline": "Adoptium Key Leak Alters Temurin 17 Marketplace Listing",
+    "summary": "A leaked Eclipse Adoptium signing key was used to sign a Temurin 17 marketplace listing that redirected to an external host. The compromised key, active for just over four minutes, let the altered listing appear legitimate, potentially enabling malicious downloads. Researchers identified the misuse; Adoptium should revoke the key, issue a new signing key, and audit CI pipelines.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-25T06:09:38.000Z",
+    "ingestedAt": "2026-12-25T06:21:05.292Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
     "sourceUrl": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
     "title": "Zero-Click AirDrop Exploit Compromises iPhones in Contacts-Only Mode",
@@ -18,18 +34,23 @@
   {
     "id": "https://cybersecuritynews.com/debian-anacron-backdoor/",
     "sourceUrl": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-    "title": "Google Finds Root Backdoor in Debian Anacron",
-    "headline": "Google Finds Root Backdoor in Debian Anacron",
-    "summary": "Google Security discovered a backdoor in Debian’s Anacron utility that can run a 4 KB payload with root privileges. The malicious code was inserted in December 2025 and shipped in Anacron 2.3-46 through 2.3-53, allowing attackers to execute arbitrary commands as the system owner without authentication.",
+    "title": "Debian Anacron Backdoor Enables Root Execution",
+    "headline": "Debian Anacron Backdoor Enables Root Execution",
+    "summary": "A hidden backdoor in Debian’s anacron package (versions 2.3-46 through 2.3-53) allows attackers to execute arbitrary code with root privileges. The flaw, triggered by scheduled jobs, was inserted in December 2025 and can run a 4 KB payload without authentication. Debian has released a patch and users should upgrade immediately to mitigate the high-privilege threat.",
     "category": "VULNERABILITY",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-25T02:41:25.000Z",
     "ingestedAt": "2026-12-25T04:43:07.673Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      }
+    ]
   },
   {
     "id": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
@@ -8166,22 +8187,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120230",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120230",
-    "title": "Red Hat Releases Important criu Security Update",
-    "headline": "Red Hat Releases Important criu Security Update",
-    "summary": "A security update addresses vulnerabilities in the criu checkpoint/restore utility on Red Hat Enterprise Linux 10, rated Important by Product Security. The update mitigates unspecified critical flaws that could allow local privilege escalation or denial of service, as indicated by CVSS scores linked to CVE references. Red Hat recommends applying the criu update immediately; no workaround is provided.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T13:01:52.000Z",
-    "ingestedAt": "2026-12-21T23:43:21.780Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120230",
     "additionalSources": []
   }
 ]

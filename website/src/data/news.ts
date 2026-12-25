@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "adoptium-key-leak-alters-temurin-17-marketplace-li-04999397",
+    "title": "Adoptium Key Leak Alters Temurin 17 Marketplace Listing",
+    "summary": "A leaked Eclipse Adoptium signing key was used to sign a Temurin 17 marketplace listing that redirected to an external host. The compromised key, active for just over four minutes, let the altered listing appear legitimate, potentially enabling malicious downloads. Researchers identified the misuse; Adoptium should revoke the key, issue a new signing key, and audit CI pipelines.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "publishedAt": "2026-12-25T06:09:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adoptium-key-leak-alters-temurin-17-marketplace-li",
+      "article-04999397",
+      "04999397",
+      "adoptium-key-leak-alters-temurin-17-marketplace-li-3a97d9",
+      "adoptium-key-leak-alters-temurin-17-marketplace-listing"
+    ]
+  },
+  {
     "slug": "zero-click-airdrop-exploit-compromises-iphones-in-1c064c19",
     "title": "Zero-Click AirDrop Exploit Compromises iPhones in Contacts-Only Mode",
     "summary": "A zero-click AirDrop attack showed an iPhone 18 Pro on iOS 27.3 could be compromised even when set to Contacts Only, as the device opened a malicious PDF. The flaw exploits the PDF renderer, bypassing Contacts-Only to enable remote code execution without user interaction.",
@@ -30,21 +49,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "google-finds-root-backdoor-in-debian-anacron-4c9ed82d",
-    "title": "Google Finds Root Backdoor in Debian Anacron",
-    "summary": "Google Security discovered a backdoor in Debian’s Anacron utility that can run a 4 KB payload with root privileges. The malicious code was inserted in December 2025 and shipped in Anacron 2.3-46 through 2.3-53, allowing attackers to execute arbitrary commands as the system owner without authentication.",
+    "slug": "debian-anacron-backdoor-enables-root-execution-8464ba18",
+    "title": "Debian Anacron Backdoor Enables Root Execution",
+    "summary": "A hidden backdoor in Debian’s anacron package (versions 2.3-46 through 2.3-53) allows attackers to execute arbitrary code with root privileges. The flaw, triggered by scheduled jobs, was inserted in December 2025 and can run a 4 KB payload without authentication. Debian has released a patch and users should upgrade immediately to mitigate the high-privilege threat.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/debian-anacron-backdoor/",
     "publishedAt": "2026-12-25T02:41:25.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      }
+    ],
     "aliases": [
-      "google-finds-root-backdoor-in-debian-anacron",
-      "article-4c9ed82d",
-      "4c9ed82d",
-      "google-finds-root-backdoor-in-debian-anacron-6c0f6e"
+      "debian-anacron-backdoor-enables-root-execution",
+      "article-8464ba18",
+      "8464ba18",
+      "debian-anacron-backdoor-enables-root-execution-6c0f6e"
     ]
   },
   {
@@ -9411,24 +9435,6 @@ export const news: NewsBrief[] = [
       "92713ec0",
       "eurostar-breach-involves-third-party-software-prov-535550",
       "eurostar-breach-involves-third-party-software-provider"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-criu-security-update-a86c31b5",
-    "title": "Red Hat Releases Important criu Security Update",
-    "summary": "A security update addresses vulnerabilities in the criu checkpoint/restore utility on Red Hat Enterprise Linux 10, rated Important by Product Security. The update mitigates unspecified critical flaws that could allow local privilege escalation or denial of service, as indicated by CVSS scores linked to CVE references. Red Hat recommends applying the criu update immediately; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120230",
-    "publishedAt": "2026-12-21T13:01:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-criu-security-update",
-      "article-a86c31b5",
-      "a86c31b5",
-      "red-hat-releases-important-criu-security-update-2efca4"
     ]
   }
 ];
