@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "adminer-releases-patch-docker-image-still-vulnerab-654a8ef8",
+    "title": "Adminer Releases Patch, Docker Image Still Vulnerable",
+    "summary": "Adminer version 6.3.4 addresses a critical pre-authentication RCE that allowed unauthenticated visitors to execute code via the login page on the web server. The flaw originates in the PostgreSQL connection handling code, rated 9.8/10 CVSS, and remains exploitable in the default Docker image shipped by the maintainer. Administrators should upgrade to v6.3.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "publishedAt": "2026-12-25T15:53:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adminer-releases-patch-docker-image-still-vulnerab",
+      "article-654a8ef8",
+      "654a8ef8",
+      "adminer-releases-patch-docker-image-still-vulnerab-6695cd",
+      "adminer-releases-patch-docker-image-still-vulnerable"
+    ]
+  },
+  {
     "slug": "japan-my-number-portal-breach-exposes-300k-records-32f6943f",
     "title": "Japan My Number Portal Breach Exposes 300k Records",
     "summary": "A cyberattack on two application systems linked to Japan’s My Number Portal may have exposed data of ~300,000 people. The breach appears to stem from an unknown vulnerability that enabled unauthorized extraction of records, including national ID numbers for ~9,000 individuals. The Digital Agency has issued an incident notice; affected users should monitor activity and change credentials.",
@@ -9400,24 +9419,6 @@ export const news: NewsBrief[] = [
       "article-15141caa",
       "15141caa",
       "us-cybersecurity-community-urged-to-act-5ec056"
-    ]
-  },
-  {
-    "slug": "2026-cybersecurity-speed-shift-85a14a78",
-    "title": "2026: Cybersecurity Speed Shift",
-    "summary": "The year 2026 saw AI-accelerated cyberattacks, a surge in vulnerability discoveries, and overwhelmed remediation processes, exposing systemic failures in security governance. These events highlighted the need to rethink technology integration, governance models, and security controls across enterprises. Industry analysts recommend adopting adaptive threat intelligence, automated patching, and resilient architecture to keep pace with evolving attack vectors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-    "publishedAt": "2026-12-21T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-cybersecurity-speed-shift",
-      "article-85a14a78",
-      "85a14a78",
-      "2026-cybersecurity-speed-shift-4e68c7"
     ]
   }
 ];

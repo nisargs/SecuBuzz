@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "title": "Adminer Releases Patch, Docker Image Still Vulnerable",
+    "headline": "Adminer Releases Patch, Docker Image Still Vulnerable",
+    "summary": "Adminer version 6.3.4 addresses a critical pre-authentication RCE that allowed unauthenticated visitors to execute code via the login page on the web server. The flaw originates in the PostgreSQL connection handling code, rated 9.8/10 CVSS, and remains exploitable in the default Docker image shipped by the maintainer. Administrators should upgrade to v6.3.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-25T15:53:47.000Z",
+    "ingestedAt": "2026-12-25T17:43:26.389Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
     "sourceUrl": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
     "title": "Japan My Number Portal Breach Exposes 300k Records",
@@ -8154,22 +8170,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-    "sourceUrl": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-    "title": "2026: Cybersecurity Speed Shift",
-    "headline": "2026: Cybersecurity Speed Shift",
-    "summary": "The year 2026 saw AI-accelerated cyberattacks, a surge in vulnerability discoveries, and overwhelmed remediation processes, exposing systemic failures in security governance. These events highlighted the need to rethink technology integration, governance models, and security controls across enterprises. Industry analysts recommend adopting adaptive threat intelligence, automated patching, and resilient architecture to keep pace with evolving attack vectors.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-21T14:00:00.000Z",
-    "ingestedAt": "2026-12-21T16:43:56.717Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
     "additionalSources": []
   }
 ]
