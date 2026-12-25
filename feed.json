@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "title": "Interpol Seizes $142M, Identifies 5,760 Fraud Suspects",
+    "headline": "Interpol Seizes $142M, Identifies 5,760 Fraud Suspects",
+    "summary": "Interpol-led Operation HAECHI-VII targeted cyber-enabled financial fraud, seizing $142 million and identifying 5,760 suspects across 30 countries. The crackdown focused on voice-phishing, romance-scam, and other social-engineering schemes, exposing the scale of global financial crime and the need for robust identity-verification controls.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-25T22:10:54.000Z",
+    "ingestedAt": "2026-12-25T23:43:19.814Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "sourceUrl": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "title": "University Firewall Used to Scan 351,000 WordPress Sites",
@@ -8154,22 +8170,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120310",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.cybernewsai.com/blog/o-unc-103-artex-ai-attacks-chipmakers-federal-agencies",
-    "sourceUrl": "https://www.cybernewsai.com/blog/o-unc-103-artex-ai-attacks-chipmakers-federal-agencies",
-    "title": "Okta tracks PRC-aligned O-UNC-103 using ARTEX AI agents",
-    "headline": "Okta tracks PRC-aligned O-UNC-103 using ARTEX AI agents",
-    "summary": "Okta reports PRC-aligned O-UNC-103 uses ARTEX AI agents to target U.S. chipmakers, regulators, and media via stolen tokens. The attackers exploit compromised Okta credentials to bypass MFA and gain privileged access, with no public exploit code disclosed. Security teams should enforce token rotation, enable adaptive MFA, and monitor anomalous API activity to mitigate the threat.",
-    "category": "NATION_STATE",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "publishedAt": "2026-12-21T14:15:20.000Z",
-    "ingestedAt": "2026-12-22T02:43:19.498Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.cybernewsai.com/blog/o-unc-103-artex-ai-attacks-chipmakers-federal-agencies",
     "additionalSources": []
   }
 ]

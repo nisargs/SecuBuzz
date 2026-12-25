@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:43:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Interpol Seizes $142M, Identifies 5,760 Fraud Suspects</title>
+      <link>https://secubuzz.com/news/interpol-seizes-142m-identifies-5-760-fraud-suspec-1c3e20a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/interpol-seizes-142m-identifies-5-760-fraud-suspec-1c3e20a2</guid>
+      <description><![CDATA[Interpol-led Operation HAECHI-VII targeted cyber-enabled financial fraud, seizing $142 million and identifying 5,760 suspects across 30 countries. The crackdown focused on voice-phishing, romance-scam, and other social-engineering schemes, exposing the scale of global financial crime and the need for robust identity-verification controls.]]></description>
+      <pubDate>Fri, 25 Dec 2026 22:10:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>University Firewall Used to Scan 351,000 WordPress Sites</title>
       <link>https://secubuzz.com/news/university-firewall-used-to-scan-351-000-wordpress-c78e02ca</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 05:48:28 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">The Hacker News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Healthcare Lagging in Identity Recovery Testing</title>
-      <link>https://secubuzz.com/news/healthcare-lagging-in-identity-recovery-testing-2a9f3b67</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-lagging-in-identity-recovery-testing-2a9f3b67</guid>
-      <description><![CDATA[Healthcare organizations face the lowest success rate in identity recovery testing, with 65% struggling to monitor non-human identities. The difficulty stems from service accounts, application identities, API keys, and AI agents that grant automated processes cross-network access, expanding the attack surface. The Quest State of ITDR 2027 report recommends strengthening monitoring and recovery controls for non-human identities to reduce exposure.]]></description>
-      <pubDate>Thu, 24 Dec 2026 05:30:29 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

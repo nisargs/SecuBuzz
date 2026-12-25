@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "interpol-seizes-142m-identifies-5-760-fraud-suspec-1c3e20a2",
+    "title": "Interpol Seizes $142M, Identifies 5,760 Fraud Suspects",
+    "summary": "Interpol-led Operation HAECHI-VII targeted cyber-enabled financial fraud, seizing $142 million and identifying 5,760 suspects across 30 countries. The crackdown focused on voice-phishing, romance-scam, and other social-engineering schemes, exposing the scale of global financial crime and the need for robust identity-verification controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "publishedAt": "2026-12-25T22:10:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "interpol-seizes-142m-identifies-5-760-fraud-suspec",
+      "article-1c3e20a2",
+      "1c3e20a2",
+      "interpol-seizes-142m-identifies-5-760-fraud-suspec-642e30",
+      "interpol-seizes-142m-identifies-5-760-fraud-suspects"
+    ]
+  },
+  {
     "slug": "university-firewall-used-to-scan-351-000-wordpress-c78e02ca",
     "title": "University Firewall Used to Scan 351,000 WordPress Sites",
     "summary": "An attacker used a FreeBSD-based OPNsense firewall in an Indonesian university to launch a large-scale WordPress scanning campaign. The compromised firewall acted as a proxy, letting the actor probe over 351,000 sites for vulnerabilities without exposing university systems; no exfiltration was reported. The university should isolate the firewall, apply OPNsense updates, and monitor outbound traffic for scanning.",
@@ -9401,25 +9420,6 @@ export const news: NewsBrief[] = [
       "bb1e6093",
       "rhel-10-valkey-update-improves-security-and-fixes-2efca8",
       "rhel-10-valkey-update-improves-security-and-fixes-bugs"
-    ]
-  },
-  {
-    "slug": "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a-e0a99d77",
-    "title": "Okta tracks PRC-aligned O-UNC-103 using ARTEX AI agents",
-    "summary": "Okta reports PRC-aligned O-UNC-103 uses ARTEX AI agents to target U.S. chipmakers, regulators, and media via stolen tokens. The attackers exploit compromised Okta credentials to bypass MFA and gain privileged access, with no public exploit code disclosed. Security teams should enforce token rotation, enable adaptive MFA, and monitor anomalous API activity to mitigate the threat.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/o-unc-103-artex-ai-attacks-chipmakers-federal-agencies",
-    "publishedAt": "2026-12-21T14:15:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a",
-      "article-e0a99d77",
-      "e0a99d77",
-      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-a-2cd2e8",
-      "okta-tracks-prc-aligned-o-unc-103-using-artex-ai-agents"
     ]
   }
 ];
