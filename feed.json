@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
+    "title": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
+    "headline": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
+    "summary": "CISA lists four exploited vulnerabilities in Movable Type and Quantum CatDV, adding them to KEV with a December 26 deadline. Public PoCs for mt-wizard.cgi are already available, indicating active exploitation potential and high risk of remote code execution. Affected vendors should deploy the published patches immediately and monitor for exploitation attempts, while security teams verify configuration hardening.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-25T02:10:00.000Z",
+    "ingestedAt": "2026-12-25T02:43:12.182Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.cybernewsai.com/blog/trellix-hx-cve-2026-13403-107105-107101-exploited",
+    "sourceUrl": "https://www.cybernewsai.com/blog/trellix-hx-cve-2026-13403-107105-107101-exploited",
+    "title": "Trellix HX Vulnerabilities Exploited, CVE-2026-13403 Patch Released",
+    "headline": "Trellix HX Vulnerabilities Exploited, CVE-2026-13403 Patch Released",
+    "summary": "Attackers exploit three critical Trellix HX flaws, including unauthenticated SSRF-to-RCE CVE-2026-13403, targeting the enterprise security platform. The flaw permits remote code execution via port 3000, with public PoC evidence and active exploitation reported by EU agencies, indicating high severity. Trellix issued a patch for CVE-2026-13403 and port-3000 guidance; security teams should apply the update immediately and verify configuration changes.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-25T01:55:00.000Z",
+    "ingestedAt": "2026-12-25T02:43:12.182Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/trellix-hx-cve-2026-13403-107105-107101-exploited",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "title": "Singapore NHG Health Breach Exposes 1.1 Million Records",
@@ -8151,38 +8183,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120258",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120197",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120197",
-    "title": "Red Hat Kernel Update for RHEL 9.8 Addresses Vulnerabilities",
-    "headline": "Red Hat Kernel Update for RHEL 9.8 Addresses Vulnerabilities",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9.8 Extended Update Support, addressing multiple kernel vulnerabilities. The update is rated Important, with CVSS base scores provided for each vulnerability via the CVE links in the references. Security teams should apply the patch immediately to mitigate potential exploitation of the kernel flaws.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T12:37:30.000Z",
-    "ingestedAt": "2026-12-21T14:43:11.225Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120197",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120259",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120259",
-    "title": "Red Hat Issues Important WebKit2gtk3 Update",
-    "headline": "Red Hat Issues Important WebKit2gtk3 Update",
-    "summary": "Red Hat issued an Important security update for webkit2gtk3 on RHEL 8.6, fixing vulnerabilities that could enable remote code execution via malformed web content. The update cites several CVE identifiers with CVSS scores indicating high severity, but no public exploit or PoC has been released. Apply RHSA-2026:120259 immediately or upgrade to RHEL 8.6 Extended Update Support to mitigate potential exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T12:34:33.000Z",
-    "ingestedAt": "2026-12-21T22:43:22.223Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120259",
     "additionalSources": []
   }
 ]
