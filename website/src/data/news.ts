@@ -65,21 +65,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "anacron-backdoor-enables-local-code-execution-0f408923",
-    "title": "Anacron Backdoor Enables Local Code Execution",
-    "summary": "Anacron contains a hidden backdoor in its job script hash verification routine, discovered by Charlie Schaezlein. The flaw permits a local attacker to execute arbitrary code with administrative privileges, potentially compromising system integrity. Ubuntu Security Notices recommends applying the official patch immediately to eliminate the backdoor and prevent privilege escalation.",
+    "slug": "anacron-backdoor-enables-local-privilege-escalatio-3bfe779e",
+    "title": "Anacron Backdoor Enables Local Privilege Escalation in Debian, Ubuntu, and Kali",
+    "summary": "Anacron, a cron replacement used by Debian, Ubuntu, and Kali, contains a hidden backdoor that allows local attackers to gain root privileges. The flaw exploits a flaw in the job script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "Ubuntu Security Notices",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
     "publishedAt": "2026-12-25T10:15:48.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      }
+    ],
     "aliases": [
-      "anacron-backdoor-enables-local-code-execution",
-      "article-0f408923",
-      "0f408923",
-      "anacron-backdoor-enables-local-code-execution-7e09e8"
+      "anacron-backdoor-enables-local-privilege-escalatio",
+      "article-3bfe779e",
+      "3bfe779e",
+      "anacron-backdoor-enables-local-privilege-escalatio-7e09e8",
+      "anacron-backdoor-enables-local-privilege-escalation-in-debia"
     ]
   },
   {

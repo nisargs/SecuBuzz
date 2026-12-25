@@ -50,9 +50,9 @@
   {
     "id": "https://ubuntu.com/security/notices/USN-9926-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
-    "title": "Anacron Backdoor Enables Local Code Execution",
-    "headline": "Anacron Backdoor Enables Local Code Execution",
-    "summary": "Anacron contains a hidden backdoor in its job script hash verification routine, discovered by Charlie Schaezlein. The flaw permits a local attacker to execute arbitrary code with administrative privileges, potentially compromising system integrity. Ubuntu Security Notices recommends applying the official patch immediately to eliminate the backdoor and prevent privilege escalation.",
+    "title": "Anacron Backdoor Enables Local Privilege Escalation in Debian, Ubuntu, and Kali",
+    "headline": "Anacron Backdoor Enables Local Privilege Escalation in Debian, Ubuntu, and Kali",
+    "summary": "Anacron, a cron replacement used by Debian, Ubuntu, and Kali, contains a hidden backdoor that allows local attackers to gain root privileges. The flaw exploits a flaw in the job script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.",
     "category": "VULNERABILITY",
     "severity": "HIGH",
     "source": "Ubuntu Security Notices",
@@ -61,7 +61,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9926-1",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      }
+    ]
   },
   {
     "id": "https://isc.sans.edu/diary/rss/33654",
