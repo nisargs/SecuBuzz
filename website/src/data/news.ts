@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "webrtc-skimmer-compromises-32-000-supr-credit-card-bc3c2588",
+    "title": "WebRTC Skimmer Compromises 32,000 Supré Credit Card Records",
+    "summary": "A WebRTC-based skimmer infiltrated Supré’s checkout page, exposing over 32,000 customers’ credit card details. The skimmer exploited a client-side WebRTC data leak, capturing payment tokens without authentication from Nov 10 to Dec 24, 2026, compromising cardholder data. Supré issued a security advisory, urging customers to delete stored payment data and update browsers while investigating the skimmer’s source.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "publishedAt": "2026-12-26T06:46:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "webrtc-skimmer-compromises-32-000-supr-credit-card",
+      "article-bc3c2588",
+      "bc3c2588",
+      "webrtc-skimmer-compromises-32-000-supr-credit-card-15b886",
+      "webrtc-skimmer-compromises-32-000-supr-credit-card-records"
+    ]
+  },
+  {
     "slug": "apple-tls-flaw-enables-traffic-interception-on-pub-e176ff8b",
     "title": "Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi",
     "summary": "A TLS validation flaw in Apple’s iOS and macOS, CVE-2026-114015, lets attackers on untrusted networks intercept encrypted traffic from iPhones and Macs. The flaw arises from improper destination verification during TLS handshakes, enabling man-in-the-middle attacks that bypass certificate pinning. Apple issued a patch on December 21, 2026, in iOS 27.3.1 and iPadOS; users must update immediately.",
@@ -9404,24 +9423,6 @@ export const news: NewsBrief[] = [
       "article-aa0d2ce0",
       "aa0d2ce0",
       "red-hat-releases-important-sqlite-update-for-rhel8-2efcab"
-    ]
-  },
-  {
-    "slug": "rhel-10-net-snmp-update-addresses-security-issues-a45ba0be",
-    "title": "RHEL 10 Net-snmp Update Addresses Security Issues",
-    "summary": "Red Hat released an important security update for net-snmp on RHEL 10, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores indicating significant risk, though specific identifiers are not listed. Administrators should apply the net-snmp update promptly and verify the patch status immediately to mitigate critical potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120308",
-    "publishedAt": "2026-12-21T14:17:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-10-net-snmp-update-addresses-security-issues",
-      "article-a45ba0be",
-      "a45ba0be",
-      "rhel-10-net-snmp-update-addresses-security-issues-2efca8"
     ]
   }
 ];

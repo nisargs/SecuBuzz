@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:26:25 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>WebRTC Skimmer Compromises 32,000 Supré Credit Card Records</title>
+      <link>https://secubuzz.com/news/webrtc-skimmer-compromises-32-000-supr-credit-card-bc3c2588</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/webrtc-skimmer-compromises-32-000-supr-credit-card-bc3c2588</guid>
+      <description><![CDATA[A WebRTC-based skimmer infiltrated Supré’s checkout page, exposing over 32,000 customers’ credit card details. The skimmer exploited a client-side WebRTC data leak, capturing payment tokens without authentication from Nov 10 to Dec 24, 2026, compromising cardholder data. Supré issued a security advisory, urging customers to delete stored payment data and update browsers while investigating the skimmer’s source.]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:46:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi</title>
       <link>https://secubuzz.com/news/apple-tls-flaw-enables-traffic-interception-on-pub-e176ff8b</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[The piece ranks business VPNs suitable for small companies in 2027, focusing on secure remote access and cloud-delivered zero-trust models. It notes the transition from single office tunnels to cloud-based solutions that enforce policy centrally and integrate with zero-trust ecosystems. Decision makers should evaluate vendors for scalability, ease of deployment, and alignment with zero-trust principles.]]></description>
       <pubDate>Thu, 24 Dec 2026 07:43:27 GMT</pubDate>
       <source url="https://cybersecuritynews.com/business-vpn-for-small-business/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Enhances Android Malware Capabilities</title>
-      <link>https://secubuzz.com/news/ai-enhances-android-malware-capabilities-6f0afe22</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-enhances-android-malware-capabilities-6f0afe22</guid>
-      <description><![CDATA[Cybercriminals embed generative AI into Android malware, enabling dynamic decision-making and device control. Zscaler’s ThreatLabz 2026 Mobile Report shows PromptSpy uses AI to choose actions on infected devices, blocking 22 million malware transactions from September 2025 to August 2026. Security teams should monitor AI-driven malware signatures, update endpoint protection, and block suspicious traffic to mitigate evolving threats.]]></description>
-      <pubDate>Thu, 24 Dec 2026 06:00:09 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

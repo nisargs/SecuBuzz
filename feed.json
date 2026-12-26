@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "title": "WebRTC Skimmer Compromises 32,000 Supré Credit Card Records",
+    "headline": "WebRTC Skimmer Compromises 32,000 Supré Credit Card Records",
+    "summary": "A WebRTC-based skimmer infiltrated Supré’s checkout page, exposing over 32,000 customers’ credit card details. The skimmer exploited a client-side WebRTC data leak, capturing payment tokens without authentication from Nov 10 to Dec 24, 2026, compromising cardholder data. Supré issued a security advisory, urging customers to delete stored payment data and update browsers while investigating the skimmer’s source.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-26T06:46:11.000Z",
+    "ingestedAt": "2026-12-26T07:26:20.230Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/apple-tls-vulnerability/",
     "sourceUrl": "https://cybersecuritynews.com/apple-tls-vulnerability/",
     "title": "Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi",
@@ -8154,22 +8170,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120404",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120308",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120308",
-    "title": "RHEL 10 Net-snmp Update Addresses Security Issues",
-    "headline": "RHEL 10 Net-snmp Update Addresses Security Issues",
-    "summary": "Red Hat released an important security update for net-snmp on RHEL 10, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores indicating significant risk, though specific identifiers are not listed. Administrators should apply the net-snmp update promptly and verify the patch status immediately to mitigate critical potential exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T14:17:58.000Z",
-    "ingestedAt": "2026-12-21T17:43:22.966Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120308",
     "additionalSources": []
   }
 ]
