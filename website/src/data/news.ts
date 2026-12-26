@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "orlando-health-blames-ai-powered-artex-attack-for-970d3e4e",
+    "title": "Orlando Health Blames AI-Powered ARTEX Attack for Disruption",
+    "summary": "An AI-powered ARTEX cyberattack disrupted Orlando Health’s IT systems, forcing critical services offline. The attack used ARTEX’s automated phishing and credential-stealing modules, exploiting weak MFA and unpatched web portals to gain privileged access and exfiltrate patient data. Orlando Health applied emergency patches, disabled vulnerable services, and enforced MFA; the vendor issued a security advisory recommending firmware updates and monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "publishedAt": "2026-12-26T16:49:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "orlando-health-blames-ai-powered-artex-attack-for",
+      "article-970d3e4e",
+      "970d3e4e",
+      "orlando-health-blames-ai-powered-artex-attack-for-4adf0d",
+      "orlando-health-blames-ai-powered-artex-attack-for-disruption"
+    ]
+  },
+  {
     "slug": "coinbase-exploit-steals-80m-on-christmas-day-bcc084df",
     "title": "Coinbase Exploit Steals $80M on Christmas Day",
     "summary": "Coinbase confirmed a platform vulnerability exploited on Christmas Day, enabling threat actors to siphon $80 million in corporate crypto funds. The breach followed reports of over $86 million in suspicious withdrawals, indicating attackers leveraged an undisclosed flaw to bypass authentication controls. Coinbase has issued a patch and recommends users enable multi-factor authentication and monitor account activity for anomalous transfers.",
@@ -9408,25 +9427,6 @@ export const news: NewsBrief[] = [
       "article-2d0ecce3",
       "2d0ecce3",
       "rhsa-2026-120405-important-kernel-security-update-2efcab"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-120433-important-libvirt-security-bug-fi-0b431615",
-    "title": "RHSA-2026:120433: Important: libvirt security, bug fix, and enhancement update",
-    "summary": "An update for libvirt is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120433",
-    "publishedAt": "2026-12-21T14:43:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-120433-important-libvirt-security-bug-fi",
-      "article-0b431615",
-      "0b431615",
-      "rhsa-2026-120433-important-libvirt-security-bug-fi-2efcac",
-      "rhsa-2026-120433-important-libvirt-security-bug-fix-and-enha"
     ]
   }
 ];

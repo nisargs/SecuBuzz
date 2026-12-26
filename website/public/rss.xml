@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:43:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:43:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Orlando Health Blames AI-Powered ARTEX Attack for Disruption</title>
+      <link>https://secubuzz.com/news/orlando-health-blames-ai-powered-artex-attack-for-970d3e4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/orlando-health-blames-ai-powered-artex-attack-for-970d3e4e</guid>
+      <description><![CDATA[An AI-powered ARTEX cyberattack disrupted Orlando Health’s IT systems, forcing critical services offline. The attack used ARTEX’s automated phishing and credential-stealing modules, exploiting weak MFA and unpatched web portals to gain privileged access and exfiltrate patient data. Orlando Health applied emergency patches, disabled vulnerable services, and enforced MFA; the vendor issued a security advisory recommending firmware updates and monitoring.]]></description>
+      <pubDate>Sat, 26 Dec 2026 16:49:38 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Coinbase Exploit Steals $80M on Christmas Day</title>
       <link>https://secubuzz.com/news/coinbase-exploit-steals-80m-on-christmas-day-bcc084df</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 09:24:19 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Malwarebytes Secures Level 1 Certification Across All Effitas Tests</title>
-      <link>https://secubuzz.com/news/malwarebytes-secures-level-1-certification-across-0e1bb0d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malwarebytes-secures-level-1-certification-across-0e1bb0d5</guid>
-      <description><![CDATA[Malwarebytes Premium Security achieved Level 1 certification in all six MRG Effitas consumer security assessments for 2026. The tests evaluate protection against malware, ransomware, phishing, and zero-day exploits, indicating the product’s robust threat detection and response capabilities. Organizations can adopt Malwarebytes Premium to strengthen endpoint security and meet compliance requirements.]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:06:11 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026">Malwarebytes Labs</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
