@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "title": "Coinbase Exploit Steals $80M on Christmas Day",
+    "headline": "Coinbase Exploit Steals $80M on Christmas Day",
+    "summary": "Coinbase confirmed a platform vulnerability exploited on Christmas Day, enabling threat actors to siphon $80 million in corporate crypto funds. The breach followed reports of over $86 million in suspicious withdrawals, indicating attackers leveraged an undisclosed flaw to bypass authentication controls. Coinbase has issued a patch and recommends users enable multi-factor authentication and monitor account activity for anomalous transfers.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-26T15:32:34.000Z",
+    "ingestedAt": "2026-12-26T15:43:11.093Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "title": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
@@ -8159,21 +8175,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
-    "title": "Red Hat Advises on Multiple Product Vulnerabilities",
-    "headline": "Red Hat Advises on Multiple Product Vulnerabilities",
-    "summary": "Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-21T14:37:35.000Z",
-    "ingestedAt": "2026-12-21T16:43:56.715Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
-    "additionalSources": []
   }
 ]

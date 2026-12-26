@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "coinbase-exploit-steals-80m-on-christmas-day-bcc084df",
+    "title": "Coinbase Exploit Steals $80M on Christmas Day",
+    "summary": "Coinbase confirmed a platform vulnerability exploited on Christmas Day, enabling threat actors to siphon $80 million in corporate crypto funds. The breach followed reports of over $86 million in suspicious withdrawals, indicating attackers leveraged an undisclosed flaw to bypass authentication controls. Coinbase has issued a patch and recommends users enable multi-factor authentication and monitor account activity for anomalous transfers.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "publishedAt": "2026-12-26T15:32:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-exploit-steals-80m-on-christmas-day",
+      "article-bcc084df",
+      "bcc084df",
+      "coinbase-exploit-steals-80m-on-christmas-day-4198fe"
+    ]
+  },
+  {
     "slug": "kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71",
     "title": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
     "summary": "Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.",
@@ -9409,25 +9427,6 @@ export const news: NewsBrief[] = [
       "0b431615",
       "rhsa-2026-120433-important-libvirt-security-bug-fi-2efcac",
       "rhsa-2026-120433-important-libvirt-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "red-hat-advises-on-multiple-product-vulnerabilitie-d4cdd806",
-    "title": "Red Hat Advises on Multiple Product Vulnerabilities",
-    "summary": "Red Hat advisory AV26-1291 flags vulnerabilities in AWS Load Balancer Operator, Migration Toolkit for Virtualization 2.12/5.0, Red Hat Certificate System, and bpfman Operator. The flaws involve improper certificate validation and configuration handling, potentially allowing unauthorized access, but no active exploitation has been reported. Red Hat advises applying the latest patches as released and reviewing the advisory for mitigation guidance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
-    "publishedAt": "2026-12-21T14:37:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-advises-on-multiple-product-vulnerabilitie",
-      "article-d4cdd806",
-      "d4cdd806",
-      "red-hat-advises-on-multiple-product-vulnerabilitie-cc2dca",
-      "red-hat-advises-on-multiple-product-vulnerabilities"
     ]
   }
 ];

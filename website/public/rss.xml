@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:57:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:43:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Coinbase Exploit Steals $80M on Christmas Day</title>
+      <link>https://secubuzz.com/news/coinbase-exploit-steals-80m-on-christmas-day-bcc084df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-exploit-steals-80m-on-christmas-day-bcc084df</guid>
+      <description><![CDATA[Coinbase confirmed a platform vulnerability exploited on Christmas Day, enabling threat actors to siphon $80 million in corporate crypto funds. The breach followed reports of over $86 million in suspicious withdrawals, indicating attackers leveraged an undisclosed flaw to bypass authentication controls. Coinbase has issued a patch and recommends users enable multi-factor authentication and monitor account activity for anomalous transfers.]]></description>
+      <pubDate>Sat, 26 Dec 2026 15:32:34 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Kali Linux 2026.4 Adds GNOME 51 and New Tools</title>
       <link>https://secubuzz.com/news/kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Malwarebytes Premium Security achieved Level 1 certification in all six MRG Effitas consumer security assessments for 2026. The tests evaluate protection against malware, ransomware, phishing, and zero-day exploits, indicating the product’s robust threat detection and response capabilities. Organizations can adopt Malwarebytes Premium to strengthen endpoint security and meet compliance requirements.]]></description>
       <pubDate>Thu, 24 Dec 2026 09:06:11 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Palo Alto Networks Acquires Terra Security for AI-Driven Penetration Testing</title>
-      <link>https://secubuzz.com/news/palo-alto-networks-acquires-terra-security-for-ai-c150c346</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-networks-acquires-terra-security-for-ai-c150c346</guid>
-      <description><![CDATA[Palo Alto Networks announced the acquisition of Terra Security, a firm specializing in AI-powered penetration testing. The $500 million deal will integrate Terra’s threat simulation tools into Palo Alto’s Cortex platform, expanding automated security testing. The deal will close in fiscal Q3 2027, pending approval, and lets Terra customers keep using its tech in a unified platform.]]></description>
-      <pubDate>Thu, 24 Dec 2026 08:59:53 GMT</pubDate>
-      <source url="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">SecurityWeek</source>
       <category>General</category>
     </item>
   </channel>
