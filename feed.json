@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+    "sourceUrl": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+    "title": "Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi",
+    "headline": "Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi",
+    "summary": "A TLS validation flaw in Apple’s iOS and macOS, CVE-2026-114015, lets attackers on untrusted networks intercept encrypted traffic from iPhones and Macs. The flaw arises from improper destination verification during TLS handshakes, enabling man-in-the-middle attacks that bypass certificate pinning. Apple issued a patch on December 21, 2026, in iOS 27.3.1 and iPadOS; users must update immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-26T03:31:32.000Z",
+    "ingestedAt": "2026-12-26T03:43:23.586Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "sourceUrl": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "title": "Interpol Seizes $142M, Identifies 5,760 Fraud Suspects",
@@ -8154,22 +8170,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120308",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120310",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120310",
-    "title": "RHEL 10 Valkey Update Improves Security and Fixes Bugs",
-    "headline": "RHEL 10 Valkey Update Improves Security and Fixes Bugs",
-    "summary": "Red Hat issued an important security update for valkey on RHEL 10, incorporating bug fixes and enhancements. The advisory lists multiple CVEs with CVSS scores that denote elevated risk, though specific identifiers are omitted. System administrators should install the valkey update immediately and confirm the patch to reduce exposure to known vulnerabilities.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T14:16:12.000Z",
-    "ingestedAt": "2026-12-21T17:43:22.966Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120310",
     "additionalSources": []
   }
 ]

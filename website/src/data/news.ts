@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apple-tls-flaw-enables-traffic-interception-on-pub-e176ff8b",
+    "title": "Apple TLS Flaw Enables Traffic Interception on Public Wi-Fi",
+    "summary": "A TLS validation flaw in Apple’s iOS and macOS, CVE-2026-114015, lets attackers on untrusted networks intercept encrypted traffic from iPhones and Macs. The flaw arises from improper destination verification during TLS handshakes, enabling man-in-the-middle attacks that bypass certificate pinning. Apple issued a patch on December 21, 2026, in iOS 27.3.1 and iPadOS; users must update immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+    "publishedAt": "2026-12-26T03:31:32.000Z",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-tls-flaw-enables-traffic-interception-on-pub",
+      "article-e176ff8b",
+      "e176ff8b",
+      "apple-tls-flaw-enables-traffic-interception-on-pub-590a19",
+      "apple-tls-flaw-enables-traffic-interception-on-public-wi-fi"
+    ]
+  },
+  {
     "slug": "interpol-seizes-142m-identifies-5-760-fraud-suspec-1c3e20a2",
     "title": "Interpol Seizes $142M, Identifies 5,760 Fraud Suspects",
     "summary": "Interpol-led Operation HAECHI-VII targeted cyber-enabled financial fraud, seizing $142 million and identifying 5,760 suspects across 30 countries. The crackdown focused on voice-phishing, romance-scam, and other social-engineering schemes, exposing the scale of global financial crime and the need for robust identity-verification controls.",
@@ -9401,25 +9422,6 @@ export const news: NewsBrief[] = [
       "article-a45ba0be",
       "a45ba0be",
       "rhel-10-net-snmp-update-addresses-security-issues-2efca8"
-    ]
-  },
-  {
-    "slug": "rhel-10-valkey-update-improves-security-and-fixes-bb1e6093",
-    "title": "RHEL 10 Valkey Update Improves Security and Fixes Bugs",
-    "summary": "Red Hat issued an important security update for valkey on RHEL 10, incorporating bug fixes and enhancements. The advisory lists multiple CVEs with CVSS scores that denote elevated risk, though specific identifiers are omitted. System administrators should install the valkey update immediately and confirm the patch to reduce exposure to known vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120310",
-    "publishedAt": "2026-12-21T14:16:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-10-valkey-update-improves-security-and-fixes",
-      "article-bb1e6093",
-      "bb1e6093",
-      "rhel-10-valkey-update-improves-security-and-fixes-2efca8",
-      "rhel-10-valkey-update-improves-security-and-fixes-bugs"
     ]
   }
 ];
