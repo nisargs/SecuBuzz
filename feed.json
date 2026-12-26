@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "title": "Nexi Breach Reveals Card Data From 42,000 Transactions",
+    "headline": "Nexi Breach Reveals Card Data From 42,000 Transactions",
+    "summary": "Nexi detected unauthorized access to its systems on December 10, 2026, exposing payment transaction data from approximately 42,000 customers. The breach allowed attackers to harvest card details and CVVs, compromising sensitive payment information and potentially enabling fraud. Nexi has issued a security advisory and is working with payment processors to enforce additional monitoring and remediate affected systems.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-26T08:47:44.000Z",
+    "ingestedAt": "2026-12-26T09:43:08.336Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
     "sourceUrl": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
     "title": "WebRTC Skimmer Compromises 32,000 Supré Credit Card Records",
@@ -8155,21 +8171,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120404",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120404",
-    "title": "Red Hat Releases Important SQLite Update for RHEL8",
-    "headline": "Red Hat Releases Important SQLite Update for RHEL8",
-    "summary": "Red Hat issued RHSA-2026:120404, delivering an important security update for SQLite on Red Hat Enterprise Linux 8. The update addresses a critical flaw identified by CVE references, with a CVSS base score indicating significant risk to authentication and data integrity. Administrators should apply the patch immediately and verify compatibility with existing applications.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T14:32:33.000Z",
-    "ingestedAt": "2026-12-21T16:43:56.716Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120404",
-    "additionalSources": []
   }
 ]

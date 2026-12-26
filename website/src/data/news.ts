@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nexi-breach-reveals-card-data-from-42-000-transact-ff980b8c",
+    "title": "Nexi Breach Reveals Card Data From 42,000 Transactions",
+    "summary": "Nexi detected unauthorized access to its systems on December 10, 2026, exposing payment transaction data from approximately 42,000 customers. The breach allowed attackers to harvest card details and CVVs, compromising sensitive payment information and potentially enabling fraud. Nexi has issued a security advisory and is working with payment processors to enforce additional monitoring and remediate affected systems.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "publishedAt": "2026-12-26T08:47:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nexi-breach-reveals-card-data-from-42-000-transact",
+      "article-ff980b8c",
+      "ff980b8c",
+      "nexi-breach-reveals-card-data-from-42-000-transact-6a70f1",
+      "nexi-breach-reveals-card-data-from-42-000-transactions"
+    ]
+  },
+  {
     "slug": "webrtc-skimmer-compromises-32-000-supr-credit-card-bc3c2588",
     "title": "WebRTC Skimmer Compromises 32,000 Supré Credit Card Records",
     "summary": "A WebRTC-based skimmer infiltrated Supré’s checkout page, exposing over 32,000 customers’ credit card details. The skimmer exploited a client-side WebRTC data leak, capturing payment tokens without authentication from Nov 10 to Dec 24, 2026, compromising cardholder data. Supré issued a security advisory, urging customers to delete stored payment data and update browsers while investigating the skimmer’s source.",
@@ -9405,24 +9424,6 @@ export const news: NewsBrief[] = [
       "fc56831c",
       "china-linked-attackers-used-ai-agents-to-target-ne-60b6a7",
       "china-linked-attackers-used-ai-agents-to-target-nearly-300-o"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-sqlite-update-for-rhel8-aa0d2ce0",
-    "title": "Red Hat Releases Important SQLite Update for RHEL8",
-    "summary": "Red Hat issued RHSA-2026:120404, delivering an important security update for SQLite on Red Hat Enterprise Linux 8. The update addresses a critical flaw identified by CVE references, with a CVSS base score indicating significant risk to authentication and data integrity. Administrators should apply the patch immediately and verify compatibility with existing applications.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120404",
-    "publishedAt": "2026-12-21T14:32:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-sqlite-update-for-rhel8",
-      "article-aa0d2ce0",
-      "aa0d2ce0",
-      "red-hat-releases-important-sqlite-update-for-rhel8-2efcab"
     ]
   }
 ];
