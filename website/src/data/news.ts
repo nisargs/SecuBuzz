@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "adminer-pre-auth-rce-affects-docker-image-4b7a11e4",
+    "title": "Adminer Pre-Auth RCE Affects Docker Image",
+    "summary": "A pre-authentication RCE flaw in Adminer 6.3.2, GHSA-ppcf-545x-q33p, exists in the Docker Hub image, enabling code execution without credentials. Rated CVSS 9.8, the flaw exploits a deserialization bug that lets attackers run arbitrary code with a crafted payload. Adminer 6.3.4 fixes the issue; users should pull the updated image or apply the patch and deploy Sigma or KQL hunts.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
+    "publishedAt": "2026-12-26T22:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adminer-pre-auth-rce-affects-docker-image",
+      "article-4b7a11e4",
+      "4b7a11e4",
+      "adminer-pre-auth-rce-affects-docker-image-7bba82"
+    ]
+  },
+  {
     "slug": "orlando-health-blames-ai-powered-artex-attack-for-970d3e4e",
     "title": "Orlando Health Blames AI-Powered ARTEX Attack for Disruption",
     "summary": "An AI-powered ARTEX cyberattack disrupted Orlando Health’s IT systems, forcing critical services offline. The attack used ARTEX’s automated phishing and credential-stealing modules, exploiting weak MFA and unpatched web portals to gain privileged access and exfiltrate patient data. Orlando Health applied emergency patches, disabled vulnerable services, and enforced MFA; the vendor issued a security advisory recommending firmware updates and monitoring.",
@@ -9409,24 +9427,6 @@ export const news: NewsBrief[] = [
       "article-ca990a39",
       "ca990a39",
       "ubuntu-fixes-multiple-jq-vulnerabilities-7e236c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-120405-important-kernel-security-update-2d0ecce3",
-    "title": "RHSA-2026:120405: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120405",
-    "publishedAt": "2026-12-21T14:46:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-120405-important-kernel-security-update",
-      "article-2d0ecce3",
-      "2d0ecce3",
-      "rhsa-2026-120405-important-kernel-security-update-2efcab"
     ]
   }
 ];

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
+    "sourceUrl": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
+    "title": "Adminer Pre-Auth RCE Affects Docker Image",
+    "headline": "Adminer Pre-Auth RCE Affects Docker Image",
+    "summary": "A pre-authentication RCE flaw in Adminer 6.3.2, GHSA-ppcf-545x-q33p, exists in the Docker Hub image, enabling code execution without credentials. Rated CVSS 9.8, the flaw exploits a deserialization bug that lets attackers run arbitrary code with a crafted payload. Adminer 6.3.4 fixes the issue; users should pull the updated image or apply the patch and deploy Sigma or KQL hunts.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "publishedAt": "2026-12-26T22:15:00.000Z",
+    "ingestedAt": "2026-12-26T22:43:15.188Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "title": "Orlando Health Blames AI-Powered ARTEX Attack for Disruption",
@@ -8157,22 +8173,5 @@
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9782-2",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120405",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120405",
-    "title": "RHSA-2026:120405: Important: kernel security update",
-    "headline": "RHSA-2026:120405: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T14:46:14.000Z",
-    "ingestedAt": "2026-12-21T15:44:28.102Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

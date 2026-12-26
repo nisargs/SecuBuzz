@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:43:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:43:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Adminer Pre-Auth RCE Affects Docker Image</title>
+      <link>https://secubuzz.com/news/adminer-pre-auth-rce-affects-docker-image-4b7a11e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adminer-pre-auth-rce-affects-docker-image-4b7a11e4</guid>
+      <description><![CDATA[A pre-authentication RCE flaw in Adminer 6.3.2, GHSA-ppcf-545x-q33p, exists in the Docker Hub image, enabling code execution without credentials. Rated CVSS 9.8, the flaw exploits a deserialization bug that lets attackers run arbitrary code with a crafted payload. Adminer 6.3.4 fixes the issue; users should pull the updated image or apply the patch and deploy Sigma or KQL hunts.]]></description>
+      <pubDate>Sat, 26 Dec 2026 22:15:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker">CyberNews AI</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Orlando Health Blames AI-Powered ARTEX Attack for Disruption</title>
       <link>https://secubuzz.com/news/orlando-health-blames-ai-powered-artex-attack-for-970d3e4e</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 09:26:42 GMT</pubDate>
       <source url="https://cybersecuritynews.com/windows-11-smb-security-vulnerability/">Cyber Security News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>40+ Hugging Face Repos Exploited for AI Attacks</title>
-      <link>https://secubuzz.com/news/40-hugging-face-repos-exploited-for-ai-attacks-dd63fbd5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/40-hugging-face-repos-exploited-for-ai-attacks-dd63fbd5</guid>
-      <description><![CDATA[Researchers identified over 40 Hugging Face repositories used to craft attacks against AI model infrastructure. The malicious repos contain pickle payloads, crafted model files, malformed SafeTensors objects, and probing scripts designed to exploit serialization and model loading weaknesses. Security teams should audit model repositories, enforce strict input validation, and monitor for anomalous model loading activity.]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:24:19 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
