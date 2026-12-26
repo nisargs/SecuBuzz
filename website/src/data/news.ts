@@ -11,22 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "nexi-breach-reveals-card-data-from-42-000-transact-ff980b8c",
-    "title": "Nexi Breach Reveals Card Data From 42,000 Transactions",
-    "summary": "Nexi detected unauthorized access to its systems on December 10, 2026, exposing payment transaction data from approximately 42,000 customers. The breach allowed attackers to harvest card details and CVVs, compromising sensitive payment information and potentially enabling fraud. Nexi has issued a security advisory and is working with payment processors to enforce additional monitoring and remediate affected systems.",
+    "slug": "kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71",
+    "title": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
+    "summary": "Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "publishedAt": "2026-12-26T14:31:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kali-linux-2026-4-adds-gnome-51-and-new-tools",
+      "article-68b0aa71",
+      "68b0aa71",
+      "kali-linux-2026-4-adds-gnome-51-and-new-tools-62cd3c"
+    ]
+  },
+  {
+    "slug": "nexi-breach-exposes-card-data-from-42-000-transact-65259869",
+    "title": "Nexi Breach Exposes Card Data from 42,000 Transactions",
+    "summary": "Nexi suffered a data breach on December 10, 2026, exposing card details and CVVs from approximately 42,000 transactions. The intrusion likely leveraged unauthorized credentials or misconfigured access controls, allowing attackers to harvest sensitive payment information. Nexi notified affected customers, issued a security advisory, and is working with payment processors to enforce monitoring and remediate systems.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
     "publishedAt": "2026-12-26T08:47:44.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/nexi-data-breach/"
+      }
+    ],
     "aliases": [
-      "nexi-breach-reveals-card-data-from-42-000-transact",
-      "article-ff980b8c",
-      "ff980b8c",
-      "nexi-breach-reveals-card-data-from-42-000-transact-6a70f1",
-      "nexi-breach-reveals-card-data-from-42-000-transactions"
+      "nexi-breach-exposes-card-data-from-42-000-transact",
+      "article-65259869",
+      "65259869",
+      "nexi-breach-exposes-card-data-from-42-000-transact-6a70f1",
+      "nexi-breach-exposes-card-data-from-42-000-transactions"
     ]
   },
   {
@@ -9405,25 +9428,6 @@ export const news: NewsBrief[] = [
       "d4cdd806",
       "red-hat-advises-on-multiple-product-vulnerabilitie-cc2dca",
       "red-hat-advises-on-multiple-product-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "china-linked-attackers-used-ai-agents-to-target-ne-fc56831c",
-    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
-    "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
-    "publishedAt": "2026-12-21T14:34:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "china-linked-attackers-used-ai-agents-to-target-ne",
-      "article-fc56831c",
-      "fc56831c",
-      "china-linked-attackers-used-ai-agents-to-target-ne-60b6a7",
-      "china-linked-attackers-used-ai-agents-to-target-nearly-300-o"
     ]
   }
 ];

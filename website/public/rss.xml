@@ -5,13 +5,22 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:43:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:43:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Nexi Breach Reveals Card Data From 42,000 Transactions</title>
-      <link>https://secubuzz.com/news/nexi-breach-reveals-card-data-from-42-000-transact-ff980b8c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nexi-breach-reveals-card-data-from-42-000-transact-ff980b8c</guid>
-      <description><![CDATA[Nexi detected unauthorized access to its systems on December 10, 2026, exposing payment transaction data from approximately 42,000 customers. The breach allowed attackers to harvest card details and CVVs, compromising sensitive payment information and potentially enabling fraud. Nexi has issued a security advisory and is working with payment processors to enforce additional monitoring and remediate affected systems.]]></description>
+      <title>Kali Linux 2026.4 Adds GNOME 51 and New Tools</title>
+      <link>https://secubuzz.com/news/kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71</guid>
+      <description><![CDATA[Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.]]></description>
+      <pubDate>Sat, 26 Dec 2026 14:31:40 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Nexi Breach Exposes Card Data from 42,000 Transactions</title>
+      <link>https://secubuzz.com/news/nexi-breach-exposes-card-data-from-42-000-transact-65259869</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nexi-breach-exposes-card-data-from-42-000-transact-65259869</guid>
+      <description><![CDATA[Nexi suffered a data breach on December 10, 2026, exposing card details and CVVs from approximately 42,000 transactions. The intrusion likely leveraged unauthorized credentials or misconfigured access controls, allowing attackers to harvest sensitive payment information. Nexi notified affected customers, issued a security advisory, and is working with payment processors to enforce monitoring and remediate systems.]]></description>
       <pubDate>Sat, 26 Dec 2026 08:47:44 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">The Hacker News</source>
       <category>Breach</category>
@@ -446,15 +455,6 @@
       <description><![CDATA[Palo Alto Networks announced the acquisition of Terra Security, a firm specializing in AI-powered penetration testing. The $500 million deal will integrate Terra’s threat simulation tools into Palo Alto’s Cortex platform, expanding automated security testing. The deal will close in fiscal Q3 2027, pending approval, and lets Terra customers keep using its tech in a unified platform.]]></description>
       <pubDate>Thu, 24 Dec 2026 08:59:53 GMT</pubDate>
       <source url="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Enterprise VPN Rankings for 2027</title>
-      <link>https://secubuzz.com/news/enterprise-vpn-rankings-for-2027-e628dc4d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/enterprise-vpn-rankings-for-2027-e628dc4d</guid>
-      <description><![CDATA[The article ranks ten enterprise VPN solutions for 2027, evaluating performance, policy enforcement, and auditability across thousands of users. It stresses the shift from standalone tunnels to integrated zero-trust and SASE architectures, requiring centralized control and secure remote access. Security teams should assess vendors for scalability, compliance, and compatibility with emerging zero-trust frameworks.]]></description>
-      <pubDate>Thu, 24 Dec 2026 07:49:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-enterprise-business-vpn/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>

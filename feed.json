@@ -1,19 +1,40 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "title": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
+    "headline": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
+    "summary": "Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-26T14:31:40.000Z",
+    "ingestedAt": "2026-12-26T14:43:11.653Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
     "sourceUrl": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "title": "Nexi Breach Reveals Card Data From 42,000 Transactions",
-    "headline": "Nexi Breach Reveals Card Data From 42,000 Transactions",
-    "summary": "Nexi detected unauthorized access to its systems on December 10, 2026, exposing payment transaction data from approximately 42,000 customers. The breach allowed attackers to harvest card details and CVVs, compromising sensitive payment information and potentially enabling fraud. Nexi has issued a security advisory and is working with payment processors to enforce additional monitoring and remediate affected systems.",
+    "title": "Nexi Breach Exposes Card Data from 42,000 Transactions",
+    "headline": "Nexi Breach Exposes Card Data from 42,000 Transactions",
+    "summary": "Nexi suffered a data breach on December 10, 2026, exposing card details and CVVs from approximately 42,000 transactions. The intrusion likely leveraged unauthorized credentials or misconfigured access controls, allowing attackers to harvest sensitive payment information. Nexi notified affected customers, issued a security advisory, and is working with payment processors to enforce monitoring and remediate systems.",
     "category": "BREACH",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "publishedAt": "2026-12-26T08:47:44.000Z",
     "ingestedAt": "2026-12-26T09:43:08.336Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/nexi-data-breach/"
+      }
+    ]
   },
   {
     "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
@@ -8154,22 +8175,5 @@
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
     "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
-    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
-    "headline": "China-linked attackers used AI agents to target nearly 300 organizations",
-    "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.",
-    "category": "NATION STATE",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-21T14:34:12.000Z",
-    "ingestedAt": "2026-12-21T15:47:03.203Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
