@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+    "sourceUrl": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+    "title": "New Zealand Police Data Stolen in Christmas Eve Attack",
+    "headline": "New Zealand Police Data Stolen in Christmas Eve Attack",
+    "summary": "Hackers accessed a vendor-supplied platform used by New Zealand Police during a Christmas Eve cyberattack, exfiltrating sensitive data. The breach was detected through anomalous activity logs, prompting the police Cyber Security Center and vendor to shut down the system before further compromise. No patch exists; operators should isolate the affected environment, conduct forensic analysis, and apply mitigations once released.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-27T07:24:54.000Z",
+    "ingestedAt": "2026-12-27T10:43:10.934Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
     "sourceUrl": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
     "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
@@ -8162,21 +8178,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-    "sourceUrl": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-    "title": "Libyan Telecom Targeted, Government Services Disrupted",
-    "headline": "Libyan Telecom Targeted, Government Services Disrupted",
-    "summary": "Hackers attacked Libya Telecom and Technology, a state-owned provider, disrupting government services across Tripoli. The assault leveraged unknown vectors, causing outages that forced LTT and government responders to isolate traffic and investigate the intrusion’s source. Authorities are deploying network segmentation and monitoring to mitigate further disruption while forensic analysis continues.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "publishedAt": "2026-12-21T15:00:00.000Z",
-    "ingestedAt": "2026-12-21T15:44:41.655Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-    "additionalSources": []
   }
 ]

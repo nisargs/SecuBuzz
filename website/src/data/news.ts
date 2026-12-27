@@ -29,6 +29,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "new-zealand-police-data-stolen-in-christmas-eve-at-b6740cca",
+    "title": "New Zealand Police Data Stolen in Christmas Eve Attack",
+    "summary": "Hackers accessed a vendor-supplied platform used by New Zealand Police during a Christmas Eve cyberattack, exfiltrating sensitive data. The breach was detected through anomalous activity logs, prompting the police Cyber Security Center and vendor to shut down the system before further compromise. No patch exists; operators should isolate the affected environment, conduct forensic analysis, and apply mitigations once released.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+    "publishedAt": "2026-12-27T07:24:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-zealand-police-data-stolen-in-christmas-eve-at",
+      "article-b6740cca",
+      "b6740cca",
+      "new-zealand-police-data-stolen-in-christmas-eve-at-38363b",
+      "new-zealand-police-data-stolen-in-christmas-eve-attack"
+    ]
+  },
+  {
     "slug": "attackers-exploit-hugging-face-models-to-target-cl-2c929a3f",
     "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
     "summary": "Attackers used 40+ Hugging Face repos to probe cloud servers importing AI models for hidden malicious code or credential leakage. Patterns suggest fal.ai as a likely target, but JFrog has not confirmed any compromise, leaving the flaw unexploited. Teams should enforce strict model-import controls, limit cloud service privileges, and monitor repository activity to prevent credential exposure.",
@@ -9414,25 +9433,6 @@ export const news: NewsBrief[] = [
       "829f5d2c",
       "why-infostealer-stolen-passwords-outlive-the-infec-3471e1",
       "why-infostealer-stolen-passwords-outlive-the-infection"
-    ]
-  },
-  {
-    "slug": "libyan-telecom-targeted-government-services-disrup-9459d98a",
-    "title": "Libyan Telecom Targeted, Government Services Disrupted",
-    "summary": "Hackers attacked Libya Telecom and Technology, a state-owned provider, disrupting government services across Tripoli. The assault leveraged unknown vectors, causing outages that forced LTT and government responders to isolate traffic and investigate the intrusion’s source. Authorities are deploying network segmentation and monitoring to mitigate further disruption while forensic analysis continues.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-    "publishedAt": "2026-12-21T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libyan-telecom-targeted-government-services-disrup",
-      "article-9459d98a",
-      "9459d98a",
-      "libyan-telecom-targeted-government-services-disrup-6c0244",
-      "libyan-telecom-targeted-government-services-disrupted"
     ]
   }
 ];
