@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rogers-alerts-customers-to-internal-data-breach-ea097f5a",
+    "title": "Rogers Alerts Customers to Internal Data Breach",
+    "summary": "Rogers Communications disclosed a breach where attackers accessed an internal system holding customer data for internet and TV services. The intrusion exploited an unknown vulnerability in access controls, allowing read of personal identifiers and usage logs. Rogers issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "publishedAt": "2026-12-27T15:37:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rogers-alerts-customers-to-internal-data-breach",
+      "article-ea097f5a",
+      "ea097f5a",
+      "rogers-alerts-customers-to-internal-data-breach-27b4d2"
+    ]
+  },
+  {
     "slug": "wireshark-5-0-1-released-dc635cb4",
     "title": "Wireshark 5.0.1 Released",
     "summary": "Wireshark 5.0.1 release addresses 17 vulnerabilities and 8 bugs affecting packet capture and analysis functionality. The fixes resolve buffer overflows, integer underflows, and logic errors that could allow local privilege escalation or denial of service. Security teams should upgrade to 5.0.1 immediately; no workarounds are required, and the update is available from the official Wireshark site.",
@@ -9414,25 +9432,6 @@ export const news: NewsBrief[] = [
       "article-5684fa56",
       "5684fa56",
       "rhsa-2026-120541-important-gdm-security-update-2efcb0"
-    ]
-  },
-  {
-    "slug": "why-infostealer-stolen-passwords-outlive-the-infec-829f5d2c",
-    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-    "publishedAt": "2026-12-21T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "why-infostealer-stolen-passwords-outlive-the-infec",
-      "article-829f5d2c",
-      "829f5d2c",
-      "why-infostealer-stolen-passwords-outlive-the-infec-3471e1",
-      "why-infostealer-stolen-passwords-outlive-the-infection"
     ]
   }
 ];

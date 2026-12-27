@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:43:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:43:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rogers Alerts Customers to Internal Data Breach</title>
+      <link>https://secubuzz.com/news/rogers-alerts-customers-to-internal-data-breach-ea097f5a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rogers-alerts-customers-to-internal-data-breach-ea097f5a</guid>
+      <description><![CDATA[Rogers Communications disclosed a breach where attackers accessed an internal system holding customer data for internet and TV services. The intrusion exploited an unknown vulnerability in access controls, allowing read of personal identifiers and usage logs. Rogers issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.]]></description>
+      <pubDate>Sun, 27 Dec 2026 15:37:46 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Wireshark 5.0.1 Released</title>
       <link>https://secubuzz.com/news/wireshark-5-0-1-released-dc635cb4</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 12:19:04 GMT</pubDate>
       <source url="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Publishes 222 Cryptography Research Papers</title>
-      <link>https://secubuzz.com/news/anthropic-publishes-222-cryptography-research-pape-b0efcfea</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-publishes-222-cryptography-research-pape-b0efcfea</guid>
-      <description><![CDATA[Anthropic released a GitHub repository containing 222 cryptography research papers, covering both theoretical and applied topics. Initial reviews indicate that many theoretical results are impractical, while applied notes include flawed public-key constructions and inefficient quantum reductions. The collection demonstrates the limits of AI-assisted theorem proving and highlights gaps between volume-driven headlines and engineering reality.]]></description>
-      <pubDate>Thu, 24 Dec 2026 12:07:46 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Schneier on Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
