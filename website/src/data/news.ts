@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "attackers-exploit-hugging-face-models-to-target-cl-2c929a3f",
+    "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
+    "summary": "Attackers used 40+ Hugging Face repos to probe cloud servers importing AI models for hidden malicious code or credential leakage. Patterns suggest fal.ai as a likely target, but JFrog has not confirmed any compromise, leaving the flaw unexploited. Teams should enforce strict model-import controls, limit cloud service privileges, and monitor repository activity to prevent credential exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "publishedAt": "2026-12-27T05:50:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-exploit-hugging-face-models-to-target-cl",
+      "article-2c929a3f",
+      "2c929a3f",
+      "attackers-exploit-hugging-face-models-to-target-cl-2cb06b",
+      "attackers-exploit-hugging-face-models-to-target-cloud-server"
+    ]
+  },
+  {
     "slug": "adminer-pre-auth-rce-affects-docker-image-4b7a11e4",
     "title": "Adminer Pre-Auth RCE Affects Docker Image",
     "summary": "A pre-authentication RCE flaw in Adminer 6.3.2, GHSA-ppcf-545x-q33p, exists in the Docker Hub image, enabling code execution without credentials. Rated CVSS 9.8, the flaw exploits a deserialization bug that lets attackers run arbitrary code with a crafted payload. Adminer 6.3.4 fixes the issue; users should pull the updated image or apply the patch and deploy Sigma or KQL hunts.",
@@ -9415,24 +9434,6 @@ export const news: NewsBrief[] = [
       "b9daf6df",
       "hackers-flood-skills-sh-with-4-000-malicious-ai-sk-52cef0",
       "hackers-flood-skills-sh-with-4-000-malicious-ai-skills"
-    ]
-  },
-  {
-    "slug": "ubuntu-fixes-multiple-jq-vulnerabilities-ca990a39",
-    "title": "Ubuntu Fixes Multiple jq Vulnerabilities",
-    "summary": "Ubuntu releases patch for jq, addressing multiple vulnerabilities affecting Ubuntu 24.04 and 26.04 LTS. The flaws stem from improper recursion depth limits, mishandled long numeric literals, and oversized strings on 32-bit systems, potentially causing crashes or arbitrary code execution. Security teams should apply the USN-9782-2 update immediately, ensuring jq is upgraded to the patched version on all affected releases.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9782-2",
-    "publishedAt": "2026-12-21T14:53:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-fixes-multiple-jq-vulnerabilities",
-      "article-ca990a39",
-      "ca990a39",
-      "ubuntu-fixes-multiple-jq-vulnerabilities-7e236c"
     ]
   }
 ];

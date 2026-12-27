@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "sourceUrl": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
+    "headline": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
+    "summary": "Attackers used 40+ Hugging Face repos to probe cloud servers importing AI models for hidden malicious code or credential leakage. Patterns suggest fal.ai as a likely target, but JFrog has not confirmed any compromise, leaving the flaw unexploited. Teams should enforce strict model-import controls, limit cloud service privileges, and monitor repository activity to prevent credential exposure.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-27T05:50:22.000Z",
+    "ingestedAt": "2026-12-27T06:30:16.533Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
     "sourceUrl": "https://www.cybernewsai.com/blog/adminer-ghsa-ppcf-545x-q33p-pre-auth-rce-docker",
     "title": "Adminer Pre-Auth RCE Affects Docker Image",
@@ -8161,22 +8177,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9782-2",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9782-2",
-    "title": "Ubuntu Fixes Multiple jq Vulnerabilities",
-    "headline": "Ubuntu Fixes Multiple jq Vulnerabilities",
-    "summary": "Ubuntu releases patch for jq, addressing multiple vulnerabilities affecting Ubuntu 24.04 and 26.04 LTS. The flaws stem from improper recursion depth limits, mishandled long numeric literals, and oversized strings on 32-bit systems, potentially causing crashes or arbitrary code execution. Security teams should apply the USN-9782-2 update immediately, ensuring jq is upgraded to the patched version on all affected releases.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-21T14:53:19.000Z",
-    "ingestedAt": "2026-12-21T17:43:22.966Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9782-2",
     "additionalSources": []
   }
 ]
