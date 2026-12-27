@@ -18,6 +18,11 @@ function sanitizeCsvCell(val: string): string {
 export function IncidentScratchpad() {
   useEffect(() => {
     trackModalOpen('analyst_toolkit');
+    const prevTitle = document.title;
+    document.title = 'SecuBuzz Analyst Toolkit | Client-Side Security Utilities';
+    return () => {
+      document.title = prevTitle;
+    };
   }, []);
 
   const [activeTab, setActiveTab] = useState<ToolkitTab>('ioc');
