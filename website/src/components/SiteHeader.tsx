@@ -11,7 +11,7 @@ export function SiteHeader() {
   const location = useLocation();
   const [showToolkitHighlight, setShowToolkitHighlight] = useState(() => {
     try {
-      if (Date.now() >= Date.parse('2027-01-02T05:00:00Z') || location.pathname === '/toolkit') {
+      if (Date.now() >= Date.parse('2027-01-16T05:00:00Z') || location.pathname === '/toolkit') {
         return false;
       }
       if (!sessionStorage.getItem('secubuzz_toolkit_hl_done')) {
