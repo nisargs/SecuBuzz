@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:56:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Vodafone Breach Reveals UK Customers&apos; Banking Details</title>
@@ -269,10 +269,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws</title>
-      <link>https://secubuzz.com/news/cisa-adds-four-exploited-movable-type-quantum-catd-2af0fdc8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-four-exploited-movable-type-quantum-catd-2af0fdc8</guid>
-      <description><![CDATA[CISA lists four exploited vulnerabilities in Movable Type and Quantum CatDV, adding them to KEV with a December 26 deadline. Public PoCs for mt-wizard.cgi are already available, indicating active exploitation potential and high risk of remote code execution. Affected vendors should deploy the published patches immediately and monitor for exploitation attempts, while security teams verify configuration hardening.]]></description>
+      <title>CISA Flags Four Exploited Flaws in Movable Type, CatDV</title>
+      <link>https://secubuzz.com/news/cisa-flags-four-exploited-flaws-in-movable-type-ca-7eee7301</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-four-exploited-flaws-in-movable-type-ca-7eee7301</guid>
+      <description><![CDATA[CISA has identified four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server, posing a high-risk threat to federal civilian systems. The flaws enable remote code execution and data exfiltration, with publicly available PoCs for mt-wizard.cgi already in use by attackers. Agencies must apply patches or mitigations by December 26, 2026, and monitor for exploitation attempts.]]></description>
       <pubDate>Fri, 25 Dec 2026 02:10:00 GMT</pubDate>
       <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits">CyberNews AI</source>
       <category>Vulnerability</category>

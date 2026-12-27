@@ -572,22 +572,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-four-exploited-movable-type-quantum-catd-2af0fdc8",
-    "title": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
-    "summary": "CISA lists four exploited vulnerabilities in Movable Type and Quantum CatDV, adding them to KEV with a December 26 deadline. Public PoCs for mt-wizard.cgi are already available, indicating active exploitation potential and high risk of remote code execution. Affected vendors should deploy the published patches immediately and monitor for exploitation attempts, while security teams verify configuration hardening.",
+    "slug": "cisa-flags-four-exploited-flaws-in-movable-type-ca-7eee7301",
+    "title": "CISA Flags Four Exploited Flaws in Movable Type, CatDV",
+    "summary": "CISA has identified four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server, posing a high-risk threat to federal civilian systems. The flaws enable remote code execution and data exfiltration, with publicly available PoCs for mt-wizard.cgi already in use by attackers. Agencies must apply patches or mitigations by December 26, 2026, and monitor for exploitation attempts.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "CyberNews AI",
     "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
     "publishedAt": "2026-12-25T02:10:00.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-four-exploited-movable-type-quantum-catd",
-      "article-2af0fdc8",
-      "2af0fdc8",
-      "cisa-adds-four-exploited-movable-type-quantum-catd-7ace16",
-      "cisa-adds-four-exploited-movable-type-quantum-catdv-flaws"
+      "cisa-flags-four-exploited-flaws-in-movable-type-ca",
+      "article-7eee7301",
+      "7eee7301",
+      "cisa-flags-four-exploited-flaws-in-movable-type-ca-7ace16",
+      "cisa-flags-four-exploited-flaws-in-movable-type-catdv"
     ]
   },
   {

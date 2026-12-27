@@ -486,18 +486,23 @@
   {
     "id": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
     "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
-    "title": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
-    "headline": "CISA Adds Four Exploited Movable Type, Quantum CatDV Flaws",
-    "summary": "CISA lists four exploited vulnerabilities in Movable Type and Quantum CatDV, adding them to KEV with a December 26 deadline. Public PoCs for mt-wizard.cgi are already available, indicating active exploitation potential and high risk of remote code execution. Affected vendors should deploy the published patches immediately and monitor for exploitation attempts, while security teams verify configuration hardening.",
+    "title": "CISA Flags Four Exploited Flaws in Movable Type, CatDV",
+    "headline": "CISA Flags Four Exploited Flaws in Movable Type, CatDV",
+    "summary": "CISA has identified four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server, posing a high-risk threat to federal civilian systems. The flaws enable remote code execution and data exfiltration, with publicly available PoCs for mt-wizard.cgi already in use by attackers. Agencies must apply patches or mitigations by December 26, 2026, and monitor for exploitation attempts.",
     "category": "VULNERABILITY",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "CyberNews AI",
     "publishedAt": "2026-12-25T02:10:00.000Z",
     "ingestedAt": "2026-12-25T02:43:12.182Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+      }
+    ]
   },
   {
     "id": "https://www.cybernewsai.com/blog/trellix-hx-cve-2026-13403-107105-107101-exploited",
