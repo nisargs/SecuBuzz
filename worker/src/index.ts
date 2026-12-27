@@ -1131,6 +1131,7 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
     '/news',
     '/advisories',
     '/digest',
+    '/toolkit',
     '/ir',
     '/download',
     '/about',

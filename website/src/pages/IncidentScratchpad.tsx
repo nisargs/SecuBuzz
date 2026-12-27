@@ -81,7 +81,13 @@ export function IncidentScratchpad() {
             <ShieldCheck className="h-5 w-5 text-accent" />
             <h1 className="text-xl font-bold tracking-tight">SecuBuzz Analyst Toolkit</h1>
           </div>
-          <p className="mt-1 text-xs font-medium text-subtle">IOC Defanger &amp; Extractor</p>
+          <p className="mt-1 text-xs font-medium text-subtle">
+            {activeTab === 'ioc' && 'IOC Defanger & Extractor'}
+            {activeTab === 'timestamp' && 'Timestamp Converter'}
+            {activeTab === 'json' && 'JSON Formatter'}
+            {activeTab === 'encoding' && 'Encoding & Decoding Toolkit'}
+            {activeTab === 'subnet' && 'IP & Subnet Calculator'}
+          </p>
         </div>
 
         {activeTab === 'ioc' && (

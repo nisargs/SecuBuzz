@@ -87,6 +87,7 @@ function formatRelative(date: Date): string {
 const TIMEZONES = [
   { id: 'UTC', label: 'UTC (GMT+0)' },
   { id: 'America/New_York', label: 'US Eastern (ET, GMT-5 / -4)' },
+  { id: 'America/Toronto', label: 'Toronto (ET, GMT-5 / -4)' },
   { id: 'America/Chicago', label: 'US Central (CT, GMT-6 / -5)' },
   { id: 'America/Denver', label: 'US Mountain (MT, GMT-7 / -6)' },
   { id: 'America/Los_Angeles', label: 'US Pacific (PT, GMT-8 / -7)' },
