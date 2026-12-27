@@ -66,21 +66,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71",
-    "title": "Kali Linux 2026.4 Adds GNOME 51 and New Tools",
-    "summary": "Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.",
+    "slug": "kali-linux-2026-4-release-adds-gnome-51-five-new-t-79d29861",
+    "title": "Kali Linux 2026.4 Release Adds GNOME 51, Five New Tools, Kernel Update",
+    "summary": "Kali Linux released version 2026.4 on December 24, adding five new hacking tools and upgrading to GNOME 51. The update also migrated the main kernel from 7.1.5 to 7.2.15, refreshed Raspberry Pi images, and enhanced Kali NetHunter support for smartwatches. Users are urged to install the new package to benefit from the security patches, tool improvements, and mobile testing capabilities.",
     "category": "General",
     "severity": "LOW",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "publishedAt": "2026-12-26T14:31:40.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/kali-linux-2026-4-release/"
+      }
+    ],
     "aliases": [
-      "kali-linux-2026-4-adds-gnome-51-and-new-tools",
-      "article-68b0aa71",
-      "68b0aa71",
-      "kali-linux-2026-4-adds-gnome-51-and-new-tools-62cd3c"
+      "kali-linux-2026-4-release-adds-gnome-51-five-new-t",
+      "article-79d29861",
+      "79d29861",
+      "kali-linux-2026-4-release-adds-gnome-51-five-new-t-62cd3c",
+      "kali-linux-2026-4-release-adds-gnome-51-five-new-tools-kerne"
     ]
   },
   {

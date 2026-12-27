@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:43:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:43:44 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Adminer Pre-Auth RCE Affects Docker Image</title>
@@ -35,10 +35,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Kali Linux 2026.4 Adds GNOME 51 and New Tools</title>
-      <link>https://secubuzz.com/news/kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kali-linux-2026-4-adds-gnome-51-and-new-tools-68b0aa71</guid>
-      <description><![CDATA[Kali Linux released its 2026.4 update, the final release of the year, introducing five new hacking tools and the GNOME 51 desktop environment. The update also includes numerous security patches and improves Kali NetHunter support for smartwatches, expanding mobile penetration testing capabilities. Users should install the 2026.4 package to benefit from the new tools, desktop enhancements, and updated security fixes.]]></description>
+      <title>Kali Linux 2026.4 Release Adds GNOME 51, Five New Tools, Kernel Update</title>
+      <link>https://secubuzz.com/news/kali-linux-2026-4-release-adds-gnome-51-five-new-t-79d29861</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kali-linux-2026-4-release-adds-gnome-51-five-new-t-79d29861</guid>
+      <description><![CDATA[Kali Linux released version 2026.4 on December 24, adding five new hacking tools and upgrading to GNOME 51. The update also migrated the main kernel from 7.1.5 to 7.2.15, refreshed Raspberry Pi images, and enhanced Kali NetHunter support for smartwatches. Users are urged to install the new package to benefit from the security patches, tool improvements, and mobile testing capabilities.]]></description>
       <pubDate>Sat, 26 Dec 2026 14:31:40 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/">BleepingComputer</source>
       <category>General</category>
