@@ -22,11 +22,23 @@ const RELEASES: ReleaseItem[] = [
     version: 'Analyst Toolkit',
     date: 'December 2026',
     badge: 'LATEST',
-    tagline: 'Client-Side IOC Defanger & Extractor at /toolkit',
+    tagline: 'Client-Side Security Utilities at /toolkit',
     highlights: [
       {
         title: 'IOC Defanger & Extractor',
         desc: 'Extract, deduplicate, and defang/refang IPv4, IPv6, CIDR, domains, URLs, emails, hashes, MACs, filenames, and CVEs 100% in-browser with zero network transmission.',
+      },
+      {
+        title: 'Timestamp Converter',
+        desc: 'Convert Unix (s/ms/us/ns), Windows FILETIME, ISO-8601, and time-only strings between UTC and global timezones with automatic DST.',
+      },
+      {
+        title: 'JSON Formatter & Encode / Decode',
+        desc: 'Pretty-print or minify JSON logs, and encode/decode Base64, PowerShell -EncodedCommand (UTF-16LE), URL, Hex, and JWT payloads.',
+      },
+      {
+        title: 'IP & Subnet Calculator',
+        desc: 'Calculate IPv4 CIDR network/broadcast ranges, usable host counts, internal vs. external IP scope, and check if an IP falls inside a subnet.',
       },
     ],
   },

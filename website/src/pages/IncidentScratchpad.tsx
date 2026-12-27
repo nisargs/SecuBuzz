@@ -2,6 +2,12 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, Check, ChevronDown, ChevronRight, Copy, Download, Eye, EyeOff, ShieldCheck, Trash2 } from 'lucide-react';
 import { defangValue, extractIocs, type ExtractedIoc, type IocType } from '../utils/iocExtractor';
 import { trackModalOpen } from '../utils/analytics';
+import { TimestampConverter } from '../components/toolkit/TimestampConverter';
+import { JsonFormatter } from '../components/toolkit/JsonFormatter';
+import { EncodingToolkit } from '../components/toolkit/EncodingToolkit';
+import { SubnetCalculator } from '../components/toolkit/SubnetCalculator';
+
+type ToolkitTab = 'ioc' | 'timestamp' | 'json' | 'encoding' | 'subnet';
 
 function sanitizeCsvCell(val: string): string {
   const str = String(val ?? '');
@@ -14,6 +20,7 @@ export function IncidentScratchpad() {
     trackModalOpen('analyst_toolkit');
   }, []);
 
+  const [activeTab, setActiveTab] = useState<ToolkitTab>('ioc');
   const [rawInput, setRawInput] = useState('');
   const [defanged, setDefanged] = useState(true);
   const [copiedAll, setCopiedAll] = useState(false);
@@ -77,7 +84,8 @@ export function IncidentScratchpad() {
           <p className="mt-1 text-xs font-medium text-subtle">IOC Defanger &amp; Extractor</p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        {activeTab === 'ioc' && (
+          <div className="flex flex-wrap items-center gap-2">
           <button
             onClick={() => setDefanged((d) => !d)}
             className={`flex items-center gap-1.5 rounded border px-2.5 py-1.5 text-xs font-medium ${
@@ -112,12 +120,44 @@ export function IncidentScratchpad() {
             Clear
           </button>
         </div>
+        )}
       </div>
 
       <div className="mb-4 flex items-center gap-2 rounded border border-emerald-500/30 bg-emerald-500/5 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
         <ShieldCheck className="h-4 w-4 shrink-0" />
         <span>Processed locally in browser memory. Pasted indicators are never stored, transmitted, or tracked by analytics.</span>
       </div>
+
+      <div className="mb-6 flex gap-1.5 overflow-x-auto border-b border-line pb-3">
+        {[
+          { id: 'ioc', label: 'IOC Defanger' },
+          { id: 'timestamp', label: 'Timestamp Converter' },
+          { id: 'json', label: 'JSON Formatter' },
+          { id: 'encoding', label: 'Encode / Decode' },
+          { id: 'subnet', label: 'IP & Subnet' },
+        ].map((tab) => (
+          <button
+            key={tab.id}
+            type="button"
+            onClick={() => setActiveTab(tab.id as ToolkitTab)}
+            className={`shrink-0 rounded border px-3 py-1.5 text-xs font-medium transition-colors ${
+              activeTab === tab.id
+                ? 'border-accent bg-accent/15 text-accent'
+                : 'border-line bg-surface text-subtle hover:text-ink'
+            }`}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
+
+      {activeTab === 'timestamp' && <TimestampConverter />}
+      {activeTab === 'json' && <JsonFormatter />}
+      {activeTab === 'encoding' && <EncodingToolkit />}
+      {activeTab === 'subnet' && <SubnetCalculator />}
+
+      {activeTab === 'ioc' && (
+        <>
 
       <div className="mb-6 rounded border border-line bg-surface p-4">
         <label className="mb-2 block text-xs font-semibold uppercase tracking-wider text-subtle">
@@ -291,6 +331,8 @@ export function IncidentScratchpad() {
             </div>
           )}
         </div>
+      )}
+        </>
       )}
     </div>
   );
