@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:42:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:43:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wireshark 5.0.1 Released</title>
+      <link>https://secubuzz.com/news/wireshark-5-0-1-released-dc635cb4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-5-0-1-released-dc635cb4</guid>
+      <description><![CDATA[Wireshark 5.0.1 release addresses 17 vulnerabilities and 8 bugs affecting packet capture and analysis functionality. The fixes resolve buffer overflows, integer underflows, and logic errors that could allow local privilege escalation or denial of service. Security teams should upgrade to 5.0.1 immediately; no workarounds are required, and the update is available from the official Wireshark site.]]></description>
+      <pubDate>Sun, 27 Dec 2026 09:37:43 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33656">SANS Internet Storm Center</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Attackers Exploit Hugging Face Models to Target Cloud Servers</title>
       <link>https://secubuzz.com/news/attackers-exploit-hugging-face-models-to-target-cl-2c929a3f</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 11:49:33 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas">Malwarebytes Labs</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</title>
-      <link>https://secubuzz.com/news/hackers-exploit-wordpress-file-upload-plugins-flaw-ae227caa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-wordpress-file-upload-plugins-flaw-ae227caa</guid>
-      <description><![CDATA[WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor.]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:52:07 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

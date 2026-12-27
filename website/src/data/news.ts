@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "wireshark-5-0-1-released-dc635cb4",
+    "title": "Wireshark 5.0.1 Released",
+    "summary": "Wireshark 5.0.1 release addresses 17 vulnerabilities and 8 bugs affecting packet capture and analysis functionality. The fixes resolve buffer overflows, integer underflows, and logic errors that could allow local privilege escalation or denial of service. Security teams should upgrade to 5.0.1 immediately; no workarounds are required, and the update is available from the official Wireshark site.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33656",
+    "publishedAt": "2026-12-27T09:37:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-5-0-1-released",
+      "article-dc635cb4",
+      "dc635cb4",
+      "wireshark-5-0-1-released-57dd85"
+    ]
+  },
+  {
     "slug": "attackers-exploit-hugging-face-models-to-target-cl-2c929a3f",
     "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
     "summary": "Attackers used 40+ Hugging Face repos to probe cloud servers importing AI models for hidden malicious code or credential leakage. Patterns suggest fal.ai as a likely target, but JFrog has not confirmed any compromise, leaving the flaw unexploited. Teams should enforce strict model-import controls, limit cloud service privileges, and monitor repository activity to prevent credential exposure.",
@@ -9415,25 +9433,6 @@ export const news: NewsBrief[] = [
       "9459d98a",
       "libyan-telecom-targeted-government-services-disrup-6c0244",
       "libyan-telecom-targeted-government-services-disrupted"
-    ]
-  },
-  {
-    "slug": "hackers-flood-skills-sh-with-4-000-malicious-ai-sk-b9daf6df",
-    "title": "Hackers Flood skills.sh With 4,000 Malicious AI Skills",
-    "summary": "Hackers injected over 4,000 malicious AI skills into JFrog’s skills.sh repository, using the Hot leaderboard to promote infostealer add-ons. The attack exploits the open-source skill model, embedding credential-stealing payloads that harvest Windows usernames, passwords, and system data. Security teams should audit skills.sh, remove malicious entries, and apply JFrog’s monitoring controls to block future exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-    "publishedAt": "2026-12-21T14:54:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-flood-skills-sh-with-4-000-malicious-ai-sk",
-      "article-b9daf6df",
-      "b9daf6df",
-      "hackers-flood-skills-sh-with-4-000-malicious-ai-sk-52cef0",
-      "hackers-flood-skills-sh-with-4-000-malicious-ai-skills"
     ]
   }
 ];

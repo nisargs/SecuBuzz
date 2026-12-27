@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33656",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33656",
+    "title": "Wireshark 5.0.1 Released",
+    "headline": "Wireshark 5.0.1 Released",
+    "summary": "Wireshark 5.0.1 release addresses 17 vulnerabilities and 8 bugs affecting packet capture and analysis functionality. The fixes resolve buffer overflows, integer underflows, and logic errors that could allow local privilege escalation or denial of service. Security teams should upgrade to 5.0.1 immediately; no workarounds are required, and the update is available from the official Wireshark site.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-12-27T09:37:43.000Z",
+    "ingestedAt": "2026-12-27T09:43:14.143Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33656",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
     "sourceUrl": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
     "title": "Attackers Exploit Hugging Face Models to Target Cloud Servers",
@@ -8161,22 +8177,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-    "sourceUrl": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-    "title": "Hackers Flood skills.sh With 4,000 Malicious AI Skills",
-    "headline": "Hackers Flood skills.sh With 4,000 Malicious AI Skills",
-    "summary": "Hackers injected over 4,000 malicious AI skills into JFrog’s skills.sh repository, using the Hot leaderboard to promote infostealer add-ons. The attack exploits the open-source skill model, embedding credential-stealing payloads that harvest Windows usernames, passwords, and system data. Security teams should audit skills.sh, remove malicious entries, and apply JFrog’s monitoring controls to block future exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-21T14:54:20.000Z",
-    "ingestedAt": "2026-12-21T18:43:20.274Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
     "additionalSources": []
   }
 ]
