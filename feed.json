@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "title": "Vodafone Breach Reveals UK Customers' Banking Details",
+    "headline": "Vodafone Breach Reveals UK Customers' Banking Details",
+    "summary": "A Vodafone data breach exposed personal data, bank account numbers, and partial payment card information for fewer than 25,000 UK customers. Unauthorized access to customer records may enable credential theft and financial fraud, though no active exploitation or ransomware was reported. Vodafone notified affected customers, urged account monitoring, and is tightening access controls while investigating the incident.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-27T16:40:59.000Z",
+    "ingestedAt": "2026-12-27T16:43:09.303Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
     "title": "Rogers Alerts Customers to Internal Data Breach",
@@ -8160,22 +8176,5 @@
     "isFutureSkew": false,
     "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120541",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120541",
-    "title": "RHSA-2026:120541: Important: gdm security update",
-    "headline": "RHSA-2026:120541: Important: gdm security update",
-    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:01:26.000Z",
-    "ingestedAt": "2026-12-21T15:44:28.107Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

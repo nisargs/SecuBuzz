@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vodafone-breach-reveals-uk-customers-banking-detai-2e945056",
+    "title": "Vodafone Breach Reveals UK Customers' Banking Details",
+    "summary": "A Vodafone data breach exposed personal data, bank account numbers, and partial payment card information for fewer than 25,000 UK customers. Unauthorized access to customer records may enable credential theft and financial fraud, though no active exploitation or ransomware was reported. Vodafone notified affected customers, urged account monitoring, and is tightening access controls while investigating the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "publishedAt": "2026-12-27T16:40:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vodafone-breach-reveals-uk-customers-banking-detai",
+      "article-2e945056",
+      "2e945056",
+      "vodafone-breach-reveals-uk-customers-banking-detai-6f0229",
+      "vodafone-breach-reveals-uk-customers-banking-details"
+    ]
+  },
+  {
     "slug": "rogers-alerts-customers-to-internal-data-breach-ea097f5a",
     "title": "Rogers Alerts Customers to Internal Data Breach",
     "summary": "Rogers Communications disclosed a breach where attackers accessed an internal system holding customer data for internet and TV services. The intrusion exploited an unknown vulnerability in access controls, allowing read of personal identifiers and usage logs. Rogers issued a security advisory, urged affected customers to monitor accounts, and is coordinating with law enforcement.",
@@ -9414,24 +9433,6 @@ export const news: NewsBrief[] = [
       "article-12dc8006",
       "12dc8006",
       "ai-quantum-models-expose-encryption-weaknesses-320ac5"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-120541-important-gdm-security-update-5684fa56",
-    "title": "RHSA-2026:120541: Important: gdm security update",
-    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120541",
-    "publishedAt": "2026-12-21T15:01:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-120541-important-gdm-security-update",
-      "article-5684fa56",
-      "5684fa56",
-      "rhsa-2026-120541-important-gdm-security-update-2efcb0"
     ]
   }
 ];

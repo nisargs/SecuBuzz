@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:43:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vodafone Breach Reveals UK Customers&apos; Banking Details</title>
+      <link>https://secubuzz.com/news/vodafone-breach-reveals-uk-customers-banking-detai-2e945056</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vodafone-breach-reveals-uk-customers-banking-detai-2e945056</guid>
+      <description><![CDATA[A Vodafone data breach exposed personal data, bank account numbers, and partial payment card information for fewer than 25,000 UK customers. Unauthorized access to customer records may enable credential theft and financial fraud, though no active exploitation or ransomware was reported. Vodafone notified affected customers, urged account monitoring, and is tightening access controls while investigating the incident.]]></description>
+      <pubDate>Sun, 27 Dec 2026 16:40:59 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Rogers Alerts Customers to Internal Data Breach</title>
       <link>https://secubuzz.com/news/rogers-alerts-customers-to-internal-data-breach-ea097f5a</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 12:25:47 GMT</pubDate>
       <source url="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">SecurityWeek</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ScyllaDB Cloud Breach Exposes Customer Data, Source Code</title>
-      <link>https://secubuzz.com/news/scylladb-cloud-breach-exposes-customer-data-source-f2b782a8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/scylladb-cloud-breach-exposes-customer-data-source-f2b782a8</guid>
-      <description><![CDATA[A threat actor exploited a zero-day vulnerability in ScyllaDB Cloud, gaining access to development, CI/CD, and production environments. The breach exposed customer data and internal source code, compromising confidentiality and potentially enabling further attacks on client infrastructure. ScyllaDB has issued a patch and is conducting a forensic investigation; customers should verify credentials and apply the update.]]></description>
-      <pubDate>Thu, 24 Dec 2026 12:19:04 GMT</pubDate>
-      <source url="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
