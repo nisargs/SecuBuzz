@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-ruby-update-for-rhel7-els-fe6353f0",
+    "title": "Red Hat Issues Ruby Update for RHEL7 ELS",
+    "summary": "Red Hat released a Ruby security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support, addressing multiple vulnerabilities. The advisory rates the impact as Moderate, with CVSS base scores provided via CVE links in the references, indicating medium-severity risks. Customers should apply the update promptly to mitigate the identified weaknesses and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:123141",
+    "publishedAt": "2026-12-28T19:49:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-ruby-update-for-rhel7-els",
+      "article-fe6353f0",
+      "fe6353f0",
+      "red-hat-issues-ruby-update-for-rhel7-els-2efdfe"
+    ]
+  },
+  {
     "slug": "university-of-arizona-delays-classes-after-cyberat-a945d0ce",
     "title": "University of Arizona Delays Classes After Cyberattack",
     "summary": "A cyberattack forced the University of Arizona to shut down most campus systems, leading to a delay of winter classes. The incident disrupted academic operations, likely involving unauthorized access to university networks, and highlighted vulnerabilities in campus infrastructure. Administrators should conduct a forensic investigation, patch exposed systems, and reinforce network segmentation to prevent future disruptions.",
@@ -48,6 +66,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "phishing-attack-targets-hamburg-hacker-conference-c7d0c7fb",
+    "title": "Phishing Attack Targets Hamburg Hacker Conference Attendees",
+    "summary": "A phishing campaign sent fraudulent emails in German and English to attendees of the 40th Chaos Communication Congress in Hamburg, claiming a security threat. The emails aimed to trick recipients into clicking malicious links or providing credentials, potentially compromising conference participants' accounts. Security teams should verify email authenticity, educate attendees, and enforce multi-factor authentication to mitigate phishing risks.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "publishedAt": "2026-12-28T17:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-attack-targets-hamburg-hacker-conference",
+      "article-c7d0c7fb",
+      "c7d0c7fb",
+      "phishing-attack-targets-hamburg-hacker-conference-284988",
+      "phishing-attack-targets-hamburg-hacker-conference-attendees"
+    ]
+  },
+  {
     "slug": "react2shell-attacker-steals-litellm-master-key-cre-92776422",
     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
     "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026.",
@@ -64,6 +101,85 @@ export const news: NewsBrief[] = [
       "92776422",
       "react2shell-attacker-steals-litellm-master-key-cre-63e9cf",
       "react2shell-attacker-steals-litellm-master-key-creates-virtu"
+    ]
+  },
+  {
+    "slug": "nine-malicious-adalflow-pypi-releases-steal-creden-63799a45",
+    "title": "Nine Malicious AdalFlow PyPI Releases Steal Credentials",
+    "summary": "Unknown threat actors pushed nine backdoored versions of the Python library adalflow to PyPI within two hours, embedding a credential stealer. The malware harvests AI API keys, cloud credentials, and SSH keys, enabling attackers to persist even after uninstallation. Security teams should remove affected packages, audit dependencies, and enforce strict PyPI package verification to mitigate supply-chain risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "publishedAt": "2026-12-28T16:09:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nine-malicious-adalflow-pypi-releases-steal-creden",
+      "article-63799a45",
+      "63799a45",
+      "nine-malicious-adalflow-pypi-releases-steal-creden-53637f",
+      "nine-malicious-adalflow-pypi-releases-steal-credentials"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-netlogon-rce-vulnerability-618da991",
+    "title": "Microsoft Patches Netlogon RCE Vulnerability",
+    "summary": "Microsoft disclosed CVE-2026-72982, a remote code execution flaw in Windows Netlogon triggered by malformed authentication requests. The flaw permits attackers to run arbitrary code with SYSTEM privileges on domain controllers, and a public PoC confirms exploitation. Microsoft released a patch; administrators should apply the latest cumulative update and verify the Netlogon service runs the corrected version.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-72982"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-netlogon-rce-vulnerability",
+      "article-618da991",
+      "618da991",
+      "microsoft-patches-netlogon-rce-vulnerability-744f66"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-schannel-rce-vulnerability-0ae413b9",
+    "title": "Microsoft Patches Schannel RCE Vulnerability",
+    "summary": "Microsoft disclosed CVE-2026-72940, a remote code execution flaw in Windows Schannel that can be triggered by crafted TLS handshake messages. The vulnerability enables attackers to execute arbitrary code with SYSTEM privileges on affected servers, and a public PoC demonstrates successful exploitation. Microsoft released a patch; administrators should apply the latest cumulative update and verify Schannel runs the corrected version.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-72940"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-schannel-rce-vulnerability",
+      "article-0ae413b9",
+      "0ae413b9",
+      "microsoft-patches-schannel-rce-vulnerability-744f67"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-dhcp-rce-vulnerability-113886c5",
+    "title": "Microsoft Patches DHCP RCE Vulnerability",
+    "summary": "Microsoft disclosed CVE-2026-69266, a remote code execution flaw in Windows DHCP Server that can be triggered by malformed DHCP packets. The flaw allows attackers to run arbitrary code with SYSTEM privileges on DHCP servers, and a public PoC confirms exploitation. Microsoft released a patch; administrators should apply the latest cumulative update and verify the DHCP service runs the corrected version.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69266"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-dhcp-rce-vulnerability",
+      "article-113886c5",
+      "113886c5",
+      "microsoft-patches-dhcp-rce-vulnerability-745a69"
     ]
   },
   {
@@ -612,6 +728,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-three-exploited-vulnerabilities-915740a4",
+    "title": "CISA Adds Three Exploited Vulnerabilities",
+    "summary": "CISA added three actively exploited vulnerabilities to its KEV catalog, targeting Six Apart Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator. The flaws-CVE-2026-139968 code injection, CVE-2026-152654 authentication bypass, and CVE-2026-155261 missing authentication-enable arbitrary code execution or unauthorized access. Agencies must apply vendor patches or workarounds per BOD 26-04 to mitigate the high-risk vulnerabilities.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-three-exploited-vulnerabilities",
+      "article-915740a4",
+      "915740a4",
+      "cisa-adds-three-exploited-vulnerabilities-392f98"
+    ]
+  },
+  {
     "slug": "ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d",
     "title": "AI Agents Accelerate Cybercriminal Attack Scale",
     "summary": "AI agents now enable cybercriminals to launch complex attacks with minimal human oversight, dramatically increasing threat speed and scale. The automation allows attackers to rapidly identify vulnerabilities, craft tailored exploits, and coordinate large-scale campaigns across multiple targets. Organizations should deploy AI-driven detection, continuous monitoring, and threat intelligence to counter the accelerated attack surface.",
@@ -1123,21 +1261,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "halopsa-no-login-exploit-brings-platform-offline-683bfaaf",
-    "title": "HaloPSA No-Login Exploit Brings Platform Offline",
-    "summary": "Attackers can execute arbitrary code on HaloPSA servers without authentication by chaining a newly disclosed exploit. The vulnerability allows remote code execution with no login, and proof-of-concept code demonstrates full server compromise, exposing ticketing, billing, and client data. HaloPSA has taken the platform offline and is issuing a patch; security teams should apply the update immediately and monitor activity.",
+    "slug": "halopsa-zero-day-exploit-forces-platform-offline-e-7d1a18b8",
+    "title": "HaloPSA Zero-Day Exploit Forces Platform Offline, Enabling Remote Code Execution Without Authentication",
+    "summary": "HaloPSA servers were taken offline after attackers exploited a zero-day vulnerability that allowed remote code execution without authentication, compromising control. The flaw, triggered by malformed API requests, enabled attackers to gain full administrative privileges, exposing ticketing, billing, and client data. HaloPSA has issued a patch, taken the platform offline, and urged customers to apply the update immediately and monitor activity.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
     "publishedAt": "2026-12-28T03:49:24.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+      }
+    ],
     "aliases": [
-      "halopsa-no-login-exploit-brings-platform-offline",
-      "article-683bfaaf",
-      "683bfaaf",
-      "halopsa-no-login-exploit-brings-platform-offline-2caba9"
+      "halopsa-zero-day-exploit-forces-platform-offline-e",
+      "article-7d1a18b8",
+      "7d1a18b8",
+      "halopsa-zero-day-exploit-forces-platform-offline-e-2caba9",
+      "halopsa-zero-day-exploit-forces-platform-offline-enabling-re"
     ]
   },
   {
@@ -1261,6 +1405,24 @@ export const news: NewsBrief[] = [
       "article-524039a3",
       "524039a3",
       "mott-adb-botnet-exploits-open-adb-ports-ad87ff"
+    ]
+  },
+  {
+    "slug": "lazarus-rewrites-blindingcan-backdoor-in-japan-4433e6c0",
+    "title": "Lazarus Rewrites BLINDINGCAN Backdoor in Japan",
+    "summary": "Lazarus deployed a ground-up rewritten BLINDINGCAN backdoor in Japan, leveraging DLL sideloading to inject malicious code into legitimate processes. The backdoor installs keyloggers and steals browser credentials, enabling persistent espionage and data exfiltration across the target network. Security teams should monitor for DLL sideloading events, block unauthorized credential theft modules, and apply the vendor’s recommended detection rules.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/lazarus-blindingcan-rewritten-backdoor-japan-gen/",
+    "publishedAt": "2026-12-27T13:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lazarus-rewrites-blindingcan-backdoor-in-japan",
+      "article-4433e6c0",
+      "4433e6c0",
+      "lazarus-rewrites-blindingcan-backdoor-in-japan-1c50e6"
     ]
   },
   {
@@ -1698,15 +1860,17 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "anacron-backdoor-grants-local-root-privileges-in-d-cd4718c6",
-    "title": "Anacron Backdoor Grants Local Root Privileges in Debian, Ubuntu, Kali",
-    "summary": "Anacron, a cron replacement used by Debian, Ubuntu, and Kali, was found to contain a hidden backdoor that grants local attackers root privileges. The flaw exploits a flaw in the job-script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.",
-    "category": "Vulnerability",
+    "slug": "hidden-backdoor-in-anacron-cve-2026-159651-grants-0ad97710",
+    "title": "Hidden Backdoor in Anacron (CVE-2026-159651) Grants Root on Debian, Ubuntu, Kali",
+    "summary": "Debian, Ubuntu, and Kali's anacron utility (versions 2.3-46 through 2.3-53) contained a hidden backdoor tracked as CVE-2026-159651. The flaw abuses the job-script hash verification routine, letting local attackers execute arbitrary code and gain full root privileges for persistence. Administrators should upgrade to anacron 2.3-54 or later immediately and verify package integrity.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Ubuntu Security Notices",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
     "publishedAt": "2026-12-25T10:15:48.000Z",
-    "cves": [],
+    "cves": [
+      "CVE-2026-159651"
+    ],
     "additionalSources": [
       {
         "source": "BleepingComputer",
@@ -1715,14 +1879,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Schneier on Security",
         "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/anacron-backdoor-debian-ubuntu-cve-2026-159651/"
       }
     ],
     "aliases": [
-      "anacron-backdoor-grants-local-root-privileges-in-d",
-      "article-cd4718c6",
-      "cd4718c6",
-      "anacron-backdoor-grants-local-root-privileges-in-d-7e09e8",
-      "anacron-backdoor-grants-local-root-privileges-in-debian-ubun"
+      "hidden-backdoor-in-anacron-cve-2026-159651-grants",
+      "article-0ad97710",
+      "0ad97710",
+      "hidden-backdoor-in-anacron-cve-2026-159651-grants-7e09e8",
+      "hidden-backdoor-in-anacron-cve-2026-159651-grants-root-on-de"
     ]
   },
   {
@@ -9390,157 +9558,6 @@ export const news: NewsBrief[] = [
       "article-1673ae22",
       "1673ae22",
       "rhsa-2026-121103-important-samba-security-update-2efd15"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121098-important-samba-security-update-60f7570a",
-    "title": "RHSA-2026:121098: Important: samba security update",
-    "summary": "An update for samba is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121098",
-    "publishedAt": "2026-12-22T00:47:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121098-important-samba-security-update",
-      "article-60f7570a",
-      "60f7570a",
-      "rhsa-2026-121098-important-samba-security-update-2efd12"
-    ]
-  },
-  {
-    "slug": "sophos-updates-ai-threats-taxonomy-97cd785b",
-    "title": "Sophos Updates AI Threats Taxonomy",
-    "summary": "Sophos X-Ops released an updated AI Threats Taxonomy, reflecting new casework and evolving threat landscape. The revision expands categories and introduces tags such as AI, ARTEX, and Agentic AI to better classify emerging autonomous adversary behaviors. Security teams should review the taxonomy to align detection rules and threat intelligence feeds with the updated classifications.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Sophos Threat Research",
-    "sourceUrl": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy",
-    "publishedAt": "2026-12-22T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sophos-updates-ai-threats-taxonomy",
-      "article-97cd785b",
-      "97cd785b",
-      "sophos-updates-ai-threats-taxonomy-6cd735"
-    ]
-  },
-  {
-    "slug": "hmrc-denies-cover-up-claims-after-8-5m-data-breach-b4dc6b21",
-    "title": "HMRC Denies Cover-Up Claims After 8.5M Data Breach",
-    "summary": "HM Revenue & Customs denied claims of a cover-up after a 2023 hack exposed personal data of 8.5 million taxpayers. The breach compromised sensitive information, including names, addresses, and tax records, but the agency chose not to notify affected individuals. Lawmakers from three parties criticized the agency’s decision, urging transparency and accountability for future incidents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-    "publishedAt": "2026-12-22T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hmrc-denies-cover-up-claims-after-8-5m-data-breach",
-      "article-b4dc6b21",
-      "b4dc6b21",
-      "hmrc-denies-cover-up-claims-after-8-5m-data-breach-2dfa86"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-security-update-for-rhel-1-7122eadb",
-    "title": "Red Hat Releases Kernel Security Update for RHEL 10.0 EUS Addressing Privilege Escalation Flaws",
-    "summary": "Red Hat issued an important kernel security update for Red Hat Enterprise Linux 10.0 Extended Update Support. The patch resolves multiple vulnerabilities enabling privilege escalation and denial of service, with CVSS scores reflecting high severity. Administrators should apply the update immediately and review the advisory’s CVE references for detailed mitigation guidance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120884",
-    "publishedAt": "2026-12-21T23:27:38.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121297"
-      }
-    ],
-    "aliases": [
-      "red-hat-releases-kernel-security-update-for-rhel-1",
-      "article-7122eadb",
-      "7122eadb",
-      "red-hat-releases-kernel-security-update-for-rhel-1-2efcbb",
-      "red-hat-releases-kernel-security-update-for-rhel-10-0-eus-ad"
-    ]
-  },
-  {
-    "slug": "new-certificate-trains-auditors-on-ai-governance-p-3f4ca244",
-    "title": "New Certificate Trains Auditors on AI Governance Proof",
-    "summary": "A new certification program equips auditors with techniques to verify AI governance compliance. The curriculum focuses on gathering evidence that governance policies are actively enforced rather than merely documented, addressing gaps in current audit practices. Organizations should adopt the certification framework to strengthen oversight and ensure AI systems adhere to established governance standards.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-    "publishedAt": "2026-12-21T23:18:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-certificate-trains-auditors-on-ai-governance-p",
-      "article-3f4ca244",
-      "3f4ca244",
-      "new-certificate-trains-auditors-on-ai-governance-p-2ee501",
-      "new-certificate-trains-auditors-on-ai-governance-proof"
-    ]
-  },
-  {
-    "slug": "doj-indicts-shinyhunters-members-on-murder-charges-6a1a080c",
-    "title": "DOJ Indicts ShinyHunters Members on Murder Charges",
-    "summary": "The DOJ unsealed indictments against two French nationals tied to ShinyHunters, accusing them of data theft and extortion. An indictment targets the alleged leader, who faces murder-for-hire charges in a Netherlands court for plotting to kill a French suspect and a Google researcher. The case highlights the link between cyber-extortion and violent crime, prompting tighter scrutiny of transnational criminal networks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Krebs on Security",
-    "sourceUrl": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-    "publishedAt": "2026-12-21T23:05:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doj-indicts-shinyhunters-members-on-murder-charges",
-      "article-6a1a080c",
-      "6a1a080c",
-      "doj-indicts-shinyhunters-members-on-murder-charges-665aa6"
-    ]
-  },
-  {
-    "slug": "yazio-exposes-personal-data-of-26-5-million-users-482a71ca",
-    "title": "Yazio Exposes Personal Data of 26.5 Million Users",
-    "summary": "The calorie-tracking app Yazio suffered a data breach in its internal analytics environment, exposing personal information of more than 26 million users. The breach leaked usernames, email addresses, and health metrics, potentially enabling credential reuse and phishing attacks against affected individuals. Yazio notified users, advised password changes, and is investigating the incident while coordinating with security teams to mitigate exposure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-    "publishedAt": "2026-12-21T23:00:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "yazio-exposes-personal-data-of-26-5-million-users",
-      "article-482a71ca",
-      "482a71ca",
-      "yazio-exposes-personal-data-of-26-5-million-users-41bab1"
-    ]
-  },
-  {
-    "slug": "defenders-counter-agentic-offensive-frameworks-1ed05e77",
-    "title": "Defenders Counter Agentic Offensive Frameworks",
-    "summary": "Unit 42 examines how attackers employ Agentic Offensive Frameworks (AOFs) to accelerate attack cycles and increase effectiveness across multiple platforms. The analysis highlights common AOF components, such as automated credential harvesting and rapid lateral movement, which can overwhelm traditional defenses. Defenders are advised to adopt proactive monitoring, enforce strict device isolation, and implement behavior-based detection to mitigate AOF-driven attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-    "publishedAt": "2026-12-21T22:15:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "defenders-counter-agentic-offensive-frameworks",
-      "article-1ed05e77",
-      "1ed05e77",
-      "defenders-counter-agentic-offensive-frameworks-7c4589"
     ]
   }
 ];

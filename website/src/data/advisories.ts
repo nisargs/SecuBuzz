@@ -77,6 +77,56 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "GHSA-h42g-x9f9-rgvr",
+    "cveID": "GHSA-h42g-x9f9-rgvr",
+    "slug": "ghsa-h42g-x9f9-rgvr",
+    "vendor": "Java (Maven)",
+    "product": "nu.validator:validator",
+    "name": "Validator has remote code execution in the checker service through request-supplied schemas",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 9.8,
+    "severity": "Critical",
+    "cwe": "CWE-73",
+    "ransomware": false,
+    "description": "When the checker runs as a web service — nu.validator.servlet.Main, vnu.war, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159119",
+    "cveID": "CVE-2026-159119",
+    "slug": "cve-2026-159119",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "If a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159119"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-161183",
     "cveID": "CVE-2026-161183",
     "slug": "cve-2026-161183",
@@ -1514,60 +1564,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63479"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62261",
-    "cveID": "CVE-2026-62261",
-    "slug": "cve-2026-62261",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-scripting",
-    "name": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 9.9,
-    "severity": "Critical",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "OpenAM sandboxes Groovy scripts with org.kohsuke.groovy.sandbox, which only intercepts runtime calls. The Groovy compiler is configured with no AST-transform restriction, so compile-time annotations such as @groovy.transform.ASTTest and @Grab execute arbitrary code during compilation, before the runtime sandbox applies.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-scripting to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-61787",
-    "cveID": "CVE-2026-61787",
-    "slug": "cve-2026-61787",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-idpdiscovery",
-    "name": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-601",
-    "ransomware": false,
-    "description": "Summary. The SAML 2.0 / ID-FF IDP discovery reader and writer endpoints redirect the browser without validating the destination, allowing an attacker to redirect users from a trusted OpenAM domain to an arbitrary external site. Affected endpoints. /saml2reader, /saml2writer, /idffreader, /idffwriter (CookieReaderServlet / CookieWriterServlet). No authentication required. Impact.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-idpdiscovery to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2pf8-52jh-5x3m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61787"
       }
     ],
     "source": "GITHUB"
