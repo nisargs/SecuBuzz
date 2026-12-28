@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://cybersecuritynews.com/new-windows-malware/",
+    "sourceUrl": "https://cybersecuritynews.com/new-windows-malware/",
+    "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+    "headline": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+    "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T10:51:32.000Z",
+    "ingestedAt": "2026-12-28T11:44:36.361Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
     "sourceUrl": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
     "title": "Vodafone Reports Cyberattack on Digital Business",
@@ -8177,22 +8194,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
-    "title": "ConnectWise Backup Agents Vulnerability",
-    "headline": "ConnectWise Backup Agents Vulnerability",
-    "summary": "ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-21T16:07:23.000Z",
-    "ingestedAt": "2026-12-21T18:43:15.983Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
     "additionalSources": []
   }
 ]

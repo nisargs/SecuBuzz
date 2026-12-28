@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-windows-malware-bypasses-chrome-security-to-st-585f722c",
+    "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+    "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-windows-malware/",
+    "publishedAt": "2026-12-28T10:51:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-windows-malware-bypasses-chrome-security-to-st",
+      "article-585f722c",
+      "585f722c",
+      "new-windows-malware-bypasses-chrome-security-to-st-16b549",
+      "new-windows-malware-bypasses-chrome-security-to-steal-passwo"
+    ]
+  },
+  {
     "slug": "vodafone-reports-cyberattack-on-digital-business-9796dcc0",
     "title": "Vodafone Reports Cyberattack on Digital Business",
     "summary": "Vodafone reported a cyberattack that accessed limited customer data in its digital business unit, exposing personal information to unauthorized actors. The breach involved phishing-based credential compromise, giving attackers read-only access to some customer records; no financial data was disclosed. Vodafone notified affected users by email, applied a patch to secure exposed interfaces, and advised customers to monitor account activity.",
@@ -9466,24 +9485,6 @@ export const news: NewsBrief[] = [
       "article-97a0b745",
       "97a0b745",
       "fake-muse-apps-steal-facebook-accounts-despite-2fa-1b1ca7"
-    ]
-  },
-  {
-    "slug": "connectwise-backup-agents-vulnerability-2abe0127",
-    "title": "ConnectWise Backup Agents Vulnerability",
-    "summary": "ConnectWise identified a vulnerability affecting R1Soft and Continuity Backup agents prior to version 6.18.8, potentially compromising backup operations. The advisory lists affected product versions for Linux and Windows agents but does not provide CVE identifiers or exploit details. Users are urged to review the provided links and apply the 6.18.8 security fix through standard update channels to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
-    "publishedAt": "2026-12-21T16:07:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "connectwise-backup-agents-vulnerability",
-      "article-2abe0127",
-      "2abe0127",
-      "connectwise-backup-agents-vulnerability-28de59"
     ]
   }
 ];
