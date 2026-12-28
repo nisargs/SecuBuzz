@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-disables-claude-fingerprinting-feature-f948f436",
+    "title": "Anthropic Disables Claude Fingerprinting Feature",
+    "summary": "Anthropic removed the device-fingerprinting module Umber Finch from Claude Desktop for Windows and macOS after a researcher exposed extensive data collection. The module collected hardware identifiers and usage metrics without user consent, raising privacy concerns but not indicating a security breach. Anthropic issued a public statement, disabled the scanner, and will review data handling policies to comply with privacy standards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "publishedAt": "2026-12-28T15:23:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-disables-claude-fingerprinting-feature",
+      "article-f948f436",
+      "f948f436",
+      "anthropic-disables-claude-fingerprinting-feature-74bd9f"
+    ]
+  },
+  {
+    "slug": "coinbase-funds-stolen-via-platform-bug-6485a423",
+    "title": "Coinbase Funds Stolen via Platform Bug",
+    "summary": "Coinbase confirmed attackers exploited a platform bug to siphon corporate funds across 40 wallets, totaling $85.6 million. The vulnerability allowed unauthorized transfer of funds, indicating a critical flaw in transaction validation logic that bypassed multi-factor checks. Coinbase issued a security advisory, applied a patch, and is reviewing its transaction audit processes.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+    "publishedAt": "2026-12-28T14:50:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-funds-stolen-via-platform-bug",
+      "article-6485a423",
+      "6485a423",
+      "coinbase-funds-stolen-via-platform-bug-5f15d8"
+    ]
+  },
+  {
+    "slug": "french-law-firm-whose-clients-include-telegram-s-d-bb33da8f",
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "publishedAt": "2026-12-28T14:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "french-law-firm-whose-clients-include-telegram-s-d",
+      "article-bb33da8f",
+      "bb33da8f",
+      "french-law-firm-whose-clients-include-telegram-s-d-47d8f0",
+      "french-law-firm-whose-clients-include-telegram-s-durov-confi"
+    ]
+  },
+  {
+    "slug": "north-korean-hackers-use-fake-teams-meetings-to-st-a44419b6",
+    "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+    "summary": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cloverworm and also known as BlueNoroff, stole nearly two terabytes of data, including crypto wallet files, recovery phrases, and corporate credentials.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-teams-meetings/",
+    "publishedAt": "2026-12-28T13:57:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "north-korean-hackers-use-fake-teams-meetings-to-st",
+      "article-a44419b6",
+      "a44419b6",
+      "north-korean-hackers-use-fake-teams-meetings-to-st-535a36",
+      "north-korean-hackers-use-fake-teams-meetings-to-steal-crypto"
+    ]
+  },
+  {
+    "slug": "ai-agents-compromise-dozens-of-gov-systems-in-16-h-11621bdd",
+    "title": "AI Agents Compromise Dozens of Gov Systems in 16 Hours",
+    "summary": "An operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure, accessing 37 systems across government, finance, telecom, hosting, and other businesses in 16 hours. The agents logged 9,378 hosts, captured credentials, and accessed a honeypot, demonstrating broad reconnaissance without evidence of data exfiltration. Security teams should segment networks, tighten access controls, and deploy IDS to detect similar AI-driven reconnaissance.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-hacking-agents/",
+    "publishedAt": "2026-12-28T13:54:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-compromise-dozens-of-gov-systems-in-16-h",
+      "article-11621bdd",
+      "11621bdd",
+      "ai-agents-compromise-dozens-of-gov-systems-in-16-h-6c24a6",
+      "ai-agents-compromise-dozens-of-gov-systems-in-16-hours"
+    ]
+  },
+  {
     "slug": "cryptography-consulting-publishes-post-quantum-mig-c21ad4ba",
     "title": "Cryptography Consulting Publishes Post-Quantum Migration Guide",
     "summary": "Cryptography Consulting LLC released a Post-Quantum Transition Guide on December 27, 2026, to help organizations plan migration to post-quantum cryptography. The guide includes a read-only audit prompt and an AI coding agent skill, offering assessment and automated support for the transition. Teams can download the resource from the company website to evaluate cryptographic infrastructure and plan post-quantum readiness.",
@@ -166,6 +259,26 @@ export const news: NewsBrief[] = [
       "de794025",
       "ubuntu-fixes-pillow-denial-of-service-vulnerabilit-7e86f2",
       "ubuntu-fixes-pillow-denial-of-service-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "php-regression-enables-arbitrary-command-execution-40586bd2",
+    "title": "PHP Regression Enables Arbitrary Command Execution",
+    "summary": "Ubuntu's USN-9888-4 patch notes a PHP regression affecting session handling and command escaping. The regression reintroduced CVE-2026-128988, allowing attackers to bypass multibyte escaping and execute arbitrary shell commands, potentially compromising affected servers. The update restores proper multibyte handling and session ID validation; administrators should apply the latest PHP release immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-4",
+    "publishedAt": "2026-12-28T11:03:33.000Z",
+    "cves": [
+      "CVE-2026-128988"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "php-regression-enables-arbitrary-command-execution",
+      "article-40586bd2",
+      "40586bd2",
+      "php-regression-enables-arbitrary-command-execution-7e153e"
     ]
   },
   {
@@ -559,21 +672,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "mistral-ai-sandbox-breach-exposes-customer-code-e2030248",
-    "title": "Mistral AI Sandbox Breach Exposes Customer Code",
-    "summary": "An unidentified intruder accessed a few Mistral AI Vibe sandboxes in early November, exposing customer source code and confidential files. The breach exploited an unknown privilege-escalation flaw in sandbox isolation, granting unauthenticated read access to GitHub-derived repositories. Mistral AI notified customers, released a patch tightening isolation, and advises credential rotation and monitoring for anomalies.",
+    "slug": "mistral-ai-sandbox-breach-exposes-customer-source-87d31ef8",
+    "title": "Mistral AI Sandbox Breach Exposes Customer Source Code",
+    "summary": "In early November, Mistral AI suffered a sandbox breach that exposed customer source code and confidential files from its Vibe sandbox environment. The attack exploited a privilege-escalation flaw in sandbox isolation, allowing unauthenticated read access to GitHub-derived repositories without credential theft. Mistral AI released a patch tightening isolation, urged customers to rotate credentials, and advised monitoring for anomalous activity.",
     "category": "Breach",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
     "publishedAt": "2026-12-28T04:34:56.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      }
+    ],
     "aliases": [
-      "mistral-ai-sandbox-breach-exposes-customer-code",
-      "article-e2030248",
-      "e2030248",
-      "mistral-ai-sandbox-breach-exposes-customer-code-429e6f"
+      "mistral-ai-sandbox-breach-exposes-customer-source",
+      "article-87d31ef8",
+      "87d31ef8",
+      "mistral-ai-sandbox-breach-exposes-customer-source-429e6f",
+      "mistral-ai-sandbox-breach-exposes-customer-source-code"
     ]
   },
   {
@@ -9384,115 +9503,6 @@ export const news: NewsBrief[] = [
       "article-b517c86d",
       "b517c86d",
       "apple-releases-macos-27-3-1-security-update-2889ca"
-    ]
-  },
-  {
-    "slug": "apple-releases-ios-27-3-1-security-update-5bf9c6b3",
-    "title": "Apple Releases iOS 27.3.1 Security Update",
-    "summary": "Apple issued iOS 27.3.1 (24C101) to address multiple security issues in the operating system. The update resolves several vulnerabilities, including memory corruption and privilege escalation flaws, though specific CVE identifiers are not disclosed. Users should install the update promptly to mitigate potential exploitation and maintain device integrity for all users globally.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261221k/",
-    "publishedAt": "2026-12-21T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ios-27-3-1-security-update",
-      "article-5bf9c6b3",
-      "5bf9c6b3",
-      "apple-releases-ios-27-3-1-security-update-2889ca"
-    ]
-  },
-  {
-    "slug": "silver-fox-targets-belarus-via-telegram-phishing-w-5ec43ab9",
-    "title": "Silver Fox Targets Belarus via Telegram Phishing with ValleyRAT",
-    "summary": "Silver Fox targeted Belarus via Telegram phishing, deploying the ValleyRAT remote access trojan (Winos 4.0) to harvest data. The RAT offers extensive information-gathering, but no public exploit or CVE is known, and the attack relied on social engineering. Kaspersky detected the activity in October 2026; defenders should block ValleyRAT binaries, enforce MFA, and monitor for anomalous credential use.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "publishedAt": "2026-12-21T17:56:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "silver-fox-targets-belarus-via-telegram-phishing-w",
-      "article-5ec43ab9",
-      "5ec43ab9",
-      "silver-fox-targets-belarus-via-telegram-phishing-w-77e2b0",
-      "silver-fox-targets-belarus-via-telegram-phishing-with-valley"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-net-10-0-security-update-0fdf2bc3",
-    "title": "Red Hat Issues .NET 10.0 Security Update",
-    "summary": "Red Hat released a security update for .NET 10.0 on Red Hat Enterprise Linux 9.8 Extended Update Support, addressing identified vulnerabilities in the runtime. The advisory lists multiple CVSS scores for each issue, but does not publish explicit CVE identifiers in the text. Users should apply the update from the Red Hat repository to ensure the runtime remains secure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120649",
-    "publishedAt": "2026-12-21T17:40:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-net-10-0-security-update",
-      "article-0fdf2bc3",
-      "0fdf2bc3",
-      "red-hat-issues-net-10-0-security-update-2efcb3"
-    ]
-  },
-  {
-    "slug": "kernel-rt-update-for-rhel-7-els-be18b7fa",
-    "title": "Kernel-rt Update for RHEL 7 ELS",
-    "summary": "Red Hat issued a kernel-rt update for RHEL 7 ELS, fixing several kernel vulnerabilities. Each flaw has a CVSS base score, though no CVE IDs are disclosed, implying varied severity. The patch is available via standard RHEL update channels and should be applied promptly and immediately to mitigate all kernel-rt weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120665",
-    "publishedAt": "2026-12-21T17:35:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-rt-update-for-rhel-7-els",
-      "article-be18b7fa",
-      "be18b7fa",
-      "kernel-rt-update-for-rhel-7-els-2efcb4"
-    ]
-  },
-  {
-    "slug": "git-2-98-enhances-push-performance-and-alternates-6cc72351",
-    "title": "Git 2.98 Enhances Push Performance and Alternates",
-    "summary": "Git 2.98 introduces performance enhancements for large repository pushes and improves object sharing via alternates. The update reduces transfer times and memory usage, benefiting teams managing extensive codebases, and includes minor bug fixes and documentation updates. Users should upgrade to Git 2.98 or later to leverage these efficiencies; no security patches are required.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "publishedAt": "2026-12-21T17:30:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "git-2-98-enhances-push-performance-and-alternates",
-      "article-6cc72351",
-      "6cc72351",
-      "git-2-98-enhances-push-performance-and-alternates-143741"
-    ]
-  },
-  {
-    "slug": "ai-attacks-disrupt-17-state-unemployment-systems-0bf1711f",
-    "title": "AI Attacks Disrupt 17 State Unemployment Systems",
-    "summary": "AI-backed attacks disrupted 17 state unemployment systems, prompting the U.S. Social Security Administration to suspend digital connections to state agencies. The incidents leveraged automated exploitation techniques to compromise system integrity, aiming to interfere with applicant identity verification processes. Administrators should isolate affected systems, apply vendor patches, and monitor for further intrusion attempts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
-    "publishedAt": "2026-12-21T17:23:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-attacks-disrupt-17-state-unemployment-systems",
-      "article-0bf1711f",
-      "0bf1711f",
-      "ai-attacks-disrupt-17-state-unemployment-systems-60c478"
     ]
   }
 ];
