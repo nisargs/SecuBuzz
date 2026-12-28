@@ -10750,5 +10750,10 @@
   "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
   "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
   "https://wakewill.blog/lazarus-blindingcan-rewritten-backdoor-japan-gen/",
-  "https://wakewill.blog/anacron-backdoor-debian-ubuntu-cve-2026-159651/"
+  "https://wakewill.blog/anacron-backdoor-debian-ubuntu-cve-2026-159651/",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+  "https://cybersecuritynews.com/silver-fox-hackers-2/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018"
 ]

@@ -123,6 +123,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-updates-cve-2026-83650-acknowledgement-9bda664a",
+    "title": "Microsoft Updates CVE-2026-83650 Acknowledgement",
+    "summary": "Microsoft updated an acknowledgement for CVE-2026-83650, a Windows Media elevation of privilege vulnerability. The MSRC notice states this is an informational change only and does not describe new exploitation or technical details. Security teams should track the advisory for future updates and apply Windows Media security updates according to standard patch management.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-83650"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-updates-cve-2026-83650-acknowledgement",
+      "article-9bda664a",
+      "9bda664a",
+      "microsoft-updates-cve-2026-83650-acknowledgement-7440e6"
+    ]
+  },
+  {
+    "slug": "windows-print-spooler-elevation-vulnerability-cve-d177808a",
+    "title": "Windows Print Spooler Elevation Vulnerability CVE-2026-84018",
+    "summary": "Microsoft disclosed CVE-2026-84018, an elevation of privilege flaw in Windows Print Spooler components that could allow local attackers to gain higher privileges via crafted print jobs. The flaw, rated CVSS 9.8, is limited to local execution and has no known active exploitation. Microsoft issued an informational acknowledgement and has not yet released a patch; teams should monitor for updates.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-84018"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-print-spooler-elevation-vulnerability-cve",
+      "article-d177808a",
+      "d177808a",
+      "windows-print-spooler-elevation-vulnerability-cve-744088",
+      "windows-print-spooler-elevation-vulnerability-cve-2026-84018"
+    ]
+  },
+  {
     "slug": "microsoft-patches-netlogon-rce-vulnerability-618da991",
     "title": "Microsoft Patches Netlogon RCE Vulnerability",
     "summary": "Microsoft disclosed CVE-2026-72982, a remote code execution flaw in Windows Netlogon triggered by malformed authentication requests. The flaw permits attackers to run arbitrary code with SYSTEM privileges on domain controllers, and a public PoC confirms exploitation. Microsoft released a patch; administrators should apply the latest cumulative update and verify the Netlogon service runs the corrected version.",
@@ -425,6 +466,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "mistral-ai-discloses-breach-urges-credential-rotat-5996374c",
+    "title": "Mistral AI Discloses Breach, Urges Credential Rotation",
+    "summary": "Mistral AI disclosed a security breach after attackers accessed customer Vibe sandboxes in early November. The Paris-based AI company notified affected customers and instructed them to rotate credentials following the unauthorized sandbox access. Security teams should treat exposed credentials as compromised and rotate them promptly while reviewing sandbox access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "publishedAt": "2026-12-28T15:45:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mistral-ai-discloses-breach-urges-credential-rotat",
+      "article-5996374c",
+      "5996374c",
+      "mistral-ai-discloses-breach-urges-credential-rotat-49d512",
+      "mistral-ai-discloses-breach-urges-credential-rotation"
+    ]
+  },
+  {
     "slug": "anthropic-disables-claude-fingerprinting-feature-f948f436",
     "title": "Anthropic Disables Claude Fingerprinting Feature",
     "summary": "Anthropic removed the device-fingerprinting module Umber Finch from Claude Desktop for Windows and macOS after a researcher exposed extensive data collection. The module collected hardware identifiers and usage metrics without user consent, raising privacy concerns but not indicating a security breach. Anthropic issued a public statement, disabled the scanner, and will review data handling policies to comply with privacy standards.",
@@ -440,6 +500,24 @@ export const news: NewsBrief[] = [
       "article-f948f436",
       "f948f436",
       "anthropic-disables-claude-fingerprinting-feature-74bd9f"
+    ]
+  },
+  {
+    "slug": "unit-42-details-malicious-rmm-tool-abuse-49796b1a",
+    "title": "Unit 42 Details Malicious RMM Tool Abuse",
+    "summary": "Attackers abuse legitimate remote monitoring and management tools such as ScreenConnect and AnyDesk to deploy malware. Unit 42 research describes how these trusted utilities can mask malicious activity and outlines defender techniques for hunting RMM abuse. Security teams should monitor RMM installations, command execution, and unusual remote sessions to detect unauthorized tool use.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+    "publishedAt": "2026-12-28T15:00:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unit-42-details-malicious-rmm-tool-abuse",
+      "article-49796b1a",
+      "49796b1a",
+      "unit-42-details-malicious-rmm-tool-abuse-f2db3a"
     ]
   },
   {
@@ -570,6 +648,24 @@ export const news: NewsBrief[] = [
       "article-d52286e2",
       "d52286e2",
       "teams-adds-custom-file-extension-blocking-365076"
+    ]
+  },
+  {
+    "slug": "silver-fox-spreads-valleyrat-via-telegram-phishing-1476cc60",
+    "title": "Silver Fox Spreads ValleyRAT via Telegram Phishing",
+    "summary": "Silver Fox hackers used Telegram phishing to deliver ValleyRAT to an organization in Belarus in October 2026. A message disguised as an urgent purchase order carried a ZIP archive with a malicious Windows shortcut that triggered downloads of a remote access trojan. Defenders should block suspicious Telegram attachments and monitor shortcut execution, outbound downloads, and RAT command-and-control traffic.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/silver-fox-hackers-2/",
+    "publishedAt": "2026-12-28T13:07:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "silver-fox-spreads-valleyrat-via-telegram-phishing",
+      "article-1476cc60",
+      "1476cc60",
+      "silver-fox-spreads-valleyrat-via-telegram-phishing-4dff01"
     ]
   },
   {
@@ -9468,96 +9564,6 @@ export const news: NewsBrief[] = [
       "e0fc8068",
       "nix-united-audits-ai-generated-products-for-securi-8a083d",
       "nix-united-audits-ai-generated-products-for-security"
-    ]
-  },
-  {
-    "slug": "reflectiz-detects-skimmer-in-arrowpos-javascript-c2c42304",
-    "title": "Reflectiz Detects Skimmer in ArrowPOS JavaScript",
-    "summary": "Reflectiz uncovered a supply-chain attack on ArrowPOS, inserting a 196-byte line into a shared JavaScript file used by 290 ordering pages. The injected code skims payment-card data during checkout, posing a high-risk compromise of customer information. Teams should audit ArrowPOS code, remove the script, apply vendor patches, and monitor for card-data exfiltration.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
-    "publishedAt": "2026-12-22T01:31:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "reflectiz-detects-skimmer-in-arrowpos-javascript",
-      "article-c2c42304",
-      "c2c42304",
-      "reflectiz-detects-skimmer-in-arrowpos-javascript-32f825"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-samba-update-for-rhel10-2-29793363",
-    "title": "Red Hat Releases Samba Update for RHEL10.2",
-    "summary": "Red Hat released a samba security update for RHEL10.2 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS base scores classified as Important, and no active exploitation has been reported. Security teams should apply the samba update immediately; CVSS scores and CVE references are provided in the advisory today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121102",
-    "publishedAt": "2026-12-22T01:29:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-samba-update-for-rhel10-2",
-      "article-29793363",
-      "29793363",
-      "red-hat-releases-samba-update-for-rhel10-2-2efd15"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel9-c05f0793",
-    "title": "Red Hat Issues Kernel Update for RHEL9",
-    "summary": "Red Hat released a kernel update for RHEL9 addressing multiple security bugs and enhancements. The update contains fixes for vulnerabilities with CVSS base scores indicating Important impact, but no active exploitation is reported. Red Hat recommends applying the kernel patch immediately; detailed CVSS scores and CVE references are provided in the advisory.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121034",
-    "publishedAt": "2026-12-22T01:28:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel9",
-      "article-c05f0793",
-      "c05f0793",
-      "red-hat-issues-kernel-update-for-rhel9-2efd11"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-samba-update-for-rhel-9-4-sap-ba629f5c",
-    "title": "Red Hat Releases Samba Update for RHEL 9.4 SAP",
-    "summary": "Red Hat released a samba security update for RHEL 9.4 Update Services for SAP Solutions. The update fixes several samba vulnerabilities, each rated Important with a CVSS base score, potentially enabling unauthorized access or privilege escalation. Apply the patch via the standard RHEL 9.4 update channel; no workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121099",
-    "publishedAt": "2026-12-22T01:19:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-samba-update-for-rhel-9-4-sap",
-      "article-ba629f5c",
-      "ba629f5c",
-      "red-hat-releases-samba-update-for-rhel-9-4-sap-2efd12"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121103-important-samba-security-update-1673ae22",
-    "title": "RHSA-2026:121103: Important: samba security update",
-    "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121103",
-    "publishedAt": "2026-12-22T01:08:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121103-important-samba-security-update",
-      "article-1673ae22",
-      "1673ae22",
-      "rhsa-2026-121103-important-samba-security-update-2efd15"
     ]
   }
 ];

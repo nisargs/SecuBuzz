@@ -77,9 +77,63 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
-    "cve": "GHSA-h42g-x9f9-rgvr",
-    "cveID": "GHSA-h42g-x9f9-rgvr",
-    "slug": "ghsa-h42g-x9f9-rgvr",
+    "cve": "CVE-2026-161164",
+    "cveID": "CVE-2026-161164",
+    "slug": "cve-2026-161164",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "util.decode64() decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161164"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159118",
+    "cveID": "CVE-2026-159118",
+    "slug": "cve-2026-159118",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161211",
+    "cveID": "CVE-2026-161211",
+    "slug": "cve-2026-161211",
     "vendor": "Java (Maven)",
     "product": "nu.validator:validator",
     "name": "Validator has remote code execution in the checker service through request-supplied schemas",
@@ -95,6 +149,10 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
       }
     ],
     "source": "GITHUB"
@@ -1483,87 +1541,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63347"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-81874",
-    "cveID": "CVE-2026-81874",
-    "slug": "cve-2026-81874",
-    "vendor": "npm",
-    "product": "keyguard-express",
-    "name": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token had an organization assigned to it — it did not verify that the organization matched the specific resource being acted on.",
-    "requiredAction": "Upgrade keyguard-express to version 0.4.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f3h5-h6ch-chp2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81874"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62366",
-    "cveID": "CVE-2026-62366",
-    "slug": "cve-2026-62366",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.opendj:opendj-core",
-    "name": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "The LDAP search-filter BER decoder recurses over nested AND/OR/NOT components without a depth limit. The existing nesting limit is enforced only during filter evaluation, which runs after decoding. An unauthenticated client can send a single small SearchRequest with a deeply nested filter that overflows the JVM stack (StackOverflowError) at message-decode time, before any authorization check.",
-    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-core to version 5.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rv4q-c6mr-wxp7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62366"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63479",
-    "cveID": "CVE-2026-63479",
-    "slug": "cve-2026-63479",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Broken Object-Level Authorization on GET endpoints leaks dependency-vulnerability details and release SBOMs/VEX across tenants (including private assets)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "DevGuard's multi-tenant backend exposes several read (GET) endpoints that look up resources—dependency vulnerabilities and releases—by a raw UUID taken from the URL path, without verifying that the UUID belongs to the organization/project/asset identified in the same URL, or to the authenticated user.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rc2h-3q45-5h55"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63479"
       }
     ],
     "source": "GITHUB"

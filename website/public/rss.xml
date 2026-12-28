@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:47:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:46:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues Ruby Update for RHEL7 ELS</title>
@@ -60,6 +60,24 @@
       <pubDate>Mon, 28 Dec 2026 16:09:24 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Updates CVE-2026-83650 Acknowledgement</title>
+      <link>https://secubuzz.com/news/microsoft-updates-cve-2026-83650-acknowledgement-9bda664a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-updates-cve-2026-83650-acknowledgement-9bda664a</guid>
+      <description><![CDATA[Microsoft updated an acknowledgement for CVE-2026-83650, a Windows Media elevation of privilege vulnerability. The MSRC notice states this is an informational change only and does not describe new exploitation or technical details. Security teams should track the advisory for future updates and apply Windows Media security updates according to standard patch management.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Print Spooler Elevation Vulnerability CVE-2026-84018</title>
+      <link>https://secubuzz.com/news/windows-print-spooler-elevation-vulnerability-cve-d177808a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-print-spooler-elevation-vulnerability-cve-d177808a</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-84018, an elevation of privilege flaw in Windows Print Spooler components that could allow local attackers to gain higher privileges via crafted print jobs. The flaw, rated CVSS 9.8, is limited to local execution and has no known active exploitation. Microsoft issued an informational acknowledgement and has not yet released a patch; teams should monitor for updates.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Patches Netlogon RCE Vulnerability</title>
@@ -197,12 +215,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Mistral AI Discloses Breach, Urges Credential Rotation</title>
+      <link>https://secubuzz.com/news/mistral-ai-discloses-breach-urges-credential-rotat-5996374c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-discloses-breach-urges-credential-rotat-5996374c</guid>
+      <description><![CDATA[Mistral AI disclosed a security breach after attackers accessed customer Vibe sandboxes in early November. The Paris-based AI company notified affected customers and instructed them to rotate credentials following the unauthorized sandbox access. Security teams should treat exposed credentials as compromised and rotate them promptly while reviewing sandbox access controls.]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:45:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Anthropic Disables Claude Fingerprinting Feature</title>
       <link>https://secubuzz.com/news/anthropic-disables-claude-fingerprinting-feature-f948f436</link>
       <guid isPermaLink="true">https://secubuzz.com/news/anthropic-disables-claude-fingerprinting-feature-f948f436</guid>
       <description><![CDATA[Anthropic removed the device-fingerprinting module Umber Finch from Claude Desktop for Windows and macOS after a researcher exposed extensive data collection. The module collected hardware identifiers and usage metrics without user consent, raising privacy concerns but not indicating a security breach. Anthropic issued a public statement, disabled the scanner, and will review data handling policies to comply with privacy standards.]]></description>
       <pubDate>Mon, 28 Dec 2026 15:23:54 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Unit 42 Details Malicious RMM Tool Abuse</title>
+      <link>https://secubuzz.com/news/unit-42-details-malicious-rmm-tool-abuse-49796b1a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unit-42-details-malicious-rmm-tool-abuse-49796b1a</guid>
+      <description><![CDATA[Attackers abuse legitimate remote monitoring and management tools such as ScreenConnect and AnyDesk to deploy malware. Unit 42 research describes how these trusted utilities can mask malicious activity and outlines defender techniques for hunting RMM abuse. Security teams should monitor RMM installations, command execution, and unusual remote sessions to detect unauthorized tool use.]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:00:14 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/">Unit 42</source>
       <category>General</category>
     </item>
     <item>
@@ -267,6 +303,15 @@
       <pubDate>Mon, 28 Dec 2026 13:28:56 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Silver Fox Spreads ValleyRAT via Telegram Phishing</title>
+      <link>https://secubuzz.com/news/silver-fox-spreads-valleyrat-via-telegram-phishing-1476cc60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/silver-fox-spreads-valleyrat-via-telegram-phishing-1476cc60</guid>
+      <description><![CDATA[Silver Fox hackers used Telegram phishing to deliver ValleyRAT to an organization in Belarus in October 2026. A message disguised as an urgent purchase order carried a ZIP archive with a malicious Windows shortcut that triggered downloads of a remote access trojan. Defenders should block suspicious Telegram attachments and monitor shortcut execution, outbound downloads, and RAT command-and-control traffic.]]></description>
+      <pubDate>Mon, 28 Dec 2026 13:07:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/silver-fox-hackers-2/">Cyber Security News</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>Krakow City Hall Services Disrupted by Christmas Cyberattack</title>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 09:57:23 GMT</pubDate>
       <source url="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>HYFLOCK Targets Mexico Energy Sector with Network Tools</title>
-      <link>https://secubuzz.com/news/hyflock-targets-mexico-energy-sector-with-network-fae90739</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hyflock-targets-mexico-energy-sector-with-network-fae90739</guid>
-      <description><![CDATA[HYFLOCK ransomware targeted Mexico’s Secretariat of Energy, deploying tools to map Windows networks and test account credentials. The group used credential-testing scripts to gain lateral movement before attempting to deploy encryption modules, though extortion has not been confirmed. Defenders should monitor SMB traffic, enforce least-privilege access, and apply the latest Windows security updates to mitigate takeover risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 09:46:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hyflock-ransomware-targets/">Cyber Security News</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Samsung Cloud Breach via Stolen Supplier Certificate</title>
-      <link>https://secubuzz.com/news/samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9</guid>
-      <description><![CDATA[Hackers accessed Samsung Electronics’ chip division cloud platform after stealing an access certificate from a supplier’s source-code repository. The breach exposed 1,625 records, primarily containing personal mobile and office phone numbers, and prompted a Personal Information Protection Commission investigation. Samsung should enforce stricter certificate management, audit supplier access, and implement multi-factor authentication to prevent future credential theft.]]></description>
-      <pubDate>Mon, 28 Dec 2026 09:19:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/samsung-chip-cloud-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Blackboard Breach Causes Global Learning Platform Outage</title>
-      <link>https://secubuzz.com/news/blackboard-breach-causes-global-learning-platform-ccb8cd4b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/blackboard-breach-causes-global-learning-platform-ccb8cd4b</guid>
-      <description><![CDATA[A breach in Blackboard’s learning platform triggered a global outage, impacting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, including the US government cloud. The flaw allowed attackers to gain unauthorized administrative access, disrupting service availability across the platform. Blackboard urges users to apply the latest patch, enforce strict role-based controls, and monitor for anomalous admin activity.]]></description>
-      <pubDate>Mon, 28 Dec 2026 09:04:53 GMT</pubDate>
-      <source url="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Malwarebytes Labs Weekly Security Roundup</title>
-      <link>https://secubuzz.com/news/malwarebytes-labs-weekly-security-roundup-48c8f41d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malwarebytes-labs-weekly-security-roundup-48c8f41d</guid>
-      <description><![CDATA[Malwarebytes Labs published a weekly security roundup summarizing notable incidents, emerging malware tactics, and recent advisories from December 21 to 27. The report highlighted zero-day disclosures, ransomware trends, and defensive best practices, offering actionable guidance for security teams to mitigate evolving threats. Security professionals should review the findings, apply recommended mitigations, and stay informed through Malwarebytes Labs to maintain defenses.]]></description>
-      <pubDate>Mon, 28 Dec 2026 08:01:00 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers</title>
-      <link>https://secubuzz.com/news/halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37</guid>
-      <description><![CDATA[A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code execution with Windows SYSTEM privileges.]]></description>
-      <pubDate>Mon, 28 Dec 2026 07:55:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/halo2shell-zero-day-exploit/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
