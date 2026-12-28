@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:43:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
+      <link>https://secubuzz.com/news/cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c</guid>
+      <description><![CDATA[In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:30:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mistral AI Sandbox Breach Exposes Customer Code</title>
+      <link>https://secubuzz.com/news/mistral-ai-sandbox-breach-exposes-customer-code-e2030248</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-sandbox-breach-exposes-customer-code-e2030248</guid>
+      <description><![CDATA[An unidentified intruder accessed a few Mistral AI Vibe sandboxes in early November, exposing customer source code and confidential files. The breach exploited an unknown privilege-escalation flaw in sandbox isolation, granting unauthenticated read access to GitHub-derived repositories. Mistral AI notified customers, released a patch tightening isolation, and advises credential rotation and monitoring for anomalies.]]></description>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Vim Vulnerability Allows Command Execution via Text File</title>
       <link>https://secubuzz.com/news/vim-vulnerability-allows-command-execution-via-tex-d224121d</link>
@@ -438,24 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 14:00:33 GMT</pubDate>
       <source url="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk">Dark Reading</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>PaperCut Servers Targeted by AI-Assisted Zero-Day Attacks</title>
-      <link>https://secubuzz.com/news/papercut-servers-targeted-by-ai-assisted-zero-day-11a95118</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-servers-targeted-by-ai-assisted-zero-day-11a95118</guid>
-      <description><![CDATA[PaperCut NG and MF servers are being targeted by attackers using AI tools to chain exploit vulnerabilities. The attackers exploit undisclosed zero-day flaws in the servers’ web interfaces, chaining weaknesses to gain unauthenticated remote code execution and compromise print job data. PaperCut has issued emergency patches; security teams should apply them immediately and monitor for anomalous traffic.]]></description>
-      <pubDate>Thu, 24 Dec 2026 13:02:50 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PHP Persistent Connection Vulnerability Enables Arbitrary Code</title>
-      <link>https://secubuzz.com/news/php-persistent-connection-vulnerability-enables-ar-e2805b82</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-persistent-connection-vulnerability-enables-ar-e2805b82</guid>
-      <description><![CDATA[A flaw in PHP’s FPM and LSAPI modules fails to discard unread HTTP request body data before reusing persistent connections. An attacker can exploit this to inject forged requests, bypass access controls, or execute arbitrary code on the server. PHP releases patch 8.2.12 and 8.3.0; administrators should upgrade or apply the official security update immediately.]]></description>
-      <pubDate>Thu, 24 Dec 2026 12:54:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9924-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

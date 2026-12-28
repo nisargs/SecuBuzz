@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+    "headline": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+    "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-28T05:30:31.000Z",
+    "ingestedAt": "2026-12-28T05:44:38.018Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "title": "Mistral AI Sandbox Breach Exposes Customer Code",
+    "headline": "Mistral AI Sandbox Breach Exposes Customer Code",
+    "summary": "An unidentified intruder accessed a few Mistral AI Vibe sandboxes in early November, exposing customer source code and confidential files. The breach exploited an unknown privilege-escalation flaw in sandbox isolation, granting unauthenticated read access to GitHub-derived repositories. Mistral AI notified customers, released a patch tightening isolation, and advises credential rotation and monitoring for anomalies.",
+    "category": "BREACH",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-28T04:34:56.000Z",
+    "ingestedAt": "2026-12-28T05:44:47.739Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "title": "Vim Vulnerability Allows Command Execution via Text File",
@@ -8152,38 +8185,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:119901",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120564",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120564",
-    "title": "Kernel Update for RHEL 6 ELS Extension",
-    "headline": "Kernel Update for RHEL 6 ELS Extension",
-    "summary": "Red Hat issued a kernel security update for RHEL 6 ELS Extension, fixing several kernel vulnerabilities. Each flaw is assigned a CVSS base score, though no CVE IDs are listed, suggesting varying severity levels. The patch is available via standard RHEL update channels and should be applied promptly to mitigate all kernel weaknesses.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:19:44.000Z",
-    "ingestedAt": "2026-12-21T18:43:15.982Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120564",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120432",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120432",
-    "title": "Red Hat Issues Libvirt Security Update",
-    "headline": "Red Hat Issues Libvirt Security Update",
-    "summary": "A vulnerability in Red Hat Enterprise Linux 9.8 Extended Update Support’s libvirt daemon could allow attackers to gain unauthorized VM access. Red Hat rates the flaw as Important, with a CVSS base score in the advisory’s CVE references, exploitable via privileged API calls. A patch is available; administrators should upgrade libvirt to the latest release or apply the vendor’s workaround.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:13:58.000Z",
-    "ingestedAt": "2026-12-22T00:43:48.969Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120432",
     "additionalSources": []
   }
 ]
