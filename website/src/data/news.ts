@@ -85,6 +85,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43",
+    "title": "Pathbreak Audit Tool Identifies AWS IAM Escalation Paths",
+    "summary": "Pathbreak's open-source pathbreak-audit scans AWS IAM roles and users for privilege escalation paths. The tool enumerates grants that could allow non-admin identities to reach admin level, ranking risks and exposing misconfigurations that could be exploited by attackers. Security teams can run the audit locally, review the ranked list, and apply least-privilege adjustments to mitigate potential escalation.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/pathbreak-audit-aws-iam-privilege-escalation-scanner/",
+    "publishedAt": "2026-12-28T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pathbreak-audit-tool-identifies-aws-iam-escalation",
+      "article-6e80de43",
+      "6e80de43",
+      "pathbreak-audit-tool-identifies-aws-iam-escalation-211b54",
+      "pathbreak-audit-tool-identifies-aws-iam-escalation-paths"
+    ]
+  },
+  {
     "slug": "react2shell-attacker-steals-litellm-master-key-cre-92776422",
     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
     "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026.",
@@ -139,6 +158,88 @@ export const news: NewsBrief[] = [
       "89f9008a",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "windows-wired-autoconfig-service-elevation-vulnera-a4a998a0",
+    "title": "Windows Wired AutoConfig Service Elevation Vulnerability CVE-2026-85829",
+    "summary": "Microsoft disclosed CVE-2026-85829, an elevation of privilege flaw in the Windows Wired AutoConfig Service. The vulnerability allows local users to gain higher privileges by manipulating service configuration, potentially enabling unauthorized system changes; no active exploitation has been reported. Microsoft has issued an informational update; users should apply the latest Windows patch to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85829"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-wired-autoconfig-service-elevation-vulnera",
+      "article-a4a998a0",
+      "a4a998a0",
+      "windows-wired-autoconfig-service-elevation-vulnera-743ff6",
+      "windows-wired-autoconfig-service-elevation-vulnerability-cve"
+    ]
+  },
+  {
+    "slug": "windows-tcp-ip-elevation-vulnerability-cve-2026-85-8fb5aab9",
+    "title": "Windows TCP/IP Elevation Vulnerability CVE-2026-85834",
+    "summary": "Microsoft announced CVE-2026-85834, an elevation of privilege flaw in the Windows TCP/IP stack. The defect permits local users to gain elevated privileges by crafting malformed network packets, potentially allowing unauthorized system modifications; no exploitation has been observed. Microsoft released an informational update; applying the latest Windows patch will resolve the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85834"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-tcp-ip-elevation-vulnerability-cve-2026-85",
+      "article-8fb5aab9",
+      "8fb5aab9",
+      "windows-tcp-ip-elevation-vulnerability-cve-2026-85-743ff6",
+      "windows-tcp-ip-elevation-vulnerability-cve-2026-85834"
+    ]
+  },
+  {
+    "slug": "azure-attestation-info-disclosure-cve-2026-69577-17a326a9",
+    "title": "Azure Attestation Info Disclosure CVE-2026-69577",
+    "summary": "Microsoft disclosed CVE-2026-69577, an information-disclosure flaw in Azure Attestation and Device Health Attestation services. The vulnerability allows unauthenticated actors to retrieve sensitive attestation data, potentially exposing device integrity status and configuration details, but does not enable code execution or privilege escalation. Microsoft issued an informational update; security teams should apply the latest service patches and monitor for anomalous attestation requests.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-attestation-info-disclosure-cve-2026-69577",
+      "article-17a326a9",
+      "17a326a9",
+      "azure-attestation-info-disclosure-cve-2026-69577-745a5e"
+    ]
+  },
+  {
+    "slug": "windows-bitlocker-elevation-cve-2026-83634-c3794dcf",
+    "title": "Windows BitLocker Elevation CVE-2026-83634",
+    "summary": "Microsoft reported CVE-2026-83634, an elevation-of-privilege flaw in Windows BitLocker. The defect permits local users to gain higher privileges during BitLocker recovery, potentially bypassing encryption safeguards, but requires physical or local access and does not provide remote code execution. Microsoft released a patch; administrators should update affected systems and enforce least-privilege policies.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-83634"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-bitlocker-elevation-cve-2026-83634",
+      "article-c3794dcf",
+      "c3794dcf",
+      "windows-bitlocker-elevation-cve-2026-83634-7440e6"
     ]
   },
   {
@@ -683,6 +784,24 @@ export const news: NewsBrief[] = [
       "d5319556",
       "microsoft-disables-exchange-online-basic-auth-by-d-38770e",
       "microsoft-disables-exchange-online-basic-auth-by-default"
+    ]
+  },
+  {
+    "slug": "us-hacktivism-landscape-overview-70e3e13c",
+    "title": "US Hacktivism Landscape Overview",
+    "summary": "Experts discuss hacktivism definitions, actors, and impact on US organizations. The briefing clarifies what constitutes hacktivism, differentiates it from cybercrime, and outlines typical tactics such as defacement, data leaks, and service disruptions. The session emphasizes the need for security teams to monitor threat intelligence feeds, implement web filtering, and maintain incident response plans.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "publishedAt": "2026-12-28T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-hacktivism-landscape-overview",
+      "article-70e3e13c",
+      "70e3e13c",
+      "us-hacktivism-landscape-overview-4d4d51"
     ]
   },
   {
@@ -1997,21 +2116,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "japan-my-number-portal-breach-exposes-300k-records-32f6943f",
-    "title": "Japan My Number Portal Breach Exposes 300k Records",
-    "summary": "A cyberattack on two application systems linked to Japan’s My Number Portal may have exposed data of ~300,000 people. The breach appears to stem from an unknown vulnerability that enabled unauthorized extraction of records, including national ID numbers for ~9,000 individuals. The Digital Agency has issued an incident notice; affected users should monitor activity and change credentials.",
+    "slug": "japan-my-number-portal-breach-exposes-300-000-reco-595b8f94",
+    "title": "Japan My Number Portal Breach Exposes 300,000 Records",
+    "summary": "A cyberattack compromised Japan's My Number Portal, exposing personal data of approximately 300,000 residents. The breach stemmed from an unknown vulnerability that allowed unauthorized extraction of records, including national ID numbers for about 9,000 individuals. The Digital Agency issued an incident notice, suspended affected services, and is implementing enhanced access controls and monitoring to prevent recurrence.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
     "publishedAt": "2026-12-25T15:23:10.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+      }
+    ],
     "aliases": [
-      "japan-my-number-portal-breach-exposes-300k-records",
-      "article-32f6943f",
-      "32f6943f",
-      "japan-my-number-portal-breach-exposes-300k-records-1c25c2"
+      "japan-my-number-portal-breach-exposes-300-000-reco",
+      "article-595b8f94",
+      "595b8f94",
+      "japan-my-number-portal-breach-exposes-300-000-reco-1c25c2",
+      "japan-my-number-portal-breach-exposes-300-000-records"
     ]
   },
   {
@@ -9455,117 +9580,6 @@ export const news: NewsBrief[] = [
       "article-49613efd",
       "49613efd",
       "openai-finds-router-and-firewall-root-flaws-370a6d"
-    ]
-  },
-  {
-    "slug": "github-warns-of-unpatched-open-source-flaws-399138a1",
-    "title": "GitHub Warns of Unpatched Open-Source Flaws",
-    "summary": "GitHub warns that critical open-source security flaws may remain unpatched as private vulnerability reports outpace maintainers. From January to August 2026, researchers filed 85,520 reports, 8.4 times the 10,147 in 2025, with 40,440 pending decisions, up from 6,256. The platform urges maintainers to prioritize triage and suggests implementing automated triage tools to reduce backlog.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/",
-    "publishedAt": "2026-12-22T03:11:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-warns-of-unpatched-open-source-flaws",
-      "article-399138a1",
-      "399138a1",
-      "github-warns-of-unpatched-open-source-flaws-7a2188"
-    ]
-  },
-  {
-    "slug": "apple-patches-cve-2026-145459-zero-day-in-ios-a39aeaf5",
-    "title": "Apple Patches CVE-2026-145459 Zero-Day in iOS",
-    "summary": "Apple released iOS and iPadOS update addressing CVE-2026-145459, a zero-day flaw enabling arbitrary code execution via SQLite databases in MobileBackup. The vulnerability, rated CVSS 7.0, exploits improper input validation in MobileBackup’s database handling, enabling remote code execution without user interaction. Apple mitigated the issue by restricting database processing and released a patch; admins should update to the latest iOS/iPadOS version.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "publishedAt": "2026-12-22T02:39:40.000Z",
-    "cves": [
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-patches-cve-2026-145459-zero-day-in-ios",
-      "article-a39aeaf5",
-      "a39aeaf5",
-      "apple-patches-cve-2026-145459-zero-day-in-ios-27ff77"
-    ]
-  },
-  {
-    "slug": "ivanti-suspends-cloud-itsm-after-credential-theft-c418677a",
-    "title": "Ivanti Suspends Cloud ITSM After Credential Theft",
-    "summary": "Ivanti halted all cloud-hosted ITSM environments after attackers used stolen credentials tied to Ivanti integrations to access Microsoft 365 accounts. The credential compromise, linked to the Storm-3429 threat actor, enabled attackers to search mailboxes and potentially exfiltrate sensitive data. Administrators should enforce multi-factor authentication, rotate compromised credentials, and monitor for anomalous activity across affected tenants.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
-    "publishedAt": "2026-12-22T02:34:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-suspends-cloud-itsm-after-credential-theft",
-      "article-c418677a",
-      "c418677a",
-      "ivanti-suspends-cloud-itsm-after-credential-theft-3e9c5c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-samba-patch-for-rhel-7-els-4c350981",
-    "title": "Red Hat Releases Samba Patch for RHEL 7 ELS",
-    "summary": "A Samba vulnerability in Red Hat Enterprise Linux 7 ELS is fixed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk. Apply the Samba patch via the RHEL package manager immediately; the update includes all relevant CVE mitigations.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121281",
-    "publishedAt": "2026-12-22T02:33:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-samba-patch-for-rhel-7-els",
-      "article-4c350981",
-      "4c350981",
-      "red-hat-releases-samba-patch-for-rhel-7-els-2efd19"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-samba-patch-for-rhel-8-8-services-69f4d2de",
-    "title": "Red Hat Issues Samba Patch for RHEL 8.8 Services",
-    "summary": "A Samba vulnerability in Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Telecommunications is addressed by a new security update. Red Hat rates the flaw as Important, with a CVSS base score up to 8.9, indicating high-severity remote code execution risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121284",
-    "publishedAt": "2026-12-22T02:32:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-samba-patch-for-rhel-8-8-services",
-      "article-69f4d2de",
-      "69f4d2de",
-      "red-hat-issues-samba-patch-for-rhel-8-8-services-2efd19"
-    ]
-  },
-  {
-    "slug": "microsoft-links-storm-3429-to-ivanti-credential-ab-1ac815f4",
-    "title": "Microsoft Links Storm-3429 to Ivanti Credential Abuse",
-    "summary": "Microsoft identified an AI-assisted campaign, Storm-3429, that has targeted Ivanti service principals and application integrations within Entra ID tenants since December 19, 2026. The attackers gained unauthorized access by abusing application credentials, enabling them to use the compromised identities to access protected resources.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "publishedAt": "2026-12-22T02:28:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-links-storm-3429-to-ivanti-credential-ab",
-      "article-1ac815f4",
-      "1ac815f4",
-      "microsoft-links-storm-3429-to-ivanti-credential-ab-78a4af",
-      "microsoft-links-storm-3429-to-ivanti-credential-abuse"
     ]
   }
 ];

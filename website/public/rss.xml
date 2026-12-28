@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:59:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:43:46 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues Ruby Update for RHEL7 ELS</title>
@@ -44,6 +44,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Pathbreak Audit Tool Identifies AWS IAM Escalation Paths</title>
+      <link>https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</guid>
+      <description><![CDATA[Pathbreak's open-source pathbreak-audit scans AWS IAM roles and users for privilege escalation paths. The tool enumerates grants that could allow non-admin identities to reach admin level, ranking risks and exposing misconfigurations that could be exploited by attackers. Security teams can run the audit locally, review the ranked list, and apply least-privilege adjustments to mitigate potential escalation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://wakewill.blog/pathbreak-audit-aws-iam-privilege-escalation-scanner/">WakeWill</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
       <link>https://secubuzz.com/news/react2shell-attacker-steals-litellm-master-key-cre-92776422</link>
       <guid isPermaLink="true">https://secubuzz.com/news/react2shell-attacker-steals-litellm-master-key-cre-92776422</guid>
@@ -69,6 +78,42 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Windows Wired AutoConfig Service Elevation Vulnerability CVE-2026-85829</title>
+      <link>https://secubuzz.com/news/windows-wired-autoconfig-service-elevation-vulnera-a4a998a0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-wired-autoconfig-service-elevation-vulnera-a4a998a0</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-85829, an elevation of privilege flaw in the Windows Wired AutoConfig Service. The vulnerability allows local users to gain higher privileges by manipulating service configuration, potentially enabling unauthorized system changes; no active exploitation has been reported. Microsoft has issued an informational update; users should apply the latest Windows patch to mitigate the risk.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows TCP/IP Elevation Vulnerability CVE-2026-85834</title>
+      <link>https://secubuzz.com/news/windows-tcp-ip-elevation-vulnerability-cve-2026-85-8fb5aab9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-tcp-ip-elevation-vulnerability-cve-2026-85-8fb5aab9</guid>
+      <description><![CDATA[Microsoft announced CVE-2026-85834, an elevation of privilege flaw in the Windows TCP/IP stack. The defect permits local users to gain elevated privileges by crafting malformed network packets, potentially allowing unauthorized system modifications; no exploitation has been observed. Microsoft released an informational update; applying the latest Windows patch will resolve the issue.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Azure Attestation Info Disclosure CVE-2026-69577</title>
+      <link>https://secubuzz.com/news/azure-attestation-info-disclosure-cve-2026-69577-17a326a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/azure-attestation-info-disclosure-cve-2026-69577-17a326a9</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-69577, an information-disclosure flaw in Azure Attestation and Device Health Attestation services. The vulnerability allows unauthenticated actors to retrieve sensitive attestation data, potentially exposing device integrity status and configuration details, but does not enable code execution or privilege escalation. Microsoft issued an informational update; security teams should apply the latest service patches and monitor for anomalous attestation requests.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows BitLocker Elevation CVE-2026-83634</title>
+      <link>https://secubuzz.com/news/windows-bitlocker-elevation-cve-2026-83634-c3794dcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-bitlocker-elevation-cve-2026-83634-c3794dcf</guid>
+      <description><![CDATA[Microsoft reported CVE-2026-83634, an elevation-of-privilege flaw in Windows BitLocker. The defect permits local users to gain higher privileges during BitLocker recovery, potentially bypassing encryption safeguards, but requires physical or local access and does not provide remote code execution. Microsoft released a patch; administrators should update affected systems and enforce least-privilege policies.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Acknowledges CVE-2026-96921 and CVE-2026-70294 Information Disclosure</title>
@@ -314,6 +359,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>US Hacktivism Landscape Overview</title>
+      <link>https://secubuzz.com/news/us-hacktivism-landscape-overview-70e3e13c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-hacktivism-landscape-overview-70e3e13c</guid>
+      <description><![CDATA[Experts discuss hacktivism definitions, actors, and impact on US organizations. The briefing clarifies what constitutes hacktivism, differentiates it from cybercrime, and outlines typical tactics such as defacement, data leaks, and service disruptions. The session emphasizes the need for security teams to monitor threat intelligence feeds, implement web filtering, and maintain incident response plans.]]></description>
+      <pubDate>Mon, 28 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>2026 Cyber Trends: Accelerated, Stalled, AI Impact</title>
       <link>https://secubuzz.com/news/2026-cyber-trends-accelerated-stalled-ai-impact-bed16505</link>
       <guid isPermaLink="true">https://secubuzz.com/news/2026-cyber-trends-accelerated-stalled-ai-impact-bed16505</guid>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 12:31:59 GMT</pubDate>
       <source url="https://cybersecuritynews.com/linux-tcp-rce-exploit/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Springer Nature Cyberattack Forces Systems Offline</title>
-      <link>https://secubuzz.com/news/springer-nature-cyberattack-forces-systems-offline-596a029c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/springer-nature-cyberattack-forces-systems-offline-596a029c</guid>
-      <description><![CDATA[Springer Nature, a leading academic publisher, detected a cyberattack on Christmas Eve that forced several systems and digital platforms offline for investigation. The incident disrupted access to publishing services, but no evidence of data exfiltration or credential compromise has been reported. Springer Nature has isolated affected systems and is conducting a forensic review to determine the attack vector.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:23:41 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-8171-2: Vim regression</title>
-      <link>https://secubuzz.com/news/usn-8171-2-vim-regression-d0af664b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-8171-2-vim-regression-d0af664b</guid>
-      <description><![CDATA[USN-8171-1 fixed vulnerabilities in Vim. This issue only affected Ubuntu 24.04 LTS and Ubuntu 25.10 (CVE-2026-32249) It was discovered that Vim did not properly sanitize user input. An attacker could possibly use this issue to execute arbitrary commands. (CVE-2026-33412) Avishay Matayev discovered that Vim's modeline sandbox could be bypassed when opening a maliciously-crafted file.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:08:49 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-8171-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected</title>
-      <link>https://secubuzz.com/news/hackers-target-wordpress-websites-with-15-billion-415af753</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-wordpress-websites-with-15-billion-415af753</guid>
-      <description><![CDATA[WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 sites, up 5.7%.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:07:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-target-wordpress-websites/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISA Adds Three Exploited Vulnerabilities</title>
-      <link>https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-915740a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-915740a4</guid>
-      <description><![CDATA[CISA added three actively exploited vulnerabilities to its KEV catalog, targeting Six Apart Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator. The flaws-CVE-2026-139968 code injection, CVE-2026-152654 authentication bypass, and CVE-2026-155261 missing authentication-enable arbitrary code execution or unauthorized access. Agencies must apply vendor patches or workarounds per BOD 26-04 to mitigate the high-risk vulnerabilities.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI Agents Accelerate Cybercriminal Attack Scale</title>
-      <link>https://secubuzz.com/news/ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d</guid>
-      <description><![CDATA[AI agents now enable cybercriminals to launch complex attacks with minimal human oversight, dramatically increasing threat speed and scale. The automation allows attackers to rapidly identify vulnerabilities, craft tailored exploits, and coordinate large-scale campaigns across multiple targets. Organizations should deploy AI-driven detection, continuous monitoring, and threat intelligence to counter the accelerated attack surface.]]></description>
-      <pubDate>Mon, 28 Dec 2026 11:46:11 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Fixes Pillow Denial-of-Service Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-fixes-pillow-denial-of-service-vulnerabilit-de794025</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-pillow-denial-of-service-vulnerabilit-de794025</guid>
-      <description><![CDATA[Ubuntu’s USN-9064-3 corrects two Pillow flaws that let crafted XBM and nested PDF files trigger infinite loops, stalling the library for minutes. The bugs stem from an incomplete patch for CVE-2026-112901 that left the XBM parser, and a PdfParser.get_value() flaw tied to CVE-2026-112390, both enabling unauthenticated denial-of-service. Security teams should install the updated package immediately to eliminate the denial-of-service risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 11:31:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9064-3">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
