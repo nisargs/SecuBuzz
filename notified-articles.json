@@ -10709,5 +10709,16 @@
   "https://ubuntu.com/security/notices/USN-9888-4",
   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
   "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
-  "https://cybersecuritynews.com/ai-hacking-agents/"
+  "https://cybersecuritynews.com/ai-hacking-agents/",
+  "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+  "https://therecord.media/krakow-poland-cyberattack-outages",
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+  "https://wakewill.blog/metr-anthropic-agent-control-assessment-rogue-internal-deployments/",
+  "https://wakewill.blog/digicert-cart-skimmer-onelink-quickfetch/"
 ]
