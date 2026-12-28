@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "scanner-detects-aws-roles-capable-of-self-admin-pr-38e2b5ba",
+    "title": "Scanner Detects AWS Roles Capable of Self-Admin Privilege",
+    "summary": "Pathbreak’s open-source pathbreak-audit scans AWS accounts for IAM roles and users that can self-escalate to administrator privileges. It parses IAM policies, ranks risky grants, and flags single permissions that alone grant full admin rights, exposing accounts to privilege-escalation attacks. Teams should review findings and apply the recommended least-privilege changes or update IAM templates to eliminate accidental admin escalation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+    "publishedAt": "2026-12-28T06:30:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scanner-detects-aws-roles-capable-of-self-admin-pr",
+      "article-38e2b5ba",
+      "38e2b5ba",
+      "scanner-detects-aws-roles-capable-of-self-admin-pr-50136e",
+      "scanner-detects-aws-roles-capable-of-self-admin-privilege"
+    ]
+  },
+  {
+    "slug": "ai-agents-granted-human-level-access-lacking-key-c-f02f119e",
+    "title": "AI Agents Granted Human-Level Access Lacking Key Controls",
+    "summary": "Ory’s survey shows companies giving AI agents human-level permissions are twice as likely to lack a key control for monitoring and stopping those agents. Among high-permission agents, 51% of respondents missed at least one of five essential security capabilities, raising the risk of uncontrolled AI behavior. Companies should enforce least-privilege AI permissions and deploy comprehensive monitoring controls to prevent misuse.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+    "publishedAt": "2026-12-28T06:00:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-granted-human-level-access-lacking-key-c",
+      "article-f02f119e",
+      "f02f119e",
+      "ai-agents-granted-human-level-access-lacking-key-c-58c353",
+      "ai-agents-granted-human-level-access-lacking-key-controls"
+    ]
+  },
+  {
+    "slug": "cacti-admin-account-creation-vulnerability-67b20376",
+    "title": "Cacti Admin Account Creation Vulnerability",
+    "summary": "A critical flaw in Cacti permits unauthenticated creation of admin accounts Nginx forwards requests to PHP-FPM without file existence checks. The vulnerability, affecting Cacti 1.2.0-1.2.31, exploits a missing authentication check in the PHP-FPM handler, granting attackers full administrative control. Cacti released an advisory; admins should upgrade to the patched version or apply the workaround to block unauthorized admin creation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "publishedAt": "2026-12-28T05:46:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cacti-admin-account-creation-vulnerability",
+      "article-67b20376",
+      "67b20376",
+      "cacti-admin-account-creation-vulnerability-6e1e15"
+    ]
+  },
+  {
     "slug": "cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c",
     "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
     "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations.",
@@ -30,6 +86,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "deleted-data-may-fuel-future-ai-training-7db953ce",
+    "title": "Deleted Data May Fuel Future AI Training",
+    "summary": "Companies deleting legacy data to cut storage costs later find the information is needed for AI training. Loss of historical datasets forces rework or unexpected expenses when AI projects require critical previously available data. Implementing balanced data retention policies can prevent costly re-extraction and maintain training pipeline continuity for AI.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+    "publishedAt": "2026-12-28T05:00:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deleted-data-may-fuel-future-ai-training",
+      "article-7db953ce",
+      "7db953ce",
+      "deleted-data-may-fuel-future-ai-training-605565"
+    ]
+  },
+  {
     "slug": "mistral-ai-sandbox-breach-exposes-customer-code-e2030248",
     "title": "Mistral AI Sandbox Breach Exposes Customer Code",
     "summary": "An unidentified intruder accessed a few Mistral AI Vibe sandboxes in early November, exposing customer source code and confidential files. The breach exploited an unknown privilege-escalation flaw in sandbox isolation, granting unauthenticated read access to GitHub-derived repositories. Mistral AI notified customers, released a patch tightening isolation, and advises credential rotation and monitoring for anomalies.",
@@ -45,6 +119,24 @@ export const news: NewsBrief[] = [
       "article-e2030248",
       "e2030248",
       "mistral-ai-sandbox-breach-exposes-customer-code-429e6f"
+    ]
+  },
+  {
+    "slug": "apache-activemq-websocket-rce-vulnerability-f8281da6",
+    "title": "Apache ActiveMQ WebSocket RCE Vulnerability",
+    "summary": "A critical flaw in Apache ActiveMQ Classic permits unauthenticated remote code execution on brokers with an enabled WebSocket connector. The vulnerability, lacking a CVE ID, exploits an authentication bypass during WebSocket handshake, allowing arbitrary code without credentials. Apache released releases 5.19.13 and 6.4.1; admins should upgrade or disable WebSocket connectors.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "publishedAt": "2026-12-28T04:16:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-activemq-websocket-rce-vulnerability",
+      "article-f8281da6",
+      "f8281da6",
+      "apache-activemq-websocket-rce-vulnerability-1fe7ed"
     ]
   },
   {
@@ -9355,98 +9447,6 @@ export const news: NewsBrief[] = [
       "article-9b9cdf73",
       "9b9cdf73",
       "red-hat-releases-samba-update-for-rhel-9-2ef2bb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-update-for-local-privilege-esca-aafab79b",
-    "title": "Red Hat issues GDM update for local privilege escalation",
-    "summary": "Red Hat released an important update for GDM on Enterprise Linux 10.2, fixing a flaw that could allow local privilege escalation. The vulnerability, cited by multiple CVE IDs, permits local users to gain elevated privileges, though no public exploit code exists. Apply RHSA-2026:120566 immediately and verify GDM is upgraded to the patched version to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120566",
-    "publishedAt": "2026-12-21T15:34:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-update-for-local-privilege-esca",
-      "article-aafab79b",
-      "aafab79b",
-      "red-hat-issues-gdm-update-for-local-privilege-esca-2efcb0",
-      "red-hat-issues-gdm-update-for-local-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-security-update-for-rhel-7-f909d933",
-    "title": "Red Hat Issues gdm Security Update for RHEL 7",
-    "summary": "Red Hat released a security update for gdm on RHEL 7, fixing vulnerabilities that could let remote attackers gain elevated privileges. The update fixes several CVSS-rated flaws, with base scores listed in the CVE references, and no active exploitation has been reported.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120542",
-    "publishedAt": "2026-12-21T15:29:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-security-update-for-rhel-7",
-      "article-f909d933",
-      "f909d933",
-      "red-hat-issues-gdm-security-update-for-rhel-7-2efcb0"
-    ]
-  },
-  {
-    "slug": "coinbase-exposes-kyc-data-via-au10tix-breach-4406bbc0",
-    "title": "Coinbase Exposes KYC Data via AU10TIX Breach",
-    "summary": "Attackers compromised AU10TIX, a third-party identity verification provider for Coinbase, stealing customer KYC data. The breach exposed personal identification details, potentially enabling fraud, but no evidence of credential theft or financial loss was reported. Coinbase notified affected users and is working with AU10TIX to remediate the incident; customers should monitor accounts for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-    "publishedAt": "2026-12-21T15:26:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "coinbase-exposes-kyc-data-via-au10tix-breach",
-      "article-4406bbc0",
-      "4406bbc0",
-      "coinbase-exposes-kyc-data-via-au10tix-breach-2ad141"
-    ]
-  },
-  {
-    "slug": "coinbase-data-breach-exposes-customer-kyc-verifica-b9243535",
-    "title": "Coinbase data breach exposes customer KYC verification information",
-    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-    "publishedAt": "2026-12-21T15:26:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "coinbase-data-breach-exposes-customer-kyc-verifica",
-      "article-b9243535",
-      "b9243535",
-      "coinbase-data-breach-exposes-customer-kyc-verifica-184e0d",
-      "coinbase-data-breach-exposes-customer-kyc-verification-infor"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-httpd-security-update-for-rhel-9-19c498b0",
-    "title": "Red Hat Releases httpd Security Update for RHEL 9",
-    "summary": "Red Hat released a security update for httpd on RHEL 9, fixing vulnerabilities that could let remote attackers gain elevated privileges. The patch addresses several CVSS-rated flaws, with base scores in the CVE references, and no active exploitation has been reported. Red Hat recommends installing the httpd package via the standard RHEL 9 update channels; no additional configuration is required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119901",
-    "publishedAt": "2026-12-21T15:26:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-httpd-security-update-for-rhel-9",
-      "article-19c498b0",
-      "19c498b0",
-      "red-hat-releases-httpd-security-update-for-rhel-9-2ef2be"
     ]
   }
 ];

@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:45:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:43:49 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scanner Detects AWS Roles Capable of Self-Admin Privilege</title>
+      <link>https://secubuzz.com/news/scanner-detects-aws-roles-capable-of-self-admin-pr-38e2b5ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scanner-detects-aws-roles-capable-of-self-admin-pr-38e2b5ba</guid>
+      <description><![CDATA[Pathbreak’s open-source pathbreak-audit scans AWS accounts for IAM roles and users that can self-escalate to administrator privileges. It parses IAM policies, ranks risky grants, and flags single permissions that alone grant full admin rights, exposing accounts to privilege-escalation attacks. Teams should review findings and apply the recommended least-privilege changes or update IAM templates to eliminate accidental admin escalation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 06:30:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Granted Human-Level Access Lacking Key Controls</title>
+      <link>https://secubuzz.com/news/ai-agents-granted-human-level-access-lacking-key-c-f02f119e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-granted-human-level-access-lacking-key-c-f02f119e</guid>
+      <description><![CDATA[Ory’s survey shows companies giving AI agents human-level permissions are twice as likely to lack a key control for monitoring and stopping those agents. Among high-permission agents, 51% of respondents missed at least one of five essential security capabilities, raising the risk of uncontrolled AI behavior. Companies should enforce least-privilege AI permissions and deploy comprehensive monitoring controls to prevent misuse.]]></description>
+      <pubDate>Mon, 28 Dec 2026 06:00:46 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cacti Admin Account Creation Vulnerability</title>
+      <link>https://secubuzz.com/news/cacti-admin-account-creation-vulnerability-67b20376</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cacti-admin-account-creation-vulnerability-67b20376</guid>
+      <description><![CDATA[A critical flaw in Cacti permits unauthenticated creation of admin accounts Nginx forwards requests to PHP-FPM without file existence checks. The vulnerability, affecting Cacti 1.2.0-1.2.31, exploits a missing authentication check in the PHP-FPM handler, granting attackers full administrative control. Cacti released an advisory; admins should upgrade to the patched version or apply the workaround to block unauthorized admin creation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:46:55 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
       <link>https://secubuzz.com/news/cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c</link>
@@ -17,6 +44,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Deleted Data May Fuel Future AI Training</title>
+      <link>https://secubuzz.com/news/deleted-data-may-fuel-future-ai-training-7db953ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deleted-data-may-fuel-future-ai-training-7db953ce</guid>
+      <description><![CDATA[Companies deleting legacy data to cut storage costs later find the information is needed for AI training. Loss of historical datasets forces rework or unexpected expenses when AI projects require critical previously available data. Implementing balanced data retention policies can prevent costly re-extraction and maintain training pipeline continuity for AI.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:00:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Mistral AI Sandbox Breach Exposes Customer Code</title>
       <link>https://secubuzz.com/news/mistral-ai-sandbox-breach-exposes-customer-code-e2030248</link>
       <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-sandbox-breach-exposes-customer-code-e2030248</guid>
@@ -24,6 +60,15 @@
       <pubDate>Mon, 28 Dec 2026 04:34:56 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Apache ActiveMQ WebSocket RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/apache-activemq-websocket-rce-vulnerability-f8281da6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-activemq-websocket-rce-vulnerability-f8281da6</guid>
+      <description><![CDATA[A critical flaw in Apache ActiveMQ Classic permits unauthenticated remote code execution on brokers with an enabled WebSocket connector. The vulnerability, lacking a CVE ID, exploits an authentication bypass during WebSocket handshake, allowing arbitrary code without credentials. Apache released releases 5.19.13 and 6.4.1; admins should upgrade or disable WebSocket connectors.]]></description>
+      <pubDate>Mon, 28 Dec 2026 04:16:20 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Vim Vulnerability Allows Command Execution via Text File</title>
@@ -410,51 +455,6 @@
       <description><![CDATA[Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python Package Index (PyPI), where two malicious versions of pyxcp, a package used to communicate with automotive and embedded control units, were published on December 9, 2026.]]></description>
       <pubDate>Thu, 24 Dec 2026 14:32:16 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Basic Routines Drive Effective Cybersecurity Culture</title>
-      <link>https://secubuzz.com/news/basic-routines-drive-effective-cybersecurity-cultu-3881fa61</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/basic-routines-drive-effective-cybersecurity-cultu-3881fa61</guid>
-      <description><![CDATA[The article argues that foundational security practices, though often perceived as mundane, form the backbone of resilient cyber defenses. It emphasizes that embedding simple, repeatable tasks into daily workflows reduces human error and strengthens overall security posture. Security teams should prioritize automation, clear checklists, and continuous training to make basic controls effortless for users.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:30:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-      <link>https://secubuzz.com/news/hackers-plant-card-skimming-loaders-on-300-payment-66cfc46b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-plant-card-skimming-loaders-on-300-payment-66cfc46b</guid>
-      <description><![CDATA[The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:09:37 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Newsroom Tip Line Hijacked by Unknown Actors</title>
-      <link>https://secubuzz.com/news/newsroom-tip-line-hijacked-by-unknown-actors-c2545c25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/newsroom-tip-line-hijacked-by-unknown-actors-c2545c25</guid>
-      <description><![CDATA[A newsroom’s confidential tip line was hijacked by unknown actors, exposing internal communications. The attackers leveraged a misconfigured authentication mechanism, allowing them to intercept tip submissions and monitor response times, revealing operational patterns. The vendor should enforce multi-factor authentication, audit access logs, and apply the latest security patches to prevent further exploitation.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:06:20 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>KFC Japan Reports 17.45M Customer Data Breach</title>
-      <link>https://secubuzz.com/news/kfc-japan-reports-17-45m-customer-data-breach-799f7cca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kfc-japan-reports-17-45m-customer-data-breach-799f7cca</guid>
-      <description><![CDATA[KFC Japan disclosed a breach of a third-party cloud analytics service that handled data for its mobile app users. The compromise exposed personal identifiers, contact details, and transaction records for up to 17.45 million customers, with no financial data reported.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:00:43 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Driven Vulnerability Surge Sparks Insurer Debate</title>
-      <link>https://secubuzz.com/news/ai-driven-vulnerability-surge-sparks-insurer-debat-1b45ddac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-driven-vulnerability-surge-sparks-insurer-debat-1b45ddac</guid>
-      <description><![CDATA[Artificial intelligence has accelerated the discovery of software flaws, increasing the number of publicly reported vulnerabilities. Insurers are reassessing breach-risk models amid the surge, though no clear correlation between flaw volume and breach frequency has emerged. Analysts advise updating loss-prediction frameworks and integrating real-time threat intelligence to refine exposure assessments.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:00:33 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk">Dark Reading</source>
       <category>General</category>
     </item>
   </channel>
