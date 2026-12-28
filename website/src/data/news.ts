@@ -142,6 +142,33 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-acknowledges-cve-2026-96921-and-cve-2026-d40f2db8",
+    "title": "Microsoft Acknowledges CVE-2026-96921 and CVE-2026-70294 Information Disclosure",
+    "summary": "Microsoft disclosed two information-disclosure vulnerabilities affecting Windows Message Queuing and Win32k components. CVE-2026-96921 and CVE-2026-70294 allow local or remote attackers to read sensitive data, but no active exploitation has been reported. Microsoft issued an informational update; no patch or mitigation is required beyond standard security practices, but users should remain vigilant.",
+    "category": "CVE",
+    "severity": "LOW",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-96921",
+      "CVE-2026-70294"
+    ],
+    "additionalSources": [
+      {
+        "source": "Microsoft MSRC",
+        "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294"
+      }
+    ],
+    "aliases": [
+      "microsoft-acknowledges-cve-2026-96921-and-cve-2026",
+      "article-d40f2db8",
+      "d40f2db8",
+      "microsoft-acknowledges-cve-2026-96921-and-cve-2026-743166",
+      "microsoft-acknowledges-cve-2026-96921-and-cve-2026-70294-inf"
+    ]
+  },
+  {
     "slug": "microsoft-acknowledges-vhd-driver-privilege-escala-a47cf1e3",
     "title": "Microsoft acknowledges VHD driver privilege escalation CVE-2026-70252",
     "summary": "Microsoft acknowledged CVE-2026-70252, an elevation-of-privilege flaw in the Virtual Hard Disk (VHD) miniport driver that could allow local attackers to gain higher privileges. The vulnerability exploits improper handling of VHD file operations, potentially enabling privilege escalation on affected Windows systems. Microsoft has issued an informational update and recommends applying the forthcoming patch once released to mitigate the risk.",
@@ -9539,25 +9566,6 @@ export const news: NewsBrief[] = [
       "1ac815f4",
       "microsoft-links-storm-3429-to-ivanti-credential-ab-78a4af",
       "microsoft-links-storm-3429-to-ivanti-credential-abuse"
-    ]
-  },
-  {
-    "slug": "clickdimensions-takes-platform-offline-over-secret-17d37b36",
-    "title": "ClickDimensions Takes Platform Offline Over Secret Abuse",
-    "summary": "ClickDimensions temporarily shut down its marketing automation platform after attackers abused customer application secrets across 18 tenants. The compromised secrets allowed unauthorized access to tenant data, potentially exposing sensitive marketing information and customer records. The vendor has taken the platform offline, is investigating the breach, and will restore service after implementing stricter secret management controls.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-    "publishedAt": "2026-12-22T02:26:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "clickdimensions-takes-platform-offline-over-secret",
-      "article-17d37b36",
-      "17d37b36",
-      "clickdimensions-takes-platform-offline-over-secret-68fed6",
-      "clickdimensions-takes-platform-offline-over-secret-abuse"
     ]
   }
 ];
