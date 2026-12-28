@@ -198,9 +198,17 @@ export function Home() {
 
       <section className="border-t border-line">
         <div className="mx-auto grid max-w-site gap-12 px-5 py-20 md:px-8 lg:grid-cols-[0.9fr_1.1fr]">
-          <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-ink md:text-4xl">
-            Built for the ten minutes before your first ticket.
-          </h2>
+          <div>
+            <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-ink md:text-4xl">
+              Built for the ten minutes before your first ticket.
+            </h2>
+            <p className="mt-5 text-xs font-mono text-muted">
+              49 curated sources &bull; Recently added: <span className="text-ink">WakeWill</span> &bull;{' '}
+              <Link to="/publishers" className="text-accent hover:underline">
+                Submit your RSS feed →
+              </Link>
+            </p>
+          </div>
           <dl className="divide-y divide-line border-y border-line">
             {homeReasons.map((r) =>
               <div key={r.title} className="grid gap-2 py-6 md:grid-cols-[220px_1fr] md:gap-8">

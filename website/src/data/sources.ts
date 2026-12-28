@@ -610,6 +610,13 @@ export const SOURCES: SourceItem[] = [
     category: 'news-research',
   },
   {
+    name: 'WakeWill',
+    domain: 'wakewill.blog',
+    url: 'https://wakewill.blog',
+    focus: 'Cybersecurity news analysis, vulnerability advisories, data breaches, AI security, and practical security guidance.',
+    category: 'news-research',
+  },
+  {
     name: 'Trend Micro Research',
     domain: 'trendmicro.com',
     url: 'https://www.trendmicro.com/research',

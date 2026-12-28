@@ -57,6 +57,13 @@ export function Publishers() {
           </div>
 
           <div className="mt-10 border-t border-line pt-8">
+            <h2 className="text-lg font-semibold text-ink">Recently onboarded</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-muted">
+              We actively review and add independent cybersecurity blogs and research feeds (recently added: <span className="font-mono text-ink">WakeWill</span>). Interested in future <span className="text-ink">Featured / Sponsored Publisher</span> placement? Mention it in your submission.
+            </p>
+          </div>
+
+          <div className="mt-10 border-t border-line pt-8">
             <h2 className="text-lg font-semibold text-ink">Removal &amp; opt-out policy</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-muted">
               Removal requests sent to{' '}

@@ -170,6 +170,10 @@ const FEEDS = [
     url: "https://therecord.media/feed/",
   },
   {
+    name: "WakeWill",
+    url: "https://wakewill.blog/index.xml",
+  },
+  {
     name: "SecurityWeek",
     url: "https://www.securityweek.com/feed/",
   },
