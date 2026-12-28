@@ -2,6 +2,114 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-161168",
+    "cveID": "CVE-2026-161168",
+    "slug": "cve-2026-161168",
+    "vendor": "Composer",
+    "product": "mantisbt/mantisbt",
+    "name": "MantisBT: Custom-field write-access control bypass via group actions",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "The bulk group-action handler bug_actiongroup.php processes custom field update action (CUSTOM) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read access to, including those restricted to higher access levels. Loss of data integrity.",
+    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5xh9-366r-7965"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161168"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161176",
+    "cveID": "CVE-2026-161176",
+    "slug": "cve-2026-161176",
+    "vendor": "npm",
+    "product": "tapflow",
+    "name": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.",
+    "requiredAction": "Upgrade tapflow to version 0.33.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161176"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161177",
+    "cveID": "CVE-2026-161177",
+    "slug": "cve-2026-161177",
+    "vendor": "npm",
+    "product": "@tapflowio/relay",
+    "name": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Any signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creating an app or uploading a recording fail until the files are removed.",
+    "requiredAction": "Upgrade @tapflowio/relay to version 0.33.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161177"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159084",
+    "cveID": "CVE-2026-159084",
+    "slug": "cve-2026-159084",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159084"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-159115",
     "cveID": "CVE-2026-159115",
     "slug": "cve-2026-159115",
@@ -1385,114 +1493,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145158"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-154431",
-    "cveID": "CVE-2026-154431",
-    "slug": "cve-2026-154431",
-    "vendor": "npm",
-    "product": "@hono/aws-lambda",
-    "name": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "The AWS Lambda adapter joined the Host header and the path as text to build the request URL, and did not check the Host value. A value such as x/admin# changed the path that Hono routes on.",
-    "requiredAction": "Upgrade @hono/aws-lambda to version 1.0.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fchq-xxfc-3c5m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154431"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-152641",
-    "cveID": "CVE-2026-152641",
-    "slug": "cve-2026-152641",
-    "vendor": "Composer",
-    "product": "contao/core-bundle",
-    "name": "Contao: Stored cross-site scripting via the CSV import",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Backend users who can edit list or table content elements can inject arbitrary HTML via the CSV import.",
-    "requiredAction": "Upgrade contao/core-bundle to version 5.3.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152641"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-150312",
-    "cveID": "CVE-2026-150312",
-    "slug": "cve-2026-150312",
-    "vendor": "Pip",
-    "product": "pypdf",
-    "name": " pypdf allows excessive memory use through crafted CMap entries",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "An attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input. This has been fixed in pypdf==7.2.0. If you cannot upgrade yet, consider applying the changes from PR #4531.",
-    "requiredAction": "Upgrade pypdf to version 7.2.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150312"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-147643",
-    "cveID": "CVE-2026-147643",
-    "slug": "cve-2026-147643",
-    "vendor": "Composer",
-    "product": "guzzlehttp/guzzle",
-    "name": "Guzzle: Reparsed URI string can bypass host-based checks",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "In affected versions, the client can parse a URI string twice: as given, and again from the string form of the URI it built. When another PSR-7 implementation supplies that URI, through the uri_factory option or a base_uri object, it can hold a host that is not a valid URI host, and the second parse can then read another host or port. The request is sent there. The issue is fixed in 8.5.5.",
-    "requiredAction": "Upgrade guzzlehttp/guzzle to version 8.5.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147643"
       }
     ],
     "source": "GITHUB"

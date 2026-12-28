@@ -30,6 +30,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-office-word-rce-vulnerability-cve-2026-1-2a7540df",
+    "title": "Microsoft Office Word RCE Vulnerability CVE-2026-111294",
+    "summary": "Microsoft disclosed a remote code execution vulnerability in Office Word identified as CVE-2026-111294. The flaw allows attackers to execute arbitrary code via a crafted document, and a public PoC exists, indicating active exploitation potential. Microsoft has released a patch in its latest security update; users should apply the update immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-111294"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-office-word-rce-vulnerability-cve-2026-1",
+      "article-2a7540df",
+      "2a7540df",
+      "microsoft-office-word-rce-vulnerability-cve-2026-1-1fec4d",
+      "microsoft-office-word-rce-vulnerability-cve-2026-111294"
+    ]
+  },
+  {
     "slug": "microsoft-acknowledges-windows-kernel-privilege-es-af1afd14",
     "title": "Microsoft Acknowledges Windows Kernel Privilege Escalation",
     "summary": "Microsoft acknowledged a Windows kernel elevation of privilege flaw, CVE-2026-122920, affecting all supported Windows editions via a kernel memory corruption. The bug permits local attackers to obtain SYSTEM rights without authentication, yet no public exploit or CVSS score has been disclosed. Microsoft has issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.",
@@ -1105,6 +1126,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "teen-extortion-group-uses-artex-against-major-bran-ddbbe092",
+    "title": "Teen Extortion Group Uses ARTEX Against Major Brands",
+    "summary": "KELA identified a teenage extortion crew, The Cabal, that used the ARTEX agent framework and purchased credentials to target companies like DoorDash and Bell. The group performed credential stuffing and remote payload execution, demanding ransom or threatening to expose compromised data. Teams should monitor for ARTEX signatures, enforce MFA, and apply latest patches to mitigate credential-based attacks.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/the-cabal-extortion-group-artex-ai-tokens-kela/",
+    "publishedAt": "2026-12-27T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teen-extortion-group-uses-artex-against-major-bran",
+      "article-ddbbe092",
+      "ddbbe092",
+      "teen-extortion-group-uses-artex-against-major-bran-466685",
+      "teen-extortion-group-uses-artex-against-major-brands"
+    ]
+  },
+  {
     "slug": "wireshark-5-0-1-released-dc635cb4",
     "title": "Wireshark 5.0.1 Released",
     "summary": "Wireshark 5.0.1 release addresses 17 vulnerabilities and 8 bugs affecting packet capture and analysis functionality. The fixes resolve buffer overflows, integer underflows, and logic errors that could allow local privilege escalation or denial of service. Security teams should upgrade to 5.0.1 immediately; no workarounds are required, and the update is available from the official Wireshark site.",
@@ -1234,21 +1274,31 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "coinbase-exploit-steals-80m-on-christmas-day-bcc084df",
-    "title": "Coinbase Exploit Steals $80M on Christmas Day",
-    "summary": "Coinbase confirmed a platform vulnerability exploited on Christmas Day, enabling threat actors to siphon $80 million in corporate crypto funds. The breach followed reports of over $86 million in suspicious withdrawals, indicating attackers leveraged an undisclosed flaw to bypass authentication controls. Coinbase has issued a patch and recommends users enable multi-factor authentication and monitor account activity for anomalous transfers.",
-    "category": "Vulnerability",
+    "slug": "coinbase-suffers-80m-crypto-theft-on-christmas-via-a84d08d5",
+    "title": "Coinbase Suffers $80M Crypto Theft on Christmas via Authentication Bypass",
+    "summary": "Coinbase reported a $80 million cryptocurrency theft on Christmas, with attackers siphoning funds from corporate wallets. The breach exploited an authentication bypass flaw that allowed unauthorized transfers, triggering over $86 million in suspicious withdrawals. Coinbase issued a patch, urged multi-factor authentication, and advised users to monitor account activity for anomalies.",
+    "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
     "publishedAt": "2026-12-26T15:32:34.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+      },
+      {
+        "source": "The Record",
+        "sourceUrl": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+      }
+    ],
     "aliases": [
-      "coinbase-exploit-steals-80m-on-christmas-day",
-      "article-bcc084df",
-      "bcc084df",
-      "coinbase-exploit-steals-80m-on-christmas-day-4198fe"
+      "coinbase-suffers-80m-crypto-theft-on-christmas-via",
+      "article-a84d08d5",
+      "a84d08d5",
+      "coinbase-suffers-80m-crypto-theft-on-christmas-via-4198fe",
+      "coinbase-suffers-80m-crypto-theft-on-christmas-via-authentic"
     ]
   },
   {
@@ -1278,7 +1328,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "nexi-breach-exposes-card-data-from-42-000-transact-65259869",
     "title": "Nexi Breach Exposes Card Data from 42,000 Transactions",
-    "summary": "Nexi suffered a data breach on December 10, 2026, exposing card details and CVVs from approximately 42,000 transactions. The intrusion likely leveraged unauthorized credentials or misconfigured access controls, allowing attackers to harvest sensitive payment information. Nexi notified affected customers, issued a security advisory, and is working with payment processors to enforce monitoring and remediate systems.",
+    "summary": "Nexi, an Italian payments provider, suffered a data breach that exposed cardholder data, including CVV codes, from approximately 42,000 transactions. The intrusion likely involved unauthorized credentials or misconfigured access controls, enabling attackers to harvest sensitive payment information. Nexi notified affected customers, issued a security advisory, and is working with payment processors to enforce monitoring and remediate systems.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -1289,6 +1339,10 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/nexi-data-breach/"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/nexi-payment-card-data-breach-42000-transactions/"
       }
     ],
     "aliases": [
@@ -9477,46 +9531,6 @@ export const news: NewsBrief[] = [
       "article-50365bb5",
       "50365bb5",
       "rhsa-2026-120686-important-kernel-security-update-2efcb4"
-    ]
-  },
-  {
-    "slug": "cve-2026-155803-template-injection-in-the-web-appl-6aafe9a7",
-    "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
-    "summary": "Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
-    "publishedAt": "2026-12-21T19:35:43.000Z",
-    "cves": [
-      "CVE-2026-155803"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-155803-template-injection-in-the-web-appl",
-      "article-6aafe9a7",
-      "6aafe9a7",
-      "cve-2026-155803-template-injection-in-the-web-appl-54763c",
-      "cve-2026-155803-template-injection-in-the-web-application-de"
-    ]
-  },
-  {
-    "slug": "auroraex-scam-deploys-mobile-malware-to-steal-cryp-47d97434",
-    "title": "AuroraEx Scam Deploys Mobile Malware to Steal Crypto",
-    "summary": "AuroraEx, a cryptocurrency investment scam, has deployed mobile malware to harvest wallet credentials and keychains from victims. The malware embeds itself in mobile apps, capturing encrypted keys and enabling theft of digital assets without direct account compromise. Security teams should monitor for suspicious app installations, enforce vetting policies, and advise users to verify app authenticity and use hardware wallets.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-    "publishedAt": "2026-12-21T19:31:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "auroraex-scam-deploys-mobile-malware-to-steal-cryp",
-      "article-47d97434",
-      "47d97434",
-      "auroraex-scam-deploys-mobile-malware-to-steal-cryp-741fee",
-      "auroraex-scam-deploys-mobile-malware-to-steal-crypto"
     ]
   }
 ];
