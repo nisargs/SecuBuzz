@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-159115",
+    "cveID": "CVE-2026-159115",
+    "slug": "cve-2026-159115",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its serialNumber, while the signature still verified. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4f24-j528-49r3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159115"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-55560",
     "cveID": "CVE-2026-55560",
     "slug": "cve-2026-55560",
@@ -1314,33 +1341,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147643"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145650",
-    "cveID": "CVE-2026-145650",
-    "slug": "cve-2026-145650",
-    "vendor": "npm",
-    "product": "pnpm",
-    "name": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 10,
-    "severity": "Critical",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "On the Rust pnpm v12 install path, a dependency's package.json version string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal.",
-    "requiredAction": "Upgrade pnpm to version 12.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
       }
     ],
     "source": "GITHUB"

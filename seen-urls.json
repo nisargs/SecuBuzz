@@ -11674,5 +11674,13 @@
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
   "https://wakewill.blog/metr-anthropic-agent-control-assessment-rogue-internal-deployments/",
-  "https://wakewill.blog/digicert-cart-skimmer-onelink-quickfetch/"
+  "https://wakewill.blog/digicert-cart-skimmer-onelink-quickfetch/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+  "https://wakewill.blog/totolink-router-cves-december-2026-no-patch/",
+  "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+  "https://wakewill.blog/microsoft-exposed-artex-cyberstrikeai-servers-financial-data/",
+  "https://wakewill.blog/adminer-pdo-postgresql-pre-auth-rce-ghsa-ppcf-545x-q33p/"
 ]

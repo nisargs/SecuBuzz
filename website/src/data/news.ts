@@ -30,6 +30,87 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-acknowledges-windows-kernel-privilege-es-af1afd14",
+    "title": "Microsoft Acknowledges Windows Kernel Privilege Escalation",
+    "summary": "Microsoft acknowledged a Windows kernel elevation of privilege flaw, CVE-2026-122920, affecting all supported Windows editions via a kernel memory corruption. The bug permits local attackers to obtain SYSTEM rights without authentication, yet no public exploit or CVSS score has been disclosed. Microsoft has issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122920"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-windows-kernel-privilege-es",
+      "article-af1afd14",
+      "af1afd14",
+      "microsoft-acknowledges-windows-kernel-privilege-es-1fdda8",
+      "microsoft-acknowledges-windows-kernel-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "microsoft-announces-windows-dns-rce-vulnerability-9e3ebd45",
+    "title": "Microsoft Announces Windows DNS RCE Vulnerability",
+    "summary": "Microsoft acknowledged a Windows DNS Server RCE flaw, CVE-2026-70127, exploitable via crafted DNS queries on all supported Windows editions. The flaw causes a DNS resolver buffer overflow, letting attackers execute arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70127"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-announces-windows-dns-rce-vulnerability",
+      "article-9e3ebd45",
+      "9e3ebd45",
+      "microsoft-announces-windows-dns-rce-vulnerability-74506d"
+    ]
+  },
+  {
+    "slug": "microsoft-reports-rras-remote-code-execution-flaw-7ce507eb",
+    "title": "Microsoft Reports RRAS Remote Code Execution Flaw",
+    "summary": "Microsoft acknowledged a Windows RRAS RCE flaw, CVE-2026-85809, triggered by crafted routing packets on all supported Windows editions. The flaw causes a buffer overflow in the RRAS packet handler, letting attackers run arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch yet, teams should monitor updates.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85809"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-reports-rras-remote-code-execution-flaw",
+      "article-7ce507eb",
+      "7ce507eb",
+      "microsoft-reports-rras-remote-code-execution-flaw-743ff6"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-cve-2026-70167-rce-flaw-5582e5ae",
+    "title": "Microsoft Acknowledges CVE-2026-70167 RCE Flaw",
+    "summary": "Microsoft acknowledges CVE-2026-70167, a Windows Domain Name Service remote code execution flaw. The flaw permits arbitrary code execution via crafted DNS queries, but no exploitation has been observed. Microsoft released a patch in the latest cumulative update; administrators should apply it promptly to mitigate potential exploitation in affected systems across all affected servers.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70167"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-cve-2026-70167-rce-flaw",
+      "article-5582e5ae",
+      "5582e5ae",
+      "microsoft-acknowledges-cve-2026-70167-rce-flaw-74506d"
+    ]
+  },
+  {
     "slug": "github-simplifies-dns-stack-for-resilience-493e78ed",
     "title": "GitHub Simplifies DNS Stack for Resilience",
     "summary": "GitHub experienced an internal DNS lookup failure that obscured root-cause identification across its resolver, authoritative servers, and record-synchronization layers. The incident highlighted the fragility of its existing DNS stack, prompting a redesign that consolidates components into a simpler, more resilient architecture. The new stack eliminates redundant pathways and introduces automated health checks, ensuring faster fault isolation and reduced outage risk.",
@@ -158,6 +239,24 @@ export const news: NewsBrief[] = [
       "d5319556",
       "microsoft-disables-exchange-online-basic-auth-by-d-38770e",
       "microsoft-disables-exchange-online-basic-auth-by-default"
+    ]
+  },
+  {
+    "slug": "2026-cyber-trends-accelerated-stalled-ai-impact-bed16505",
+    "title": "2026 Cyber Trends: Accelerated, Stalled, AI Impact",
+    "summary": "The article reviews Dark Reading’s 2026 predictions, evaluating which cybersecurity trends accelerated, stalled, and how AI altered the landscape. It finds that AI adoption accelerated defensive capabilities in threat detection and automation, yet core security fundamentals remained unchanged. Security teams should integrate AI insights while preserving foundational controls, as the report indicates no fundamental shift in threat dynamics.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+    "publishedAt": "2026-12-28T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-cyber-trends-accelerated-stalled-ai-impact",
+      "article-bed16505",
+      "bed16505",
+      "2026-cyber-trends-accelerated-stalled-ai-impact-3073d4"
     ]
   },
   {
@@ -1024,6 +1123,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "adminer-6-3-4-fixes-pre-login-code-execution-d010a913",
+    "title": "Adminer 6.3.4 Fixes Pre-Login Code Execution",
+    "summary": "Adminer versions up to 6.3.3 enable pre-login code execution via a NUL byte in the PDO PostgreSQL DSN, as identified by GHSA-ppcf-545x-q33p. The flaw allows attackers to run arbitrary code before authentication, posing a high-risk threat to exposed Adminer instances. Administrators should upgrade to Adminer 6.3.4 immediately to eliminate the vulnerability and prevent potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/adminer-pdo-postgresql-pre-auth-rce-ghsa-ppcf-545x-q33p/",
+    "publishedAt": "2026-12-27T09:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adminer-6-3-4-fixes-pre-login-code-execution",
+      "article-d010a913",
+      "d010a913",
+      "adminer-6-3-4-fixes-pre-login-code-execution-4043dc"
+    ]
+  },
+  {
     "slug": "new-zealand-police-data-stolen-in-christmas-eve-at-b6740cca",
     "title": "New Zealand Police Data Stolen in Christmas Eve Attack",
     "summary": "Hackers accessed a vendor-supplied platform used by New Zealand Police during a Christmas Eve cyberattack, exfiltrating sensitive data. The breach was detected through anomalous activity logs, prompting the police Cyber Security Center and vendor to shut down the system before further compromise. No patch exists; operators should isolate the affected environment, conduct forensic analysis, and apply mitigations once released.",
@@ -1077,6 +1194,24 @@ export const news: NewsBrief[] = [
       "article-4b7a11e4",
       "4b7a11e4",
       "adminer-pre-auth-rce-affects-docker-image-7bba82"
+    ]
+  },
+  {
+    "slug": "totolink-routers-face-seven-public-exploit-cves-29416fc3",
+    "title": "TOTOLINK routers face seven public-exploit CVEs",
+    "summary": "Seven TOTOLINK router vulnerabilities, including a CVSS 10.0 login bypass on the N350RT, have public exploits and no available fixes. Affected models-N350RT, N300RT, A950RG, and X6000R-expose remote code execution, privilege escalation, and authentication bypass flaws that can be leveraged by attackers.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/totolink-router-cves-december-2026-no-patch/",
+    "publishedAt": "2026-12-26T20:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "totolink-routers-face-seven-public-exploit-cves",
+      "article-29416fc3",
+      "29416fc3",
+      "totolink-routers-face-seven-public-exploit-cves-cf7d09"
     ]
   },
   {
@@ -1710,22 +1845,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-exposes-19-25m-records-via-artex-ai-agen-b421937b",
-    "title": "Microsoft Exposes 19.25M Records via ARTEX AI Agents",
-    "summary": "Microsoft discovered that ARTEX AI attackers exfiltrated about 19.25 million financial and identity records from its production databases. The exfiltration took nine minutes across six tables, with data left on a publicly accessible server, exposing sensitive customer information. Microsoft confirmed extracted data types, advised customers to review logs, and is enhancing monitoring and access controls.",
+    "slug": "microsoft-exposes-19-25m-bank-records-via-artex-ai-708f53ea",
+    "title": "Microsoft Exposes 19.25M Bank Records via ARTEX AI Servers",
+    "summary": "Microsoft exposed 19.25 million bank and identity records via exposed ARTEX AI servers. The servers were publicly accessible, leaking account numbers, KYC data, and other sensitive info in a nine-minute exfiltration across six tables. Microsoft advised customers to review logs, enforce strict access controls, and monitor for anomalous activity while enhancing monitoring.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
     "publishedAt": "2026-12-24T15:30:57.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/microsoft-exposed-artex-cyberstrikeai-servers-financial-data/"
+      }
+    ],
     "aliases": [
-      "microsoft-exposes-19-25m-records-via-artex-ai-agen",
-      "article-b421937b",
-      "b421937b",
-      "microsoft-exposes-19-25m-records-via-artex-ai-agen-7a671f",
-      "microsoft-exposes-19-25m-records-via-artex-ai-agents"
+      "microsoft-exposes-19-25m-bank-records-via-artex-ai",
+      "article-708f53ea",
+      "708f53ea",
+      "microsoft-exposes-19-25m-bank-records-via-artex-ai-7a671f",
+      "microsoft-exposes-19-25m-bank-records-via-artex-ai-servers"
     ]
   },
   {
@@ -9377,139 +9517,6 @@ export const news: NewsBrief[] = [
       "47d97434",
       "auroraex-scam-deploys-mobile-malware-to-steal-cryp-741fee",
       "auroraex-scam-deploys-mobile-malware-to-steal-crypto"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kpatch-security-update-for-rhel-8-4e60d286",
-    "title": "Red Hat Releases kpatch Security Update for RHEL 8.8",
-    "summary": "Red Hat released kpatch patches kpatch-patch-4_18_0-477_120_1 through kpatch-patch-4_18_0-477_181_1 for RHEL 8.8 to fix kernel patching flaws. The update addresses multiple CVEs in the kpatch subsystem, blocking privilege escalation or denial of service via malformed patch data. Apply the patches promptly, verify kernel integrity, and monitor for anomalous patching activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120679",
-    "publishedAt": "2026-12-21T19:13:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kpatch-security-update-for-rhel-8",
-      "article-4e60d286",
-      "4e60d286",
-      "red-hat-releases-kpatch-security-update-for-rhel-8-2efcb4",
-      "red-hat-releases-kpatch-security-update-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-dovecot-patch-for-security-vulner-d1263a4e",
-    "title": "Red Hat Releases Dovecot Patch for Security Vulnerability",
-    "summary": "A dovecot security update for Red Hat Enterprise Linux 9.6 EUS fixes a vulnerability that could allow unauthorized mail server access. Multiple CVE references list a CVSS base score indicating an Important impact, though no active exploitation has been reported. Red Hat has released the patch; administrators should apply it immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120675",
-    "publishedAt": "2026-12-21T19:11:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-dovecot-patch-for-security-vulner",
-      "article-d1263a4e",
-      "d1263a4e",
-      "red-hat-releases-dovecot-patch-for-security-vulner-2efcb4",
-      "red-hat-releases-dovecot-patch-for-security-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-haproxy-patch-for-security-vulnerab-c207a18a",
-    "title": "Red Hat Issues Haproxy Patch for Security Vulnerability",
-    "summary": "A haproxy security update for Red Hat Enterprise Linux 9.4 SAP Solutions addresses a vulnerability that could enable unauthorized access to load balancer functions. Multiple CVE references provide a CVSS base score indicating an Important impact, with no active exploitation reported. Red Hat has released the patch; administrators should apply it promptly to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120677",
-    "publishedAt": "2026-12-21T19:07:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-haproxy-patch-for-security-vulnerab",
-      "article-c207a18a",
-      "c207a18a",
-      "red-hat-issues-haproxy-patch-for-security-vulnerab-2efcb4",
-      "red-hat-issues-haproxy-patch-for-security-vulnerability"
-    ]
-  },
-  {
-    "slug": "artex-framework-targets-us-chipmakers-federal-agen-05f55a00",
-    "title": "ARTEX Framework Targets US Chipmakers, Federal Agencies",
-    "summary": "The ARTEX offensive framework, believed to serve China, has been used to target U.S. semiconductor manufacturers, federal agencies, and media entities. The attacks employ AI-driven techniques to craft spear-phishing emails, deliver malicious payloads, and exfiltrate sensitive data, with no public exploit disclosed. Security teams should implement email filtering, user training, and endpoint detection to mitigate ARTEX-based phishing campaigns.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-    "publishedAt": "2026-12-21T19:02:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-framework-targets-us-chipmakers-federal-agen",
-      "article-05f55a00",
-      "05f55a00",
-      "artex-framework-targets-us-chipmakers-federal-agen-7c88cb",
-      "artex-framework-targets-us-chipmakers-federal-agencies"
-    ]
-  },
-  {
-    "slug": "ivanti-suspends-cloud-itsm-after-stolen-m365-crede-3dc5eb66",
-    "title": "Ivanti Suspends Cloud ITSM After Stolen M365 Credentials",
-    "summary": "Ivanti Cloud ITSM was compromised when stolen integration credentials were used to access Microsoft 365 apps, prompting an immediate service suspension. The breach involved credential theft via compromised API keys, exposing potential access to tenant data and administrative controls. Security teams should rotate secrets, block the 23 malicious IPs identified, and hunt Entra logs for anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/ivanti-cloud-itsm-offline-stolen-m365-credentials-hunt",
-    "publishedAt": "2026-12-21T19:00:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-suspends-cloud-itsm-after-stolen-m365-crede",
-      "article-3dc5eb66",
-      "3dc5eb66",
-      "ivanti-suspends-cloud-itsm-after-stolen-m365-crede-6b4a97",
-      "ivanti-suspends-cloud-itsm-after-stolen-m365-credentials"
-    ]
-  },
-  {
-    "slug": "ivanti-suspends-itsm-after-credential-theft-access-084b8a06",
-    "title": "Ivanti Suspends ITSM After Credential Theft Accessing Microsoft 365",
-    "summary": "Ivanti shut down its cloud-hosted ITSM after attackers accessed a customer credential database, using the stolen credentials to compromise Microsoft 365 accounts. The breach affected only a few customer environments, and Nomios UK confirmed limited use of the credentials. Ivanti advises revoking compromised credentials, enabling MFA, and monitoring Microsoft 365 for anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-    "publishedAt": "2026-12-21T18:53:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-suspends-itsm-after-credential-theft-access",
-      "article-084b8a06",
-      "084b8a06",
-      "ivanti-suspends-itsm-after-credential-theft-access-41b19d",
-      "ivanti-suspends-itsm-after-credential-theft-accessing-micros"
-    ]
-  },
-  {
-    "slug": "shinyhunters-suspect-plotting-to-kill-former-googl-4ae11927",
-    "title": "ShinyHunters Suspect Plotting to Kill Former Google Researcher",
-    "summary": "A suspect linked to ShinyHunters allegedly plotted to murder former Google researcher Austin Larsen and a former group member, Dutch prosecutors say. The targets were named publicly at the suspect's first hearing in Rotterdam, the first disclosure of the intended victims. No evidence of an actual attack has been reported, and authorities are investigating the alleged plot.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-    "publishedAt": "2026-12-21T18:33:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shinyhunters-suspect-plotting-to-kill-former-googl",
-      "article-4ae11927",
-      "4ae11927",
-      "shinyhunters-suspect-plotting-to-kill-former-googl-64ad52",
-      "shinyhunters-suspect-plotting-to-kill-former-google-research"
     ]
   }
 ];

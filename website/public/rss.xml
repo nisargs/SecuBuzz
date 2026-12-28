@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:46:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:47:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
@@ -15,6 +15,42 @@
       <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges Windows Kernel Privilege Escalation</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-windows-kernel-privilege-es-af1afd14</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-windows-kernel-privilege-es-af1afd14</guid>
+      <description><![CDATA[Microsoft acknowledged a Windows kernel elevation of privilege flaw, CVE-2026-122920, affecting all supported Windows editions via a kernel memory corruption. The bug permits local attackers to obtain SYSTEM rights without authentication, yet no public exploit or CVSS score has been disclosed. Microsoft has issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Announces Windows DNS RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-announces-windows-dns-rce-vulnerability-9e3ebd45</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-announces-windows-dns-rce-vulnerability-9e3ebd45</guid>
+      <description><![CDATA[Microsoft acknowledged a Windows DNS Server RCE flaw, CVE-2026-70127, exploitable via crafted DNS queries on all supported Windows editions. The flaw causes a DNS resolver buffer overflow, letting attackers execute arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Reports RRAS Remote Code Execution Flaw</title>
+      <link>https://secubuzz.com/news/microsoft-reports-rras-remote-code-execution-flaw-7ce507eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-rras-remote-code-execution-flaw-7ce507eb</guid>
+      <description><![CDATA[Microsoft acknowledged a Windows RRAS RCE flaw, CVE-2026-85809, triggered by crafted routing packets on all supported Windows editions. The flaw causes a buffer overflow in the RRAS packet handler, letting attackers run arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch yet, teams should monitor updates.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges CVE-2026-70167 RCE Flaw</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-70167-rce-flaw-5582e5ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-70167-rce-flaw-5582e5ae</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-70167, a Windows Domain Name Service remote code execution flaw. The flaw permits arbitrary code execution via crafted DNS queries, but no exploitation has been observed. Microsoft released a patch in the latest cumulative update; administrators should apply it promptly to mitigate potential exploitation in affected systems across all affected servers.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>GitHub Simplifies DNS Stack for Resilience</title>
@@ -77,6 +113,15 @@
       <description><![CDATA[Microsoft announced it will disable SMTP basic authentication for Exchange Online by default in late January 2027. The change addresses the inherent credential-exposure risk of basic auth, which has been a common vector for credential theft and phishing attacks. Customers must review authentication settings and migrate to modern authentication protocols before the default switch to maintain service continuity.]]></description>
       <pubDate>Mon, 28 Dec 2026 14:39:18 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>2026 Cyber Trends: Accelerated, Stalled, AI Impact</title>
+      <link>https://secubuzz.com/news/2026-cyber-trends-accelerated-stalled-ai-impact-bed16505</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-cyber-trends-accelerated-stalled-ai-impact-bed16505</guid>
+      <description><![CDATA[The article reviews Dark Reading’s 2026 predictions, evaluating which cybersecurity trends accelerated, stalled, and how AI altered the landscape. It finds that AI adoption accelerated defensive capabilities in threat detection and automation, yet core security fundamentals remained unchanged. Security teams should integrate AI insights while preserving foundational controls, as the report indicates no fundamental shift in threat dynamics.]]></description>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation">Dark Reading</source>
       <category>General</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 04:34:56 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Apache ActiveMQ WebSocket RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/apache-activemq-websocket-rce-vulnerability-f8281da6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-activemq-websocket-rce-vulnerability-f8281da6</guid>
-      <description><![CDATA[A critical flaw in Apache ActiveMQ Classic permits unauthenticated remote code execution on brokers with an enabled WebSocket connector. The vulnerability, lacking a CVE ID, exploits an authentication bypass during WebSocket handshake, allowing arbitrary code without credentials. Apache released releases 5.19.13 and 6.4.1; admins should upgrade or disable WebSocket connectors.]]></description>
-      <pubDate>Mon, 28 Dec 2026 04:16:20 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>HaloPSA No-Login Exploit Brings Platform Offline</title>
-      <link>https://secubuzz.com/news/halopsa-no-login-exploit-brings-platform-offline-683bfaaf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/halopsa-no-login-exploit-brings-platform-offline-683bfaaf</guid>
-      <description><![CDATA[Attackers can execute arbitrary code on HaloPSA servers without authentication by chaining a newly disclosed exploit. The vulnerability allows remote code execution with no login, and proof-of-concept code demonstrates full server compromise, exposing ticketing, billing, and client data. HaloPSA has taken the platform offline and is issuing a patch; security teams should apply the update immediately and monitor activity.]]></description>
-      <pubDate>Mon, 28 Dec 2026 03:49:24 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File</title>
-      <link>https://secubuzz.com/news/vim-vulnerability-cve-2026-160591-enables-command-2eeb283c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vim-vulnerability-cve-2026-160591-enables-command-2eeb283c</guid>
-      <description><![CDATA[Vim software suffered a critical flaw (CVE-2026-160591) that allows attackers to execute arbitrary OS commands by opening a crafted text file. The vulnerability bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 03:04:29 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Axis Bank Reports Cyber Incident, Digital Services Unaffected</title>
-      <link>https://secubuzz.com/news/axis-bank-reports-cyber-incident-digital-services-b438a8db</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/axis-bank-reports-cyber-incident-digital-services-b438a8db</guid>
-      <description><![CDATA[Axis Bank confirmed a cybersecurity incident on 27 December 2026 but reported that digital banking and payment services remained operational. An initial assessment found no operational impact, and the bank is conducting a detailed review to determine if customer data was accessed. Axis Bank has not confirmed any data compromise and is tightening security controls while investigating the incident.]]></description>
-      <pubDate>Mon, 28 Dec 2026 02:11:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/axis-bank-cybersecurity-incident/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Halo2Shell Exploit Grants SYSTEM Access on HaloPSA</title>
-      <link>https://secubuzz.com/news/halo2shell-exploit-grants-system-access-on-halopsa-b485ff91</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/halo2shell-exploit-grants-system-access-on-halopsa-b485ff91</guid>
-      <description><![CDATA[An unauthenticated attacker exploited the Halo2Shell vulnerability to gain SYSTEM access on self-hosted HaloPSA servers, then leveraged stored credentials to reach MSP clients. The flaw allows full control without authentication, enabling attackers to execute arbitrary code and exfiltrate data. HaloPSA urges customers to take servers offline and apply the vendor-issued patch immediately.]]></description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/halo2shell-halopsa">Huntress</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
