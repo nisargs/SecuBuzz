@@ -161,6 +161,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "top-ai-coding-agents-2027-rankings-ed54e7ed",
+    "title": "Top AI Coding Agents 2027 Rankings",
+    "summary": "The article ranks ten AI coding agents for 2027, noting enterprises adopted them bottom-up as developers installed them before leadership. It explains that current buying criteria prioritize real-world code contribution, integration ease, and governance controls over launch-video hype. The piece advises vendors to demonstrate robust testing, secure code generation, and transparent model behavior to satisfy enterprise procurement.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-coding-agents/",
+    "publishedAt": "2026-12-28T07:22:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ai-coding-agents-2027-rankings",
+      "article-ed54e7ed",
+      "ed54e7ed",
+      "top-ai-coding-agents-2027-rankings-31a536"
+    ]
+  },
+  {
+    "slug": "top-business-vpns-for-financial-services-2027-e893ab46",
+    "title": "Top Business VPNs for Financial Services 2027",
+    "summary": "The article ranks ten business VPNs for financial services, emphasizing regulatory compliance for remote access to trading venues. It details how dealing-desk staff, risk analysts, and back-office teams log in from branches and home, while vendors need narrowly bounded entry. The piece recommends VPNs that support granular policy enforcement, audit-ready logging, and compliance-aligned authentication to meet regulatory expectations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/business-vpn-for-financial-services/",
+    "publishedAt": "2026-12-28T07:18:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-business-vpns-for-financial-services-2027",
+      "article-e893ab46",
+      "e893ab46",
+      "top-business-vpns-for-financial-services-2027-119455"
+    ]
+  },
+  {
     "slug": "healthcare-vpn-power-rankings-2027-bd126d1c",
     "title": "Healthcare VPN Power Rankings 2027",
     "summary": "A ranking of business VPNs for healthcare is released, noting the sector’s shift to remote clinicians, telehealth staff, and hybrid billing teams handling PHI. The article stresses that secure-access platforms must enforce HIPAA-compliant scopes, provide granular device control, and support remote access without compromising PHI confidentiality. Providers offering zero-trust architecture, end-to-end encryption, and audit-ready logging are choices for compliance.",
@@ -9448,43 +9484,6 @@ export const news: NewsBrief[] = [
       "cd5a37df",
       "apple-patches-syslogd-root-privilege-escalation-vu-35f71d",
       "apple-patches-syslogd-root-privilege-escalation-vulnerabilit"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-120563-important-nodejs26-security-bug-f-d6c7ff39",
-    "title": "RHSA-2026:120563: Important: nodejs26 security, bug fix, and enhancement update",
-    "summary": "An update for nodejs26 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120563",
-    "publishedAt": "2026-12-21T16:23:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-120563-important-nodejs26-security-bug-f",
-      "article-d6c7ff39",
-      "d6c7ff39",
-      "rhsa-2026-120563-important-nodejs26-security-bug-f-2efcb0",
-      "rhsa-2026-120563-important-nodejs26-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "fake-muse-apps-steal-facebook-accounts-despite-2fa-97a0b745",
-    "title": "Fake Muse Apps Steal Facebook Accounts Despite 2FA",
-    "summary": "Five counterfeit Meta Muse apps appeared on Apple's App Store, letting attackers hijack Facebook accounts even with two-factor authentication enabled. The apps used social engineering and credential-stealing tactics to bypass security controls and grant unauthorized access to user profiles. Users should uninstall the apps, review account activity, reset passwords, and enable app-specific security measures to prevent further compromise.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
-    "publishedAt": "2026-12-21T16:14:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-muse-apps-steal-facebook-accounts-despite-2fa",
-      "article-97a0b745",
-      "97a0b745",
-      "fake-muse-apps-steal-facebook-accounts-despite-2fa-1b1ca7"
     ]
   }
 ];
