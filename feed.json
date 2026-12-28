@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/",
+    "sourceUrl": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/",
+    "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+    "headline": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+    "summary": "A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code execution with Windows SYSTEM privileges.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T07:55:44.000Z",
+    "ingestedAt": "2026-12-28T09:44:17.758Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
     "sourceUrl": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
     "title": "Dutch Court Bans Meta Glasses Sales",
@@ -8176,22 +8193,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120511",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120577",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120577",
-    "title": "PostgreSQL 12 Update Addresses Critical Security Flaw",
-    "headline": "PostgreSQL 12 Update Addresses Critical Security Flaw",
-    "summary": "Red Hat released a security update for the postgresql:12 module on RHEL 8.6, addressing a critical flaw that could allow access to database data. The vulnerability, detailed in linked CVE references, permits privilege escalation within the database server, exposing sensitive information. Administrators should apply the RHSA-2026:120577 update immediately, verify module integrity, and review database access controls to mitigate exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:40:53.000Z",
-    "ingestedAt": "2026-12-22T05:44:17.634Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120577",
     "additionalSources": []
   }
 ]

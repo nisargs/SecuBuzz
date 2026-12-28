@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37",
+    "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+    "summary": "A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code execution with Windows SYSTEM privileges.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/",
+    "publishedAt": "2026-12-28T07:55:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "halo2shell-zero-day-exploit-allows-unauthenticated",
+      "article-b83cca37",
+      "b83cca37",
+      "halo2shell-zero-day-exploit-allows-unauthenticated-ad0872",
+      "halo2shell-zero-day-exploit-allows-unauthenticated-system-ac"
+    ]
+  },
+  {
     "slug": "dutch-court-bans-meta-glasses-sales-d41d50b3",
     "title": "Dutch Court Bans Meta Glasses Sales",
     "summary": "A Dutch court has prohibited the sale of Meta Glasses in the Netherlands, citing the device’s built-in cameras as a source of large-scale privacy breaches. The ruling highlights that video capture can expose personal data, enabling surveillance and violating privacy regulations. Meta must comply with the ban, and Dutch authorities will enforce the restriction through import controls and retailer checks.",
@@ -9451,25 +9470,6 @@ export const news: NewsBrief[] = [
       "0d9428ae",
       "ubuntu-kernel-patch-addresses-multiple-raspberry-p-7e1713",
       "ubuntu-kernel-patch-addresses-multiple-raspberry-pi-vulnerab"
-    ]
-  },
-  {
-    "slug": "postgresql-12-update-addresses-critical-security-f-530e5d76",
-    "title": "PostgreSQL 12 Update Addresses Critical Security Flaw",
-    "summary": "Red Hat released a security update for the postgresql:12 module on RHEL 8.6, addressing a critical flaw that could allow access to database data. The vulnerability, detailed in linked CVE references, permits privilege escalation within the database server, exposing sensitive information. Administrators should apply the RHSA-2026:120577 update immediately, verify module integrity, and review database access controls to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120577",
-    "publishedAt": "2026-12-21T15:40:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "postgresql-12-update-addresses-critical-security-f",
-      "article-530e5d76",
-      "530e5d76",
-      "postgresql-12-update-addresses-critical-security-f-2efcb0",
-      "postgresql-12-update-addresses-critical-security-flaw"
     ]
   }
 ];

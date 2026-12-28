@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:46:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:46:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers</title>
+      <link>https://secubuzz.com/news/halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37</guid>
+      <description><![CDATA[A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code execution with Windows SYSTEM privileges.]]></description>
+      <pubDate>Mon, 28 Dec 2026 07:55:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/halo2shell-zero-day-exploit/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Dutch Court Bans Meta Glasses Sales</title>
       <link>https://secubuzz.com/news/dutch-court-bans-meta-glasses-sales-d41d50b3</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 16:03:50 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-target-trucking-firms/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>PaperCut Alerts to AI-Generated Attacks on NG/MF Servers</title>
-      <link>https://secubuzz.com/news/papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-0f7030d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-alerts-to-ai-generated-attacks-on-ng-mf-s-0f7030d4</guid>
-      <description><![CDATA[PaperCut issued a warning that threat actors are employing AI tools to craft sophisticated attacks against internet-exposed PaperCut NG/MF servers. These AI-generated multi-step attacks target known server misconfigurations and unpatched vulnerabilities, potentially enabling remote code execution or data exfiltration. PaperCut recommends applying the latest security patches, disabling unnecessary services, and monitoring logs for anomalous activity to mitigate the evolving threat.]]></description>
-      <pubDate>Thu, 24 Dec 2026 16:02:30 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
