@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
+    "sourceUrl": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
+    "title": "Android File Manager App Spies via Cameras, Steals SMS",
+    "headline": "Android File Manager App Spies via Cameras, Steals SMS",
+    "summary": "A newly identified Android malware, CoreServices.apk, masquerades as a File Manager app and targets Android smartphones. The trojan exploits camera and SMS permissions to capture camera footage, screen recordings, and read text messages, enabling remote surveillance and credential theft. Security teams should remove the app immediately, enforce least-privilege permission policies, and update device OS to the latest Android security patch.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T12:38:20.000Z",
+    "ingestedAt": "2026-12-28T13:45:42.439Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
     "title": "Springer Nature Cyberattack Forces Systems Offline",
@@ -14,6 +30,23 @@
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
     "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+    "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+    "headline": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+    "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 sites, up 5.7%.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T12:07:57.000Z",
+    "ingestedAt": "2026-12-28T13:45:32.748Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
@@ -45,6 +78,26 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9928-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9928-1",
+    "title": "USN-9928-1: Sudo vulnerabilities",
+    "headline": "USN-9928-1: Sudo vulnerabilities",
+    "summary": "A local attacker could use this issue to cause Sudo to crash, leading to a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 25.10 and Ubuntu 26.04 LTS. (CVE-2026-155025) It was discovered that Sudo incorrectly handled failed SSSD defaults queries.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-28T10:30:27.000Z",
+    "ingestedAt": "2026-12-28T13:45:32.746Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-155025",
+      "CVE-2026-155918"
+    ],
     "additionalSources": [],
     "isFallback": true
   },
@@ -8144,54 +8197,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120620",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120620",
-    "title": "Red Hat Updates perl-HTTP-Daemon on RHEL 7 ELS",
-    "headline": "Red Hat Updates perl-HTTP-Daemon on RHEL 7 ELS",
-    "summary": "Red Hat released a perl-HTTP-Daemon update for RHEL 7 ELS, fixing a vulnerability that could let attackers compromise web services. The flaw is rated Important by Red Hat Product Security, with a CVSS base score in the CVE references, indicating moderate to high risk. The update is available via RHEL update channels; admins should apply it promptly to mitigate risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T16:56:50.000Z",
-    "ingestedAt": "2026-12-22T08:43:37.197Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120620",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120231",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120231",
-    "title": "Red Hat Issues Critical Update for criu Component",
-    "headline": "Red Hat Issues Critical Update for criu Component",
-    "summary": "Red Hat released a security update for the criu component in Enterprise Linux 9 to address vulnerabilities. The update mitigates flaws that could allow attackers to escape container checkpoints or gain elevated privileges, with CVSS scores indicating severity. Administrators should apply the criu package and verify the system runs the patched version to prevent exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T16:49:07.000Z",
-    "ingestedAt": "2026-12-22T08:43:35.361Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120231",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-    "title": "CyberStrikeAI Enables Rapid Agentic Intrusion Techniques",
-    "headline": "CyberStrikeAI Enables Rapid Agentic Intrusion Techniques",
-    "summary": "Microsoft reports that CyberStrikeAI enables threat actors to execute intrusion techniques with agentic speed, targeting enterprise networks. The framework uses phishing, credential dumping, and lateral movement to scale attacks without custom malware, increasing impact. Microsoft advises monitoring for anomalous agentic activity, enforcing least-privilege access, and applying existing mitigations to limit exposure.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "publishedAt": "2026-12-21T16:48:41.000Z",
-    "ingestedAt": "2026-12-21T19:13:04.942Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
     "additionalSources": []
   }
 ]
