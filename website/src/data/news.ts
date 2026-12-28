@@ -123,6 +123,88 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-89f9008a",
+    "title": "CryRaster embeds 64-MB RAT installer in npm SVG logo",
+    "summary": "Researchers uncovered CryRaster, a malware campaign embedding a 64-MB Windows installer for CryBound RAT inside the SVG logo of three npm packages. The payload is split across the packages so no single module triggers execution, evading standard scanners. All three packages have been removed from npm; security teams should monitor for related artifacts and enforce stricter integrity checks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "publishedAt": "2026-12-28T16:04:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo",
+      "article-89f9008a",
+      "89f9008a",
+      "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
+      "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-vhd-driver-privilege-escala-a47cf1e3",
+    "title": "Microsoft acknowledges VHD driver privilege escalation CVE-2026-70252",
+    "summary": "Microsoft acknowledged CVE-2026-70252, an elevation-of-privilege flaw in the Virtual Hard Disk (VHD) miniport driver that could allow local attackers to gain higher privileges. The vulnerability exploits improper handling of VHD file operations, potentially enabling privilege escalation on affected Windows systems. Microsoft has issued an informational update and recommends applying the forthcoming patch once released to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70252"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-vhd-driver-privilege-escala",
+      "article-a47cf1e3",
+      "a47cf1e3",
+      "microsoft-acknowledges-vhd-driver-privilege-escala-745069",
+      "microsoft-acknowledges-vhd-driver-privilege-escalation-cve-2"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-program-compatibility-assis-4602585a",
+    "title": "Microsoft acknowledges Program Compatibility Assistant privilege escalation CVE-2026-72934",
+    "summary": "Microsoft acknowledged CVE-2026-72934, an elevation-of-privilege vulnerability in the Windows Program Compatibility Assistant Service that could allow local attackers to gain higher privileges. The flaw arises from improper validation of service configuration data, potentially enabling privilege escalation on affected systems. Microsoft has issued an informational update and advises applying the upcoming patch to address the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-72934"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-program-compatibility-assis",
+      "article-4602585a",
+      "4602585a",
+      "microsoft-acknowledges-program-compatibility-assis-744f67",
+      "microsoft-acknowledges-program-compatibility-assistant-privi"
+    ]
+  },
+  {
+    "slug": "windows-servicing-stack-update-elevation-of-privil-e51e7598",
+    "title": "Windows Servicing Stack Update Elevation of Privilege Exploit",
+    "summary": "CVE-2026-85318 exposes an elevation of privilege flaw in Windows Servicing Stack Updates, enabling local attackers to gain higher privileges. The flaw arises from insufficient update signature validation, letting malicious packages run with elevated rights; no public exploit, CVSS 5.0. Microsoft issued a patch in the latest Servicing Stack Update; administrators should apply it promptly and verify future package integrity.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85318"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-servicing-stack-update-elevation-of-privil",
+      "article-e51e7598",
+      "e51e7598",
+      "windows-servicing-stack-update-elevation-of-privil-744009",
+      "windows-servicing-stack-update-elevation-of-privilege-exploi"
+    ]
+  },
+  {
     "slug": "microsoft-updates-cve-2026-83650-acknowledgement-9bda664a",
     "title": "Microsoft Updates CVE-2026-83650 Acknowledgement",
     "summary": "Microsoft updated an acknowledgement for CVE-2026-83650, a Windows Media elevation of privilege vulnerability. The MSRC notice states this is an informational change only and does not describe new exploitation or technical details. Security teams should track the advisory for future updates and apply Windows Media security updates according to standard patch management.",
@@ -1020,22 +1102,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "blackboard-breach-causes-global-learning-platform-ccb8cd4b",
-    "title": "Blackboard Breach Causes Global Learning Platform Outage",
-    "summary": "A breach in Blackboard’s learning platform triggered a global outage, impacting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, including the US government cloud. The flaw allowed attackers to gain unauthorized administrative access, disrupting service availability across the platform. Blackboard urges users to apply the latest patch, enforce strict role-based controls, and monitor for anomalous admin activity.",
+    "slug": "blackboard-breach-causes-global-lms-outage-626c37d1",
+    "title": "Blackboard Breach Causes Global LMS Outage",
+    "summary": "Blackboard experienced a global outage after a security breach compromised its Learning Management System, affecting customers worldwide. The vulnerability allowed attackers to gain unauthorized administrative access, disrupting service availability across the platform. Blackboard released a patch and urged users to apply it immediately, enforce role-based controls, and monitor for anomalous activity.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "SecurityWeek",
     "sourceUrl": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
     "publishedAt": "2026-12-28T09:04:53.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+      }
+    ],
     "aliases": [
-      "blackboard-breach-causes-global-learning-platform",
-      "article-ccb8cd4b",
-      "ccb8cd4b",
-      "blackboard-breach-causes-global-learning-platform-2d099d",
-      "blackboard-breach-causes-global-learning-platform-outage"
+      "blackboard-breach-causes-global-lms-outage",
+      "article-626c37d1",
+      "626c37d1",
+      "blackboard-breach-causes-global-lms-outage-2d099d"
     ]
   },
   {
@@ -9472,98 +9558,6 @@ export const news: NewsBrief[] = [
       "17d37b36",
       "clickdimensions-takes-platform-offline-over-secret-68fed6",
       "clickdimensions-takes-platform-offline-over-secret-abuse"
-    ]
-  },
-  {
-    "slug": "samba-security-update-issued-for-rhel-8-6-6e59ac08",
-    "title": "Samba Security Update Issued for RHEL 8.6",
-    "summary": "Samba on Red Hat Enterprise Linux 8.6 has an Important security flaw, prompting an update for both Advanced Mission Critical and Extended Update Support. The update addresses multiple Samba vulnerabilities; CVSS scores are listed via CVE links, but no active exploitation has been reported. Apply RHSA-2026:121282 immediately to mitigate risks today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121282",
-    "publishedAt": "2026-12-22T02:23:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "samba-security-update-issued-for-rhel-8-6",
-      "article-6e59ac08",
-      "6e59ac08",
-      "samba-security-update-issued-for-rhel-8-6-2efd19"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121100-important-samba-security-update-af29387e",
-    "title": "RHSA-2026:121100: Important: samba security update",
-    "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121100",
-    "publishedAt": "2026-12-22T02:02:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121100-important-samba-security-update",
-      "article-af29387e",
-      "af29387e",
-      "rhsa-2026-121100-important-samba-security-update-2efd14"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-scheduled-for-dec-22-2026-157637ed",
-    "title": "ISC Stormcast Scheduled for Dec 22, 2026",
-    "summary": "ISC Stormcast for Tuesday, December 22, 2026, is a scheduled podcast event by SANS Internet Storm Center. The session will cover current threat landscape, emerging attack trends, and expert analysis with actionable insights for security teams. Listeners can access the recording via the ISC website after the broadcast, enabling post-event review.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33646",
-    "publishedAt": "2026-12-22T02:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-scheduled-for-dec-22-2026",
-      "article-157637ed",
-      "157637ed",
-      "isc-stormcast-scheduled-for-dec-22-2026-57dd85"
-    ]
-  },
-  {
-    "slug": "microsoft-introduces-defenses-against-artex-attack-7526c3d2",
-    "title": "Microsoft Introduces Defenses Against ARTEX Attacks",
-    "summary": "Microsoft releases new agentic defense capabilities targeting ARTEX attacks, a class of AI-driven adversarial exploits. The solution integrates Microsoft Perception and Defender to detect and mitigate ARTEX-style attacks across web applications, providing automated incident remediation and continuous threat monitoring. Security teams should enable the updated Perception and Defender modules and monitor for ARTEX indicators to maintain protection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-    "publishedAt": "2026-12-22T02:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-introduces-defenses-against-artex-attack",
-      "article-7526c3d2",
-      "7526c3d2",
-      "microsoft-introduces-defenses-against-artex-attack-36f5bc",
-      "microsoft-introduces-defenses-against-artex-attacks"
-    ]
-  },
-  {
-    "slug": "nix-united-audits-ai-generated-products-for-securi-e0fc8068",
-    "title": "NIX United Audits AI-Generated Products for Security",
-    "summary": "NIX United audits AI-generated MVPs built with Lovable, Cursor, or Claude Code to assess readiness for customer data and payments. The audit uncovers security and business logic gaps that may arise when prototyping bypasses rigorous testing, exposing risks to data integrity and payment processing. NIX United recommends reviews, code reviews, and load testing before production deployment to mitigate identified weaknesses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/",
-    "publishedAt": "2026-12-22T01:39:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nix-united-audits-ai-generated-products-for-securi",
-      "article-e0fc8068",
-      "e0fc8068",
-      "nix-united-audits-ai-generated-products-for-securi-8a083d",
-      "nix-united-audits-ai-generated-products-for-security"
     ]
   }
 ];

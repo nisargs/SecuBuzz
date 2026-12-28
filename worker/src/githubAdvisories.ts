@@ -1,5 +1,59 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-159116",
+    "cveID": "CVE-2026-159116",
+    "slug": "cve-2026-159116",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint was exceeded, were accepted. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159116"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159117",
+    "cveID": "CVE-2026-159117",
+    "slug": "cve-2026-159117",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-297",
+    "ransomware": false,
+    "description": "The default certificate check of forge.http compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-161164",
     "cveID": "CVE-2026-161164",
     "slug": "cve-2026-161164",
@@ -1260,60 +1314,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63467"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63463",
-    "cveID": "CVE-2026-63463",
-    "slug": "cve-2026-63463",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-core",
-    "name": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.3,
-    "severity": "High",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "An unauthenticated attacker can register an arbitrary callback URL via the legacy JAXRPC endpoint (/jaxrpc/*, methods registerNotificationURL / registerNotificationURL_idrepo). OpenAM then sends a server-side HTTP POST to every registered URL on each service-configuration change, resulting in a persistent, stored server-side request forgery (SSRF).",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-core to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-w858-46wv-v45w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63463"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63347",
-    "cveID": "CVE-2026-63347",
-    "slug": "cve-2026-63347",
-    "vendor": "Pip",
-    "product": "suricata-update",
-    "name": "suricata-update: rule archive path traversal allows arbitrary file write",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "suricata-update's embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1, and filesha256. A malicious tar or zip rule archive can reference members containing ../ so that suricata-update writes attacker-controlled files outside the configured rules directory. Upgrade to suricata-update 1.3.8.",
-    "requiredAction": "Upgrade suricata-update to version 1.3.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63347"
       }
     ],
     "source": "GITHUB"

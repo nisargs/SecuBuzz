@@ -10755,5 +10755,11 @@
   "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
   "https://cybersecuritynews.com/silver-fox-hackers-2/",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365"
 ]
