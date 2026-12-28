@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:47:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>University of Arizona Delays Classes After Cyberattack</title>
+      <link>https://secubuzz.com/news/university-of-arizona-delays-classes-after-cyberat-a945d0ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/university-of-arizona-delays-classes-after-cyberat-a945d0ce</guid>
+      <description><![CDATA[A cyberattack forced the University of Arizona to shut down most campus systems, leading to a delay of winter classes. The incident disrupted academic operations, likely involving unauthorized access to university networks, and highlighted vulnerabilities in campus infrastructure. Administrators should conduct a forensic investigation, patch exposed systems, and reinforce network segmentation to prevent future disruptions.]]></description>
+      <pubDate>Mon, 28 Dec 2026 19:15:00 GMT</pubDate>
+      <source url="https://therecord.media/arizona-cyberattack-university-ai">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cyberattack Blocks Access to Scientific Journals</title>
+      <link>https://secubuzz.com/news/cyberattack-blocks-access-to-scientific-journals-e9b490ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyberattack-blocks-access-to-scientific-journals-e9b490ba</guid>
+      <description><![CDATA[A cyberattack disrupted access to hundreds of Springer Nature journals, which host over 13 percent of global scientific papers. Springer Nature reported no evidence of research record compromise, suggesting the attack targeted web services rather than data exfiltration. The incident highlights the importance of robust web application defenses; organizations should review access controls and monitor for similar disruptions.]]></description>
+      <pubDate>Mon, 28 Dec 2026 18:59:00 GMT</pubDate>
+      <source url="https://therecord.media/cyberattack-disrupts-access-to-science-journals">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
       <link>https://secubuzz.com/news/react2shell-attacker-steals-litellm-master-key-cre-92776422</link>
@@ -15,6 +33,42 @@
       <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges CVE-2026-83895 Kernel Privilege Escalation</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-83895-kernel-privi-f8aa6cc3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-83895-kernel-privi-f8aa6cc3</guid>
+      <description><![CDATA[Microsoft acknowledged CVE-2026-83895, a Win32 kernel subsystem elevation of privilege flaw in Windows. The flaw allows local privilege escalation via kernel subsystem manipulation, but no public exploit has been disclosed. Microsoft has issued an informational update; users should await future patches and apply them when available, and monitor security advisories for updates.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges CVE-2026-88134 Kernel Privilege Escalation</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-88134-kernel-privi-65f53367</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-88134-kernel-privi-65f53367</guid>
+      <description><![CDATA[Microsoft acknowledged CVE-2026-88134, a Windows kernel elevation of privilege vulnerability affecting the operating system. The flaw permits local privilege escalation by exploiting kernel memory handling, but no public exploit or PoC has been released. Microsoft has issued an informational update; users should monitor advisories and apply future patches when available.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Reports CVE-2026-88115 NFS Remote Code Execution</title>
+      <link>https://secubuzz.com/news/microsoft-reports-cve-2026-88115-nfs-remote-code-e-fb343767</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-cve-2026-88115-nfs-remote-code-e-fb343767</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-88115, a Windows Server for NFS remote code execution flaw that can be triggered by unauthenticated network traffic. The flaw lets attackers run arbitrary code on the server via crafted NFS requests, potentially compromising the host. Microsoft released a patch in the latest cumulative update; administrators should apply it promptly and restrict NFS access to trusted networks.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges CVE-2026-71336 RCE Flaw</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-71336-rce-flaw-a6880696</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-71336-rce-flaw-a6880696</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-71336, a Windows Work Folder Service remote code execution flaw exploitable via malformed packets. The vulnerability permits unauthenticated attackers to execute arbitrary code on affected systems, potentially compromising data and control, and is rated high severity with a CVSS score of 8.2.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Office Word RCE Vulnerability CVE-2026-111294</title>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 06:30:17 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/">Help Net Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agents Granted Human-Level Access Lacking Key Controls</title>
-      <link>https://secubuzz.com/news/ai-agents-granted-human-level-access-lacking-key-c-f02f119e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-granted-human-level-access-lacking-key-c-f02f119e</guid>
-      <description><![CDATA[Ory’s survey shows companies giving AI agents human-level permissions are twice as likely to lack a key control for monitoring and stopping those agents. Among high-permission agents, 51% of respondents missed at least one of five essential security capabilities, raising the risk of uncontrolled AI behavior. Companies should enforce least-privilege AI permissions and deploy comprehensive monitoring controls to prevent misuse.]]></description>
-      <pubDate>Mon, 28 Dec 2026 06:00:46 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cacti Admin Account Creation Vulnerability</title>
-      <link>https://secubuzz.com/news/cacti-admin-account-creation-vulnerability-67b20376</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cacti-admin-account-creation-vulnerability-67b20376</guid>
-      <description><![CDATA[A critical flaw in Cacti permits unauthenticated creation of admin accounts Nginx forwards requests to PHP-FPM without file existence checks. The vulnerability, affecting Cacti 1.2.0-1.2.31, exploits a missing authentication check in the PHP-FPM handler, granting attackers full administrative control. Cacti released an advisory; admins should upgrade to the patched version or apply the workaround to block unauthorized admin creation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:46:55 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Rogers Reports Second 2026 Data Breach</title>
-      <link>https://secubuzz.com/news/rogers-reports-second-2026-data-breach-fadc2a0e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rogers-reports-second-2026-data-breach-fadc2a0e</guid>
-      <description><![CDATA[Hackers accessed an internal Rogers system that stores data on internet and TV customers in three Canadian provinces. The breach exposed personal customer information, but no evidence of credential theft or financial data compromise was reported. Rogers has notified affected customers and is investigating, urging users to monitor accounts for suspicious activity.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:41:08 GMT</pubDate>
-      <source url="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
-      <link>https://secubuzz.com/news/cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c</guid>
-      <description><![CDATA[In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:30:31 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Deleted Data May Fuel Future AI Training</title>
-      <link>https://secubuzz.com/news/deleted-data-may-fuel-future-ai-training-7db953ce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deleted-data-may-fuel-future-ai-training-7db953ce</guid>
-      <description><![CDATA[Companies deleting legacy data to cut storage costs later find the information is needed for AI training. Loss of historical datasets forces rework or unexpected expenses when AI projects require critical previously available data. Implementing balanced data retention policies can prevent costly re-extraction and maintain training pipeline continuity for AI.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:00:31 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CrowdStrike Honored as Visionary in Frost Radar Reports</title>
-      <link>https://secubuzz.com/news/crowdstrike-honored-as-visionary-in-frost-radar-re-477e4e65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crowdstrike-honored-as-visionary-in-frost-radar-re-477e4e65</guid>
-      <description><![CDATA[CrowdStrike was named a visionary leader in two 2026 Frost Radar reports for exposure management, highlighting its market leadership and innovation. The reports evaluate exposure management solutions across vendors, ranking CrowdStrike highly for its comprehensive platform. The recognition reinforces CrowdStrike’s position as a key player in the exposure management space.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/">CrowdStrike</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

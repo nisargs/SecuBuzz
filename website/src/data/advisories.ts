@@ -2,6 +2,216 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-152654",
+    "slug": "cve-2026-152654",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "severity": "High",
+    "cwe": "CWE-288",
+    "ransomware": false,
+    "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-139968",
+    "slug": "cve-2026-139968",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Code Injection Vulnerability",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "severity": "High",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-155261",
+    "slug": "cve-2026-155261",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "severity": "High",
+    "cwe": "CWE-306, CWE-441",
+    "ransomware": false,
+    "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-161183",
+    "cveID": "CVE-2026-161183",
+    "slug": "cve-2026-161183",
+    "vendor": "npm",
+    "product": "@tapflowio/relay",
+    "name": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "A client that can reach the relay port can stop the relay process without signing in, ending every session on it.",
+    "requiredAction": "Upgrade @tapflowio/relay to version 0.27.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161183"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161175",
+    "cveID": "CVE-2026-161175",
+    "slug": "cve-2026-161175",
+    "vendor": "Pip",
+    "product": "python-arango-async",
+    "name": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-943",
+    "ransomware": false,
+    "description": "Fixed in python-arango-async 1.2.4. Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).",
+    "requiredAction": "Upgrade python-arango-async to version 1.2.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161175"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161173",
+    "cveID": "CVE-2026-161173",
+    "slug": "cve-2026-161173",
+    "vendor": "Composer",
+    "product": "mantisbt/mantisbt",
+    "name": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with !$t_user_can_update_own_bugnote, which always evaluates to false so the access denial condition never triggers. This is similar to CVE-2026-42070 (GHSA-pq86-j2c2-47f6).",
+    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161173"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161167",
+    "cveID": "CVE-2026-161167",
+    "slug": "cve-2026-161167",
+    "vendor": "Composer",
+    "product": "mantisbt/mantisbt",
+    "name": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.",
+    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161167"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161172",
+    "cveID": "CVE-2026-161172",
+    "slug": "cve-2026-161172",
+    "vendor": "Composer",
+    "product": "mantisbt/mantisbt",
+    "name": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+    "dateAdded": "2026-12-28",
+    "dueDate": "",
+    "cvss": 2.3,
+    "severity": "Low",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "Because of incorrect access checks, when $g_allow_delete_own_attachments configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another project).",
+    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161172"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-161168",
     "cveID": "CVE-2026-161168",
     "slug": "cve-2026-161168",
@@ -1358,141 +1568,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61787"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145165",
-    "cveID": "CVE-2026-145165",
-    "slug": "cve-2026-145165",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Applications that pass many nodes of untrusted HTML or XML documents to domutils' removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roots, such as selectAll(query, nodes) and cheerio's .find().",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145165"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145168",
-    "cveID": "CVE-2026-145168",
-    "slug": "cve-2026-145168",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll(), or with the helpers built on find() (filter(), getElements(), getElementsByTagName(), getElementsByClassName() and getElementsByTagType()), are affected.",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qx47-vpjg-465w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145168"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145167",
-    "cveID": "CVE-2026-145167",
-    "slug": "cve-2026-145167",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Deeply nested documents overflow the call stack during text extraction",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-674",
-    "ransomware": false,
-    "description": "Applications that extract text from untrusted HTML or XML documents with domutils' getText(), textContent() or innerText() are affected. These functions called themselves once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError. On Node.js with its default stack size, 10,000 nested tags (30 KB) are enough for domutils 4.0.2.",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f3vc-4w2g-4762"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145167"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145166",
-    "cveID": "CVE-2026-145166",
-    "slug": "cve-2026-145166",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-674",
-    "ransomware": false,
-    "description": "Applications that search untrusted HTML or XML documents with domutils' findOne(), existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError. On Node.js with its default stack size, 20,000 nested tags (60 KB) are enough for domutils 4.0.2.",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145166"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145158",
-    "cveID": "CVE-2026-145158",
-    "slug": "cve-2026-145158",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Applications that call domutils' compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node's chain of ancestors with unshift(), which moves every entry already in the chain, so comparing two nodes took time quadratic in their depth.",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145158"
       }
     ],
     "source": "GITHUB"
