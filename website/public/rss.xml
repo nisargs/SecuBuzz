@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:46:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cryptography Consulting Publishes Post-Quantum Migration Guide</title>
+      <link>https://secubuzz.com/news/cryptography-consulting-publishes-post-quantum-mig-c21ad4ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cryptography-consulting-publishes-post-quantum-mig-c21ad4ba</guid>
+      <description><![CDATA[Cryptography Consulting LLC released a Post-Quantum Transition Guide on December 27, 2026, to help organizations plan migration to post-quantum cryptography. The guide includes a read-only audit prompt and an AI coding agent skill, offering assessment and automated support for the transition. Teams can download the resource from the company website to evaluate cryptographic infrastructure and plan post-quantum readiness.]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:54:49 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9929-1: curl regression</title>
+      <link>https://secubuzz.com/news/usn-9929-1-curl-regression-6e3040d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9929-1-curl-regression-6e3040d1</guid>
+      <description><![CDATA[USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates contained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS did not compare all client certificate settings when a connection was reused, and the CVE-2026-8286 fix for Ubuntu 24.04 LTS left connection reuse unchecked for transfers that may upgrade to TLS via STARTTLS.]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:45:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9929-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Android File Manager App Spies via Cameras, Steals SMS</title>
       <link>https://secubuzz.com/news/android-file-manager-app-spies-via-cameras-steals-c4004c01</link>
@@ -26,6 +44,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>USN-8171-2: Vim regression</title>
+      <link>https://secubuzz.com/news/usn-8171-2-vim-regression-d0af664b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-8171-2-vim-regression-d0af664b</guid>
+      <description><![CDATA[USN-8171-1 fixed vulnerabilities in Vim. This issue only affected Ubuntu 24.04 LTS and Ubuntu 25.10 (CVE-2026-32249) It was discovered that Vim did not properly sanitize user input. An attacker could possibly use this issue to execute arbitrary commands. (CVE-2026-33412) Avishay Matayev discovered that Vim's modeline sandbox could be bypassed when opening a maliciously-crafted file.]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:08:49 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8171-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected</title>
       <link>https://secubuzz.com/news/hackers-target-wordpress-websites-with-15-billion-415af753</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-wordpress-websites-with-15-billion-415af753</guid>
@@ -42,6 +69,15 @@
       <pubDate>Mon, 28 Dec 2026 11:46:11 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce">Malwarebytes Labs</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu Fixes Pillow Denial-of-Service Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-fixes-pillow-denial-of-service-vulnerabilit-de794025</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-fixes-pillow-denial-of-service-vulnerabilit-de794025</guid>
+      <description><![CDATA[Ubuntu’s USN-9064-3 corrects two Pillow flaws that let crafted XBM and nested PDF files trigger infinite loops, stalling the library for minutes. The bugs stem from an incomplete patch for CVE-2026-112901 that left the XBM parser, and a PdfParser.get_value() flaw tied to CVE-2026-112390, both enabling unauthenticated denial-of-service. Security teams should install the updated package immediately to eliminate the denial-of-service risk.]]></description>
+      <pubDate>Mon, 28 Dec 2026 11:31:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9064-3">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts</title>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Selective Electroplating Cuts Precious Metal Costs in Connectors</title>
-      <link>https://secubuzz.com/news/selective-electroplating-cuts-precious-metal-costs-1c9d121d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/selective-electroplating-cuts-precious-metal-costs-1c9d121d</guid>
-      <description><![CDATA[Manufacturers use selective reel-to-reel electroplating to cut gold, palladium, and silver on connector contacts. Limiting plating to critical contact surfaces eliminates excess metal usage, lowering costs while preserving reliability over thousands of mating cycles; it also mitigates margin erosion during price spikes. Selective plating needs precise control but delivers significant cost savings for connector lines.]]></description>
-      <pubDate>Fri, 25 Dec 2026 17:15:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Adminer Releases Patch, Docker Image Still Vulnerable</title>
-      <link>https://secubuzz.com/news/adminer-releases-patch-docker-image-still-vulnerab-654a8ef8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adminer-releases-patch-docker-image-still-vulnerab-654a8ef8</guid>
-      <description><![CDATA[Adminer version 6.3.4 addresses a critical pre-authentication RCE that allowed unauthenticated visitors to execute code via the login page on the web server. The flaw originates in the PostgreSQL connection handling code, rated 9.8/10 CVSS, and remains exploitable in the default Docker image shipped by the maintainer. Administrators should upgrade to v6.3.]]></description>
-      <pubDate>Fri, 25 Dec 2026 15:53:47 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Japan My Number Portal Breach Exposes 300k Records</title>
-      <link>https://secubuzz.com/news/japan-my-number-portal-breach-exposes-300k-records-32f6943f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/japan-my-number-portal-breach-exposes-300k-records-32f6943f</guid>
-      <description><![CDATA[A cyberattack on two application systems linked to Japan’s My Number Portal may have exposed data of ~300,000 people. The breach appears to stem from an unknown vulnerability that enabled unauthorized extraction of records, including national ID numbers for ~9,000 individuals. The Digital Agency has issued an incident notice; affected users should monitor activity and change credentials.]]></description>
-      <pubDate>Fri, 25 Dec 2026 15:23:10 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/japan-my-number-portal-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>SentinelOne Reviews 2026 Cybersecurity Highlights</title>
-      <link>https://secubuzz.com/news/sentinelone-reviews-2026-cybersecurity-highlights-01a5b820</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sentinelone-reviews-2026-cybersecurity-highlights-01a5b820</guid>
-      <description><![CDATA[SentinelOne released a retrospective of the most impactful cybersecurity events of 2026, labeling them as the best, worst, and ugliest. The review covers a range of incidents, from data breaches to ransomware campaigns, highlighting trends and lessons for security professionals. The article serves as a yearly industry recap, offering context for emerging threats and defensive priorities.]]></description>
-      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/">SentinelOne</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

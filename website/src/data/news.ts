@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cryptography-consulting-publishes-post-quantum-mig-c21ad4ba",
+    "title": "Cryptography Consulting Publishes Post-Quantum Migration Guide",
+    "summary": "Cryptography Consulting LLC released a Post-Quantum Transition Guide on December 27, 2026, to help organizations plan migration to post-quantum cryptography. The guide includes a read-only audit prompt and an AI coding agent skill, offering assessment and automated support for the transition. Teams can download the resource from the company website to evaluate cryptographic infrastructure and plan post-quantum readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
+    "publishedAt": "2026-12-28T12:54:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cryptography-consulting-publishes-post-quantum-mig",
+      "article-c21ad4ba",
+      "c21ad4ba",
+      "cryptography-consulting-publishes-post-quantum-mig-38c175",
+      "cryptography-consulting-publishes-post-quantum-migration-gui"
+    ]
+  },
+  {
+    "slug": "usn-9929-1-curl-regression-6e3040d1",
+    "title": "USN-9929-1: curl regression",
+    "summary": "USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates contained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS did not compare all client certificate settings when a connection was reused, and the CVE-2026-8286 fix for Ubuntu 24.04 LTS left connection reuse unchecked for transfers that may upgrade to TLS via STARTTLS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9929-1",
+    "publishedAt": "2026-12-28T12:45:59.000Z",
+    "cves": [
+      "CVE-2026-8932",
+      "CVE-2026-8286"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9929-1-curl-regression",
+      "article-6e3040d1",
+      "6e3040d1",
+      "usn-9929-1-curl-regression-7e09dd"
+    ]
+  },
+  {
     "slug": "android-file-manager-app-spies-via-cameras-steals-c4004c01",
     "title": "Android File Manager App Spies via Cameras, Steals SMS",
     "summary": "A newly identified Android malware, CoreServices.apk, masquerades as a File Manager app and targets Android smartphones. The trojan exploits camera and SMS permissions to capture camera footage, screen recordings, and read text messages, enabling remote surveillance and credential theft. Security teams should remove the app immediately, enforce least-privilege permission policies, and update device OS to the latest Android security patch.",
@@ -48,6 +88,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-8171-2-vim-regression-d0af664b",
+    "title": "USN-8171-2: Vim regression",
+    "summary": "USN-8171-1 fixed vulnerabilities in Vim. This issue only affected Ubuntu 24.04 LTS and Ubuntu 25.10 (CVE-2026-32249) It was discovered that Vim did not properly sanitize user input. An attacker could possibly use this issue to execute arbitrary commands. (CVE-2026-33412) Avishay Matayev discovered that Vim's modeline sandbox could be bypassed when opening a maliciously-crafted file.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8171-2",
+    "publishedAt": "2026-12-28T12:08:49.000Z",
+    "cves": [
+      "CVE-2026-32249",
+      "CVE-2026-33412",
+      "CVE-2026-34982"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-8171-2-vim-regression",
+      "article-d0af664b",
+      "d0af664b",
+      "usn-8171-2-vim-regression-7fd2b5"
+    ]
+  },
+  {
     "slug": "hackers-target-wordpress-websites-with-15-billion-415af753",
     "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
     "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 sites, up 5.7%.",
@@ -82,6 +144,28 @@ export const news: NewsBrief[] = [
       "article-27bc1e9d",
       "27bc1e9d",
       "ai-agents-accelerate-cybercriminal-attack-scale-7b24e1"
+    ]
+  },
+  {
+    "slug": "ubuntu-fixes-pillow-denial-of-service-vulnerabilit-de794025",
+    "title": "Ubuntu Fixes Pillow Denial-of-Service Vulnerabilities",
+    "summary": "Ubuntu’s USN-9064-3 corrects two Pillow flaws that let crafted XBM and nested PDF files trigger infinite loops, stalling the library for minutes. The bugs stem from an incomplete patch for CVE-2026-112901 that left the XBM parser, and a PdfParser.get_value() flaw tied to CVE-2026-112390, both enabling unauthenticated denial-of-service. Security teams should install the updated package immediately to eliminate the denial-of-service risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9064-3",
+    "publishedAt": "2026-12-28T11:31:56.000Z",
+    "cves": [
+      "CVE-2026-112901",
+      "CVE-2026-112390"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-fixes-pillow-denial-of-service-vulnerabilit",
+      "article-de794025",
+      "de794025",
+      "ubuntu-fixes-pillow-denial-of-service-vulnerabilit-7e86f2",
+      "ubuntu-fixes-pillow-denial-of-service-vulnerabilities"
     ]
   },
   {
@@ -9409,78 +9493,6 @@ export const news: NewsBrief[] = [
       "article-0bf1711f",
       "0bf1711f",
       "ai-attacks-disrupt-17-state-unemployment-systems-60c478"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-networkmanager-security-update-43e9a862",
-    "title": "Red Hat releases NetworkManager security update",
-    "summary": "Red Hat issued a NetworkManager update for RHEL 8, addressing a flaw that could allow attackers to gain elevated privileges. The vulnerability, rated Moderate by Red Hat Product Security, carries a CVSS base score indicating medium severity; CVE identifiers are listed in the advisory references.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120605",
-    "publishedAt": "2026-12-21T17:12:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-networkmanager-security-update",
-      "article-43e9a862",
-      "43e9a862",
-      "red-hat-releases-networkmanager-security-update-2efcb3"
-    ]
-  },
-  {
-    "slug": "ivanti-suspends-cloud-itsm-after-security-incident-b5111a90",
-    "title": "Ivanti Suspends Cloud ITSM After Security Incident",
-    "summary": "Ivanti halted its cloud IT Service Management service on December 21 to contain an undisclosed security incident. The company issued a status page notice at 03:22 UTC, repeating containment updates throughout the day without specifying data access or restoration timelines. Security teams should monitor Ivanti’s communications, verify service availability, and assess potential impact on customer data before resuming operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
-    "publishedAt": "2026-12-21T17:06:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-suspends-cloud-itsm-after-security-incident",
-      "article-b5111a90",
-      "b5111a90",
-      "ivanti-suspends-cloud-itsm-after-security-incident-617553"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-haproxy-security-update-c803942b",
-    "title": "Red Hat releases haproxy security update",
-    "summary": "Red Hat released a haproxy update for RHEL 9.6 EUS, fixing a flaw that could let attackers exploit the load balancer. The issue, rated Important by Red Hat Product Security, has a high CVSS base score; CVE identifiers are listed in the advisory references.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120637",
-    "publishedAt": "2026-12-21T17:03:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-haproxy-security-update",
-      "article-c803942b",
-      "c803942b",
-      "red-hat-releases-haproxy-security-update-2efcb3"
-    ]
-  },
-  {
-    "slug": "meta-microsoft-accelerate-post-quantum-migration-180aad58",
-    "title": "Meta, Microsoft Accelerate Post-Quantum Migration",
-    "summary": "Meta plans to complete its cryptographic upgrades by the end of 2027, while Microsoft has accelerated its own post-quantum migration timeline. Both companies are moving to quantum-resistant algorithms to safeguard data integrity against future quantum attacks, following industry pressure and emerging threats. Stakeholders should monitor vendor roadmaps, adopt interim hybrid schemes, and prepare for eventual algorithmic transitions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-    "publishedAt": "2026-12-21T16:59:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-microsoft-accelerate-post-quantum-migration",
-      "article-180aad58",
-      "180aad58",
-      "meta-microsoft-accelerate-post-quantum-migration-22bbc5"
     ]
   }
 ];
