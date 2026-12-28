@@ -1,10 +1,42 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "title": "Vim Vulnerability Allows Command Execution via Text File",
+    "headline": "Vim Vulnerability Allows Command Execution via Text File",
+    "summary": "A flaw in Vim lets users run arbitrary OS commands by opening a crafted text file, bypassing modeline checks. CVE-2026-160591 scores 8.5 on CVSS, enabling attackers to execute commands with the victim’s privileges and risk data exfiltration. Patch 9.2.1608 is available; users should upgrade to the latest Vim version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-28T03:04:29.000Z",
+    "ingestedAt": "2026-12-28T03:43:12.640Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+    "sourceUrl": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+    "title": "Axis Bank Reports Cyber Incident, Digital Services Unaffected",
+    "headline": "Axis Bank Reports Cyber Incident, Digital Services Unaffected",
+    "summary": "Axis Bank confirmed a cybersecurity incident on 27 December 2026 but reported that digital banking and payment services remained operational. An initial assessment found no operational impact, and the bank is conducting a detailed review to determine if customer data was accessed. Axis Bank has not confirmed any data compromise and is tightening security controls while investigating the incident.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T02:11:52.000Z",
+    "ingestedAt": "2026-12-28T03:43:12.641Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "title": "Vodafone Breach Reveals UK Customers' Banking Details",
-    "headline": "Vodafone Breach Reveals UK Customers' Banking Details",
-    "summary": "A Vodafone data breach exposed personal data, bank account numbers, and partial payment card information for fewer than 25,000 UK customers. Unauthorized access to customer records may enable credential theft and financial fraud, though no active exploitation or ransomware was reported. Vodafone notified affected customers, urged account monitoring, and is tightening access controls while investigating the incident.",
+    "title": "Vodafone UK Breach Exposes Banking Details of <25k Customers",
+    "headline": "Vodafone UK Breach Exposes Banking Details of <25k Customers",
+    "summary": "A data breach at Vodafone UK exposed banking details for fewer than 25,000 customers after unauthorized access on 22 December 2026. Bank account numbers, sort codes, and partial payment card data were potentially accessed, risking fraud and identity theft. Vodafone notified affected customers, offered credit monitoring, and is tightening security controls while investigating the incident.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -13,7 +45,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/vodafone-uk-data-breach/"
+      }
+    ]
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -8147,39 +8184,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120432",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "headline": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "summary": "Somewhere in an old database, a security bug survived for 24 years. A job interview can end in a company breach. An official software download can come with malware.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-21T15:10:41.000Z",
-    "ingestedAt": "2026-12-21T15:44:28.106Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
-    "title": "AI, Quantum Models Expose Encryption Weaknesses",
-    "headline": "AI, Quantum Models Expose Encryption Weaknesses",
-    "summary": "AI models have uncovered mathematical weaknesses in widely used encryption algorithms, prompting governments to urge organizations to act swiftly. The discovery reveals that quantum-driven computations can break current public-key schemes, raising concerns about data confidentiality and regulatory compliance. Security teams should evaluate algorithmic resilience, adopt quantum-resistant protocols, and apply vendor-issued patches or migration plans as recommended.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "publishedAt": "2026-12-21T15:07:49.000Z",
-    "ingestedAt": "2026-12-22T05:44:17.633Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
     "additionalSources": []
   }
 ]

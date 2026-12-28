@@ -11,22 +11,67 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "vodafone-breach-reveals-uk-customers-banking-detai-2e945056",
-    "title": "Vodafone Breach Reveals UK Customers' Banking Details",
-    "summary": "A Vodafone data breach exposed personal data, bank account numbers, and partial payment card information for fewer than 25,000 UK customers. Unauthorized access to customer records may enable credential theft and financial fraud, though no active exploitation or ransomware was reported. Vodafone notified affected customers, urged account monitoring, and is tightening access controls while investigating the incident.",
+    "slug": "vim-vulnerability-allows-command-execution-via-tex-d224121d",
+    "title": "Vim Vulnerability Allows Command Execution via Text File",
+    "summary": "A flaw in Vim lets users run arbitrary OS commands by opening a crafted text file, bypassing modeline checks. CVE-2026-160591 scores 8.5 on CVSS, enabling attackers to execute commands with the victim’s privileges and risk data exfiltration. Patch 9.2.1608 is available; users should upgrade to the latest Vim version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "publishedAt": "2026-12-28T03:04:29.000Z",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vim-vulnerability-allows-command-execution-via-tex",
+      "article-d224121d",
+      "d224121d",
+      "vim-vulnerability-allows-command-execution-via-tex-54bf5d",
+      "vim-vulnerability-allows-command-execution-via-text-file"
+    ]
+  },
+  {
+    "slug": "axis-bank-reports-cyber-incident-digital-services-b438a8db",
+    "title": "Axis Bank Reports Cyber Incident, Digital Services Unaffected",
+    "summary": "Axis Bank confirmed a cybersecurity incident on 27 December 2026 but reported that digital banking and payment services remained operational. An initial assessment found no operational impact, and the bank is conducting a detailed review to determine if customer data was accessed. Axis Bank has not confirmed any data compromise and is tightening security controls while investigating the incident.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+    "publishedAt": "2026-12-28T02:11:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "axis-bank-reports-cyber-incident-digital-services",
+      "article-b438a8db",
+      "b438a8db",
+      "axis-bank-reports-cyber-incident-digital-services-568ac6",
+      "axis-bank-reports-cyber-incident-digital-services-unaffected"
+    ]
+  },
+  {
+    "slug": "vodafone-uk-breach-exposes-banking-details-of-25k-b6090f11",
+    "title": "Vodafone UK Breach Exposes Banking Details of <25k Customers",
+    "summary": "A data breach at Vodafone UK exposed banking details for fewer than 25,000 customers after unauthorized access on 22 December 2026. Bank account numbers, sort codes, and partial payment card data were potentially accessed, risking fraud and identity theft. Vodafone notified affected customers, offered credit monitoring, and is tightening security controls while investigating the incident.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
     "publishedAt": "2026-12-27T16:40:59.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/vodafone-uk-data-breach/"
+      }
+    ],
     "aliases": [
-      "vodafone-breach-reveals-uk-customers-banking-detai",
-      "article-2e945056",
-      "2e945056",
-      "vodafone-breach-reveals-uk-customers-banking-detai-6f0229",
-      "vodafone-breach-reveals-uk-customers-banking-details"
+      "vodafone-uk-breach-exposes-banking-details-of-25k",
+      "article-b6090f11",
+      "b6090f11",
+      "vodafone-uk-breach-exposes-banking-details-of-25k-6f0229",
+      "vodafone-uk-breach-exposes-banking-details-of-25k-customers"
     ]
   },
   {
@@ -9401,43 +9446,6 @@ export const news: NewsBrief[] = [
       "article-7a4b718d",
       "7a4b718d",
       "red-hat-issues-libvirt-security-update-2efcac"
-    ]
-  },
-  {
-    "slug": "recap-wechat-0-click-microsoft-365-spoofing-redis-76348102",
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "summary": "Somewhere in an old database, a security bug survived for 24 years. A job interview can end in a company breach. An official software download can come with malware.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "publishedAt": "2026-12-21T15:10:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "recap-wechat-0-click-microsoft-365-spoofing-redis",
-      "article-76348102",
-      "76348102",
-      "recap-wechat-0-click-microsoft-365-spoofing-redis-5ffc6f",
-      "recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-pa"
-    ]
-  },
-  {
-    "slug": "ai-quantum-models-expose-encryption-weaknesses-12dc8006",
-    "title": "AI, Quantum Models Expose Encryption Weaknesses",
-    "summary": "AI models have uncovered mathematical weaknesses in widely used encryption algorithms, prompting governments to urge organizations to act swiftly. The discovery reveals that quantum-driven computations can break current public-key schemes, raising concerns about data confidentiality and regulatory compliance. Security teams should evaluate algorithmic resilience, adopt quantum-resistant protocols, and apply vendor-issued patches or migration plans as recommended.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
-    "publishedAt": "2026-12-21T15:07:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-quantum-models-expose-encryption-weaknesses",
-      "article-12dc8006",
-      "12dc8006",
-      "ai-quantum-models-expose-encryption-weaknesses-320ac5"
     ]
   }
 ];
