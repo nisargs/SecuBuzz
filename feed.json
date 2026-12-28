@@ -48,6 +48,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "sourceUrl": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "title": "Rogers Reports Second 2026 Data Breach",
+    "headline": "Rogers Reports Second 2026 Data Breach",
+    "summary": "Hackers accessed an internal Rogers system that stores data on internet and TV customers in three Canadian provinces. The breach exposed personal customer information, but no evidence of credential theft or financial data compromise was reported. Rogers has notified affected customers and is investigating, urging users to monitor accounts for suspicious activity.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-28T05:41:08.000Z",
+    "ingestedAt": "2026-12-28T07:21:11.342Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
     "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
@@ -110,6 +126,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "title": "HaloPSA No-Login Exploit Brings Platform Offline",
+    "headline": "HaloPSA No-Login Exploit Brings Platform Offline",
+    "summary": "Attackers can execute arbitrary code on HaloPSA servers without authentication by chaining a newly disclosed exploit. The vulnerability allows remote code execution with no login, and proof-of-concept code demonstrates full server compromise, exposing ticketing, billing, and client data. HaloPSA has taken the platform offline and is issuing a patch; security teams should apply the update immediately and monitor activity.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-28T03:49:24.000Z",
+    "ingestedAt": "2026-12-28T07:21:11.342Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
     "additionalSources": []
   },
   {
@@ -8152,38 +8184,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120576",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120592",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120592",
-    "title": "Red Hat Issues Cockpit Security Update",
-    "headline": "Red Hat Issues Cockpit Security Update",
-    "summary": "Red Hat issued a security update for the cockpit web console on RHEL 8.4, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the cockpit update immediately, following Red Hat's installation guidance, to eliminate the vulnerability.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:36:09.000Z",
-    "ingestedAt": "2026-12-22T03:43:28.053Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120592",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:119884",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119884",
-    "title": "Red Hat Releases Samba Update for RHEL 9",
-    "headline": "Red Hat Releases Samba Update for RHEL 9",
-    "summary": "Red Hat issued a samba update for RHEL 9 after identifying an Important security flaw affecting the file-sharing service. The vulnerability, rated CVSS 7-8.9, could allow authenticated attackers to gain elevated privileges or disrupt service, though no public exploit is reported. Red Hat recommends applying the update immediately; the patch is available through the standard RHEL9 update channels.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:34:47.000Z",
-    "ingestedAt": "2026-12-22T02:43:25.809Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:119884",
     "additionalSources": []
   }
 ]

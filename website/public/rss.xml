@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:43:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:21:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Scanner Detects AWS Roles Capable of Self-Admin Privilege</title>
@@ -33,6 +33,15 @@
       <pubDate>Mon, 28 Dec 2026 05:46:55 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Rogers Reports Second 2026 Data Breach</title>
+      <link>https://secubuzz.com/news/rogers-reports-second-2026-data-breach-fadc2a0e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rogers-reports-second-2026-data-breach-fadc2a0e</guid>
+      <description><![CDATA[Hackers accessed an internal Rogers system that stores data on internet and TV customers in three Canadian provinces. The breach exposed personal customer information, but no evidence of credential theft or financial data compromise was reported. Rogers has notified affected customers and is investigating, urging users to monitor accounts for suspicious activity.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:41:08 GMT</pubDate>
+      <source url="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
@@ -68,6 +77,15 @@
       <description><![CDATA[A critical flaw in Apache ActiveMQ Classic permits unauthenticated remote code execution on brokers with an enabled WebSocket connector. The vulnerability, lacking a CVE ID, exploits an authentication bypass during WebSocket handshake, allowing arbitrary code without credentials. Apache released releases 5.19.13 and 6.4.1; admins should upgrade or disable WebSocket connectors.]]></description>
       <pubDate>Mon, 28 Dec 2026 04:16:20 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HaloPSA No-Login Exploit Brings Platform Offline</title>
+      <link>https://secubuzz.com/news/halopsa-no-login-exploit-brings-platform-offline-683bfaaf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halopsa-no-login-exploit-brings-platform-offline-683bfaaf</guid>
+      <description><![CDATA[Attackers can execute arbitrary code on HaloPSA servers without authentication by chaining a newly disclosed exploit. The vulnerability allows remote code execution with no login, and proof-of-concept code demonstrates full server compromise, exposing ticketing, billing, and client data. HaloPSA has taken the platform offline and is issuing a patch; security teams should apply the update immediately and monitor activity.]]></description>
+      <pubDate>Mon, 28 Dec 2026 03:49:24 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -437,24 +455,6 @@
       <description><![CDATA[The Pentagon has announced a partnership with private sector firms to enhance its offensive cyber capabilities. The decision reflects a shift from the previous administration’s restrained approach, driven by concerns over geopolitical blowback and online escalation. The policy aims to accelerate development of cyber weapons, but its impact on international cyber norms remains uncertain.]]></description>
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <source url="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SOURCEKIT Phishing Kit Targets Gmail, Outlook</title>
-      <link>https://secubuzz.com/news/sourcekit-phishing-kit-targets-gmail-outlook-9069e492</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sourcekit-phishing-kit-targets-gmail-outlook-9069e492</guid>
-      <description><![CDATA[A newly disclosed phishing kit named SOURCEKIT uses a browser-in-the-middle technique to target Gmail and Outlook accounts. The kit harvests credentials and signed-in sessions, also supporting Yahoo, AOL, and custom targets, with its infrastructure identified but no confirmed exploitation. Security teams should monitor phishing URLs, enforce MFA on Gmail and Outlook, and block SOURCEKIT domains to mitigate credential theft.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:54:38 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-sourcekit/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware</title>
-      <link>https://secubuzz.com/news/hackers-turn-github-repositories-into-malware-trap-0bc5367c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-turn-github-repositories-into-malware-trap-0bc5367c</guid>
-      <description><![CDATA[Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python Package Index (PyPI), where two malicious versions of pyxcp, a package used to communicate with automotive and embedded control units, were published on December 9, 2026.]]></description>
-      <pubDate>Thu, 24 Dec 2026 14:32:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>

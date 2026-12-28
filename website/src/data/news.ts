@@ -67,6 +67,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rogers-reports-second-2026-data-breach-fadc2a0e",
+    "title": "Rogers Reports Second 2026 Data Breach",
+    "summary": "Hackers accessed an internal Rogers system that stores data on internet and TV customers in three Canadian provinces. The breach exposed personal customer information, but no evidence of credential theft or financial data compromise was reported. Rogers has notified affected customers and is investigating, urging users to monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "publishedAt": "2026-12-28T05:41:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rogers-reports-second-2026-data-breach",
+      "article-fadc2a0e",
+      "fadc2a0e",
+      "rogers-reports-second-2026-data-breach-699f0d"
+    ]
+  },
+  {
     "slug": "cisos-on-when-to-trust-ai-which-flaws-need-fixing-e16bd70c",
     "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
     "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations.",
@@ -137,6 +155,24 @@ export const news: NewsBrief[] = [
       "article-f8281da6",
       "f8281da6",
       "apache-activemq-websocket-rce-vulnerability-1fe7ed"
+    ]
+  },
+  {
+    "slug": "halopsa-no-login-exploit-brings-platform-offline-683bfaaf",
+    "title": "HaloPSA No-Login Exploit Brings Platform Offline",
+    "summary": "Attackers can execute arbitrary code on HaloPSA servers without authentication by chaining a newly disclosed exploit. The vulnerability allows remote code execution with no login, and proof-of-concept code demonstrates full server compromise, exposing ticketing, billing, and client data. HaloPSA has taken the platform offline and is issuing a patch; security teams should apply the update immediately and monitor activity.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "publishedAt": "2026-12-28T03:49:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "halopsa-no-login-exploit-brings-platform-offline",
+      "article-683bfaaf",
+      "683bfaaf",
+      "halopsa-no-login-exploit-brings-platform-offline-2caba9"
     ]
   },
   {
@@ -9429,24 +9465,6 @@ export const news: NewsBrief[] = [
       "article-3c7a1ab8",
       "3c7a1ab8",
       "red-hat-issues-gdm-security-update-2efcb0"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-samba-update-for-rhel-9-9b9cdf73",
-    "title": "Red Hat Releases Samba Update for RHEL 9",
-    "summary": "Red Hat issued a samba update for RHEL 9 after identifying an Important security flaw affecting the file-sharing service. The vulnerability, rated CVSS 7-8.9, could allow authenticated attackers to gain elevated privileges or disrupt service, though no public exploit is reported. Red Hat recommends applying the update immediately; the patch is available through the standard RHEL9 update channels.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:119884",
-    "publishedAt": "2026-12-21T15:34:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-samba-update-for-rhel-9",
-      "article-9b9cdf73",
-      "9b9cdf73",
-      "red-hat-releases-samba-update-for-rhel-9-2ef2bb"
     ]
   }
 ];
