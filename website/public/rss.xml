@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:45:23 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Springer Nature Cyberattack Forces Systems Offline</title>
+      <link>https://secubuzz.com/news/springer-nature-cyberattack-forces-systems-offline-596a029c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/springer-nature-cyberattack-forces-systems-offline-596a029c</guid>
+      <description><![CDATA[Springer Nature, a leading academic publisher, detected a cyberattack on Christmas Eve that forced several systems and digital platforms offline for investigation. The incident disrupted access to publishing services, but no evidence of data exfiltration or credential compromise has been reported. Springer Nature has isolated affected systems and is conducting a forensic review to determine the attack vector.]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:23:41 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI Agents Accelerate Cybercriminal Attack Scale</title>
+      <link>https://secubuzz.com/news/ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d</guid>
+      <description><![CDATA[AI agents now enable cybercriminals to launch complex attacks with minimal human oversight, dramatically increasing threat speed and scale. The automation allows attackers to rapidly identify vulnerabilities, craft tailored exploits, and coordinate large-scale campaigns across multiple targets. Organizations should deploy AI-driven detection, continuous monitoring, and threat intelligence to counter the accelerated attack surface.]]></description>
+      <pubDate>Mon, 28 Dec 2026 11:46:11 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
     <item>
       <title>New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts</title>
       <link>https://secubuzz.com/news/new-windows-malware-bypasses-chrome-security-to-st-585f722c</link>
@@ -14,6 +32,15 @@
       <description><![CDATA[A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data.]]></description>
       <pubDate>Mon, 28 Dec 2026 10:51:32 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-windows-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Claude Desktop Scanned PCs for Hardware Data</title>
+      <link>https://secubuzz.com/news/claude-desktop-scanned-pcs-for-hardware-data-d0f44ddd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/claude-desktop-scanned-pcs-for-hardware-data-d0f44ddd</guid>
+      <description><![CDATA[Anthropic’s Claude Desktop previously scanned users’ PCs for hardware identifiers, Microsoft Defender and BitLocker status, and input activity within the application window. The experiment, which was quietly disabled, raised privacy concerns about unauthorized data collection. Security teams should audit installed software for hidden telemetry and enforce least-privilege permissions to prevent similar covert scans.]]></description>
+      <pubDate>Mon, 28 Dec 2026 10:16:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/claude-desktop-device-check/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -51,6 +78,15 @@
       <pubDate>Mon, 28 Dec 2026 09:04:53 GMT</pubDate>
       <source url="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">SecurityWeek</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Malwarebytes Labs Weekly Security Roundup</title>
+      <link>https://secubuzz.com/news/malwarebytes-labs-weekly-security-roundup-48c8f41d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malwarebytes-labs-weekly-security-roundup-48c8f41d</guid>
+      <description><![CDATA[Malwarebytes Labs published a weekly security roundup summarizing notable incidents, emerging malware tactics, and recent advisories from December 21 to 27. The report highlighted zero-day disclosures, ransomware trends, and defensive best practices, offering actionable guidance for security teams to mitigate evolving threats. Security professionals should review the findings, apply recommended mitigations, and stay informed through Malwarebytes Labs to maintain defenses.]]></description>
+      <pubDate>Mon, 28 Dec 2026 08:01:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2">Malwarebytes Labs</source>
+      <category>General</category>
     </item>
     <item>
       <title>Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers</title>
@@ -213,6 +249,15 @@
       <pubDate>Mon, 28 Dec 2026 02:11:52 GMT</pubDate>
       <source url="https://cybersecuritynews.com/axis-bank-cybersecurity-incident/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Halo2Shell Exploit Grants SYSTEM Access on HaloPSA</title>
+      <link>https://secubuzz.com/news/halo2shell-exploit-grants-system-access-on-halopsa-b485ff91</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halo2shell-exploit-grants-system-access-on-halopsa-b485ff91</guid>
+      <description><![CDATA[An unauthenticated attacker exploited the Halo2Shell vulnerability to gain SYSTEM access on self-hosted HaloPSA servers, then leveraged stored credentials to reach MSP clients. The flaw allows full control without authentication, enabling attackers to execute arbitrary code and exfiltrate data. HaloPSA urges customers to take servers offline and apply the vendor-issued patch immediately.]]></description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/halo2shell-halopsa">Huntress</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Vodafone UK Breach Exposes Banking Details of &lt;25k Customers</title>
@@ -404,58 +449,13 @@
       <category>General</category>
     </item>
     <item>
-      <title>Anacron Backdoor Enables Local Privilege Escalation in Debian, Ubuntu, and Kali</title>
-      <link>https://secubuzz.com/news/anacron-backdoor-enables-local-privilege-escalatio-3bfe779e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anacron-backdoor-enables-local-privilege-escalatio-3bfe779e</guid>
-      <description><![CDATA[Anacron, a cron replacement used by Debian, Ubuntu, and Kali, contains a hidden backdoor that allows local attackers to gain root privileges. The flaw exploits a flaw in the job script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.]]></description>
+      <title>Anacron Backdoor Grants Local Root Privileges in Debian, Ubuntu, Kali</title>
+      <link>https://secubuzz.com/news/anacron-backdoor-grants-local-root-privileges-in-d-cd4718c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anacron-backdoor-grants-local-root-privileges-in-d-cd4718c6</guid>
+      <description><![CDATA[Anacron, a cron replacement used by Debian, Ubuntu, and Kali, was found to contain a hidden backdoor that grants local attackers root privileges. The flaw exploits a flaw in the job-script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.]]></description>
       <pubDate>Fri, 25 Dec 2026 10:15:48 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9926-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wireshark Adds Distribution Statistics</title>
-      <link>https://secubuzz.com/news/wireshark-adds-distribution-statistics-440a3997</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-adds-distribution-statistics-440a3997</guid>
-      <description><![CDATA[Wireshark has introduced a distribution statistics feature, enabling users to view packet distribution across interfaces. The new tool aggregates packet counts and sizes, providing visual histograms and percentile data without requiring external scripts. Users can enable the feature via the Statistics menu, and the output can be exported for further analysis.]]></description>
-      <pubDate>Fri, 25 Dec 2026 10:15:10 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33654">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Lazarus Deploys Rewritten BLINDINGCAN Backdoor</title>
-      <link>https://secubuzz.com/news/lazarus-deploys-rewritten-blindingcan-backdoor-cfbdcd58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lazarus-deploys-rewritten-blindingcan-backdoor-cfbdcd58</guid>
-      <description><![CDATA[A rewritten BLINDINGCAN backdoor, deployed by Lazarus Group, targeted a Japanese machine in November 2026 to harvest Chrome and Edge credentials. The code, rebuilt, uses X25519 key agreement, ChaCha20 encryption, and LZMA compression to create command channels that evade detection. Security teams should monitor outbound traffic, apply browser patches, and deploy endpoint detection to uncover persistence.]]></description>
-      <pubDate>Fri, 25 Dec 2026 10:01:01 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html">The Hacker News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>wolfSSL Client Certificate Bypass Discovered</title>
-      <link>https://secubuzz.com/news/wolfssl-client-certificate-bypass-discovered-31530c34</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wolfssl-client-certificate-bypass-discovered-31530c34</guid>
-      <description><![CDATA[A researcher uncovered three ways to bypass client certificate authentication in wolfSSL, exploiting a trust anchor change after a failed handshake. The flaw lets an attacker present a valid certificate on a subsequent request, bypassing mutual TLS and granting unauthorized access. All three bypasses have been patched by wolfSSL; users should update to the latest release to mitigate the issue.]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:15:38 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>iOS Certificate Flaw Forces AirDrop PDF Auto-Open</title>
-      <link>https://secubuzz.com/news/ios-certificate-flaw-forces-airdrop-pdf-auto-open-ddac529e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ios-certificate-flaw-forces-airdrop-pdf-auto-open-ddac529e</guid>
-      <description><![CDATA[A certificate flaw in iOS let nearby attackers pose as an iPhone owner via AirDrop and deliver a PDF that opened automatically. The flaw, CVE-2026-114015, bypasses certificate validation, allowing the transfer without user interaction and exposing the device to traffic interception. Apple patched the issue in iOS 27.3.1; users should update immediately to mitigate the risk.]]></description>
-      <pubDate>Fri, 25 Dec 2026 06:53:34 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adoptium Key Leak Alters Temurin 17 Marketplace Listing</title>
-      <link>https://secubuzz.com/news/adoptium-key-leak-alters-temurin-17-marketplace-li-04999397</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adoptium-key-leak-alters-temurin-17-marketplace-li-04999397</guid>
-      <description><![CDATA[A leaked Eclipse Adoptium signing key was used to sign a Temurin 17 marketplace listing that redirected to an external host. The compromised key, active for just over four minutes, let the altered listing appear legitimate, potentially enabling malicious downloads. Researchers identified the misuse; Adoptium should revoke the key, issue a new signing key, and audit CI pipelines.]]></description>
-      <pubDate>Fri, 25 Dec 2026 06:09:38 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

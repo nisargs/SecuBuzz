@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "springer-nature-cyberattack-forces-systems-offline-596a029c",
+    "title": "Springer Nature Cyberattack Forces Systems Offline",
+    "summary": "Springer Nature, a leading academic publisher, detected a cyberattack on Christmas Eve that forced several systems and digital platforms offline for investigation. The incident disrupted access to publishing services, but no evidence of data exfiltration or credential compromise has been reported. Springer Nature has isolated affected systems and is conducting a forensic review to determine the attack vector.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "publishedAt": "2026-12-28T12:23:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "springer-nature-cyberattack-forces-systems-offline",
+      "article-596a029c",
+      "596a029c",
+      "springer-nature-cyberattack-forces-systems-offline-ba3438"
+    ]
+  },
+  {
+    "slug": "ai-agents-accelerate-cybercriminal-attack-scale-27bc1e9d",
+    "title": "AI Agents Accelerate Cybercriminal Attack Scale",
+    "summary": "AI agents now enable cybercriminals to launch complex attacks with minimal human oversight, dramatically increasing threat speed and scale. The automation allows attackers to rapidly identify vulnerabilities, craft tailored exploits, and coordinate large-scale campaigns across multiple targets. Organizations should deploy AI-driven detection, continuous monitoring, and threat intelligence to counter the accelerated attack surface.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+    "publishedAt": "2026-12-28T11:46:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-accelerate-cybercriminal-attack-scale",
+      "article-27bc1e9d",
+      "27bc1e9d",
+      "ai-agents-accelerate-cybercriminal-attack-scale-7b24e1"
+    ]
+  },
+  {
     "slug": "new-windows-malware-bypasses-chrome-security-to-st-585f722c",
     "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
     "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data.",
@@ -27,6 +63,24 @@ export const news: NewsBrief[] = [
       "585f722c",
       "new-windows-malware-bypasses-chrome-security-to-st-16b549",
       "new-windows-malware-bypasses-chrome-security-to-steal-passwo"
+    ]
+  },
+  {
+    "slug": "claude-desktop-scanned-pcs-for-hardware-data-d0f44ddd",
+    "title": "Claude Desktop Scanned PCs for Hardware Data",
+    "summary": "Anthropic’s Claude Desktop previously scanned users’ PCs for hardware identifiers, Microsoft Defender and BitLocker status, and input activity within the application window. The experiment, which was quietly disabled, raised privacy concerns about unauthorized data collection. Security teams should audit installed software for hidden telemetry and enforce least-privilege permissions to prevent similar covert scans.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/claude-desktop-device-check/",
+    "publishedAt": "2026-12-28T10:16:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "claude-desktop-scanned-pcs-for-hardware-data",
+      "article-d0f44ddd",
+      "d0f44ddd",
+      "claude-desktop-scanned-pcs-for-hardware-data-46da31"
     ]
   },
   {
@@ -102,6 +156,24 @@ export const news: NewsBrief[] = [
       "ccb8cd4b",
       "blackboard-breach-causes-global-learning-platform-2d099d",
       "blackboard-breach-causes-global-learning-platform-outage"
+    ]
+  },
+  {
+    "slug": "malwarebytes-labs-weekly-security-roundup-48c8f41d",
+    "title": "Malwarebytes Labs Weekly Security Roundup",
+    "summary": "Malwarebytes Labs published a weekly security roundup summarizing notable incidents, emerging malware tactics, and recent advisories from December 21 to 27. The report highlighted zero-day disclosures, ransomware trends, and defensive best practices, offering actionable guidance for security teams to mitigate evolving threats. Security professionals should review the findings, apply recommended mitigations, and stay informed through Malwarebytes Labs to maintain defenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+    "publishedAt": "2026-12-28T08:01:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-labs-weekly-security-roundup",
+      "article-48c8f41d",
+      "48c8f41d",
+      "malwarebytes-labs-weekly-security-roundup-1e44c7"
     ]
   },
   {
@@ -440,6 +512,24 @@ export const news: NewsBrief[] = [
       "b438a8db",
       "axis-bank-reports-cyber-incident-digital-services-568ac6",
       "axis-bank-reports-cyber-incident-digital-services-unaffected"
+    ]
+  },
+  {
+    "slug": "halo2shell-exploit-grants-system-access-on-halopsa-b485ff91",
+    "title": "Halo2Shell Exploit Grants SYSTEM Access on HaloPSA",
+    "summary": "An unauthenticated attacker exploited the Halo2Shell vulnerability to gain SYSTEM access on self-hosted HaloPSA servers, then leveraged stored credentials to reach MSP clients. The flaw allows full control without authentication, enabling attackers to execute arbitrary code and exfiltrate data. HaloPSA urges customers to take servers offline and apply the vendor-issued patch immediately.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/halo2shell-halopsa",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "halo2shell-exploit-grants-system-access-on-halopsa",
+      "article-b485ff91",
+      "b485ff91",
+      "halo2shell-exploit-grants-system-access-on-halopsa-1dab91"
     ]
   },
   {
@@ -850,11 +940,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "anacron-backdoor-enables-local-privilege-escalatio-3bfe779e",
-    "title": "Anacron Backdoor Enables Local Privilege Escalation in Debian, Ubuntu, and Kali",
-    "summary": "Anacron, a cron replacement used by Debian, Ubuntu, and Kali, contains a hidden backdoor that allows local attackers to gain root privileges. The flaw exploits a flaw in the job script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.",
+    "slug": "anacron-backdoor-grants-local-root-privileges-in-d-cd4718c6",
+    "title": "Anacron Backdoor Grants Local Root Privileges in Debian, Ubuntu, Kali",
+    "summary": "Anacron, a cron replacement used by Debian, Ubuntu, and Kali, was found to contain a hidden backdoor that grants local attackers root privileges. The flaw exploits a flaw in the job-script hash verification routine, enabling arbitrary code execution and system compromise. Security teams have released patched Anacron packages; administrators should apply the update immediately and monitor logs for suspicious activity.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Ubuntu Security Notices",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
     "publishedAt": "2026-12-25T10:15:48.000Z",
@@ -863,14 +953,18 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      },
+      {
+        "source": "Schneier on Security",
+        "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
       }
     ],
     "aliases": [
-      "anacron-backdoor-enables-local-privilege-escalatio",
-      "article-3bfe779e",
-      "3bfe779e",
-      "anacron-backdoor-enables-local-privilege-escalatio-7e09e8",
-      "anacron-backdoor-enables-local-privilege-escalation-in-debia"
+      "anacron-backdoor-grants-local-root-privileges-in-d",
+      "article-cd4718c6",
+      "cd4718c6",
+      "anacron-backdoor-grants-local-root-privileges-in-d-7e09e8",
+      "anacron-backdoor-grants-local-root-privileges-in-debian-ubun"
     ]
   },
   {
@@ -9383,107 +9477,6 @@ export const news: NewsBrief[] = [
       "89aaf636",
       "cyberstrikeai-enables-rapid-agentic-intrusion-tech-7bdcd6",
       "cyberstrikeai-enables-rapid-agentic-intrusion-techniques"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-redis-update-for-rhel9-security-fla-2938b2a1",
-    "title": "Red Hat Issues Redis Update for RHEL9 Security Flaws",
-    "summary": "Red Hat released a redis update for Enterprise Linux 9, correcting multiple security defects that could permit unauthorized access or denial of service. The patch addresses vulnerabilities rated Important, with CVSS base scores ranging from 7.0 to 8.9, but no CVE IDs are specified.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120218",
-    "publishedAt": "2026-12-21T16:47:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-redis-update-for-rhel9-security-fla",
-      "article-2938b2a1",
-      "2938b2a1",
-      "red-hat-issues-redis-update-for-rhel9-security-fla-2efca4",
-      "red-hat-issues-redis-update-for-rhel9-security-flaws"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-valkey-update-for-rhel9-security-fl-c8cc6f8e",
-    "title": "Red Hat Issues Valkey Update for RHEL9 Security Flaws",
-    "summary": "Red Hat released a valkey update for Enterprise Linux 9, fixing multiple security flaws that could enable unauthorized access or denial of service. The update addresses vulnerabilities rated Important, with CVSS base scores between 7.0 and 8.9, though no specific CVE identifiers are listed.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120219",
-    "publishedAt": "2026-12-21T16:46:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-valkey-update-for-rhel9-security-fl",
-      "article-c8cc6f8e",
-      "c8cc6f8e",
-      "red-hat-issues-valkey-update-for-rhel9-security-fl-2efca4",
-      "red-hat-issues-valkey-update-for-rhel9-security-flaws"
-    ]
-  },
-  {
-    "slug": "yotpo-review-platform-breach-exposes-millions-of-c-78319c71",
-    "title": "Yotpo Review Platform Breach Exposes Millions of Customers",
-    "summary": "A breach of Yotpo’s review platform exposed personal data of millions of customers from brands such as Casio and IKEA. The unauthorized access compromised names, email addresses, order details, and other sensitive information, enabling potential phishing and fraud. Affected customers are advised to monitor accounts, change passwords, and review privacy settings while Yotpo implements stronger access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-    "publishedAt": "2026-12-21T16:41:48.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/casio-yotpo-data-breach/"
-      }
-    ],
-    "aliases": [
-      "yotpo-review-platform-breach-exposes-millions-of-c",
-      "article-78319c71",
-      "78319c71",
-      "yotpo-review-platform-breach-exposes-millions-of-c-856e7a",
-      "yotpo-review-platform-breach-exposes-millions-of-customers"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-cockpit-update-for-rhel-8-8-154cbbfd",
-    "title": "Red Hat Issues Cockpit Update for RHEL 8.8",
-    "summary": "Red Hat released a cockpit security update for RHEL 8.8 SAP and Telecom services, fixing multiple web-interface vulnerabilities. The fixes target flaws rated Important with CVSS 7.0-8.9; no public exploits are known. Apply the update via Red Hat Update Services or download the patch promptly to mitigate the risks today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120630",
-    "publishedAt": "2026-12-21T16:35:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-cockpit-update-for-rhel-8-8",
-      "article-154cbbfd",
-      "154cbbfd",
-      "red-hat-issues-cockpit-update-for-rhel-8-8-2efcb3"
-    ]
-  },
-  {
-    "slug": "apple-patches-syslogd-root-privilege-escalation-vu-cd5a37df",
-    "title": "Apple Patches syslogd Root Privilege Escalation Vulnerability",
-    "summary": "A flaw in macOS syslogd, identified as CVE-2026-113929, allowed local applications to gain root privileges without authentication. The vulnerability exploited a privilege escalation path in the system logging daemon, potentially enabling full system compromise by malicious apps. Apple released macOS Golden Gate 27.3 on December 14, 2026, containing the patch; users should update to the latest version.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/macos-syslogd-vulnerability/",
-    "publishedAt": "2026-12-21T16:28:45.000Z",
-    "cves": [
-      "CVE-2026-113929"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-patches-syslogd-root-privilege-escalation-vu",
-      "article-cd5a37df",
-      "cd5a37df",
-      "apple-patches-syslogd-root-privilege-escalation-vu-35f71d",
-      "apple-patches-syslogd-root-privilege-escalation-vulnerabilit"
     ]
   }
 ];
