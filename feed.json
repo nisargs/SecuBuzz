@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "sourceUrl": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "title": "Dutch Court Bans Meta Glasses Sales",
+    "headline": "Dutch Court Bans Meta Glasses Sales",
+    "summary": "A Dutch court has prohibited the sale of Meta Glasses in the Netherlands, citing the device’s built-in cameras as a source of large-scale privacy breaches. The ruling highlights that video capture can expose personal data, enabling surveillance and violating privacy regulations. Meta must comply with the ban, and Dutch authorities will enforce the restriction through import controls and retailer checks.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-28T07:50:08.000Z",
+    "ingestedAt": "2026-12-28T08:44:55.703Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/business-vpn-for-healthcare/",
+    "sourceUrl": "https://cybersecuritynews.com/business-vpn-for-healthcare/",
+    "title": "Healthcare VPN Power Rankings 2027",
+    "headline": "Healthcare VPN Power Rankings 2027",
+    "summary": "A ranking of business VPNs for healthcare is released, noting the sector’s shift to remote clinicians, telehealth staff, and hybrid billing teams handling PHI. The article stresses that secure-access platforms must enforce HIPAA-compliant scopes, provide granular device control, and support remote access without compromising PHI confidentiality. Providers offering zero-trust architecture, end-to-end encryption, and audit-ready logging are choices for compliance.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T07:14:40.000Z",
+    "ingestedAt": "2026-12-28T08:44:55.704Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/business-vpn-for-healthcare/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/best-business-vpn-for-startups/",
+    "sourceUrl": "https://cybersecuritynews.com/best-business-vpn-for-startups/",
+    "title": "Top Ten VPNs for Startups 2027",
+    "headline": "Top Ten VPNs for Startups 2027",
+    "summary": "A list of ten business VPNs is presented for startups, emphasizing cloud-native, remote-first, and engineering-heavy requirements that avoid legacy office concentrators. The article argues that modern startups need scalable, low-latency access solutions that integrate with CI/CD pipelines and require minimal on-prem hardware. Providers offering zero-trust networking, dynamic policy enforcement, and cloud-managed gateways are recommended to meet these operational demands.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-28T07:07:33.000Z",
+    "ingestedAt": "2026-12-28T08:44:55.704Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/best-business-vpn-for-startups/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
     "title": "Scanner Detects AWS Roles Capable of Self-Admin Privilege",
@@ -147,9 +195,9 @@
   {
     "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "title": "Vim Vulnerability Allows Command Execution via Text File",
-    "headline": "Vim Vulnerability Allows Command Execution via Text File",
-    "summary": "A flaw in Vim lets users run arbitrary OS commands by opening a crafted text file, bypassing modeline checks. CVE-2026-160591 scores 8.5 on CVSS, enabling attackers to execute commands with the victim’s privileges and risk data exfiltration. Patch 9.2.1608 is available; users should upgrade to the latest Vim version to mitigate the risk.",
+    "title": "Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File",
+    "headline": "Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File",
+    "summary": "Vim software suffered a critical flaw (CVE-2026-160591) that allows attackers to execute arbitrary OS commands by opening a crafted text file. The vulnerability bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later to mitigate the risk.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -158,7 +206,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/vim-command-execution-flaw/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-160591"
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
@@ -8136,54 +8192,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:120577",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120591",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120591",
-    "title": "Red Hat Issues Cockpit Security Update",
-    "headline": "Red Hat Issues Cockpit Security Update",
-    "summary": "Red Hat released a security update for cockpit on RHEL 8.6, addressing vulnerabilities that could affect web interface authentication. No CVE ID is disclosed, but the issue is rated Important, indicating moderate to high risk. Red Hat recommends applying the patch; it is available for all RHEL 8.6 platforms via the package manager.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:39:58.000Z",
-    "ingestedAt": "2026-12-22T04:43:32.011Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120591",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120604",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120604",
-    "title": "Red Hat Issues Apache Camel 4.18.6 Security Update",
-    "headline": "Red Hat Issues Apache Camel 4.18.6 Security Update",
-    "summary": "Red Hat released a security update for its Apache Camel 4.18.6 for Spring Boot build, addressing vulnerabilities that could affect route processing. No CVE ID is disclosed, but the issue is rated Important, indicating moderate to high risk. Red Hat recommends applying the patch; it is available for all RHEL 8 and 9 platforms via the package manager.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:38:22.000Z",
-    "ingestedAt": "2026-12-22T04:43:32.011Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120604",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:120576",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120576",
-    "title": "Red Hat Issues GDM Security Update",
-    "headline": "Red Hat Issues GDM Security Update",
-    "summary": "Red Hat released a security update for the GDM display manager on RHEL 10.0, addressing a critical flaw. The vulnerability was rated Important, with a CVSS base score indicating high risk, though the exact score is not disclosed. Administrators should apply the GDM update immediately, following Red Hat's installation guidance, to mitigate the vulnerability.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-21T15:36:56.000Z",
-    "ingestedAt": "2026-12-22T03:43:28.053Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:120576",
     "additionalSources": []
   }
 ]
