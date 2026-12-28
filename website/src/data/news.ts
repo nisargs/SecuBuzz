@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vodafone-reports-cyberattack-on-digital-business-9796dcc0",
+    "title": "Vodafone Reports Cyberattack on Digital Business",
+    "summary": "Vodafone reported a cyberattack that accessed limited customer data in its digital business unit, exposing personal information to unauthorized actors. The breach involved phishing-based credential compromise, giving attackers read-only access to some customer records; no financial data was disclosed. Vodafone notified affected users by email, applied a patch to secure exposed interfaces, and advised customers to monitor account activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "publishedAt": "2026-12-28T09:57:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vodafone-reports-cyberattack-on-digital-business",
+      "article-9796dcc0",
+      "9796dcc0",
+      "vodafone-reports-cyberattack-on-digital-business-5f956a"
+    ]
+  },
+  {
+    "slug": "hyflock-targets-mexico-energy-sector-with-network-fae90739",
+    "title": "HYFLOCK Targets Mexico Energy Sector with Network Tools",
+    "summary": "HYFLOCK ransomware targeted Mexico’s Secretariat of Energy, deploying tools to map Windows networks and test account credentials. The group used credential-testing scripts to gain lateral movement before attempting to deploy encryption modules, though extortion has not been confirmed. Defenders should monitor SMB traffic, enforce least-privilege access, and apply the latest Windows security updates to mitigate takeover risk.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
+    "publishedAt": "2026-12-28T09:46:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hyflock-targets-mexico-energy-sector-with-network",
+      "article-fae90739",
+      "fae90739",
+      "hyflock-targets-mexico-energy-sector-with-network-791a9f",
+      "hyflock-targets-mexico-energy-sector-with-network-tools"
+    ]
+  },
+  {
+    "slug": "samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9",
+    "title": "Samsung Cloud Breach via Stolen Supplier Certificate",
+    "summary": "Hackers accessed Samsung Electronics’ chip division cloud platform after stealing an access certificate from a supplier’s source-code repository. The breach exposed 1,625 records, primarily containing personal mobile and office phone numbers, and prompted a Personal Information Protection Commission investigation. Samsung should enforce stricter certificate management, audit supplier access, and implement multi-factor authentication to prevent future credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/samsung-chip-cloud-breach/",
+    "publishedAt": "2026-12-28T09:19:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "samsung-cloud-breach-via-stolen-supplier-certifica",
+      "article-7e02a8b9",
+      "7e02a8b9",
+      "samsung-cloud-breach-via-stolen-supplier-certifica-f3a38b",
+      "samsung-cloud-breach-via-stolen-supplier-certificate"
+    ]
+  },
+  {
+    "slug": "blackboard-breach-causes-global-learning-platform-ccb8cd4b",
+    "title": "Blackboard Breach Causes Global Learning Platform Outage",
+    "summary": "A breach in Blackboard’s learning platform triggered a global outage, impacting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, including the US government cloud. The flaw allowed attackers to gain unauthorized administrative access, disrupting service availability across the platform. Blackboard urges users to apply the latest patch, enforce strict role-based controls, and monitor for anomalous admin activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "publishedAt": "2026-12-28T09:04:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "blackboard-breach-causes-global-learning-platform",
+      "article-ccb8cd4b",
+      "ccb8cd4b",
+      "blackboard-breach-causes-global-learning-platform-2d099d",
+      "blackboard-breach-causes-global-learning-platform-outage"
+    ]
+  },
+  {
     "slug": "halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37",
     "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
     "summary": "A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code execution with Windows SYSTEM privileges.",
@@ -45,6 +120,25 @@ export const news: NewsBrief[] = [
       "article-d41d50b3",
       "d41d50b3",
       "dutch-court-bans-meta-glasses-sales-7fc1e2"
+    ]
+  },
+  {
+    "slug": "papercut-zero-days-exploited-via-ai-assisted-attac-3fa659a5",
+    "title": "PaperCut Zero-Days Exploited via AI-Assisted Attacks",
+    "summary": "PaperCut NG/MF servers were compromised through two undisclosed zero-day vulnerabilities, with attackers leveraging AI-assisted techniques to automate exploitation. The flaws allow unauthenticated remote code execution, enabling attackers to execute arbitrary commands and exfiltrate data without user interaction. PaperCut advises disconnecting affected servers from the internet and applying the December 28 patch once released to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "publishedAt": "2026-12-28T07:27:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-zero-days-exploited-via-ai-assisted-attac",
+      "article-3fa659a5",
+      "3fa659a5",
+      "papercut-zero-days-exploited-via-ai-assisted-attac-636afe",
+      "papercut-zero-days-exploited-via-ai-assisted-attacks"
     ]
   },
   {
@@ -9390,86 +9484,6 @@ export const news: NewsBrief[] = [
       "article-2abe0127",
       "2abe0127",
       "connectwise-backup-agents-vulnerability-28de59"
-    ]
-  },
-  {
-    "slug": "lastpass-alerts-to-phishing-targeting-master-passw-c4b1db8b",
-    "title": "LastPass Alerts to Phishing Targeting Master Passwords",
-    "summary": "LastPass warned users of a phishing campaign that impersonates security notifications to steal master passwords and MFA codes. The attackers send deceptive messages that appear legitimate, tricking users into revealing credentials and bypassing multi-factor authentication. Users should verify email authenticity, enable email-based MFA, and report suspicious messages to LastPass support to mitigate risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "publishedAt": "2026-12-21T16:01:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lastpass-alerts-to-phishing-targeting-master-passw",
-      "article-c4b1db8b",
-      "c4b1db8b",
-      "lastpass-alerts-to-phishing-targeting-master-passw-5bccbe",
-      "lastpass-alerts-to-phishing-targeting-master-passwords"
-    ]
-  },
-  {
-    "slug": "github-employees-use-copilot-skills-daily-1cbe45fa",
-    "title": "GitHub Employees Use Copilot Skills Daily",
-    "summary": "GitHub employees reveal daily Copilot skill usage, detailing how they integrate the tool into routine workflows. They discuss automation techniques, including code generation, refactoring, and documentation, and outline steps for building new Copilot skills. The post encourages readers to adopt similar practices, offering guidance on skill creation and workflow integration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-    "publishedAt": "2026-12-21T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-employees-use-copilot-skills-daily",
-      "article-1cbe45fa",
-      "1cbe45fa",
-      "github-employees-use-copilot-skills-daily-3adb6e"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-grub2-security-update-00c9684f",
-    "title": "Red Hat Issues Grub2 Security Update",
-    "summary": "Red Hat released a security update for grub2 on RHEL 8 to address identified vulnerabilities. The patch mitigates unspecified privilege-escalation or boot-time tampering flaws; CVSS base scores are provided via CVE references. Red Hat recommends applying the grub2 update immediately, which also includes minor bug fixes unrelated to security; no workarounds are listed.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:120575",
-    "publishedAt": "2026-12-21T15:56:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-grub2-security-update",
-      "article-00c9684f",
-      "00c9684f",
-      "red-hat-issues-grub2-security-update-2efcb0"
-    ]
-  },
-  {
-    "slug": "ubuntu-kernel-patch-addresses-multiple-raspberry-p-0d9428ae",
-    "title": "Ubuntu Kernel Patch Addresses Multiple Raspberry Pi Vulnerabilities",
-    "summary": "A Linux kernel flaw on Raspberry Pi devices allowed local attackers to trigger memory exhaustion via POSIX file locks, as identified in CVE-2022-0480. The vulnerability, along with additional flaws in IOMMU, NVME, BTRFS, and Ethernet bridge subsystems (CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320), could lead to denial of service or potentially system compromise. Ubuntu released an update; apply the latest kernel patch.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9847-2",
-    "publishedAt": "2026-12-21T15:49:33.000Z",
-    "cves": [
-      "CVE-2022-0480",
-      "CVE-2022-50300",
-      "CVE-2025-38676",
-      "CVE-2026-53266",
-      "CVE-2026-64320"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-kernel-patch-addresses-multiple-raspberry-p",
-      "article-0d9428ae",
-      "0d9428ae",
-      "ubuntu-kernel-patch-addresses-multiple-raspberry-p-7e1713",
-      "ubuntu-kernel-patch-addresses-multiple-raspberry-pi-vulnerab"
     ]
   }
 ];

@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:46:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:45:03 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vodafone Reports Cyberattack on Digital Business</title>
+      <link>https://secubuzz.com/news/vodafone-reports-cyberattack-on-digital-business-9796dcc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vodafone-reports-cyberattack-on-digital-business-9796dcc0</guid>
+      <description><![CDATA[Vodafone reported a cyberattack that accessed limited customer data in its digital business unit, exposing personal information to unauthorized actors. The breach involved phishing-based credential compromise, giving attackers read-only access to some customer records; no financial data was disclosed. Vodafone notified affected users by email, applied a patch to secure exposed interfaces, and advised customers to monitor account activity.]]></description>
+      <pubDate>Mon, 28 Dec 2026 09:57:23 GMT</pubDate>
+      <source url="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>HYFLOCK Targets Mexico Energy Sector with Network Tools</title>
+      <link>https://secubuzz.com/news/hyflock-targets-mexico-energy-sector-with-network-fae90739</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hyflock-targets-mexico-energy-sector-with-network-fae90739</guid>
+      <description><![CDATA[HYFLOCK ransomware targeted Mexico’s Secretariat of Energy, deploying tools to map Windows networks and test account credentials. The group used credential-testing scripts to gain lateral movement before attempting to deploy encryption modules, though extortion has not been confirmed. Defenders should monitor SMB traffic, enforce least-privilege access, and apply the latest Windows security updates to mitigate takeover risk.]]></description>
+      <pubDate>Mon, 28 Dec 2026 09:46:39 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hyflock-ransomware-targets/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Samsung Cloud Breach via Stolen Supplier Certificate</title>
+      <link>https://secubuzz.com/news/samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9</guid>
+      <description><![CDATA[Hackers accessed Samsung Electronics’ chip division cloud platform after stealing an access certificate from a supplier’s source-code repository. The breach exposed 1,625 records, primarily containing personal mobile and office phone numbers, and prompted a Personal Information Protection Commission investigation. Samsung should enforce stricter certificate management, audit supplier access, and implement multi-factor authentication to prevent future credential theft.]]></description>
+      <pubDate>Mon, 28 Dec 2026 09:19:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/samsung-chip-cloud-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Blackboard Breach Causes Global Learning Platform Outage</title>
+      <link>https://secubuzz.com/news/blackboard-breach-causes-global-learning-platform-ccb8cd4b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/blackboard-breach-causes-global-learning-platform-ccb8cd4b</guid>
+      <description><![CDATA[A breach in Blackboard’s learning platform triggered a global outage, impacting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, including the US government cloud. The flaw allowed attackers to gain unauthorized administrative access, disrupting service availability across the platform. Blackboard urges users to apply the latest patch, enforce strict role-based controls, and monitor for anomalous admin activity.]]></description>
+      <pubDate>Mon, 28 Dec 2026 09:04:53 GMT</pubDate>
+      <source url="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers</title>
       <link>https://secubuzz.com/news/halo2shell-zero-day-exploit-allows-unauthenticated-b83cca37</link>
@@ -24,6 +60,15 @@
       <pubDate>Mon, 28 Dec 2026 07:50:08 GMT</pubDate>
       <source url="https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>PaperCut Zero-Days Exploited via AI-Assisted Attacks</title>
+      <link>https://secubuzz.com/news/papercut-zero-days-exploited-via-ai-assisted-attac-3fa659a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-zero-days-exploited-via-ai-assisted-attac-3fa659a5</guid>
+      <description><![CDATA[PaperCut NG/MF servers were compromised through two undisclosed zero-day vulnerabilities, with attackers leveraging AI-assisted techniques to automate exploitation. The flaws allow unauthenticated remote code execution, enabling attackers to execute arbitrary commands and exfiltrate data without user interaction. PaperCut advises disconnecting affected servers from the internet and applying the December 28 patch once released to mitigate the threat.]]></description>
+      <pubDate>Mon, 28 Dec 2026 07:27:09 GMT</pubDate>
+      <source url="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Healthcare VPN Power Rankings 2027</title>
@@ -411,51 +456,6 @@
       <pubDate>Fri, 25 Dec 2026 02:10:00 GMT</pubDate>
       <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-quantum-catdv-exploits">CyberNews AI</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Trellix HX Vulnerabilities Exploited, CVE-2026-13403 Patch Released</title>
-      <link>https://secubuzz.com/news/trellix-hx-vulnerabilities-exploited-cve-2026-1340-80691408</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trellix-hx-vulnerabilities-exploited-cve-2026-1340-80691408</guid>
-      <description><![CDATA[Attackers exploit three critical Trellix HX flaws, including unauthenticated SSRF-to-RCE CVE-2026-13403, targeting the enterprise security platform. The flaw permits remote code execution via port 3000, with public PoC evidence and active exploitation reported by EU agencies, indicating high severity. Trellix issued a patch for CVE-2026-13403 and port-3000 guidance; security teams should apply the update immediately and verify configuration changes.]]></description>
-      <pubDate>Fri, 25 Dec 2026 01:55:00 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/trellix-hx-cve-2026-13403-107105-107101-exploited">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Singapore NHG Health Breach Exposes 1.1 Million Records</title>
-      <link>https://secubuzz.com/news/singapore-nhg-health-breach-exposes-1-1-million-re-10e4134d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/singapore-nhg-health-breach-exposes-1-1-million-re-10e4134d</guid>
-      <description><![CDATA[A breach at Singapore's NHG Health exposed personal data of roughly 1.1 million residents, including health records and contact details. Investigators suspect attackers used AI-driven methods to automate credential harvesting and data exfiltration, though the exact vector remains unclear. NHG Health has notified the public, advised users to monitor accounts, and is collaborating with Singapore’s Cyber Security Agency on remediation.]]></description>
-      <pubDate>Thu, 24 Dec 2026 20:35:45 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CSB Bank Detects Unauthorized Transactions After Cyber Incident</title>
-      <link>https://secubuzz.com/news/csb-bank-detects-unauthorized-transactions-after-c-9ccb28c9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/csb-bank-detects-unauthorized-transactions-after-c-9ccb28c9</guid>
-      <description><![CDATA[CSB Bank detected unauthorized transactions in customer accounts, attributing them to a suspected cyber incident that temporarily halted banking services. The breach involved credential misuse and financial fraud, with no data exfiltration reported, and investigations are ongoing to identify the attack vector. CSB Bank restored services after adding monitoring controls and notified the Bombay Stock Exchange and regulators for transparency.]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:33:56 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/csb-bank-cyber-incident/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9925-1: Expat vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9925-1-expat-vulnerability-57e99e9a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9925-1-expat-vulnerability-57e99e9a</guid>
-      <description><![CDATA[It was discovered that Expat incorrectly shared element declaration state between a parser and its external entity subparsers. An attacker could use this issue to craft a malicious XML document that causes an out-of-bounds write, resulting in a denial of service.]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:04:24 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9925-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Android Spyware Hijacks Calls, Security Codes in Trucking Firms</title>
-      <link>https://secubuzz.com/news/android-spyware-hijacks-calls-security-codes-in-tr-3f9f83cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-spyware-hijacks-calls-security-codes-in-tr-3f9f83cc</guid>
-      <description><![CDATA[A new CorpMDM Android spyware variant targets European trucking firms, redirecting calls and capturing one-time security codes. The malware masquerades as a freight-exchange app, using a fake fleet-tracking download to infect Windows PCs and phishing pages to harvest credentials, bypassing two-factor authentication. Defenders should verify app authenticity, enforce app-store restrictions, update endpoint protection, and train users to spot spoofed applications.]]></description>
-      <pubDate>Thu, 24 Dec 2026 16:03:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-target-trucking-firms/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
