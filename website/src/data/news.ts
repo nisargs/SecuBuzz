@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "papercut-releases-emergency-patches-for-seven-zero-39f435b5",
+    "title": "PaperCut Releases Emergency Patches for Seven Zero-Day Flaws",
+    "summary": "PaperCut released emergency updates for its NG and MF print software after finding seven critical flaws exploited in attacks on internet-exposed servers. The flaws involve unvalidated input handling and improper authentication, allowing remote attackers to execute arbitrary code with system privileges. PaperCut recommends immediate patching and temporary disabling of exposed services until updates are applied.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "publishedAt": "2026-12-29T20:36:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-releases-emergency-patches-for-seven-zero",
+      "article-39f435b5",
+      "39f435b5",
+      "papercut-releases-emergency-patches-for-seven-zero-1cd089",
+      "papercut-releases-emergency-patches-for-seven-zero-day-flaws"
+    ]
+  },
+  {
+    "slug": "sony-notifies-players-data-may-train-ai-a18e53f9",
+    "title": "Sony Notifies Players Data May Train AI",
+    "summary": "Sony is notifying PlayStation customers that their personal data may be used for artificial intelligence training. The company quietly changed its privacy policy in September to permit this use, and notifications followed months later. The disclosure affects player data handling and raises privacy considerations for customers whose information may feed AI model development.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/playstation-privacy-policy-ai",
+    "publishedAt": "2026-12-29T19:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sony-notifies-players-data-may-train-ai",
+      "article-a18e53f9",
+      "a18e53f9",
+      "sony-notifies-players-data-may-train-ai-13adc5"
+    ]
+  },
+  {
     "slug": "bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819",
     "title": "ByteDance AI Agent RCE Exploited in Live Attacks",
     "summary": "Hackers exploit a critical RCE flaw in ByteDance's AI agent UI-TARS, allowing unauthenticated command execution. The vulnerability, CVE-2026-81735, permits remote code execution without authentication, enabling attackers to run arbitrary commands and exfiltrate data. ByteDance released an urgent patch; security teams should apply it immediately and disable remote execution features until the fix is deployed.",
@@ -28,6 +65,24 @@ export const news: NewsBrief[] = [
       "article-0f7fb819",
       "0f7fb819",
       "bytedance-ai-agent-rce-exploited-in-live-attacks-44d3e3"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-lists-defenses-against-fast-attacks-6b3d3dfd",
+    "title": "Arctic Wolf Lists Defenses Against Fast Attacks",
+    "summary": "Arctic Wolf published six defensive measures for stopping fast-moving cyberattacks. The guidance cites a Financial Times report that Marsh received 141 U.S. cyber insurance claims in one week, compared with a weekly average of 13 last year. The vendor frames the recommendations as a New Year resource for organizations facing rising attack volume.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog-uk/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you-2/",
+    "publishedAt": "2026-12-29T19:13:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-lists-defenses-against-fast-attacks",
+      "article-6b3d3dfd",
+      "6b3d3dfd",
+      "arctic-wolf-lists-defenses-against-fast-attacks-302043"
     ]
   },
   {
@@ -136,6 +191,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-375b3bcb",
+    "title": "Ubuntu cryptsetup Fixes Two LUKS and OPAL Flaws",
+    "summary": "Ubuntu cryptsetup has two flaws in OPAL self-encrypting drive support and LUKS metadata validation. CVE-2026-154195 enables heap buffer overflow for administrator code execution or denial of service via crafted LUKS2 volume; CVE-2026-154197 lets malicious disk images read or overwrite arbitrary data on other storage devices. Apply USN-9934-1 updates for Ubuntu 24.04 LTS, 26.04 LTS, and 26.10.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9934-1",
+    "publishedAt": "2026-12-29T16:46:40.000Z",
+    "cves": [
+      "CVE-2026-154195",
+      "CVE-2026-154197"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws",
+      "article-375b3bcb",
+      "375b3bcb",
+      "ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-7e097c"
+    ]
+  },
+  {
     "slug": "students-seize-starlink-dish-control-earn-100k-bou-b088b790",
     "title": "Students Seize Starlink Dish Control, Earn $100k Bounty",
     "summary": "Two Vienna university students discovered a flaw in Starlink terminals that let them control the device's operating system. The exploit manipulated the firmware update process, enabling remote code execution and full device takeover, earning SpaceX a $100,000 bounty. SpaceX advises users to apply the latest firmware patch and verify update signatures to prevent similar attacks.",
@@ -210,6 +286,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "netcup-requires-power-cycles-for-qemu-vm-escape-fi-108770e1",
+    "title": "netcup Requires Power Cycles for QEMU VM Escape Fix",
+    "summary": "netcup customers must power-cycle virtual servers to apply a fix for a high-severity QEMU virtualization flaw. An attacker with administrator rights inside a virtual machine can execute code on the underlying host, and an internal reboot does not apply the mitigation. The German hosting provider requires full server shutdown and restart to remediate affected VPS instances.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "publishedAt": "2026-12-29T16:07:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netcup-requires-power-cycles-for-qemu-vm-escape-fi",
+      "article-108770e1",
+      "108770e1",
+      "netcup-requires-power-cycles-for-qemu-vm-escape-fi-6903e6",
+      "netcup-requires-power-cycles-for-qemu-vm-escape-fix"
+    ]
+  },
+  {
     "slug": "papercut-security-advisory-av26-1305-ff2067a6",
     "title": "PaperCut security advisory (AV26-1305)",
     "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -225,6 +320,27 @@ export const news: NewsBrief[] = [
       "article-ff2067a6",
       "ff2067a6",
       "papercut-security-advisory-av26-1305-743f79"
+    ]
+  },
+  {
+    "slug": "windows-com-elevation-of-privilege-vulnerability-c-df0e94d9",
+    "title": "Windows COM+ Elevation of Privilege Vulnerability CVE-2026-83830",
+    "summary": "A Windows COM+ Event System Service elevation of privilege flaw (CVE-2026-83830) lets local users gain SYSTEM rights. The flaw stems from improper validation of COM+ event registrations, enabling local code execution without remote access. Microsoft issued a patch in the latest cumulative update; administrators should apply it or disable the service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-83830"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-com-elevation-of-privilege-vulnerability-c",
+      "article-df0e94d9",
+      "df0e94d9",
+      "windows-com-elevation-of-privilege-vulnerability-c-7440df",
+      "windows-com-elevation-of-privilege-vulnerability-cve-2026-83"
     ]
   },
   {
@@ -9583,122 +9699,6 @@ export const news: NewsBrief[] = [
       "721d1202",
       "anthropic-openai-release-ai-models-with-enhanced-c-6a2e67",
       "anthropic-openai-release-ai-models-with-enhanced-cyber-capab"
-    ]
-  },
-  {
-    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-5c8f3538",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-22T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-138442",
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
-      "article-5c8f3538",
-      "5c8f3538",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c-2efbd6",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "tophant-unveils-mopmonk-llm-for-red-team-testing-21b332b3",
-    "title": "Tophant Unveils MopMonk LLM for Red-Team Testing",
-    "summary": "Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain-specific large language model designed for authorized red-team operations and penetration testing. The architecture incorporates dual-use safeguards that limit malicious exploitation while enabling automated binary and web vulnerability validation. Security teams can deploy the preview model on internal infrastructure; no public release is available yet.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "publishedAt": "2026-12-22T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tophant-unveils-mopmonk-llm-for-red-team-testing",
-      "article-21b332b3",
-      "21b332b3",
-      "tophant-unveils-mopmonk-llm-for-red-team-testing-6cf361"
-    ]
-  },
-  {
-    "slug": "google-cloud-node-js-rce-vulnerability-cve-2026-14-93aac283",
-    "title": "Google Cloud Node.js RCE Vulnerability CVE-2026-143945",
-    "summary": "Google Cloud disclosed a critical Node.js flaw (CVE-2026-143945) enabling unauthenticated remote attackers to crash or execute code. The flaw exists in Node.js 26 releases before 26.15.1 and allows remote code execution without authentication. Google Cloud released patches for all affected products; customers should upgrade to Node.js 26.15.1 or later and apply the update.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
-    "publishedAt": "2026-12-22T11:59:07.000Z",
-    "cves": [
-      "CVE-2026-143945"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "google-cloud-node-js-rce-vulnerability-cve-2026-14",
-      "article-93aac283",
-      "93aac283",
-      "google-cloud-node-js-rce-vulnerability-cve-2026-14-306dcf",
-      "google-cloud-node-js-rce-vulnerability-cve-2026-143945"
-    ]
-  },
-  {
-    "slug": "us-charges-two-shinyhunters-hackers-in-france-6fdce9e5",
-    "title": "US Charges Two ShinyHunters Hackers in France",
-    "summary": "The United States has charged Adel Zohair El Mainy and Rafael Lenoir, alleged ShinyHunters operatives, with cybercrime offenses. The defendants are accused of participating in ShinyHunters campaigns since 2020 and founding BreachForums v2 in 2023. Charges were filed under U.S. federal law; the suspects remain in French custody pending extradition.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-    "publishedAt": "2026-12-22T11:52:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-charges-two-shinyhunters-hackers-in-france",
-      "article-6fdce9e5",
-      "6fdce9e5",
-      "us-charges-two-shinyhunters-hackers-in-france-57394e"
-    ]
-  },
-  {
-    "slug": "ai-hackers-gain-admin-access-to-defense-supplier-s-9d5b8eb2",
-    "title": "AI Hackers Gain Admin Access to Defense Supplier Server",
-    "summary": "AI-powered attackers targeted 130 defense and aerospace organizations, gaining administrator access to a European aerospace manufacturer’s JFrog Artifactory server. The breach exploited misconfigured access controls and weak authentication, allowing attackers to execute commands and potentially exfiltrate repository artifacts. Security teams should enforce multi-factor authentication, review Artifactory permissions, and monitor for unauthorized activity to prevent further compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/defense-suppliers/",
-    "publishedAt": "2026-12-22T11:35:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-hackers-gain-admin-access-to-defense-supplier-s",
-      "article-9d5b8eb2",
-      "9d5b8eb2",
-      "ai-hackers-gain-admin-access-to-defense-supplier-s-4ad788",
-      "ai-hackers-gain-admin-access-to-defense-supplier-server"
-    ]
-  },
-  {
-    "slug": "red-hat-nss-security-update-rhsa-2026-121438-9286df8d",
-    "title": "Red Hat NSS Security Update (RHSA-2026:121438)",
-    "summary": "Red Hat issued a security and bug-fix update for the NSS library, addressing several critical vulnerabilities. The patch addresses memory corruption and privilege escalation flaws found in earlier NSS releases; no public exploits are known, but the vulnerabilities could be leveraged. Systems should install RHSA-2026:121438 immediately to maintain security posture and prevent potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121438",
-    "publishedAt": "2026-12-22T11:30:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nss-security-update-rhsa-2026-121438",
-      "article-9286df8d",
-      "9286df8d",
-      "red-hat-nss-security-update-rhsa-2026-121438-2efd20"
     ]
   }
 ];

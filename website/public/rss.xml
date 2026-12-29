@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:28:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:19:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PaperCut Releases Emergency Patches for Seven Zero-Day Flaws</title>
+      <link>https://secubuzz.com/news/papercut-releases-emergency-patches-for-seven-zero-39f435b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-releases-emergency-patches-for-seven-zero-39f435b5</guid>
+      <description><![CDATA[PaperCut released emergency updates for its NG and MF print software after finding seven critical flaws exploited in attacks on internet-exposed servers. The flaws involve unvalidated input handling and improper authentication, allowing remote attackers to execute arbitrary code with system privileges. PaperCut recommends immediate patching and temporary disabling of exposed services until updates are applied.]]></description>
+      <pubDate>Tue, 29 Dec 2026 20:36:45 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sony Notifies Players Data May Train AI</title>
+      <link>https://secubuzz.com/news/sony-notifies-players-data-may-train-ai-a18e53f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sony-notifies-players-data-may-train-ai-a18e53f9</guid>
+      <description><![CDATA[Sony is notifying PlayStation customers that their personal data may be used for artificial intelligence training. The company quietly changed its privacy policy in September to permit this use, and notifications followed months later. The disclosure affects player data handling and raises privacy considerations for customers whose information may feed AI model development.]]></description>
+      <pubDate>Tue, 29 Dec 2026 19:45:00 GMT</pubDate>
+      <source url="https://therecord.media/playstation-privacy-policy-ai">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ByteDance AI Agent RCE Exploited in Live Attacks</title>
       <link>https://secubuzz.com/news/bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819</link>
@@ -15,6 +33,15 @@
       <pubDate>Tue, 29 Dec 2026 19:17:32 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Lists Defenses Against Fast Attacks</title>
+      <link>https://secubuzz.com/news/arctic-wolf-lists-defenses-against-fast-attacks-6b3d3dfd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-lists-defenses-against-fast-attacks-6b3d3dfd</guid>
+      <description><![CDATA[Arctic Wolf published six defensive measures for stopping fast-moving cyberattacks. The guidance cites a Financial Times report that Marsh received 141 U.S. cyber insurance claims in one week, compared with a weekly average of 13 last year. The vendor frames the recommendations as a New Year resource for organizations facing rising attack volume.]]></description>
+      <pubDate>Tue, 29 Dec 2026 19:13:21 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog-uk/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you-2/">Arctic Wolf</source>
+      <category>General</category>
     </item>
     <item>
       <title>Marsh Claims Surge Highlights Need for Rapid Defense</title>
@@ -62,6 +89,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Ubuntu cryptsetup Fixes Two LUKS and OPAL Flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-375b3bcb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-375b3bcb</guid>
+      <description><![CDATA[Ubuntu cryptsetup has two flaws in OPAL self-encrypting drive support and LUKS metadata validation. CVE-2026-154195 enables heap buffer overflow for administrator code execution or denial of service via crafted LUKS2 volume; CVE-2026-154197 lets malicious disk images read or overwrite arbitrary data on other storage devices. Apply USN-9934-1 updates for Ubuntu 24.04 LTS, 26.04 LTS, and 26.10.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:46:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9934-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Students Seize Starlink Dish Control, Earn $100k Bounty</title>
       <link>https://secubuzz.com/news/students-seize-starlink-dish-control-earn-100k-bou-b088b790</link>
       <guid isPermaLink="true">https://secubuzz.com/news/students-seize-starlink-dish-control-earn-100k-bou-b088b790</guid>
@@ -98,6 +134,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>netcup Requires Power Cycles for QEMU VM Escape Fix</title>
+      <link>https://secubuzz.com/news/netcup-requires-power-cycles-for-qemu-vm-escape-fi-108770e1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/netcup-requires-power-cycles-for-qemu-vm-escape-fi-108770e1</guid>
+      <description><![CDATA[netcup customers must power-cycle virtual servers to apply a fix for a high-severity QEMU virtualization flaw. An attacker with administrator rights inside a virtual machine can execute code on the underlying host, and an internal reboot does not apply the mitigation. The German hosting provider requires full server shutdown and restart to remediate affected VPS instances.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:07:53 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>PaperCut security advisory (AV26-1305)</title>
       <link>https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</guid>
@@ -105,6 +150,15 @@
       <pubDate>Tue, 29 Dec 2026 16:07:05 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305">Canadian Centre for Cyber Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Windows COM+ Elevation of Privilege Vulnerability CVE-2026-83830</title>
+      <link>https://secubuzz.com/news/windows-com-elevation-of-privilege-vulnerability-c-df0e94d9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-com-elevation-of-privilege-vulnerability-c-df0e94d9</guid>
+      <description><![CDATA[A Windows COM+ Event System Service elevation of privilege flaw (CVE-2026-83830) lets local users gain SYSTEM rights. The flaw stems from improper validation of COM+ event registrations, enabling local code execution without remote access. Microsoft issued a patch in the latest cumulative update; administrators should apply it or disable the service.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Acknowledges Windows USB Driver Privilege Escalation</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 08:02:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ai-assisted-attacks/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
-      <link>https://secubuzz.com/news/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923</guid>
-      <description><![CDATA[A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.]]></description>
-      <pubDate>Tue, 29 Dec 2026 07:50:25 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9932-1: CharLS vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9932-1-charls-vulnerability-791f8337</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9932-1-charls-vulnerability-791f8337</guid>
-      <description><![CDATA[It was discovered that CharLS incorrectly handled custom coding parameters when processing JPEG-LS images. An attacker could possibly use a specially crafted image to cause an application using CharLS to expose sensitive information. Applications using certain encoding settings could also experience memory corruption.]]></description>
-      <pubDate>Tue, 29 Dec 2026 07:45:39 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9932-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agent Attacks Are Noisy, Predictable, Beatable</title>
-      <link>https://secubuzz.com/news/ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13</guid>
-      <description><![CDATA[Defused CEO Simo Kohonen notes that AI agents attacking decoys are noisy, predictable, and beatable, based on recent observations. He cites telltales such as repeated user-agent formats, unusual timing, and single artefacts that mislead defenders, easing decoy detection. Defused advises monitoring these indicators within the first hour and refining decoy design to reduce agent visibility.]]></description>
-      <pubDate>Tue, 29 Dec 2026 07:00:55 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Reshapes Cybersecurity Across Development and Operations</title>
-      <link>https://secubuzz.com/news/ai-reshapes-cybersecurity-across-development-and-o-b89b6b96</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-reshapes-cybersecurity-across-development-and-o-b89b6b96</guid>
-      <description><![CDATA[AI adoption is expanding across software development, penetration testing, vulnerability research, and IT operations, according to Help Net Security. In 2026, companies reported increased AI security spending, concerns about employee AI tool use, and challenges defining system autonomy. The coverage also examines AI governance, industrial security, and cybersecurity workforce developments.]]></description>
-      <pubDate>Tue, 29 Dec 2026 06:30:18 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Straja Detects Phishing and Fraudulent Links</title>
-      <link>https://secubuzz.com/news/straja-detects-phishing-and-fraudulent-links-587ee142</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/straja-detects-phishing-and-fraudulent-links-587ee142</guid>
-      <description><![CDATA[Straja, a cross-platform app, scans messages and links for phishing and fraud on iOS, Android, Chrome, and web. During a hands-on test, the iPhone version presented a checklist, enabled notifications, and verified an email address for data exposure, raising the security health score from 30 to 70. Straja also offers a Chrome extension and web-based scanning tools for continuous monitoring.]]></description>
-      <pubDate>Tue, 29 Dec 2026 06:00:41 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Automation Surpasses Humans in High-Impact Incident Response</title>
-      <link>https://secubuzz.com/news/automation-surpasses-humans-in-high-impact-inciden-54f8703b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/automation-surpasses-humans-in-high-impact-inciden-54f8703b</guid>
-      <description><![CDATA[Anomali’s 2026 survey of 302 U.S. leaders found 40% of organizations use automated systems under human oversight for incidents, up from 9% a year earlier. Human decision authority fell from nearly 75% to 47%, while 10% of firms allowed automated action, bringing automated response to half of organizations. The trend underscores the need for governance frameworks balancing speed and control.]]></description>
-      <pubDate>Tue, 29 Dec 2026 05:30:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,59 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-9147",
+    "cveID": "CVE-2026-9147",
+    "slug": "cve-2026-9147",
+    "vendor": "Pip",
+    "product": "uproot",
+    "name": "Uproot: Code Injection via TStreamerInfo Metadata",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as repr() / !r. An attacker who can provide a crafted ROOT file can place Python expression-breaking content into streamer metadata, such as a crafted element name.",
+    "requiredAction": "Upgrade uproot to version 5.7.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6946-mq52-g438"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9147"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161964",
+    "cveID": "CVE-2026-161964",
+    "slug": "cve-2026-161964",
+    "vendor": "Composer",
+    "product": "librenms/librenms",
+    "name": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 4.4,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA tag and owner values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any LibreNMS user (including admins) who opens that device's SLAs tab.",
+    "requiredAction": "Upgrade librenms/librenms to version 26.11.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161964"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-162048",
     "cveID": "CVE-2026-162048",
     "slug": "cve-2026-162048",
@@ -1233,60 +1287,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-129313",
-    "cveID": "CVE-2026-129313",
-    "slug": "cve-2026-129313",
-    "vendor": "npm",
-    "product": "@enclave-vm/core",
-    "name": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-693",
-    "ransomware": false,
-    "description": "With the reference sidecar enabled and allowComposites: false (the default at STRICT and SECURE), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the + operator, not where it is resolved.",
-    "requiredAction": "Upgrade @enclave-vm/core to version 2.19.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129313"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145156",
-    "cveID": "CVE-2026-145156",
-    "slug": "cve-2026-145156",
-    "vendor": "npm",
-    "product": "sanitize-html",
-    "name": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "sanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL <animate> or <set> element animate a link's xlink:href to a javascript: URL when attributeName has an extra colon, for example attributeName=\"xlink:href:x\".",
-    "requiredAction": "Upgrade sanitize-html to version 2.18.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
       }
     ],
     "source": "GITHUB"
