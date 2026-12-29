@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a",
+    "title": "mailcow Alerts to SOGo Flaw Exposing All Mailboxes",
+    "summary": "Attackers exploit a flaw in SOGo, the webmail service enabled by default in mailcow, allowing unauthenticated read of container files. The files hold data that can grant access to every mailbox on the server, compromising all user accounts without login. Mailcow urges users to upgrade to the patch that fixes the SOGo flaw or disable SOGo to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "publishedAt": "2026-12-29T03:01:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes",
+      "article-89a4e28a",
+      "89a4e28a",
+      "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-10b841"
+    ]
+  },
+  {
     "slug": "red-hat-issues-ruby-update-for-rhel7-els-fe6353f0",
     "title": "Red Hat Issues Ruby Update for RHEL7 ELS",
     "summary": "Red Hat released a Ruby security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support, addressing multiple vulnerabilities. The advisory rates the impact as Moderate, with CVSS base scores provided via CVE links in the references, indicating medium-severity risks. Customers should apply the update promptly to mitigate the identified weaknesses and maintain system integrity.",
@@ -158,6 +176,90 @@ export const news: NewsBrief[] = [
       "89f9008a",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-powershell-security-feature-ae532d9e",
+    "title": "Microsoft Acknowledges PowerShell Security Feature Bypass",
+    "summary": "Microsoft acknowledges CVE-2026-62801, a PowerShell security feature bypass vulnerability that could allow attackers to circumvent built-in safeguards. The flaw permits execution of privileged commands without triggering the usual policy checks, potentially enabling malicious code execution. Microsoft has issued an informational update; users should apply the latest PowerShell release or install the vendor patch when available to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-62801"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-powershell-security-feature",
+      "article-ae532d9e",
+      "ae532d9e",
+      "microsoft-acknowledges-powershell-security-feature-745d82",
+      "microsoft-acknowledges-powershell-security-feature-bypass"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-overlay-filter-elevation-vu-b6565c83",
+    "title": "Microsoft Acknowledges Overlay Filter Elevation Vulnerability",
+    "summary": "Microsoft acknowledges CVE-2026-69368, a Windows Overlay Filter elevation of privilege vulnerability that could allow local attackers to gain higher privileges. The flaw arises from improper handling of overlay filter objects, enabling privilege escalation without authentication. Microsoft has issued an informational update; users should apply the latest Windows patch or install the vendor fix to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69368"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-overlay-filter-elevation-vu",
+      "article-b6565c83",
+      "b6565c83",
+      "microsoft-acknowledges-overlay-filter-elevation-vu-745a66",
+      "microsoft-acknowledges-overlay-filter-elevation-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-ntfs-elevation-vulnerabilit-d56c9664",
+    "title": "Microsoft Acknowledges NTFS Elevation Vulnerability",
+    "summary": "Microsoft acknowledges CVE-2026-69532, a Windows NTFS elevation of privilege vulnerability that could allow local users to gain elevated rights. The issue stems from improper validation of NTFS metadata, enabling privilege escalation without authentication. Microsoft has issued an informational update; users should apply the latest Windows patch or install the vendor fix to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69532"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-ntfs-elevation-vulnerabilit",
+      "article-d56c9664",
+      "d56c9664",
+      "microsoft-acknowledges-ntfs-elevation-vulnerabilit-745a5f",
+      "microsoft-acknowledges-ntfs-elevation-vulnerability"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-cve-2026-69470-elevation-fl-b64fa8e3",
+    "title": "Microsoft Acknowledges CVE-2026-69470 Elevation Flaw",
+    "summary": "Microsoft disclosed CVE-2026-69470, an elevation-of-privilege flaw in its Connected User Experiences and Telemetry component, exploitable locally. The flaw lets a local attacker gain higher privileges by manipulating telemetry data, but no public exploit or PoC exists, and CVSS is unassigned. Microsoft issued an informational acknowledgement with no patch; teams should monitor MSRC for updates and apply future mitigations when released.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69470"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-cve-2026-69470-elevation-fl",
+      "article-b64fa8e3",
+      "b64fa8e3",
+      "microsoft-acknowledges-cve-2026-69470-elevation-fl-745a62",
+      "microsoft-acknowledges-cve-2026-69470-elevation-flaw"
     ]
   },
   {
@@ -9501,100 +9603,6 @@ export const news: NewsBrief[] = [
       "article-ef92875b",
       "ef92875b",
       "red-hat-issues-tigervnc-update-for-rhel-8-6-2efd1c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121337-important-tigervnc-security-updat-9e93d08f",
-    "title": "RHSA-2026:121337: Important: tigervnc security update",
-    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121337",
-    "publishedAt": "2026-12-22T06:31:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121337-important-tigervnc-security-updat",
-      "article-9e93d08f",
-      "9e93d08f",
-      "rhsa-2026-121337-important-tigervnc-security-updat-2efd1c",
-      "rhsa-2026-121337-important-tigervnc-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agents-install-packages-with-known-security-hol-945a9c8d",
-    "title": "AI Agents Install Packages With Known Security Holes",
-    "summary": "AI coding agents may install Python packages with known security holes when a project requests them, exposing developers' environments to malicious code. Researchers built a pre-check tool that intercepted all risky install commands from the agents during tests, blocking vulnerable packages. Developers should limit agent command execution or use the pre-check tool to block installation of vulnerable packages.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
-    "publishedAt": "2026-12-22T06:30:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-install-packages-with-known-security-hol",
-      "article-945a9c8d",
-      "945a9c8d",
-      "ai-agents-install-packages-with-known-security-hol-28eb6a",
-      "ai-agents-install-packages-with-known-security-holes"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121339-important-tigervnc-security-updat-a939690b",
-    "title": "RHSA-2026:121339: Important: tigervnc security update",
-    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121339",
-    "publishedAt": "2026-12-22T06:19:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121339-important-tigervnc-security-updat",
-      "article-a939690b",
-      "a939690b",
-      "rhsa-2026-121339-important-tigervnc-security-updat-2efd1c",
-      "rhsa-2026-121339-important-tigervnc-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121321-important-haproxy-security-update-4e2eb501",
-    "title": "RHSA-2026:121321: Important: haproxy security update",
-    "summary": "An update for haproxy is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121321",
-    "publishedAt": "2026-12-22T06:17:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121321-important-haproxy-security-update",
-      "article-4e2eb501",
-      "4e2eb501",
-      "rhsa-2026-121321-important-haproxy-security-update-2efd1c"
-    ]
-  },
-  {
-    "slug": "ato-decisions-focus-on-trust-not-just-documentatio-b6a94e68",
-    "title": "ATO Decisions Focus on Trust, Not Just Documentation",
-    "summary": "Federal agencies evaluate Authorization to Operate (ATO) decisions by assessing mission risk rather than merely approving documentation. Vendors must demonstrate clear system understanding, dependencies, governance, and failure scenarios to satisfy stakeholders' need for explainability. Technology companies should prioritize comprehensive transparency and risk documentation to navigate the ATO process successfully and thoroughly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
-    "publishedAt": "2026-12-22T06:00:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ato-decisions-focus-on-trust-not-just-documentatio",
-      "article-b6a94e68",
-      "b6a94e68",
-      "ato-decisions-focus-on-trust-not-just-documentatio-163c08",
-      "ato-decisions-focus-on-trust-not-just-documentation"
     ]
   }
 ];
