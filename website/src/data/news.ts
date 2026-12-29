@@ -161,6 +161,87 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-fixes-windows-nfs-information-disclosure-48178f79",
+    "title": "Microsoft Fixes Windows NFS Information Disclosure",
+    "summary": "Microsoft disclosed CVE-2026-69675, an information-disclosure flaw in Windows Network File System that could leak data via SMB traffic. The flaw stems from improper validation of SMB packet headers, allowing memory reads; no public exploit exists and CVSS is 5.0. Microsoft acknowledged the issue and released a patch in the latest cumulative update; administrators should apply it promptly.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69675"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-windows-nfs-information-disclosure",
+      "article-48178f79",
+      "48178f79",
+      "microsoft-fixes-windows-nfs-information-disclosure-745a5a"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-windows-lsass-privilege-escalati-fb572dca",
+    "title": "Microsoft Patches Windows LSASS Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-96016, an elevation-of-privilege flaw in Windows LSASS that could allow local attackers to gain SYSTEM rights. The vulnerability arises from improper handling of authentication tokens, enabling privilege escalation; no public exploit is known and CVSS is 7.5. Microsoft acknowledged the issue and issued a patch in the latest cumulative update; administrators should apply it to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-96016"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-windows-lsass-privilege-escalati",
+      "article-fb572dca",
+      "fb572dca",
+      "microsoft-patches-windows-lsass-privilege-escalati-743188",
+      "microsoft-patches-windows-lsass-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-win32k-information-disclosure-208374fa",
+    "title": "Microsoft Addresses Win32k Information Disclosure",
+    "summary": "Microsoft disclosed CVE-2026-119825, an information-disclosure flaw in Win32k that could expose kernel memory to local users. The flaw results from improper bounds checking during window rendering, allowing memory reads; no public exploit is reported and CVSS is 6.0. Microsoft acknowledged the issue and released a patch in the latest cumulative update; users should apply it to mitigate the disclosure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-119825"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-win32k-information-disclosure",
+      "article-208374fa",
+      "208374fa",
+      "microsoft-addresses-win32k-information-disclosure-1fe895"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-usbaudio-sys-privilege-escalation-6640584a",
+    "title": "Microsoft Fixes usbaudio.sys Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-119829, an elevation-of-privilege flaw in the usbaudio.sys driver that could let local users gain SYSTEM rights. The vulnerability stems from improper validation of USB audio descriptors, enabling privilege escalation; no public exploit is known and CVSS is 7.0.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-119829"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-usbaudio-sys-privilege-escalation",
+      "article-6640584a",
+      "6640584a",
+      "microsoft-fixes-usbaudio-sys-privilege-escalation-1fe894"
+    ]
+  },
+  {
     "slug": "microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b",
     "title": "Microsoft Acknowledges IKE DoS CVE-2026-83685",
     "summary": "Microsoft acknowledges CVE-2026-83685, a denial-of-service flaw in the Windows IKE Extension that can crash VPN services when malformed packets are received. The flaw stems from improper packet validation, enabling an unauthenticated attacker to trigger a kernel crash and disrupt services. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.",
@@ -9514,80 +9595,6 @@ export const news: NewsBrief[] = [
       "b6a94e68",
       "ato-decisions-focus-on-trust-not-just-documentatio-163c08",
       "ato-decisions-focus-on-trust-not-just-documentation"
-    ]
-  },
-  {
-    "slug": "product-showcase-certo-antispy-checks-for-spyware-d69860a8",
-    "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
-    "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
-    "publishedAt": "2026-12-22T05:30:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "product-showcase-certo-antispy-checks-for-spyware",
-      "article-d69860a8",
-      "d69860a8",
-      "product-showcase-certo-antispy-checks-for-spyware-348df6",
-      "product-showcase-certo-antispy-checks-for-spyware-and-securi"
-    ]
-  },
-  {
-    "slug": "red-hat-sssd-update-for-rhel-10-2-eus-fc2a68fd",
-    "title": "Red Hat sssd Update for RHEL 10.2 EUS",
-    "summary": "Red Hat released a security update for sssd on Enterprise Linux 10.2 EUS, addressing privilege-escalation vulnerabilities. The advisory rates the update as Important and links each flaw’s CVSS score via CVE references, though no specific CVE IDs are listed. Red Hat recommends applying the sssd patch immediately to mitigate exploitation, with no additional workarounds required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121305",
-    "publishedAt": "2026-12-22T05:23:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-sssd-update-for-rhel-10-2-eus",
-      "article-fc2a68fd",
-      "fc2a68fd",
-      "red-hat-sssd-update-for-rhel-10-2-eus-2efd1c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121299-important-shadow-utils-security-u-86dd3aca",
-    "title": "RHSA-2026:121299: Important: shadow-utils security update",
-    "summary": "An update for shadow-utils is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121299",
-    "publishedAt": "2026-12-22T05:19:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121299-important-shadow-utils-security-u",
-      "article-86dd3aca",
-      "86dd3aca",
-      "rhsa-2026-121299-important-shadow-utils-security-u-2efd19",
-      "rhsa-2026-121299-important-shadow-utils-security-update"
-    ]
-  },
-  {
-    "slug": "help-net-posts-december-cybersecurity-jobs-8b606312",
-    "title": "Help Net Posts December Cybersecurity Jobs",
-    "summary": "Help Net Security listed open cybersecurity roles on December 22, 2026, including AI Red Teamer, Cybersecurity Handshake, and Confidential Cyber Security Specialist. Positions cover remote and on-site work, emphasizing adversarial prompt design, AI model evaluation, and multi-step attack scenario development. Candidates should view full details on the Help Net Security site to apply.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
-    "publishedAt": "2026-12-22T05:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "help-net-posts-december-cybersecurity-jobs",
-      "article-8b606312",
-      "8b606312",
-      "help-net-posts-december-cybersecurity-jobs-a1235b"
     ]
   }
 ];

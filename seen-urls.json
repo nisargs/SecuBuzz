@@ -11728,5 +11728,9 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829"
 ]
