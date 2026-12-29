@@ -366,6 +366,67 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "windows-eap-ttls-remote-code-execution-cve-2026-12-a4cb6370",
+    "title": "Windows EAP-TTLS Remote Code Execution CVE-2026-122505",
+    "summary": "A CVE-2026-122505 vulnerability allows remote code execution in Windows EAP-TTLS authentication. The flaw permits arbitrary code execution via crafted EAP-TTLS packets, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122505"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-eap-ttls-remote-code-execution-cve-2026-12",
+      "article-a4cb6370",
+      "a4cb6370",
+      "windows-eap-ttls-remote-code-execution-cve-2026-12-1fddb7",
+      "windows-eap-ttls-remote-code-execution-cve-2026-122505"
+    ]
+  },
+  {
+    "slug": "windows-media-foundation-rce-cve-2026-69386-6e8853d5",
+    "title": "Windows Media Foundation RCE CVE-2026-69386",
+    "summary": "A CVE-2026-69386 vulnerability enables remote code execution in Windows Media Foundation. The flaw allows arbitrary code execution via malformed media streams, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69386"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-media-foundation-rce-cve-2026-69386",
+      "article-6e8853d5",
+      "6e8853d5",
+      "windows-media-foundation-rce-cve-2026-69386-745a65"
+    ]
+  },
+  {
+    "slug": "powershell-remote-code-execution-cve-2018-8256-86893777",
+    "title": "PowerShell Remote Code Execution CVE-2018-8256",
+    "summary": "A CVE-2018-8256 vulnerability permits remote code execution in Microsoft PowerShell. The flaw allows arbitrary code execution via crafted PowerShell commands, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2018-8256"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "powershell-remote-code-execution-cve-2018-8256",
+      "article-86893777",
+      "86893777",
+      "powershell-remote-code-execution-cve-2018-8256-1515ff"
+    ]
+  },
+  {
     "slug": "windows-host-guardian-service-tampering-cve-2026-8-64be1e71",
     "title": "Windows Host Guardian Service Tampering CVE-2026-87709",
     "summary": "A tampering flaw in Windows Host Guardian Service, identified as CVE-2026-87709, allows unauthorized modification of service configuration. The vulnerability arises from insufficient input validation during service registration, enabling attackers to alter guardian policies without authentication; no active exploitation reported. Microsoft has released an informational update; users should apply the latest Windows update or verify service integrity to mitigate potential tampering.",
@@ -579,6 +640,26 @@ export const news: NewsBrief[] = [
       "c83d9e65",
       "ai-adoption-risks-insecure-mcp-servers-over-privil-6431da",
       "ai-adoption-risks-insecure-mcp-servers-over-privileged-agent"
+    ]
+  },
+  {
+    "slug": "ui-tars-cve-2026-81735-unpatched-in-npm-packages-7a0f0253",
+    "title": "UI-TARS CVE-2026-81735 Unpatched in npm Packages",
+    "summary": "A CVE-2026-81735 flaw in ByteDance's UI-TARS library remains unpatched in three MCP npm packages, exposing them to active exploitation. The CVSS 10.0 vulnerability permits remote code execution via malicious UI-TARS input, and attackers have already leveraged it in the wild. ByteDance has archived UI-TARS without releasing a fix; security teams should remove the affected packages or await vendor patches.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/bytedance-ui-tars-cve-2026-81735-mcp-npm-unpatched",
+    "publishedAt": "2026-12-29T14:00:00.000Z",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ui-tars-cve-2026-81735-unpatched-in-npm-packages",
+      "article-7a0f0253",
+      "7a0f0253",
+      "ui-tars-cve-2026-81735-unpatched-in-npm-packages-414ce6"
     ]
   },
   {
@@ -9638,79 +9719,6 @@ export const news: NewsBrief[] = [
       "article-0916de7b",
       "0916de7b",
       "red-hat-issues-kernel-update-for-rhel-9-4-2efd20"
-    ]
-  },
-  {
-    "slug": "microsoft-ceo-warns-ai-raises-patch-urgency-5a971de8",
-    "title": "Microsoft CEO Warns AI Raises Patch Urgency",
-    "summary": "Microsoft’s CEO warned that AI advancements could reduce the window for patch deployment, turning weeks into minutes for critical updates. He compared the situation to fire, noting that rapid technological progress outpaces existing safety codes and response frameworks. The statement underscores the need for accelerated patch management and improved defensive tooling to keep pace with evolving threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
-    "publishedAt": "2026-12-22T12:27:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-ceo-warns-ai-raises-patch-urgency",
-      "article-5a971de8",
-      "5a971de8",
-      "microsoft-ceo-warns-ai-raises-patch-urgency-407644"
-    ]
-  },
-  {
-    "slug": "nestle-exposes-1-million-email-addresses-92d77ca2",
-    "title": "Nestle Exposes 1 Million Email Addresses",
-    "summary": "A leaked copy of Nestle’s Entra ID directory exposed employee and guest email addresses and names. The breach compromised over one million identities, potentially enabling phishing or credential-replay attacks; no additional sensitive data was reported. Nestle should notify affected users, reset passwords, and conduct a full security audit; regulators may investigate compliance with data protection laws.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-    "publishedAt": "2026-12-22T12:26:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestle-exposes-1-million-email-addresses",
-      "article-92d77ca2",
-      "92d77ca2",
-      "nestle-exposes-1-million-email-addresses-364989"
-    ]
-  },
-  {
-    "slug": "ai-agents-drive-defense-industry-hacking-campaign-306982bb",
-    "title": "AI Agents Drive Defense Industry Hacking Campaign",
-    "summary": "Hunt.io uncovered a hacking operation that employed AI agents to autonomously identify and target U.S. and European defense organizations. The agents scanned for vulnerabilities, executed exploits, evaluated attack success, and decided subsequent actions without human oversight, increasing campaign efficiency. Defenders should harden critical systems, monitor for anomalous exploitation patterns, and deploy AI-aware detection tools to counter automated attack vectors.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-    "publishedAt": "2026-12-22T12:19:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-drive-defense-industry-hacking-campaign",
-      "article-306982bb",
-      "306982bb",
-      "ai-agents-drive-defense-industry-hacking-campaign-18aeba"
-    ]
-  },
-  {
-    "slug": "attack-disrupts-advancedmd-platform-for-65-000-pra-fb238a79",
-    "title": "Attack Disrupts AdvancedMD Platform for 65,000 Practitioners",
-    "summary": "An unauthorized intrusion was detected on AdvancedMD’s cloud platform, which serves 65,000 U.S. medical practices, prompting an immediate shutdown. The breach exposed internal administrative interfaces and patient data modules, though no evidence of data exfiltration or credential theft has been confirmed. AdvancedMD isolated affected nodes, applied temporary access controls, and is deploying a patch once the root cause is identified.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-    "publishedAt": "2026-12-22T12:18:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "attack-disrupts-advancedmd-platform-for-65-000-pra",
-      "article-fb238a79",
-      "fb238a79",
-      "attack-disrupts-advancedmd-platform-for-65-000-pra-2320c8",
-      "attack-disrupts-advancedmd-platform-for-65-000-practitioners"
     ]
   }
 ];

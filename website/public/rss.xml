@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:46:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:46:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654</title>
@@ -170,6 +170,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>Windows EAP-TTLS Remote Code Execution CVE-2026-122505</title>
+      <link>https://secubuzz.com/news/windows-eap-ttls-remote-code-execution-cve-2026-12-a4cb6370</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-eap-ttls-remote-code-execution-cve-2026-12-a4cb6370</guid>
+      <description><![CDATA[A CVE-2026-122505 vulnerability allows remote code execution in Windows EAP-TTLS authentication. The flaw permits arbitrary code execution via crafted EAP-TTLS packets, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Media Foundation RCE CVE-2026-69386</title>
+      <link>https://secubuzz.com/news/windows-media-foundation-rce-cve-2026-69386-6e8853d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-media-foundation-rce-cve-2026-69386-6e8853d5</guid>
+      <description><![CDATA[A CVE-2026-69386 vulnerability enables remote code execution in Windows Media Foundation. The flaw allows arbitrary code execution via malformed media streams, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>PowerShell Remote Code Execution CVE-2018-8256</title>
+      <link>https://secubuzz.com/news/powershell-remote-code-execution-cve-2018-8256-86893777</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/powershell-remote-code-execution-cve-2018-8256-86893777</guid>
+      <description><![CDATA[A CVE-2018-8256 vulnerability permits remote code execution in Microsoft PowerShell. The flaw allows arbitrary code execution via crafted PowerShell commands, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Windows Host Guardian Service Tampering CVE-2026-87709</title>
       <link>https://secubuzz.com/news/windows-host-guardian-service-tampering-cve-2026-8-64be1e71</link>
       <guid isPermaLink="true">https://secubuzz.com/news/windows-host-guardian-service-tampering-cve-2026-8-64be1e71</guid>
@@ -267,6 +294,15 @@
       <pubDate>Tue, 29 Dec 2026 14:30:00 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>UI-TARS CVE-2026-81735 Unpatched in npm Packages</title>
+      <link>https://secubuzz.com/news/ui-tars-cve-2026-81735-unpatched-in-npm-packages-7a0f0253</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ui-tars-cve-2026-81735-unpatched-in-npm-packages-7a0f0253</guid>
+      <description><![CDATA[A CVE-2026-81735 flaw in ByteDance's UI-TARS library remains unpatched in three MCP npm packages, exposing them to active exploitation. The CVSS 10.0 vulnerability permits remote code execution via malicious UI-TARS input, and attackers have already leveraged it in the wild. ByteDance has archived UI-TARS without releasing a fix; security teams should remove the affected packages or await vendor patches.]]></description>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/bytedance-ui-tars-cve-2026-81735-mcp-npm-unpatched">CyberNews AI</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Crisis Prevention: Lessons from Y2K for Post-Quantum</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[An attacker leveraged a known Apache Axis flaw to breach Citrix Endpoint Management’s cloud service, extracting customer data. The vulnerability permits remote code execution via malformed SOAP requests, enabling attackers to read and exfiltrate sensitive information without authentication. Citrix has issued a patch for the Axis component and advises customers to apply the update immediately and review access controls.]]></description>
       <pubDate>Tue, 29 Dec 2026 10:50:00 GMT</pubDate>
       <source url="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Halo2Shell Zero-Day Exploited Immediately After Disclosure</title>
-      <link>https://secubuzz.com/news/halo2shell-zero-day-exploited-immediately-after-di-3502832e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/halo2shell-zero-day-exploited-immediately-after-di-3502832e</guid>
-      <description><![CDATA[HaloPSA’s Halo2Shell zero-day was exploited within a day of disclosure, targeting self-hosted HaloPSA deployments while hosted instances were patched. The flaw allows unauthenticated remote code execution via malformed API requests, enabling attackers to gain full system control and exfiltrate data. HaloPSA has issued a patch for all self-hosted installations; administrators should apply the update immediately and verify configuration hardening.]]></description>
-      <pubDate>Tue, 29 Dec 2026 10:25:43 GMT</pubDate>
-      <source url="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Citrix XenMobile Exploited for Remote Code Execution</title>
-      <link>https://secubuzz.com/news/citrix-xenmobile-exploited-for-remote-code-executi-207d4202</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-xenmobile-exploited-for-remote-code-executi-207d4202</guid>
-      <description><![CDATA[Citrix confirmed attackers are exploiting CVE-2026-90436 in XenMobile Server, allowing remote code execution on self-hosted enterprise servers without authentication. The flaw in the device-management API grants attackers full system control and arbitrary code execution, threatening corporate infrastructure. Citrix released a patch for the vulnerability; customers should apply the update immediately and verify server configurations to prevent exploitation.]]></description>
-      <pubDate>Tue, 29 Dec 2026 09:22:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/citrix-xenmobile-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls</title>
-      <link>https://secubuzz.com/news/bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3</guid>
-      <description><![CDATA[A Linux kernel flaw, BunkerBuster (CVE-2026-157642), allows attackers to reach services blocked by IPv6 firewall rules. The vulnerability misprocesses source address validation, enabling crafted IPv6 packets to bypass firewall checks and expose hidden SSH or other services. Kernel developers have released patches in version 6.8 and newer; administrators should update immediately and apply the firewall rule fix.]]></description>
-      <pubDate>Tue, 29 Dec 2026 08:56:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/linux-firewalls-bypass-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>PaperCut Releases Patches for Exploited Zero-Days</title>
-      <link>https://secubuzz.com/news/papercut-releases-patches-for-exploited-zero-days-c3686285</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-releases-patches-for-exploited-zero-days-c3686285</guid>
-      <description><![CDATA[PaperCut Software disclosed seven zero-day vulnerabilities that attackers chained up to four times to achieve remote code execution. The flaws involve improper input validation in the web interface, allowing unauthenticated users to inject malicious payloads and compromise server integrity. PaperCut has released patches for all affected versions; administrators should update promptly and review access controls to mitigate exploitation.]]></description>
-      <pubDate>Tue, 29 Dec 2026 08:42:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/">SecurityWeek</source>
       <category>Vulnerability</category>
     </item>
   </channel>

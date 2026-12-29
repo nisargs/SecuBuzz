@@ -102,6 +102,707 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-161993",
+    "cveID": "CVE-2026-161993",
+    "slug": "cve-2026-161993",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.8,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Extraction strips leading roots from each entry path. Up to 7.5.24, stripAbsolutePath re-parses the whole remaining path for every 1-2 character root it removes, so a PAX path of repeated c: roots costs time quadratic in its length. On 7.5.22 a 414-byte gzipped archive blocked the event loop for 23 s.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fv35-hr65-fh5c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161993"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161290",
+    "cveID": "CVE-2026-161290",
+    "slug": "cve-2026-161290",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": " Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as evil.com., is the same host as evil.com for host name matching, but it was not matched by an excluded subtree for evil.com. A name-constrained CA could therefore issue a certificate for a host it is not allowed to certify. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161288",
+    "cveID": "CVE-2026-161288",
+    "slug": "cve-2026-161288",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() compares a wildcard dNSName such as .example.com with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain bank.example.com, a certificate for .example.com was accepted, although host name matching accepts it for bank.example.com.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161291",
+    "cveID": "CVE-2026-161291",
+    "slug": "cve-2026-161291",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "asn1.fromDer() bounded its speculative decode of BIT STRING contents by the bytes left in the enclosing structure instead of by the BIT STRING's own length.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hvfg-x766-5wj9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161291"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161292",
+    "cveID": "CVE-2026-161292",
+    "slug": "cve-2026-161292",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "pkcs12.pkcs12FromAsn1() and pki.decryptPrivateKeyInfo() ran key derivation with the iteration count found in the data, with no upper bound. Key derivation is synchronous, so a crafted PKCS#12 file or encrypted private key of a few hundred bytes blocks the process for hours, and a PKCS#12 MAC count too long for a JavaScript number never finishes.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6pgf-8pq2-6hv6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161292"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161305",
+    "cveID": "CVE-2026-161305",
+    "slug": "cve-2026-161305",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "asn1.oidToDer() read each arc of an OID string with parseInt(), so arcs with trailing characters, a minus sign, spaces, leading zeros or no digits were encoded as a different OID, e.g. 2.5.29.19abc as basicConstraints (2.5.29.19). This can bypass OID-based decisions an application makes on the string before node-forge encodes it.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c8g7-6j84-27x3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161305"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161304",
+    "cveID": "CVE-2026-161304",
+    "slug": "cve-2026-161304",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: RSA public-key operations accept keys of any size",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "RSA public-key operations in node-forge (verify() and encrypt()) took time that grows with the sizes of the key's public exponent and modulus, with no limit, and the keys often come from untrusted input.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161308",
+    "cveID": "CVE-2026-161308",
+    "slug": "cve-2026-161308",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "RC2 decryption (forge.rc2) accepted malformed PKCS#7 padding: only a count larger than the output was rejected, so a zero count, counts larger than a block and mismatched padding bytes were accepted, and up to 255 bytes of plaintext could be silently removed. This affects encrypted private keys and PKCS#12 files that use RC2. The fix for GHSA-2vgq-wchc-25w7 in 1.4.1 covered AES and DES only.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2j99-9xr9-8qvj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161308"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-764j-84wf-2r33",
+    "cveID": "GHSA-764j-84wf-2r33",
+    "slug": "ghsa-764j-84wf-2r33",
+    "vendor": "Rust (Cargo)",
+    "product": "brotlic-sys",
+    "name": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 0,
+    "severity": "Critical",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "brotlic-sys bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt memory, potentially leading to a crash or code execution in applications that decompress untrusted data.",
+    "requiredAction": "Upgrade brotlic-sys to version 0.2.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-c9gr-gmg4-2vqv",
+    "cveID": "GHSA-c9gr-gmg4-2vqv",
+    "slug": "ghsa-c9gr-gmg4-2vqv",
+    "vendor": "Go",
+    "product": "brotli · andybalholm",
+    "name": "github.com/andybalholm/brotli has a panic when decoding malformed brotli-compressed data",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 0,
+    "severity": "Low",
+    "cwe": "—",
+    "ransomware": false,
+    "description": "This is the same bug as CVE-2026-111497, but since Go does bounds checking, it is just a panic or infinite loop (potential denial of service) instead of a buffer overflow and RCE.",
+    "requiredAction": "Upgrade brotli · andybalholm to version 1.2.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c9gr-gmg4-2vqv"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-fqv4-87wh-p5jg",
+    "cveID": "GHSA-fqv4-87wh-p5jg",
+    "slug": "ghsa-fqv4-87wh-p5jg",
+    "vendor": "npm",
+    "product": "blink-server",
+    "name": "blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497)",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "This advisory covers blink-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not blink-server. blink-server is affected for two reasons: its Docker images bundle a vulnerable Node.js version, and it passes data controlled by agents to that decoder.",
+    "requiredAction": "Upgrade blink-server to version 0.1.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fqv4-87wh-p5jg"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-jc59-wq3q-r794",
+    "cveID": "GHSA-jc59-wq3q-r794",
+    "slug": "ghsa-jc59-wq3q-r794",
+    "vendor": "npm",
+    "product": "@coder/xum",
+    "name": "@coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497)",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "This advisory covers Xum's (formerly Mux) exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not Xum. Xum is affected for two reasons: the ghcr.io/coder/mux Docker image and the desktop app bundle an affected Node.js, and Xum passes data from the network to that decoder on two paths. Request bodies.",
+    "requiredAction": "Upgrade @coder/xum to version 0.31.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jc59-wq3q-r794"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-gcvg-jpfh-4xm8",
+    "cveID": "GHSA-gcvg-jpfh-4xm8",
+    "slug": "ghsa-gcvg-jpfh-4xm8",
+    "vendor": "npm",
+    "product": "code-server",
+    "name": "code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497)",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "This advisory covers code-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-server is affected for two reasons: its standalone releases and Docker images bundle a vulnerable Node.js version, and its request handling lets unauthenticated requests reach that decoder.",
+    "requiredAction": "Upgrade code-server to version 4.141.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gcvg-jpfh-4xm8"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-x524-jrqf-vwq6",
+    "cveID": "GHSA-x524-jrqf-vwq6",
+    "slug": "ghsa-x524-jrqf-vwq6",
+    "vendor": "Java (Maven)",
+    "product": "com.aayushatharva.brotli4j:brotli4j",
+    "name": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "Brotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrupt memory in the process that decodes it. Upstream rates this as critical and states it can lead to remote code execution.",
+    "requiredAction": "Upgrade com.aayushatharva.brotli4j:brotli4j to version 1.24.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161306",
+    "cveID": "CVE-2026-161306",
+    "slug": "cve-2026-161306",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 2.9,
+    "severity": "Low",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "pki.rsa.generateKeyPair() did not validate the public exponent e. With an even exponent, key generation never finishes and blocks the calling thread at 100% CPU; other invalid exponents (negative, 1, non-integer, strings) loop the same way or return unusable key pairs. Small or non-integer key sizes (bits) also loop forever. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ch2x-r546-f75q"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161306"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-663w-cv8g-jj2p",
+    "cveID": "GHSA-663w-cv8g-jj2p",
+    "slug": "ghsa-663w-cv8g-jj2p",
+    "vendor": "npm",
+    "product": "bun",
+    "name": "Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497)",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 0,
+    "severity": "High",
+    "cwe": "CWE-787",
+    "ransomware": false,
+    "description": "Bun bundles Google's brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bundle an affected version of brotli, and they decode brotli data from untrusted sources. Bun 1.4.4 updates brotli to 1.2.1, which contains the fix. This is a bug in the brotli library, not in Bun's own code.",
+    "requiredAction": "Upgrade bun to version 1.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-663w-cv8g-jj2p"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162117",
+    "cveID": "CVE-2026-162117",
+    "slug": "cve-2026-162117",
+    "vendor": "npm",
+    "product": "ua-parser-js",
+    "name": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "The regular expression patterns used to recognize the Naver InApp browser and Archos devices can take a very long time to process certain specially crafted User-Agent strings, which can keep a server busy for a long time. Only server-side use of UAParser.js is affected, and the impact is availability only. When UAParser.js runs in a browser, an attacker can only slow down their own page.",
+    "requiredAction": "Upgrade ua-parser-js to version 0.7.42 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162117"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162188",
+    "cveID": "CVE-2026-162188",
+    "slug": "cve-2026-162188",
+    "vendor": "Go",
+    "product": "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc",
+    "name": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-176",
+    "ransomware": false,
+    "description": "The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its User-Agent header.",
+    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc to version 1.48.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-49pp-h3pg-v763"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162188"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162186",
+    "cveID": "CVE-2026-162186",
+    "slug": "cve-2026-162186",
+    "vendor": "Go",
+    "product": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+    "name": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-190",
+    "ransomware": false,
+    "description": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime. In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration.",
+    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc to version 1.48.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fjhj-hvgg-j937"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162186"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162195",
+    "cveID": "CVE-2026-162195",
+    "slug": "cve-2026-162195",
+    "vendor": "Go",
+    "product": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+    "name": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "During OTLP exporter configuration, malformed header settings can place credentials in diagnostic output. In otlploggrpc and otlploghttp, one malformed entry in OTEL_EXPORTER_OTLP_HEADERS or OTEL_EXPORTER_OTLP_LOGS_HEADERS causes an error containing the entire raw header setting, including otherwise valid credential headers. The default OpenTelemetry error handler writes that error to stderr.",
+    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc to version 0.24.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g3pw-h497-xqr9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162195"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162115",
+    "cveID": "CVE-2026-162115",
+    "slug": "cve-2026-162115",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: Cross-site scripting via decoded CSS escapes in minified `style` elements",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "With minifyCSS enabled (including the comprehensive preset and the CLI’s --zero mode), CSS escapes in strings and url() values are decoded by Lightning CSS and the result is written back into style elements unchecked. CSS that spells </style> only through escapes (e.g., \\3c /style>) ends the element early after minification, letting following text be parsed as markup.",
+    "requiredAction": "Upgrade html-minifier to version 5.5.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-82cr-xv6r-xmmx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162115"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162097",
+    "cveID": "CVE-2026-162097",
+    "slug": "cve-2026-162097",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "node-tar joins the 155-byte ustar prefix field onto the entry name only when the magic+version bytes exactly equal ustar\\0 + ASCII 00.",
+    "requiredAction": "Upgrade tar to version 8.0.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8282-h5g3-523j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162097"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162099",
+    "cveID": "CVE-2026-162099",
+    "slug": "cve-2026-162099",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "node-tar aborts only when a GNU long-name/long-link entry follows a PAX header (the direction fixed in commit e14c074). The symmetric order — a GNU L/K entry then a PAX x header for the same entry — is not guarded. node-tar prefers the PAX value (agreeing with GNU tar), but Python tarfile (3.13/3.14) prefers the GNU-long value, producing a clean entry-name and symlink-linkpath differential.",
+    "requiredAction": "Upgrade tar to version 8.0.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-844h-fxvq-x544"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162099"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162100",
+    "cveID": "CVE-2026-162100",
+    "slug": "cve-2026-162100",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "When a ustar header declares typeflag 0 (regular file) but has a name ending in /, node-tar reclassifies it to a Directory and then force-zeros its size, discarding the non-zero native ustar size field. The parser then interprets the bytes the header declared as its body as the NEXT header blocks, surfacing entries that both GNU tar and Python tarfile hide.",
+    "requiredAction": "Upgrade tar to version 8.0.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p4w4-63wp-74wq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162100"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162101",
+    "cveID": "CVE-2026-162101",
+    "slug": "cve-2026-162101",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "When a PAX extended header (x) is larger than maxMetaEntrySize (1 MiB by default), node-tar silently ignores it and continues. If that header carried a size record for the next entry, node-tar uses the ustar size field instead, so it frames the archive differently from GNU tar and Python tarfile.",
+    "requiredAction": "Upgrade tar to version 8.0.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162101"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162102",
+    "cveID": "CVE-2026-162102",
+    "slug": "cve-2026-162102",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "The README says that the parser reads archives in the same way as GNU tar and bsdtar, \"Thus an archive cannot show different entries to this package than to GNU tar or bsdtar\" (README.md, \"What extract() does\"). There is one exception in the code. When the parser refuses a header as TAR_ENTRY_INVALID (\"linkpath forbidden\" or \"linkpath required\"), it moves on by one 512-byte block.",
+    "requiredAction": "Upgrade tar to version 8.0.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162102"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2021-32790",
+    "cveID": "CVE-2021-32790",
+    "slug": "cve-2021-32790",
+    "vendor": "Composer",
+    "product": "woocommerce/woocommerce",
+    "name": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "This vulnerability impacts all WooCommerce sites running 3.3.0 or later of the WooCommerce plugin. Malicious actors (already) having admin access, or API keys to the WooCommerce site can exploit vulnerable endpoints of /wp-json/wc/v3/webhooks, /wp-json/wc/v2/webhooks and other webhook listing API.",
+    "requiredAction": "Upgrade woocommerce/woocommerce to version 3.3.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32790"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-9147",
     "cveID": "CVE-2026-9147",
     "slug": "cve-2026-9147",
@@ -798,357 +1499,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-161164",
-    "cveID": "CVE-2026-161164",
-    "slug": "cve-2026-161164",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "util.decode64() decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.",
-    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161164"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159118",
-    "cveID": "CVE-2026-159118",
-    "slug": "cve-2026-159118",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.",
-    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159119",
-    "cveID": "CVE-2026-159119",
-    "slug": "cve-2026-159119",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "If a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.",
-    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159119"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161183",
-    "cveID": "CVE-2026-161183",
-    "slug": "cve-2026-161183",
-    "vendor": "npm",
-    "product": "@tapflowio/relay",
-    "name": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A client that can reach the relay port can stop the relay process without signing in, ending every session on it.",
-    "requiredAction": "Upgrade @tapflowio/relay to version 0.27.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161183"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161175",
-    "cveID": "CVE-2026-161175",
-    "slug": "cve-2026-161175",
-    "vendor": "Pip",
-    "product": "python-arango-async",
-    "name": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-943",
-    "ransomware": false,
-    "description": "Fixed in python-arango-async 1.2.4. Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).",
-    "requiredAction": "Upgrade python-arango-async to version 1.2.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161175"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161173",
-    "cveID": "CVE-2026-161173",
-    "slug": "cve-2026-161173",
-    "vendor": "Composer",
-    "product": "mantisbt/mantisbt",
-    "name": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with !$t_user_can_update_own_bugnote, which always evaluates to false so the access denial condition never triggers. This is similar to CVE-2026-42070 (GHSA-pq86-j2c2-47f6).",
-    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161173"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161167",
-    "cveID": "CVE-2026-161167",
-    "slug": "cve-2026-161167",
-    "vendor": "Composer",
-    "product": "mantisbt/mantisbt",
-    "name": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.",
-    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161167"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161172",
-    "cveID": "CVE-2026-161172",
-    "slug": "cve-2026-161172",
-    "vendor": "Composer",
-    "product": "mantisbt/mantisbt",
-    "name": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "Because of incorrect access checks, when $g_allow_delete_own_attachments configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another project).",
-    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161172"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161168",
-    "cveID": "CVE-2026-161168",
-    "slug": "cve-2026-161168",
-    "vendor": "Composer",
-    "product": "mantisbt/mantisbt",
-    "name": "MantisBT: Custom-field write-access control bypass via group actions",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "The bulk group-action handler bug_actiongroup.php processes custom field update action (CUSTOM) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read access to, including those restricted to higher access levels. Loss of data integrity.",
-    "requiredAction": "Upgrade mantisbt/mantisbt to version 2.29.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5xh9-366r-7965"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161168"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161176",
-    "cveID": "CVE-2026-161176",
-    "slug": "cve-2026-161176",
-    "vendor": "npm",
-    "product": "tapflow",
-    "name": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.",
-    "requiredAction": "Upgrade tapflow to version 0.33.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161176"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161177",
-    "cveID": "CVE-2026-161177",
-    "slug": "cve-2026-161177",
-    "vendor": "npm",
-    "product": "@tapflowio/relay",
-    "name": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "Any signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creating an app or uploading a recording fail until the files are removed.",
-    "requiredAction": "Upgrade @tapflowio/relay to version 0.33.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161177"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159084",
-    "cveID": "CVE-2026-159084",
-    "slug": "cve-2026-159084",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.",
-    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159084"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159115",
-    "cveID": "CVE-2026-159115",
-    "slug": "cve-2026-159115",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Certificates can be changed without invalidating their signature through another encoding",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its serialNumber, while the signature still verified. Fixed in node-forge 1.5.0.",
-    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4f24-j528-49r3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159115"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-156442",
     "slug": "cve-2026-156442",
     "vendor": "Quantum",
@@ -1249,83 +1599,6 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
-    "cve": "CVE-2026-55560",
-    "cveID": "CVE-2026-55560",
-    "slug": "cve-2026-55560",
-    "vendor": "Pip",
-    "product": "wsgidav",
-    "name": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-    "dateAdded": "2026-12-23",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link.",
-    "requiredAction": "Upgrade wsgidav to version 4.3.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55560"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-f37j-mqhm-fvh9",
-    "cveID": "GHSA-f37j-mqhm-fvh9",
-    "slug": "ghsa-f37j-mqhm-fvh9",
-    "vendor": "npm",
-    "product": "@novu/application-generic",
-    "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-    "dateAdded": "2026-12-23",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the environment-scope guard that the integrations endpoints enforce.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-112148",
-    "cveID": "CVE-2026-112148",
-    "slug": "cve-2026-112148",
-    "vendor": "npm",
-    "product": "@line/liff",
-    "name": "line/liff: DOM-based cross-site scripting",
-    "dateAdded": "2026-12-23",
-    "dueDate": "",
-    "cvss": 5.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "LIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.",
-    "requiredAction": "Upgrade @line/liff to version 2.31.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112148"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-138442",
     "slug": "cve-2026-138442",
     "vendor": "ServiceNow",
@@ -1374,249 +1647,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "CVE-2026-59261",
-    "cveID": "CVE-2026-59261",
-    "slug": "cve-2026-59261",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw : Workspace dotenv files could override provider credentials",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-184",
-    "ransomware": false,
-    "description": "Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This advisory is scoped to the named feature and configuration.",
-    "requiredAction": "Upgrade openclaw to version 2026.5.28 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59261"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100597",
-    "cveID": "CVE-2026-100597",
-    "slug": "cve-2026-100597",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw : OpenShell filesystem mutations could race path validation",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.8,
-    "severity": "High",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "OpenShell filesystem mutations could race path validation. In affected versions, remove, mkdir, or rename could act on a different filesystem target after OpenClaw completed its sandbox path-safety check. This advisory is scoped to OpenShell local mirror mutations during a concurrent path change. It does not rely on an operator intentionally granting host filesystem access outside the sandbox.",
-    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100597"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100593",
-    "cveID": "CVE-2026-100593",
-    "slug": "cve-2026-100593",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw: Group activation changes could omit owner authorization",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "Group activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation. This advisory is scoped to persistent /activation policy changes.",
-    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100593"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100580",
-    "cveID": "CVE-2026-100580",
-    "slug": "cve-2026-100580",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw : Cron tool could accept mixed-case command payloads",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-178",
-    "ransomware": false,
-    "description": "Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job. This advisory is scoped to cron jobs created or edited through the model-facing cron tool. Direct CLI and authorized Gateway scheduling surfaces remain trusted operator controls.",
-    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100580"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100579",
-    "cveID": "CVE-2026-100579",
-    "slug": "cve-2026-100579",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw : message.action could trust spoofed requester provenance",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.6,
-    "severity": "High",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "message.action could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks. This advisory is scoped to Gateway authentication modes that honor caller identity and narrower operator scopes.",
-    "requiredAction": "Upgrade openclaw to version 2026.7.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100579"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100574",
-    "cveID": "CVE-2026-100574",
-    "slug": "cve-2026-100574",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "Trusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to 0.0.0.0 or :: could connect to a loopback service despite OpenClaw's SSRF destination checks. This advisory is scoped to fetches that use the trusted-host DNS recheck.",
-    "requiredAction": "Upgrade openclaw to version 2026.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100574"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-100570",
-    "cveID": "CVE-2026-100570",
-    "slug": "cve-2026-100570",
-    "vendor": "npm",
-    "product": "openclaw",
-    "name": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.8,
-    "severity": "High",
-    "cwe": "CWE-88",
-    "ransomware": false,
-    "description": "Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace .env could set CLOUDSDK_PYTHON_ARGS. Gmail setup inherited that value when starting gcloud, whose launcher passed it as arguments to Python. This advisory is scoped to operators who started OpenClaw in attacker-controlled workspace content and then invoked the Gmail setup flow.",
-    "requiredAction": "Upgrade openclaw to version 2026.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100570"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-150361",
-    "cveID": "CVE-2026-150361",
-    "slug": "cve-2026-150361",
-    "vendor": "Pip",
-    "product": "zeep",
-    "name": "zeep: XML Signature Wrapping in WS-Security signature verification",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "zeep's WS-Security signature verification (zeep.wsse.signature.Signature, MemorySignature, BinarySignature and verify_envelope()) is vulnerable to XML Signature Wrapping (XSW). Verification checked that the signature was cryptographically valid for the elements it referenced, but not that those elements were the ones the application processes.",
-    "requiredAction": "Upgrade zeep to version 5.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150361"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145164",
-    "cveID": "CVE-2026-145164",
-    "slug": "cve-2026-145164",
-    "vendor": "npm",
-    "product": "domutils",
-    "name": "domutils: Nested feed items multiply media objects in getFeed()",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "Applications that read RSS or Atom feeds from untrusted input with domutils' getFeed(), including through htmlparser2's parseFeed(), are affected. getFeed() collected item and entry elements at any depth, and the media elements at any depth below each of them.",
-    "requiredAction": "Upgrade domutils to version 4.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-152070",

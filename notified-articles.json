@@ -10884,5 +10884,9 @@
   "https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/",
   "https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
-  "https://wakewill.blog/movable-type-cve-2026-139968-perl-code-injection-kev/"
+  "https://wakewill.blog/movable-type-cve-2026-139968-perl-code-injection-kev/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+  "https://www.cybernewsai.com/blog/bytedance-ui-tars-cve-2026-81735-mcp-npm-unpatched"
 ]
