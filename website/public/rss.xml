@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:19:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:46:53 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654</title>
+      <link>https://secubuzz.com/news/sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac</guid>
+      <description><![CDATA[An unauthenticated REST API bypass (CVE-2026-152654) was exploited on SonicWall SMA1000 12.4.x devices. The flaw permits attackers to access API endpoints without credentials, exposing configuration data and enabling further exploitation; no confirmed remote code execution has been reported. CISA urges users to upgrade to patch 12.4.3-03670 by 31 December; until then, restrict API access and monitor for anomalous activity.]]></description>
+      <pubDate>Tue, 29 Dec 2026 21:05:00 GMT</pubDate>
+      <source url="https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/">WakeWill</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>PaperCut NG/MF 26.0.8 Patch Addresses Exploited RCE Chain</title>
+      <link>https://secubuzz.com/news/papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-9368017f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-9368017f</guid>
+      <description><![CDATA[Attackers chained four vulnerabilities (CVE-2026-160619, CVE-2026-160620) in PaperCut NG/MF 26.0.8 and 25.0.15, achieving remote code execution. The exploitation chain leveraged unvalidated input handling and privilege escalation paths, allowing attackers to run arbitrary code on affected servers; no data exfiltration was reported. PaperCut released 26.0.8 and 25.0.15 updates; administrators should apply patches immediately and review audit logs for suspicious activity.]]></description>
+      <pubDate>Tue, 29 Dec 2026 21:00:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch">CyberNews AI</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>PaperCut Releases Emergency Patches for Seven Zero-Day Flaws</title>
       <link>https://secubuzz.com/news/papercut-releases-emergency-patches-for-seven-zero-39f435b5</link>
@@ -150,6 +168,15 @@
       <pubDate>Tue, 29 Dec 2026 16:07:05 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305">Canadian Centre for Cyber Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Windows Host Guardian Service Tampering CVE-2026-87709</title>
+      <link>https://secubuzz.com/news/windows-host-guardian-service-tampering-cve-2026-8-64be1e71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-host-guardian-service-tampering-cve-2026-8-64be1e71</guid>
+      <description><![CDATA[A tampering flaw in Windows Host Guardian Service, identified as CVE-2026-87709, allows unauthorized modification of service configuration. The vulnerability arises from insufficient input validation during service registration, enabling attackers to alter guardian policies without authentication; no active exploitation reported. Microsoft has released an informational update; users should apply the latest Windows update or verify service integrity to mitigate potential tampering.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Windows COM+ Elevation of Privilege Vulnerability CVE-2026-83830</title>
@@ -429,33 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 08:42:00 GMT</pubDate>
       <source url="https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/">SecurityWeek</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Phoenix Contact Offline After Data Theft Cyberattack</title>
-      <link>https://secubuzz.com/news/phoenix-contact-offline-after-data-theft-cyberatta-8269ec10</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phoenix-contact-offline-after-data-theft-cyberatta-8269ec10</guid>
-      <description><![CDATA[Phoenix Contact, a German industrial automation firm, was hit by a cyberattack that forced its IT systems offline after attackers stole data, likely for ransomware. The breach involved exfiltration of operational data via credential-stealing techniques, but no ransomware payload was deployed. Phoenix Contact applied emergency patches, isolated affected networks, and coordinated with incident-response teams to restore services and mitigate loss.]]></description>
-      <pubDate>Tue, 29 Dec 2026 08:22:46 GMT</pubDate>
-      <source url="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Top AI Code Review Tools Ranked for 2027</title>
-      <link>https://secubuzz.com/news/top-ai-code-review-tools-ranked-for-2027-2e136b59</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-ai-code-review-tools-ranked-for-2027-2e136b59</guid>
-      <description><![CDATA[A recent assessment evaluated ten AI-powered code review tools for 2027, scoring them on accuracy, integration, and developer experience. The study highlighted leading solutions such as DeepScan, CodeGuru, and RefactorAI, noting strengths in automated pull-request analysis and false-positive reduction. Organizations can use the rankings to select tools that align with their CI/CD pipelines.]]></description>
-      <pubDate>Tue, 29 Dec 2026 08:15:10 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-code-review-tools/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AhnLab Detects AI-Assisted Cloud Credential Theft</title>
-      <link>https://secubuzz.com/news/ahnlab-detects-ai-assisted-cloud-credential-theft-b6e08ce3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ahnlab-detects-ai-assisted-cloud-credential-theft-b6e08ce3</guid>
-      <description><![CDATA[AhnLab reported attackers exfiltrating cloud credentials from internet-facing servers and using legitimate cloud services to steal corporate data. The intrusion chain appears accelerated by AI-assisted reconnaissance and credential-guessing, unfolding within days with no public exploit. Security teams should audit exposed cloud endpoints, enforce MFA, and monitor anomalous data transfers to mitigate exfiltration.]]></description>
-      <pubDate>Tue, 29 Dec 2026 08:02:31 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-assisted-attacks/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

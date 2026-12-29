@@ -11,6 +11,49 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac",
+    "title": "SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654",
+    "summary": "An unauthenticated REST API bypass (CVE-2026-152654) was exploited on SonicWall SMA1000 12.4.x devices. The flaw permits attackers to access API endpoints without credentials, exposing configuration data and enabling further exploitation; no confirmed remote code execution has been reported. CISA urges users to upgrade to patch 12.4.3-03670 by 31 December; until then, restrict API access and monitor for anomalous activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/",
+    "publishedAt": "2026-12-29T21:05:00.000Z",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1",
+      "article-5f447cac",
+      "5f447cac",
+      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-51bafa",
+      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-152654"
+    ]
+  },
+  {
+    "slug": "papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-9368017f",
+    "title": "PaperCut NG/MF 26.0.8 Patch Addresses Exploited RCE Chain",
+    "summary": "Attackers chained four vulnerabilities (CVE-2026-160619, CVE-2026-160620) in PaperCut NG/MF 26.0.8 and 25.0.15, achieving remote code execution. The exploitation chain leveraged unvalidated input handling and privilege escalation paths, allowing attackers to run arbitrary code on affected servers; no data exfiltration was reported. PaperCut released 26.0.8 and 25.0.15 updates; administrators should apply patches immediately and review audit logs for suspicious activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch",
+    "publishedAt": "2026-12-29T21:00:00.000Z",
+    "cves": [
+      "CVE-2026-160619",
+      "CVE-2026-160620"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-ng-mf-26-0-8-patch-addresses-exploited-rc",
+      "article-9368017f",
+      "9368017f",
+      "papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-5ce2a0",
+      "papercut-ng-mf-26-0-8-patch-addresses-exploited-rce-chain"
+    ]
+  },
+  {
     "slug": "papercut-releases-emergency-patches-for-seven-zero-39f435b5",
     "title": "PaperCut Releases Emergency Patches for Seven Zero-Day Flaws",
     "summary": "PaperCut released emergency updates for its NG and MF print software after finding seven critical flaws exploited in attacks on internet-exposed servers. The flaws involve unvalidated input handling and improper authentication, allowing remote attackers to execute arbitrary code with system privileges. PaperCut recommends immediate patching and temporary disabling of exposed services until updates are applied.",
@@ -320,6 +363,27 @@ export const news: NewsBrief[] = [
       "article-ff2067a6",
       "ff2067a6",
       "papercut-security-advisory-av26-1305-743f79"
+    ]
+  },
+  {
+    "slug": "windows-host-guardian-service-tampering-cve-2026-8-64be1e71",
+    "title": "Windows Host Guardian Service Tampering CVE-2026-87709",
+    "summary": "A tampering flaw in Windows Host Guardian Service, identified as CVE-2026-87709, allows unauthorized modification of service configuration. The vulnerability arises from insufficient input validation during service registration, enabling attackers to alter guardian policies without authentication; no active exploitation reported. Microsoft has released an informational update; users should apply the latest Windows update or verify service integrity to mitigate potential tampering.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-87709"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-host-guardian-service-tampering-cve-2026-8",
+      "article-64be1e71",
+      "64be1e71",
+      "windows-host-guardian-service-tampering-cve-2026-8-743f11",
+      "windows-host-guardian-service-tampering-cve-2026-87709"
     ]
   },
   {
@@ -1454,25 +1518,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1",
-    "title": "CISA Adds Three Exploited Vulnerabilities to KEV",
-    "summary": "CISA incorporated three actively exploited vulnerabilities-Movable Type CVE-2026-139968, SonicWall SMA 1000 CVE-2026-152654, and Rocket TE Web CVE-2026-155261-into its KEV list. Each flaw enables remote code execution or privilege escalation via crafted inputs, and all have public proof-of-concept exploits, raising the risk for affected systems. Administrators should apply vendor patches immediately and monitor for any related intrusion activity.",
+    "slug": "movable-type-cms-vulnerability-cve-2026-139968-exp-f240cbbb",
+    "title": "Movable Type CMS Vulnerability CVE-2026-139968 Exploited, Added to CISA KEV",
+    "summary": "A critical code injection flaw, CVE-2026-139968, in Movable Type CMS was exploited by attackers, allowing arbitrary Perl code execution without authentication. The flaw permits attackers to run shell commands via crafted 'file' input, enabling full system compromise and data exfiltration. Administrators should immediately upgrade to the latest patches (9.3.3, 9.0.13, 8.8.9, or Premium 2.21) and verify system integrity to prevent tampering.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "CyberNews AI",
     "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-sonicwall-sma-rocket-te",
     "publishedAt": "2026-12-28T18:10:00.000Z",
     "cves": [
-      "CVE-2026-139968",
-      "CVE-2026-152654",
-      "CVE-2026-155261"
+      "CVE-2026-139968"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/movable-type-cve-2026-139968-perl-code-injection-kev/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-three-exploited-vulnerabilities-to-kev",
-      "article-e4a1c6b1",
-      "e4a1c6b1",
-      "cisa-adds-three-exploited-vulnerabilities-to-kev-64297e"
+      "movable-type-cms-vulnerability-cve-2026-139968-exp",
+      "article-f240cbbb",
+      "f240cbbb",
+      "movable-type-cms-vulnerability-cve-2026-139968-exp-64297e",
+      "movable-type-cms-vulnerability-cve-2026-139968-exploited-add"
     ]
   },
   {
@@ -9643,62 +9711,6 @@ export const news: NewsBrief[] = [
       "fb238a79",
       "attack-disrupts-advancedmd-platform-for-65-000-pra-2320c8",
       "attack-disrupts-advancedmd-platform-for-65-000-practitioners"
-    ]
-  },
-  {
-    "slug": "archetyp-founder-sentenced-to-nine-years-14f48a50",
-    "title": "Archetyp Founder Sentenced to Nine Years",
-    "summary": "The founder of Archetyp Market, the largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in a German court. The court cited the founder's role in facilitating illicit drug sales and money laundering through the platform. The ruling underscores ongoing law enforcement efforts to dismantle darknet marketplaces, with no direct impact on cybersecurity infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-    "publishedAt": "2026-12-22T12:17:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "archetyp-founder-sentenced-to-nine-years",
-      "article-14f48a50",
-      "14f48a50",
-      "archetyp-founder-sentenced-to-nine-years-655af8"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-low-impact-amq-broker-7-14-2-upda-3b4133a7",
-    "title": "Red Hat Releases Low-Impact AMQ Broker 7.14.2 Update",
-    "summary": "Red Hat released a low-impact update for AMQ Broker 7.14.2 container images on OpenShift. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, but the overall impact is rated low. Customers should pull the new container images and update the operator; no additional mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121462",
-    "publishedAt": "2026-12-22T12:13:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-low-impact-amq-broker-7-14-2-upda",
-      "article-3b4133a7",
-      "3b4133a7",
-      "red-hat-releases-low-impact-amq-broker-7-14-2-upda-2efd20",
-      "red-hat-releases-low-impact-amq-broker-7-14-2-update"
-    ]
-  },
-  {
-    "slug": "anthropic-openai-release-ai-models-with-enhanced-c-721d1202",
-    "title": "Anthropic, OpenAI Release AI Models with Enhanced Cyber Capabilities",
-    "summary": "Anthropic and OpenAI unveiled new AI models, Claude Opus 5.6 and Sonnet 5.6, that claim improved offensive cybersecurity capabilities. The models build on previous versions, offering advanced threat detection and mitigation features, and were announced shortly after Google’s Gemini Titanium release. Security teams should evaluate the models’ capabilities for defensive tooling, noting that no vulnerabilities or exploitation claims were reported.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-    "publishedAt": "2026-12-22T12:01:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-openai-release-ai-models-with-enhanced-c",
-      "article-721d1202",
-      "721d1202",
-      "anthropic-openai-release-ai-models-with-enhanced-c-6a2e67",
-      "anthropic-openai-release-ai-models-with-enhanced-cyber-capab"
     ]
   }
 ];

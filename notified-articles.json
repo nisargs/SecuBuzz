@@ -10880,5 +10880,9 @@
   "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
   "https://therecord.media/playstation-privacy-policy-ai",
   "https://arcticwolf.com/resources/blog-uk/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you-2/",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+  "https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/",
+  "https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+  "https://wakewill.blog/movable-type-cve-2026-139968-perl-code-injection-kev/"
 ]
