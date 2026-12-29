@@ -2,6 +2,60 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-161194",
+    "cveID": "CVE-2026-161194",
+    "slug": "cve-2026-161194",
+    "vendor": "npm",
+    "product": "@cubejs-backend/prestodb-driver",
+    "name": "Cube: SQL Injection in database drivers via a specially crafted request",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to access, including data belonging to other tenants.",
+    "requiredAction": "Upgrade @cubejs-backend/prestodb-driver to version 1.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161194"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-73246",
+    "cveID": "CVE-2026-73246",
+    "slug": "cve-2026-73246",
+    "vendor": "Java (Maven)",
+    "product": "io.kestra:kestra",
+    "name": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated GET /worker. This remains unauthenticated when Kestra OSS Basic Auth (kestra.server.basic-auth) is enabled and correctly protects the main API on port 8080.",
+    "requiredAction": "Upgrade io.kestra:kestra to version 2.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73246"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-152654",
     "slug": "cve-2026-152654",
     "vendor": "SonicWall",
@@ -1487,60 +1541,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63484"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63468",
-    "cveID": "CVE-2026-63468",
-    "slug": "cve-2026-63468",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-entitlements",
-    "name": "OpenAM has remote code execution via XACML policy import",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-470",
-    "ransomware": false,
-    "description": "The XACML policy import endpoint (/xacml/policies) instantiates arbitrary classes from attacker-controlled XACML XML. XACMLPrivilegeUtils.createDefaultObject() calls Class.forName(className).newInstance(), where className is taken from the DataType attribute of <AttributeValue> elements in the imported policy, with no allowlist.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-entitlements to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63467",
-    "cveID": "CVE-2026-63467",
-    "slug": "cve-2026-63467",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-oauth2",
-    "name": "OpenAM has SSRF in OIDC dynamic client registration",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 4.8,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "The OpenID Connect dynamic client registration endpoint (POST /oauth2/connect/register) fetches the client-supplied sector_identifier_uri without validating the URL's scheme, host, or address. This lets an attacker make the server issue an HTTP GET to an arbitrary URL — a server-side request forgery (SSRF).",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-oauth2 to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7c7p-4mff-c9vg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63467"
       }
     ],
     "source": "GITHUB"
