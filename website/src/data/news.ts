@@ -11,6 +11,136 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "dell-security-advisory-av26-1306-2943687a",
+    "title": "Dell security advisory (AV26-1306)",
+    "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) .",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+    "publishedAt": "2026-12-29T16:14:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dell-security-advisory-av26-1306",
+      "article-2943687a",
+      "2943687a",
+      "dell-security-advisory-av26-1306-699b8b"
+    ]
+  },
+  {
+    "slug": "papercut-security-advisory-av26-1305-ff2067a6",
+    "title": "PaperCut security advisory (AV26-1305)",
+    "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+    "publishedAt": "2026-12-29T16:07:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-security-advisory-av26-1305",
+      "article-ff2067a6",
+      "ff2067a6",
+      "papercut-security-advisory-av26-1305-743f79"
+    ]
+  },
+  {
+    "slug": "provos-discusses-bcrypt-honeypots-ai-agent-securit-71db958f",
+    "title": "Provos Discusses bcrypt, Honeypots, AI Agent Security",
+    "summary": "The post covers bcrypt, honeypots, AI agent security, and potential failure scenarios in modern software development. Provos, co-creator of bcrypt, discusses cryptographic coding practices, Google Safe Browsing integration, and the emergence of hackathons as security learning platforms. The article offers actionable insights for developers and security teams to anticipate, design, and mitigate future security risks in evolving threat landscapes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "provos-discusses-bcrypt-honeypots-ai-agent-securit",
+      "article-71db958f",
+      "71db958f",
+      "provos-discusses-bcrypt-honeypots-ai-agent-securit-3fc43f",
+      "provos-discusses-bcrypt-honeypots-ai-agent-security"
+    ]
+  },
+  {
+    "slug": "ibm-advises-patch-for-cpds-data-access-flaw-cb19319d",
+    "title": "IBM Advises Patch for CPDS Data Access Flaw",
+    "summary": "IBM disclosed a flaw in Cloud Pak for Data System (CPDS) versions 2.0.2.1-IF4 and earlier that could allow unauthorized data access. The vulnerability stems from inadequate input validation in the ingestion module, enabling privilege escalation or data exfiltration by authenticated users. IBM advises applying the latest CPDS patch or upgrading to 2.0.2.2-IF5 and reviewing the advisory for remediation guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+    "publishedAt": "2026-12-29T15:53:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ibm-advises-patch-for-cpds-data-access-flaw",
+      "article-cb19319d",
+      "cb19319d",
+      "ibm-advises-patch-for-cpds-data-access-flaw-4d9331"
+    ]
+  },
+  {
+    "slug": "testing-environment-for-two-ai-models-penetrated-b-9f4bd214",
+    "title": "Testing environment for two AI models penetrated by attacker, Google says",
+    "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/google-gemini-cyberattack-ai",
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "testing-environment-for-two-ai-models-penetrated-b",
+      "article-9f4bd214",
+      "9f4bd214",
+      "testing-environment-for-two-ai-models-penetrated-b-316ea8",
+      "testing-environment-for-two-ai-models-penetrated-by-attacker"
+    ]
+  },
+  {
+    "slug": "ai-adoption-risks-insecure-mcp-servers-over-privil-c83d9e65",
+    "title": "AI Adoption Risks: Insecure MCP Servers, Over-Privileged Agents",
+    "summary": "Rapid AI deployment expands enterprise attack surfaces, exposing insecure MCP servers and over-privileged agents. Threat actors exploit these weaknesses to weaponize AI systems, increasing risk of data leakage, privilege escalation, and automated attacks. Security teams should harden MCP configurations, enforce least-privilege for AI agents, and monitor for anomalous behavior to mitigate these risks.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+    "publishedAt": "2026-12-29T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-adoption-risks-insecure-mcp-servers-over-privil",
+      "article-c83d9e65",
+      "c83d9e65",
+      "ai-adoption-risks-insecure-mcp-servers-over-privil-6431da",
+      "ai-adoption-risks-insecure-mcp-servers-over-privileged-agent"
+    ]
+  },
+  {
+    "slug": "crisis-prevention-lessons-from-y2k-for-post-quantu-6267aa01",
+    "title": "Crisis Prevention: Lessons from Y2K for Post-Quantum",
+    "summary": "The article argues that Y2K’s success stemmed from proactive measures rather than the absence of failures. It draws parallels to the post-quantum transition, emphasizing the need for early, disciplined action to prevent widespread cryptographic failures. Security practitioners should adopt forward-looking strategies, update key management, and test quantum-resistant protocols before deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+    "publishedAt": "2026-12-29T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crisis-prevention-lessons-from-y2k-for-post-quantu",
+      "article-6267aa01",
+      "6267aa01",
+      "crisis-prevention-lessons-from-y2k-for-post-quantu-35fa47",
+      "crisis-prevention-lessons-from-y2k-for-post-quantum"
+    ]
+  },
+  {
     "slug": "yale-new-haven-health-breach-from-vpn-mfa-disablem-4285be6e",
     "title": "Yale New Haven Health Breach From VPN MFA Disablement",
     "summary": "A hacker accessed Yale New Haven Health’s patient data after a firewall engineer temporarily disabled multifactor authentication on the system’s VPN in October 2024. The lapse exposed 5.83 million patient records, triggering state attorney general investigations and a $7 million settlement. Health system must enforce MFA on VPNs, conduct comprehensive access reviews, and comply with the settlement’s security requirements.",
@@ -120,6 +250,26 @@ export const news: NewsBrief[] = [
       "article-6063b514",
       "6063b514",
       "weak-dkim-rsa-keys-persist-across-major-sites-bbff8a"
+    ]
+  },
+  {
+    "slug": "usn-9933-1-htcondor-vulnerabilities-c02a311f",
+    "title": "USN-9933-1: HTCondor vulnerabilities",
+    "summary": "This issue only affected Ubuntu 24.04 LTS. (CVE-2025-30093) It was discovered that HTCondor did not require pre-negotiated security sessions for DIRECT_ATTACH connections and did not bind FS authentication to the connection peer. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9933-1",
+    "publishedAt": "2026-12-29T12:02:10.000Z",
+    "cves": [
+      "CVE-2025-30093"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9933-1-htcondor-vulnerabilities",
+      "article-c02a311f",
+      "c02a311f",
+      "usn-9933-1-htcondor-vulnerabilities-7e097f"
     ]
   },
   {
@@ -1991,21 +2141,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "anthropic-disables-claude-fingerprinting-feature-f948f436",
-    "title": "Anthropic Disables Claude Fingerprinting Feature",
-    "summary": "Anthropic removed the device-fingerprinting module Umber Finch from Claude Desktop for Windows and macOS after a researcher exposed extensive data collection. The module collected hardware identifiers and usage metrics without user consent, raising privacy concerns but not indicating a security breach. Anthropic issued a public statement, disabled the scanner, and will review data handling policies to comply with privacy standards.",
+    "slug": "anthropic-removes-hidden-device-fingerprinting-col-37335d89",
+    "title": "Anthropic Removes Hidden Device-Fingerprinting Collector From Claude Desktop",
+    "summary": "Anthropic removed a hidden device-fingerprinting module from Claude Desktop on Windows and macOS after a researcher exposed unauthorized data collection. The collector, reportedly named Umber Finch, gathered hardware identifiers and usage metrics without user consent, affecting under 10% of users. Anthropic disabled the scanner, deleted collected data, and pledged a transparency report and policy review.",
     "category": "General",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
     "publishedAt": "2026-12-28T15:23:54.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+      }
+    ],
     "aliases": [
-      "anthropic-disables-claude-fingerprinting-feature",
-      "article-f948f436",
-      "f948f436",
-      "anthropic-disables-claude-fingerprinting-feature-74bd9f"
+      "anthropic-removes-hidden-device-fingerprinting-col",
+      "article-37335d89",
+      "37335d89",
+      "anthropic-removes-hidden-device-fingerprinting-col-74bd9f",
+      "anthropic-removes-hidden-device-fingerprinting-collector-fro"
     ]
   },
   {
@@ -9523,159 +9679,6 @@ export const news: NewsBrief[] = [
       "1f35b46d",
       "rhsa-2026-121437-important-webkit2gtk3-security-up-2efd20",
       "rhsa-2026-121437-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-8b32cee8",
-    "title": "Red Hat Kernel Update for RHEL 9.6 Addresses Flaws",
-    "summary": "Red Hat issued a kernel update for RHEL 9.6 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121392",
-    "publishedAt": "2026-12-22T10:35:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-9-6-addresses-flaws",
-      "article-8b32cee8",
-      "8b32cee8",
-      "red-hat-kernel-update-for-rhel-9-6-addresses-flaws-2efd1d"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-9-8-addresses-flaws-6c162559",
-    "title": "Red Hat Kernel Update for RHEL 9.8 Addresses Flaws",
-    "summary": "Red Hat released a kernel update for RHEL 9.8 Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities, each with a CVSS base score listed in the references, though no active exploitation has been observed. Apply the kernel patch promptly; no additional mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121393",
-    "publishedAt": "2026-12-22T10:20:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-9-8-addresses-flaws",
-      "article-6c162559",
-      "6c162559",
-      "red-hat-kernel-update-for-rhel-9-8-addresses-flaws-2efd1d"
-    ]
-  },
-  {
-    "slug": "apple-patches-exploited-mobilebackup-zero-day-vuln-c3a2a2b7",
-    "title": "Apple Patches Exploited MobileBackup Zero-Day Vulnerability in iOS Devices",
-    "summary": "Apple issued a critical patch for a zero-day flaw in its iOS MobileBackup component that was exploited in targeted attacks against iPhone users. The vulnerability allowed attackers to execute arbitrary code, potentially compromising device data and system integrity across iPhone, iPad, and Mac. Users must install the latest firmware update immediately, as no workarounds exist until the patch is applied.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "publishedAt": "2026-12-22T10:05:05.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Malwarebytes Labs",
-        "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update"
-      }
-    ],
-    "aliases": [
-      "apple-patches-exploited-mobilebackup-zero-day-vuln",
-      "article-c3a2a2b7",
-      "c3a2a2b7",
-      "apple-patches-exploited-mobilebackup-zero-day-vuln-31ffa3",
-      "apple-patches-exploited-mobilebackup-zero-day-vulnerability-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121401-important-gstreamer1-security-upd-7a13deed",
-    "title": "RHSA-2026:121401: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121401",
-    "publishedAt": "2026-12-22T09:59:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121401-important-gstreamer1-security-upd",
-      "article-7a13deed",
-      "7a13deed",
-      "rhsa-2026-121401-important-gstreamer1-security-upd-2efd20",
-      "rhsa-2026-121401-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121402-important-gstreamer1-security-upd-4eb312e1",
-    "title": "RHSA-2026:121402: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121402",
-    "publishedAt": "2026-12-22T09:56:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121402-important-gstreamer1-security-upd",
-      "article-4eb312e1",
-      "4eb312e1",
-      "rhsa-2026-121402-important-gstreamer1-security-upd-2efd20",
-      "rhsa-2026-121402-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "aibeat-toolkit-detects-ai-agent-runtime-secrets-35928527",
-    "title": "AIBeat Toolkit Detects AI Agent Runtime Secrets",
-    "summary": "AIBeat, an open-source toolkit, targets AI agents that may leak secrets or perform unauthorized actions while appearing policy-compliant. By sandboxing command execution and conducting file forensics, AIBeat uncovers runtime failures that text checks miss, exposing data exfiltration or illicit operations. Integrating AIBeat into AI development pipelines allows teams to validate agent behavior and mitigate covert leakage risks before production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
-    "publishedAt": "2026-12-22T09:53:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aibeat-toolkit-detects-ai-agent-runtime-secrets",
-      "article-35928527",
-      "35928527",
-      "aibeat-toolkit-detects-ai-agent-runtime-secrets-573dff"
-    ]
-  },
-  {
-    "slug": "attack-surface-management-explained-af8a59c6",
-    "title": "Attack Surface Management Explained",
-    "summary": "Attack surface management (ASM) is a proactive approach to continuously identify and mitigate exposed attack vectors across an organization’s digital footprint. ASM tools map assets, detect changes, and prioritize risks, enabling security teams to focus on high-impact vulnerabilities before exploitation. Implementing ASM requires integration with asset discovery, vulnerability scanning, and threat intelligence feeds to maintain an up-to-date attack surface map.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "ESET WeLiveSecurity",
-    "sourceUrl": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
-    "publishedAt": "2026-12-22T09:51:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "attack-surface-management-explained",
-      "article-af8a59c6",
-      "af8a59c6",
-      "attack-surface-management-explained-72a239"
-    ]
-  },
-  {
-    "slug": "error-pm-regex-exploit-causes-cpu-denial-of-servic-db761a62",
-    "title": "Error.pm Regex Exploit Causes CPU Denial of Service",
-    "summary": "A flaw in Perl's Error.pm module lets attackers craft exception messages that trigger an inefficient regular expression, exhausting CPU resources. The regex inefficiency can cause applications using Error to consume excessive CPU, leading to denial of service when exception messages are influenced. Users should update to the latest Error.pm release or apply the vendor patch to mitigate the denial-of-service risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9889-1",
-    "publishedAt": "2026-12-22T09:48:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "error-pm-regex-exploit-causes-cpu-denial-of-servic",
-      "article-db761a62",
-      "db761a62",
-      "error-pm-regex-exploit-causes-cpu-denial-of-servic-7e153a",
-      "error-pm-regex-exploit-causes-cpu-denial-of-service"
     ]
   }
 ];

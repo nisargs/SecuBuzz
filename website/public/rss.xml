@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:46:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dell security advisory (AV26-1306)</title>
+      <link>https://secubuzz.com/news/dell-security-advisory-av26-1306-2943687a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dell-security-advisory-av26-1306-2943687a</guid>
+      <description><![CDATA[Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) .]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:14:00 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>PaperCut security advisory (AV26-1305)</title>
+      <link>https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</guid>
+      <description><![CDATA[Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:07:05 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Provos Discusses bcrypt, Honeypots, AI Agent Security</title>
+      <link>https://secubuzz.com/news/provos-discusses-bcrypt-honeypots-ai-agent-securit-71db958f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/provos-discusses-bcrypt-honeypots-ai-agent-securit-71db958f</guid>
+      <description><![CDATA[The post covers bcrypt, honeypots, AI agent security, and potential failure scenarios in modern software development. Provos, co-creator of bcrypt, discusses cryptographic coding practices, Google Safe Browsing integration, and the emergence of hackathons as security learning platforms. The article offers actionable insights for developers and security teams to anticipate, design, and mitigate future security risks in evolving threat landscapes.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>IBM Advises Patch for CPDS Data Access Flaw</title>
+      <link>https://secubuzz.com/news/ibm-advises-patch-for-cpds-data-access-flaw-cb19319d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ibm-advises-patch-for-cpds-data-access-flaw-cb19319d</guid>
+      <description><![CDATA[IBM disclosed a flaw in Cloud Pak for Data System (CPDS) versions 2.0.2.1-IF4 and earlier that could allow unauthorized data access. The vulnerability stems from inadequate input validation in the ingestion module, enabling privilege escalation or data exfiltration by authenticated users. IBM advises applying the latest CPDS patch or upgrading to 2.0.2.2-IF5 and reviewing the advisory for remediation guidance.]]></description>
+      <pubDate>Tue, 29 Dec 2026 15:53:08 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Testing environment for two AI models penetrated by attacker, Google says</title>
+      <link>https://secubuzz.com/news/testing-environment-for-two-ai-models-penetrated-b-9f4bd214</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/testing-environment-for-two-ai-models-penetrated-b-9f4bd214</guid>
+      <description><![CDATA[A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.]]></description>
+      <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
+      <source url="https://therecord.media/google-gemini-cyberattack-ai">The Record</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Adoption Risks: Insecure MCP Servers, Over-Privileged Agents</title>
+      <link>https://secubuzz.com/news/ai-adoption-risks-insecure-mcp-servers-over-privil-c83d9e65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-adoption-risks-insecure-mcp-servers-over-privil-c83d9e65</guid>
+      <description><![CDATA[Rapid AI deployment expands enterprise attack surfaces, exposing insecure MCP servers and over-privileged agents. Threat actors exploit these weaknesses to weaponize AI systems, increasing risk of data leakage, privilege escalation, and automated attacks. Security teams should harden MCP configurations, enforce least-privilege for AI agents, and monitor for anomalous behavior to mitigate these risks.]]></description>
+      <pubDate>Tue, 29 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Crisis Prevention: Lessons from Y2K for Post-Quantum</title>
+      <link>https://secubuzz.com/news/crisis-prevention-lessons-from-y2k-for-post-quantu-6267aa01</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crisis-prevention-lessons-from-y2k-for-post-quantu-6267aa01</guid>
+      <description><![CDATA[The article argues that Y2K’s success stemmed from proactive measures rather than the absence of failures. It draws parallels to the post-quantum transition, emphasizing the need for early, disciplined action to prevent widespread cryptographic failures. Security practitioners should adopt forward-looking strategies, update key management, and test quantum-resistant protocols before deployment.]]></description>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Yale New Haven Health Breach From VPN MFA Disablement</title>
       <link>https://secubuzz.com/news/yale-new-haven-health-breach-from-vpn-mfa-disablem-4285be6e</link>
@@ -60,6 +123,15 @@
       <pubDate>Tue, 29 Dec 2026 12:04:28 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html">Schneier on Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9933-1: HTCondor vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9933-1-htcondor-vulnerabilities-c02a311f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9933-1-htcondor-vulnerabilities-c02a311f</guid>
+      <description><![CDATA[This issue only affected Ubuntu 24.04 LTS. (CVE-2025-30093) It was discovered that HTCondor did not require pre-negotiated security sessions for DIRECT_ATTACH connections and did not bind FS authentication to the connection peer. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS.]]></description>
+      <pubDate>Tue, 29 Dec 2026 12:02:10 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9933-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Protect Accounts After Phone Loss</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[A cyberattack disrupted access to hundreds of Springer Nature journals, which host over 13 percent of global scientific papers. Springer Nature reported no evidence of research record compromise, suggesting the attack targeted web services rather than data exfiltration. The incident highlights the importance of robust web application defenses; organizations should review access controls and monitor for similar disruptions.]]></description>
       <pubDate>Mon, 28 Dec 2026 18:59:00 GMT</pubDate>
       <source url="https://therecord.media/cyberattack-disrupts-access-to-science-journals">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISA Adds Three Exploited Vulnerabilities to KEV</title>
-      <link>https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1</guid>
-      <description><![CDATA[CISA incorporated three actively exploited vulnerabilities-Movable Type CVE-2026-139968, SonicWall SMA 1000 CVE-2026-152654, and Rocket TE Web CVE-2026-155261-into its KEV list. Each flaw enables remote code execution or privilege escalation via crafted inputs, and all have public proof-of-concept exploits, raising the risk for affected systems. Administrators should apply vendor patches immediately and monitor for any related intrusion activity.]]></description>
-      <pubDate>Mon, 28 Dec 2026 18:10:00 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-sonicwall-sma-rocket-te">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Phishing Attack Targets Hamburg Hacker Conference Attendees</title>
-      <link>https://secubuzz.com/news/phishing-attack-targets-hamburg-hacker-conference-c7d0c7fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phishing-attack-targets-hamburg-hacker-conference-c7d0c7fb</guid>
-      <description><![CDATA[A phishing campaign sent fraudulent emails in German and English to attendees of the 40th Chaos Communication Congress in Hamburg, claiming a security threat. The emails aimed to trick recipients into clicking malicious links or providing credentials, potentially compromising conference participants' accounts. Security teams should verify email authenticity, educate attendees, and enforce multi-factor authentication to mitigate phishing risks.]]></description>
-      <pubDate>Mon, 28 Dec 2026 17:15:00 GMT</pubDate>
-      <source url="https://therecord.media/cyberattack-targets-hamburg-hacker-conference">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>2027 Data Breach Stats Reveal Key Target Trends</title>
-      <link>https://secubuzz.com/news/2027-data-breach-stats-reveal-key-target-trends-3013a76f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2027-data-breach-stats-reveal-key-target-trends-3013a76f</guid>
-      <description><![CDATA[The article compiles over 90 data breach incidents projected for 2027, highlighting the most frequently targeted sectors and attack vectors. It also discusses cleanup costs, the financial impact on affected organizations, and the prevalence of credential theft and ransomware. The piece concludes with actionable recommendations for security teams to mitigate risks, including regular patching, employee training, and advanced threat detection.]]></description>
-      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/data-breach-statistics">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cookie Hijacking Explained: Attack Methods and Mitigations</title>
-      <link>https://secubuzz.com/news/cookie-hijacking-explained-attack-methods-and-miti-4e5d3a75</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cookie-hijacking-explained-attack-methods-and-miti-4e5d3a75</guid>
-      <description><![CDATA[Cookie hijacking allows attackers to bypass passwords and MFA by stealing session cookies from web applications. The technique exploits the lack of proper session binding and cookie expiration controls, enabling credential theft and unauthorized access to user accounts without authentication. Defenders should enforce strict cookie attributes, implement multi-factor authentication, and monitor for anomalous session activity to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Pathbreak Audit Tool Identifies AWS IAM Escalation Paths</title>
-      <link>https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</guid>
-      <description><![CDATA[Pathbreak's open-source pathbreak-audit scans AWS IAM roles and users for privilege escalation paths. The tool enumerates grants that could allow non-admin identities to reach admin level, ranking risks and exposing misconfigurations that could be exploited by attackers. Security teams can run the audit locally, review the ranked list, and apply least-privilege adjustments to mitigate potential escalation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://wakewill.blog/pathbreak-audit-aws-iam-privilege-escalation-scanner/">WakeWill</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
-      <link>https://secubuzz.com/news/react2shell-attacker-steals-litellm-master-key-cre-92776422</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/react2shell-attacker-steals-litellm-master-key-cre-92776422</guid>
-      <description><![CDATA[Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Nine Malicious AdalFlow PyPI Releases Steal Credentials</title>
-      <link>https://secubuzz.com/news/nine-malicious-adalflow-pypi-releases-steal-creden-63799a45</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nine-malicious-adalflow-pypi-releases-steal-creden-63799a45</guid>
-      <description><![CDATA[Unknown threat actors pushed nine backdoored versions of the Python library adalflow to PyPI within two hours, embedding a credential stealer. The malware harvests AI API keys, cloud credentials, and SSH keys, enabling attackers to persist even after uninstallation. Security teams should remove affected packages, audit dependencies, and enforce strict PyPI package verification to mitigate supply-chain risks.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:09:24 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CryRaster embeds 64-MB RAT installer in npm SVG logo</title>
-      <link>https://secubuzz.com/news/cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-89f9008a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-89f9008a</guid>
-      <description><![CDATA[Researchers uncovered CryRaster, a malware campaign embedding a 64-MB Windows installer for CryBound RAT inside the SVG logo of three npm packages. The payload is split across the packages so no single module triggers execution, evading standard scanners. All three packages have been removed from npm; security teams should monitor for related artifacts and enforce stricter integrity checks.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
     </item>
   </channel>
