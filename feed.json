@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/",
+    "title": "Marsh Claims Surge Highlights Need for Rapid Defense",
+    "headline": "Marsh Claims Surge Highlights Need for Rapid Defense",
+    "summary": "The Financial Times reported 141 U.S. cyber insurance claims against Marsh in one week, up from 13 last year. The article links the spike to faster, sophisticated attacks that heighten credential theft, ransomware, and data exfiltration risks. It recommends six measures-zero-trust, continuous monitoring, threat intelligence sharing-to help defenders reduce exposure and respond faster.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "publishedAt": "2026-12-29T18:56:59.000Z",
+    "ingestedAt": "2026-12-29T20:28:08.643Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
     "title": "Hitachi Advises Patch for HA Monitor Option Vulnerability",
@@ -71,6 +87,22 @@
         "sourceUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
       }
     ]
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9935-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9935-1",
+    "title": "UKUI Control Center D-Bus Proxy Flaw Enables Local RCE",
+    "headline": "UKUI Control Center D-Bus Proxy Flaw Enables Local RCE",
+    "summary": "UKUI Control Center’s setaptproxy D-Bus method fails to validate proxy host and port parameters, letting a local attacker inject arbitrary configuration files. Injected apt.conf.d and profile.d entries can execute code with administrator privileges, granting full system control. Apply the latest UKUI update or remove the vulnerable D-Bus method to mitigate the risk.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-29T17:27:40.000Z",
+    "ingestedAt": "2026-12-29T20:26:59.780Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9935-1",
+    "additionalSources": []
   },
   {
     "id": "https://therecord.media/starlink-hack-vienna-students",
@@ -153,6 +185,22 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+    "title": "Microsoft Acknowledges Windows USB Driver Privilege Escalation",
+    "headline": "Microsoft Acknowledges Windows USB Driver Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-119872, an elevation of privilege flaw in the Windows USB driver affecting Windows 10 and 11. The flaw allows local users to gain higher privileges by manipulating USB device descriptors without authentication. Microsoft issued an informational acknowledgement; administrators should monitor for updates and apply any forthcoming patch, currently unavailable.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "ingestedAt": "2026-12-29T20:28:08.643Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+    "additionalSources": []
   },
   {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
@@ -8257,54 +8305,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:121438",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-    "title": "Anthropic Tightens Safeguards on Claude Opus 5.6",
-    "headline": "Anthropic Tightens Safeguards on Claude Opus 5.6",
-    "summary": "Anthropic introduced Claude Opus 5.6, a new LLM with expanded software development and vulnerability discovery capabilities. The model matched or exceeded Mythos 5.2 in vulnerability discovery, scoring 91.2% in tests, but the release was delayed to reinforce misuse safeguards. Anthropic postponed general availability and is tightening safeguards; customers in the Cyber Verification Program can continue testing under controlled conditions.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-22T11:20:48.000Z",
-    "ingestedAt": "2026-12-22T11:43:31.076Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121418",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121418",
-    "title": "Red Hat Issues Important Update for insights-core",
-    "headline": "Red Hat Issues Important Update for insights-core",
-    "summary": "Red Hat released an important security update for the insights-core component on RHEL9. The update addresses multiple vulnerabilities, each with a CVSS base score, but no specific CVE identifiers are disclosed. Red Hat recommends applying the patch immediately to mitigate potential exploitation and protect system integrity across all affected deployments.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T11:12:43.000Z",
-    "ingestedAt": "2026-12-22T13:43:18.640Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121418",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121440",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121440",
-    "title": "Red Hat NSS Security Update (RHSA-2026:121440)",
-    "headline": "Red Hat NSS Security Update (RHSA-2026:121440)",
-    "summary": "Red Hat released a security and bug-fix update for the NSS library, addressing several critical vulnerabilities. The update resolves memory corruption and privilege escalation issues identified in earlier NSS releases; no public exploits have been reported. Customers should apply the RHSA-2026:121440 package immediately to maintain system integrity and prevent potential compromise.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T11:12:13.000Z",
-    "ingestedAt": "2026-12-22T22:08:06.586Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121440",
     "additionalSources": []
   }
 ]

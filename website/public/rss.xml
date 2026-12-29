@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:28:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ByteDance AI Agent RCE Exploited in Live Attacks</title>
@@ -15,6 +15,15 @@
       <pubDate>Tue, 29 Dec 2026 19:17:32 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">BleepingComputer</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Marsh Claims Surge Highlights Need for Rapid Defense</title>
+      <link>https://secubuzz.com/news/marsh-claims-surge-highlights-need-for-rapid-defen-b88a48fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/marsh-claims-surge-highlights-need-for-rapid-defen-b88a48fe</guid>
+      <description><![CDATA[The Financial Times reported 141 U.S. cyber insurance claims against Marsh in one week, up from 13 last year. The article links the spike to faster, sophisticated attacks that heighten credential theft, ransomware, and data exfiltration risks. It recommends six measures-zero-trust, continuous monitoring, threat intelligence sharing-to help defenders reduce exposure and respond faster.]]></description>
+      <pubDate>Tue, 29 Dec 2026 18:56:59 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/">Arctic Wolf</source>
+      <category>General</category>
     </item>
     <item>
       <title>Hitachi Advises Patch for HA Monitor Option Vulnerability</title>
@@ -42,6 +51,15 @@
       <pubDate>Tue, 29 Dec 2026 17:58:28 GMT</pubDate>
       <source url="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/">SecurityWeek</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>UKUI Control Center D-Bus Proxy Flaw Enables Local RCE</title>
+      <link>https://secubuzz.com/news/ukui-control-center-d-bus-proxy-flaw-enables-local-3980ea9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ukui-control-center-d-bus-proxy-flaw-enables-local-3980ea9e</guid>
+      <description><![CDATA[UKUI Control Center’s setaptproxy D-Bus method fails to validate proxy host and port parameters, letting a local attacker inject arbitrary configuration files. Injected apt.conf.d and profile.d entries can execute code with administrator privileges, granting full system control. Apply the latest UKUI update or remove the vulnerable D-Bus method to mitigate the risk.]]></description>
+      <pubDate>Tue, 29 Dec 2026 17:27:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9935-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Students Seize Starlink Dish Control, Earn $100k Bounty</title>
@@ -87,6 +105,15 @@
       <pubDate>Tue, 29 Dec 2026 16:07:05 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305">Canadian Centre for Cyber Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges Windows USB Driver Privilege Escalation</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-windows-usb-driver-privileg-7cb3f25e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-windows-usb-driver-privileg-7cb3f25e</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-119872, an elevation of privilege flaw in the Windows USB driver affecting Windows 10 and 11. The flaw allows local users to gain higher privileges by manipulating USB device descriptors without authentication. Microsoft issued an informational acknowledgement; administrators should monitor for updates and apply any forthcoming patch, currently unavailable.]]></description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Publishes CVE-2026-119856 Win32k Disclosure</title>
@@ -428,33 +455,6 @@
       <description><![CDATA[Anomali’s 2026 survey of 302 U.S. leaders found 40% of organizations use automated systems under human oversight for incidents, up from 9% a year earlier. Human decision authority fell from nearly 75% to 47%, while 10% of firms allowed automated action, bringing automated response to half of organizations. The trend underscores the need for governance frameworks balancing speed and control.]]></description>
       <pubDate>Tue, 29 Dec 2026 05:30:17 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>xmlseclibs Vulnerability Enables Forged XML Signatures</title>
-      <link>https://secubuzz.com/news/xmlseclibs-vulnerability-enables-forged-xml-signat-63f1fb3c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/xmlseclibs-vulnerability-enables-forged-xml-signat-63f1fb3c</guid>
-      <description><![CDATA[A flaw in xmlseclibs, a PHP library with over 101 million Packagist installs, lets attackers forge XML signatures. The vulnerability, rated High and disclosed via GitHub advisory GHSA-mwcm-wf7h-hmgq, bypasses signature validation logic, enabling unauthorized document signing. Security teams should upgrade to the patched xmlseclibs release or apply the maintainer’s workaround to block forged signatures.]]></description>
-      <pubDate>Tue, 29 Dec 2026 05:21:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/xmlseclibs-php-library-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>libjxl Decoder State Leak Enables Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/libjxl-decoder-state-leak-enables-arbitrary-code-e-ec2f200f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libjxl-decoder-state-leak-enables-arbitrary-code-e-ec2f200f</guid>
-      <description><![CDATA[libjxl fails to clear decoder output state when processing multiple frames or reusing a decoder, creating a state leakage flaw. An attacker can craft a JPEG XL image that exploits this flaw to trigger a denial of service or execute arbitrary code with the application's privileges. Update to libjxl release or apply the vendor patch to mitigate the risk.]]></description>
-      <pubDate>Tue, 29 Dec 2026 05:16:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9931-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Insider Misuse Tops Ransomware in Public Safety Survey</title>
-      <link>https://secubuzz.com/news/insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6</guid>
-      <description><![CDATA[A survey of 472 U.S. public safety workers ranked insider misuse of sensitive records higher than ransomware as the top cybersecurity risk. About 20 % cited deliberate misuse by authorized staff, while 10 % identified ransomware, with records covering victims, witnesses, and suspects. Robust internal controls are needed, as insiders can use valid credentials while outsiders must breach.]]></description>
-      <pubDate>Tue, 29 Dec 2026 05:00:33 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

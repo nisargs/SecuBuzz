@@ -1,5 +1,113 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-162048",
+    "cveID": "CVE-2026-162048",
+    "slug": "cve-2026-162048",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "In codecStream, the zlib 'data' handler pushes into the output ReadableStream controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the error path closes the output and destroys the zlib stream, but zlib can still emit one more 'data' event.",
+    "requiredAction": "Upgrade tar to version 8.1.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162048"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162021",
+    "cveID": "CVE-2026-162021",
+    "slug": "cve-2026-162021",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 2,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "The parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python tarfile. This package reads the digits and then the type byte after the field. If the type is a digit, such as 0 for a file, the value is 8 times too large, and the header fails with a checksum failure warning.",
+    "requiredAction": "Upgrade tar to version 8.1.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162021"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162093",
+    "cveID": "CVE-2026-162093",
+    "slug": "cve-2026-162093",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.8,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "node-tar re-encodes tar entry headers without any bound on path length or depth. Header.encode() unconditionally calls splitPrefix(), whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length.",
+    "requiredAction": "Upgrade tar to version 8.1.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162093"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162092",
+    "cveID": "CVE-2026-162092",
+    "slug": "cve-2026-162092",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "In tar 8.x, ReadEntry.arrayBuffer() (and bytes()) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small Buffer input it's Node's shared Buffer pool.",
+    "requiredAction": "Upgrade tar to version 8.1.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162092"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-162095",
     "cveID": "CVE-2026-162095",
     "slug": "cve-2026-162095",
@@ -1179,114 +1287,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102648",
-    "cveID": "CVE-2026-102648",
-    "slug": "cve-2026-102648",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.opendj:opendj-dsml-servlet",
-    "name": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-184",
-    "ransomware": false,
-    "description": "The DSMLv2 gateway (opendj-dsml-servlet) can fetch xsd:anyURI values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9). That check is incomplete: some IPv6 address forms that carry an IPv4 address inside them are not recognized as internal.",
-    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-dsml-servlet to version 5.2.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102648"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102689",
-    "cveID": "CVE-2026-102689",
-    "slug": "cve-2026-102689",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-shared",
-    "name": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 4.8,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "OpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the sector_identifier_uri supplied during OpenID Connect dynamic client registration (CVE-2026-63467) and the callback URL registered through the entitlement listener REST endpoint (CVE-2026-63484). The address check in that validator is incomplete.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-shared to version 16.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102689"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104878",
-    "cveID": "CVE-2026-104878",
-    "slug": "cve-2026-104878",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-federation-library",
-    "name": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "OpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-federation-library to version 16.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104878"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104197",
-    "cveID": "CVE-2026-104197",
-    "slug": "cve-2026-104197",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-entitlements",
-    "name": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-470",
-    "ransomware": false,
-    "description": "The entitlement applications (policy set) REST endpoint under /json/{realm}/applications lets the caller configure several extension points of a policy set by Java class name.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-entitlements to version 16.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104197"
       }
     ],
     "source": "GITHUB"
