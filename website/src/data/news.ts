@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13",
+    "title": "AI Agent Attacks Are Noisy, Predictable, Beatable",
+    "summary": "Defused CEO Simo Kohonen notes that AI agents attacking decoys are noisy, predictable, and beatable, based on recent observations. He cites telltales such as repeated user-agent formats, unusual timing, and single artefacts that mislead defenders, easing decoy detection. Defused advises monitoring these indicators within the first hour and refining decoy design to reduce agent visibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+    "publishedAt": "2026-12-29T07:00:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-attacks-are-noisy-predictable-beatable",
+      "article-1ef7ba13",
+      "1ef7ba13",
+      "ai-agent-attacks-are-noisy-predictable-beatable-4df2be"
+    ]
+  },
+  {
     "slug": "ai-reshapes-cybersecurity-across-development-and-o-b89b6b96",
     "title": "AI Reshapes Cybersecurity Across Development and Operations",
     "summary": "AI adoption is expanding across software development, penetration testing, vulnerability research, and IT operations, according to Help Net Security. In 2026, companies reported increased AI security spending, concerns about employee AI tool use, and challenges defining system autonomy. The coverage also examines AI governance, industrial security, and cybersecurity workforce developments.",
@@ -86,6 +104,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "libjxl-decoder-state-leak-enables-arbitrary-code-e-ec2f200f",
+    "title": "libjxl Decoder State Leak Enables Arbitrary Code Execution",
+    "summary": "libjxl fails to clear decoder output state when processing multiple frames or reusing a decoder, creating a state leakage flaw. An attacker can craft a JPEG XL image that exploits this flaw to trigger a denial of service or execute arbitrary code with the application's privileges. Update to libjxl release or apply the vendor patch to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9931-1",
+    "publishedAt": "2026-12-29T05:16:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libjxl-decoder-state-leak-enables-arbitrary-code-e",
+      "article-ec2f200f",
+      "ec2f200f",
+      "libjxl-decoder-state-leak-enables-arbitrary-code-e-7e0987",
+      "libjxl-decoder-state-leak-enables-arbitrary-code-execution"
+    ]
+  },
+  {
     "slug": "insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6",
     "title": "Insider Misuse Tops Ransomware in Public Safety Survey",
     "summary": "A survey of 472 U.S. public safety workers ranked insider misuse of sensitive records higher than ransomware as the top cybersecurity risk. About 20 % cited deliberate misuse by authorized staff, while 10 % identified ransomware, with records covering victims, witnesses, and suspects. Robust internal controls are needed, as insiders can use valid credentials while outsiders must breach.",
@@ -102,6 +139,25 @@ export const news: NewsBrief[] = [
       "9fdaeac6",
       "insider-misuse-tops-ransomware-in-public-safety-su-1a30e0",
       "insider-misuse-tops-ransomware-in-public-safety-survey"
+    ]
+  },
+  {
+    "slug": "huntress-2027-cybercrime-report-highlights-ai-tren-485a2090",
+    "title": "Huntress 2027 Cybercrime Report Highlights AI Trends",
+    "summary": "Huntress released a 2027 Cybercrime Report showing that nearly one in five organizations faced attacks on their AI infrastructure during the year. The survey highlights nine emerging trends expected to shape the 2027 threat landscape, including AI exploitation and supply-chain attacks. Security teams should review the report for actionable insights and adjust defenses to counter evolving AI-centric threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/cybercrime-trends-2027",
+    "publishedAt": "2026-12-29T05:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-2027-cybercrime-report-highlights-ai-tren",
+      "article-485a2090",
+      "485a2090",
+      "huntress-2027-cybercrime-report-highlights-ai-tren-4846a9",
+      "huntress-2027-cybercrime-report-highlights-ai-trends"
     ]
   },
   {
@@ -253,6 +309,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rsyslog-path-validation-flaw-allows-log-file-overw-8a652bc3",
+    "title": "rsyslog Path Validation Flaw Allows Log File Overwrite",
+    "summary": "rsyslog fails to verify that a login session's terminal path refers to a terminal before writing messages, creating a path validation flaw. An authenticated local user can exploit this flaw to cause rsyslog to overwrite files writable by the service, potentially altering system logs. Administrators should apply the patch or upgrade to a version that validates terminal paths before logging.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9930-1",
+    "publishedAt": "2026-12-29T03:03:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rsyslog-path-validation-flaw-allows-log-file-overw",
+      "article-8a652bc3",
+      "8a652bc3",
+      "rsyslog-path-validation-flaw-allows-log-file-overw-7e098b",
+      "rsyslog-path-validation-flaw-allows-log-file-overwrite"
+    ]
+  },
+  {
     "slug": "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a",
     "title": "mailcow Alerts to SOGo Flaw Exposing All Mailboxes",
     "summary": "Attackers exploit a flaw in SOGo, the webmail service enabled by default in mailcow, allowing unauthenticated read of container files. The files hold data that can grant access to every mailbox on the server, compromising all user accounts without login. Mailcow urges users to upgrade to the patch that fixes the SOGo flaw or disable SOGo to mitigate the risk.",
@@ -268,6 +343,27 @@ export const news: NewsBrief[] = [
       "article-89a4e28a",
       "89a4e28a",
       "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-10b841"
+    ]
+  },
+  {
+    "slug": "halopsa-rce-exploit-cve-2026-160777-public-poc-8592cbc0",
+    "title": "HaloPSA RCE Exploit CVE-2026-160777 Public PoC",
+    "summary": "A public Halo2Shell exploit (CVE-2026-160777, CVE-2026-160778) enables unauthenticated SYSTEM-level remote code execution on self-hosted HaloPSA instances. The flaw allows attackers to run arbitrary commands with SYSTEM privileges, potentially compromising all data and services, and is actively exploitable. Administrators should immediately upgrade to HaloPSA 2.250.115 or 2.264.9, or temporarily take the system offline until the patch is applied.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/halo2shell-halopsa-cve-2026-160777-unauth-system-rce",
+    "publishedAt": "2026-12-28T22:15:00.000Z",
+    "cves": [
+      "CVE-2026-160777",
+      "CVE-2026-160778"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "halopsa-rce-exploit-cve-2026-160777-public-poc",
+      "article-8592cbc0",
+      "8592cbc0",
+      "halopsa-rce-exploit-cve-2026-160777-public-poc-60f4a8"
     ]
   },
   {
@@ -367,6 +463,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "2027-data-breach-stats-reveal-key-target-trends-3013a76f",
+    "title": "2027 Data Breach Stats Reveal Key Target Trends",
+    "summary": "The article compiles over 90 data breach incidents projected for 2027, highlighting the most frequently targeted sectors and attack vectors. It also discusses cleanup costs, the financial impact on affected organizations, and the prevalence of credential theft and ransomware. The piece concludes with actionable recommendations for security teams to mitigate risks, including regular patching, employee training, and advanced threat detection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/data-breach-statistics",
+    "publishedAt": "2026-12-28T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2027-data-breach-stats-reveal-key-target-trends",
+      "article-3013a76f",
+      "3013a76f",
+      "2027-data-breach-stats-reveal-key-target-trends-15775a"
+    ]
+  },
+  {
+    "slug": "cookie-hijacking-explained-attack-methods-and-miti-4e5d3a75",
+    "title": "Cookie Hijacking Explained: Attack Methods and Mitigations",
+    "summary": "Cookie hijacking allows attackers to bypass passwords and MFA by stealing session cookies from web applications. The technique exploits the lack of proper session binding and cookie expiration controls, enabling credential theft and unauthorized access to user accounts without authentication. Defenders should enforce strict cookie attributes, implement multi-factor authentication, and monitor for anomalous session activity to mitigate the risk.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+    "publishedAt": "2026-12-28T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cookie-hijacking-explained-attack-methods-and-miti",
+      "article-4e5d3a75",
+      "4e5d3a75",
+      "cookie-hijacking-explained-attack-methods-and-miti-64396f",
+      "cookie-hijacking-explained-attack-methods-and-mitigations"
+    ]
+  },
+  {
     "slug": "pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43",
     "title": "Pathbreak Audit Tool Identifies AWS IAM Escalation Paths",
     "summary": "Pathbreak's open-source pathbreak-audit scans AWS IAM roles and users for privilege escalation paths. The tool enumerates grants that could allow non-admin identities to reach admin level, ranking risks and exposing misconfigurations that could be exploited by attackers. Security teams can run the audit locally, review the ranked list, and apply least-privilege adjustments to mitigate potential escalation.",
@@ -440,6 +573,69 @@ export const news: NewsBrief[] = [
       "89f9008a",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "windows-core-messaging-elevation-of-privilege-vuln-b95f4af5",
+    "title": "Windows Core Messaging Elevation of Privilege Vulnerability",
+    "summary": "CVE-2026-70584 is an elevation of privilege flaw in Windows Core Messaging that could allow local users to gain higher privileges. The flaw arises from improper handling of message acknowledgements, and no public exploit has been disclosed, rated medium severity. Microsoft has issued a cumulative update addressing the flaw; security teams should apply the patch promptly to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70584"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-core-messaging-elevation-of-privilege-vuln",
+      "article-b95f4af5",
+      "b95f4af5",
+      "windows-core-messaging-elevation-of-privilege-vuln-74505e",
+      "windows-core-messaging-elevation-of-privilege-vulnerability"
+    ]
+  },
+  {
+    "slug": "windows-nfs-portmapper-elevation-of-privilege-vuln-dff53ccd",
+    "title": "Windows NFS Portmapper Elevation of Privilege Vulnerability",
+    "summary": "CVE-2026-71334 is an elevation of privilege flaw in Windows NFS Portmapper that could allow local users to gain higher privileges. The vulnerability results from improper validation of portmapper requests, and no public exploit has been reported, rated medium severity. Microsoft has released a cumulative update addressing the issue; administrators should apply the patch to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-71334"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-nfs-portmapper-elevation-of-privilege-vuln",
+      "article-dff53ccd",
+      "dff53ccd",
+      "windows-nfs-portmapper-elevation-of-privilege-vuln-744ff2",
+      "windows-nfs-portmapper-elevation-of-privilege-vulnerability"
+    ]
+  },
+  {
+    "slug": "microsoft-publishes-cve-2026-69301-elevation-of-pr-cc52c029",
+    "title": "Microsoft Publishes CVE-2026-69301 Elevation of Privilege Fix",
+    "summary": "Microsoft released an informational update for CVE-2026-69301, a Windows Win32k elevation of privilege vulnerability affecting the Windows kernel. The flaw permits local privilege escalation by manipulating the Win32k graphics subsystem, potentially allowing an attacker to gain SYSTEM rights on the affected machine. Microsoft has issued a patch in the latest cumulative update; administrators should apply it immediately to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69301"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-cve-2026-69301-elevation-of-pr",
+      "article-cc52c029",
+      "cc52c029",
+      "microsoft-publishes-cve-2026-69301-elevation-of-pr-745a66",
+      "microsoft-publishes-cve-2026-69301-elevation-of-privilege-fi"
     ]
   },
   {
@@ -9426,210 +9622,6 @@ export const news: NewsBrief[] = [
       "article-6cc249d7",
       "6cc249d7",
       "chromium-plugin-use-after-free-vulnerability-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chromium-fedcm-use-after-free-exploit-ae86ea71",
-    "title": "Chromium FedCM Use-After-Free Exploit",
-    "summary": "A use-after-free flaw in Chromium’s FedCM component lets attackers potentially execute code in Google Chrome. The flaw, CVE-2026-141884, arises when the browser mishandles credential manager callbacks, enabling memory corruption that could lead to remote code execution if crafted input is supplied. Microsoft and Google have released patches; users should update Chrome immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
-    "publishedAt": "2026-12-22T08:29:33.000Z",
-    "cves": [
-      "CVE-2026-141884"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-fedcm-use-after-free-exploit",
-      "article-ae86ea71",
-      "ae86ea71",
-      "chromium-fedcm-use-after-free-exploit-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chrome-input-use-after-free-cve-2026-141882-22dde37d",
-    "title": "Chrome Input Use-After-Free CVE-2026-141882",
-    "summary": "A use-after-free flaw in Chromium’s input handling (CVE-2026-141882) lets attackers corrupt memory during text input in Chrome. The flaw arises from unsafe pointer handling, potentially enabling arbitrary code execution when a crafted input is processed; no exploit disclosed. Microsoft and Google released patches; users should install the latest Chrome update or apply the vendor-provided hotfix to close the flaw.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
-    "publishedAt": "2026-12-22T08:29:27.000Z",
-    "cves": [
-      "CVE-2026-141882"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-input-use-after-free-cve-2026-141882",
-      "article-22dde37d",
-      "22dde37d",
-      "chrome-input-use-after-free-cve-2026-141882-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chrome-animation-use-after-free-cve-2026-141881-fb05741f",
-    "title": "Chrome Animation Use-After-Free CVE-2026-141881",
-    "summary": "A use-after-free flaw in Chromium’s animation engine (CVE-2026-141881) lets attackers corrupt memory during page rendering in Google Chrome. The bug stems from improper reference counting, potentially enabling arbitrary code execution if a malicious web page is loaded; no public exploit exists. Microsoft and Google have issued patches; users should update Chrome to the latest version or apply the vendor-provided hotfix.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
-    "publishedAt": "2026-12-22T08:29:21.000Z",
-    "cves": [
-      "CVE-2026-141881"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-animation-use-after-free-cve-2026-141881",
-      "article-fb05741f",
-      "fb05741f",
-      "chrome-animation-use-after-free-cve-2026-141881-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chrome-garbagecollection-use-after-free-671dad41",
-    "title": "Chrome GarbageCollection Use-After-Free",
-    "summary": "A use-after-free flaw in Chrome’s GarbageCollection routine enables attackers to execute arbitrary code. CVE-2026-141879 arises from improper reference counting during object cleanup, potentially exploitable via crafted web content, though no active exploitation has been observed. Microsoft issued a patch; users should upgrade Chrome to the latest release to address the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-    "publishedAt": "2026-12-22T08:29:16.000Z",
-    "cves": [
-      "CVE-2026-141879"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-garbagecollection-use-after-free",
-      "article-671dad41",
-      "671dad41",
-      "chrome-garbagecollection-use-after-free-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chrome-v8-buffer-overflow-exposed-9438e496",
-    "title": "Chrome V8 Buffer Overflow Exposed",
-    "summary": "A buffer overflow in Chrome’s V8 engine lets attackers execute arbitrary code. CVE-2026-141872 stems from unchecked bounds during object allocation, potentially exploitable via crafted web content in the wild, though no active attacks are reported. Microsoft released a patch; users should update Chrome to the latest version to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
-    "publishedAt": "2026-12-22T08:29:10.000Z",
-    "cves": [
-      "CVE-2026-141872"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-v8-buffer-overflow-exposed",
-      "article-9438e496",
-      "9438e496",
-      "chrome-v8-buffer-overflow-exposed-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chrome-fedcm-use-after-free-cve-2026-141859-805609fc",
-    "title": "Chrome FedCM Use-After-Free CVE-2026-141859",
-    "summary": "A use-after-free vulnerability in Google Chrome’s FedCM implementation, CVE-2026-141859, can be triggered by malicious web content. The flaw may allow an attacker to read or modify memory after a freed object, potentially leading to arbitrary code execution, though no public exploit exists. Google Chrome has released a patch in version 121.0.6167.160; users should update promptly to close the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
-    "publishedAt": "2026-12-22T08:29:04.000Z",
-    "cves": [
-      "CVE-2026-141859"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-fedcm-use-after-free-cve-2026-141859",
-      "article-805609fc",
-      "805609fc",
-      "chrome-fedcm-use-after-free-cve-2026-141859-1fc1f1"
-    ]
-  },
-  {
-    "slug": "chrome-gpu-driver-uninitialized-resource-exploit-c-9fef1cd3",
-    "title": "Chrome GPU Driver Uninitialized Resource Exploit CVE-2026-141849",
-    "summary": "A memory corruption flaw in Google Chrome’s GPU driver on Windows, CVE-2026-141849, triggers an uninitialized resource. The flaw can cause undefined behavior and may enable arbitrary code execution if an attacker supplies crafted graphics data, though no exploit is public. Google Chrome version 121.0.6167.160 includes the patch; users should update immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
-    "publishedAt": "2026-12-22T08:28:58.000Z",
-    "cves": [
-      "CVE-2026-141849"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-gpu-driver-uninitialized-resource-exploit-c",
-      "article-9fef1cd3",
-      "9fef1cd3",
-      "chrome-gpu-driver-uninitialized-resource-exploit-c-1fc1f1",
-      "chrome-gpu-driver-uninitialized-resource-exploit-cve-2026-14"
-    ]
-  },
-  {
-    "slug": "chrome-pdf-use-after-free-vulnerability-cve-2026-1-a2e3fb42",
-    "title": "Chrome PDF Use-After-Free Vulnerability (CVE-2026-141843)",
-    "summary": "A use-after-free flaw in Chrome’s PDF renderer (CVE-2026-141843) allows attackers to corrupt memory when a malicious PDF is opened. The defect arises from improper handling of PDF objects, enabling arbitrary code execution if crafted content is parsed; no public exploit has been reported. Google released a patch in the latest Chrome update; users should upgrade immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
-    "publishedAt": "2026-12-22T08:28:52.000Z",
-    "cves": [
-      "CVE-2026-141843"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-pdf-use-after-free-vulnerability-cve-2026-1",
-      "article-a2e3fb42",
-      "a2e3fb42",
-      "chrome-pdf-use-after-free-vulnerability-cve-2026-1-1fc1f1",
-      "chrome-pdf-use-after-free-vulnerability-cve-2026-141843"
-    ]
-  },
-  {
-    "slug": "chrome-bluetooth-use-after-free-vulnerability-cve-82ab6ee3",
-    "title": "Chrome Bluetooth Use-After-Free Vulnerability (CVE-2026-141782)",
-    "summary": "A use-after-free flaw in Chrome’s Bluetooth stack (CVE-2026-141782) lets attackers corrupt memory when a malicious device interacts with the browser. The bug stems from improper reference counting of Bluetooth device objects, potentially enabling arbitrary code execution if crafted packets are processed; no public exploit exists.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-    "publishedAt": "2026-12-22T08:28:46.000Z",
-    "cves": [
-      "CVE-2026-141782"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-bluetooth-use-after-free-vulnerability-cve",
-      "article-82ab6ee3",
-      "82ab6ee3",
-      "chrome-bluetooth-use-after-free-vulnerability-cve-1fc1f4",
-      "chrome-bluetooth-use-after-free-vulnerability-cve-2026-14178"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141774-safebrowsing-use-after-fr-290cffdd",
-    "title": "Chromium CVE-2026-141774: Safebrowsing Use-After-Free in Chrome",
-    "summary": "Chromium’s Safebrowsing component contains a use-after-free flaw (CVE-2026-141774) that corrupts memory during URL sanitization in Google Chrome. If exploited, the defect could lead to arbitrary code execution, but no active exploitation has been observed. Google released a fix in Chrome 121.0.6167.180; users should install the update to close the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-    "publishedAt": "2026-12-22T08:28:39.000Z",
-    "cves": [
-      "CVE-2026-141774"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141774-safebrowsing-use-after-fr",
-      "article-290cffdd",
-      "290cffdd",
-      "chromium-cve-2026-141774-safebrowsing-use-after-fr-1fc1f4",
-      "chromium-cve-2026-141774-safebrowsing-use-after-free-in-chro"
     ]
   }
 ];

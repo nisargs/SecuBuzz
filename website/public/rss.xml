@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:45:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:41:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agent Attacks Are Noisy, Predictable, Beatable</title>
+      <link>https://secubuzz.com/news/ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13</guid>
+      <description><![CDATA[Defused CEO Simo Kohonen notes that AI agents attacking decoys are noisy, predictable, and beatable, based on recent observations. He cites telltales such as repeated user-agent formats, unusual timing, and single artefacts that mislead defenders, easing decoy detection. Defused advises monitoring these indicators within the first hour and refining decoy design to reduce agent visibility.]]></description>
+      <pubDate>Tue, 29 Dec 2026 07:00:55 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Reshapes Cybersecurity Across Development and Operations</title>
       <link>https://secubuzz.com/news/ai-reshapes-cybersecurity-across-development-and-o-b89b6b96</link>
@@ -44,12 +53,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>libjxl Decoder State Leak Enables Arbitrary Code Execution</title>
+      <link>https://secubuzz.com/news/libjxl-decoder-state-leak-enables-arbitrary-code-e-ec2f200f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/libjxl-decoder-state-leak-enables-arbitrary-code-e-ec2f200f</guid>
+      <description><![CDATA[libjxl fails to clear decoder output state when processing multiple frames or reusing a decoder, creating a state leakage flaw. An attacker can craft a JPEG XL image that exploits this flaw to trigger a denial of service or execute arbitrary code with the application's privileges. Update to libjxl release or apply the vendor patch to mitigate the risk.]]></description>
+      <pubDate>Tue, 29 Dec 2026 05:16:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9931-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Insider Misuse Tops Ransomware in Public Safety Survey</title>
       <link>https://secubuzz.com/news/insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6</guid>
       <description><![CDATA[A survey of 472 U.S. public safety workers ranked insider misuse of sensitive records higher than ransomware as the top cybersecurity risk. About 20 % cited deliberate misuse by authorized staff, while 10 % identified ransomware, with records covering victims, witnesses, and suspects. Robust internal controls are needed, as insiders can use valid credentials while outsiders must breach.]]></description>
       <pubDate>Tue, 29 Dec 2026 05:00:33 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Huntress 2027 Cybercrime Report Highlights AI Trends</title>
+      <link>https://secubuzz.com/news/huntress-2027-cybercrime-report-highlights-ai-tren-485a2090</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-2027-cybercrime-report-highlights-ai-tren-485a2090</guid>
+      <description><![CDATA[Huntress released a 2027 Cybercrime Report showing that nearly one in five organizations faced attacks on their AI infrastructure during the year. The survey highlights nine emerging trends expected to shape the 2027 threat landscape, including AI exploitation and supply-chain attacks. Security teams should review the report for actionable insights and adjust defenses to counter evolving AI-centric threats.]]></description>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/cybercrime-trends-2027">Huntress</source>
       <category>General</category>
     </item>
     <item>
@@ -125,6 +152,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>rsyslog Path Validation Flaw Allows Log File Overwrite</title>
+      <link>https://secubuzz.com/news/rsyslog-path-validation-flaw-allows-log-file-overw-8a652bc3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rsyslog-path-validation-flaw-allows-log-file-overw-8a652bc3</guid>
+      <description><![CDATA[rsyslog fails to verify that a login session's terminal path refers to a terminal before writing messages, creating a path validation flaw. An authenticated local user can exploit this flaw to cause rsyslog to overwrite files writable by the service, potentially altering system logs. Administrators should apply the patch or upgrade to a version that validates terminal paths before logging.]]></description>
+      <pubDate>Tue, 29 Dec 2026 03:03:45 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9930-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>mailcow Alerts to SOGo Flaw Exposing All Mailboxes</title>
       <link>https://secubuzz.com/news/mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a</guid>
@@ -132,6 +168,15 @@
       <pubDate>Tue, 29 Dec 2026 03:01:25 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HaloPSA RCE Exploit CVE-2026-160777 Public PoC</title>
+      <link>https://secubuzz.com/news/halopsa-rce-exploit-cve-2026-160777-public-poc-8592cbc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halopsa-rce-exploit-cve-2026-160777-public-poc-8592cbc0</guid>
+      <description><![CDATA[A public Halo2Shell exploit (CVE-2026-160777, CVE-2026-160778) enables unauthenticated SYSTEM-level remote code execution on self-hosted HaloPSA instances. The flaw allows attackers to run arbitrary commands with SYSTEM privileges, potentially compromising all data and services, and is actively exploitable. Administrators should immediately upgrade to HaloPSA 2.250.115 or 2.264.9, or temporarily take the system offline until the patch is applied.]]></description>
+      <pubDate>Mon, 28 Dec 2026 22:15:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/halo2shell-halopsa-cve-2026-160777-unauth-system-rce">CyberNews AI</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Issues Ruby Update for RHEL7 ELS</title>
@@ -179,6 +224,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>2027 Data Breach Stats Reveal Key Target Trends</title>
+      <link>https://secubuzz.com/news/2027-data-breach-stats-reveal-key-target-trends-3013a76f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2027-data-breach-stats-reveal-key-target-trends-3013a76f</guid>
+      <description><![CDATA[The article compiles over 90 data breach incidents projected for 2027, highlighting the most frequently targeted sectors and attack vectors. It also discusses cleanup costs, the financial impact on affected organizations, and the prevalence of credential theft and ransomware. The piece concludes with actionable recommendations for security teams to mitigate risks, including regular patching, employee training, and advanced threat detection.]]></description>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/data-breach-statistics">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cookie Hijacking Explained: Attack Methods and Mitigations</title>
+      <link>https://secubuzz.com/news/cookie-hijacking-explained-attack-methods-and-miti-4e5d3a75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cookie-hijacking-explained-attack-methods-and-miti-4e5d3a75</guid>
+      <description><![CDATA[Cookie hijacking allows attackers to bypass passwords and MFA by stealing session cookies from web applications. The technique exploits the lack of proper session binding and cookie expiration controls, enabling credential theft and unauthorized access to user accounts without authentication. Defenders should enforce strict cookie attributes, implement multi-factor authentication, and monitor for anomalous session activity to mitigate the risk.]]></description>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Pathbreak Audit Tool Identifies AWS IAM Escalation Paths</title>
       <link>https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</link>
       <guid isPermaLink="true">https://secubuzz.com/news/pathbreak-audit-tool-identifies-aws-iam-escalation-6e80de43</guid>
@@ -213,6 +276,33 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Windows Core Messaging Elevation of Privilege Vulnerability</title>
+      <link>https://secubuzz.com/news/windows-core-messaging-elevation-of-privilege-vuln-b95f4af5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-core-messaging-elevation-of-privilege-vuln-b95f4af5</guid>
+      <description><![CDATA[CVE-2026-70584 is an elevation of privilege flaw in Windows Core Messaging that could allow local users to gain higher privileges. The flaw arises from improper handling of message acknowledgements, and no public exploit has been disclosed, rated medium severity. Microsoft has issued a cumulative update addressing the flaw; security teams should apply the patch promptly to prevent privilege escalation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows NFS Portmapper Elevation of Privilege Vulnerability</title>
+      <link>https://secubuzz.com/news/windows-nfs-portmapper-elevation-of-privilege-vuln-dff53ccd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-nfs-portmapper-elevation-of-privilege-vuln-dff53ccd</guid>
+      <description><![CDATA[CVE-2026-71334 is an elevation of privilege flaw in Windows NFS Portmapper that could allow local users to gain higher privileges. The vulnerability results from improper validation of portmapper requests, and no public exploit has been reported, rated medium severity. Microsoft has released a cumulative update addressing the issue; administrators should apply the patch to prevent privilege escalation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Publishes CVE-2026-69301 Elevation of Privilege Fix</title>
+      <link>https://secubuzz.com/news/microsoft-publishes-cve-2026-69301-elevation-of-pr-cc52c029</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-cve-2026-69301-elevation-of-pr-cc52c029</guid>
+      <description><![CDATA[Microsoft released an informational update for CVE-2026-69301, a Windows Win32k elevation of privilege vulnerability affecting the Windows kernel. The flaw permits local privilege escalation by manipulating the Win32k graphics subsystem, potentially allowing an attacker to gain SYSTEM rights on the affected machine. Microsoft has issued a patch in the latest cumulative update; administrators should apply it immediately to prevent exploitation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Discloses Windows CD-ROM Driver Privilege Escalation</title>
@@ -365,96 +455,6 @@
       <description><![CDATA[Microsoft acknowledges CVE-2026-83685, a denial-of-service flaw in the Windows IKE Extension that can crash VPN services when malformed packets are received. The flaw stems from improper packet validation, enabling an unauthenticated attacker to trigger a kernel crash and disrupt services. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges HID Parser Info-Disclosure CVE-2026-83904</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-hid-parser-info-disclosure-8accc916</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-hid-parser-info-disclosure-8accc916</guid>
-      <description><![CDATA[Microsoft acknowledges CVE-2026-83904, an information-disclosure flaw in the HID Parser Library that can reveal sensitive data when processing malformed HID reports. The vulnerability arises from insufficient bounds checking, allowing an unauthenticated local user to read memory beyond the intended buffer. Microsoft issued an informational update acknowledging the flaw; no active exploitation has been reported and no patch is currently available.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges NetBIOS Elevation CVE-2026-70054</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-netbios-elevation-cve-2026-0e1cf882</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-netbios-elevation-cve-2026-0e1cf882</guid>
-      <description><![CDATA[Microsoft acknowledges CVE-2026-70054, an elevation-of-privilege flaw in the NetBIOS implementation that can grant local users administrative rights via crafted network packets. The defect stems from improper validation of NetBIOS session requests, enabling an unauthenticated attacker to elevate privileges without authentication. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges Client License Elevation CVE-2026-96912</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-client-license-elevation-cv-a0b7c68e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-client-license-elevation-cv-a0b7c68e</guid>
-      <description><![CDATA[Microsoft acknowledges CVE-2026-96912, an elevation-of-privilege flaw in the Client License Service that can grant local users administrative rights via crafted license requests. The flaw stems from insufficient validation of license request parameters, permitting an unauthenticated attacker to elevate privileges. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Wired AutoConfig Service Elevation Vulnerability CVE-2026-85829</title>
-      <link>https://secubuzz.com/news/windows-wired-autoconfig-service-elevation-vulnera-a4a998a0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-wired-autoconfig-service-elevation-vulnera-a4a998a0</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-85829, an elevation of privilege flaw in the Windows Wired AutoConfig Service. The vulnerability allows local users to gain higher privileges by manipulating service configuration, potentially enabling unauthorized system changes; no active exploitation has been reported. Microsoft has issued an informational update; users should apply the latest Windows patch to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows TCP/IP Elevation Vulnerability CVE-2026-85834</title>
-      <link>https://secubuzz.com/news/windows-tcp-ip-elevation-vulnerability-cve-2026-85-8fb5aab9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-tcp-ip-elevation-vulnerability-cve-2026-85-8fb5aab9</guid>
-      <description><![CDATA[Microsoft announced CVE-2026-85834, an elevation of privilege flaw in the Windows TCP/IP stack. The defect permits local users to gain elevated privileges by crafting malformed network packets, potentially allowing unauthorized system modifications; no exploitation has been observed. Microsoft released an informational update; applying the latest Windows patch will resolve the issue.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Azure Attestation Info Disclosure CVE-2026-69577</title>
-      <link>https://secubuzz.com/news/azure-attestation-info-disclosure-cve-2026-69577-17a326a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/azure-attestation-info-disclosure-cve-2026-69577-17a326a9</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-69577, an information-disclosure flaw in Azure Attestation and Device Health Attestation services. The vulnerability allows unauthenticated actors to retrieve sensitive attestation data, potentially exposing device integrity status and configuration details, but does not enable code execution or privilege escalation. Microsoft issued an informational update; security teams should apply the latest service patches and monitor for anomalous attestation requests.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows BitLocker Elevation CVE-2026-83634</title>
-      <link>https://secubuzz.com/news/windows-bitlocker-elevation-cve-2026-83634-c3794dcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-bitlocker-elevation-cve-2026-83634-c3794dcf</guid>
-      <description><![CDATA[Microsoft reported CVE-2026-83634, an elevation-of-privilege flaw in Windows BitLocker. The defect permits local users to gain higher privileges during BitLocker recovery, potentially bypassing encryption safeguards, but requires physical or local access and does not provide remote code execution. Microsoft released a patch; administrators should update affected systems and enforce least-privilege policies.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges CVE-2026-96921 and CVE-2026-70294 Information Disclosure</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-96921-and-cve-2026-d40f2db8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-96921-and-cve-2026-d40f2db8</guid>
-      <description><![CDATA[Microsoft disclosed two information-disclosure vulnerabilities affecting Windows Message Queuing and Win32k components. CVE-2026-96921 and CVE-2026-70294 allow local or remote attackers to read sensitive data, but no active exploitation has been reported. Microsoft issued an informational update; no patch or mitigation is required beyond standard security practices, but users should remain vigilant.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft acknowledges VHD driver privilege escalation CVE-2026-70252</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-vhd-driver-privilege-escala-a47cf1e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-vhd-driver-privilege-escala-a47cf1e3</guid>
-      <description><![CDATA[Microsoft acknowledged CVE-2026-70252, an elevation-of-privilege flaw in the Virtual Hard Disk (VHD) miniport driver that could allow local attackers to gain higher privileges. The vulnerability exploits improper handling of VHD file operations, potentially enabling privilege escalation on affected Windows systems. Microsoft has issued an informational update and recommends applying the forthcoming patch once released to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft acknowledges Program Compatibility Assistant privilege escalation CVE-2026-72934</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-program-compatibility-assis-4602585a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-program-compatibility-assis-4602585a</guid>
-      <description><![CDATA[Microsoft acknowledged CVE-2026-72934, an elevation-of-privilege vulnerability in the Windows Program Compatibility Assistant Service that could allow local attackers to gain higher privileges. The flaw arises from improper validation of service configuration data, potentially enabling privilege escalation on affected systems. Microsoft has issued an informational update and advises applying the upcoming patch to address the issue.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
   </channel>
