@@ -32,6 +32,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9932-1-charls-vulnerability-791f8337",
+    "title": "USN-9932-1: CharLS vulnerability",
+    "summary": "It was discovered that CharLS incorrectly handled custom coding parameters when processing JPEG-LS images. An attacker could possibly use a specially crafted image to cause an application using CharLS to expose sensitive information. Applications using certain encoding settings could also experience memory corruption.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9932-1",
+    "publishedAt": "2026-12-29T07:45:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9932-1-charls-vulnerability",
+      "article-791f8337",
+      "791f8337",
+      "usn-9932-1-charls-vulnerability-7e0983"
+    ]
+  },
+  {
     "slug": "ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13",
     "title": "AI Agent Attacks Are Noisy, Predictable, Beatable",
     "summary": "Defused CEO Simo Kohonen notes that AI agents attacking decoys are noisy, predictable, and beatable, based on recent observations. He cites telltales such as repeated user-agent formats, unusual timing, and single artefacts that mislead defenders, easing decoy detection. Defused advises monitoring these indicators within the first hour and refining decoy design to reduce agent visibility.",
@@ -312,21 +330,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "ansible-galaxy-breach-steals-github-oauth-tokens-e4a8b00d",
-    "title": "Ansible Galaxy Breach Steals GitHub OAuth Tokens",
-    "summary": "Attackers breached Ansible Galaxy, the public Ansible automation registry, and uploaded malicious collections designed to run on Galaxy servers and exfiltrate credentials. The payload queries Galaxy's database for users’ GitHub OAuth tokens, the access keys issued when users authenticate via GitHub, enabling credential theft. Security teams should revoke compromised tokens, audit Galaxy access logs, and apply any available vendor mitigations.",
+    "slug": "ansible-galaxy-breach-exposes-github-oauth-tokens-483903f8",
+    "title": "Ansible Galaxy Breach Exposes GitHub OAuth Tokens and Cloud Credentials",
+    "summary": "Attackers exploited an Ansible Galaxy zero-day beginning December 7, 2026, breaching the public automation registry and uploading malicious collections. The payload queried Galaxy's database to exfiltrate GitHub OAuth tokens, AWS access keys, and administrator credentials. Security teams should revoke compromised tokens, audit Galaxy access logs, and apply available vendor mitigations.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
     "publishedAt": "2026-12-29T03:17:05.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
+      }
+    ],
     "aliases": [
-      "ansible-galaxy-breach-steals-github-oauth-tokens",
-      "article-e4a8b00d",
-      "e4a8b00d",
-      "ansible-galaxy-breach-steals-github-oauth-tokens-50709b"
+      "ansible-galaxy-breach-exposes-github-oauth-tokens",
+      "article-483903f8",
+      "483903f8",
+      "ansible-galaxy-breach-exposes-github-oauth-tokens-50709b",
+      "ansible-galaxy-breach-exposes-github-oauth-tokens-and-cloud-"
     ]
   },
   {
@@ -1971,25 +1995,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-three-exploited-vulnerabilities-915740a4",
-    "title": "CISA Adds Three Exploited Vulnerabilities",
-    "summary": "CISA added three actively exploited vulnerabilities to its KEV catalog, targeting Six Apart Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator. The flaws-CVE-2026-139968 code injection, CVE-2026-152654 authentication bypass, and CVE-2026-155261 missing authentication-enable arbitrary code execution or unauthorized access. Agencies must apply vendor patches or workarounds per BOD 26-04 to mitigate the high-risk vulnerabilities.",
+    "slug": "cisa-confirms-exploitation-of-sonicwall-authentica-ad3092d3",
+    "title": "CISA Confirms Exploitation of SonicWall Authentication Bypass CVE-2026-152654",
+    "summary": "CISA confirmed that the SonicWall SMA1000 authentication bypass vulnerability (CVE-2026-152654) is actively exploited against federal agencies. The flaw allows attackers to bypass authentication, gain unauthorized access, and potentially execute arbitrary code on affected devices. CISA urged all federal agencies to apply the vendor patch or approved workaround by Thursday to mitigate the high-risk vulnerability.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "CISA",
     "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "publishedAt": "2026-12-28T12:00:00.000Z",
     "cves": [
-      "CVE-2026-139968",
-      "CVE-2026-152654",
-      "CVE-2026-155261"
+      "CVE-2026-152654"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-three-exploited-vulnerabilities",
-      "article-915740a4",
-      "915740a4",
-      "cisa-adds-three-exploited-vulnerabilities-392f98"
+      "cisa-confirms-exploitation-of-sonicwall-authentica",
+      "article-ad3092d3",
+      "ad3092d3",
+      "cisa-confirms-exploitation-of-sonicwall-authentica-392f98",
+      "cisa-confirms-exploitation-of-sonicwall-authentication-bypas"
     ]
   },
   {
@@ -9603,26 +9631,6 @@ export const news: NewsBrief[] = [
       "article-2ab890bc",
       "2ab890bc",
       "chrome-network-overflow-cve-2026-141900-1fc1ed"
-    ]
-  },
-  {
-    "slug": "chrome-input-leak-cve-2026-141891-7b1c90bb",
-    "title": "Chrome Input Leak CVE-2026-141891",
-    "summary": "An information leak vulnerability in Google Chrome’s Input module allows attackers to read sensitive data from memory during text entry. The flaw, identified as CVE-2026-141891, exploits a missing bounds check in the input handling code, potentially exposing user credentials and clipboard contents without authentication. Google has released patch 124.0.6422.60 for Chrome, and users should update immediately to mitigate the leak.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-    "publishedAt": "2026-12-22T08:29:46.000Z",
-    "cves": [
-      "CVE-2026-141891"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-input-leak-cve-2026-141891",
-      "article-7b1c90bb",
-      "7b1c90bb",
-      "chrome-input-leak-cve-2026-141891-1fc1f0"
     ]
   }
 ];
