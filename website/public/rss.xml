@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:43:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:43:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Halo Exploits Halo2Shell on Unpatched Self-Hosted Servers</title>
+      <link>https://secubuzz.com/news/halo-exploits-halo2shell-on-unpatched-self-hosted-ff439b63</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halo-exploits-halo2shell-on-unpatched-self-hosted-ff439b63</guid>
+      <description><![CDATA[Halo reports active exploitation of the Halo2Shell zero-day flaw in unpatched self-hosted HaloPSA Professional Services Automation instances. The vulnerability, lacking a CVE identifier, permits unauthenticated remote code execution via a crafted web request, enabling attackers to gain SYSTEM level access. Halo recommends immediate patching of self-hosted installations to version 2.250.115 or 2.264.9, while hosted services remain unaffected.]]></description>
+      <pubDate>Tue, 29 Dec 2026 04:18:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Lantern VPN Key Exposure Persists in Test APK</title>
+      <link>https://secubuzz.com/news/lantern-vpn-key-exposure-persists-in-test-apk-478faa71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lantern-vpn-key-exposure-persists-in-test-apk-478faa71</guid>
+      <description><![CDATA[Lantern VPN’s December breach exposed the private signing key for its Android app, still used on the test build from the vendor’s channel. The key compromise allows attackers to sign malicious APKs that could be mistaken for legitimate updates, though no misuse evidence exists.]]></description>
+      <pubDate>Tue, 29 Dec 2026 04:07:44 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Citrix Endpoint Management Data Theft Forces Credential Rotation</title>
+      <link>https://secubuzz.com/news/citrix-endpoint-management-data-theft-forces-crede-4707fa52</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-endpoint-management-data-theft-forces-crede-4707fa52</guid>
+      <description><![CDATA[Citrix Endpoint Management (CEM) suffered a breach where attackers accessed customer data stored in the cloud service. The breach exposed credentials and sensitive information, potentially enabling credential theft or lateral movement, though the extent of exploitation remains unclear. Citrix recommends all users rotate every credential configured through CEM and to audit stored secrets, with no patch yet available.]]></description>
+      <pubDate>Tue, 29 Dec 2026 03:48:40 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI-Driven Attack Automates VPN Breach</title>
+      <link>https://secubuzz.com/news/ai-driven-attack-automates-vpn-breach-ec9c3d46</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-driven-attack-automates-vpn-breach-ec9c3d46</guid>
+      <description><![CDATA[An attacker leveraged AI to autonomously locate an exposed VPN gateway and launch a series of exploit attempts. The AI repeatedly rewrote the exploit after each failure, eventually achieving unauthorized access within twenty minutes, demonstrating a self-learning attack loop. Security teams should harden VPN configurations, enforce multi-factor authentication, and deploy AI-driven monitoring to detect and block automated exploitation attempts.]]></description>
+      <pubDate>Tue, 29 Dec 2026 03:18:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Ansible Galaxy Breach Steals GitHub OAuth Tokens</title>
+      <link>https://secubuzz.com/news/ansible-galaxy-breach-steals-github-oauth-tokens-e4a8b00d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ansible-galaxy-breach-steals-github-oauth-tokens-e4a8b00d</guid>
+      <description><![CDATA[Attackers breached Ansible Galaxy, the public Ansible automation registry, and uploaded malicious collections designed to run on Galaxy servers and exfiltrate credentials. The payload queries Galaxy's database for users’ GitHub OAuth tokens, the access keys issued when users authenticate via GitHub, enabling credential theft. Security teams should revoke compromised tokens, audit Galaxy access logs, and apply any available vendor mitigations.]]></description>
+      <pubDate>Tue, 29 Dec 2026 03:17:05 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>mailcow Alerts to SOGo Flaw Exposing All Mailboxes</title>
       <link>https://secubuzz.com/news/mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a</link>
@@ -42,6 +87,15 @@
       <pubDate>Mon, 28 Dec 2026 18:59:00 GMT</pubDate>
       <source url="https://therecord.media/cyberattack-disrupts-access-to-science-journals">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>CISA Adds Three Exploited Vulnerabilities to KEV</title>
+      <link>https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1</guid>
+      <description><![CDATA[CISA incorporated three actively exploited vulnerabilities-Movable Type CVE-2026-139968, SonicWall SMA 1000 CVE-2026-152654, and Rocket TE Web CVE-2026-155261-into its KEV list. Each flaw enables remote code execution or privilege escalation via crafted inputs, and all have public proof-of-concept exploits, raising the risk for affected systems. Administrators should apply vendor patches immediately and monitor for any related intrusion activity.]]></description>
+      <pubDate>Mon, 28 Dec 2026 18:10:00 GMT</pubDate>
+      <source url="https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-sonicwall-sma-rocket-te">CyberNews AI</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Phishing Attack Targets Hamburg Hacker Conference Attendees</title>
@@ -87,6 +141,42 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft CVE-2026-69582 Elevation of Privilege Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-cve-2026-69582-elevation-of-privilege-vu-5905f4d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-cve-2026-69582-elevation-of-privilege-vu-5905f4d2</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-69582, an elevation of privilege flaw in the Windows Volume Manager Extension Driver. The vulnerability allows local attackers to gain higher privileges by manipulating volume manager operations, potentially leading to system compromise, though no active exploitation has been reported.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft CVE-2026-69572 SMB Client Disclosure</title>
+      <link>https://secubuzz.com/news/microsoft-cve-2026-69572-smb-client-disclosure-30f2f4fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-cve-2026-69572-smb-client-disclosure-30f2f4fb</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-69572, an information disclosure flaw in the Windows SMB Client. The flaw permits local users to read sensitive data from SMB shares, potentially exposing credentials and other confidential information, though no exploitation has been observed. Microsoft has released a patch in the latest cumulative update; administrators should apply it to prevent data leakage.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Windows NTFS Elevation Vulnerability Acknowledged</title>
+      <link>https://secubuzz.com/news/microsoft-windows-ntfs-elevation-vulnerability-ack-66f8f421</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-windows-ntfs-elevation-vulnerability-ack-66f8f421</guid>
+      <description><![CDATA[Microsoft acknowledged a Windows NTFS elevation of privilege flaw affecting NTFS file system handling. The flaw, identified as CVE-2026-69875, permits privilege escalation by manipulating NTFS metadata, but no active exploitation has been reported. No patch is currently available; the acknowledgement is informational, and users should monitor Microsoft for future updates.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Windows Error Reporting Elevation Vulnerability Acknowledged</title>
+      <link>https://secubuzz.com/news/microsoft-windows-error-reporting-elevation-vulner-386091dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-windows-error-reporting-elevation-vulner-386091dc</guid>
+      <description><![CDATA[Microsoft acknowledged a Windows Error Reporting elevation of privilege flaw affecting the error reporting subsystem. The flaw, CVE-2026-69896, allows privilege escalation via crafted error reports, but no exploitation has been observed. No patch is available yet; the update is informational, and users should watch for future fixes in production environments.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Acknowledges PowerShell Security Feature Bypass</title>
@@ -366,96 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Announces Windows DNS RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/microsoft-announces-windows-dns-rce-vulnerability-9e3ebd45</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-announces-windows-dns-rce-vulnerability-9e3ebd45</guid>
-      <description><![CDATA[Microsoft acknowledged a Windows DNS Server RCE flaw, CVE-2026-70127, exploitable via crafted DNS queries on all supported Windows editions. The flaw causes a DNS resolver buffer overflow, letting attackers execute arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch is available, and teams should watch for forthcoming remediation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Reports RRAS Remote Code Execution Flaw</title>
-      <link>https://secubuzz.com/news/microsoft-reports-rras-remote-code-execution-flaw-7ce507eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-reports-rras-remote-code-execution-flaw-7ce507eb</guid>
-      <description><![CDATA[Microsoft acknowledged a Windows RRAS RCE flaw, CVE-2026-85809, triggered by crafted routing packets on all supported Windows editions. The flaw causes a buffer overflow in the RRAS packet handler, letting attackers run arbitrary code with SYSTEM rights, yet no public exploit or CVSS score is known. Microsoft issued an informational notice; no patch yet, teams should monitor updates.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges CVE-2026-70167 RCE Flaw</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-cve-2026-70167-rce-flaw-5582e5ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-cve-2026-70167-rce-flaw-5582e5ae</guid>
-      <description><![CDATA[Microsoft acknowledges CVE-2026-70167, a Windows Domain Name Service remote code execution flaw. The flaw permits arbitrary code execution via crafted DNS queries, but no exploitation has been observed. Microsoft released a patch in the latest cumulative update; administrators should apply it promptly to mitigate potential exploitation in affected systems across all affected servers.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Simplifies DNS Stack for Resilience</title>
-      <link>https://secubuzz.com/news/github-simplifies-dns-stack-for-resilience-493e78ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-simplifies-dns-stack-for-resilience-493e78ed</guid>
-      <description><![CDATA[GitHub experienced an internal DNS lookup failure that obscured root-cause identification across its resolver, authoritative servers, and record-synchronization layers. The incident highlighted the fragility of its existing DNS stack, prompting a redesign that consolidates components into a simpler, more resilient architecture. The new stack eliminates redundant pathways and introduces automated health checks, ensuring faster fault isolation and reduced outage risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Patches CVE-2026-85814 Media Foundation RCE</title>
-      <link>https://secubuzz.com/news/microsoft-patches-cve-2026-85814-media-foundation-4bb00770</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-cve-2026-85814-media-foundation-4bb00770</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-85814, a remote code execution flaw in Windows Media Foundation that allows attackers to execute arbitrary code via crafted media files without authentication. The vulnerability, rated high severity, can be exploited remotely over the network, potentially compromising affected systems. Microsoft released a patch in KBxxxx; users should apply the update immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Google Blocks Gemini Use for Encryption Cracking</title>
-      <link>https://secubuzz.com/news/google-blocks-gemini-use-for-encryption-cracking-ea07da9a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-blocks-gemini-use-for-encryption-cracking-ea07da9a</guid>
-      <description><![CDATA[Google has added safeguards to its Gemini AI models to prevent them from cracking widely used cryptographic schemes. The change follows Anthropic and OpenAI moves, tightening the Generative AI Prohibited Use Policy to forbid any encryption-bypass attempts. Teams should audit AI usage and enforce policy compliance to avoid inadvertent cryptographic attacks.]]></description>
-      <pubDate>Mon, 28 Dec 2026 15:47:05 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Mistral AI Discloses Breach, Urges Credential Rotation</title>
-      <link>https://secubuzz.com/news/mistral-ai-discloses-breach-urges-credential-rotat-5996374c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-discloses-breach-urges-credential-rotat-5996374c</guid>
-      <description><![CDATA[Mistral AI disclosed a security breach after attackers accessed customer Vibe sandboxes in early November. The Paris-based AI company notified affected customers and instructed them to rotate credentials following the unauthorized sandbox access. Security teams should treat exposed credentials as compromised and rotate them promptly while reviewing sandbox access controls.]]></description>
-      <pubDate>Mon, 28 Dec 2026 15:45:22 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Disables Claude Fingerprinting Feature</title>
-      <link>https://secubuzz.com/news/anthropic-disables-claude-fingerprinting-feature-f948f436</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-disables-claude-fingerprinting-feature-f948f436</guid>
-      <description><![CDATA[Anthropic removed the device-fingerprinting module Umber Finch from Claude Desktop for Windows and macOS after a researcher exposed extensive data collection. The module collected hardware identifiers and usage metrics without user consent, raising privacy concerns but not indicating a security breach. Anthropic issued a public statement, disabled the scanner, and will review data handling policies to comply with privacy standards.]]></description>
-      <pubDate>Mon, 28 Dec 2026 15:23:54 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Unit 42 Details Malicious RMM Tool Abuse</title>
-      <link>https://secubuzz.com/news/unit-42-details-malicious-rmm-tool-abuse-49796b1a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unit-42-details-malicious-rmm-tool-abuse-49796b1a</guid>
-      <description><![CDATA[Attackers abuse legitimate remote monitoring and management tools such as ScreenConnect and AnyDesk to deploy malware. Unit 42 research describes how these trusted utilities can mask malicious activity and outlines defender techniques for hunting RMM abuse. Security teams should monitor RMM installations, command execution, and unusual remote sessions to detect unauthorized tool use.]]></description>
-      <pubDate>Mon, 28 Dec 2026 15:00:14 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Coinbase Funds Stolen via Platform Bug</title>
-      <link>https://secubuzz.com/news/coinbase-funds-stolen-via-platform-bug-6485a423</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-funds-stolen-via-platform-bug-6485a423</guid>
-      <description><![CDATA[Coinbase confirmed attackers exploited a platform bug to siphon corporate funds across 40 wallets, totaling $85.6 million. The vulnerability allowed unauthorized transfer of funds, indicating a critical flaw in transaction validation logic that bypassed multi-factor checks. Coinbase issued a security advisory, applied a patch, and is reviewing its transaction audit processes.]]></description>
-      <pubDate>Mon, 28 Dec 2026 14:50:18 GMT</pubDate>
-      <source url="https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/">Check Point Research</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

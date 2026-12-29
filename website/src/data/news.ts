@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "halo-exploits-halo2shell-on-unpatched-self-hosted-ff439b63",
+    "title": "Halo Exploits Halo2Shell on Unpatched Self-Hosted Servers",
+    "summary": "Halo reports active exploitation of the Halo2Shell zero-day flaw in unpatched self-hosted HaloPSA Professional Services Automation instances. The vulnerability, lacking a CVE identifier, permits unauthenticated remote code execution via a crafted web request, enabling attackers to gain SYSTEM level access. Halo recommends immediate patching of self-hosted installations to version 2.250.115 or 2.264.9, while hosted services remain unaffected.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "publishedAt": "2026-12-29T04:18:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "halo-exploits-halo2shell-on-unpatched-self-hosted",
+      "article-ff439b63",
+      "ff439b63",
+      "halo-exploits-halo2shell-on-unpatched-self-hosted-66dde2",
+      "halo-exploits-halo2shell-on-unpatched-self-hosted-servers"
+    ]
+  },
+  {
+    "slug": "lantern-vpn-key-exposure-persists-in-test-apk-478faa71",
+    "title": "Lantern VPN Key Exposure Persists in Test APK",
+    "summary": "Lantern VPN’s December breach exposed the private signing key for its Android app, still used on the test build from the vendor’s channel. The key compromise allows attackers to sign malicious APKs that could be mistaken for legitimate updates, though no misuse evidence exists.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "publishedAt": "2026-12-29T04:07:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lantern-vpn-key-exposure-persists-in-test-apk",
+      "article-478faa71",
+      "478faa71",
+      "lantern-vpn-key-exposure-persists-in-test-apk-1de0a3"
+    ]
+  },
+  {
+    "slug": "citrix-endpoint-management-data-theft-forces-crede-4707fa52",
+    "title": "Citrix Endpoint Management Data Theft Forces Credential Rotation",
+    "summary": "Citrix Endpoint Management (CEM) suffered a breach where attackers accessed customer data stored in the cloud service. The breach exposed credentials and sensitive information, potentially enabling credential theft or lateral movement, though the extent of exploitation remains unclear. Citrix recommends all users rotate every credential configured through CEM and to audit stored secrets, with no patch yet available.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "publishedAt": "2026-12-29T03:48:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-endpoint-management-data-theft-forces-crede",
+      "article-4707fa52",
+      "4707fa52",
+      "citrix-endpoint-management-data-theft-forces-crede-8e7c78",
+      "citrix-endpoint-management-data-theft-forces-credential-rota"
+    ]
+  },
+  {
+    "slug": "ai-driven-attack-automates-vpn-breach-ec9c3d46",
+    "title": "AI-Driven Attack Automates VPN Breach",
+    "summary": "An attacker leveraged AI to autonomously locate an exposed VPN gateway and launch a series of exploit attempts. The AI repeatedly rewrote the exploit after each failure, eventually achieving unauthorized access within twenty minutes, demonstrating a self-learning attack loop. Security teams should harden VPN configurations, enforce multi-factor authentication, and deploy AI-driven monitoring to detect and block automated exploitation attempts.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "publishedAt": "2026-12-29T03:18:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-driven-attack-automates-vpn-breach",
+      "article-ec9c3d46",
+      "ec9c3d46",
+      "ai-driven-attack-automates-vpn-breach-6a6057"
+    ]
+  },
+  {
+    "slug": "ansible-galaxy-breach-steals-github-oauth-tokens-e4a8b00d",
+    "title": "Ansible Galaxy Breach Steals GitHub OAuth Tokens",
+    "summary": "Attackers breached Ansible Galaxy, the public Ansible automation registry, and uploaded malicious collections designed to run on Galaxy servers and exfiltrate credentials. The payload queries Galaxy's database for users’ GitHub OAuth tokens, the access keys issued when users authenticate via GitHub, enabling credential theft. Security teams should revoke compromised tokens, audit Galaxy access logs, and apply any available vendor mitigations.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "publishedAt": "2026-12-29T03:17:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ansible-galaxy-breach-steals-github-oauth-tokens",
+      "article-e4a8b00d",
+      "e4a8b00d",
+      "ansible-galaxy-breach-steals-github-oauth-tokens-50709b"
+    ]
+  },
+  {
     "slug": "mailcow-alerts-to-sogo-flaw-exposing-all-mailboxes-89a4e28a",
     "title": "mailcow Alerts to SOGo Flaw Exposing All Mailboxes",
     "summary": "Attackers exploit a flaw in SOGo, the webmail service enabled by default in mailcow, allowing unauthenticated read of container files. The files hold data that can grant access to every mailbox on the server, compromising all user accounts without login. Mailcow urges users to upgrade to the patch that fixes the SOGo flaw or disable SOGo to mitigate the risk.",
@@ -81,6 +173,28 @@ export const news: NewsBrief[] = [
       "article-e9b490ba",
       "e9b490ba",
       "cyberattack-blocks-access-to-scientific-journals-5213f3"
+    ]
+  },
+  {
+    "slug": "cisa-adds-three-exploited-vulnerabilities-to-kev-e4a1c6b1",
+    "title": "CISA Adds Three Exploited Vulnerabilities to KEV",
+    "summary": "CISA incorporated three actively exploited vulnerabilities-Movable Type CVE-2026-139968, SonicWall SMA 1000 CVE-2026-152654, and Rocket TE Web CVE-2026-155261-into its KEV list. Each flaw enables remote code execution or privilege escalation via crafted inputs, and all have public proof-of-concept exploits, raising the risk for affected systems. Administrators should apply vendor patches immediately and monitor for any related intrusion activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CyberNews AI",
+    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-sonicwall-sma-rocket-te",
+    "publishedAt": "2026-12-28T18:10:00.000Z",
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-three-exploited-vulnerabilities-to-kev",
+      "article-e4a1c6b1",
+      "e4a1c6b1",
+      "cisa-adds-three-exploited-vulnerabilities-to-kev-64297e"
     ]
   },
   {
@@ -176,6 +290,89 @@ export const news: NewsBrief[] = [
       "89f9008a",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "microsoft-cve-2026-69582-elevation-of-privilege-vu-5905f4d2",
+    "title": "Microsoft CVE-2026-69582 Elevation of Privilege Vulnerability",
+    "summary": "Microsoft disclosed CVE-2026-69582, an elevation of privilege flaw in the Windows Volume Manager Extension Driver. The vulnerability allows local attackers to gain higher privileges by manipulating volume manager operations, potentially leading to system compromise, though no active exploitation has been reported.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69582"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-cve-2026-69582-elevation-of-privilege-vu",
+      "article-5905f4d2",
+      "5905f4d2",
+      "microsoft-cve-2026-69582-elevation-of-privilege-vu-745a5e",
+      "microsoft-cve-2026-69582-elevation-of-privilege-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "microsoft-cve-2026-69572-smb-client-disclosure-30f2f4fb",
+    "title": "Microsoft CVE-2026-69572 SMB Client Disclosure",
+    "summary": "Microsoft disclosed CVE-2026-69572, an information disclosure flaw in the Windows SMB Client. The flaw permits local users to read sensitive data from SMB shares, potentially exposing credentials and other confidential information, though no exploitation has been observed. Microsoft has released a patch in the latest cumulative update; administrators should apply it to prevent data leakage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69572"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-cve-2026-69572-smb-client-disclosure",
+      "article-30f2f4fb",
+      "30f2f4fb",
+      "microsoft-cve-2026-69572-smb-client-disclosure-745a5e"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-ntfs-elevation-vulnerability-ack-66f8f421",
+    "title": "Microsoft Windows NTFS Elevation Vulnerability Acknowledged",
+    "summary": "Microsoft acknowledged a Windows NTFS elevation of privilege flaw affecting NTFS file system handling. The flaw, identified as CVE-2026-69875, permits privilege escalation by manipulating NTFS metadata, but no active exploitation has been reported. No patch is currently available; the acknowledgement is informational, and users should monitor Microsoft for future updates.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69875"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-ntfs-elevation-vulnerability-ack",
+      "article-66f8f421",
+      "66f8f421",
+      "microsoft-windows-ntfs-elevation-vulnerability-ack-745a53",
+      "microsoft-windows-ntfs-elevation-vulnerability-acknowledged"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-error-reporting-elevation-vulner-386091dc",
+    "title": "Microsoft Windows Error Reporting Elevation Vulnerability Acknowledged",
+    "summary": "Microsoft acknowledged a Windows Error Reporting elevation of privilege flaw affecting the error reporting subsystem. The flaw, CVE-2026-69896, allows privilege escalation via crafted error reports, but no exploitation has been observed. No patch is available yet; the update is informational, and users should watch for future fixes in production environments.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69896"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-error-reporting-elevation-vulner",
+      "article-386091dc",
+      "386091dc",
+      "microsoft-windows-error-reporting-elevation-vulner-745a53",
+      "microsoft-windows-error-reporting-elevation-vulnerability-ac"
     ]
   },
   {
@@ -9419,190 +9616,6 @@ export const news: NewsBrief[] = [
       "article-1193e44f",
       "1193e44f",
       "red-hat-releases-libimobiledevice-security-update-2efd1d"
-    ]
-  },
-  {
-    "slug": "open-weight-ai-models-near-closed-model-hacking-ca-374a616c",
-    "title": "Open-Weight AI Models Near Closed-Model Hacking Capabilities",
-    "summary": "New tests by Irregular show that freely downloadable open-weight AI models can execute multi-stage cyberattacks with minimal assistance. These models, whose weights are publicly available, are improving at a rate that narrows the gap to closed models by roughly three to four months. Security teams should monitor the proliferation of open-weight models and assess potential misuse in automated attack frameworks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
-    "publishedAt": "2026-12-22T07:17:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "open-weight-ai-models-near-closed-model-hacking-ca",
-      "article-374a616c",
-      "374a616c",
-      "open-weight-ai-models-near-closed-model-hacking-ca-36269f",
-      "open-weight-ai-models-near-closed-model-hacking-capabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-security-update-c2f0c851",
-    "title": "Red Hat Issues gstreamer1 Security Update",
-    "summary": "Red Hat released a security update for gstreamer1 on RHEL 10.0 EUS to fix a critical vulnerability in the system. The patch addresses an unspecified flaw referenced by CVE links, with a CVSS score indicating moderate risk in the media framework. Apply RHSA-2026-121371 immediately to prevent potential exploitation of the media framework.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121371",
-    "publishedAt": "2026-12-22T07:15:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-security-update",
-      "article-c2f0c851",
-      "c2f0c851",
-      "red-hat-issues-gstreamer1-security-update-2efd1d"
-    ]
-  },
-  {
-    "slug": "apple-fixes-ios-zero-day-cve-2026-145459-0b5c2357",
-    "title": "Apple Fixes iOS Zero-Day CVE-2026-145459",
-    "summary": "Apple patched a zero-day iOS flaw that could enable arbitrary code execution. The vulnerability, CVE-2026-145459, was identified by OpenAI’s GPT-6.2 Cyber model and poses a high-risk exploitation vector, though no wild attacks have been reported. Apple released the fix in the latest iOS update; users should apply it immediately to eliminate the threat.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-    "publishedAt": "2026-12-22T07:06:58.000Z",
-    "cves": [
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-fixes-ios-zero-day-cve-2026-145459",
-      "article-0b5c2357",
-      "0b5c2357",
-      "apple-fixes-ios-zero-day-cve-2026-145459-58edc5"
-    ]
-  },
-  {
-    "slug": "ai-agent-security-reduce-approvals-not-attention-f937811b",
-    "title": "AI Agent Security: Reduce Approvals, Not Attention",
-    "summary": "The interview with Incode CEO Ricardo Amper highlights the pitfalls of over-approving AI agent requests, a practice that can dilute security oversight. Without agent identities, constrained permissions, and audit trails, the system risks unauthorized actions and audit gaps, undermining accountability. Security teams should enforce human sign-off for critical decisions, assign unique identities, limit permissions per agent, and maintain action logs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
-    "publishedAt": "2026-12-22T07:00:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-security-reduce-approvals-not-attention",
-      "article-f937811b",
-      "f937811b",
-      "ai-agent-security-reduce-approvals-not-attention-30bcac"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-b6fcd29b",
-    "title": "Red Hat releases tigervnc update for RHEL 9.6 EUS",
-    "summary": "Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121338",
-    "publishedAt": "2026-12-22T06:55:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-tigervnc-update-for-rhel-9-6-eus",
-      "article-b6fcd29b",
-      "b6fcd29b",
-      "red-hat-releases-tigervnc-update-for-rhel-9-6-eus-2efd1c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121334-important-tigervnc-security-updat-d2993f87",
-    "title": "RHSA-2026:121334: Important: tigervnc security update",
-    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121334",
-    "publishedAt": "2026-12-22T06:52:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121334-important-tigervnc-security-updat",
-      "article-d2993f87",
-      "d2993f87",
-      "rhsa-2026-121334-important-tigervnc-security-updat-2efd1c",
-      "rhsa-2026-121334-important-tigervnc-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2e97def3",
-    "title": "Red Hat releases tigervnc update for RHEL 9.2 SAP",
-    "summary": "Red Enterprise Linux users face a flaw in tigervnc, prompting Red Hat to issue an update for RHEL 9.6 EUS and RHEL 9.2 SAP. The flaw carries an Important impact rating and a CVSS base score in the CVE references, but no active exploitation is known. Red Hat recommends applying the tigervnc patch immediately through standard update channels.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121335",
-    "publishedAt": "2026-12-22T06:51:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-tigervnc-update-for-rhel-9-2-sap",
-      "article-2e97def3",
-      "2e97def3",
-      "red-hat-releases-tigervnc-update-for-rhel-9-2-sap-2efd1c"
-    ]
-  },
-  {
-    "slug": "cloudflare-1-1-1-1-stops-serving-belgian-ips-4487d840",
-    "title": "Cloudflare 1.1.1.1 Stops Serving Belgian IPs",
-    "summary": "Cloudflare will stop returning answers for Belgian IPs from its public resolver 1.1.1.1 on January 9, 2027, affecting devices that depend on it. The change will cause DNS failures for IoT appliances and other systems using 1.1.1.1, potentially disrupting connectivity. Admins should switch to alternative DNS servers, update device configurations, and verify resolution paths to prevent outages.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33648",
-    "publishedAt": "2026-12-22T06:48:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-1-1-1-1-stops-serving-belgian-ips",
-      "article-4487d840",
-      "4487d840",
-      "cloudflare-1-1-1-1-stops-serving-belgian-ips-57dd85"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tigervnc-update-for-rhel-9-4-cd5b8993",
-    "title": "Red Hat Issues Tigervnc Update for RHEL 9.4",
-    "summary": "Red Hat released a security update for Tigervnc on RHEL 9.4 Update Services for SAP Solutions. The update fixes vulnerabilities rated Important, with CVSS base scores linked via CVE references, potentially enabling remote code execution. Apply the latest Tigervnc package from the RHEL 9.4 repository to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121336",
-    "publishedAt": "2026-12-22T06:39:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tigervnc-update-for-rhel-9-4",
-      "article-cd5b8993",
-      "cd5b8993",
-      "red-hat-issues-tigervnc-update-for-rhel-9-4-2efd1c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tigervnc-update-for-rhel-8-6-ef92875b",
-    "title": "Red Hat Issues Tigervnc Update for RHEL 8.6",
-    "summary": "Red Hat released a security update for Tigervnc on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses vulnerabilities rated Important, with CVSS base scores available via CVE references, which could allow remote code execution. Install the latest Tigervnc package from the RHEL 8.6 repository to remediate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121340",
-    "publishedAt": "2026-12-22T06:34:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tigervnc-update-for-rhel-8-6",
-      "article-ef92875b",
-      "ef92875b",
-      "red-hat-issues-tigervnc-update-for-rhel-8-6-2efd1c"
     ]
   }
 ];
