@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:43:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:42:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Yale New Haven Health Breach From VPN MFA Disablement</title>
+      <link>https://secubuzz.com/news/yale-new-haven-health-breach-from-vpn-mfa-disablem-4285be6e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yale-new-haven-health-breach-from-vpn-mfa-disablem-4285be6e</guid>
+      <description><![CDATA[A hacker accessed Yale New Haven Health’s patient data after a firewall engineer temporarily disabled multifactor authentication on the system’s VPN in October 2024. The lapse exposed 5.83 million patient records, triggering state attorney general investigations and a $7 million settlement. Health system must enforce MFA on VPNs, conduct comprehensive access reviews, and comply with the settlement’s security requirements.]]></description>
+      <pubDate>Tue, 29 Dec 2026 13:27:00 GMT</pubDate>
+      <source url="https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Russia Arrests Cybersecurity Executive Alleged to Spy for Ukraine</title>
+      <link>https://secubuzz.com/news/russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac</guid>
+      <description><![CDATA[The Russian FSB detained the head of a domestic cybersecurity firm, alleging he used his network access to spy for Ukraine. The arrest highlights Russia's counter-intelligence push against perceived Ukrainian cyber threats, with no reported data breaches. Security teams should review internal access controls, monitor anomalous outbound traffic, and enforce strict separation of duties to mitigate insider-threat risks.]]></description>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://therecord.media/russia-ukraine-cyber-arrest-fsb">The Record</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
+      <link>https://secubuzz.com/news/laravel-livewire-patches-critical-flaw-that-could-639945fa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/laravel-livewire-patches-critical-flaw-that-could-639945fa</guid>
+      <description><![CDATA[Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.]]></description>
+      <pubDate>Tue, 29 Dec 2026 12:31:15 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Removes Ansible Galaxy After Breach</title>
       <link>https://secubuzz.com/news/red-hat-removes-ansible-galaxy-after-breach-c79c372d</link>
@@ -17,6 +44,33 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Framework to Counter AI-Driven Intrusion Automation</title>
+      <link>https://secubuzz.com/news/framework-to-counter-ai-driven-intrusion-automatio-099bfc7a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/framework-to-counter-ai-driven-intrusion-automatio-099bfc7a</guid>
+      <description><![CDATA[A new defensive framework addresses agentic attacks where attackers delegate intrusion to AI agents. These agentic frameworks automate scanning, exploitation, and persistence, operating continuously without human oversight, increasing attack frequency and reducing detection. The framework proposes monitoring agent behavior, restricting tool access, and implementing planner controls to limit autonomous decision-making, encouraging security teams to adopt AI-aware defenses.]]></description>
+      <pubDate>Tue, 29 Dec 2026 12:15:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Weak DKIM RSA Keys Persist Across Major Sites</title>
+      <link>https://secubuzz.com/news/weak-dkim-rsa-keys-persist-across-major-sites-6063b514</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/weak-dkim-rsa-keys-persist-across-major-sites-6063b514</guid>
+      <description><![CDATA[A 2012 study uncovered that many high-profile domains used RSA keys as short as 384 bits for DKIM, far below recommended sizes. The flaw persisted in over 4,000 of 12,000 domains and still affects nearly 2,500 sites after fourteen years, risking key-compromise. Organizations should audit DKIM key lengths, upgrade to at least 2048-bit RSA or ECC, and enforce key-rotation policies.]]></description>
+      <pubDate>Tue, 29 Dec 2026 12:04:28 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html">Schneier on Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Protect Accounts After Phone Loss</title>
+      <link>https://secubuzz.com/news/protect-accounts-after-phone-loss-f5e18d0d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/protect-accounts-after-phone-loss-f5e18d0d</guid>
+      <description><![CDATA[When a smartphone is lost or stolen, immediate actions can prevent unauthorized access to financial accounts and personal data. Security teams should remotely lock or wipe the device, change passwords for linked services, and monitor for suspicious activity. Implementing two-factor authentication and device-management policies further reduces the risk of credential compromise after theft.]]></description>
+      <pubDate>Tue, 29 Dec 2026 11:53:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>51 ToolShell Requests Hit Honeypot</title>
       <link>https://secubuzz.com/news/51-toolshell-requests-hit-honeypot-9df0b54a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/51-toolshell-requests-hit-honeypot-9df0b54a</guid>
@@ -24,6 +78,15 @@
       <pubDate>Tue, 29 Dec 2026 11:22:43 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33658">SANS Internet Storm Center</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apache ActiveMQ RCE Exploit via WebSocket Vulnerability</title>
+      <link>https://secubuzz.com/news/apache-activemq-rce-exploit-via-websocket-vulnerab-04b5a12a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-activemq-rce-exploit-via-websocket-vulnerab-04b5a12a</guid>
+      <description><![CDATA[Apache disclosed CVE-2026-149118, a critical flaw in ActiveMQ Classic that permits remote attackers to execute code without authentication through a reachable WebSocket connector. The vulnerability enables unauthenticated remote code execution, potentially compromising broker servers and exposing sensitive messaging traffic. Administrators should upgrade to 5.19.13 or 6.4.1, disable the WebSocket connector if unused, and apply vendor patches immediately.]]></description>
+      <pubDate>Tue, 29 Dec 2026 11:14:58 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/apache-activemq-flaw/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Defender Fails to Block Malicious Sites on iOS 27</title>
@@ -62,10 +125,10 @@
       <category>CVE</category>
     </item>
     <item>
-      <title>Linux IPv6 Flaw Lets Hackers Bypass Firewalls</title>
-      <link>https://secubuzz.com/news/linux-ipv6-flaw-lets-hackers-bypass-firewalls-ba7d13b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-ipv6-flaw-lets-hackers-bypass-firewalls-ba7d13b4</guid>
-      <description><![CDATA[The BunkerBuster flaw (CVE-2026-157642) lets remote attackers bypass Linux firewalls via crafted IPv6 traffic, exposing hidden services on Ubuntu and Arch. The kernel misprocesses source address validation, allowing attackers to reach firewall-blocked services without authentication. A patch is in the latest kernel releases; update to 6.8 or newer and apply the firewall rule fix.]]></description>
+      <title>BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls</title>
+      <link>https://secubuzz.com/news/bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3</guid>
+      <description><![CDATA[A Linux kernel flaw, BunkerBuster (CVE-2026-157642), allows attackers to reach services blocked by IPv6 firewall rules. The vulnerability misprocesses source address validation, enabling crafted IPv6 packets to bypass firewall checks and expose hidden SSH or other services. Kernel developers have released patches in version 6.8 and newer; administrators should update immediately and apply the firewall rule fix.]]></description>
       <pubDate>Tue, 29 Dec 2026 08:56:13 GMT</pubDate>
       <source url="https://cybersecuritynews.com/linux-firewalls-bypass-flaw/">Cyber Security News</source>
       <category>CVE</category>
@@ -197,10 +260,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Citrix Endpoint Management Cloud Breach Exposes Credentials on Dec 24, 2026</title>
-      <link>https://secubuzz.com/news/citrix-endpoint-management-cloud-breach-exposes-cr-41ebd867</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-endpoint-management-cloud-breach-exposes-cr-41ebd867</guid>
-      <description><![CDATA[On December 24, 2026, attackers breached Citrix Endpoint Management cloud, compromising customer data and credentials. The intrusion exploited an authentication flaw in the service’s API, allowing privileged access and exfiltration of user credentials and API keys. Citrix terminated attacker sessions, rebuilt the service on new servers, notified customers, revoked compromised credentials, and urged MFA and patching.]]></description>
+      <title>Citrix Endpoint Management Cloud Breach Exposes Customer Credentials on Dec 24, 2026</title>
+      <link>https://secubuzz.com/news/citrix-endpoint-management-cloud-breach-exposes-cu-5b585948</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-endpoint-management-cloud-breach-exposes-cu-5b585948</guid>
+      <description><![CDATA[Citrix Endpoint Management cloud was breached on December 24, 2026, exposing customer credentials and API keys. The attack exploited an authentication flaw in the service’s API, granting privileged access and enabling credential exfiltration. Citrix terminated attacker sessions, rebuilt the service on new servers, notified customers, revoked compromised credentials, and urged MFA and patching.]]></description>
       <pubDate>Tue, 29 Dec 2026 04:54:25 GMT</pubDate>
       <source url="https://cybersecuritynews.com/citrix-cloud-breach/">Cyber Security News</source>
       <category>Breach</category>
@@ -393,69 +456,6 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Windows Core Messaging Elevation of Privilege Vulnerability</title>
-      <link>https://secubuzz.com/news/windows-core-messaging-elevation-of-privilege-vuln-b95f4af5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-core-messaging-elevation-of-privilege-vuln-b95f4af5</guid>
-      <description><![CDATA[CVE-2026-70584 is an elevation of privilege flaw in Windows Core Messaging that could allow local users to gain higher privileges. The flaw arises from improper handling of message acknowledgements, and no public exploit has been disclosed, rated medium severity. Microsoft has issued a cumulative update addressing the flaw; security teams should apply the patch promptly to prevent privilege escalation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows NFS Portmapper Elevation of Privilege Vulnerability</title>
-      <link>https://secubuzz.com/news/windows-nfs-portmapper-elevation-of-privilege-vuln-dff53ccd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-nfs-portmapper-elevation-of-privilege-vuln-dff53ccd</guid>
-      <description><![CDATA[CVE-2026-71334 is an elevation of privilege flaw in Windows NFS Portmapper that could allow local users to gain higher privileges. The vulnerability results from improper validation of portmapper requests, and no public exploit has been reported, rated medium severity. Microsoft has released a cumulative update addressing the issue; administrators should apply the patch to prevent privilege escalation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Publishes CVE-2026-69301 Elevation of Privilege Fix</title>
-      <link>https://secubuzz.com/news/microsoft-publishes-cve-2026-69301-elevation-of-pr-cc52c029</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-cve-2026-69301-elevation-of-pr-cc52c029</guid>
-      <description><![CDATA[Microsoft released an informational update for CVE-2026-69301, a Windows Win32k elevation of privilege vulnerability affecting the Windows kernel. The flaw permits local privilege escalation by manipulating the Win32k graphics subsystem, potentially allowing an attacker to gain SYSTEM rights on the affected machine. Microsoft has issued a patch in the latest cumulative update; administrators should apply it immediately to prevent exploitation.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Discloses Windows CD-ROM Driver Privilege Escalation</title>
-      <link>https://secubuzz.com/news/microsoft-discloses-windows-cd-rom-driver-privileg-6eb0cd6a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-discloses-windows-cd-rom-driver-privileg-6eb0cd6a</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-69283, an elevation of privilege flaw in the Windows CD-ROM driver, exploitable locally. The flaw lets a local attacker gain higher privileges by manipulating driver input handling, potentially enabling SYSTEM-level escalation; no public exploit reported. Microsoft issued an informational update; users should apply the latest Windows update or install the vendor patch to mitigate the flaw.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Discloses Device Association Broker Elevation</title>
-      <link>https://secubuzz.com/news/microsoft-discloses-device-association-broker-elev-cfa03608</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-discloses-device-association-broker-elev-cfa03608</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-69314, an elevation of privilege flaw in the Windows Device Association Broker Service, exploitable locally. The flaw lets a local attacker manipulate service requests, potentially escalating privileges to SYSTEM level; no public exploit reported. Microsoft issued an informational update; users should apply the latest Windows update or install the vendor patch to mitigate the flaw.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-56172: Windows VHD Driver Elevation Flaw</title>
-      <link>https://secubuzz.com/news/cve-2026-56172-windows-vhd-driver-elevation-flaw-173229dc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-56172-windows-vhd-driver-elevation-flaw-173229dc</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-56172, an elevation of privilege flaw in the Windows VHD miniport driver. The flaw permits a local attacker to gain higher privileges by manipulating the driver, but no public exploit has been reported. Microsoft has issued a patch in the latest cumulative update; administrators should apply it to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USB Audio Driver Elevation Vulnerability CVE-2026-69270</title>
-      <link>https://secubuzz.com/news/usb-audio-driver-elevation-vulnerability-cve-2026-6ef12e0e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usb-audio-driver-elevation-vulnerability-cve-2026-6ef12e0e</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-69270, an elevation of privilege flaw in the Windows USB Audio Class driver (usbaudio.sys). The flaw permits a local attacker to gain higher privileges by manipulating the driver, but no public exploit has been reported. Microsoft issued a patch in the latest cumulative update; administrators should apply it to mitigate the risk.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270">Microsoft MSRC</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

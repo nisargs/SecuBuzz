@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "yale-new-haven-health-breach-from-vpn-mfa-disablem-4285be6e",
+    "title": "Yale New Haven Health Breach From VPN MFA Disablement",
+    "summary": "A hacker accessed Yale New Haven Health’s patient data after a firewall engineer temporarily disabled multifactor authentication on the system’s VPN in October 2024. The lapse exposed 5.83 million patient records, triggering state attorney general investigations and a $7 million settlement. Health system must enforce MFA on VPNs, conduct comprehensive access reviews, and comply with the settlement’s security requirements.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+    "publishedAt": "2026-12-29T13:27:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yale-new-haven-health-breach-from-vpn-mfa-disablem",
+      "article-4285be6e",
+      "4285be6e",
+      "yale-new-haven-health-breach-from-vpn-mfa-disablem-7cf8d1",
+      "yale-new-haven-health-breach-from-vpn-mfa-disablement"
+    ]
+  },
+  {
+    "slug": "russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac",
+    "title": "Russia Arrests Cybersecurity Executive Alleged to Spy for Ukraine",
+    "summary": "The Russian FSB detained the head of a domestic cybersecurity firm, alleging he used his network access to spy for Ukraine. The arrest highlights Russia's counter-intelligence push against perceived Ukrainian cyber threats, with no reported data breaches. Security teams should review internal access controls, monitor anomalous outbound traffic, and enforce strict separation of duties to mitigate insider-threat risks.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+    "publishedAt": "2026-12-29T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russia-arrests-cybersecurity-executive-alleged-to",
+      "article-d5eb69ac",
+      "d5eb69ac",
+      "russia-arrests-cybersecurity-executive-alleged-to-124b8d",
+      "russia-arrests-cybersecurity-executive-alleged-to-spy-for-uk"
+    ]
+  },
+  {
+    "slug": "laravel-livewire-patches-critical-flaw-that-could-639945fa",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "publishedAt": "2026-12-29T12:31:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "laravel-livewire-patches-critical-flaw-that-could",
+      "article-639945fa",
+      "639945fa",
+      "laravel-livewire-patches-critical-flaw-that-could-4d383b",
+      "laravel-livewire-patches-critical-flaw-that-could-let-unauth"
+    ]
+  },
+  {
     "slug": "red-hat-removes-ansible-galaxy-after-breach-c79c372d",
     "title": "Red Hat Removes Ansible Galaxy After Breach",
     "summary": "Red Hat has taken its Ansible Galaxy community hub offline after a security breach was reported by Lava. The breach involved unauthorized access to Galaxy, but no evidence of data exfiltration or credential compromise has been disclosed. Red Hat is investigating and has suspended the service; users should monitor for updates and apply forthcoming patches.",
@@ -29,6 +86,61 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "framework-to-counter-ai-driven-intrusion-automatio-099bfc7a",
+    "title": "Framework to Counter AI-Driven Intrusion Automation",
+    "summary": "A new defensive framework addresses agentic attacks where attackers delegate intrusion to AI agents. These agentic frameworks automate scanning, exploitation, and persistence, operating continuously without human oversight, increasing attack frequency and reducing detection. The framework proposes monitoring agent behavior, restricting tool access, and implementing planner controls to limit autonomous decision-making, encouraging security teams to adopt AI-aware defenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "publishedAt": "2026-12-29T12:15:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "framework-to-counter-ai-driven-intrusion-automatio",
+      "article-099bfc7a",
+      "099bfc7a",
+      "framework-to-counter-ai-driven-intrusion-automatio-4502a6",
+      "framework-to-counter-ai-driven-intrusion-automation"
+    ]
+  },
+  {
+    "slug": "weak-dkim-rsa-keys-persist-across-major-sites-6063b514",
+    "title": "Weak DKIM RSA Keys Persist Across Major Sites",
+    "summary": "A 2012 study uncovered that many high-profile domains used RSA keys as short as 384 bits for DKIM, far below recommended sizes. The flaw persisted in over 4,000 of 12,000 domains and still affects nearly 2,500 sites after fourteen years, risking key-compromise. Organizations should audit DKIM key lengths, upgrade to at least 2048-bit RSA or ECC, and enforce key-rotation policies.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+    "publishedAt": "2026-12-29T12:04:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "weak-dkim-rsa-keys-persist-across-major-sites",
+      "article-6063b514",
+      "6063b514",
+      "weak-dkim-rsa-keys-persist-across-major-sites-bbff8a"
+    ]
+  },
+  {
+    "slug": "protect-accounts-after-phone-loss-f5e18d0d",
+    "title": "Protect Accounts After Phone Loss",
+    "summary": "When a smartphone is lost or stolen, immediate actions can prevent unauthorized access to financial accounts and personal data. Security teams should remotely lock or wipe the device, change passwords for linked services, and monitor for suspicious activity. Implementing two-factor authentication and device-management policies further reduces the risk of credential compromise after theft.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
+    "publishedAt": "2026-12-29T11:53:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "protect-accounts-after-phone-loss",
+      "article-f5e18d0d",
+      "f5e18d0d",
+      "protect-accounts-after-phone-loss-7a3073"
+    ]
+  },
+  {
     "slug": "51-toolshell-requests-hit-honeypot-9df0b54a",
     "title": "51 ToolShell Requests Hit Honeypot",
     "summary": "51 ToolShell requests hit a honeypot, indicating reconnaissance activity. ToolShell is a scanning tool that probes for vulnerable services, but no exploitation was observed during the 51 attempts. Security teams should continue daily monitoring honeypot logs, update detection signatures, and maintain isolation to prevent accidental exposure and ensure network segmentation.",
@@ -44,6 +156,27 @@ export const news: NewsBrief[] = [
       "article-9df0b54a",
       "9df0b54a",
       "51-toolshell-requests-hit-honeypot-57dd85"
+    ]
+  },
+  {
+    "slug": "apache-activemq-rce-exploit-via-websocket-vulnerab-04b5a12a",
+    "title": "Apache ActiveMQ RCE Exploit via WebSocket Vulnerability",
+    "summary": "Apache disclosed CVE-2026-149118, a critical flaw in ActiveMQ Classic that permits remote attackers to execute code without authentication through a reachable WebSocket connector. The vulnerability enables unauthenticated remote code execution, potentially compromising broker servers and exposing sensitive messaging traffic. Administrators should upgrade to 5.19.13 or 6.4.1, disable the WebSocket connector if unused, and apply vendor patches immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apache-activemq-flaw/",
+    "publishedAt": "2026-12-29T11:14:58.000Z",
+    "cves": [
+      "CVE-2026-149118"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-activemq-rce-exploit-via-websocket-vulnerab",
+      "article-04b5a12a",
+      "04b5a12a",
+      "apache-activemq-rce-exploit-via-websocket-vulnerab-27dcc9",
+      "apache-activemq-rce-exploit-via-websocket-vulnerability"
     ]
   },
   {
@@ -124,9 +257,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "linux-ipv6-flaw-lets-hackers-bypass-firewalls-ba7d13b4",
-    "title": "Linux IPv6 Flaw Lets Hackers Bypass Firewalls",
-    "summary": "The BunkerBuster flaw (CVE-2026-157642) lets remote attackers bypass Linux firewalls via crafted IPv6 traffic, exposing hidden services on Ubuntu and Arch. The kernel misprocesses source address validation, allowing attackers to reach firewall-blocked services without authentication. A patch is in the latest kernel releases; update to 6.8 or newer and apply the firewall rule fix.",
+    "slug": "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3",
+    "title": "BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls",
+    "summary": "A Linux kernel flaw, BunkerBuster (CVE-2026-157642), allows attackers to reach services blocked by IPv6 firewall rules. The vulnerability misprocesses source address validation, enabling crafted IPv6 packets to bypass firewall checks and expose hidden SSH or other services. Kernel developers have released patches in version 6.8 and newer; administrators should update immediately and apply the firewall rule fix.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "Cyber Security News",
@@ -135,12 +268,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-157642"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ],
     "aliases": [
-      "linux-ipv6-flaw-lets-hackers-bypass-firewalls",
-      "article-ba7d13b4",
-      "ba7d13b4",
-      "linux-ipv6-flaw-lets-hackers-bypass-firewalls-713387"
+      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let",
+      "article-194509b3",
+      "194509b3",
+      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-713387",
+      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-lets-attacker"
     ]
   },
   {
@@ -406,9 +545,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "citrix-endpoint-management-cloud-breach-exposes-cr-41ebd867",
-    "title": "Citrix Endpoint Management Cloud Breach Exposes Credentials on Dec 24, 2026",
-    "summary": "On December 24, 2026, attackers breached Citrix Endpoint Management cloud, compromising customer data and credentials. The intrusion exploited an authentication flaw in the service’s API, allowing privileged access and exfiltration of user credentials and API keys. Citrix terminated attacker sessions, rebuilt the service on new servers, notified customers, revoked compromised credentials, and urged MFA and patching.",
+    "slug": "citrix-endpoint-management-cloud-breach-exposes-cu-5b585948",
+    "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Credentials on Dec 24, 2026",
+    "summary": "Citrix Endpoint Management cloud was breached on December 24, 2026, exposing customer credentials and API keys. The attack exploited an authentication flaw in the service’s API, granting privileged access and enabling credential exfiltration. Citrix terminated attacker sessions, rebuilt the service on new servers, notified customers, revoked compromised credentials, and urged MFA and patching.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
@@ -419,14 +558,18 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      },
+      {
+        "source": "The Record",
+        "sourceUrl": "https://therecord.media/citrix-cyberattack-breach-cloud"
       }
     ],
     "aliases": [
-      "citrix-endpoint-management-cloud-breach-exposes-cr",
-      "article-41ebd867",
-      "41ebd867",
-      "citrix-endpoint-management-cloud-breach-exposes-cr-72f87b",
-      "citrix-endpoint-management-cloud-breach-exposes-credentials-"
+      "citrix-endpoint-management-cloud-breach-exposes-cu",
+      "article-5b585948",
+      "5b585948",
+      "citrix-endpoint-management-cloud-breach-exposes-cu-72f87b",
+      "citrix-endpoint-management-cloud-breach-exposes-customer-cre"
     ]
   },
   {
@@ -2211,9 +2354,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-confirms-exploitation-of-sonicwall-authentica-ad3092d3",
-    "title": "CISA Confirms Exploitation of SonicWall Authentication Bypass CVE-2026-152654",
-    "summary": "CISA confirmed that the SonicWall SMA1000 authentication bypass vulnerability (CVE-2026-152654) is actively exploited against federal agencies. The flaw allows attackers to bypass authentication, gain unauthorized access, and potentially execute arbitrary code on affected devices. CISA urged all federal agencies to apply the vendor patch or approved workaround by Thursday to mitigate the high-risk vulnerability.",
+    "slug": "cisa-confirms-active-exploitation-of-sonicwall-sma-6a4c13c9",
+    "title": "CISA Confirms Active Exploitation of SonicWall SMA1000 Authentication Bypass (CVE-2026-152654)",
+    "summary": "Incident & Target: Federal agencies are targeted by attackers exploiting the SonicWall Secure Mobile Access 1000 authentication bypass (CVE-2026-152654). Technical Flaw & Impact: The flaw allows bypassing authentication, granting unauthorized access and potential code execution on affected devices. Action & Remediation: CISA urges immediate patching or approved workaround, monitoring, and disabling vulnerable features.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "CISA",
@@ -2226,14 +2369,18 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
       }
     ],
     "aliases": [
-      "cisa-confirms-exploitation-of-sonicwall-authentica",
-      "article-ad3092d3",
-      "ad3092d3",
-      "cisa-confirms-exploitation-of-sonicwall-authentica-392f98",
-      "cisa-confirms-exploitation-of-sonicwall-authentication-bypas"
+      "cisa-confirms-active-exploitation-of-sonicwall-sma",
+      "article-6a4c13c9",
+      "6a4c13c9",
+      "cisa-confirms-active-exploitation-of-sonicwall-sma-392f98",
+      "cisa-confirms-active-exploitation-of-sonicwall-sma1000-authe"
     ]
   },
   {
@@ -9530,117 +9677,6 @@ export const news: NewsBrief[] = [
       "4a427411",
       "rhsa-2026-121400-important-gstreamer1-security-upd-2efd20",
       "rhsa-2026-121400-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-28cf702d",
-    "title": "Red Hat Kernel Update for RHEL 8.6 Addresses Flaws",
-    "summary": "Red Hat released a kernel update for RHEL 8.6 Advanced Mission Critical and Extended Update Support, patching multiple kernel flaws that could enable privilege escalation or remote code execution. The update addresses several CVE-identified vulnerabilities with CVSS base scores listed in the references, but no active exploitation has been reported. Apply the kernel patch promptly; no additional mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121398",
-    "publishedAt": "2026-12-22T09:46:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-for-rhel-8-6-addresses-flaws",
-      "article-28cf702d",
-      "28cf702d",
-      "red-hat-kernel-update-for-rhel-8-6-addresses-flaws-2efd1d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121399-important-gstreamer1-security-upd-2e513271",
-    "title": "RHSA-2026:121399: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121399",
-    "publishedAt": "2026-12-22T09:44:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121399-important-gstreamer1-security-upd",
-      "article-2e513271",
-      "2e513271",
-      "rhsa-2026-121399-important-gstreamer1-security-upd-2efd1d",
-      "rhsa-2026-121399-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "ivanti-suspends-itsm-cloud-after-credential-breach-ac6b8a98",
-    "title": "Ivanti Suspends ITSM Cloud After Credential Breach",
-    "summary": "An attacker used credentials harvested during an intrusion to target Ivanti ITSM Cloud customers, succeeding in at least one instance. The breach exploits weak credential validation and absent multi-factor authentication, enabling attackers to reuse stolen accounts for lateral movement. Ivanti halted ITSM Cloud services, released a patch enforcing MFA, and advised customers to apply the update and audit account activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-    "publishedAt": "2026-12-22T09:44:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-suspends-itsm-cloud-after-credential-breach",
-      "article-ac6b8a98",
-      "ac6b8a98",
-      "ivanti-suspends-itsm-cloud-after-credential-breach-2c61fb"
-    ]
-  },
-  {
-    "slug": "hackers-access-isp-records-plant-shells-in-13-minu-e7b8984b",
-    "title": "Hackers Access ISP Records, Plant Shells in 13 Minutes",
-    "summary": "Hackers linked to CyberStrikeAI breached an ISP's Linux server, accessing subscriber records and deploying malicious PHP shells. The attackers exploited a custom internet-facing PHP application, extracting subscriber data within seven minutes and planting scripts on three additional servers, compromising the ISP's public service. The ISP should isolate affected servers, patch the vulnerable PHP application, and audit subscriber data access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
-    "publishedAt": "2026-12-22T09:38:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-access-isp-records-plant-shells-in-13-minu",
-      "article-e7b8984b",
-      "e7b8984b",
-      "hackers-access-isp-records-plant-shells-in-13-minu-67fa6f",
-      "hackers-access-isp-records-plant-shells-in-13-minutes"
-    ]
-  },
-  {
-    "slug": "hackers-use-espionage-grade-iphone-exploit-kits-to-6fa37761",
-    "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
-    "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
-    "publishedAt": "2026-12-22T09:38:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-espionage-grade-iphone-exploit-kits-to",
-      "article-6fa37761",
-      "6fa37761",
-      "hackers-use-espionage-grade-iphone-exploit-kits-to-39cfc0",
-      "hackers-use-espionage-grade-iphone-exploit-kits-to-steal-cry"
-    ]
-  },
-  {
-    "slug": "kernel-update-for-rhel-7-els-b182ef41",
-    "title": "Kernel update for RHEL 7 ELS",
-    "summary": "Red Hat released a kernel security update for RHEL 7 Extended Lifecycle Support, addressing vulnerabilities that could allow privilege escalation or denial of service. The update contains fixes with CVSS base scores ranging from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and review the CVE links for detailed impact information.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121394",
-    "publishedAt": "2026-12-22T09:32:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-for-rhel-7-els",
-      "article-b182ef41",
-      "b182ef41",
-      "kernel-update-for-rhel-7-els-2efd1d"
     ]
   }
 ];
