@@ -1849,6 +1849,26 @@ export default {
         return new Response(null, { status: 204, headers: CORS_HEADERS });
       }
 
+      if (url.pathname === '/api/analytics/app-event' && request.method === 'POST') {
+        if (!env.DB) return new Response(null, { status: 204, headers: CORS_HEADERS });
+        try {
+          const body = await request.json().catch(() => null);
+          const eventName = String(body?.event || '').slice(0, 64).trim();
+          const ALLOWED = new Set(['app_open', 'tab_news', 'tab_advisories', 'tab_bookmarks', 'tab_settings', 'my_stack_saved', 'share_click', 'bookmark_add', 'copy_click', 'search_used']);
+          if (ALLOWED.has(eventName)) {
+            await env.DB.prepare(
+              `CREATE TABLE IF NOT EXISTS app_events (id INTEGER PRIMARY KEY AUTOINCREMENT, event_name TEXT NOT NULL, created_at TEXT NOT NULL);`
+            ).run();
+            await env.DB.prepare(
+              `INSERT INTO app_events (event_name, created_at) VALUES (?, ?);`
+            ).bind(eventName, new Date().toISOString()).run();
+          }
+        } catch (e) {
+          console.warn('Failed to record app event:', e);
+        }
+        return new Response(null, { status: 204, headers: CORS_HEADERS });
+      }
+
       // API: Telemetry for Modal Opens (Private - Admin Only, 60s in-memory cache)
       if (url.pathname === '/api/analytics/modal-opens') {
         if (!isAuthorized(request, env)) {

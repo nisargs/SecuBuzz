@@ -4,6 +4,7 @@ import { Stack, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
+import { trackAppEvent } from '../utils/analytics';
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 
@@ -64,6 +65,10 @@ export default function RootLayout() {
     Exo_700Bold: exoFonts.bold,
     Exo_800ExtraBold: exoFonts.extraBold,
   });
+
+  useEffect(() => {
+    trackAppEvent('app_open');
+  }, []);
 
   useEffect(() => {
     if (loaded || error) {

@@ -1,5 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Tabs } from 'expo-router';
+import { trackAppEvent } from '../../utils/analytics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '../../context/ThemeContext';
@@ -15,6 +16,15 @@ export default function TabsLayout() {
 
   return (
     <Tabs
+      screenListeners={{
+        tabPress: (e) => {
+          const target = e.target?.split('-')[0];
+          if (target === 'index') trackAppEvent('tab_news');
+          else if (target === 'advisories') trackAppEvent('tab_advisories');
+          else if (target === 'saved') trackAppEvent('tab_bookmarks');
+          else if (target === 'settings') trackAppEvent('tab_settings');
+        },
+      }}
       screenOptions={{
         headerShown: false,
         sceneStyle: {
