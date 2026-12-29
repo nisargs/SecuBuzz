@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "title": "Red Hat Removes Ansible Galaxy After Breach",
+    "headline": "Red Hat Removes Ansible Galaxy After Breach",
+    "summary": "Red Hat has taken its Ansible Galaxy community hub offline after a security breach was reported by Lava. The breach involved unauthorized access to Galaxy, but no evidence of data exfiltration or credential compromise has been disclosed. Red Hat is investigating and has suspended the service; users should monitor for updates and apply forthcoming patches.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-29T12:28:42.000Z",
+    "ingestedAt": "2026-12-29T12:43:25.771Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33658",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33658",
+    "title": "51 ToolShell Requests Hit Honeypot",
+    "headline": "51 ToolShell Requests Hit Honeypot",
+    "summary": "51 ToolShell requests hit a honeypot, indicating reconnaissance activity. ToolShell is a scanning tool that probes for vulnerable services, but no exploitation was observed during the 51 attempts. Security teams should continue daily monitoring honeypot logs, update detection signatures, and maintain isolation to prevent accidental exposure and ensure network segmentation.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-12-29T11:22:43.000Z",
+    "ingestedAt": "2026-12-29T12:43:28.839Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33658",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
     "title": "Defender Fails to Block Malicious Sites on iOS 27",
@@ -8246,39 +8278,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121387",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121387",
-    "title": "RHSA-2026:121387: Important: gstreamer1 security update",
-    "headline": "RHSA-2026:121387: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T09:17:27.000Z",
-    "ingestedAt": "2026-12-22T16:45:06.848Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121391",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121391",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 8.4",
-    "headline": "Red Hat Issues Kernel Security Update for RHEL 8.4",
-    "summary": "Red Hat released a kernel security update for RHEL 8.4, addressing multiple kernel vulnerabilities in the 8.4 Extended Update Support. The update has an Important security impact rating, with CVSS base scores listed for each CVE in the references, indicating moderate to high severity. Security teams should apply the update immediately and verify kernel integrity per Red Hat’s guidance.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T09:06:50.000Z",
-    "ingestedAt": "2026-12-22T10:44:17.784Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121391",
     "additionalSources": []
   }
 ]
