@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "halo2shell-zero-day-exploited-immediately-after-di-3502832e",
+    "title": "Halo2Shell Zero-Day Exploited Immediately After Disclosure",
+    "summary": "HaloPSA’s Halo2Shell zero-day was exploited within a day of disclosure, targeting self-hosted HaloPSA deployments while hosted instances were patched. The flaw allows unauthenticated remote code execution via malformed API requests, enabling attackers to gain full system control and exfiltrate data. HaloPSA has issued a patch for all self-hosted installations; administrators should apply the update immediately and verify configuration hardening.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "publishedAt": "2026-12-29T10:25:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "halo2shell-zero-day-exploited-immediately-after-di",
+      "article-3502832e",
+      "3502832e",
+      "halo2shell-zero-day-exploited-immediately-after-di-6df3e2",
+      "halo2shell-zero-day-exploited-immediately-after-disclosure"
+    ]
+  },
+  {
+    "slug": "papercut-releases-patches-for-exploited-zero-days-c3686285",
+    "title": "PaperCut Releases Patches for Exploited Zero-Days",
+    "summary": "PaperCut Software disclosed seven zero-day vulnerabilities that attackers chained up to four times to achieve remote code execution. The flaws involve improper input validation in the web interface, allowing unauthenticated users to inject malicious payloads and compromise server integrity. PaperCut has released patches for all affected versions; administrators should update promptly and review access controls to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "publishedAt": "2026-12-29T08:42:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-releases-patches-for-exploited-zero-days",
+      "article-c3686285",
+      "c3686285",
+      "papercut-releases-patches-for-exploited-zero-days-787cbd"
+    ]
+  },
+  {
+    "slug": "phoenix-contact-offline-after-data-theft-cyberatta-8269ec10",
+    "title": "Phoenix Contact Offline After Data Theft Cyberattack",
+    "summary": "Phoenix Contact, a German industrial automation firm, was hit by a cyberattack that forced its IT systems offline after attackers stole data, likely for ransomware. The breach involved exfiltration of operational data via credential-stealing techniques, but no ransomware payload was deployed. Phoenix Contact applied emergency patches, isolated affected networks, and coordinated with incident-response teams to restore services and mitigate loss.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "publishedAt": "2026-12-29T08:22:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phoenix-contact-offline-after-data-theft-cyberatta",
+      "article-8269ec10",
+      "8269ec10",
+      "phoenix-contact-offline-after-data-theft-cyberatta-bbc686",
+      "phoenix-contact-offline-after-data-theft-cyberattack"
+    ]
+  },
+  {
+    "slug": "top-ai-code-review-tools-ranked-for-2027-2e136b59",
+    "title": "Top AI Code Review Tools Ranked for 2027",
+    "summary": "A recent assessment evaluated ten AI-powered code review tools for 2027, scoring them on accuracy, integration, and developer experience. The study highlighted leading solutions such as DeepScan, CodeGuru, and RefactorAI, noting strengths in automated pull-request analysis and false-positive reduction. Organizations can use the rankings to select tools that align with their CI/CD pipelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-code-review-tools/",
+    "publishedAt": "2026-12-29T08:15:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ai-code-review-tools-ranked-for-2027",
+      "article-2e136b59",
+      "2e136b59",
+      "top-ai-code-review-tools-ranked-for-2027-24f270"
+    ]
+  },
+  {
+    "slug": "ahnlab-detects-ai-assisted-cloud-credential-theft-b6e08ce3",
+    "title": "AhnLab Detects AI-Assisted Cloud Credential Theft",
+    "summary": "AhnLab reported attackers exfiltrating cloud credentials from internet-facing servers and using legitimate cloud services to steal corporate data. The intrusion chain appears accelerated by AI-assisted reconnaissance and credential-guessing, unfolding within days with no public exploit. Security teams should audit exposed cloud endpoints, enforce MFA, and monitor anomalous data transfers to mitigate exfiltration.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-assisted-attacks/",
+    "publishedAt": "2026-12-29T08:02:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ahnlab-detects-ai-assisted-cloud-credential-theft",
+      "article-b6e08ce3",
+      "b6e08ce3",
+      "ahnlab-detects-ai-assisted-cloud-credential-theft-d3ae5f"
+    ]
+  },
+  {
     "slug": "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923",
     "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
     "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
@@ -200,22 +292,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "citrix-cloud-breach-exposes-customer-data-and-cred-5244b7f0",
-    "title": "Citrix Cloud Breach Exposes Customer Data and Credentials",
-    "summary": "Hackers breached Citrix Endpoint Management cloud on December 24, 2026, accessing customer data and credentials. The intrusion exploited an unknown authentication flaw, letting attackers read stored user data and export credential keys. Citrix terminated the attacker’s session, rebuilt the service on new servers, notified customers directly, and revoked compromised credentials.",
+    "slug": "citrix-endpoint-management-cloud-breach-exposes-cr-41ebd867",
+    "title": "Citrix Endpoint Management Cloud Breach Exposes Credentials on Dec 24, 2026",
+    "summary": "On December 24, 2026, attackers breached Citrix Endpoint Management cloud, compromising customer data and credentials. The intrusion exploited an authentication flaw in the service’s API, allowing privileged access and exfiltration of user credentials and API keys. Citrix terminated attacker sessions, rebuilt the service on new servers, notified customers, revoked compromised credentials, and urged MFA and patching.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/citrix-cloud-breach/",
     "publishedAt": "2026-12-29T04:54:25.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      }
+    ],
     "aliases": [
-      "citrix-cloud-breach-exposes-customer-data-and-cred",
-      "article-5244b7f0",
-      "5244b7f0",
-      "citrix-cloud-breach-exposes-customer-data-and-cred-72f87b",
-      "citrix-cloud-breach-exposes-customer-data-and-credentials"
+      "citrix-endpoint-management-cloud-breach-exposes-cr",
+      "article-41ebd867",
+      "41ebd867",
+      "citrix-endpoint-management-cloud-breach-exposes-cr-72f87b",
+      "citrix-endpoint-management-cloud-breach-exposes-credentials-"
     ]
   },
   {
@@ -9534,103 +9631,6 @@ export const news: NewsBrief[] = [
       "article-f68338f4",
       "f68338f4",
       "openwrt-fixes-13-year-old-root-access-web-flaw-6ef653"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121384-important-gstreamer1-security-upd-7b63d0ed",
-    "title": "RHSA-2026:121384: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121384",
-    "publishedAt": "2026-12-22T08:50:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121384-important-gstreamer1-security-upd",
-      "article-7b63d0ed",
-      "7b63d0ed",
-      "rhsa-2026-121384-important-gstreamer1-security-upd-2efd1d",
-      "rhsa-2026-121384-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "android-updates-rolled-out-biweekly-after-process-1dc3bb6f",
-    "title": "Android Updates Rolled Out Biweekly After Process Refinement",
-    "summary": "Malwarebytes Labs refined its Android update pipeline, enabling biweekly releases after resolving onboarding screen issues. The update cadence improvement stems from automated testing and streamlined deployment, reducing manual intervention and mitigating potential regression risks. Security teams should monitor release notes for configuration changes and validate compatibility across device variants globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks",
-    "publishedAt": "2026-12-22T08:49:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-updates-rolled-out-biweekly-after-process",
-      "article-1dc3bb6f",
-      "1dc3bb6f",
-      "android-updates-rolled-out-biweekly-after-process-12c605",
-      "android-updates-rolled-out-biweekly-after-process-refinement"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-security-update-a63e1aa5",
-    "title": "Red Hat Issues Kernel-RT Security Update",
-    "summary": "Red Hat released a kernel-rt security update for Red Enterprise Linux 7 Extended Lifecycle Support, addressing multiple kernel vulnerabilities. The update contains fixes for several CVE-linked flaws, each with a CVSS base score documented in the references, but no active exploitation has been reported. Red Hat recommends applying the patch; the update is available through the standard RHEL package repositories.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121396",
-    "publishedAt": "2026-12-22T08:46:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-security-update",
-      "article-a63e1aa5",
-      "a63e1aa5",
-      "red-hat-issues-kernel-rt-security-update-2efd1d"
-    ]
-  },
-  {
-    "slug": "chrome-filesystem-out-of-bounds-read-cve-2026-1419-af3ea170",
-    "title": "Chrome FileSystem Out-of-Bounds Read CVE-2026-141906",
-    "summary": "Chromium’s FileSystem component contains an out-of-bounds read flaw, CVE-2026-141906, that lets attackers read arbitrary memory during file operations in Google Chrome. The vulnerability stems from missing bounds checks on file metadata, enabling information disclosure but not remote code execution. Google released a patch in Chrome 120.0.6281.0; users should update immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
-    "publishedAt": "2026-12-22T08:30:02.000Z",
-    "cves": [
-      "CVE-2026-141906"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-filesystem-out-of-bounds-read-cve-2026-1419",
-      "article-af3ea170",
-      "af3ea170",
-      "chrome-filesystem-out-of-bounds-read-cve-2026-1419-1fc1ed",
-      "chrome-filesystem-out-of-bounds-read-cve-2026-141906"
-    ]
-  },
-  {
-    "slug": "chrome-network-overflow-cve-2026-141900-2ab890bc",
-    "title": "Chrome Network Overflow CVE-2026-141900",
-    "summary": "A buffer overflow in Google Chrome’s Network stack permits out-of-bounds reads during packet parsing, exposing data to local processes. CVE-2026-141900 arises from an unchecked pointer dereference in the HTTP parser, allowing attackers to read memory beyond the intended buffer without authentication. Chrome version 124.0.6422.60 includes a fix; users should upgrade or apply the vendor’s patch to prevent data exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
-    "publishedAt": "2026-12-22T08:29:53.000Z",
-    "cves": [
-      "CVE-2026-141900"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-network-overflow-cve-2026-141900",
-      "article-2ab890bc",
-      "2ab890bc",
-      "chrome-network-overflow-cve-2026-141900-1fc1ed"
     ]
   }
 ];
