@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "students-seize-starlink-dish-control-earn-100k-bou-b088b790",
+    "title": "Students Seize Starlink Dish Control, Earn $100k Bounty",
+    "summary": "Two Vienna university students discovered a flaw in Starlink terminals that let them control the device's operating system. The exploit manipulated the firmware update process, enabling remote code execution and full device takeover, earning SpaceX a $100,000 bounty. SpaceX advises users to apply the latest firmware patch and verify update signatures to prevent similar attacks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/starlink-hack-vienna-students",
+    "publishedAt": "2026-12-29T16:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "students-seize-starlink-dish-control-earn-100k-bou",
+      "article-b088b790",
+      "b088b790",
+      "students-seize-starlink-dish-control-earn-100k-bou-3c8eaf",
+      "students-seize-starlink-dish-control-earn-100k-bounty"
+    ]
+  },
+  {
+    "slug": "wyoming-declares-emergency-over-cyberattacks-caeadcbb",
+    "title": "Wyoming Declares Emergency Over Cyberattacks",
+    "summary": "The State of Wyoming declared a state of emergency after a surge of cyberattacks targeted government systems, prompting widespread concern. Authorities reported that recent attacks exploited known vulnerabilities in legacy software and leveraged phishing campaigns to gain administrative access. The state urges all agencies to apply security patches, conduct vulnerability assessments, and strengthen incident response protocols to mitigate future threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "publishedAt": "2026-12-29T16:32:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wyoming-declares-emergency-over-cyberattacks",
+      "article-caeadcbb",
+      "caeadcbb",
+      "wyoming-declares-emergency-over-cyberattacks-554b29"
+    ]
+  },
+  {
     "slug": "dell-security-advisory-av26-1306-2943687a",
     "title": "Dell security advisory (AV26-1306)",
     "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) .",
@@ -29,6 +66,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "anthropic-removes-intrusive-claude-desktop-fingerp-1c294ff1",
+    "title": "Anthropic Removes Intrusive Claude Desktop Fingerprinting Module",
+    "summary": "Anthropic removed an intrusive fingerprinting module from its Claude Desktop app, used for a fraud-prevention test on fewer than 10% of accounts. The code collected device identifiers without explicit consent, raising privacy concerns. Anthropic disabled the module and will remove similar code from Android and iOS apps, urging users to update.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "publishedAt": "2026-12-29T16:11:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-removes-intrusive-claude-desktop-fingerp",
+      "article-1c294ff1",
+      "1c294ff1",
+      "anthropic-removes-intrusive-claude-desktop-fingerp-390ff6",
+      "anthropic-removes-intrusive-claude-desktop-fingerprinting-mo"
+    ]
+  },
+  {
     "slug": "papercut-security-advisory-av26-1305-ff2067a6",
     "title": "PaperCut security advisory (AV26-1305)",
     "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -44,6 +100,27 @@ export const news: NewsBrief[] = [
       "article-ff2067a6",
       "ff2067a6",
       "papercut-security-advisory-av26-1305-743f79"
+    ]
+  },
+  {
+    "slug": "windows-host-guardian-service-elevation-of-privile-5e8ffdeb",
+    "title": "Windows Host Guardian Service Elevation of Privilege CVE",
+    "summary": "Microsoft acknowledges CVE-2026-122560, an elevation of privilege flaw in Windows Host Guardian Service. The vulnerability allows local attackers to gain higher privileges within the host-guarded environment, but no active exploitation has been reported. Microsoft has issued an informational acknowledgement only; security teams should monitor for updates and apply any future patches when available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122560"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-host-guardian-service-elevation-of-privile",
+      "article-5e8ffdeb",
+      "5e8ffdeb",
+      "windows-host-guardian-service-elevation-of-privile-1fddb6",
+      "windows-host-guardian-service-elevation-of-privilege-cve"
     ]
   },
   {
@@ -100,6 +177,24 @@ export const news: NewsBrief[] = [
       "9f4bd214",
       "testing-environment-for-two-ai-models-penetrated-b-316ea8",
       "testing-environment-for-two-ai-models-penetrated-by-attacker"
+    ]
+  },
+  {
+    "slug": "google-confirms-gemini-ai-code-theft-c14773df",
+    "title": "Google Confirms Gemini AI Code Theft",
+    "summary": "Google disclosed a breach where a threat actor accessed a testing environment and exfiltrated source code from two Gemini AI models. The exfiltration exposed model architecture and training data, enabling attackers to replicate Gemini capabilities, though no user data was compromised. Google issued a security advisory, restricted access, and is conducting a forensic investigation to mitigate future exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "publishedAt": "2026-12-29T15:00:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-confirms-gemini-ai-code-theft",
+      "article-c14773df",
+      "c14773df",
+      "google-confirms-gemini-ai-code-theft-179eb8"
     ]
   },
   {
@@ -160,6 +255,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-investigates-ansible-galaxy-code-execution-c6fb1d19",
+    "title": "Red Hat Investigates Ansible Galaxy Code Execution Flaw",
+    "summary": "A zero-day flaw in Red Hat Ansible Galaxy imports let attackers run arbitrary code during collection import. The flaw exploits improper metadata validation, injecting code that logs API, GitHub, and admin credentials to public logs. Red Hat released a patch for affected Ansible Galaxy collections and recommends updating to the latest version or applying the vendor-supplied fix.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "publishedAt": "2026-12-29T13:00:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-investigates-ansible-galaxy-code-execution",
+      "article-c6fb1d19",
+      "c6fb1d19",
+      "red-hat-investigates-ansible-galaxy-code-execution-4c156a",
+      "red-hat-investigates-ansible-galaxy-code-execution-flaw"
+    ]
+  },
+  {
     "slug": "russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac",
     "title": "Russia Arrests Cybersecurity Executive Alleged to Spy for Ukraine",
     "summary": "The Russian FSB detained the head of a domestic cybersecurity firm, alleging he used his network access to spy for Ukraine. The arrest highlights Russia's counter-intelligence push against perceived Ukrainian cyber threats, with no reported data breaches. Security teams should review internal access controls, monitor anomalous outbound traffic, and enforce strict separation of duties to mitigate insider-threat risks.",
@@ -176,6 +290,27 @@ export const news: NewsBrief[] = [
       "d5eb69ac",
       "russia-arrests-cybersecurity-executive-alleged-to-124b8d",
       "russia-arrests-cybersecurity-executive-alleged-to-spy-for-uk"
+    ]
+  },
+  {
+    "slug": "sqlite-fts5-heap-buffer-overflows-exposed-ec2a5336",
+    "title": "SQLite FTS5 Heap Buffer Overflows Exposed",
+    "summary": "SQLite's FTS5 extension mishandles NEAR and prefix queries with large page sizes, causing heap buffer overflows. The flaw, CVE-2026-154739 and CVE-2026-154740, could let attackers crash SQLite or execute arbitrary code, posing a high-risk threat to embedded applications. SQLite advises upgrading to the patched release that corrects the FTS5 logic, and users should apply the update immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9927-1",
+    "publishedAt": "2026-12-29T12:31:46.000Z",
+    "cves": [
+      "CVE-2026-154739",
+      "CVE-2026-154740"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sqlite-fts5-heap-buffer-overflows-exposed",
+      "article-ec2a5336",
+      "ec2a5336",
+      "sqlite-fts5-heap-buffer-overflows-exposed-7e09e5"
     ]
   },
   {
@@ -9569,116 +9704,6 @@ export const news: NewsBrief[] = [
       "article-e0b08a8f",
       "e0b08a8f",
       "red-hat-insights-core-security-update-2efd20"
-    ]
-  },
-  {
-    "slug": "nadella-criticizes-ai-labs-cyber-defense-pricing-7bcdc59f",
-    "title": "Nadella Criticizes AI Labs’ Cyber Defense Pricing",
-    "summary": "Microsoft CEO Satya Nadella publicly criticized the pricing models of AI-driven cyber defense labs, citing concerns over the low barrier to sophisticated attacks. He argued that high costs for advanced threat detection tools could deter smaller organizations from adopting necessary security measures. The statement underscores the need for more affordable, accessible AI security solutions to protect enterprises across all sizes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-    "publishedAt": "2026-12-22T10:50:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nadella-criticizes-ai-labs-cyber-defense-pricing",
-      "article-7bcdc59f",
-      "7bcdc59f",
-      "nadella-criticizes-ai-labs-cyber-defense-pricing-4dd994"
-    ]
-  },
-  {
-    "slug": "firewall-pricing-comparison-reveals-hidden-costs-b5053aab",
-    "title": "Firewall Pricing Comparison Reveals Hidden Costs",
-    "summary": "A 2027 review compares ten firewall solutions, highlighting how vendors bundle appliances with multi-year security-service subscriptions rather than hardware. The analysis shows that sticker prices can mask differences in total cost of ownership due to varying licensing, managed services, support tiers, and discount structures. Buyers should evaluate full cost components and negotiate terms to avoid overpaying for bundled services.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/",
-    "publishedAt": "2026-12-22T10:48:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "firewall-pricing-comparison-reveals-hidden-costs",
-      "article-b5053aab",
-      "b5053aab",
-      "firewall-pricing-comparison-reveals-hidden-costs-6726f9"
-    ]
-  },
-  {
-    "slug": "kernel-update-for-rhel-10-2-eus-4acbe74c",
-    "title": "Kernel update for RHEL 10.2 EUS",
-    "summary": "Red Hat released a kernel security update for RHEL 10.2 EUS, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121397",
-    "publishedAt": "2026-12-22T10:45:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-for-rhel-10-2-eus",
-      "article-4acbe74c",
-      "4acbe74c",
-      "kernel-update-for-rhel-10-2-eus-2efd1d"
-    ]
-  },
-  {
-    "slug": "kernel-update-for-rhel-9-2-sap-db28edb3",
-    "title": "Kernel update for RHEL 9.2 SAP",
-    "summary": "Red Hat released a kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable privilege escalation or denial of service. The update includes fixes with CVSS base scores from moderate to high, each linked to a CVE in the references. Apply the kernel patch promptly and consult the CVE links for detailed impact information.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121403",
-    "publishedAt": "2026-12-22T10:45:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-update-for-rhel-9-2-sap",
-      "article-db28edb3",
-      "db28edb3",
-      "kernel-update-for-rhel-9-2-sap-2efd20"
-    ]
-  },
-  {
-    "slug": "sorry-ransomware-targets-windows-servers-via-nemes-d07b2c5d",
-    "title": "Sorry Ransomware Targets Windows Servers via NemesIIS",
-    "summary": "Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on Windows Servers running Microsoft IIS. The exploit leveraged a Microsoft build tool to execute ransomware in memory, encrypting databases, documents, and archives across four waves on December 12-13, 2026.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/sorry-ransomware/",
-    "publishedAt": "2026-12-22T10:42:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sorry-ransomware-targets-windows-servers-via-nemes",
-      "article-d07b2c5d",
-      "d07b2c5d",
-      "sorry-ransomware-targets-windows-servers-via-nemes-7ea511",
-      "sorry-ransomware-targets-windows-servers-via-nemesiis"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121437-important-webkit2gtk3-security-up-1f35b46d",
-    "title": "RHSA-2026:121437: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121437",
-    "publishedAt": "2026-12-22T10:37:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121437-important-webkit2gtk3-security-up",
-      "article-1f35b46d",
-      "1f35b46d",
-      "rhsa-2026-121437-important-webkit2gtk3-security-up-2efd20",
-      "rhsa-2026-121437-important-webkit2gtk3-security-update"
     ]
   }
 ];

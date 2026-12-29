@@ -1,5 +1,329 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-162094",
+    "cveID": "CVE-2026-162094",
+    "slug": "cve-2026-162094",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 2,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "node-tar matches PAX record keys with an exact switch(k) after stripping only a SCHILY.(dev|ino|nlink) prefix; it never trims surrounding whitespace. A record 19 path=LEADSPACE\\n (key = \" path\", leading space) matches no case and is ignored, so node-tar (and Python tarfile) fall back to the ustar name, while GNU tar 1.35 trims the keyword and applies LEADSPACE.",
+    "requiredAction": "Upgrade tar to version 8.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9pfw-68pj-348w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162094"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161312",
+    "cveID": "CVE-2026-161312",
+    "slug": "cve-2026-161312",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 4.2,
+    "severity": "Medium",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "forge.form.serialize() built its result object from form field names without own-property checks, so a field named proto[x] or constructor[prototype][x] set x on Object.prototype. Someone who can add a named input to a form that a page serializes with forge.form can change the page's application logic. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161312"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161314",
+    "cveID": "CVE-2026-161314",
+    "slug": "cve-2026-161314",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: TLS crash on resuming a session whose handshake did not complete",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "A forge.tls connection with a sessionCache saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes connection.process() throw an uncaught TypeError. A TLS client can use this to terminate a Node.js process that runs a forge.tls server, before any authentication. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161314"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161315",
+    "cveID": "CVE-2026-161315",
+    "slug": "cve-2026-161315",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "A forge.tls client on a TLS 1.1 connection throws an uncaught Error from connection.process() when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node.js process. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161316",
+    "cveID": "CVE-2026-161316",
+    "slug": "cve-2026-161316",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "The AES-GCM mode of forge.cipher accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or undefined) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, and all such messages share one keystream. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x728-49rf-gm68"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161316"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161317",
+    "cveID": "CVE-2026-161317",
+    "slug": "cve-2026-161317",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: X.509 name constraints bypass via directoryName string types",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8String, and was not excluded.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161318",
+    "cveID": "CVE-2026-161318",
+    "slug": "cve-2026-161318",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() checks only the names in subjectAltName extensions with the OID 2.5.29.17 against name constraints, but node-forge also parses the deprecated OID 2.5.29.7 as subjectAltName, and cert.getExtension('subjectAltName') can return it. A name-constrained CA can issue a certificate whose subjectAltName, as applications read it, was never checked. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161319",
+    "cveID": "CVE-2026-161319",
+    "slug": "cve-2026-161319",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without the anchor's constraints. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161320",
+    "cveID": "CVE-2026-161320",
+    "slug": "cve-2026-161320",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first basicConstraints and keyUsage extensions allow it to act as a CA is accepted as one, even if later copies added by the issuing CA say it is not a CA or set a pathLenConstraint. Fixed in node-forge 1.4.5.",
+    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161188",
+    "cveID": "CVE-2026-161188",
+    "slug": "cve-2026-161188",
+    "vendor": "Go",
+    "product": "Nginx-UI · 0xJacky",
+    "name": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Nginx UI mounted the cosy debug router under /api/debug, which any authenticated caller could reach, including api:read service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies.",
+    "requiredAction": "Upgrade Nginx-UI · 0xJacky to version 1.9.10-0.20261105023258-e9c97f2e470c or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161188"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161201",
+    "cveID": "CVE-2026-161201",
+    "slug": "cve-2026-161201",
+    "vendor": "Rust (Cargo)",
+    "product": "smallvec",
+    "name": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-415",
+    "ransomware": false,
+    "description": "From<Cow<'_, [Item]>> for SmallVec<Item, INLINE, Global> adopts the pointer, length, and capacity of the Cow::Owned Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be used or dropped. Ordinary use of the returned SmallVec can read freed memory; dropping it can free the same allocation again.",
+    "requiredAction": "Upgrade smallvec to version 2.0.0-rc.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161201"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161965",
+    "cveID": "CVE-2026-161965",
+    "slug": "cve-2026-161965",
+    "vendor": "npm",
+    "product": "rnrun",
+    "name": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-829",
+    "ransomware": false,
+    "description": "reactnative-esm ran npm install and bun install of user-requested packages without --ignore-scripts, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on 0.0.0.0:5200, making it reachable directly from the internet and bypassing the reverse proxy and any edge filtering in front of it.",
+    "requiredAction": "Upgrade rnrun to version 0.4.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161965"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-161194",
     "cveID": "CVE-2026-161194",
     "slug": "cve-2026-161194",
@@ -157,33 +481,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161211",
-    "cveID": "CVE-2026-161211",
-    "slug": "cve-2026-161211",
-    "vendor": "Java (Maven)",
-    "product": "nu.validator:validator",
-    "name": "Validator has remote code execution in the checker service through request-supplied schemas",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-73",
-    "ransomware": false,
-    "description": "When the checker runs as a web service — nu.validator.servlet.Main, vnu.war, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
       }
     ],
     "source": "GITHUB"
@@ -990,330 +1287,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86600"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-149154",
-    "cveID": "CVE-2026-149154",
-    "slug": "cve-2026-149154",
-    "vendor": "Go",
-    "product": "netbird · netbirdio",
-    "name": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.5,
-    "severity": "Medium",
-    "cwe": "CWE-73",
-    "ransomware": false,
-    "description": "Any unprivileged local user can make the NetBird daemon read arbitrary files as root. The daemon socket at /var/run/netbird.sock accepts unauthenticated local requests. By setting an arbitrary path through RegisterUILog and then requesting a debug bundle, an attacker can cause the root-privileged daemon to include that file in the bundle and upload it to an attacker-controlled loopback endpoint.",
-    "requiredAction": "Upgrade netbird · netbirdio to version 0.76.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149154"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77565",
-    "cveID": "CVE-2026-77565",
-    "slug": "cve-2026-77565",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard may allow adding arbitrary users to an organization without their consent",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 2.1,
-    "severity": "Low",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "The organization “change role” endpoint grants a role to any user ID passed in the URL path without verifying that the user was ever invited to, or is already a member of, the organization: OrgController.ChangeRole (controllers/org_controller.go:282-316) immediately revokes and (re)grants the role for the supplied userID. It never checks for an existing invitation or membership.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77565"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102343",
-    "cveID": "CVE-2026-102343",
-    "slug": "cve-2026-102343",
-    "vendor": "npm",
-    "product": "chrome-devtools-axi",
-    "name": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.3,
-    "severity": "High",
-    "cwe": "CWE-290",
-    "ransomware": false,
-    "description": "chrome-devtools-axi runs a long-lived local \"bridge\" HTTP server (default that proxies requests straight into chrome-devtools-mcp, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP).",
-    "requiredAction": "Upgrade chrome-devtools-axi to version 0.1.27 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102288",
-    "cveID": "CVE-2026-102288",
-    "slug": "cve-2026-102288",
-    "vendor": "Rust (Cargo)",
-    "product": "crw-server",
-    "name": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.3,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "In crw-server before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary: - POST /admin/breakers/reset - GET /metrics - GET /metrics/renderer-breakers On a deployment that had API keys configured, these three routes were still reachable with no credential.",
-    "requiredAction": "Upgrade crw-server to version 0.26.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-97386",
-    "cveID": "CVE-2026-97386",
-    "slug": "cve-2026-97386",
-    "vendor": "Pip",
-    "product": "AbstractIntegratedModule",
-    "name": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 9.2,
-    "severity": "Critical",
-    "cwe": "CWE-502",
-    "ransomware": false,
-    "description": "- Vulnerabilities and Impacts AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: - Vulnerability — pickle.loads() before signature verification (line 6797) CONFIRMED.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97386"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-97385",
-    "cveID": "CVE-2026-97385",
-    "slug": "cve-2026-97385",
-    "vendor": "Pip",
-    "product": "AbstractIntegratedModule",
-    "name": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "- Vulnerabilities and Impacts AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: ✅ Vulnerability — allowed_ips empty = allow all (line 5714) CONFIRMED.",
-    "requiredAction": "Upgrade AbstractIntegratedModule to version 0.8.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97385"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-97384",
-    "cveID": "CVE-2026-97384",
-    "slug": "cve-2026-97384",
-    "vendor": "Pip",
-    "product": "AbstractIntegratedModule",
-    "name": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 0,
-    "severity": "Low",
-    "cwe": "CWE-668",
-    "ransomware": false,
-    "description": "- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes: - Vulnerability — binds to 0.0.0.0 (line 6010) CONFIRMED. No IP restriction at the bind level in beta version.",
-    "requiredAction": "Upgrade AbstractIntegratedModule to version 0.8.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97384"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85735",
-    "cveID": "CVE-2026-85735",
-    "slug": "cve-2026-85735",
-    "vendor": "Pip",
-    "product": "mcp-shell-server",
-    "name": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "mcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands.",
-    "requiredAction": "Upgrade mcp-shell-server to version 1.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63488",
-    "cveID": "CVE-2026-63488",
-    "slug": "cve-2026-63488",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-core",
-    "name": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-90",
-    "ransomware": false,
-    "description": "The certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (AMCertStore.setSearchFilter). An attacker who can present a client certificate with LDAP filter metacharacters (*, (, ), \\) in its Subject DN can inject into the filter.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-core to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63488"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63487",
-    "cveID": "CVE-2026-63487",
-    "slug": "cve-2026-63487",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-entitlements",
-    "name": "OpenAM: LDAP injection in entitlement REST API",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-90",
-    "ransomware": false,
-    "description": "The entitlement REST API (/ws/1/entitlement/privilege) builds LDAP search filters by directly concatenating the user-supplied filter query-parameter value, without RFC 4515 escaping (SearchFilter.getFilter). Any authenticated user can inject LDAP filter metacharacters (*, (, ), \\) into the entitlement/policy search filter.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-entitlements to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63487"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63485",
-    "cveID": "CVE-2026-63485",
-    "slug": "cve-2026-63485",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-certs",
-    "name": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "When CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate before completing PKIX trust-chain validation.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-certs to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63485"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63484",
-    "cveID": "CVE-2026-63484",
-    "slug": "cve-2026-63484",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.openam:openam-rest",
-    "name": "OpenAM has stored SSRF via entitlement listener registration",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "The entitlement listener REST endpoint (POST /openam/ws/1/entitlement/listener) registers a client-supplied url as a policy-change notification callback without validating its scheme, host or address.",
-    "requiredAction": "Upgrade org.openidentityplatform.openam:openam-rest to version 16.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g499-5qm8-4grm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63484"
       }
     ],
     "source": "GITHUB"
