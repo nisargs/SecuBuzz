@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-162095",
+    "cveID": "CVE-2026-162095",
+    "slug": "cve-2026-162095",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 2,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "Affected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d91968321ecaed7a2d014465a919a16898beb627).",
+    "requiredAction": "Upgrade tar to version 8.1.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hjrx-998g-jwmr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162095"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-162094",
     "cveID": "CVE-2026-162094",
     "slug": "cve-2026-162094",
@@ -1260,33 +1287,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104197"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-86600",
-    "cveID": "CVE-2026-86600",
-    "slug": "cve-2026-86600",
-    "vendor": "npm",
-    "product": "snowflake-sdk",
-    "name": "Snowflake drivers: Workload identity attestation generated before login host validation",
-    "dateAdded": "2026-12-22",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-441",
-    "ransomware": false,
-    "description": "In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fresh attestation and send it to a host they control.",
-    "requiredAction": "Upgrade snowflake-sdk to version 3.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86600"
       }
     ],
     "source": "GITHUB"

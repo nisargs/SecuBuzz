@@ -11,6 +11,93 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819",
+    "title": "ByteDance AI Agent RCE Exploited in Live Attacks",
+    "summary": "Hackers exploit a critical RCE flaw in ByteDance's AI agent UI-TARS, allowing unauthenticated command execution. The vulnerability, CVE-2026-81735, permits remote code execution without authentication, enabling attackers to run arbitrary commands and exfiltrate data. ByteDance released an urgent patch; security teams should apply it immediately and disable remote execution features until the fix is deployed.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "publishedAt": "2026-12-29T19:17:32.000Z",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "bytedance-ai-agent-rce-exploited-in-live-attacks",
+      "article-0f7fb819",
+      "0f7fb819",
+      "bytedance-ai-agent-rce-exploited-in-live-attacks-44d3e3"
+    ]
+  },
+  {
+    "slug": "hitachi-advises-patch-for-ha-monitor-option-vulner-6c529cc7",
+    "title": "Hitachi Advises Patch for HA Monitor Option Vulnerability",
+    "summary": "A vulnerability in Hitachi HA Monitor Option versions prior to 4.2.6 and 3.2.6 permits potential exploitation. The flaw, identified as CVE-2026-84726, allows unauthorized access to monitoring data and could enable privilege escalation; no active exploitation reported. Hitachi recommends applying the available patch or firmware upgrade promptly; administrators should review the Cyber Centre links for updates.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+    "publishedAt": "2026-12-29T18:52:46.000Z",
+    "cves": [
+      "CVE-2026-84726"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hitachi-advises-patch-for-ha-monitor-option-vulner",
+      "article-6c529cc7",
+      "6c529cc7",
+      "hitachi-advises-patch-for-ha-monitor-option-vulner-5c7d61",
+      "hitachi-advises-patch-for-ha-monitor-option-vulnerability"
+    ]
+  },
+  {
+    "slug": "chromeos-beta-channel-updated-to-os-16905-31-0-8fb2390b",
+    "title": "ChromeOS Beta Channel Updated to OS 16905.31.0",
+    "summary": "Google released a beta channel update for ChromeOS devices, upgrading OS to 16905.31.0 and browser to 160.0.8195.88. The update addresses multiple stability and security improvements, though no specific vulnerability is disclosed. Users should install the update via the system settings or wait for the stable channel release to ensure compatibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html",
+    "publishedAt": "2026-12-29T18:38:43.974Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-beta-channel-updated-to-os-16905-31-0",
+      "article-8fb2390b",
+      "8fb2390b",
+      "chromeos-beta-channel-updated-to-os-16905-31-0-6b15ac"
+    ]
+  },
+  {
+    "slug": "google-confirms-gemini-4-code-theft-via-credential-8904aec8",
+    "title": "Google Confirms Gemini 4 Code Theft via Credential Exploit",
+    "summary": "Google confirmed a breach of its cloud testing environment that exposed source code from two Gemini 4 AI models, including Hydrogen and Carbon. Attackers leveraged a compromised employee credential to gain unauthorized read access, but no customer, user, or training data was accessed. Google isolated the environment, is investigating, and tightening credential controls to prevent future incidents.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "publishedAt": "2026-12-29T17:58:28.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/google-gemini-hacked/"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      }
+    ],
+    "aliases": [
+      "google-confirms-gemini-4-code-theft-via-credential",
+      "article-8904aec8",
+      "8904aec8",
+      "google-confirms-gemini-4-code-theft-via-credential-2681a5",
+      "google-confirms-gemini-4-code-theft-via-credential-exploit"
+    ]
+  },
+  {
     "slug": "students-seize-starlink-dish-control-earn-100k-bou-b088b790",
     "title": "Students Seize Starlink Dish Control, Earn $100k Bounty",
     "summary": "Two Vienna university students discovered a flaw in Starlink terminals that let them control the device's operating system. The exploit manipulated the firmware update process, enabling remote code execution and full device takeover, earning SpaceX a $100,000 bounty. SpaceX advises users to apply the latest firmware patch and verify update signatures to prevent similar attacks.",
@@ -103,6 +190,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-publishes-cve-2026-119856-win32k-disclos-5806c61f",
+    "title": "Microsoft Publishes CVE-2026-119856 Win32k Disclosure",
+    "summary": "Microsoft announced CVE-2026-119856, a Win32k information disclosure flaw affecting Windows operating systems. The vulnerability allows local users to read sensitive memory contents, but no remote exploitation or privilege escalation is possible, and the CVSS score is low. Microsoft has issued an informational acknowledgement and recommends users keep their systems updated, though no specific patch is available yet.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-119856"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-cve-2026-119856-win32k-disclos",
+      "article-5806c61f",
+      "5806c61f",
+      "microsoft-publishes-cve-2026-119856-win32k-disclos-1fe894",
+      "microsoft-publishes-cve-2026-119856-win32k-disclosure"
+    ]
+  },
+  {
     "slug": "windows-host-guardian-service-elevation-of-privile-5e8ffdeb",
     "title": "Windows Host Guardian Service Elevation of Privilege CVE",
     "summary": "Microsoft acknowledges CVE-2026-122560, an elevation of privilege flaw in Windows Host Guardian Service. The vulnerability allows local attackers to gain higher privileges within the host-guarded environment, but no active exploitation has been reported. Microsoft has issued an informational acknowledgement only; security teams should monitor for updates and apply any future patches when available.",
@@ -180,6 +288,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "isc-stormcast-released-for-december-29-2026-89e4f235",
+    "title": "ISC Stormcast Released for December 29, 2026",
+    "summary": "The SANS Internet Storm Center released its daily stormcast podcast for Tuesday, December 29, 2026, summarizing recent cyber events and threat intelligence. The episode covers emerging malware trends, nation-state activity, and defensive best practices, providing analysts with actionable insights. Listeners can stream the podcast via the ISC website or RSS feed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33660",
+    "publishedAt": "2026-12-29T15:39:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-released-for-december-29-2026",
+      "article-89e4f235",
+      "89e4f235",
+      "isc-stormcast-released-for-december-29-2026-57dd85"
+    ]
+  },
+  {
     "slug": "google-confirms-gemini-ai-code-theft-c14773df",
     "title": "Google Confirms Gemini AI Code Theft",
     "summary": "Google disclosed a breach where a threat actor accessed a testing environment and exfiltrated source code from two Gemini AI models. The exfiltration exposed model architecture and training data, enabling attackers to replicate Gemini capabilities, though no user data was compromised. Google issued a security advisory, restricted access, and is conducting a forensic investigation to mitigate future exposure.",
@@ -252,6 +378,24 @@ export const news: NewsBrief[] = [
       "4285be6e",
       "yale-new-haven-health-breach-from-vpn-mfa-disablem-7cf8d1",
       "yale-new-haven-health-breach-from-vpn-mfa-disablement"
+    ]
+  },
+  {
+    "slug": "james-blake-discusses-ciso-leadership-043af811",
+    "title": "James Blake Discusses CISO Leadership",
+    "summary": "SecurityWeek featured an interview with British cybersecurity expert James Blake, who shares insights on CISO responsibilities and industry trends. Blake emphasized the evolving threat landscape and the importance of proactive security governance. Readers can access the full conversation on SecurityWeek's website for deeper context to help organizations prepare for emerging cyber threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+    "publishedAt": "2026-12-29T13:02:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "james-blake-discusses-ciso-leadership",
+      "article-043af811",
+      "043af811",
+      "james-blake-discusses-ciso-leadership-5e78b4"
     ]
   },
   {
@@ -405,6 +549,30 @@ export const news: NewsBrief[] = [
       "article-c02a311f",
       "c02a311f",
       "usn-9933-1-htcondor-vulnerabilities-7e097f"
+    ]
+  },
+  {
+    "slug": "cisa-adds-four-known-exploited-vulnerabilities-to-55978fdd",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2020-15175, CVE-2026-52728, CVE-2026-149358.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-29T12:00:00.000Z",
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-52728",
+      "CVE-2026-149358",
+      "CVE-2026-161211"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-four-known-exploited-vulnerabilities-to",
+      "article-55978fdd",
+      "55978fdd",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-7d8bf1",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-catalog"
     ]
   },
   {
@@ -6202,30 +6370,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-four-known-exploited-vulnerabilities-to-e775c1b7",
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-125615, CVE-2026-144980, CVE-2026-156441.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-23T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-125615",
-      "CVE-2026-144980",
-      "CVE-2026-156441",
-      "CVE-2026-156442"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-four-known-exploited-vulnerabilities-to",
-      "article-e775c1b7",
-      "e775c1b7",
-      "cisa-adds-four-known-exploited-vulnerabilities-to-764600",
-      "cisa-adds-four-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
     "slug": "dns-security-flaws-let-hackers-make-fake-website-a-57334380",
     "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
     "summary": "A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated.",
@@ -9550,160 +9694,6 @@ export const news: NewsBrief[] = [
       "article-bcc2f18d",
       "bcc2f18d",
       "red-hat-nss-security-update-rhsa-2026-121440-2efd20"
-    ]
-  },
-  {
-    "slug": "pymilvus-3-0-6-compromises-aws-and-ai-credentials-9f39272a",
-    "title": "PyMilvus 3.0.6 Compromises AWS and AI Credentials",
-    "summary": "A malicious PyMilvus 3.0.6 release on PyPI targeted AWS credentials, GitHub tokens, and AI developer authentication data. The compromised SDK executed credential-stealing code immediately upon import, potentially exposing cloud and source-control accounts; no public exploit was disclosed. Users should uninstall the package, replace it with a verified version, and rotate compromised credentials; Red Hat and AWS recommend monitoring for anomalies.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
-    "publishedAt": "2026-12-22T11:11:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pymilvus-3-0-6-compromises-aws-and-ai-credentials",
-      "article-9f39272a",
-      "9f39272a",
-      "pymilvus-3-0-6-compromises-aws-and-ai-credentials-703960"
-    ]
-  },
-  {
-    "slug": "ivanti-shuts-itsm-cloud-after-ai-driven-credential-b445cbb7",
-    "title": "Ivanti Shuts ITSM Cloud After AI-Driven Credential Breach",
-    "summary": "Ivanti shut down all ITSM cloud environments after an AI-driven credential-guessing attack exposed customer login data. The breach leveraged misconfigured access controls, allowing attackers to harvest email, login, and business app credentials and attempt exploitation. Ivanti disabled affected services, applied patches, urged customers to revoke compromised credentials, enable MFA, and monitor activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-    "publishedAt": "2026-12-22T11:11:31.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
-      }
-    ],
-    "aliases": [
-      "ivanti-shuts-itsm-cloud-after-ai-driven-credential",
-      "article-b445cbb7",
-      "b445cbb7",
-      "ivanti-shuts-itsm-cloud-after-ai-driven-credential-5d2a34",
-      "ivanti-shuts-itsm-cloud-after-ai-driven-credential-breach"
-    ]
-  },
-  {
-    "slug": "top-10-startup-grade-wafs-for-2027-565f07de",
-    "title": "Top 10 Startup-Grade WAFs for 2027",
-    "summary": "The article ranks ten startup-grade web application firewalls, focusing on low cost, quick deployment, and scalability. It highlights features like automated rule sets, API protection, and cloud-native integration, noting many offer free tiers or pay-as-you-go pricing. Security teams should assess these options against threat models and existing infrastructure to select the most suitable solution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-startups/",
-    "publishedAt": "2026-12-22T11:09:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-startup-grade-wafs-for-2027",
-      "article-565f07de",
-      "565f07de",
-      "top-10-startup-grade-wafs-for-2027-5bdcf4"
-    ]
-  },
-  {
-    "slug": "ubuntu-php-update-fixes-multiple-cves-8d708e0c",
-    "title": "Ubuntu PHP Update Fixes Multiple CVEs",
-    "summary": "Ubuntu Security Notices USN-9888-2 addresses three PHP vulnerabilities affecting Ubuntu 14.04 through 20.04 LTS. CVE-2024-8928 allows disk-space exhaustion via CGI/FPM/SAPIs, CVE-2026-128988 enables arbitrary command execution by mishandling multibyte characters, and CVE-2026-150387 permits XSS through unsanitized status page values. All affected releases should install the PHP update immediately to prevent denial-of-service, remote code execution, and cross-site scripting attacks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9888-2",
-    "publishedAt": "2026-12-22T11:09:11.000Z",
-    "cves": [
-      "CVE-2024-8928",
-      "CVE-2026-128988",
-      "CVE-2026-150387"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-php-update-fixes-multiple-cves",
-      "article-8d708e0c",
-      "8d708e0c",
-      "ubuntu-php-update-fixes-multiple-cves-7e153e"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-nss-security-update-b5e20b63",
-    "title": "Red Hat Releases NSS Security Update",
-    "summary": "Red Hat released a security update for the NSS library, correcting bugs that could lead to security weaknesses. The update addresses internal flaws in NSS's cryptographic handling, though no CVE is listed and no exploitation evidence is reported. Users should apply the latest NSS package to mitigate potential risks; no additional workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121439",
-    "publishedAt": "2026-12-22T11:04:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-nss-security-update",
-      "article-b5e20b63",
-      "b5e20b63",
-      "red-hat-releases-nss-security-update-2efd20"
-    ]
-  },
-  {
-    "slug": "top-10-enterprise-wafs-for-2027-e7ec99dc",
-    "title": "Top 10 Enterprise WAFs for 2027",
-    "summary": "The article surveys the leading enterprise web application firewalls for 2027, noting their integration with broader WAAP capabilities. It evaluates each vendor on latency impact, coverage of OWASP Top 10, credential stuffing mitigation, and API abuse protection. The ranking guides security teams in selecting solutions that balance performance and comprehensive threat defense.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-enterprises/",
-    "publishedAt": "2026-12-22T11:02:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-enterprise-wafs-for-2027",
-      "article-e7ec99dc",
-      "e7ec99dc",
-      "top-10-enterprise-wafs-for-2027-5a2cdb"
-    ]
-  },
-  {
-    "slug": "top-ten-wafs-for-small-businesses-in-2027-2f518755",
-    "title": "Top Ten WAFs for Small Businesses in 2027",
-    "summary": "The article reviews ten WAF solutions for small businesses in 2027, emphasizing filtering of SQL injection, XSS, bot abuse, and application-layer attacks missed by conventional firewalls. With web apps, SaaS, and public APIs proliferating, WAF deployment is essential to protect web-facing assets from injection and scripting threats. The ranking advises teams to evaluate bot mitigation, API protection, and deployment ease.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-small-businesses/",
-    "publishedAt": "2026-12-22T10:57:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-ten-wafs-for-small-businesses-in-2027",
-      "article-2f518755",
-      "2f518755",
-      "top-ten-wafs-for-small-businesses-in-2027-1c71bd"
-    ]
-  },
-  {
-    "slug": "red-hat-insights-core-security-update-e0b08a8f",
-    "title": "Red Hat insights-core Security Update",
-    "summary": "Red Hat released a security update for insights-core in RHEL 10. The update addresses memory corruption vulnerabilities that could allow local attackers to gain elevated privileges, though no public exploits are documented to mitigate potential privilege escalation. Red Hat recommends applying the patch immediately and updating all affected systems to the latest insights-core release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121419",
-    "publishedAt": "2026-12-22T10:53:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-insights-core-security-update",
-      "article-e0b08a8f",
-      "e0b08a8f",
-      "red-hat-insights-core-security-update-2efd20"
     ]
   }
 ];
