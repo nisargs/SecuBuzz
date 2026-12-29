@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:44:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:43:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues Ruby Update for RHEL7 ELS</title>
@@ -78,6 +78,42 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges IKE DoS CVE-2026-83685</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-83685, a denial-of-service flaw in the Windows IKE Extension that can crash VPN services when malformed packets are received. The flaw stems from improper packet validation, enabling an unauthenticated attacker to trigger a kernel crash and disrupt services. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges HID Parser Info-Disclosure CVE-2026-83904</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-hid-parser-info-disclosure-8accc916</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-hid-parser-info-disclosure-8accc916</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-83904, an information-disclosure flaw in the HID Parser Library that can reveal sensitive data when processing malformed HID reports. The vulnerability arises from insufficient bounds checking, allowing an unauthenticated local user to read memory beyond the intended buffer. Microsoft issued an informational update acknowledging the flaw; no active exploitation has been reported and no patch is currently available.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges NetBIOS Elevation CVE-2026-70054</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-netbios-elevation-cve-2026-0e1cf882</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-netbios-elevation-cve-2026-0e1cf882</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-70054, an elevation-of-privilege flaw in the NetBIOS implementation that can grant local users administrative rights via crafted network packets. The defect stems from improper validation of NetBIOS session requests, enabling an unauthenticated attacker to elevate privileges without authentication. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Acknowledges Client License Elevation CVE-2026-96912</title>
+      <link>https://secubuzz.com/news/microsoft-acknowledges-client-license-elevation-cv-a0b7c68e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-client-license-elevation-cv-a0b7c68e</guid>
+      <description><![CDATA[Microsoft acknowledges CVE-2026-96912, an elevation-of-privilege flaw in the Client License Service that can grant local users administrative rights via crafted license requests. The flaw stems from insufficient validation of license request parameters, permitting an unauthenticated attacker to elevate privileges. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Windows Wired AutoConfig Service Elevation Vulnerability CVE-2026-85829</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[A cyberattack on Krakow city hall disrupted municipal electronic services, blocking residents from obtaining official documents, making payments, and accessing public transportation. The incident exploited vulnerabilities in the city’s payment and document management systems, causing widespread service outages. City officials have issued a patch advisory and urged users to apply updates and monitor for further disruptions.]]></description>
       <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
       <source url="https://therecord.media/krakow-poland-cyberattack-outages">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cryptography Consulting Publishes Post-Quantum Migration Guide</title>
-      <link>https://secubuzz.com/news/cryptography-consulting-publishes-post-quantum-mig-c21ad4ba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cryptography-consulting-publishes-post-quantum-mig-c21ad4ba</guid>
-      <description><![CDATA[Cryptography Consulting LLC released a Post-Quantum Transition Guide on December 27, 2026, to help organizations plan migration to post-quantum cryptography. The guide includes a read-only audit prompt and an AI coding agent skill, offering assessment and automated support for the transition. Teams can download the resource from the company website to evaluate cryptographic infrastructure and plan post-quantum readiness.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:54:49 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9929-1: curl regression</title>
-      <link>https://secubuzz.com/news/usn-9929-1-curl-regression-6e3040d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9929-1-curl-regression-6e3040d1</guid>
-      <description><![CDATA[USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates contained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS did not compare all client certificate settings when a connection was reused, and the CVE-2026-8286 fix for Ubuntu 24.04 LTS left connection reuse unchecked for transfers that may upgrade to TLS via STARTTLS.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:45:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9929-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Android File Manager App Spies via Cameras, Steals SMS</title>
-      <link>https://secubuzz.com/news/android-file-manager-app-spies-via-cameras-steals-c4004c01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-file-manager-app-spies-via-cameras-steals-c4004c01</guid>
-      <description><![CDATA[A newly identified Android malware, CoreServices.apk, masquerades as a File Manager app and targets Android smartphones. The trojan exploits camera and SMS permissions to capture camera footage, screen recordings, and read text messages, enabling remote surveillance and credential theft. Security teams should remove the app immediately, enforce least-privilege permission policies, and update device OS to the latest Android security patch.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:38:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux Kernel Chain Enables Root RCE on Debian 9.1</title>
-      <link>https://secubuzz.com/news/linux-kernel-chain-enables-root-rce-on-debian-9-1-1ee8e0b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-chain-enables-root-rce-on-debian-9-1-1ee8e0b1</guid>
-      <description><![CDATA[Hyunwoo Kim chained two patched Linux kernel flaws to achieve root RCE on Debian 9.1 servers via a standard Nginx listener. The flaw arises from improper TCP packet handling, enabling a buffer overflow that bypasses authentication and grants system control. Debian maintainers released kernel patches; admins should update to the latest kernel or apply the vendor fix and harden Nginx.]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:31:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/linux-tcp-rce-exploit/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -161,6 +161,89 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b",
+    "title": "Microsoft Acknowledges IKE DoS CVE-2026-83685",
+    "summary": "Microsoft acknowledges CVE-2026-83685, a denial-of-service flaw in the Windows IKE Extension that can crash VPN services when malformed packets are received. The flaw stems from improper packet validation, enabling an unauthenticated attacker to trigger a kernel crash and disrupt services. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-83685"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-ike-dos-cve-2026-83685",
+      "article-3b827f4b",
+      "3b827f4b",
+      "microsoft-acknowledges-ike-dos-cve-2026-83685-7440e5"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-hid-parser-info-disclosure-8accc916",
+    "title": "Microsoft Acknowledges HID Parser Info-Disclosure CVE-2026-83904",
+    "summary": "Microsoft acknowledges CVE-2026-83904, an information-disclosure flaw in the HID Parser Library that can reveal sensitive data when processing malformed HID reports. The vulnerability arises from insufficient bounds checking, allowing an unauthenticated local user to read memory beyond the intended buffer. Microsoft issued an informational update acknowledging the flaw; no active exploitation has been reported and no patch is currently available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-83904"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-hid-parser-info-disclosure",
+      "article-8accc916",
+      "8accc916",
+      "microsoft-acknowledges-hid-parser-info-disclosure-7440db",
+      "microsoft-acknowledges-hid-parser-info-disclosure-cve-2026-8"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-netbios-elevation-cve-2026-0e1cf882",
+    "title": "Microsoft Acknowledges NetBIOS Elevation CVE-2026-70054",
+    "summary": "Microsoft acknowledges CVE-2026-70054, an elevation-of-privilege flaw in the NetBIOS implementation that can grant local users administrative rights via crafted network packets. The defect stems from improper validation of NetBIOS session requests, enabling an unauthenticated attacker to elevate privileges without authentication. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70054"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-netbios-elevation-cve-2026",
+      "article-0e1cf882",
+      "0e1cf882",
+      "microsoft-acknowledges-netbios-elevation-cve-2026-745071",
+      "microsoft-acknowledges-netbios-elevation-cve-2026-70054"
+    ]
+  },
+  {
+    "slug": "microsoft-acknowledges-client-license-elevation-cv-a0b7c68e",
+    "title": "Microsoft Acknowledges Client License Elevation CVE-2026-96912",
+    "summary": "Microsoft acknowledges CVE-2026-96912, an elevation-of-privilege flaw in the Client License Service that can grant local users administrative rights via crafted license requests. The flaw stems from insufficient validation of license request parameters, permitting an unauthenticated attacker to elevate privileges. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-96912"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-acknowledges-client-license-elevation-cv",
+      "article-a0b7c68e",
+      "a0b7c68e",
+      "microsoft-acknowledges-client-license-elevation-cv-743166",
+      "microsoft-acknowledges-client-license-elevation-cve-2026-969"
+    ]
+  },
+  {
     "slug": "windows-wired-autoconfig-service-elevation-vulnera-a4a998a0",
     "title": "Windows Wired AutoConfig Service Elevation Vulnerability CVE-2026-85829",
     "summary": "Microsoft disclosed CVE-2026-85829, an elevation of privilege flaw in the Windows Wired AutoConfig Service. The vulnerability allows local users to gain higher privileges by manipulating service configuration, potentially enabling unauthorized system changes; no active exploitation has been reported. Microsoft has issued an informational update; users should apply the latest Windows patch to mitigate the risk.",
@@ -9505,81 +9588,6 @@ export const news: NewsBrief[] = [
       "article-8b606312",
       "8b606312",
       "help-net-posts-december-cybersecurity-jobs-a1235b"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-d222107e",
-    "title": "Red Hat Releases Kernel Security Update for RHEL 8.8",
-    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services. The update fixes multiple kernel flaws rated Important, with CVSS scores linked to CVE references, potentially enabling privilege escalation or denial of service in production environments. Apply RHSA-2026:121298 immediately across all affected nodes to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121298",
-    "publishedAt": "2026-12-22T04:40:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-security-update-for-rhel-8",
-      "article-d222107e",
-      "d222107e",
-      "red-hat-releases-kernel-security-update-for-rhel-8-2efd19",
-      "red-hat-releases-kernel-security-update-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "apple-zero-day-exploited-in-targeted-spyware-432a59fe",
-    "title": "Apple Zero-Day Exploited in Targeted Spyware",
-    "summary": "Apple confirmed a zero-day in MobileBackup was exploited in targeted spyware attacks against users on iOS before 27.3. The flaw, CVE-2026-145459, enabled unauthenticated privileged access, and Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21 to patch it. Apple urges users to install the update immediately and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/iphone-zero-day/",
-    "publishedAt": "2026-12-22T04:06:51.000Z",
-    "cves": [
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-zero-day-exploited-in-targeted-spyware",
-      "article-432a59fe",
-      "432a59fe",
-      "apple-zero-day-exploited-in-targeted-spyware-619ffa"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-samba-security-update-for-rhel-9-6-6fff349b",
-    "title": "Red Hat Issues Samba Security Update for RHEL 9.6",
-    "summary": "Red Hat released a Samba security update for RHEL 9.6 Extended Update Support. The update addresses multiple Samba vulnerabilities rated Important, with CVSS scores linked to CVE references, potentially allowing privilege escalation or denial of service in production environments. Apply RHSA-2026:121289 immediately across all affected nodes to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121289",
-    "publishedAt": "2026-12-22T03:55:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-samba-security-update-for-rhel-9-6",
-      "article-6fff349b",
-      "6fff349b",
-      "red-hat-issues-samba-security-update-for-rhel-9-6-2efd19"
-    ]
-  },
-  {
-    "slug": "openai-finds-router-and-firewall-root-flaws-49613efd",
-    "title": "OpenAI Finds Router and Firewall Root Flaws",
-    "summary": "OpenAI’s GPT-6.2 Cyber model found vulnerabilities that could give attackers root access to Wi-Fi routers and run commands on enterprise firewalls without credentials. The internal research indicates remote code execution paths that bypass authentication, but no public proof-of-concept exploits have been disclosed. Security teams should evaluate affected devices, apply vendor firmware updates when available, and monitor traffic for anomalies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/",
-    "publishedAt": "2026-12-22T03:30:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-finds-router-and-firewall-root-flaws",
-      "article-49613efd",
-      "49613efd",
-      "openai-finds-router-and-firewall-root-flaws-370a6d"
     ]
   }
 ];
