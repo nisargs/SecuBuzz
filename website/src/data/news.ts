@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-reshapes-cybersecurity-across-development-and-o-b89b6b96",
+    "title": "AI Reshapes Cybersecurity Across Development and Operations",
+    "summary": "AI adoption is expanding across software development, penetration testing, vulnerability research, and IT operations, according to Help Net Security. In 2026, companies reported increased AI security spending, concerns about employee AI tool use, and challenges defining system autonomy. The coverage also examines AI governance, industrial security, and cybersecurity workforce developments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+    "publishedAt": "2026-12-29T06:30:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-reshapes-cybersecurity-across-development-and-o",
+      "article-b89b6b96",
+      "b89b6b96",
+      "ai-reshapes-cybersecurity-across-development-and-o-2937ca",
+      "ai-reshapes-cybersecurity-across-development-and-operations"
+    ]
+  },
+  {
+    "slug": "straja-detects-phishing-and-fraudulent-links-587ee142",
+    "title": "Straja Detects Phishing and Fraudulent Links",
+    "summary": "Straja, a cross-platform app, scans messages and links for phishing and fraud on iOS, Android, Chrome, and web. During a hands-on test, the iPhone version presented a checklist, enabled notifications, and verified an email address for data exposure, raising the security health score from 30 to 70. Straja also offers a Chrome extension and web-based scanning tools for continuous monitoring.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+    "publishedAt": "2026-12-29T06:00:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "straja-detects-phishing-and-fraudulent-links",
+      "article-587ee142",
+      "587ee142",
+      "straja-detects-phishing-and-fraudulent-links-41c1f9"
+    ]
+  },
+  {
     "slug": "automation-surpasses-humans-in-high-impact-inciden-54f8703b",
     "title": "Automation Surpasses Humans in High-Impact Incident Response",
     "summary": "Anomali’s 2026 survey of 302 U.S. leaders found 40% of organizations use automated systems under human oversight for incidents, up from 9% a year earlier. Human decision authority fell from nearly 75% to 47%, while 10% of firms allowed automated action, bringing automated response to half of organizations. The trend underscores the need for governance frameworks balancing speed and control.",
@@ -27,6 +64,44 @@ export const news: NewsBrief[] = [
       "54f8703b",
       "automation-surpasses-humans-in-high-impact-inciden-46f583",
       "automation-surpasses-humans-in-high-impact-incident-response"
+    ]
+  },
+  {
+    "slug": "xmlseclibs-vulnerability-enables-forged-xml-signat-63f1fb3c",
+    "title": "xmlseclibs Vulnerability Enables Forged XML Signatures",
+    "summary": "A flaw in xmlseclibs, a PHP library with over 101 million Packagist installs, lets attackers forge XML signatures. The vulnerability, rated High and disclosed via GitHub advisory GHSA-mwcm-wf7h-hmgq, bypasses signature validation logic, enabling unauthorized document signing. Security teams should upgrade to the patched xmlseclibs release or apply the maintainer’s workaround to block forged signatures.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/xmlseclibs-php-library-flaw/",
+    "publishedAt": "2026-12-29T05:21:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xmlseclibs-vulnerability-enables-forged-xml-signat",
+      "article-63f1fb3c",
+      "63f1fb3c",
+      "xmlseclibs-vulnerability-enables-forged-xml-signat-413133",
+      "xmlseclibs-vulnerability-enables-forged-xml-signatures"
+    ]
+  },
+  {
+    "slug": "insider-misuse-tops-ransomware-in-public-safety-su-9fdaeac6",
+    "title": "Insider Misuse Tops Ransomware in Public Safety Survey",
+    "summary": "A survey of 472 U.S. public safety workers ranked insider misuse of sensitive records higher than ransomware as the top cybersecurity risk. About 20 % cited deliberate misuse by authorized staff, while 10 % identified ransomware, with records covering victims, witnesses, and suspects. Robust internal controls are needed, as insiders can use valid credentials while outsiders must breach.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+    "publishedAt": "2026-12-29T05:00:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "insider-misuse-tops-ransomware-in-public-safety-su",
+      "article-9fdaeac6",
+      "9fdaeac6",
+      "insider-misuse-tops-ransomware-in-public-safety-su-1a30e0",
+      "insider-misuse-tops-ransomware-in-public-safety-survey"
     ]
   },
   {
@@ -102,6 +177,25 @@ export const news: NewsBrief[] = [
       "4707fa52",
       "citrix-endpoint-management-data-theft-forces-crede-8e7c78",
       "citrix-endpoint-management-data-theft-forces-credential-rota"
+    ]
+  },
+  {
+    "slug": "papercut-patches-flaws-chained-for-remote-code-exe-d136900e",
+    "title": "PaperCut Patches Flaws Chained for Remote Code Execution",
+    "summary": "PaperCut released security updates for NG and MF print management software after attackers chained up to four vulnerabilities to execute code remotely on internet-facing servers. Versions 26.0.8 and 25.0.15 address seven flaws, two rated critical, with a small number of targeted attacks acknowledged. Security teams should apply the urgent updates to exposed PaperCut servers.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "publishedAt": "2026-12-29T03:36:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-patches-flaws-chained-for-remote-code-exe",
+      "article-d136900e",
+      "d136900e",
+      "papercut-patches-flaws-chained-for-remote-code-exe-518261",
+      "papercut-patches-flaws-chained-for-remote-code-execution"
     ]
   },
   {
@@ -346,6 +440,48 @@ export const news: NewsBrief[] = [
       "89f9008a",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-lo-71f4ce",
       "cryraster-embeds-64-mb-rat-installer-in-npm-svg-logo"
+    ]
+  },
+  {
+    "slug": "microsoft-discloses-windows-cd-rom-driver-privileg-6eb0cd6a",
+    "title": "Microsoft Discloses Windows CD-ROM Driver Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-69283, an elevation of privilege flaw in the Windows CD-ROM driver, exploitable locally. The flaw lets a local attacker gain higher privileges by manipulating driver input handling, potentially enabling SYSTEM-level escalation; no public exploit reported. Microsoft issued an informational update; users should apply the latest Windows update or install the vendor patch to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69283"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-discloses-windows-cd-rom-driver-privileg",
+      "article-6eb0cd6a",
+      "6eb0cd6a",
+      "microsoft-discloses-windows-cd-rom-driver-privileg-745a69",
+      "microsoft-discloses-windows-cd-rom-driver-privilege-escalati"
+    ]
+  },
+  {
+    "slug": "microsoft-discloses-device-association-broker-elev-cfa03608",
+    "title": "Microsoft Discloses Device Association Broker Elevation",
+    "summary": "Microsoft disclosed CVE-2026-69314, an elevation of privilege flaw in the Windows Device Association Broker Service, exploitable locally. The flaw lets a local attacker manipulate service requests, potentially escalating privileges to SYSTEM level; no public exploit reported. Microsoft issued an informational update; users should apply the latest Windows update or install the vendor patch to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69314"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-discloses-device-association-broker-elev",
+      "article-cfa03608",
+      "cfa03608",
+      "microsoft-discloses-device-association-broker-elev-745a66",
+      "microsoft-discloses-device-association-broker-elevation"
     ]
   },
   {
@@ -2137,21 +2273,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "apache-activemq-websocket-rce-vulnerability-f8281da6",
-    "title": "Apache ActiveMQ WebSocket RCE Vulnerability",
-    "summary": "A critical flaw in Apache ActiveMQ Classic permits unauthenticated remote code execution on brokers with an enabled WebSocket connector. The vulnerability, lacking a CVE ID, exploits an authentication bypass during WebSocket handshake, allowing arbitrary code without credentials. Apache released releases 5.19.13 and 6.4.1; admins should upgrade or disable WebSocket connectors.",
-    "category": "Vulnerability",
+    "slug": "apache-activemq-classic-websocket-rce-cve-2026-149-338dc0af",
+    "title": "Apache ActiveMQ Classic WebSocket RCE (CVE-2026-149118) Public PoC Exposes Brokers to Remote Code Execution",
+    "summary": "Apache ActiveMQ Classic brokers with WebSocket connectors exposed on port 61614 were compromised by an unauthenticated remote code execution flaw. The flaw, identified as CVE-2026-149118, allows attackers to execute arbitrary code during the WebSocket handshake without credentials, enabling full system takeover. Administrators must immediately upgrade to versions 5.19.13 or 6.4.1 and disable or restrict WebSocket access to mitigate the risk.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
     "publishedAt": "2026-12-28T04:16:20.000Z",
-    "cves": [],
-    "additionalSources": [],
+    "cves": [
+      "CVE-2026-149118"
+    ],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/apache-activemq-cve-2026-149118-websocket-rce-patch"
+      }
+    ],
     "aliases": [
-      "apache-activemq-websocket-rce-vulnerability",
-      "article-f8281da6",
-      "f8281da6",
-      "apache-activemq-websocket-rce-vulnerability-1fe7ed"
+      "apache-activemq-classic-websocket-rce-cve-2026-149",
+      "article-338dc0af",
+      "338dc0af",
+      "apache-activemq-classic-websocket-rce-cve-2026-149-1fe7ed",
+      "apache-activemq-classic-websocket-rce-cve-2026-149118-public"
     ]
   },
   {
@@ -9486,147 +9630,6 @@ export const news: NewsBrief[] = [
       "290cffdd",
       "chromium-cve-2026-141774-safebrowsing-use-after-fr-1fc1f4",
       "chromium-cve-2026-141774-safebrowsing-use-after-free-in-chro"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141766-network-use-after-free-in-2fc351a1",
-    "title": "Chromium CVE-2026-141766: Network Use-After-Free in Chrome",
-    "summary": "A use-after-free flaw (CVE-2026-141766) in Chromium’s Network module allows memory corruption when processing malformed network packets in Google Chrome. The vulnerability could enable remote code execution if an attacker crafts a malicious packet, though no public proof-of-concept has been released. Google has issued a patch in Chrome 121.0.6167.180, and users should update immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-    "publishedAt": "2026-12-22T08:28:32.000Z",
-    "cves": [
-      "CVE-2026-141766"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141766-network-use-after-free-in",
-      "article-2fc351a1",
-      "2fc351a1",
-      "chromium-cve-2026-141766-network-use-after-free-in-1fc1f4",
-      "chromium-cve-2026-141766-network-use-after-free-in-chrome"
-    ]
-  },
-  {
-    "slug": "chrome-loader-out-of-bounds-write-vulnerability-b7e370ca",
-    "title": "Chrome Loader Out-of-Bounds Write Vulnerability",
-    "summary": "An out-of-bounds write flaw in Chrome's Loader component corrupts memory when processing malformed URLs. The vulnerability, identified as CVE-2026-141760, lacks a publicly available exploit but could enable arbitrary code execution if leveraged by a malicious site. Microsoft recommends installing the latest Chrome update, which patches the Loader overflow, and users should avoid suspicious URLs until the fix is applied.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-    "publishedAt": "2026-12-22T08:28:25.000Z",
-    "cves": [
-      "CVE-2026-141760"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-loader-out-of-bounds-write-vulnerability",
-      "article-b7e370ca",
-      "b7e370ca",
-      "chrome-loader-out-of-bounds-write-vulnerability-1fc1f4"
-    ]
-  },
-  {
-    "slug": "chrome-filesystem-out-of-bounds-read-cve-2026-1417-354e75aa",
-    "title": "Chrome FileSystem Out-of-Bounds Read CVE-2026-141726",
-    "summary": "An out-of-bounds read flaw in Chrome’s FileSystem API lets attackers read memory beyond intended bounds. The flaw, CVE-2026-141726, can be triggered by crafted file system requests and may expose sensitive data, but it does not enable remote code execution. Microsoft and Google released patches in Chrome 121; users should update to the latest release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-    "publishedAt": "2026-12-22T08:28:19.000Z",
-    "cves": [
-      "CVE-2026-141726"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-filesystem-out-of-bounds-read-cve-2026-1417",
-      "article-354e75aa",
-      "354e75aa",
-      "chrome-filesystem-out-of-bounds-read-cve-2026-1417-1fc1f5",
-      "chrome-filesystem-out-of-bounds-read-cve-2026-141726"
-    ]
-  },
-  {
-    "slug": "chrome-fedcm-use-after-free-cve-2026-141714-7ba1e7e8",
-    "title": "Chrome FedCM Use-After-Free (CVE-2026-141714)",
-    "summary": "A use-after-free vulnerability in Google Chrome’s FedCM component could enable arbitrary code execution. CVE-2026-141714 arises when the browser fails to free memory after a federated credential exchange, causing memory corruption; no public exploit is known, but the flaw could enable remote code execution. Google patched the flaw in the latest Chrome update; users should upgrade immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-    "publishedAt": "2026-12-22T08:28:12.000Z",
-    "cves": [
-      "CVE-2026-141714"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-fedcm-use-after-free-cve-2026-141714",
-      "article-7ba1e7e8",
-      "7ba1e7e8",
-      "chrome-fedcm-use-after-free-cve-2026-141714-1fc1f5"
-    ]
-  },
-  {
-    "slug": "chrome-chromoting-use-after-free-cve-2026-141701-d4de7251",
-    "title": "Chrome Chromoting Use-After-Free (CVE-2026-141701)",
-    "summary": "A use-after-free flaw in Google Chrome’s Chromoting component permits potential arbitrary code execution. CVE-2026-141701 arises when memory is not released after a remote session, enabling memory corruption; no public exploit is known, but the flaw could allow remote code execution if exploited. Google released a patch in the latest Chrome update; users should upgrade immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-    "publishedAt": "2026-12-22T08:28:06.000Z",
-    "cves": [
-      "CVE-2026-141701"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-chromoting-use-after-free-cve-2026-141701",
-      "article-d4de7251",
-      "d4de7251",
-      "chrome-chromoting-use-after-free-cve-2026-141701-1fc1f5"
-    ]
-  },
-  {
-    "slug": "microsoft-msrc-discloses-chrome-svg-use-after-free-8679cac6",
-    "title": "Microsoft MSRC Discloses Chrome SVG Use-After-Free",
-    "summary": "Microsoft MSRC disclosed CVE-2026-141687, a use-after-free flaw in Google Chrome’s SVG engine. The vulnerability permits memory corruption and potential arbitrary code execution when a crafted SVG file is rendered, with a vendor-reported CVSS of 8.1. Users should apply the latest Chrome update via the browser’s update channel or enable automatic updates to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-    "publishedAt": "2026-12-22T08:28:00.000Z",
-    "cves": [
-      "CVE-2026-141687"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-msrc-discloses-chrome-svg-use-after-free",
-      "article-8679cac6",
-      "8679cac6",
-      "microsoft-msrc-discloses-chrome-svg-use-after-free-1fc1f8"
-    ]
-  },
-  {
-    "slug": "us-indicts-two-shinyhunters-members-over-data-thef-0629bc60",
-    "title": "US Indicts Two ShinyHunters Members Over Data Theft",
-    "summary": "U.S. prosecutors unsealed an indictment against two French nationals linked to ShinyHunters, a hacking and extortion group. The indictment alleges their participation in cyberattacks that stole data from more than 60 companies and operated a BreachForums marketplace for stolen information. The case underscores the DOJ's focus on dismantling cybercriminal networks and may prompt further investigations into related data-theft operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/us-indicts-two-shinyhunters-and-breachforums-founders/",
-    "publishedAt": "2026-12-22T08:25:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-indicts-two-shinyhunters-members-over-data-thef",
-      "article-0629bc60",
-      "0629bc60",
-      "us-indicts-two-shinyhunters-members-over-data-thef-1b5b0b",
-      "us-indicts-two-shinyhunters-members-over-data-theft"
     ]
   }
 ];
