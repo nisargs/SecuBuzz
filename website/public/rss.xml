@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:41:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:44:18 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+      <link>https://secubuzz.com/news/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923</guid>
+      <description><![CDATA[A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.]]></description>
+      <pubDate>Tue, 29 Dec 2026 07:50:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>AI Agent Attacks Are Noisy, Predictable, Beatable</title>
       <link>https://secubuzz.com/news/ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Microsoft disclosed CVE-2026-119829, an elevation-of-privilege flaw in the usbaudio.sys driver that could let local users gain SYSTEM rights. The vulnerability stems from improper validation of USB audio descriptors, enabling privilege escalation; no public exploit is known and CVSS is 7.0.]]></description>
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Acknowledges IKE DoS CVE-2026-83685</title>
-      <link>https://secubuzz.com/news/microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-acknowledges-ike-dos-cve-2026-83685-3b827f4b</guid>
-      <description><![CDATA[Microsoft acknowledges CVE-2026-83685, a denial-of-service flaw in the Windows IKE Extension that can crash VPN services when malformed packets are received. The flaw stems from improper packet validation, enabling an unauthenticated attacker to trigger a kernel crash and disrupt services. Microsoft issued an informational update acknowledging the issue; no active exploitation has been reported and no patch is currently available.]]></description>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
   </channel>

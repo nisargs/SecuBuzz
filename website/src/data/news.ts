@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-6582e923",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "publishedAt": "2026-12-29T07:50:25.000Z",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s",
+      "article-6582e923",
+      "6582e923",
+      "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-s-1dcfab",
+      "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpat"
+    ]
+  },
+  {
     "slug": "ai-agent-attacks-are-noisy-predictable-beatable-1ef7ba13",
     "title": "AI Agent Attacks Are Noisy, Predictable, Beatable",
     "summary": "Defused CEO Simo Kohonen notes that AI agents attacking decoys are noisy, predictable, and beatable, based on recent observations. He cites telltales such as repeated user-agent formats, unusual timing, and single artefacts that mislead defenders, easing decoy detection. Defused advises monitoring these indicators within the first hour and refining decoy design to reduce agent visibility.",
@@ -9602,26 +9623,6 @@ export const news: NewsBrief[] = [
       "article-7b1c90bb",
       "7b1c90bb",
       "chrome-input-leak-cve-2026-141891-1fc1f0"
-    ]
-  },
-  {
-    "slug": "chromium-plugin-use-after-free-vulnerability-6cc249d7",
-    "title": "Chromium Plugin Use-After-Free Vulnerability",
-    "summary": "A use-after-free vulnerability in Chromium’s plugin subsystem allows attackers to potentially execute code in Google Chrome. Identified as CVE-2026-141889, the flaw occurs when the browser mishandles plugin memory references, enabling corruption that could lead to remote code execution if an attacker supplies crafted plugin data. Microsoft and Google have issued patches; users should update Chrome promptly to address the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-    "publishedAt": "2026-12-22T08:29:39.000Z",
-    "cves": [
-      "CVE-2026-141889"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-plugin-use-after-free-vulnerability",
-      "article-6cc249d7",
-      "6cc249d7",
-      "chromium-plugin-use-after-free-vulnerability-1fc1f0"
     ]
   }
 ];

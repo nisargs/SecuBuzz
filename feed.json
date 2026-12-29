@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-29T07:50:25.000Z",
+    "ingestedAt": "2026-12-29T08:44:10.806Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
     "title": "AI Agent Attacks Are Noisy, Predictable, Beatable",
@@ -8240,22 +8259,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-    "additionalSources": []
-  },
-  {
-    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-    "title": "Chromium Plugin Use-After-Free Vulnerability",
-    "headline": "Chromium Plugin Use-After-Free Vulnerability",
-    "summary": "A use-after-free vulnerability in Chromium’s plugin subsystem allows attackers to potentially execute code in Google Chrome. Identified as CVE-2026-141889, the flaw occurs when the browser mishandles plugin memory references, enabling corruption that could lead to remote code execution if an attacker supplies crafted plugin data. Microsoft and Google have issued patches; users should update Chrome promptly to address the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "publishedAt": "2026-12-22T08:29:39.000Z",
-    "ingestedAt": "2026-12-23T05:44:07.400Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
     "additionalSources": []
   }
 ]
