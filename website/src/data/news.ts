@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "defender-fails-to-block-malicious-sites-on-ios-27-5d7e00f6",
+    "title": "Defender Fails to Block Malicious Sites on iOS 27",
+    "summary": "Microsoft Defender for Endpoint Web Protection fails to block malicious sites on iOS 27, letting users access blocked URLs. The flaw stems from a misconfigured filtering engine that ignores policy rules on iOS 27, exposing users to phishing. Microsoft recommends updating to iOS 28 and installing the Defender patch, while IT teams apply URL filtering until the fix arrives.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "publishedAt": "2026-12-29T10:56:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "defender-fails-to-block-malicious-sites-on-ios-27",
+      "article-5d7e00f6",
+      "5d7e00f6",
+      "defender-fails-to-block-malicious-sites-on-ios-27-648b3d"
+    ]
+  },
+  {
+    "slug": "citrix-cloud-compromised-via-apache-axis-vulnerabi-0048b60c",
+    "title": "Citrix Cloud Compromised via Apache Axis Vulnerability",
+    "summary": "An attacker leveraged a known Apache Axis flaw to breach Citrix Endpoint Management’s cloud service, extracting customer data. The vulnerability permits remote code execution via malformed SOAP requests, enabling attackers to read and exfiltrate sensitive information without authentication. Citrix has issued a patch for the Axis component and advises customers to apply the update immediately and review access controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "publishedAt": "2026-12-29T10:50:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-cloud-compromised-via-apache-axis-vulnerabi",
+      "article-0048b60c",
+      "0048b60c",
+      "citrix-cloud-compromised-via-apache-axis-vulnerabi-6ecfe1",
+      "citrix-cloud-compromised-via-apache-axis-vulnerability"
+    ]
+  },
+  {
     "slug": "halo2shell-zero-day-exploited-immediately-after-di-3502832e",
     "title": "Halo2Shell Zero-Day Exploited Immediately After Disclosure",
     "summary": "HaloPSA’s Halo2Shell zero-day was exploited within a day of disclosure, targeting self-hosted HaloPSA deployments while hosted instances were patched. The flaw allows unauthenticated remote code execution via malformed API requests, enabling attackers to gain full system control and exfiltrate data. HaloPSA has issued a patch for all self-hosted installations; administrators should apply the update immediately and verify configuration hardening.",
@@ -27,6 +64,47 @@ export const news: NewsBrief[] = [
       "3502832e",
       "halo2shell-zero-day-exploited-immediately-after-di-6df3e2",
       "halo2shell-zero-day-exploited-immediately-after-disclosure"
+    ]
+  },
+  {
+    "slug": "citrix-xenmobile-exploited-for-remote-code-executi-207d4202",
+    "title": "Citrix XenMobile Exploited for Remote Code Execution",
+    "summary": "Citrix confirmed attackers are exploiting CVE-2026-90436 in XenMobile Server, allowing remote code execution on self-hosted enterprise servers without authentication. The flaw in the device-management API grants attackers full system control and arbitrary code execution, threatening corporate infrastructure. Citrix released a patch for the vulnerability; customers should apply the update immediately and verify server configurations to prevent exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/citrix-xenmobile-flaw/",
+    "publishedAt": "2026-12-29T09:22:12.000Z",
+    "cves": [
+      "CVE-2026-90436"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-xenmobile-exploited-for-remote-code-executi",
+      "article-207d4202",
+      "207d4202",
+      "citrix-xenmobile-exploited-for-remote-code-executi-51d868",
+      "citrix-xenmobile-exploited-for-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "linux-ipv6-flaw-lets-hackers-bypass-firewalls-ba7d13b4",
+    "title": "Linux IPv6 Flaw Lets Hackers Bypass Firewalls",
+    "summary": "The BunkerBuster flaw (CVE-2026-157642) lets remote attackers bypass Linux firewalls via crafted IPv6 traffic, exposing hidden services on Ubuntu and Arch. The kernel misprocesses source address validation, allowing attackers to reach firewall-blocked services without authentication. A patch is in the latest kernel releases; update to 6.8 or newer and apply the firewall rule fix.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
+    "publishedAt": "2026-12-29T08:56:13.000Z",
+    "cves": [
+      "CVE-2026-157642"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-ipv6-flaw-lets-hackers-bypass-firewalls",
+      "article-ba7d13b4",
+      "ba7d13b4",
+      "linux-ipv6-flaw-lets-hackers-bypass-firewalls-713387"
     ]
   },
   {
@@ -316,22 +394,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "halo-exploits-halo2shell-on-unpatched-self-hosted-ff439b63",
-    "title": "Halo Exploits Halo2Shell on Unpatched Self-Hosted Servers",
-    "summary": "Halo reports active exploitation of the Halo2Shell zero-day flaw in unpatched self-hosted HaloPSA Professional Services Automation instances. The vulnerability, lacking a CVE identifier, permits unauthenticated remote code execution via a crafted web request, enabling attackers to gain SYSTEM level access. Halo recommends immediate patching of self-hosted installations to version 2.250.115 or 2.264.9, while hosted services remain unaffected.",
+    "slug": "halo-exploits-halo2shell-zero-day-on-unpatched-sel-ed1123d9",
+    "title": "Halo Exploits Halo2Shell Zero-Day on Unpatched Self-Hosted Servers",
+    "summary": "Attackers exploited the Halo2Shell zero-day vulnerability in unpatched self-hosted HaloPSA Professional Services Automation instances, targeting the ticket-creation API. The flaw permits unauthenticated remote code execution, granting attackers administrator or SYSTEM level access without logging in. Halo has released patches for all vendor-hosted deployments and urges customers to update self-hosted installations immediately to mitigate the risk.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
     "publishedAt": "2026-12-29T04:18:04.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/halo2shell-0-day-exploit/"
+      }
+    ],
     "aliases": [
-      "halo-exploits-halo2shell-on-unpatched-self-hosted",
-      "article-ff439b63",
-      "ff439b63",
-      "halo-exploits-halo2shell-on-unpatched-self-hosted-66dde2",
-      "halo-exploits-halo2shell-on-unpatched-self-hosted-servers"
+      "halo-exploits-halo2shell-zero-day-on-unpatched-sel",
+      "article-ed1123d9",
+      "ed1123d9",
+      "halo-exploits-halo2shell-zero-day-on-unpatched-sel-66dde2",
+      "halo-exploits-halo2shell-zero-day-on-unpatched-self-hosted-s"
     ]
   },
   {
@@ -9559,78 +9642,6 @@ export const news: NewsBrief[] = [
       "article-09461e39",
       "09461e39",
       "red-hat-issues-kernel-security-update-for-rhel-8-4-2efd1d"
-    ]
-  },
-  {
-    "slug": "us-charges-shinyhunters-members-for-breachforums-f38daf07",
-    "title": "US Charges ShinyHunters Members for BreachForums",
-    "summary": "The U.S. Department of Justice filed charges against two French nationals for operating the BreachForums cybercrime forum. The indictment alleges the defendants coordinated extortion campaigns, managed forum operations, and facilitated the distribution of stolen credentials and ransomware tools. The case underscores ongoing efforts to dismantle transnational cybercrime networks and highlights the legal accountability of forum operators.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-    "publishedAt": "2026-12-22T09:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-charges-shinyhunters-members-for-breachforums",
-      "article-f38daf07",
-      "f38daf07",
-      "us-charges-shinyhunters-members-for-breachforums-77b4d2"
-    ]
-  },
-  {
-    "slug": "pymilvus-sdk-harvests-credentials-on-import-1a778918",
-    "title": "PyMilvus SDK harvests credentials on import",
-    "summary": "A malicious PyMilvus SDK release injects code that harvests credentials and environment variables during import for Milvus vector database users. The package exploits the import mechanism, letting attackers exfiltrate secrets without user interaction and potentially compromise cloud or AI environments. Verify package integrity, use signed releases, and update to the latest official PyMilvus version to mitigate credential theft.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/pymilvus-compromise",
-    "publishedAt": "2026-12-22T08:57:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pymilvus-sdk-harvests-credentials-on-import",
-      "article-1a778918",
-      "1a778918",
-      "pymilvus-sdk-harvests-credentials-on-import-4adb44"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-libtalloc-security-update-811296b5",
-    "title": "Red Hat Issues libtalloc Security Update",
-    "summary": "Red Hat released a libtalloc security update for Red Enterprise Linux 9, addressing multiple memory-corruption vulnerabilities. Each fix corresponds to a CVE-linked flaw with a documented CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch via the standard RHEL package repositories to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121381",
-    "publishedAt": "2026-12-22T08:54:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-libtalloc-security-update",
-      "article-811296b5",
-      "811296b5",
-      "red-hat-issues-libtalloc-security-update-2efd1d"
-    ]
-  },
-  {
-    "slug": "openwrt-fixes-13-year-old-root-access-web-flaw-f68338f4",
-    "title": "OpenWrt Fixes 13-Year-Old Root Access Web Flaw",
-    "summary": "OpenWrt released version 25.12.7 to patch a flaw in uhttpd that allowed unauthenticated users to execute commands as root via the router’s web interface. The vulnerability bypassed firewall restrictions, enabling remote code execution without login and posing a high-severity risk to all OpenWrt devices. OpenWrt recommends installing the 25.12.7 update immediately; no additional workarounds are required beyond the patch.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-    "publishedAt": "2026-12-22T08:51:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openwrt-fixes-13-year-old-root-access-web-flaw",
-      "article-f68338f4",
-      "f68338f4",
-      "openwrt-fixes-13-year-old-root-access-web-flaw-6ef653"
     ]
   }
 ];
