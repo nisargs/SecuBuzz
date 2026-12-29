@@ -1,4 +1,5 @@
 import { Share } from 'react-native';
+import { trackAppEvent } from './analytics';
 import type { Article } from '../models/article';
 
 /**
@@ -42,6 +43,7 @@ export async function shareArticle(article: Article): Promise<void> {
       '🌐 Web: https://secubuzz.com',
     ].join('\n');
 
+    trackAppEvent('share_click');
     await Share.share(
       {
         title: `⚡ [60-Word Security Brief] ${article.headline}`,
