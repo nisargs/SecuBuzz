@@ -2539,6 +2539,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-requires-security-security-requires-ai-e4272de3",
+    "title": "AI Requires Security, Security Requires AI",
+    "summary": "The article discusses the mutual dependency between AI systems and security controls within enterprises. It highlights that integrating AI into security solutions does not guarantee protection of all AI tools, exposing potential gaps in threat detection and response. Organizations should adopt layered security architectures, continuously monitor AI tool behavior, and implement dedicated AI-centric controls to mitigate risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
+    "publishedAt": "2026-12-28T09:38:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-requires-security-security-requires-ai",
+      "article-e4272de3",
+      "e4272de3",
+      "ai-requires-security-security-requires-ai-792985"
+    ]
+  },
+  {
     "slug": "samsung-cloud-breach-via-stolen-supplier-certifica-7e02a8b9",
     "title": "Samsung Cloud Breach via Stolen Supplier Certificate",
     "summary": "Hackers accessed Samsung Electronics’ chip division cloud platform after stealing an access certificate from a supplier’s source-code repository. The breach exposed 1,625 records, primarily containing personal mobile and office phone numbers, and prompted a Personal Information Protection Commission investigation. Samsung should enforce stricter certificate management, audit supplier access, and implement multi-factor authentication to prevent future credential theft.",
@@ -9658,25 +9676,6 @@ export const news: NewsBrief[] = [
       "db761a62",
       "error-pm-regex-exploit-causes-cpu-denial-of-servic-7e153a",
       "error-pm-regex-exploit-causes-cpu-denial-of-service"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121400-important-gstreamer1-security-upd-4a427411",
-    "title": "RHSA-2026:121400: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121400",
-    "publishedAt": "2026-12-22T09:47:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121400-important-gstreamer1-security-upd",
-      "article-4a427411",
-      "4a427411",
-      "rhsa-2026-121400-important-gstreamer1-security-upd-2efd20",
-      "rhsa-2026-121400-important-gstreamer1-security-update"
     ]
   }
 ];

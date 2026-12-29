@@ -2121,6 +2121,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
+    "title": "AI Requires Security, Security Requires AI",
+    "headline": "AI Requires Security, Security Requires AI",
+    "summary": "The article discusses the mutual dependency between AI systems and security controls within enterprises. It highlights that integrating AI into security solutions does not guarantee protection of all AI tools, exposing potential gaps in threat detection and response. Organizations should adopt layered security architectures, continuously monitor AI tool behavior, and implement dedicated AI-centric controls to mitigate risks.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "publishedAt": "2026-12-28T09:38:15.000Z",
+    "ingestedAt": "2026-12-29T14:44:31.035Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/samsung-chip-cloud-breach/",
     "sourceUrl": "https://cybersecuritynews.com/samsung-chip-cloud-breach/",
     "title": "Samsung Cloud Breach via Stolen Supplier Certificate",
@@ -8277,22 +8293,5 @@
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9889-1",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121400",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121400",
-    "title": "RHSA-2026:121400: Important: gstreamer1 security update",
-    "headline": "RHSA-2026:121400: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T09:47:39.000Z",
-    "ingestedAt": "2026-12-22T16:55:42.033Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
