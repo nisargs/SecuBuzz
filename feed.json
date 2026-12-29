@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+    "title": "Automation Surpasses Humans in High-Impact Incident Response",
+    "headline": "Automation Surpasses Humans in High-Impact Incident Response",
+    "summary": "Anomali’s 2026 survey of 302 U.S. leaders found 40% of organizations use automated systems under human oversight for incidents, up from 9% a year earlier. Human decision authority fell from nearly 75% to 47%, while 10% of firms allowed automated action, bringing automated response to half of organizations. The trend underscores the need for governance frameworks balancing speed and control.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-29T05:30:17.000Z",
+    "ingestedAt": "2026-12-29T05:44:29.584Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/citrix-cloud-breach/",
+    "sourceUrl": "https://cybersecuritynews.com/citrix-cloud-breach/",
+    "title": "Citrix Cloud Breach Exposes Customer Data and Credentials",
+    "headline": "Citrix Cloud Breach Exposes Customer Data and Credentials",
+    "summary": "Hackers breached Citrix Endpoint Management cloud on December 24, 2026, accessing customer data and credentials. The intrusion exploited an unknown authentication flaw, letting attackers read stored user data and export credential keys. Citrix terminated the attacker’s session, rebuilt the service on new servers, notified customers directly, and revoked compromised credentials.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-29T04:54:25.000Z",
+    "ingestedAt": "2026-12-29T05:44:29.584Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
     "sourceUrl": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
     "title": "Halo Exploits Halo2Shell on Unpatched Self-Hosted Servers",
@@ -45,6 +77,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+    "sourceUrl": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+    "title": "Orlando Health Hit by ARTEX AI Cyberattack",
+    "headline": "Orlando Health Hit by ARTEX AI Cyberattack",
+    "summary": "Orlando Health confirmed a cyberattack using the ARTEX AI-enabled tool that disrupted IT systems and blocked patient record access. The attack forced the system to take select systems offline on December 20 as a precaution, while emergency rooms remained open. The incident highlights the need for endpoint protection and rapid response; administrators should review security controls and incident plans.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-29T03:33:17.000Z",
+    "ingestedAt": "2026-12-29T05:44:38.808Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
     "additionalSources": []
   },
   {
@@ -238,6 +286,38 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+    "title": "CVE-2026-56172: Windows VHD Driver Elevation Flaw",
+    "headline": "CVE-2026-56172: Windows VHD Driver Elevation Flaw",
+    "summary": "Microsoft disclosed CVE-2026-56172, an elevation of privilege flaw in the Windows VHD miniport driver. The flaw permits a local attacker to gain higher privileges by manipulating the driver, but no public exploit has been reported. Microsoft has issued a patch in the latest cumulative update; administrators should apply it to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "ingestedAt": "2026-12-29T05:44:38.808Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+    "title": "USB Audio Driver Elevation Vulnerability CVE-2026-69270",
+    "headline": "USB Audio Driver Elevation Vulnerability CVE-2026-69270",
+    "summary": "Microsoft disclosed CVE-2026-69270, an elevation of privilege flaw in the Windows USB Audio Class driver (usbaudio.sys). The flaw permits a local attacker to gain higher privileges by manipulating the driver, but no public exploit has been reported. Microsoft issued a patch in the latest cumulative update; administrators should apply it to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "ingestedAt": "2026-12-29T05:44:38.808Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
     "additionalSources": []
   },
   {
@@ -1086,9 +1166,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-    "title": "Teams Adds Custom File Extension Blocking",
-    "headline": "Teams Adds Custom File Extension Blocking",
-    "summary": "Microsoft Teams now allows administrators to block custom file extensions commonly linked to security threats. The feature expands Teams’ attachment filtering, reducing the risk of malware delivery through non-standard file types. Admins should update their extension block lists and monitor attachment usage in real time to ensure compliance with corporate policies.",
+    "title": "Microsoft Teams Introduces Custom File Extension Blocking to Enhance Attachment Security",
+    "headline": "Microsoft Teams Introduces Custom File Extension Blocking to Enhance Attachment Security",
+    "summary": "Microsoft Teams rolled out a attachment filtering feature that lets administrators block custom file extensions, preventing potentially malicious files from being sent in chats and channels. The update expands Teams’ file protection, allowing IT teams to specify prohibited extensions without requiring a patch. Administrators can configure the block list via the Teams admin center and monitor usage in real time.",
     "category": "GENERAL",
     "severity": "LOW",
     "source": "BleepingComputer",
@@ -1097,7 +1177,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/silver-fox-hackers-2/",
@@ -8163,87 +8248,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/us-indicts-two-shinyhunters-and-breachforums-founders/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
-    "sourceUrl": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
-    "title": "Google Messages Zero-Click RCS Code Execution Flaw",
-    "headline": "Google Messages Zero-Click RCS Code Execution Flaw",
-    "summary": "Google discovered a zero-click flaw in Google Messages that lets attackers deliver malicious RCS attachments to execute native code. The vulnerability chains multiple flaws, enabling code execution on affected devices, and was demonstrated on a Pixel 9 during testing. Google patched the attachment handling logic and altered spam-protection loading, and recommends users install the Messages update to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-22T08:04:56.000Z",
-    "ingestedAt": "2026-12-22T09:05:34.430Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
-    "sourceUrl": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
-    "title": "Scam Funds Flow from Fake Ads to Russian Spy Ring",
-    "headline": "Scam Funds Flow from Fake Ads to Russian Spy Ring",
-    "summary": "An analysis tracks cybercrime scam proceeds from counterfeit JB Hi-Fi ads and a $30 robot puppy scheme to a Russian spy ring. The study reveals cross-border money laundering through shell accounts and offshore intermediaries, demonstrating how fraud revenue fuels espionage operations. Security teams should monitor suspicious financial flows and coordinate with law enforcement to disrupt these laundering channels.",
-    "category": "NATION_STATE",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "publishedAt": "2026-12-22T08:00:00.000Z",
-    "ingestedAt": "2026-12-22T21:43:36.560Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121372",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121372",
-    "title": "RHSA-2026:121372: Important: gstreamer1 security update",
-    "headline": "RHSA-2026:121372: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T07:57:00.000Z",
-    "ingestedAt": "2026-12-22T08:43:23.781Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-    "title": "US Unseals ShinyHunters Indictment Over 60-Company Hacks",
-    "headline": "US Unseals ShinyHunters Indictment Over 60-Company Hacks",
-    "summary": "The U.S. Department of Justice unsealed an indictment naming two French nationals as ShinyHunters members. The indictment accuses Adel Zohair El Mainy and Rafael Lenoir of hacking more than 60 companies and running a BreachForums marketplace. The action underscores DOJ efforts to prosecute cybercriminals and may prompt further investigations into related data-theft schemes.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-22T07:33:08.000Z",
-    "ingestedAt": "2026-12-22T09:05:43.936Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121370",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121370",
-    "title": "Red Hat Releases libimobiledevice Security Update",
-    "headline": "Red Hat Releases libimobiledevice Security Update",
-    "summary": "Red Hat issued a security update for libimobiledevice on RHEL 7 ELS to address a critical flaw in the library. The update contains a patch for an unspecified vulnerability referenced by CVE links, with a CVSS score indicating a moderate risk. Users should apply the RHSA-2026-121370 update immediately to mitigate potential exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T07:27:45.000Z",
-    "ingestedAt": "2026-12-22T07:43:20.293Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121370",
     "additionalSources": []
   }
 ]
