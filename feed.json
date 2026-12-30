@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+    "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+    "headline": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+    "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We identified CVE-2026-156608, an issue in the web experience auto-discovery feature of the Amazon Q Business browser extension for Chrome and Firefox.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "publishedAt": "2026-12-30T20:05:33.000Z",
+    "ingestedAt": "2026-12-30T20:44:41.660Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-156608"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
     "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
     "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
@@ -8360,23 +8379,6 @@
     "source": "BleepingComputer",
     "publishedAt": "2026-12-22T16:32:08.000Z",
     "ingestedAt": "2026-12-22T16:43:46.822Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121578",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121578",
-    "title": "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
-    "headline": "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
-    "summary": "An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T16:30:51.000Z",
-    "ingestedAt": "2026-12-22T16:55:26.530Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],

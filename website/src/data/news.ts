@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-156608-improper-verification-of-a-communi-2bec1345",
+    "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+    "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We identified CVE-2026-156608, an issue in the web experience auto-discovery feature of the Amazon Q Business browser extension for Chrome and Firefox.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+    "publishedAt": "2026-12-30T20:05:33.000Z",
+    "cves": [
+      "CVE-2026-156608"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-156608-improper-verification-of-a-communi",
+      "article-2bec1345",
+      "2bec1345",
+      "cve-2026-156608-improper-verification-of-a-communi-7d6a8b",
+      "cve-2026-156608-improper-verification-of-a-communication-end"
+    ]
+  },
+  {
     "slug": "cve-2026-151871-missing-authorization-in-the-kerne-3a7e9f15",
     "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
     "summary": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3.",
@@ -9764,25 +9785,6 @@ export const news: NewsBrief[] = [
       "9eb0d89b",
       "vercel-removes-9-100-malicious-ai-skills-stealing-2810d7",
       "vercel-removes-9-100-malicious-ai-skills-stealing-windows-cr"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121578-important-rust-sequoia-sqv-securi-66b41000",
-    "title": "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
-    "summary": "An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121578",
-    "publishedAt": "2026-12-22T16:30:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121578-important-rust-sequoia-sqv-securi",
-      "article-66b41000",
-      "66b41000",
-      "rhsa-2026-121578-important-rust-sequoia-sqv-securi-2efd24",
-      "rhsa-2026-121578-important-rust-sequoia-sqv-security-update"
     ]
   }
 ];

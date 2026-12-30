@@ -202,6 +202,33 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-162296",
+    "cveID": "CVE-2026-162296",
+    "slug": "cve-2026-162296",
+    "vendor": "Go",
+    "product": "kamal-proxy · basecamp",
+    "name": "Kamal Proxy: Path‑based routing bypass",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-706",
+    "ransomware": false,
+    "description": "kamal-proxy selects a backend service by matching the configured --path-prefix against the request path exactly as the client sent it. It performs no URI normalization first, and it forwards that same unnormalized path upstream.",
+    "requiredAction": "Upgrade kamal-proxy · basecamp to version 0.10.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g5gj-723m-2f9x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162296"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2022-28355",
     "cveID": "CVE-2022-28355",
     "slug": "cve-2022-28355",
@@ -1592,33 +1619,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162186"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162195",
-    "cveID": "CVE-2026-162195",
-    "slug": "cve-2026-162195",
-    "vendor": "Go",
-    "product": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
-    "name": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "During OTLP exporter configuration, malformed header settings can place credentials in diagnostic output. In otlploggrpc and otlploghttp, one malformed entry in OTEL_EXPORTER_OTLP_HEADERS or OTEL_EXPORTER_OTLP_LOGS_HEADERS causes an error containing the entire raw header setting, including otherwise valid credential headers. The default OpenTelemetry error handler writes that error to stderr.",
-    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc to version 0.24.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g3pw-h497-xqr9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162195"
       }
     ],
     "source": "GITHUB"
