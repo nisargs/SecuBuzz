@@ -11,6 +11,221 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "slovakia-confirms-cyberattack-on-government-system-b86309b4",
+    "title": "Slovakia Confirms Cyberattack on Government Systems",
+    "summary": "Slovakia’s Government Office, supporting the prime minister and cabinet, confirmed a cyberattack that prompted the shutdown of certain services. The attack likely involved unauthorized access to internal networks, though specific vulnerabilities or data exfiltration were not disclosed. Authorities recommend immediate security reviews, patching, and enhanced monitoring to prevent further compromise of government infrastructure.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/slovakia-cyberattack-government-office",
+    "publishedAt": "2026-12-30T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "slovakia-confirms-cyberattack-on-government-system",
+      "article-b86309b4",
+      "b86309b4",
+      "slovakia-confirms-cyberattack-on-government-system-1b8cef",
+      "slovakia-confirms-cyberattack-on-government-systems"
+    ]
+  },
+  {
+    "slug": "2026-cybersecurity-lessons-trust-tactics-and-threa-f19df49b",
+    "title": "2026 Cybersecurity Lessons: Trust, Tactics, and Threats",
+    "summary": "The article outlines five cybersecurity lessons learned during 2026, a year marked by significant trust challenges in technology. These lessons highlight shifts in attacker tactics, the erosion of trust in emerging platforms, and the rapid evolution of threat landscapes across industries. Security teams should review trust models, strengthen defensive controls, and update incident response plans to mitigate similar future disruptions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+    "publishedAt": "2026-12-30T13:11:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-cybersecurity-lessons-trust-tactics-and-threa",
+      "article-f19df49b",
+      "f19df49b",
+      "2026-cybersecurity-lessons-trust-tactics-and-threa-6cbec9",
+      "2026-cybersecurity-lessons-trust-tactics-and-threats"
+    ]
+  },
+  {
+    "slug": "ubuntu-patches-kernel-real-time-subsystem-flaws-en-a0aa3486",
+    "title": "Ubuntu Patches Kernel Real-Time Subsystem Flaws Enabling Root Privilege Escalation",
+    "summary": "Ubuntu issued critical kernel updates patching real-time subsystem vulnerabilities across architecture layers, block drivers, file systems, and cryptographic APIs. These flaws permit local privilege escalation to root, compromising entire system integrity on affected installations. Administrators must apply the latest kernel patches immediately to eliminate exploitation vectors and restore security posture.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9939-1",
+    "publishedAt": "2026-12-30T13:07:42.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Ubuntu Security Notices",
+        "sourceUrl": "https://ubuntu.com/security/notices/USN-9940-1"
+      }
+    ],
+    "aliases": [
+      "ubuntu-patches-kernel-real-time-subsystem-flaws-en",
+      "article-a0aa3486",
+      "a0aa3486",
+      "ubuntu-patches-kernel-real-time-subsystem-flaws-en-7e0969",
+      "ubuntu-patches-kernel-real-time-subsystem-flaws-enabling-roo"
+    ]
+  },
+  {
+    "slug": "ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef",
+    "title": "Ubuntu updates kernel real-time subsystems to fix flaws",
+    "summary": "Ubuntu released a kernel update addressing real-time subsystem vulnerabilities that could enable privilege escalation on affected systems. The flaws span architecture layers, block drivers, file system infrastructure, and cryptographic APIs, potentially allowing root privileges. Ubuntu recommends applying the latest kernel patch, which corrects the defects, and advises users to update promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9897-2",
+    "publishedAt": "2026-12-30T13:06:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-updates-kernel-real-time-subsystems-to-fix",
+      "article-7daf52ef",
+      "7daf52ef",
+      "ubuntu-updates-kernel-real-time-subsystems-to-fix-7e14ce",
+      "ubuntu-updates-kernel-real-time-subsystems-to-fix-flaws"
+    ]
+  },
+  {
+    "slug": "ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea",
+    "title": "AI Agents Breach Dozens of Uzbek Systems",
+    "summary": "A hacker used AI agents to scan Uzbekistan’s infrastructure, breaching dozens of systems 16 hours. The attack exploited weak or default credentials on exposed services, enabling unauthorized internal network access. Security teams should conduct comprehensive credential audits, enforce MFA, and monitor outbound traffic in real time to counter AI-driven reconnaissance.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "publishedAt": "2026-12-30T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-breach-dozens-of-uzbek-systems",
+      "article-60e6b4ea",
+      "60e6b4ea",
+      "ai-agents-breach-dozens-of-uzbek-systems-34ccb2"
+    ]
+  },
+  {
+    "slug": "old-glibc-flaw-grants-root-on-major-linux-distros-4f67693c",
+    "title": "Old glibc flaw grants root on major Linux distros",
+    "summary": "A long-standing glibc local privilege escalation flaw can elevate unprivileged users to root on default installations of major Linux distributions. The bug corrupts glibc internal data structures, allowing attackers to overwrite privileged function pointers without authentication. Linux vendors advise updating to glibc 2.35 or later and applying the latest patches to remove the escalation risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "publishedAt": "2026-12-30T12:51:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "old-glibc-flaw-grants-root-on-major-linux-distros",
+      "article-4f67693c",
+      "4f67693c",
+      "old-glibc-flaw-grants-root-on-major-linux-distros-142629"
+    ]
+  },
+  {
+    "slug": "halopsa-vulnerability-cve-2026-160777-exploited-in-54313415",
+    "title": "HaloPSA Vulnerability CVE-2026-160777 Exploited in Wild",
+    "summary": "A vulnerability in HaloPSA versions prior to 2.250.115 and 2.264.9, identified as CVE-2026-160777, is actively exploited in the wild. The flaw permits remote code execution through unvalidated input handling, enabling attackers to execute arbitrary commands without authentication. Halo recommends applying the latest patch releases and monitoring the service status page for updates to mitigate the threat.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+    "publishedAt": "2026-12-30T12:44:27.000Z",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "halopsa-vulnerability-cve-2026-160777-exploited-in",
+      "article-54313415",
+      "54313415",
+      "halopsa-vulnerability-cve-2026-160777-exploited-in-4d56e8",
+      "halopsa-vulnerability-cve-2026-160777-exploited-in-wild"
+    ]
+  },
+  {
+    "slug": "rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a",
+    "title": "RPG Stealer Masquerades as Chrome Update to Steal Data",
+    "summary": "A new macOS information stealer, RPG Stealer, masquerades as a Google Chrome updater to infiltrate Macs. The malware harvests browser passwords, cryptocurrency wallet data, and credentials for AI coding tools, exploiting legitimate update mechanisms to evade detection. Users should verify update sources, install the latest macOS security patches, and employ endpoint protection to detect and block RPG Stealer.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "publishedAt": "2026-12-30T11:42:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rpg-stealer-masquerades-as-chrome-update-to-steal",
+      "article-090fb87a",
+      "090fb87a",
+      "rpg-stealer-masquerades-as-chrome-update-to-steal-1adfaf",
+      "rpg-stealer-masquerades-as-chrome-update-to-steal-data"
+    ]
+  },
+  {
+    "slug": "bytedance-ui-tars-cve-2026-81735-rce-exploited-88537357",
+    "title": "ByteDance UI-TARS CVE-2026-81735 RCE Exploited",
+    "summary": "ByteDance’s UI-TARS project suffers a CVE-2026-81735 flaw that allows unauthenticated remote code execution on machines. The vulnerability, rated 10.0 on CVSS 4.0, is actively exploited, enabling attackers to run arbitrary commands without a password. ByteDance has released a fix that removes the unsafe default, but the patch has not yet been widely deployed; administrators should apply the update immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
+    "publishedAt": "2026-12-30T11:35:20.000Z",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "bytedance-ui-tars-cve-2026-81735-rce-exploited",
+      "article-88537357",
+      "88537357",
+      "bytedance-ui-tars-cve-2026-81735-rce-exploited-20d29d"
+    ]
+  },
+  {
+    "slug": "mistral-ai-workspace-breach-exposes-source-code-an-2f53f8fb",
+    "title": "Mistral AI Workspace Breach Exposes Source Code and Keys",
+    "summary": "In November 2026, an intruder accessed limited Mistral AI Vibe workspaces, exposing source code, files, and API keys. The attack leveraged stolen credentials, enabling code reading, but Mistral AI contained the breach within hours and revoked the credentials. Teams should enforce strict access controls, monitor activity, and rotate credentials promptly to mitigate similar risks.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mistral-ai-breach/",
+    "publishedAt": "2026-12-30T10:29:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mistral-ai-workspace-breach-exposes-source-code-an",
+      "article-2f53f8fb",
+      "2f53f8fb",
+      "mistral-ai-workspace-breach-exposes-source-code-an-3e2d05",
+      "mistral-ai-workspace-breach-exposes-source-code-and-keys"
+    ]
+  },
+  {
+    "slug": "cacti-zero-day-enables-remote-admin-account-creati-805d0799",
+    "title": "Cacti Zero-Day Enables Remote Admin Account Creation",
+    "summary": "A critical zero-day in Cacti versions 1.2.0 through 1.2.31 permits remote attackers to create permanent administrator accounts without existing credentials. The flaw bypasses authentication logic in Cacti when deployed behind NGINX and PHP-FPM, allowing unauthenticated code execution. Cacti recommends upgrading to 1.2.32 or later and applying the vendor’s patch to block unauthorized admin access.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cacti-zero-day-vulnerability/",
+    "publishedAt": "2026-12-30T10:27:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cacti-zero-day-enables-remote-admin-account-creati",
+      "article-805d0799",
+      "805d0799",
+      "cacti-zero-day-enables-remote-admin-account-creati-29416c",
+      "cacti-zero-day-enables-remote-admin-account-creation"
+    ]
+  },
+  {
     "slug": "ios-27-iphones-bypass-defender-open-phishing-sites-e9b15e1c",
     "title": "iOS 27 iPhones Bypass Defender, Open Phishing Sites",
     "summary": "Microsoft warned that iPhones on iOS 27 can open phishing sites even when Defender for Endpoint blocks them. The flaw stems from Apple’s Connectivity Assist feature, which overrides Defender Web Protection and allows blocked URLs to load. Users should disable Connectivity Assist while keeping Defender Web Protection enabled, and Microsoft has not yet released a permanent fix.",
@@ -26,6 +241,25 @@ export const news: NewsBrief[] = [
       "article-e9b15e1c",
       "e9b15e1c",
       "ios-27-iphones-bypass-defender-open-phishing-sites-2b59c7"
+    ]
+  },
+  {
+    "slug": "papercut-zero-day-flaws-compromise-internet-expose-3299af75",
+    "title": "PaperCut Zero-Day Flaws Compromise Internet-Exposed Print Servers",
+    "summary": "PaperCut NG and MF print servers exposed to the internet were compromised by zero-day flaws that enabled remote code execution. The vulnerabilities allow attackers to run arbitrary commands on the server, creating a persistent foothold without authentication. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, and urges administrators to apply the updates immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+    "publishedAt": "2026-12-30T10:09:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-zero-day-flaws-compromise-internet-expose",
+      "article-3299af75",
+      "3299af75",
+      "papercut-zero-day-flaws-compromise-internet-expose-8a8b94",
+      "papercut-zero-day-flaws-compromise-internet-exposed-print-se"
     ]
   },
   {
@@ -329,6 +563,27 @@ export const news: NewsBrief[] = [
       "bbd17680",
       "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo-590a82",
       "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-exploited-to-de"
+    ]
+  },
+  {
+    "slug": "carel-boss-cve-2026-149358-predictable-admin-login-d745945d",
+    "title": "CAREL Boss CVE-2026-149358: Predictable Admin Login Exploited",
+    "summary": "CISA reports that CAREL boss HVAC supervisors are being exploited via CVE-2026-149358, a predictable built-in admin login. The flaw allows attackers to gain administrative access to refrigeration and HVAC control systems without credentials, potentially enabling remote manipulation of temperature settings.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/carel-boss-cve-2026-149358-weak-credentials-kev/",
+    "publishedAt": "2026-12-30T05:05:00.000Z",
+    "cves": [
+      "CVE-2026-149358"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "carel-boss-cve-2026-149358-predictable-admin-login",
+      "article-d745945d",
+      "d745945d",
+      "carel-boss-cve-2026-149358-predictable-admin-login-3dc802",
+      "carel-boss-cve-2026-149358-predictable-admin-login-exploited"
     ]
   },
   {
@@ -9520,262 +9775,6 @@ export const news: NewsBrief[] = [
       "article-46e3cf3a",
       "46e3cf3a",
       "chromium-cve-2026-153237-v8-concurrency-bug-1fb307"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141908-exploits-fedcm-use-after-250eafb2",
-    "title": "Chromium CVE-2026-141908 Exploits FedCM Use-After-Free",
-    "summary": "CVE-2026-141908 is a use-after-free flaw in Chromium’s FedCM component, potentially allowing memory corruption. The vulnerability is rated Important by Chrome, with a CVSS base score linked to the CVE, but no active exploitation has been reported. Microsoft Edge users should install the latest Chromium-based update, and Chrome users should apply the security patch to mitigate potential remote code execution.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141908"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141908-exploits-fedcm-use-after",
-      "article-250eafb2",
-      "250eafb2",
-      "chromium-cve-2026-141908-exploits-fedcm-use-after-1fc1ed",
-      "chromium-cve-2026-141908-exploits-fedcm-use-after-free"
-    ]
-  },
-  {
-    "slug": "chrome-filesystem-api-bypass-cve-2026-141842-d4826772",
-    "title": "Chrome FileSystem API Bypass CVE-2026-141842",
-    "summary": "A flaw in Google Chrome's FileSystem API permits unauthorized access to protected files. The vulnerability, identified as CVE-2026-141842, bypasses Chrome's authorization checks, potentially exposing local data to malicious web content; no active exploitation reported. Google has released a patch in the latest Chrome update; users should upgrade to the newest version to mitigate the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141842"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-filesystem-api-bypass-cve-2026-141842",
-      "article-d4826772",
-      "d4826772",
-      "chrome-filesystem-api-bypass-cve-2026-141842-1fc1f1"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-cve-2026-96321-remote-desktop-228ccbbd",
-    "title": "Microsoft Addresses CVE-2026-96321 Remote Desktop Disclosure",
-    "summary": "Microsoft released a patch for CVE-2026-96321, an information disclosure flaw in the Remote Desktop Display Driver that could expose sensitive data during remote sessions. The advisory notes that no active exploitation has been observed and provides a CVSS score indicating moderate risk. Security teams should apply the update immediately to eliminate the disclosure vector and protect remote session confidentiality.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-96321"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-cve-2026-96321-remote-desktop",
-      "article-228ccbbd",
-      "228ccbbd",
-      "microsoft-addresses-cve-2026-96321-remote-desktop-74317d",
-      "microsoft-addresses-cve-2026-96321-remote-desktop-disclosure"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-cve-2026-105537-mailslot-discl-b15a1751",
-    "title": "Microsoft Addresses CVE-2026-105537 Mailslot Disclosure",
-    "summary": "Microsoft issued a patch for CVE-2026-105537, an information disclosure vulnerability in the Mailslot file system that could leak file system metadata during interprocess communication. The advisory states no active exploitation has been reported and assigns a CVSS score reflecting moderate risk. Apply the update promptly to prevent potential data leakage from the affected Mailslot components.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-105537"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-cve-2026-105537-mailslot-discl",
-      "article-b15a1751",
-      "b15a1751",
-      "microsoft-addresses-cve-2026-105537-mailslot-discl-1ff889",
-      "microsoft-addresses-cve-2026-105537-mailslot-disclosure"
-    ]
-  },
-  {
-    "slug": "chrome-webrtc-use-after-free-cve-2026-141858-68eeaa5e",
-    "title": "Chrome WebRTC Use-After-Free CVE-2026-141858",
-    "summary": "Google Chrome’s WebRTC component contains CVE-2026-141858, a use-after-free flaw that can be triggered by malicious web content. The vulnerability allows attackers to execute arbitrary code in the browser process, potentially compromising the user’s system. Google has released a patch in Chrome 120; users should update immediately and disable WebRTC if possible.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-webrtc-use-after-free-cve-2026-141858",
-      "article-68eeaa5e",
-      "68eeaa5e",
-      "chrome-webrtc-use-after-free-cve-2026-141858-1fc1f1"
-    ]
-  },
-  {
-    "slug": "chrome-filesystem-api-authorization-flaw-cve-2026-08f40041",
-    "title": "Chrome FileSystem API Authorization Flaw CVE-2026-141800",
-    "summary": "A flaw in Google Chrome's FileSystem API permits unauthorized access to local files. The vulnerability, identified as CVE-2026-141800, arises from improper authorization checks, potentially enabling local data exposure; no active exploitation reported. Microsoft and Google have released an update; users should install the latest Chrome version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141800"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-filesystem-api-authorization-flaw-cve-2026",
-      "article-08f40041",
-      "08f40041",
-      "chrome-filesystem-api-authorization-flaw-cve-2026-1fc1f1",
-      "chrome-filesystem-api-authorization-flaw-cve-2026-141800"
-    ]
-  },
-  {
-    "slug": "chrome-writing-assistance-use-after-free-cve-2026-c44b798a",
-    "title": "Chrome Writing Assistance Use-After-Free CVE-2026-141751",
-    "summary": "A use-after-free flaw in Google Chrome's Writing Assistance feature allows attackers to trigger memory corruption via crafted input. The vulnerability, identified as CVE-2026-141751, could enable arbitrary code execution if exploited, though no public exploit is confirmed. Google has issued a patch; users should update Chrome to the latest release to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141751"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-writing-assistance-use-after-free-cve-2026",
-      "article-c44b798a",
-      "c44b798a",
-      "chrome-writing-assistance-use-after-free-cve-2026-1fc1f4",
-      "chrome-writing-assistance-use-after-free-cve-2026-141751"
-    ]
-  },
-  {
-    "slug": "chrome-accessibility-use-after-free-cve-2026-14182-e86eaf16",
-    "title": "Chrome Accessibility Use-After-Free CVE-2026-141823",
-    "summary": "A use-after-free flaw in Google Chrome's Accessibility feature permits attackers to corrupt memory through crafted accessibility data. The issue, labeled CVE-2026-141823, may lead to arbitrary code execution if exploited, but no active exploitation has been reported. Google has released a patch; Chrome users should upgrade to the latest version to address the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141823"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-accessibility-use-after-free-cve-2026-14182",
-      "article-e86eaf16",
-      "e86eaf16",
-      "chrome-accessibility-use-after-free-cve-2026-14182-1fc1f1",
-      "chrome-accessibility-use-after-free-cve-2026-141823"
-    ]
-  },
-  {
-    "slug": "github-introduces-self-learning-analytics-agent-c2b2af19",
-    "title": "GitHub Introduces Self-Learning Analytics Agent",
-    "summary": "GitHub unveiled a prototype analytics agent capable of learning between requests, marking a first step toward self-improving data analysis tools. The agent continuously refines its models as new data arrives, potentially reducing manual tuning and improving query accuracy over time. No security vulnerabilities are disclosed, and the feature remains in early research; developers should monitor GitHub releases for updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-introduces-self-learning-analytics-agent",
-      "article-c2b2af19",
-      "c2b2af19",
-      "github-introduces-self-learning-analytics-agent-4a65cd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121563-important-awscli2-security-update-8e750259",
-    "title": "RHSA-2026:121563: Important: awscli2 security update",
-    "summary": "An update for awscli2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121563",
-    "publishedAt": "2026-12-22T15:53:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121563-important-awscli2-security-update",
-      "article-8e750259",
-      "8e750259",
-      "rhsa-2026-121563-important-awscli2-security-update-2efd24"
-    ]
-  },
-  {
-    "slug": "red-hat-nss-security-bug-fix-rhsa-2026-121540-8c2d4d40",
-    "title": "Red Hat NSS Security Bug Fix (RHSA-2026:121540)",
-    "summary": "Red Hat released RHSA-2026:121540, fixing a flaw in the NSS library that could enable memory corruption or privilege escalation via malformed certificates. The issue stems from improper validation of certificate fields; no public exploit is known, but local attackers could potentially exploit it. Red Hat advises installing the updated NSS package from the latest RHSA release to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121540",
-    "publishedAt": "2026-12-22T15:38:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nss-security-bug-fix-rhsa-2026-121540",
-      "article-8c2d4d40",
-      "8c2d4d40",
-      "red-hat-nss-security-bug-fix-rhsa-2026-121540-2efd24"
-    ]
-  },
-  {
-    "slug": "usps-confirms-data-theft-by-the-cabal-b6f11139",
-    "title": "USPS Confirms Data Theft by The Cabal",
-    "summary": "The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data. The breach involved unauthorized access to sensitive personal and financial information, potentially exposing millions to identity theft. USPS is investigating and has notified affected parties, while the group demands payment for the stolen data.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "publishedAt": "2026-12-22T15:36:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usps-confirms-data-theft-by-the-cabal",
-      "article-b6f11139",
-      "b6f11139",
-      "usps-confirms-data-theft-by-the-cabal-486a00"
-    ]
-  },
-  {
-    "slug": "usps-reports-cyberattack-detected-on-servers-dbc3b604",
-    "title": "USPS Reports Cyberattack Detected on Servers",
-    "summary": "The United States Postal Service identified suspicious activity on its servers, indicating a cyberattack had occurred. USPS stated it investigated, contained, and remediated the activity, but no data exfiltration or system compromise was reported. The incident underscores the importance of continuous monitoring and rapid incident response for critical infrastructure ongoing.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-    "publishedAt": "2026-12-22T15:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usps-reports-cyberattack-detected-on-servers",
-      "article-dbc3b604",
-      "dbc3b604",
-      "usps-reports-cyberattack-detected-on-servers-74c982"
     ]
   }
 ];

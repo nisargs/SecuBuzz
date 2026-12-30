@@ -5,8 +5,107 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Slovakia Confirms Cyberattack on Government Systems</title>
+      <link>https://secubuzz.com/news/slovakia-confirms-cyberattack-on-government-system-b86309b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/slovakia-confirms-cyberattack-on-government-system-b86309b4</guid>
+      <description><![CDATA[Slovakia’s Government Office, supporting the prime minister and cabinet, confirmed a cyberattack that prompted the shutdown of certain services. The attack likely involved unauthorized access to internal networks, though specific vulnerabilities or data exfiltration were not disclosed. Authorities recommend immediate security reviews, patching, and enhanced monitoring to prevent further compromise of government infrastructure.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:15:00 GMT</pubDate>
+      <source url="https://therecord.media/slovakia-cyberattack-government-office">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>2026 Cybersecurity Lessons: Trust, Tactics, and Threats</title>
+      <link>https://secubuzz.com/news/2026-cybersecurity-lessons-trust-tactics-and-threa-f19df49b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-cybersecurity-lessons-trust-tactics-and-threa-f19df49b</guid>
+      <description><![CDATA[The article outlines five cybersecurity lessons learned during 2026, a year marked by significant trust challenges in technology. These lessons highlight shifts in attacker tactics, the erosion of trust in emerging platforms, and the rapid evolution of threat landscapes across industries. Security teams should review trust models, strengthen defensive controls, and update incident response plans to mitigate similar future disruptions.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:11:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu Patches Kernel Real-Time Subsystem Flaws Enabling Root Privilege Escalation</title>
+      <link>https://secubuzz.com/news/ubuntu-patches-kernel-real-time-subsystem-flaws-en-a0aa3486</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-kernel-real-time-subsystem-flaws-en-a0aa3486</guid>
+      <description><![CDATA[Ubuntu issued critical kernel updates patching real-time subsystem vulnerabilities across architecture layers, block drivers, file systems, and cryptographic APIs. These flaws permit local privilege escalation to root, compromising entire system integrity on affected installations. Administrators must apply the latest kernel patches immediately to eliminate exploitation vectors and restore security posture.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:07:42 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9939-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu updates kernel real-time subsystems to fix flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef</guid>
+      <description><![CDATA[Ubuntu released a kernel update addressing real-time subsystem vulnerabilities that could enable privilege escalation on affected systems. The flaws span architecture layers, block drivers, file system infrastructure, and cryptographic APIs, potentially allowing root privileges. Ubuntu recommends applying the latest kernel patch, which corrects the defects, and advises users to update promptly to mitigate risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:06:27 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9897-2">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Breach Dozens of Uzbek Systems</title>
+      <link>https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</guid>
+      <description><![CDATA[A hacker used AI agents to scan Uzbekistan’s infrastructure, breaching dozens of systems 16 hours. The attack exploited weak or default credentials on exposed services, enabling unauthorized internal network access. Security teams should conduct comprehensive credential audits, enforce MFA, and monitor outbound traffic in real time to counter AI-driven reconnaissance.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Old glibc flaw grants root on major Linux distros</title>
+      <link>https://secubuzz.com/news/old-glibc-flaw-grants-root-on-major-linux-distros-4f67693c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/old-glibc-flaw-grants-root-on-major-linux-distros-4f67693c</guid>
+      <description><![CDATA[A long-standing glibc local privilege escalation flaw can elevate unprivileged users to root on default installations of major Linux distributions. The bug corrupts glibc internal data structures, allowing attackers to overwrite privileged function pointers without authentication. Linux vendors advise updating to glibc 2.35 or later and applying the latest patches to remove the escalation risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 12:51:52 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HaloPSA Vulnerability CVE-2026-160777 Exploited in Wild</title>
+      <link>https://secubuzz.com/news/halopsa-vulnerability-cve-2026-160777-exploited-in-54313415</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/halopsa-vulnerability-cve-2026-160777-exploited-in-54313415</guid>
+      <description><![CDATA[A vulnerability in HaloPSA versions prior to 2.250.115 and 2.264.9, identified as CVE-2026-160777, is actively exploited in the wild. The flaw permits remote code execution through unvalidated input handling, enabling attackers to execute arbitrary commands without authentication. Halo recommends applying the latest patch releases and monitoring the service status page for updates to mitigate the threat.]]></description>
+      <pubDate>Wed, 30 Dec 2026 12:44:27 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RPG Stealer Masquerades as Chrome Update to Steal Data</title>
+      <link>https://secubuzz.com/news/rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a</guid>
+      <description><![CDATA[A new macOS information stealer, RPG Stealer, masquerades as a Google Chrome updater to infiltrate Macs. The malware harvests browser passwords, cryptocurrency wallet data, and credentials for AI coding tools, exploiting legitimate update mechanisms to evade detection. Users should verify update sources, install the latest macOS security patches, and employ endpoint protection to detect and block RPG Stealer.]]></description>
+      <pubDate>Wed, 30 Dec 2026 11:42:48 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ByteDance UI-TARS CVE-2026-81735 RCE Exploited</title>
+      <link>https://secubuzz.com/news/bytedance-ui-tars-cve-2026-81735-rce-exploited-88537357</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bytedance-ui-tars-cve-2026-81735-rce-exploited-88537357</guid>
+      <description><![CDATA[ByteDance’s UI-TARS project suffers a CVE-2026-81735 flaw that allows unauthenticated remote code execution on machines. The vulnerability, rated 10.0 on CVSS 4.0, is actively exploited, enabling attackers to run arbitrary commands without a password. ByteDance has released a fix that removes the unsafe default, but the patch has not yet been widely deployed; administrators should apply the update immediately.]]></description>
+      <pubDate>Wed, 30 Dec 2026 11:35:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Mistral AI Workspace Breach Exposes Source Code and Keys</title>
+      <link>https://secubuzz.com/news/mistral-ai-workspace-breach-exposes-source-code-an-2f53f8fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-workspace-breach-exposes-source-code-an-2f53f8fb</guid>
+      <description><![CDATA[In November 2026, an intruder accessed limited Mistral AI Vibe workspaces, exposing source code, files, and API keys. The attack leveraged stolen credentials, enabling code reading, but Mistral AI contained the breach within hours and revoked the credentials. Teams should enforce strict access controls, monitor activity, and rotate credentials promptly to mitigate similar risks.]]></description>
+      <pubDate>Wed, 30 Dec 2026 10:29:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mistral-ai-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cacti Zero-Day Enables Remote Admin Account Creation</title>
+      <link>https://secubuzz.com/news/cacti-zero-day-enables-remote-admin-account-creati-805d0799</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cacti-zero-day-enables-remote-admin-account-creati-805d0799</guid>
+      <description><![CDATA[A critical zero-day in Cacti versions 1.2.0 through 1.2.31 permits remote attackers to create permanent administrator accounts without existing credentials. The flaw bypasses authentication logic in Cacti when deployed behind NGINX and PHP-FPM, allowing unauthenticated code execution. Cacti recommends upgrading to 1.2.32 or later and applying the vendor’s patch to block unauthorized admin access.]]></description>
+      <pubDate>Wed, 30 Dec 2026 10:27:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cacti-zero-day-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>iOS 27 iPhones Bypass Defender, Open Phishing Sites</title>
       <link>https://secubuzz.com/news/ios-27-iphones-bypass-defender-open-phishing-sites-e9b15e1c</link>
@@ -14,6 +113,15 @@
       <description><![CDATA[Microsoft warned that iPhones on iOS 27 can open phishing sites even when Defender for Endpoint blocks them. The flaw stems from Apple’s Connectivity Assist feature, which overrides Defender Web Protection and allows blocked URLs to load. Users should disable Connectivity Assist while keeping Defender Web Protection enabled, and Microsoft has not yet released a permanent fix.]]></description>
       <pubDate>Wed, 30 Dec 2026 10:23:01 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ios-27-defender-phishing-blocks/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>PaperCut Zero-Day Flaws Compromise Internet-Exposed Print Servers</title>
+      <link>https://secubuzz.com/news/papercut-zero-day-flaws-compromise-internet-expose-3299af75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-zero-day-flaws-compromise-internet-expose-3299af75</guid>
+      <description><![CDATA[PaperCut NG and MF print servers exposed to the internet were compromised by zero-day flaws that enabled remote code execution. The vulnerabilities allow attackers to run arbitrary commands on the server, creating a persistent foothold without authentication. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, and urges administrators to apply the updates immediately to mitigate the risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 10:09:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/papercut-zero-day-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -158,6 +266,15 @@
       <description><![CDATA[CISA has added GLPI CVE-2020-15175 to its KEV catalog after reports of active exploitation targeting GLPI installations worldwide. The vulnerability allows attackers to delete the .htaccess file, alter file permissions, and hijack session cookies, enabling full administrative takeover. Affected vendors should upgrade to GLPI 9.5.2 or newer, apply the vendor patch immediately, and audit logs for anomalies.]]></description>
       <pubDate>Wed, 30 Dec 2026 05:18:45 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CAREL Boss CVE-2026-149358: Predictable Admin Login Exploited</title>
+      <link>https://secubuzz.com/news/carel-boss-cve-2026-149358-predictable-admin-login-d745945d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/carel-boss-cve-2026-149358-predictable-admin-login-d745945d</guid>
+      <description><![CDATA[CISA reports that CAREL boss HVAC supervisors are being exploited via CVE-2026-149358, a predictable built-in admin login. The flaw allows attackers to gain administrative access to refrigeration and HVAC control systems without credentials, potentially enabling remote manipulation of temperature settings.]]></description>
+      <pubDate>Wed, 30 Dec 2026 05:05:00 GMT</pubDate>
+      <source url="https://wakewill.blog/carel-boss-cve-2026-149358-weak-credentials-kev/">WakeWill</source>
       <category>CVE</category>
     </item>
     <item>
@@ -339,123 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 17:27:40 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9935-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu cryptsetup Fixes Two LUKS and OPAL Flaws</title>
-      <link>https://secubuzz.com/news/ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-375b3bcb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-cryptsetup-fixes-two-luks-and-opal-flaws-375b3bcb</guid>
-      <description><![CDATA[Ubuntu cryptsetup has two flaws in OPAL self-encrypting drive support and LUKS metadata validation. CVE-2026-154195 enables heap buffer overflow for administrator code execution or denial of service via crafted LUKS2 volume; CVE-2026-154197 lets malicious disk images read or overwrite arbitrary data on other storage devices. Apply USN-9934-1 updates for Ubuntu 24.04 LTS, 26.04 LTS, and 26.10.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:46:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9934-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Students Seize Starlink Dish Control, Earn $100k Bounty</title>
-      <link>https://secubuzz.com/news/students-seize-starlink-dish-control-earn-100k-bou-b088b790</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/students-seize-starlink-dish-control-earn-100k-bou-b088b790</guid>
-      <description><![CDATA[Two Vienna university students discovered a flaw in Starlink terminals that let them control the device's operating system. The exploit manipulated the firmware update process, enabling remote code execution and full device takeover, earning SpaceX a $100,000 bounty. SpaceX advises users to apply the latest firmware patch and verify update signatures to prevent similar attacks.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:45:00 GMT</pubDate>
-      <source url="https://therecord.media/starlink-hack-vienna-students">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wyoming Declares Emergency Over Cyberattacks</title>
-      <link>https://secubuzz.com/news/wyoming-declares-emergency-over-cyberattacks-caeadcbb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wyoming-declares-emergency-over-cyberattacks-caeadcbb</guid>
-      <description><![CDATA[The State of Wyoming declared a state of emergency after a surge of cyberattacks targeted government systems, prompting widespread concern. Authorities reported that recent attacks exploited known vulnerabilities in legacy software and leveraged phishing campaigns to gain administrative access. The state urges all agencies to apply security patches, conduct vulnerability assessments, and strengthen incident response protocols to mitigate future threats.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:32:43 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Dell security advisory (AV26-1306)</title>
-      <link>https://secubuzz.com/news/dell-security-advisory-av26-1306-2943687a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dell-security-advisory-av26-1306-2943687a</guid>
-      <description><![CDATA[Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) .]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:14:00 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic Removes Intrusive Claude Desktop Fingerprinting Module</title>
-      <link>https://secubuzz.com/news/anthropic-removes-intrusive-claude-desktop-fingerp-1c294ff1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-removes-intrusive-claude-desktop-fingerp-1c294ff1</guid>
-      <description><![CDATA[Anthropic removed an intrusive fingerprinting module from its Claude Desktop app, used for a fraud-prevention test on fewer than 10% of accounts. The code collected device identifiers without explicit consent, raising privacy concerns. Anthropic disabled the module and will remove similar code from Android and iOS apps, urging users to update.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:11:45 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>netcup Requires Power Cycles for QEMU VM Escape Fix</title>
-      <link>https://secubuzz.com/news/netcup-requires-power-cycles-for-qemu-vm-escape-fi-108770e1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/netcup-requires-power-cycles-for-qemu-vm-escape-fi-108770e1</guid>
-      <description><![CDATA[netcup customers must power-cycle virtual servers to apply a fix for a high-severity QEMU virtualization flaw. An attacker with administrator rights inside a virtual machine can execute code on the underlying host, and an internal reboot does not apply the mitigation. The German hosting provider requires full server shutdown and restart to remediate affected VPS instances.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:07:53 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PaperCut security advisory (AV26-1305)</title>
-      <link>https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-security-advisory-av26-1305-ff2067a6</guid>
-      <description><![CDATA[Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:07:05 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Windows ReFS Elevation Vulnerability CVE-2026-69617</title>
-      <link>https://secubuzz.com/news/windows-refs-elevation-vulnerability-cve-2026-6961-4b78f3fc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-refs-elevation-vulnerability-cve-2026-6961-4b78f3fc</guid>
-      <description><![CDATA[Microsoft MSRC acknowledged a Windows ReFS elevation of privilege flaw, CVE-2026-69617. The flaw permits local users to gain higher privileges on ReFS systems, though no exploit is publicly available. Microsoft issued an informational update; no patch is required, but users should watch for future releases in the near term immediately.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows MIDI Service Elevation Vulnerability CVE-2026-69720</title>
-      <link>https://secubuzz.com/news/windows-midi-service-elevation-vulnerability-cve-2-30b178f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-midi-service-elevation-vulnerability-cve-2-30b178f7</guid>
-      <description><![CDATA[Microsoft MSRC acknowledged a Windows MIDI Service elevation of privilege flaw, CVE-2026-69720. The flaw allows local users to gain higher privileges on systems running the MIDI Service, with no public exploit disclosed. Microsoft issued an informational update; no patch is required, but users should monitor for future releases in the near term immediately.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows DWM Core Library Exposes Information via CVE-2026-62703</title>
-      <link>https://secubuzz.com/news/windows-dwm-core-library-exposes-information-via-c-358db403</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-dwm-core-library-exposes-information-via-c-358db403</guid>
-      <description><![CDATA[Microsoft disclosed CVE-2026-62703, an information-disclosure flaw in the Windows Desktop Window Manager (DWM) core library. The vulnerability allows local users to read sensitive memory contents, potentially revealing confidential data, but requires authenticated access and has no remote exploitation vector. Microsoft released a patch in the latest cumulative update; administrators should apply it immediately to prevent potential data leakage.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Telephony Service Elevates Privileges via CVE-2026-62701</title>
-      <link>https://secubuzz.com/news/windows-telephony-service-elevates-privileges-via-ba2cfb67</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-telephony-service-elevates-privileges-via-ba2cfb67</guid>
-      <description><![CDATA[Microsoft identified CVE-2026-62701, an elevation-of-privilege flaw in the Windows Telephony Service. The bug permits local users to gain higher privileges by manipulating service configuration, potentially enabling privilege escalation to system level, but requires local access and no remote exploitation. Microsoft issued a patch in the latest cumulative update; administrators should deploy it promptly to block privilege escalation.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows EAP-TTLS Remote Code Execution CVE-2026-122505</title>
-      <link>https://secubuzz.com/news/windows-eap-ttls-remote-code-execution-cve-2026-12-a4cb6370</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-eap-ttls-remote-code-execution-cve-2026-12-a4cb6370</guid>
-      <description><![CDATA[A CVE-2026-122505 vulnerability allows remote code execution in Windows EAP-TTLS authentication. The flaw permits arbitrary code execution via crafted EAP-TTLS packets, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Media Foundation RCE CVE-2026-69386</title>
-      <link>https://secubuzz.com/news/windows-media-foundation-rce-cve-2026-69386-6e8853d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-media-foundation-rce-cve-2026-69386-6e8853d5</guid>
-      <description><![CDATA[A CVE-2026-69386 vulnerability enables remote code execution in Windows Media Foundation. The flaw allows arbitrary code execution via malformed media streams, with no user interaction required; CVSS score is not publicly disclosed. Microsoft has issued an informational update; users should apply the latest Windows security patch to mitigate the risk.]]></description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386">Microsoft MSRC</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
