@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:46:26 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin</title>
+      <link>https://secubuzz.com/news/cve-2026-156607-document-level-security-bypass-via-76772f89</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-156607-document-level-security-bypass-via-76772f89</guid>
+      <description><![CDATA[Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service.]]></description>
+      <pubDate>Wed, 30 Dec 2026 20:57:17 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Snapchat Settles for $350M, Tightens Minor Safeguards</title>
+      <link>https://secubuzz.com/news/snapchat-settles-for-350m-tightens-minor-safeguard-831a04ea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/snapchat-settles-for-350m-tightens-minor-safeguard-831a04ea</guid>
+      <description><![CDATA[Snapchat agreed to a $350 million settlement with dozens of state attorneys general, imposing new child safety measures. The settlement requires the platform to modify its policies and enforcement mechanisms for minors, including stricter age verification and content moderation. Snapchat must implement these changes and report compliance to regulators today.]]></description>
+      <pubDate>Wed, 30 Dec 2026 20:52:00 GMT</pubDate>
+      <source url="https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension</title>
       <link>https://secubuzz.com/news/cve-2026-156608-improper-verification-of-a-communi-2bec1345</link>
@@ -15,6 +33,15 @@
       <pubDate>Wed, 30 Dec 2026 20:05:33 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Rhode Island Courts Suspend Dates After Cyberattack</title>
+      <link>https://secubuzz.com/news/rhode-island-courts-suspend-dates-after-cyberattac-58a1d947</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhode-island-courts-suspend-dates-after-cyberattac-58a1d947</guid>
+      <description><![CDATA[A cyberattack on December 27 disrupted Rhode Island court operations, leading the Chief Justice to suspend all New Year dates until January 6. The judiciary issued an executive order canceling scheduled proceedings and began investigating the attack's source. Law enforcement has not yet confirmed data exfiltration or system compromise today.]]></description>
+      <pubDate>Wed, 30 Dec 2026 19:55:00 GMT</pubDate>
+      <source url="https://therecord.media/rhode-island-cancels-court-dates-after-incident">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel</title>
@@ -33,6 +60,15 @@
       <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
       <source url="https://therecord.media/singapore-cyberattacks-hiv-ai">The Record</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>ChromeOS Dev Channel Updates to Version 16921.18.0</title>
+      <link>https://secubuzz.com/news/chromeos-dev-channel-updates-to-version-16921-18-0-9fd09b60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-dev-channel-updates-to-version-16921-18-0-9fd09b60</guid>
+      <description><![CDATA[Google released a dev channel update for ChromeOS, advancing the OS to version 16921.18.0 and the browser to 161.0.8219.21 for most devices. The update includes enhancements and bug fixes; users should report issues via ChromeOS communities or file a bug. No critical vulnerabilities or CVEs are cited, and the release aims to improve stability for developers.]]></description>
+      <pubDate>Wed, 30 Dec 2026 18:08:12 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01049179323.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>Princess Cruises Phishing Uses Real Booking Data</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.]]></description>
       <pubDate>Wed, 30 Dec 2026 06:00:33 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top Open-Source Cybersecurity Tools December 2026</title>
-      <link>https://secubuzz.com/news/top-open-source-cybersecurity-tools-december-2026-705c6740</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-open-source-cybersecurity-tools-december-2026-705c6740</guid>
-      <description><![CDATA[A curated list of open-source cybersecurity tools for December 2026 showcases solutions that strengthen security postures across varied environments. Issuerd, a Rust-based OpenID-certified alternative to Keycloak, passed the OpenID Foundation’s tests, delivering a single-program, Java-free identity server. Teams can adopt these vetted tools, including Issuerd, to replace legacy identity platforms and enhance authentication workflows without Java dependencies.]]></description>
-      <pubDate>Wed, 30 Dec 2026 05:30:31 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISA Adds GLPI CVE-2020-15175 to KEV Catalog, Exploited to Delete .htaccess and Hijack Sessions</title>
-      <link>https://secubuzz.com/news/cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo-bbd17680</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo-bbd17680</guid>
-      <description><![CDATA[CISA has added GLPI CVE-2020-15175 to its KEV catalog after reports of active exploitation targeting GLPI installations worldwide. The vulnerability allows attackers to delete the .htaccess file, alter file permissions, and hijack session cookies, enabling full administrative takeover. Affected vendors should upgrade to GLPI 9.5.2 or newer, apply the vendor patch immediately, and audit logs for anomalies.]]></description>
-      <pubDate>Wed, 30 Dec 2026 05:18:45 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CAREL Boss CVE-2026-149358: Predictable Admin Login Exploited</title>
-      <link>https://secubuzz.com/news/carel-boss-cve-2026-149358-predictable-admin-login-d745945d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/carel-boss-cve-2026-149358-predictable-admin-login-d745945d</guid>
-      <description><![CDATA[CISA reports that CAREL boss HVAC supervisors are being exploited via CVE-2026-149358, a predictable built-in admin login. The flaw allows attackers to gain administrative access to refrigeration and HVAC control systems without credentials, potentially enabling remote manipulation of temperature settings.]]></description>
-      <pubDate>Wed, 30 Dec 2026 05:05:00 GMT</pubDate>
-      <source url="https://wakewill.blog/carel-boss-cve-2026-149358-weak-credentials-kev/">WakeWill</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Human Hunters Outperform LLMs in Detecting Attacks</title>
-      <link>https://secubuzz.com/news/human-hunters-outperform-llms-in-detecting-attacks-5d3acdc0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/human-hunters-outperform-llms-in-detecting-attacks-5d3acdc0</guid>
-      <description><![CDATA[A Ponemon Institute survey found security teams rate human threat hunters higher than large language models for detecting new attacks. Seventy-three percent of LLM users reported missed detections, indicating that roughly a quarter of organizations experienced failures. Security teams should prioritize human analysts and supplement LLMs with additional detection methods to mitigate missed threat discovery.]]></description>
-      <pubDate>Wed, 30 Dec 2026 05:00:04 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

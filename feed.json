@@ -1,5 +1,40 @@
 [
   {
+    "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+    "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+    "headline": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+    "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "publishedAt": "2026-12-30T20:57:17.000Z",
+    "ingestedAt": "2026-12-30T21:44:39.600Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-156607"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "sourceUrl": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "title": "Snapchat Settles for $350M, Tightens Minor Safeguards",
+    "headline": "Snapchat Settles for $350M, Tightens Minor Safeguards",
+    "summary": "Snapchat agreed to a $350 million settlement with dozens of state attorneys general, imposing new child safety measures. The settlement requires the platform to modify its policies and enforcement mechanisms for minors, including stricter age verification and content moderation. Snapchat must implement these changes and report compliance to regulators today.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Record",
+    "publishedAt": "2026-12-30T20:52:00.000Z",
+    "ingestedAt": "2026-12-30T21:44:51.488Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "additionalSources": []
+  },
+  {
     "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
     "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
     "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
@@ -17,6 +52,22 @@
     ],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "sourceUrl": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "title": "Rhode Island Courts Suspend Dates After Cyberattack",
+    "headline": "Rhode Island Courts Suspend Dates After Cyberattack",
+    "summary": "A cyberattack on December 27 disrupted Rhode Island court operations, leading the Chief Justice to suspend all New Year dates until January 6. The judiciary issued an executive order canceling scheduled proceedings and began investigating the attack's source. Law enforcement has not yet confirmed data exfiltration or system compromise today.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Record",
+    "publishedAt": "2026-12-30T19:55:00.000Z",
+    "ingestedAt": "2026-12-30T21:44:51.489Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "additionalSources": []
   },
   {
     "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
@@ -51,6 +102,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "additionalSources": []
+  },
+  {
+    "id": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01049179323.html",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01049179323.html",
+    "title": "ChromeOS Dev Channel Updates to Version 16921.18.0",
+    "headline": "ChromeOS Dev Channel Updates to Version 16921.18.0",
+    "summary": "Google released a dev channel update for ChromeOS, advancing the OS to version 16921.18.0 and the browser to 161.0.8219.21 for most devices. The update includes enhancements and bug fixes; users should report issues via ChromeOS communities or file a bug. No critical vulnerabilities or CVEs are cited, and the release aims to improve stability for developers.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "publishedAt": "2026-12-30T18:08:12.994Z",
+    "ingestedAt": "2026-12-30T21:44:51.489Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos_01049179323.html",
     "additionalSources": []
   },
   {
@@ -8319,70 +8386,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:121584",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/att-59-million-settlement/",
-    "sourceUrl": "https://cybersecuritynews.com/att-59-million-settlement/",
-    "title": "AT&T Settles Two Breaches, Pays $59M",
-    "headline": "AT&T Settles Two Breaches, Pays $59M",
-    "summary": "AT&T faced two separate data breaches exposing millions of customers, prompting 43 state attorneys general to file claims. The breaches revealed inadequate data protection controls, leading to a $59 million settlement and mandates to overhaul data security, vendor management, and incident disclosure. AT&T must implement new security protocols and reporting procedures to comply with the settlement.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-22T16:44:27.000Z",
-    "ingestedAt": "2026-12-22T21:43:36.559Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/att-59-million-settlement/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121554",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121554",
-    "title": "Red Hat NSS Security Update Addresses Memory Flaws",
-    "headline": "Red Hat NSS Security Update Addresses Memory Flaws",
-    "summary": "Red Hat issued an update for the NSS library, fixing multiple security and bug issues. The patch addresses memory safety flaws that could cause crashes or information leaks, with no active exploitation reported in the next update cycle. Apply RHSA-2026:121554 to all supported RHEL 8 and 9 systems immediately to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T16:36:06.000Z",
-    "ingestedAt": "2026-12-23T02:32:25.934Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121554",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "sourceUrl": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "title": "Yazio Breach Exposes 26.5 Million User Records",
-    "headline": "Yazio Breach Exposes 26.5 Million User Records",
-    "summary": "Hackers breached Yazio’s internal systems, accessing names, email addresses, and nutrition and fitness profile data. The incident involved credential theft and unauthorized data exfiltration, compromising personal information of 26.5 million users. Yazio should immediately investigate the breach, notify affected users, and enforce stronger access controls, monitoring, and comprehensive incident response procedures.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-22T16:33:51.000Z",
-    "ingestedAt": "2026-12-22T17:43:13.638Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-22T16:32:08.000Z",
-    "ingestedAt": "2026-12-22T16:43:46.822Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

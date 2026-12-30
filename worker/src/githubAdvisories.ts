@@ -1,5 +1,356 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-15978",
+    "cveID": "CVE-2026-15978",
+    "slug": "cve-2026-15978",
+    "vendor": "Pip",
+    "product": "sglang",
+    "name": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "SGLang's weight-transfer endpoints let an HTTP caller do two things: - enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it; - push weights into the served model.",
+    "requiredAction": "Upgrade sglang to version 1.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15978"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-15977",
+    "cveID": "CVE-2026-15977",
+    "slug": "cve-2026-15977",
+    "vendor": "Pip",
+    "product": "sglang",
+    "name": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "SGLang's /server_info and deprecated /get_server_info endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password. From 0.5.20, the response also included the original launch command, which could contain these credentials. Depending on the server configuration, clients could obtain credentials that granted them additional privileges.",
+    "requiredAction": "Upgrade sglang to version 1.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15977"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162270",
+    "cveID": "CVE-2026-162270",
+    "slug": "cve-2026-162270",
+    "vendor": "npm",
+    "product": "glob",
+    "name": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-707",
+    "ransomware": false,
+    "description": "In glob 15.0.3, src/walker.ts #matchEmit builds the internal ignore pattern for includeChildMatches:false by interpolating the literal directory name without escaping glob magic: A directory whose name contains glob magic therefore changes the meaning of the ignore pattern.",
+    "requiredAction": "Upgrade glob to version 15.0.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162270"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162279",
+    "cveID": "CVE-2026-162279",
+    "slug": "cve-2026-162279",
+    "vendor": "RubyGems",
+    "product": "debug",
+    "name": "debug: Remote debugger cookie is not checked for some kinds of clients",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-288",
+    "ransomware": false,
+    "description": "When the remote debugger is opened with a connection cookie (--cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER.open), the cookie is not checked for some kinds of clients. Such a client can connect without the cookie and execute arbitrary Ruby code in the debuggee process. This issue is limited to the following situation.",
+    "requiredAction": "Upgrade debug to version 1.11.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162279"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162280",
+    "cveID": "CVE-2026-162280",
+    "slug": "cve-2026-162280",
+    "vendor": "RubyGems",
+    "product": "debug",
+    "name": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "When the remote debugger is opened with a connection cookie (--cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER.open), a client can connect without knowing the cookie because of an improper check of the greeting message. The connected client gets a full debugger session and can execute arbitrary Ruby code in the debuggee process. This issue is limited to the following situation.",
+    "requiredAction": "Upgrade debug to version 1.11.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162280"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162252",
+    "cveID": "CVE-2026-162252",
+    "slug": "cve-2026-162252",
+    "vendor": "npm",
+    "product": "ws",
+    "name": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-476",
+    "ransomware": false,
+    "description": "A peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError. In vulnerable versions outside the 8.17.0 to 8.23.2 range, the issue can be prevented by disabling the permessage-deflate extension, which is already disabled by default on the server.",
+    "requiredAction": "Upgrade ws to version 5.2.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162253",
+    "cveID": "CVE-2026-162253",
+    "slug": "cve-2026-162253",
+    "vendor": "npm",
+    "product": "ws",
+    "name": "ws: Memory exhaustion DoS via retained backing buffers",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload, keeping those buffers alive until the message completes or memory is exhausted.",
+    "requiredAction": "Upgrade ws to version 5.2.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rx28-c24h-x234"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162253"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162274",
+    "cveID": "CVE-2026-162274",
+    "slug": "cve-2026-162274",
+    "vendor": "npm",
+    "product": "glob",
+    "name": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "glob builds absolute ignore matchers by rewriting the resolved root path into a glob string and re-parsing it with minimatch. That rewrite unconditionally converts every \\ in the root path to /. On POSIX, \\ is a valid filename character, so a root path containing one is rewritten to a different path.",
+    "requiredAction": "Upgrade glob to version 14.0.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162274"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162211",
+    "cveID": "CVE-2026-162211",
+    "slug": "cve-2026-162211",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-1289",
+    "ransomware": false,
+    "description": "minimatch() keeps compiled Minimatch objects in a module-global cache keyed by the pattern and by optionsKey(options). For a non-default braceExpandMax or maxGlobstarRecursion, optionsKey() returns JSON.stringify(copyOptions(options)) (src/index.ts:232, src/index.ts:277-286).",
+    "requiredAction": "Upgrade minimatch to version 11.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-49wm-jrhm-7jr8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162211"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162249",
+    "cveID": "CVE-2026-162249",
+    "slug": "cve-2026-162249",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "11.0.10 fixed GHSA-3924-r96c-gp9w by giving the matcher a null-prototype copy of the options. That closes the path where an object holding an own proto key goes to minimatch() directly. A function returned by minimatch.defaults() can still poison the module-global matcher cache.",
+    "requiredAction": "Upgrade minimatch to version 11.0.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2mvf-44v5-7m6v"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162249"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162277",
+    "cveID": "CVE-2026-162277",
+    "slug": "cve-2026-162277",
+    "vendor": "npm",
+    "product": "glob",
+    "name": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "The fix for GHSA-c6wh-w8c3-cv3g (CVE-2026-144291) is incomplete when windowsPathsNoEscape (or allowWindowsEscape: false) is set. An absolute ignore pattern is still silently dropped when the root/cwd path contains braces, so the excluded file is returned. src/ignore.ts now escapes the root with escape(root, { magicalBraces: true, windowsPathsNoEscape }).",
+    "requiredAction": "Upgrade glob to version 14.0.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hp5p-9wvv-f553"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162277"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162278",
+    "cveID": "CVE-2026-162278",
+    "slug": "cve-2026-162278",
+    "vendor": "npm",
+    "product": "js-yaml",
+    "name": "js-yaml: Uncontrolled Resource Consumption",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Unbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step stringifies such keys by joining the sequence, and the existing guard only rejects nested arrays, not repeated alias references inside a flat array.",
+    "requiredAction": "Upgrade js-yaml to version 3.15.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162278"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162295",
+    "cveID": "CVE-2026-162295",
+    "slug": "cve-2026-162295",
+    "vendor": "Go",
+    "product": "kamal-proxy · basecamp",
+    "name": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "kamal-proxy is the internet-facing edge proxy for Kamal 2 deployments. Through version 0.10.1, its HTTP and HTTPS listeners (and the optional metrics listener) set no timeouts on client connections. An unauthenticated remote client that stalls while sending request headers, completing a TLS handshake, or sending a request body keeps its connection open indefinitely.",
+    "requiredAction": "Upgrade kamal-proxy · basecamp to version 0.10.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162295"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-162296",
     "cveID": "CVE-2026-162296",
     "slug": "cve-2026-162296",
@@ -994,329 +1345,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161305"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161304",
-    "cveID": "CVE-2026-161304",
-    "slug": "cve-2026-161304",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: RSA public-key operations accept keys of any size",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "RSA public-key operations in node-forge (verify() and encrypt()) took time that grows with the sizes of the key's public exponent and modulus, with no limit, and the keys often come from untrusted input.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161308",
-    "cveID": "CVE-2026-161308",
-    "slug": "cve-2026-161308",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "RC2 decryption (forge.rc2) accepted malformed PKCS#7 padding: only a count larger than the output was rejected, so a zero count, counts larger than a block and mismatched padding bytes were accepted, and up to 255 bytes of plaintext could be silently removed. This affects encrypted private keys and PKCS#12 files that use RC2. The fix for GHSA-2vgq-wchc-25w7 in 1.4.1 covered AES and DES only.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2j99-9xr9-8qvj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161308"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-764j-84wf-2r33",
-    "cveID": "GHSA-764j-84wf-2r33",
-    "slug": "ghsa-764j-84wf-2r33",
-    "vendor": "Rust (Cargo)",
-    "product": "brotlic-sys",
-    "name": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 0,
-    "severity": "Critical",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "brotlic-sys bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt memory, potentially leading to a crash or code execution in applications that decompress untrusted data.",
-    "requiredAction": "Upgrade brotlic-sys to version 0.2.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-c9gr-gmg4-2vqv",
-    "cveID": "GHSA-c9gr-gmg4-2vqv",
-    "slug": "ghsa-c9gr-gmg4-2vqv",
-    "vendor": "Go",
-    "product": "brotli · andybalholm",
-    "name": "github.com/andybalholm/brotli has a panic when decoding malformed brotli-compressed data",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 0,
-    "severity": "Low",
-    "cwe": "—",
-    "ransomware": false,
-    "description": "This is the same bug as CVE-2026-111497, but since Go does bounds checking, it is just a panic or infinite loop (potential denial of service) instead of a buffer overflow and RCE.",
-    "requiredAction": "Upgrade brotli · andybalholm to version 1.2.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c9gr-gmg4-2vqv"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-fqv4-87wh-p5jg",
-    "cveID": "GHSA-fqv4-87wh-p5jg",
-    "slug": "ghsa-fqv4-87wh-p5jg",
-    "vendor": "npm",
-    "product": "blink-server",
-    "name": "blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497)",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "This advisory covers blink-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not blink-server. blink-server is affected for two reasons: its Docker images bundle a vulnerable Node.js version, and it passes data controlled by agents to that decoder.",
-    "requiredAction": "Upgrade blink-server to version 0.1.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fqv4-87wh-p5jg"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-jc59-wq3q-r794",
-    "cveID": "GHSA-jc59-wq3q-r794",
-    "slug": "ghsa-jc59-wq3q-r794",
-    "vendor": "npm",
-    "product": "@coder/xum",
-    "name": "@coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497)",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "This advisory covers Xum's (formerly Mux) exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not Xum. Xum is affected for two reasons: the ghcr.io/coder/mux Docker image and the desktop app bundle an affected Node.js, and Xum passes data from the network to that decoder on two paths. Request bodies.",
-    "requiredAction": "Upgrade @coder/xum to version 0.31.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jc59-wq3q-r794"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-gcvg-jpfh-4xm8",
-    "cveID": "GHSA-gcvg-jpfh-4xm8",
-    "slug": "ghsa-gcvg-jpfh-4xm8",
-    "vendor": "npm",
-    "product": "code-server",
-    "name": "code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497)",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "This advisory covers code-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-server is affected for two reasons: its standalone releases and Docker images bundle a vulnerable Node.js version, and its request handling lets unauthenticated requests reach that decoder.",
-    "requiredAction": "Upgrade code-server to version 4.141.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gcvg-jpfh-4xm8"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-x524-jrqf-vwq6",
-    "cveID": "GHSA-x524-jrqf-vwq6",
-    "slug": "ghsa-x524-jrqf-vwq6",
-    "vendor": "Java (Maven)",
-    "product": "com.aayushatharva.brotli4j:brotli4j",
-    "name": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 9.2,
-    "severity": "Critical",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "Brotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrupt memory in the process that decodes it. Upstream rates this as critical and states it can lead to remote code execution.",
-    "requiredAction": "Upgrade com.aayushatharva.brotli4j:brotli4j to version 1.24.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161306",
-    "cveID": "CVE-2026-161306",
-    "slug": "cve-2026-161306",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 2.9,
-    "severity": "Low",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "pki.rsa.generateKeyPair() did not validate the public exponent e. With an even exponent, key generation never finishes and blocks the calling thread at 100% CPU; other invalid exponents (negative, 1, non-integer, strings) loop the same way or return unusable key pairs. Small or non-integer key sizes (bits) also loop forever. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-ch2x-r546-f75q"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161306"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-663w-cv8g-jj2p",
-    "cveID": "GHSA-663w-cv8g-jj2p",
-    "slug": "ghsa-663w-cv8g-jj2p",
-    "vendor": "npm",
-    "product": "bun",
-    "name": "Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497)",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 0,
-    "severity": "High",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "Bun bundles Google's brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bundle an affected version of brotli, and they decode brotli data from untrusted sources. Bun 1.4.4 updates brotli to 1.2.1, which contains the fix. This is a bug in the brotli library, not in Bun's own code.",
-    "requiredAction": "Upgrade bun to version 1.4.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-663w-cv8g-jj2p"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162117",
-    "cveID": "CVE-2026-162117",
-    "slug": "cve-2026-162117",
-    "vendor": "npm",
-    "product": "ua-parser-js",
-    "name": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "The regular expression patterns used to recognize the Naver InApp browser and Archos devices can take a very long time to process certain specially crafted User-Agent strings, which can keep a server busy for a long time. Only server-side use of UAParser.js is affected, and the impact is availability only. When UAParser.js runs in a browser, an attacker can only slow down their own page.",
-    "requiredAction": "Upgrade ua-parser-js to version 0.7.42 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162117"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162188",
-    "cveID": "CVE-2026-162188",
-    "slug": "cve-2026-162188",
-    "vendor": "Go",
-    "product": "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc",
-    "name": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-176",
-    "ransomware": false,
-    "description": "The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its User-Agent header.",
-    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc to version 1.48.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-49pp-h3pg-v763"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162188"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162186",
-    "cveID": "CVE-2026-162186",
-    "slug": "cve-2026-162186",
-    "vendor": "Go",
-    "product": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
-    "name": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-190",
-    "ransomware": false,
-    "description": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime. In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration.",
-    "requiredAction": "Upgrade go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc to version 1.48.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fjhj-hvgg-j937"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162186"
       }
     ],
     "source": "GITHUB"
