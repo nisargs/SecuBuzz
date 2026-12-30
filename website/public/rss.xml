@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:43:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:44:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Top Open-Source Cybersecurity Tools December 2026</title>
+      <link>https://secubuzz.com/news/top-open-source-cybersecurity-tools-december-2026-705c6740</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-open-source-cybersecurity-tools-december-2026-705c6740</guid>
+      <description><![CDATA[A curated list of open-source cybersecurity tools for December 2026 showcases solutions that strengthen security postures across varied environments. Issuerd, a Rust-based OpenID-certified alternative to Keycloak, passed the OpenID Foundation’s tests, delivering a single-program, Java-free identity server. Teams can adopt these vetted tools, including Issuerd, to replace legacy identity platforms and enhance authentication workflows without Java dependencies.]]></description>
+      <pubDate>Wed, 30 Dec 2026 05:30:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CISA Adds Four Exploited GLPI, CAREL, Nu.Validator Flaws</title>
+      <link>https://secubuzz.com/news/cisa-adds-four-exploited-glpi-carel-nu-validator-f-d59e3b52</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-four-exploited-glpi-carel-nu-validator-f-d59e3b52</guid>
+      <description><![CDATA[CISA added four actively exploited vulnerabilities in GLPI, pluginsGLPI, CAREL, and Nu.Validator to its KEV catalog. The flaws include CVE-2020-15175 with a CVSS score of 7.4, enabling external actors to access files or directories and compromise admin sessions. Affected vendors should release patches immediately, and security teams must apply updates and audit logs for unauthorized file access.]]></description>
+      <pubDate>Wed, 30 Dec 2026 05:18:45 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Human Hunters Outperform LLMs in Detecting Attacks</title>
+      <link>https://secubuzz.com/news/human-hunters-outperform-llms-in-detecting-attacks-5d3acdc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/human-hunters-outperform-llms-in-detecting-attacks-5d3acdc0</guid>
+      <description><![CDATA[A Ponemon Institute survey found security teams rate human threat hunters higher than large language models for detecting new attacks. Seventy-three percent of LLM users reported missed detections, indicating that roughly a quarter of organizations experienced failures. Security teams should prioritize human analysts and supplement LLMs with additional detection methods to mitigate missed threat discovery.]]></description>
+      <pubDate>Wed, 30 Dec 2026 05:00:04 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
       <link>https://secubuzz.com/news/apache-software-foundation-breached-via-public-syn-044299ab</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[A zero-day flaw in Red Hat Ansible Galaxy imports let attackers run arbitrary code during collection import. The flaw exploits improper metadata validation, injecting code that logs API, GitHub, and admin credentials to public logs. Red Hat released a patch for affected Ansible Galaxy collections and recommends updating to the latest version or applying the vendor-supplied fix.]]></description>
       <pubDate>Tue, 29 Dec 2026 13:00:19 GMT</pubDate>
       <source url="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Russia Arrests Cybersecurity Executive Alleged to Spy for Ukraine</title>
-      <link>https://secubuzz.com/news/russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russia-arrests-cybersecurity-executive-alleged-to-d5eb69ac</guid>
-      <description><![CDATA[The Russian FSB detained the head of a domestic cybersecurity firm, alleging he used his network access to spy for Ukraine. The arrest highlights Russia's counter-intelligence push against perceived Ukrainian cyber threats, with no reported data breaches. Security teams should review internal access controls, monitor anomalous outbound traffic, and enforce strict separation of duties to mitigate insider-threat risks.]]></description>
-      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://therecord.media/russia-ukraine-cyber-arrest-fsb">The Record</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>SQLite FTS5 Heap Buffer Overflows Exposed</title>
-      <link>https://secubuzz.com/news/sqlite-fts5-heap-buffer-overflows-exposed-ec2a5336</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sqlite-fts5-heap-buffer-overflows-exposed-ec2a5336</guid>
-      <description><![CDATA[SQLite's FTS5 extension mishandles NEAR and prefix queries with large page sizes, causing heap buffer overflows. The flaw, CVE-2026-154739 and CVE-2026-154740, could let attackers crash SQLite or execute arbitrary code, posing a high-risk threat to embedded applications. SQLite advises upgrading to the patched release that corrects the FTS5 logic, and users should apply the update immediately.]]></description>
-      <pubDate>Tue, 29 Dec 2026 12:31:46 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9927-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
-      <link>https://secubuzz.com/news/laravel-livewire-patches-critical-flaw-that-could-639945fa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/laravel-livewire-patches-critical-flaw-that-could-639945fa</guid>
-      <description><![CDATA[Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.]]></description>
-      <pubDate>Tue, 29 Dec 2026 12:31:15 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

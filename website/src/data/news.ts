@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "top-open-source-cybersecurity-tools-december-2026-705c6740",
+    "title": "Top Open-Source Cybersecurity Tools December 2026",
+    "summary": "A curated list of open-source cybersecurity tools for December 2026 showcases solutions that strengthen security postures across varied environments. Issuerd, a Rust-based OpenID-certified alternative to Keycloak, passed the OpenID Foundation’s tests, delivering a single-program, Java-free identity server. Teams can adopt these vetted tools, including Issuerd, to replace legacy identity platforms and enhance authentication workflows without Java dependencies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+    "publishedAt": "2026-12-30T05:30:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-open-source-cybersecurity-tools-december-2026",
+      "article-705c6740",
+      "705c6740",
+      "top-open-source-cybersecurity-tools-december-2026-1cbc10"
+    ]
+  },
+  {
+    "slug": "cisa-adds-four-exploited-glpi-carel-nu-validator-f-d59e3b52",
+    "title": "CISA Adds Four Exploited GLPI, CAREL, Nu.Validator Flaws",
+    "summary": "CISA added four actively exploited vulnerabilities in GLPI, pluginsGLPI, CAREL, and Nu.Validator to its KEV catalog. The flaws include CVE-2020-15175 with a CVSS score of 7.4, enabling external actors to access files or directories and compromise admin sessions. Affected vendors should release patches immediately, and security teams must apply updates and audit logs for unauthorized file access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "publishedAt": "2026-12-30T05:18:45.000Z",
+    "cves": [
+      "CVE-2020-15175"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-four-exploited-glpi-carel-nu-validator-f",
+      "article-d59e3b52",
+      "d59e3b52",
+      "cisa-adds-four-exploited-glpi-carel-nu-validator-f-590a82",
+      "cisa-adds-four-exploited-glpi-carel-nu-validator-flaws"
+    ]
+  },
+  {
+    "slug": "human-hunters-outperform-llms-in-detecting-attacks-5d3acdc0",
+    "title": "Human Hunters Outperform LLMs in Detecting Attacks",
+    "summary": "A Ponemon Institute survey found security teams rate human threat hunters higher than large language models for detecting new attacks. Seventy-three percent of LLM users reported missed detections, indicating that roughly a quarter of organizations experienced failures. Security teams should prioritize human analysts and supplement LLMs with additional detection methods to mitigate missed threat discovery.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+    "publishedAt": "2026-12-30T05:00:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "human-hunters-outperform-llms-in-detecting-attacks",
+      "article-5d3acdc0",
+      "5d3acdc0",
+      "human-hunters-outperform-llms-in-detecting-attacks-4134c0"
+    ]
+  },
+  {
     "slug": "apache-software-foundation-breached-via-public-syn-044299ab",
     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
     "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.",
@@ -9679,61 +9736,6 @@ export const news: NewsBrief[] = [
       "article-62699d0a",
       "62699d0a",
       "au10tix-breach-exposes-coinbase-id-data-7ed61b"
-    ]
-  },
-  {
-    "slug": "red-hat-libtalloc-security-update-b613c70b",
-    "title": "Red Hat libtalloc Security Update",
-    "summary": "Red Hat released a security update for libtalloc in RHEL 10.2 EUS. The patch fixes memory corruption flaws that could let local attackers gain elevated privileges, though no public exploits exist to mitigate potential privilege escalation. Red Hat advises applying the update immediately and updating all affected systems to the latest libtalloc release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121481",
-    "publishedAt": "2026-12-22T13:52:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-libtalloc-security-update",
-      "article-b613c70b",
-      "b613c70b",
-      "red-hat-libtalloc-security-update-2efd21"
-    ]
-  },
-  {
-    "slug": "yodeck-cloud-breach-enables-malware-deployment-539cdf02",
-    "title": "Yodeck Cloud Breach Enables Malware Deployment",
-    "summary": "Attackers breached Yodeck’s cloud infrastructure on December 19, gaining unauthorized access to account data and control over the platform. The intrusion allowed delivery of malicious widgets to Yodeck Players, causing blank displays or erratic behavior and exposing customer content and credentials. Yodeck has notified affected customers, applied security patches, and recommends verifying account integrity and updating firmware on all players.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
-    "publishedAt": "2026-12-22T13:48:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "yodeck-cloud-breach-enables-malware-deployment",
-      "article-539cdf02",
-      "539cdf02",
-      "yodeck-cloud-breach-enables-malware-deployment-6a06ea"
-    ]
-  },
-  {
-    "slug": "openai-releases-gpt-6-2-cyber-for-vulnerability-di-5ffdccf7",
-    "title": "OpenAI Releases GPT-6.2 Cyber for Vulnerability Discovery",
-    "summary": "OpenAI unveiled GPT-6.2 Cyber, a tool that reverse-engineers compiled software and firmware to identify security flaws without source code. The model can generate exploits and propose patches, enabling automated vulnerability analysis across binaries and embedded firmware. Security teams should evaluate the tool’s outputs for accuracy, integrate it into their testing pipelines, and remain cautious of potential misuse.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-    "publishedAt": "2026-12-22T13:47:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-di",
-      "article-5ffdccf7",
-      "5ffdccf7",
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-di-7d1253",
-      "openai-releases-gpt-6-2-cyber-for-vulnerability-discovery"
     ]
   }
 ];
