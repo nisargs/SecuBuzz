@@ -10970,5 +10970,9 @@
   "https://arcticwolf.com/resources/blog/multiple-vulnerabilities-in-papercut-ng-and-papercut-mf/",
   "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
   "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+  "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+  "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/"
 ]

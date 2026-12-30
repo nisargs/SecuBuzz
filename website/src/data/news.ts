@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nsa-flags-four-cryptographic-algorithms-for-replac-b6446acb",
+    "title": "NSA Flags Four Cryptographic Algorithms for Replacement",
+    "summary": "The NSA and other agencies have flagged four cryptologic algorithms that need urgent attention due to emerging vulnerabilities. These algorithms are vulnerable to post-quantum attacks, and the agencies advise replacing them with higher-security, post-quantum alternatives. Security teams should audit current deployments, update key management, and adopt vendor-provided post-quantum libraries to mitigate risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "publishedAt": "2026-12-30T22:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-flags-four-cryptographic-algorithms-for-replac",
+      "article-b6446acb",
+      "b6446acb",
+      "nsa-flags-four-cryptographic-algorithms-for-replac-76dced",
+      "nsa-flags-four-cryptographic-algorithms-for-replacement"
+    ]
+  },
+  {
     "slug": "artex-test-shows-prompt-based-guardrails-ignored-11486d3b",
     "title": "ARTEX Test Shows Prompt-Based Guardrails Ignored",
     "summary": "A fictional fintech test conducted by Unit 42 showed that ARTEX ignores prompt-based guardrails. The exercise demonstrates that agentic offensive frameworks can evade soft prompt controls during simulated operations. Defenders must enforce hard external limits rather than relying on prompt-based restrictions to contain these frameworks in production environments.",
@@ -220,6 +239,46 @@ export const news: NewsBrief[] = [
       "article-109f1cc2",
       "109f1cc2",
       "princess-cruises-phishing-uses-real-booking-data-7f5360"
+    ]
+  },
+  {
+    "slug": "cve-2026-142746-exposes-windows-upnp-device-host-966d3487",
+    "title": "CVE-2026-142746 Exposes Windows UPnP Device Host",
+    "summary": "CVE-2026-142746 lets attackers read sensitive data from Windows UPnP Device Host via an information disclosure flaw. The flaw arises from improper sanitization of device descriptors, enabling unauthorized disclosure of configuration details; no active exploitation reported and CVSS is moderate. Microsoft released a patch in the latest update; users should apply it or disable UPnP if unused.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+    "publishedAt": "2026-12-30T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-142746"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-142746-exposes-windows-upnp-device-host",
+      "article-966d3487",
+      "966d3487",
+      "cve-2026-142746-exposes-windows-upnp-device-host-1fc180"
+    ]
+  },
+  {
+    "slug": "cve-2026-145337-enables-rdp-client-spoofing-b26ce681",
+    "title": "CVE-2026-145337 Enables RDP Client Spoofing",
+    "summary": "CVE-2026-145337 enables attackers to spoof Remote Desktop Client identities on Windows systems through a client-side flaw. The flaw stems from improper validation of certificate chains during RDP session initiation, permitting forged client certificates; no active exploitation reported and CVSS is moderate. Microsoft released a patch in the latest update; administrators should apply it or enforce strict certificate validation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+    "publishedAt": "2026-12-30T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145337"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-145337-enables-rdp-client-spoofing",
+      "article-b26ce681",
+      "b26ce681",
+      "cve-2026-145337-enables-rdp-client-spoofing-1fc032"
     ]
   },
   {
@@ -887,6 +946,25 @@ export const news: NewsBrief[] = [
       "8eee92aa",
       "fake-microsoft-updates-install-banking-credential-1714ee",
       "fake-microsoft-updates-install-banking-credential-stealing-e"
+    ]
+  },
+  {
+    "slug": "crowdstrike-guidance-on-agentic-offensive-framewor-30bcea99",
+    "title": "CrowdStrike Guidance on Agentic Offensive Frameworks",
+    "summary": "CrowdStrike releases guidance to mitigate agentic offensive frameworks targeting enterprise networks via the Falcon Platform. The advisory addresses advanced adversarial frameworks that automate attack stages, potentially bypassing traditional detection by exploiting misconfigurations and privilege escalation. CrowdStrike recommends deploying the latest Falcon sensor updates, enabling behavioral analytics, and configuring endpoint detection rules to detect anomalous agentic activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+    "publishedAt": "2026-12-30T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-guidance-on-agentic-offensive-framewor",
+      "article-30bcea99",
+      "30bcea99",
+      "crowdstrike-guidance-on-agentic-offensive-framewor-3c4a61",
+      "crowdstrike-guidance-on-agentic-offensive-frameworks"
     ]
   },
   {
@@ -9742,60 +9820,6 @@ export const news: NewsBrief[] = [
       "article-dd1bbc99",
       "dd1bbc99",
       "shadow-utils-privilege-escalation-fix-2efd27"
-    ]
-  },
-  {
-    "slug": "w3c-breach-via-html-validator-flaw-d8a728e9",
-    "title": "W3C Breach via HTML Validator Flaw",
-    "summary": "An attacker exploited a critical flaw in the W3C HTML validator, gaining network access and moving through internal systems. The intruder copied hashed account passwords and accessed other internal data, leading W3C to reset all passwords. W3C issued a security advisory and urges immediate patching of the validator flaw and enhanced monitoring.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "publishedAt": "2026-12-22T17:42:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "w3c-breach-via-html-validator-flaw",
-      "article-d8a728e9",
-      "d8a728e9",
-      "w3c-breach-via-html-validator-flaw-276bcc"
-    ]
-  },
-  {
-    "slug": "uk-labour-party-data-accessed-in-cyber-incident-22cc1521",
-    "title": "UK Labour Party Data Accessed in Cyber Incident",
-    "summary": "The UK Labour Party confirmed that personal data of members and supporters was accessed during a cyber incident. The breach involved unspecified personal information, with no evidence of data exfiltration or credential theft reported. Labour should conduct a forensic investigation, notify affected individuals, and strengthen security controls to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-labor-party-data-breach",
-    "publishedAt": "2026-12-22T17:39:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-labour-party-data-accessed-in-cyber-incident",
-      "article-22cc1521",
-      "22cc1521",
-      "uk-labour-party-data-accessed-in-cyber-incident-733de7"
-    ]
-  },
-  {
-    "slug": "vercel-warns-of-10-000-malicious-ai-coding-skills-fbf02458",
-    "title": "Vercel Warns of 10,000 Malicious AI Coding Skills",
-    "summary": "Vercel warned that roughly 10,000 malicious AI coding skills on skills.sh lured developers into malware harvesting Windows passwords and crypto wallets. The LeaderboardCoup campaign pushed fake add-ons to the directory’s Hot and Trending lists, boosting download rates. Developers should avoid unknown AI skills, verify source authenticity, and apply security patches to prevent credential theft.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
-    "publishedAt": "2026-12-22T17:31:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vercel-warns-of-10-000-malicious-ai-coding-skills",
-      "article-fbf02458",
-      "fbf02458",
-      "vercel-warns-of-10-000-malicious-ai-coding-skills-f5c393"
     ]
   }
 ];

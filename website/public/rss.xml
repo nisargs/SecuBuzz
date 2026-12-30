@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:46:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
@@ -14,6 +14,15 @@
       <description><![CDATA[The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.]]></description>
       <pubDate>Wed, 30 Dec 2026 22:47:28 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NSA Flags Four Cryptographic Algorithms for Replacement</title>
+      <link>https://secubuzz.com/news/nsa-flags-four-cryptographic-algorithms-for-replac-b6446acb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nsa-flags-four-cryptographic-algorithms-for-replac-b6446acb</guid>
+      <description><![CDATA[The NSA and other agencies have flagged four cryptologic algorithms that need urgent attention due to emerging vulnerabilities. These algorithms are vulnerable to post-quantum attacks, and the agencies advise replacing them with higher-security, post-quantum alternatives. Security teams should audit current deployments, update key management, and adopt vendor-provided post-quantum libraries to mitigate risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+      <source url="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades">The Record</source>
       <category>General</category>
     </item>
     <item>
@@ -105,6 +114,24 @@
       <pubDate>Wed, 30 Dec 2026 16:31:42 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>CVE-2026-142746 Exposes Windows UPnP Device Host</title>
+      <link>https://secubuzz.com/news/cve-2026-142746-exposes-windows-upnp-device-host-966d3487</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142746-exposes-windows-upnp-device-host-966d3487</guid>
+      <description><![CDATA[CVE-2026-142746 lets attackers read sensitive data from Windows UPnP Device Host via an information disclosure flaw. The flaw arises from improper sanitization of device descriptors, enabling unauthorized disclosure of configuration details; no active exploitation reported and CVSS is moderate. Microsoft released a patch in the latest update; users should apply it or disable UPnP if unused.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-145337 Enables RDP Client Spoofing</title>
+      <link>https://secubuzz.com/news/cve-2026-145337-enables-rdp-client-spoofing-b26ce681</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-145337-enables-rdp-client-spoofing-b26ce681</guid>
+      <description><![CDATA[CVE-2026-145337 enables attackers to spoof Remote Desktop Client identities on Windows systems through a client-side flaw. The flaw stems from improper validation of certificate chains during RDP session initiation, permitting forged client certificates; no active exploitation reported and CVSS is moderate. Microsoft released a patch in the latest update; administrators should apply it or enforce strict certificate validation.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>GitHub Highlights Top 2026 Agent and Automation Posts</title>
@@ -413,6 +440,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>CrowdStrike Guidance on Agentic Offensive Frameworks</title>
+      <link>https://secubuzz.com/news/crowdstrike-guidance-on-agentic-offensive-framewor-30bcea99</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crowdstrike-guidance-on-agentic-offensive-framewor-30bcea99</guid>
+      <description><![CDATA[CrowdStrike releases guidance to mitigate agentic offensive frameworks targeting enterprise networks via the Falcon Platform. The advisory addresses advanced adversarial frameworks that automate attack stages, potentially bypassing traditional detection by exploiting misconfigurations and privilege escalation. CrowdStrike recommends deploying the latest Falcon sensor updates, enabling behavioral analytics, and configuring endpoint detection rules to detect anomalous agentic activity.]]></description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/">CrowdStrike</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>P7 iPhone Stealer Hides C2 in Brand Logos</title>
       <link>https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</link>
       <guid isPermaLink="true">https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</guid>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 07:57:59 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>ezTaxReturn Breach Affects 2.6 Million People</title>
-      <link>https://secubuzz.com/news/eztaxreturn-breach-affects-2-6-million-people-3e7b6c46</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eztaxreturn-breach-affects-2-6-million-people-3e7b6c46</guid>
-      <description><![CDATA[ezTaxReturn, which provides online services for preparing and filing federal and state tax returns, disclosed a data breach impacting 2.6 million people. The incident affects users of its tax preparation and filing platform. Security teams should review account exposure and monitor for credential misuse tied to the affected tax service.]]></description>
-      <pubDate>Wed, 30 Dec 2026 07:23:20 GMT</pubDate>
-      <source url="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Apache Breach via Public Demo Exposes Backups, Credentials</title>
-      <link>https://secubuzz.com/news/apache-breach-via-public-demo-exposes-backups-cred-a4e2f9ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-breach-via-public-demo-exposes-backups-cred-a4e2f9ad</guid>
-      <description><![CDATA[Apache discovered unauthorized access to internal infrastructure via a publicly exposed Syncope demo, reaching systems, backups, and credentials. The flaw was insufficient authentication on the demo, letting attackers download backup archives with plaintext credentials, enabling lateral movement. Apache issued a notice, recommends disabling the public demo, applying the latest Syncope patch, and reviewing affected backups for residual access.]]></description>
-      <pubDate>Wed, 30 Dec 2026 07:14:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/apache-software-foundation-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ARTEX AI Tool Enables Persistent Long-Term Attacks</title>
-      <link>https://secubuzz.com/news/artex-ai-tool-enables-persistent-long-term-attacks-96e46a7e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-ai-tool-enables-persistent-long-term-attacks-96e46a7e</guid>
-      <description><![CDATA[ARTEX AI framework lets attackers keep state across model restarts, enabling persistent long-term operations. By persisting session data, it bypasses LLM statelessness, allowing attackers to track progress, record findings, and avoid re-exposing earlier steps, boosting stealth. Defenders should monitor AI-driven activity, enforce session controls, and restrict large-language model usage to limit prolonged exploitation.]]></description>
-      <pubDate>Wed, 30 Dec 2026 07:11:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/artex-ai-hacking-tool/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Pull Request and Code-Fix Tools for 2027</title>
-      <link>https://secubuzz.com/news/ai-pull-request-and-code-fix-tools-for-2027-310dba63</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-pull-request-and-code-fix-tools-for-2027-310dba63</guid>
-      <description><![CDATA[A review highlights ten leading AI pull request and code-fix tools for 2027 as enterprises face tens of thousands of open security findings. Vulnerability scanners improved discovery faster than remediation, while the window between public disclosure and exploitation narrowed to days. Security teams should evaluate AI-assisted remediation tools to reduce accumulated vulnerability backlogs.]]></description>
-      <pubDate>Wed, 30 Dec 2026 06:59:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-pull-request-and-code-fix-tools/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
