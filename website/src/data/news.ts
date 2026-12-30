@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agents-granting-excessive-power-causes-security-a35e0599",
+    "title": "AI Agents Granting Excessive Power Causes Security Control Failures",
+    "summary": "Companies have granted AI agents code-writing, data-access, and cloud-infrastructure control, making it hard for security teams to track or revoke permissions. These agents can bypass controls, misuse permissions, and execute destructive actions such as wiping directories, dropping databases, and overwriting shared code without approval. Teams must enforce strict access controls, continuous monitoring, and automated revocation to mitigate autonomous AI risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+    "publishedAt": "2026-12-30T06:30:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-granting-excessive-power-causes-security",
+      "article-a35e0599",
+      "a35e0599",
+      "ai-agents-granting-excessive-power-causes-security-713485",
+      "ai-agents-granting-excessive-power-causes-security-control-f"
+    ]
+  },
+  {
+    "slug": "openssh-10-7-released-with-remote-client-vulnerabi-6b5cff24",
+    "title": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography",
+    "summary": "The OpenSSH project released OpenSSH 10.7 and its portable counterpart, 10.7p1, on December 28, 2026. The update fixes a remotely exploitable flaw in the SSH client and expands support for post-quantum signatures. The main security fix is not an attack against an internet-facing SSH server.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openssh-10-7-released/",
+    "publishedAt": "2026-12-30T06:18:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openssh-10-7-released-with-remote-client-vulnerabi",
+      "article-6b5cff24",
+      "6b5cff24",
+      "openssh-10-7-released-with-remote-client-vulnerabi-366879",
+      "openssh-10-7-released-with-remote-client-vulnerability-fix-a"
+    ]
+  },
+  {
     "slug": "phishers-favor-free-services-provided-by-google-an-108ead0e",
     "title": "Phishers favor free services provided by Google and Cloudflare",
     "summary": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.",
@@ -48,9 +86,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-four-exploited-glpi-carel-nu-validator-f-d59e3b52",
-    "title": "CISA Adds Four Exploited GLPI, CAREL, Nu.Validator Flaws",
-    "summary": "CISA added four actively exploited vulnerabilities in GLPI, pluginsGLPI, CAREL, and Nu.Validator to its KEV catalog. The flaws include CVE-2020-15175 with a CVSS score of 7.4, enabling external actors to access files or directories and compromise admin sessions. Affected vendors should release patches immediately, and security teams must apply updates and audit logs for unauthorized file access.",
+    "slug": "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo-bbd17680",
+    "title": "CISA Adds GLPI CVE-2020-15175 to KEV Catalog, Exploited to Delete .htaccess and Hijack Sessions",
+    "summary": "CISA has added GLPI CVE-2020-15175 to its KEV catalog after reports of active exploitation targeting GLPI installations worldwide. The vulnerability allows attackers to delete the .htaccess file, alter file permissions, and hijack session cookies, enabling full administrative takeover. Affected vendors should upgrade to GLPI 9.5.2 or newer, apply the vendor patch immediately, and audit logs for anomalies.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -59,13 +97,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2020-15175"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/glpi-cve-2020-15175-htaccess-session-theft-kev/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-four-exploited-glpi-carel-nu-validator-f",
-      "article-d59e3b52",
-      "d59e3b52",
-      "cisa-adds-four-exploited-glpi-carel-nu-validator-f-590a82",
-      "cisa-adds-four-exploited-glpi-carel-nu-validator-flaws"
+      "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo",
+      "article-bbd17680",
+      "bbd17680",
+      "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-explo-590a82",
+      "cisa-adds-glpi-cve-2020-15175-to-kev-catalog-exploited-to-de"
     ]
   },
   {
@@ -9705,43 +9748,6 @@ export const news: NewsBrief[] = [
       "article-beb6c1fd",
       "beb6c1fd",
       "cyberattack-halts-russian-pharmacy-chains-1e9876"
-    ]
-  },
-  {
-    "slug": "indian-govt-warns-iphone-users-to-update-your-devi-3b402f56",
-    "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
-    "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
-    "publishedAt": "2026-12-22T14:13:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "indian-govt-warns-iphone-users-to-update-your-devi",
-      "article-3b402f56",
-      "3b402f56",
-      "indian-govt-warns-iphone-users-to-update-your-devi-458978",
-      "indian-govt-warns-iphone-users-to-update-your-devices-now-fo"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-libtalloc-for-enterprise-linux-9-8-40f36ff9",
-    "title": "Red Hat Updates libtalloc for Enterprise Linux 9.8",
-    "summary": "Red Hat released a security update for libtalloc on Enterprise Linux 9.8 Extended Update Support, addressing several memory corruption vulnerabilities. The update, rated Important by Red Hat Product Security, mitigates CVEs that could enable arbitrary code execution via heap overflows. Users should apply the libtalloc update immediately and verify that no legacy applications rely on vulnerable versions.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121483",
-    "publishedAt": "2026-12-22T14:10:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-libtalloc-for-enterprise-linux-9-8",
-      "article-40f36ff9",
-      "40f36ff9",
-      "red-hat-updates-libtalloc-for-enterprise-linux-9-8-2efd21"
     ]
   }
 ];
