@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "krebsonsecurity-celebrates-17th-anniversary-cbf31513",
+    "title": "KrebsOnSecurity Celebrates 17th Anniversary",
+    "summary": "KrebsOnSecurity.com marks its 17th anniversary, noting a record audience today despite publishing fewer stories. The blog attributes its sustained readership to consistent coverage of core security topics amid industry turbulence. No security incident is reported; the post serves as a milestone reflection for the community, highlighting resilience and continued relevance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "publishedAt": "2026-12-29T23:17:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "krebsonsecurity-celebrates-17th-anniversary",
+      "article-cbf31513",
+      "cbf31513",
+      "krebsonsecurity-celebrates-17th-anniversary-690126"
+    ]
+  },
+  {
+    "slug": "rocket-te-web-exploited-via-cve-2026-155261-proxy-3e323892",
+    "title": "Rocket TE Web Exploited via CVE-2026-155261 Proxy",
+    "summary": "CISA reports Rocket TE Web CVE-2026-155261 exploited as an unauthenticated WebSocket proxy, enabling attackers to reach internal networks. The flaw permits remote unauthenticated connections that bypass authentication, creating a covert tunnel for lateral movement; no code execution is required but the exposure is severe. Administrators should upgrade to Rocket TE Web 10.3.1.5 and restrict WebSocket ports to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/rocket-terminal-emulator-web-cve-2026-155261-websocket-proxy-kev/",
+    "publishedAt": "2026-12-29T21:25:00.000Z",
+    "cves": [
+      "CVE-2026-155261"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "rocket-te-web-exploited-via-cve-2026-155261-proxy",
+      "article-3e323892",
+      "3e323892",
+      "rocket-te-web-exploited-via-cve-2026-155261-proxy-34c65b"
+    ]
+  },
+  {
+    "slug": "wyoming-declares-emergency-after-multiple-cyberatt-d0574ab7",
+    "title": "Wyoming Declares Emergency After Multiple Cyberattacks",
+    "summary": "Wyoming state declared a state of emergency after a series of separate cyberattacks targeting state websites and infrastructure. The attacks employed similar tactics, likely exploiting web application weaknesses or misconfigured services, but no confirmed data exfiltration or credential compromise was reported. State officials urged rapid patching, increased monitoring, and coordination with federal agencies to mitigate further intrusion risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "publishedAt": "2026-12-29T21:19:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wyoming-declares-emergency-after-multiple-cyberatt",
+      "article-d0574ab7",
+      "d0574ab7",
+      "wyoming-declares-emergency-after-multiple-cyberatt-608318",
+      "wyoming-declares-emergency-after-multiple-cyberattacks"
+    ]
+  },
+  {
     "slug": "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac",
     "title": "SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654",
     "summary": "An unauthenticated REST API bypass (CVE-2026-152654) was exploited on SonicWall SMA1000 12.4.x devices. The flaw permits attackers to access API endpoints without credentials, exposing configuration data and enabling further exploitation; no confirmed remote code execution has been reported. CISA urges users to upgrade to patch 12.4.3-03670 by 31 December; until then, restrict API access and monitor for anomalous activity.",
@@ -363,6 +420,48 @@ export const news: NewsBrief[] = [
       "article-ff2067a6",
       "ff2067a6",
       "papercut-security-advisory-av26-1305-743f79"
+    ]
+  },
+  {
+    "slug": "windows-dwm-core-library-exposes-information-via-c-358db403",
+    "title": "Windows DWM Core Library Exposes Information via CVE-2026-62703",
+    "summary": "Microsoft disclosed CVE-2026-62703, an information-disclosure flaw in the Windows Desktop Window Manager (DWM) core library. The vulnerability allows local users to read sensitive memory contents, potentially revealing confidential data, but requires authenticated access and has no remote exploitation vector. Microsoft released a patch in the latest cumulative update; administrators should apply it immediately to prevent potential data leakage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-62703"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-dwm-core-library-exposes-information-via-c",
+      "article-358db403",
+      "358db403",
+      "windows-dwm-core-library-exposes-information-via-c-745d86",
+      "windows-dwm-core-library-exposes-information-via-cve-2026-62"
+    ]
+  },
+  {
+    "slug": "windows-telephony-service-elevates-privileges-via-ba2cfb67",
+    "title": "Windows Telephony Service Elevates Privileges via CVE-2026-62701",
+    "summary": "Microsoft identified CVE-2026-62701, an elevation-of-privilege flaw in the Windows Telephony Service. The bug permits local users to gain higher privileges by manipulating service configuration, potentially enabling privilege escalation to system level, but requires local access and no remote exploitation. Microsoft issued a patch in the latest cumulative update; administrators should deploy it promptly to block privilege escalation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-62701"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-telephony-service-elevates-privileges-via",
+      "article-ba2cfb67",
+      "ba2cfb67",
+      "windows-telephony-service-elevates-privileges-via-745d86",
+      "windows-telephony-service-elevates-privileges-via-cve-2026-6"
     ]
   },
   {
@@ -9628,97 +9727,6 @@ export const news: NewsBrief[] = [
       "e1d6927e",
       "red-hat-issues-security-patch-for-apache-camel-4-2-2efd24",
       "red-hat-issues-security-patch-for-apache-camel-4-22"
-    ]
-  },
-  {
-    "slug": "yazio-breach-reveals-personal-data-of-millions-56a1671e",
-    "title": "Yazio Breach Reveals Personal Data of Millions",
-    "summary": "A breach at the calorie-tracking app Yazio exposed users’ weight, height, dietary goals, and other personal information. The incident indicates that Yazio’s data storage or transmission controls were insufficient, potentially allowing attackers to retrieve sensitive health data. Affected users should review account activity, change passwords, and monitor for unusual behavior while Yazio works to strengthen its security posture.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
-    "publishedAt": "2026-12-22T13:24:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "yazio-breach-reveals-personal-data-of-millions",
-      "article-56a1671e",
-      "56a1671e",
-      "yazio-breach-reveals-personal-data-of-millions-266e24"
-    ]
-  },
-  {
-    "slug": "brava-voyage-integrates-real-world-secops-into-ctf-f1f382cf",
-    "title": "Brava Voyage Integrates Real-World SecOps into CTF",
-    "summary": "Brava Voyage introduces a CTF environment that incorporates real-world security operations workflows. The platform blends human judgment with AI assistants, scripts, and automated tools to reflect the current SecOps landscape. Participants must adapt to this hybrid model, ensuring their skill assessments align with operational realities and maintain readiness for real-world incident response.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
-    "publishedAt": "2026-12-22T13:00:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "brava-voyage-integrates-real-world-secops-into-ctf",
-      "article-f1f382cf",
-      "f1f382cf",
-      "brava-voyage-integrates-real-world-secops-into-ctf-61eae3"
-    ]
-  },
-  {
-    "slug": "fake-muse-apps-hijack-facebook-accounts-despite-2f-d7a1d228",
-    "title": "Fake Muse Apps Hijack Facebook Accounts Despite 2FA",
-    "summary": "Five counterfeit Muse apps on Apple’s App Store were found to hijack Facebook accounts even after two-factor authentication. The apps spoofed Meta’s Muse AI branding and captured session tokens via a deceptive sign-in page, bypassing 2FA. Apple removed the apps; Facebook urged users to review permissions and enable app-specific passwords, and teams should monitor for similar phishing.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-muse-apps/",
-    "publishedAt": "2026-12-22T12:40:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-muse-apps-hijack-facebook-accounts-despite-2f",
-      "article-d7a1d228",
-      "d7a1d228",
-      "fake-muse-apps-hijack-facebook-accounts-despite-2f-740f89",
-      "fake-muse-apps-hijack-facebook-accounts-despite-2fa"
-    ]
-  },
-  {
-    "slug": "iphone-exploit-kits-hidden-on-hundreds-of-webpages-54d5a63b",
-    "title": "iPhone Exploit Kits Hidden on Hundreds of Webpages",
-    "summary": "Hackers embedded the Coruna and DarkSword iPhone exploit kits on 871 compromised webpages, many mimicking verification screens. The kits target iOS vulnerabilities that enable remote code execution, and 189 URLs bypassed mainstream security scanners, expanding the attack surface. Defenders should patch iOS, deploy advanced web filtering, and monitor traffic for anomalous activity to reduce exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/iphone-exploit-kits/",
-    "publishedAt": "2026-12-22T12:36:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iphone-exploit-kits-hidden-on-hundreds-of-webpages",
-      "article-54d5a63b",
-      "54d5a63b",
-      "iphone-exploit-kits-hidden-on-hundreds-of-webpages-60627e"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-4-0916de7b",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.4",
-    "summary": "Red Hat released a kernel security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update mitigates unspecified kernel flaws that could enable privilege escalation or denial of service; CVSS scores are linked via CVE references, with no active exploitation reported. Administrators should apply RHSA-2026:121454 immediately and verify kernel integrity; no workarounds are published.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121454",
-    "publishedAt": "2026-12-22T12:28:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-4",
-      "article-0916de7b",
-      "0916de7b",
-      "red-hat-issues-kernel-update-for-rhel-9-4-2efd20"
     ]
   }
 ];

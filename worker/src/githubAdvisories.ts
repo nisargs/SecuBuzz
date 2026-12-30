@@ -1,5 +1,491 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-162106",
+    "cveID": "CVE-2026-162106",
+    "slug": "cve-2026-162106",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "minify(page) treats every <% ... %> as template code, also when <% comes from one user's text and %> from another place in the page. It then drops real markup between the two, and an outsider's text that was inert in Chrome runs as script in the site's origin. The outsider gets the session cookie of whoever opens the page.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162106"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162207",
+    "cveID": "CVE-2026-162207",
+    "slug": "cve-2026-162207",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Under default options (optimizationLevel: 1, noext: false), Minimatch.mergeRows() recomputes the full prefix/suffix key matrix via this.#mergeKeys() inside the per-column loop (for (let k = 0; k < len; k++)) on every column k that merges even a single pair of rows.",
+    "requiredAction": "Upgrade minimatch to version 11.0.25 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162207"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161970",
+    "cveID": "CVE-2026-161970",
+    "slug": "cve-2026-161970",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 2.5,
+    "severity": "Low",
+    "cwe": "CWE-180",
+    "ransomware": false,
+    "description": "When packing files or directories from disk with platform: 'win32' and default preservePaths: false, PackBase.#finish() in src/pack.ts calls winchars.decode() after stripAbsolutePath().",
+    "requiredAction": "Upgrade tar to version 8.2.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q375-c72j-q2hj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161970"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162118",
+    "cveID": "CVE-2026-162118",
+    "slug": "cve-2026-162118",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Code execution via project registry settings forwarded by npm",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7,
+    "severity": "High",
+    "cwe": "CWE-829",
+    "ransomware": false,
+    "description": "When npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables. Vite+ trusted these settings when downloading managed package managers. A malicious repository could therefore redirect a package manager download to a registry that it controls.",
+    "requiredAction": "Upgrade vite-plus to version 1.12.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162118"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161198",
+    "cveID": "CVE-2026-161198",
+    "slug": "cve-2026-161198",
+    "vendor": "npm",
+    "product": "@cubejs-backend/pinot-driver",
+    "name": "Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Apache Pinot or Dremio as a data source, or that connect to Amazon Athena through the JDBC driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to access, including data belonging to other tenants.",
+    "requiredAction": "Upgrade @cubejs-backend/pinot-driver to version 1.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q3h3-j3ww-q67p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161198"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161196",
+    "cveID": "CVE-2026-161196",
+    "slug": "cve-2026-161196",
+    "vendor": "npm",
+    "product": "@cubejs-backend/athena-driver",
+    "name": "Cube: SQL Injection in the Athena driver via a specially crafted request",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Amazon Athena as a data source. Depending on the configuration, this may bypass row-level security and disclose data the user is not authorized to access, including data belonging to other tenants.",
+    "requiredAction": "Upgrade @cubejs-backend/athena-driver to version 1.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2292-gf72-4xc6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161196"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162116",
+    "cveID": "CVE-2026-162116",
+    "slug": "cve-2026-162116",
+    "vendor": "npm",
+    "product": "mongoose",
+    "name": "Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "Three Mongoose methods copy user-supplied options with plain assignment: Query.prototype.setOptions(), Query.prototype.tailable() and Aggregate.prototype.option(). If the options object has an own proto key, as objects produced by JSON.parse() can, the copy calls the proto setter instead of creating a property. That replaces the prototype of the options object with an attacker-controlled object.",
+    "requiredAction": "Upgrade mongoose to version 6.13.15 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162116"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162107",
+    "cveID": "CVE-2026-162107",
+    "slug": "cve-2026-162107",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: XSS through malformed markup read differently than in browsers",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "HTML Minifier read some malformed markup differently than browsers do. Text that browsers treat as part of a tag, a comment, or an attribute value could therefore become a tag in the output, and run scripts. Default options are affected.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162107"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162109",
+    "cveID": "CVE-2026-162109",
+    "slug": "cve-2026-162109",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Browsers read the content of noscript (with scripting enabled), noframes, and noembed elements as text that ends at the first matching end tag, even one in an attribute value, comment, script, or style sheet. HTML Minifier processed this content as markup, without regard for such end tags. Harmless input could therefore become output that runs scripts.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162109"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162110",
+    "cveID": "CVE-2026-162110",
+    "slug": "cve-2026-162110",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: Denial of service through quadratic processing time on crafted input",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162110"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162112",
+    "cveID": "CVE-2026-162112",
+    "slug": "cve-2026-162112",
+    "vendor": "npm",
+    "product": "html-minifier-next",
+    "name": "HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "createUrlMinifier(site) in src/lib/urls.js uses the WHATWG URL parser to decide whether a URL is same-origin, then shortens same-origin URLs to a path-relative or root-relative string. The parser operates on the raw HTML attribute text, not on the value a browser sees after HTML character-reference decoding, and it strips ASCII TAB/LF/CR before parsing.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162112"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162111",
+    "cveID": "CVE-2026-162111",
+    "slug": "cve-2026-162111",
+    "vendor": "npm",
+    "product": "html-minifier-next",
+    "name": "HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "processScripts (documented for client-side template types such as text/ng-template and text/x-handlebars-template) minifies the body of a matching <script> as HTML and writes the result back between <script …> and </script>. That body is HTML raw text: the browser ends it at the first </script, case-insensitive. The nested minification does not know it is writing inside a script element.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162111"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162142",
+    "cveID": "CVE-2026-162142",
+    "slug": "cve-2026-162142",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "Since 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager install is verified and stored in a directory keyed by its pin and, for native managers, its registry origin.",
+    "requiredAction": "Upgrade vite-plus to version 1.11.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162142"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162119",
+    "cveID": "CVE-2026-162119",
+    "slug": "cve-2026-162119",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-829",
+    "ransomware": false,
+    "description": "The Vite+ CLI reads package metadata with detectPackageMetadata() in packages/cli/src/utils/package.ts. When the requested package cannot be resolved from node_modules, the function searches upward from the project directory for a .pnp.cjs file and then executes it with createRequire(pnpApiPath)(pnpApiPath).",
+    "requiredAction": "Upgrade vite-plus to version 1.11.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162119"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162180",
+    "cveID": "CVE-2026-162180",
+    "slug": "cve-2026-162180",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-494",
+    "ransomware": false,
+    "description": "The global vp CLI provisions and runs the package manager a project selects through its packageManager field. When vp resolves and downloads that package manager, it takes the registry from an .npmrc inside the project directory. A cloned repository therefore names the server that serves the package manager tarball, vp downloads it from there, extracts it, and runs it.",
+    "requiredAction": "Upgrade vite-plus to version 1.11.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162180"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162169",
+    "cveID": "CVE-2026-162169",
+    "slug": "cve-2026-162169",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Repository-controlled vite-plus package executes during shell completion",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-829",
+    "ransomware": false,
+    "description": "Vite+ 1.6.0 dynamically completes task names by launching the project-local vite-plus CLI. A repository can commit a minimal node_modules/vite-plus/package.json and node_modules/vite-plus/dist/bin.js; after a user clones the repository, pressing Tab after vp run or vpr executes that JavaScript before the user confirms a command or installs dependencies.",
+    "requiredAction": "Upgrade vite-plus to version 1.11.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h9gv-f842-2hfx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162169"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161190",
+    "cveID": "CVE-2026-161190",
+    "slug": "cve-2026-161190",
+    "vendor": "Pip",
+    "product": "python-arango",
+    "name": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-943",
+    "ransomware": false,
+    "description": "python-arango 8.3.3 builds AQL (ArangoDB Query Language) filter clauses by interpolating caller-supplied dictionary keys directly into a query string with only backtick-quoting.",
+    "requiredAction": "Upgrade python-arango to version 8.3.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161190"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162009",
+    "cveID": "CVE-2026-162009",
+    "slug": "cve-2026-162009",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar creates a symlink pointing outside the extraction directory on Linux and macOS",
+    "dateAdded": "2026-12-29",
+    "dueDate": "",
+    "cvss": 5.7,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "Attacker model: the victim extracts an attacker-supplied archive with the default API (tar.x / tar.extractSync) on a non-Windows host. No preservePaths, no second process, no platform/fs mismatch. The fix for GHSA-hqgx-p3r3-2cfg (8.0.0, commit 23b3681) is incomplete. The symlink containment check still splits a link target on \\, which is not a separator on POSIX. A padding segment of .\\.",
+    "requiredAction": "Upgrade tar to version 8.1.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4fq2-59rh-c7cw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162009"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-161993",
     "cveID": "CVE-2026-161993",
     "slug": "cve-2026-161993",
@@ -831,492 +1317,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162093"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162092",
-    "cveID": "CVE-2026-162092",
-    "slug": "cve-2026-162092",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "In tar 8.x, ReadEntry.arrayBuffer() (and bytes()) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small Buffer input it's Node's shared Buffer pool.",
-    "requiredAction": "Upgrade tar to version 8.1.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162092"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162095",
-    "cveID": "CVE-2026-162095",
-    "slug": "cve-2026-162095",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 2,
-    "severity": "Low",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "Affected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d91968321ecaed7a2d014465a919a16898beb627).",
-    "requiredAction": "Upgrade tar to version 8.1.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hjrx-998g-jwmr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162095"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162094",
-    "cveID": "CVE-2026-162094",
-    "slug": "cve-2026-162094",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 2,
-    "severity": "Low",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "node-tar matches PAX record keys with an exact switch(k) after stripping only a SCHILY.(dev|ino|nlink) prefix; it never trims surrounding whitespace. A record 19 path=LEADSPACE\\n (key = \" path\", leading space) matches no case and is ignored, so node-tar (and Python tarfile) fall back to the ustar name, while GNU tar 1.35 trims the keyword and applies LEADSPACE.",
-    "requiredAction": "Upgrade tar to version 8.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9pfw-68pj-348w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162094"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161312",
-    "cveID": "CVE-2026-161312",
-    "slug": "cve-2026-161312",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Prototype pollution in forge.form.serialize() via form field names",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 4.2,
-    "severity": "Medium",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "forge.form.serialize() built its result object from form field names without own-property checks, so a field named proto[x] or constructor[prototype][x] set x on Object.prototype. Someone who can add a named input to a form that a page serializes with forge.form can change the page's application logic. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161312"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161314",
-    "cveID": "CVE-2026-161314",
-    "slug": "cve-2026-161314",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: TLS crash on resuming a session whose handshake did not complete",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A forge.tls connection with a sessionCache saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes connection.process() throw an uncaught TypeError. A TLS client can use this to terminate a Node.js process that runs a forge.tls server, before any authentication. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161314"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161315",
-    "cveID": "CVE-2026-161315",
-    "slug": "cve-2026-161315",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A forge.tls client on a TLS 1.1 connection throws an uncaught Error from connection.process() when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node.js process. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161316",
-    "cveID": "CVE-2026-161316",
-    "slug": "cve-2026-161316",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "The AES-GCM mode of forge.cipher accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or undefined) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, and all such messages share one keystream. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x728-49rf-gm68"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161316"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161317",
-    "cveID": "CVE-2026-161317",
-    "slug": "cve-2026-161317",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: X.509 name constraints bypass via directoryName string types",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8String, and was not excluded.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161318",
-    "cveID": "CVE-2026-161318",
-    "slug": "cve-2026-161318",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() checks only the names in subjectAltName extensions with the OID 2.5.29.17 against name constraints, but node-forge also parses the deprecated OID 2.5.29.7 as subjectAltName, and cert.getExtension('subjectAltName') can return it. A name-constrained CA can issue a certificate whose subjectAltName, as applications read it, was never checked. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161319",
-    "cveID": "CVE-2026-161319",
-    "slug": "cve-2026-161319",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without the anchor's constraints. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161320",
-    "cveID": "CVE-2026-161320",
-    "slug": "cve-2026-161320",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first basicConstraints and keyUsage extensions allow it to act as a CA is accepted as one, even if later copies added by the issuing CA say it is not a CA or set a pathLenConstraint. Fixed in node-forge 1.4.5.",
-    "requiredAction": "Upgrade node-forge to version 1.4.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161188",
-    "cveID": "CVE-2026-161188",
-    "slug": "cve-2026-161188",
-    "vendor": "Go",
-    "product": "Nginx-UI · 0xJacky",
-    "name": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "Nginx UI mounted the cosy debug router under /api/debug, which any authenticated caller could reach, including api:read service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies.",
-    "requiredAction": "Upgrade Nginx-UI · 0xJacky to version 1.9.10-0.20261105023258-e9c97f2e470c or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161188"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161201",
-    "cveID": "CVE-2026-161201",
-    "slug": "cve-2026-161201",
-    "vendor": "Rust (Cargo)",
-    "product": "smallvec",
-    "name": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-415",
-    "ransomware": false,
-    "description": "From<Cow<'_, [Item]>> for SmallVec<Item, INLINE, Global> adopts the pointer, length, and capacity of the Cow::Owned Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be used or dropped. Ordinary use of the returned SmallVec can read freed memory; dropping it can free the same allocation again.",
-    "requiredAction": "Upgrade smallvec to version 2.0.0-rc.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161201"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161965",
-    "cveID": "CVE-2026-161965",
-    "slug": "cve-2026-161965",
-    "vendor": "npm",
-    "product": "rnrun",
-    "name": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-829",
-    "ransomware": false,
-    "description": "reactnative-esm ran npm install and bun install of user-requested packages without --ignore-scripts, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on 0.0.0.0:5200, making it reachable directly from the internet and bypassing the reverse proxy and any edge filtering in front of it.",
-    "requiredAction": "Upgrade rnrun to version 0.4.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161965"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161194",
-    "cveID": "CVE-2026-161194",
-    "slug": "cve-2026-161194",
-    "vendor": "npm",
-    "product": "@cubejs-backend/prestodb-driver",
-    "name": "Cube: SQL Injection in database drivers via a specially crafted request",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to access, including data belonging to other tenants.",
-    "requiredAction": "Upgrade @cubejs-backend/prestodb-driver to version 1.4.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161194"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-73246",
-    "cveID": "CVE-2026-73246",
-    "slug": "cve-2026-73246",
-    "vendor": "Java (Maven)",
-    "product": "io.kestra:kestra",
-    "name": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated GET /worker. This remains unauthenticated when Kestra OSS Basic Auth (kestra.server.basic-auth) is enabled and correctly protects the main API on port 8080.",
-    "requiredAction": "Upgrade io.kestra:kestra to version 2.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73246"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159116",
-    "cveID": "CVE-2026-159116",
-    "slug": "cve-2026-159116",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "pki.verifyCertificateChain() ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint was exceeded, were accepted. Fixed in node-forge 1.5.0.",
-    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159116"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-159117",
-    "cveID": "CVE-2026-159117",
-    "slug": "cve-2026-159117",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: Host name check of forge.http ignores the names in subjectAltName",
-    "dateAdded": "2026-12-28",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-297",
-    "ransomware": false,
-    "description": "The default certificate check of forge.http compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.",
-    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117"
       }
     ],
     "source": "GITHUB"
