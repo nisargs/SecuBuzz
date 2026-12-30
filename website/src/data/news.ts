@@ -11,6 +11,66 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fake-it-support-hackers-exfiltrate-44gb-via-synklo-832f4950",
+    "title": "Fake IT Support Hackers Exfiltrate 44GB via SynkLoader",
+    "summary": "An attacker using SynkLoader variants in fake IT support campaigns exfiltrated over 43GB of data from a single organization in about 80 minutes. The malware leveraged credential theft and lateral movement to access cloud storage, enabling rapid data transfer and potential credential compromise. Security teams should isolate affected endpoints, revoke compromised credentials, and deploy endpoint detection to block SynkLoader variants.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "publishedAt": "2026-12-30T15:26:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-it-support-hackers-exfiltrate-44gb-via-synklo",
+      "article-832f4950",
+      "832f4950",
+      "fake-it-support-hackers-exfiltrate-44gb-via-synklo-7b41aa",
+      "fake-it-support-hackers-exfiltrate-44gb-via-synkloader"
+    ]
+  },
+  {
+    "slug": "citrix-netscaler-auth-bypass-enables-94-unauthoriz-b9305197",
+    "title": "Citrix NetScaler Auth Bypass Enables 94 Unauthorized Sessions",
+    "summary": "A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints, leveraging the authentication bypass flaw CVE-2026-19490. The vulnerability, rated CVSS 9.3, allowed attackers to create 94 unauthorized sessions within eight seconds, compromising credential integrity across 69 countries. Citrix released a patch for the flaw; security teams should apply the update immediately and verify authentication controls.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "publishedAt": "2026-12-30T15:18:58.000Z",
+    "cves": [
+      "CVE-2026-19490"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-netscaler-auth-bypass-enables-94-unauthoriz",
+      "article-b9305197",
+      "b9305197",
+      "citrix-netscaler-auth-bypass-enables-94-unauthoriz-291c63",
+      "citrix-netscaler-auth-bypass-enables-94-unauthorized-session"
+    ]
+  },
+  {
+    "slug": "unifi-auth-bypass-cve-2026-162355-patches-released-6ecff4ae",
+    "title": "UniFi Auth Bypass CVE-2026-162355 Patches Released",
+    "summary": "Ubiquiti UniFi OS released updates addressing ten critical flaws, including the authentication bypass CVE-2026-162355. The CVSS 9.6 flaw permits attackers with network access to bypass authentication and exfiltrate sensitive data across routers, gateways, and firewalls. Apply the vendor patch immediately; verify authentication enforcement, monitor for anomalous traffic, and audit logs.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "publishedAt": "2026-12-30T15:07:26.000Z",
+    "cves": [
+      "CVE-2026-162355"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "unifi-auth-bypass-cve-2026-162355-patches-released",
+      "article-6ecff4ae",
+      "6ecff4ae",
+      "unifi-auth-bypass-cve-2026-162355-patches-released-3b9635"
+    ]
+  },
+  {
     "slug": "africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c",
     "title": "Africa, Latin America Top Cyber-Risk Regions in 2026",
     "summary": "Africa and Latin America have become the most targeted regions in 2026, with each week averaging over 3,400 attacks against organizations. The surge reflects accelerated digital transformation, expanding attack surfaces and increasing exposure to ransomware, phishing, and credential theft campaigns across diverse sectors. Security teams should prioritize multi-factor authentication, continuous monitoring, and region-specific threat intelligence to mitigate the heightened risk.",
@@ -9701,68 +9761,6 @@ export const news: NewsBrief[] = [
       "7ae7fae9",
       "chrome-cve-2026-155256-animation-ui-misrepresentat-1fb21e",
       "chrome-cve-2026-155256-animation-ui-misrepresentation"
-    ]
-  },
-  {
-    "slug": "integer-overflow-in-chrome-scroll-component-4d86af0b",
-    "title": "Integer Overflow in Chrome Scroll Component",
-    "summary": "CVE-2026-155252 is an integer overflow in Chrome’s Scroll component, affecting Chromium-based browsers. The flaw can trigger a buffer overflow during scrolling in the browser, potentially causing memory corruption or denial-of-service. Microsoft Edge, which uses the same code, has issued a patch; users should update to the latest release for all users.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155252"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "integer-overflow-in-chrome-scroll-component",
-      "article-4d86af0b",
-      "4d86af0b",
-      "integer-overflow-in-chrome-scroll-component-1fb21e"
-    ]
-  },
-  {
-    "slug": "chrome-storage-improper-state-validation-cve-2026-08fb46d0",
-    "title": "Chrome Storage Improper State Validation CVE-2026-155250",
-    "summary": "The CVE-2026-155250 flaw in Google Chrome’s Storage component allows improper state validation, enabling malicious content to manipulate storage data. If exploited, an attacker could read or modify stored data, potentially leaking sensitive information or altering application behavior. Microsoft Edge, built on Chromium, incorporates the fix; users should update to the latest Chrome or Edge release to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155250"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-storage-improper-state-validation-cve-2026",
-      "article-08fb46d0",
-      "08fb46d0",
-      "chrome-storage-improper-state-validation-cve-2026-1fb21e",
-      "chrome-storage-improper-state-validation-cve-2026-155250"
-    ]
-  },
-  {
-    "slug": "chrome-android-trustedwebactivities-data-transform-3fd41f5b",
-    "title": "Chrome Android TrustedWebActivities Data Transformation CVE-2026-155255",
-    "summary": "CVE-2026-155255 exposes a non-equivalent data transformation flaw in Chrome’s TrustedWebActivities on Android, allowing malicious apps to manipulate data flows. Exploitation could enable attackers to read or alter data intended for other applications, potentially compromising user privacy or app integrity. Google has released a patch in Chrome for Android; users should update to the newest version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155255"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-android-trustedwebactivities-data-transform",
-      "article-3fd41f5b",
-      "3fd41f5b",
-      "chrome-android-trustedwebactivities-data-transform-1fb21e",
-      "chrome-android-trustedwebactivities-data-transformation-cve-"
     ]
   }
 ];

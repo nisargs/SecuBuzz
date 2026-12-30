@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:43:47 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fake IT Support Hackers Exfiltrate 44GB via SynkLoader</title>
+      <link>https://secubuzz.com/news/fake-it-support-hackers-exfiltrate-44gb-via-synklo-832f4950</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-it-support-hackers-exfiltrate-44gb-via-synklo-832f4950</guid>
+      <description><![CDATA[An attacker using SynkLoader variants in fake IT support campaigns exfiltrated over 43GB of data from a single organization in about 80 minutes. The malware leveraged credential theft and lateral movement to access cloud storage, enabling rapid data transfer and potential credential compromise. Security teams should isolate affected endpoints, revoke compromised credentials, and deploy endpoint detection to block SynkLoader variants.]]></description>
+      <pubDate>Wed, 30 Dec 2026 15:26:18 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Citrix NetScaler Auth Bypass Enables 94 Unauthorized Sessions</title>
+      <link>https://secubuzz.com/news/citrix-netscaler-auth-bypass-enables-94-unauthoriz-b9305197</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-netscaler-auth-bypass-enables-94-unauthoriz-b9305197</guid>
+      <description><![CDATA[A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints, leveraging the authentication bypass flaw CVE-2026-19490. The vulnerability, rated CVSS 9.3, allowed attackers to create 94 unauthorized sessions within eight seconds, compromising credential integrity across 69 countries. Citrix released a patch for the flaw; security teams should apply the update immediately and verify authentication controls.]]></description>
+      <pubDate>Wed, 30 Dec 2026 15:18:58 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>UniFi Auth Bypass CVE-2026-162355 Patches Released</title>
+      <link>https://secubuzz.com/news/unifi-auth-bypass-cve-2026-162355-patches-released-6ecff4ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unifi-auth-bypass-cve-2026-162355-patches-released-6ecff4ae</guid>
+      <description><![CDATA[Ubiquiti UniFi OS released updates addressing ten critical flaws, including the authentication bypass CVE-2026-162355. The CVSS 9.6 flaw permits attackers with network access to bypass authentication and exfiltrate sensitive data across routers, gateways, and firewalls. Apply the vendor patch immediately; verify authentication enforcement, monitor for anomalous traffic, and audit logs.]]></description>
+      <pubDate>Wed, 30 Dec 2026 15:07:26 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ubiquiti-patches-critical.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Africa, Latin America Top Cyber-Risk Regions in 2026</title>
       <link>https://secubuzz.com/news/africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[CISA reports Rocket TE Web CVE-2026-155261 exploited as an unauthenticated WebSocket proxy, enabling attackers to reach internal networks. The flaw permits remote unauthenticated connections that bypass authentication, creating a covert tunnel for lateral movement; no code execution is required but the exposure is severe. Administrators should upgrade to Rocket TE Web 10.3.1.5 and restrict WebSocket ports to mitigate the vulnerability.]]></description>
       <pubDate>Tue, 29 Dec 2026 21:25:00 GMT</pubDate>
       <source url="https://wakewill.blog/rocket-terminal-emulator-web-cve-2026-155261-websocket-proxy-kev/">WakeWill</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Wyoming Declares Cyber Emergency After Multiple Attacks Exposing Personal Data</title>
-      <link>https://secubuzz.com/news/wyoming-declares-cyber-emergency-after-multiple-at-566c3dd2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wyoming-declares-cyber-emergency-after-multiple-at-566c3dd2</guid>
-      <description><![CDATA[Wyoming declared a cyber emergency after a series of attacks on state services in December, disrupting critical infrastructure and exposing personal data. The attacks, some AI-assisted, exploited web-application and configuration weaknesses, causing outages and leaking sensitive information. State officials activated emergency protocols, sought federal assistance, and are conducting a comprehensive security review to patch identified vulnerabilities.]]></description>
-      <pubDate>Tue, 29 Dec 2026 21:19:00 GMT</pubDate>
-      <source url="https://therecord.media/wyoming-state-government-cyberattacks">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>SonicWall SMA1000 Authentication Bypass CVE-2026-152654 Actively Exploited</title>
-      <link>https://secubuzz.com/news/sonicwall-sma1000-authentication-bypass-cve-2026-1-500e8259</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma1000-authentication-bypass-cve-2026-1-500e8259</guid>
-      <description><![CDATA[Attackers are exploiting CVE-2026-152654, an unauthenticated REST API authentication bypass in SonicWall Secure Mobile Access 1000 Series appliances. The flaw lets remote users access API endpoints without credentials, exposing configuration data and enabling further compromise, though no confirmed remote code execution is reported. CISA urges upgrading to patch 12.4.3-03670 by 31 December and restricting API access until remediation.]]></description>
-      <pubDate>Tue, 29 Dec 2026 21:05:00 GMT</pubDate>
-      <source url="https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/">WakeWill</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>PaperCut NG/MF 26.0.8 Patch Addresses Exploited RCE Chain</title>
-      <link>https://secubuzz.com/news/papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-9368017f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-ng-mf-26-0-8-patch-addresses-exploited-rc-9368017f</guid>
-      <description><![CDATA[Attackers chained four vulnerabilities (CVE-2026-160619, CVE-2026-160620) in PaperCut NG/MF 26.0.8 and 25.0.15, achieving remote code execution. The exploitation chain leveraged unvalidated input handling and privilege escalation paths, allowing attackers to run arbitrary code on affected servers; no data exfiltration was reported. PaperCut released 26.0.8 and 25.0.15 updates; administrators should apply patches immediately and review audit logs for suspicious activity.]]></description>
-      <pubDate>Tue, 29 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch">CyberNews AI</source>
       <category>CVE</category>
     </item>
   </channel>
