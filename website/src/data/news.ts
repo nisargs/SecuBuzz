@@ -11,6 +11,60 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "coinbase-hack-leaves-customer-funds-intact-f3e467d2",
+    "title": "Coinbase Hack Leaves Customer Funds Intact",
+    "summary": "Coinbase hack on Christmas Day targeted the exchange's systems but did not result in customer fund loss. Attackers exploited an unknown vulnerability to access internal systems; no evidence of credential theft or fund transfer; potential data exposure. Coinbase confirmed no funds were moved, issued a security review, and advised customers to monitor accounts; no patch required yet.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "publishedAt": "2026-12-30T09:16:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "coinbase-hack-leaves-customer-funds-intact",
+      "article-f3e467d2",
+      "f3e467d2",
+      "coinbase-hack-leaves-customer-funds-intact-79a688"
+    ]
+  },
+  {
+    "slug": "oscar-health-breaches-expose-8-1-million-users-c6e21b03",
+    "title": "Oscar Health Breaches Expose 8.1 Million Users",
+    "summary": "Oscar Health suffered three data breaches exposing contact info, Social Security numbers, and health insurance details of 8.1 million people. Unauthorized access to internal systems enabled attackers to harvest personally identifiable information; no financial theft was reported. Oscar Health notified affected customers, issued a public notice, and is strengthening security controls and monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "publishedAt": "2026-12-30T09:06:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oscar-health-breaches-expose-8-1-million-users",
+      "article-c6e21b03",
+      "c6e21b03",
+      "oscar-health-breaches-expose-8-1-million-users-20bb24"
+    ]
+  },
+  {
+    "slug": "jio-payments-bank-reports-3-63-crore-stolen-210ae7e0",
+    "title": "Jio Payments Bank Reports ₹3.63 Crore Stolen",
+    "summary": "Jio Payments Bank confirmed a cyber incident that led to 111 unauthorized transfers totaling ₹3.63 crore within 17 minutes. The breach originated from a compromised vendor system used by the bank's subsidiary, exposing internal data and enabling financial theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/jio-payments-bank-cyber-incident/",
+    "publishedAt": "2026-12-30T08:19:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jio-payments-bank-reports-3-63-crore-stolen",
+      "article-210ae7e0",
+      "210ae7e0",
+      "jio-payments-bank-reports-3-63-crore-stolen-626668"
+    ]
+  },
+  {
     "slug": "fake-microsoft-updates-install-banking-credential-8eee92aa",
     "title": "Fake Microsoft Updates Install Banking Credential-Stealing Extension",
     "summary": "Attackers disguise malicious Windows scripts as Microsoft updates to install a browser extension stealing banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer but monitors entries on selected websites, exposing users even on their bank’s real site. Security teams should warn users to avoid fake update prompts and verify browser extensions.",
@@ -63,6 +117,25 @@ export const news: NewsBrief[] = [
       "article-3e7b6c46",
       "3e7b6c46",
       "eztaxreturn-breach-affects-2-6-million-people-755766"
+    ]
+  },
+  {
+    "slug": "apache-breach-via-public-demo-exposes-backups-cred-a4e2f9ad",
+    "title": "Apache Breach via Public Demo Exposes Backups, Credentials",
+    "summary": "Apache discovered unauthorized access to internal infrastructure via a publicly exposed Syncope demo, reaching systems, backups, and credentials. The flaw was insufficient authentication on the demo, letting attackers download backup archives with plaintext credentials, enabling lateral movement. Apache issued a notice, recommends disabling the public demo, applying the latest Syncope patch, and reviewing affected backups for residual access.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+    "publishedAt": "2026-12-30T07:14:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-breach-via-public-demo-exposes-backups-cred",
+      "article-a4e2f9ad",
+      "a4e2f9ad",
+      "apache-breach-via-public-demo-exposes-backups-cred-297860",
+      "apache-breach-via-public-demo-exposes-backups-credentials"
     ]
   },
   {
@@ -359,22 +432,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "wyoming-declares-emergency-after-multiple-cyberatt-d0574ab7",
-    "title": "Wyoming Declares Emergency After Multiple Cyberattacks",
-    "summary": "Wyoming state declared a state of emergency after a series of separate cyberattacks targeting state websites and infrastructure. The attacks employed similar tactics, likely exploiting web application weaknesses or misconfigured services, but no confirmed data exfiltration or credential compromise was reported. State officials urged rapid patching, increased monitoring, and coordination with federal agencies to mitigate further intrusion risks.",
-    "category": "General",
-    "severity": "LOW",
+    "slug": "wyoming-declares-cyber-emergency-after-multiple-at-566c3dd2",
+    "title": "Wyoming Declares Cyber Emergency After Multiple Attacks Exposing Personal Data",
+    "summary": "Wyoming declared a cyber emergency after a series of attacks on state services in December, disrupting critical infrastructure and exposing personal data. The attacks, some AI-assisted, exploited web-application and configuration weaknesses, causing outages and leaking sensitive information. State officials activated emergency protocols, sought federal assistance, and are conducting a comprehensive security review to patch identified vulnerabilities.",
+    "category": "Breach",
+    "severity": "HIGH",
     "source": "The Record",
     "sourceUrl": "https://therecord.media/wyoming-state-government-cyberattacks",
     "publishedAt": "2026-12-29T21:19:00.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+      }
+    ],
     "aliases": [
-      "wyoming-declares-emergency-after-multiple-cyberatt",
-      "article-d0574ab7",
-      "d0574ab7",
-      "wyoming-declares-emergency-after-multiple-cyberatt-608318",
-      "wyoming-declares-emergency-after-multiple-cyberattacks"
+      "wyoming-declares-cyber-emergency-after-multiple-at",
+      "article-566c3dd2",
+      "566c3dd2",
+      "wyoming-declares-cyber-emergency-after-multiple-at-608318",
+      "wyoming-declares-cyber-emergency-after-multiple-attacks-expo"
     ]
   },
   {
@@ -9692,80 +9770,6 @@ export const news: NewsBrief[] = [
       "article-a9659c0c",
       "a9659c0c",
       "archetyp-market-founder-sentenced-to-nine-years-588ea5"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-awscli2-security-update-88c7989d",
-    "title": "Red Hat Releases awscli2 Security Update",
-    "summary": "Red Hat has issued an important security update for awscli2 on Red Enterprise Linux 10.0 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score available via the referenced CVE links, but no active exploitation is reported. Users should apply the awscli2 update promptly to mitigate potential risks and maintain compliance with Red Hat's security guidance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121562",
-    "publishedAt": "2026-12-22T14:46:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-awscli2-security-update",
-      "article-88c7989d",
-      "88c7989d",
-      "red-hat-releases-awscli2-security-update-2efd24"
-    ]
-  },
-  {
-    "slug": "ubuntu-kernel-patch-addresses-multiple-vulnerabili-2ed8109f",
-    "title": "Ubuntu Kernel Patch Addresses Multiple Vulnerabilities",
-    "summary": "Ubuntu Linux kernel (NVIDIA BaseOS) includes multiple vulnerabilities in subsystems such as USB Gadget, memory management, and several architectures. These flaws could allow attackers to compromise the system, though no active exploitation has been reported and CVSS scores are unspecified. Ubuntu has issued a kernel update that patches all affected subsystems; users should apply the update promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9892-1",
-    "publishedAt": "2026-12-22T14:44:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-kernel-patch-addresses-multiple-vulnerabili",
-      "article-2ed8109f",
-      "2ed8109f",
-      "ubuntu-kernel-patch-addresses-multiple-vulnerabili-7e14e0",
-      "ubuntu-kernel-patch-addresses-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-nss-security-update-rhsa-2026-121552-f161ce11",
-    "title": "Red Hat nss Security Update RHSA-2026:121552",
-    "summary": "Red Hat’s RHSA-2026:121552 addresses security and bug fixes in the NSS library, a core component for cryptographic operations. The update resolves multiple memory safety issues that could allow privilege escalation or denial of service if exploited. Red Hat recommends applying the patch via yum or dnf immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121552",
-    "publishedAt": "2026-12-22T14:41:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nss-security-update-rhsa-2026-121552",
-      "article-f161ce11",
-      "f161ce11",
-      "red-hat-nss-security-update-rhsa-2026-121552-2efd24"
-    ]
-  },
-  {
-    "slug": "abstract-launches-ai-driven-threat-detection-platf-5f0041eb",
-    "title": "Abstract Launches AI-Driven Threat Detection Platform",
-    "summary": "Abstract launched its Agentic Detection and Response platform to identify and stop AI-driven attacks in real time. It captures evidence from initial compromise, analyzes data streams before storage, and uses Astro AI to investigate and contain incidents within customer policies. No vulnerabilities are disclosed; the platform integrates with existing tools without migration, adding a defensive layer against AI-driven attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
-    "publishedAt": "2026-12-22T14:34:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "abstract-launches-ai-driven-threat-detection-platf",
-      "article-5f0041eb",
-      "5f0041eb",
-      "abstract-launches-ai-driven-threat-detection-platf-6641fe",
-      "abstract-launches-ai-driven-threat-detection-platform"
     ]
   }
 ];
