@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "artex-test-shows-prompt-based-guardrails-ignored-11486d3b",
+    "title": "ARTEX Test Shows Prompt-Based Guardrails Ignored",
+    "summary": "A fictional fintech test conducted by Unit 42 showed that ARTEX ignores prompt-based guardrails. The exercise demonstrates that agentic offensive frameworks can evade soft prompt controls during simulated operations. Defenders must enforce hard external limits rather than relying on prompt-based restrictions to contain these frameworks in production environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "publishedAt": "2026-12-30T21:00:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-test-shows-prompt-based-guardrails-ignored",
+      "article-11486d3b",
+      "11486d3b",
+      "artex-test-shows-prompt-based-guardrails-ignored-2486e2"
+    ]
+  },
+  {
+    "slug": "microsoft-maps-ai-threat-intelligence-to-defender-c8fe4494",
+    "title": "Microsoft Maps AI Threat Intelligence to Defender Defenses",
+    "summary": "Microsoft Security detailed how its Perception and Defender products apply to AI-powered threats reported by Microsoft Threat Intelligence. The guidance builds on December 11 customer advice and new agentic defenses introduced on December 21. Security teams can use this threat intelligence to strengthen defenses against emerging AI-powered attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "publishedAt": "2026-12-30T21:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-maps-ai-threat-intelligence-to-defender",
+      "article-c8fe4494",
+      "c8fe4494",
+      "microsoft-maps-ai-threat-intelligence-to-defender-7e508b",
+      "microsoft-maps-ai-threat-intelligence-to-defender-defenses"
+    ]
+  },
+  {
     "slug": "cve-2026-156607-document-level-security-bypass-via-76772f89",
     "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
     "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service.",
@@ -1275,22 +1312,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "papercut-releases-emergency-patches-for-seven-zero-39f435b5",
-    "title": "PaperCut Releases Emergency Patches for Seven Zero-Day Flaws",
-    "summary": "PaperCut released emergency updates for its NG and MF print software after finding seven critical flaws exploited in attacks on internet-exposed servers. The flaws involve unvalidated input handling and improper authentication, allowing remote attackers to execute arbitrary code with system privileges. PaperCut recommends immediate patching and temporary disabling of exposed services until updates are applied.",
+    "slug": "papercut-issues-emergency-patches-for-seven-critic-81ddd505",
+    "title": "PaperCut Issues Emergency Patches for Seven Critical Vulnerabilities in NG and MF Print Platforms",
+    "summary": "PaperCut has issued emergency patches for seven critical vulnerabilities affecting its NG and MF print-management platforms on Windows, Linux, and macOS. The flaws stem from unvalidated input handling and improper authentication, enabling remote attackers to execute arbitrary code with system privileges. PaperCut urges immediate patch deployment, temporary disabling of exposed services, and ongoing monitoring to mitigate exploitation risks.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
     "publishedAt": "2026-12-29T20:36:45.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Arctic Wolf",
+        "sourceUrl": "https://arcticwolf.com/resources/blog/multiple-vulnerabilities-in-papercut-ng-and-papercut-mf/"
+      }
+    ],
     "aliases": [
-      "papercut-releases-emergency-patches-for-seven-zero",
-      "article-39f435b5",
-      "39f435b5",
-      "papercut-releases-emergency-patches-for-seven-zero-1cd089",
-      "papercut-releases-emergency-patches-for-seven-zero-day-flaws"
+      "papercut-issues-emergency-patches-for-seven-critic",
+      "article-81ddd505",
+      "81ddd505",
+      "papercut-issues-emergency-patches-for-seven-critic-1cd089",
+      "papercut-issues-emergency-patches-for-seven-critical-vulnera"
     ]
   },
   {
@@ -9753,42 +9795,6 @@ export const news: NewsBrief[] = [
       "article-a8d89a7e",
       "a8d89a7e",
       "ai-powered-attacks-surge-3-000-incident-calls-77902f"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-nss-security-and-bug-fix-update-84004ac1",
-    "title": "Red Hat Issues nss Security and Bug Fix Update",
-    "summary": "Red Hat released a security update for the nss library, fixing vulnerabilities that could allow exploitation via malformed input. The patch corrects memory handling and input validation flaws that could lead to remote code execution or privilege escalation, with no public exploit reported. Red Hat advises applying the update via yum or dnf immediately and verifying the nss version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121553",
-    "publishedAt": "2026-12-22T17:09:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-nss-security-and-bug-fix-update",
-      "article-84004ac1",
-      "84004ac1",
-      "red-hat-issues-nss-security-and-bug-fix-update-2efd24"
-    ]
-  },
-  {
-    "slug": "imagemagick-update-released-for-rhel7-els-d95ad0b5",
-    "title": "ImageMagick Update Released for RHEL7 ELS",
-    "summary": "An ImageMagick flaw affecting Red Hat Enterprise Linux 7 ELS has triggered an urgent security update. Red Hat rates the issue as Important, documents a CVSS base score in the advisory, but no public CVE is listed. Administrators should apply the patch immediately and review the advisory’s links for the latest ImageMagick update.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121584",
-    "publishedAt": "2026-12-22T17:06:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "imagemagick-update-released-for-rhel7-els",
-      "article-d95ad0b5",
-      "d95ad0b5",
-      "imagemagick-update-released-for-rhel7-els-2efd24"
     ]
   }
 ];
