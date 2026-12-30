@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "phishers-favor-free-services-provided-by-google-an-108ead0e",
+    "title": "Phishers favor free services provided by Google and Cloudflare",
+    "summary": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+    "publishedAt": "2026-12-30T06:00:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishers-favor-free-services-provided-by-google-an",
+      "article-108ead0e",
+      "108ead0e",
+      "phishers-favor-free-services-provided-by-google-an-59a5f9",
+      "phishers-favor-free-services-provided-by-google-and-cloudfla"
+    ]
+  },
+  {
     "slug": "top-open-source-cybersecurity-tools-december-2026-705c6740",
     "title": "Top Open-Source Cybersecurity Tools December 2026",
     "summary": "A curated list of open-source cybersecurity tools for December 2026 showcases solutions that strengthen security postures across varied environments. Issuerd, a Rust-based OpenID-certified alternative to Keycloak, passed the OpenID Foundation’s tests, delivering a single-program, Java-free identity server. Teams can adopt these vetted tools, including Issuerd, to replace legacy identity platforms and enhance authentication workflows without Java dependencies.",
@@ -184,9 +203,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac",
-    "title": "SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654",
-    "summary": "An unauthenticated REST API bypass (CVE-2026-152654) was exploited on SonicWall SMA1000 12.4.x devices. The flaw permits attackers to access API endpoints without credentials, exposing configuration data and enabling further exploitation; no confirmed remote code execution has been reported. CISA urges users to upgrade to patch 12.4.3-03670 by 31 December; until then, restrict API access and monitor for anomalous activity.",
+    "slug": "sonicwall-sma1000-authentication-bypass-cve-2026-1-500e8259",
+    "title": "SonicWall SMA1000 Authentication Bypass CVE-2026-152654 Actively Exploited",
+    "summary": "Attackers are exploiting CVE-2026-152654, an unauthenticated REST API authentication bypass in SonicWall Secure Mobile Access 1000 Series appliances. The flaw lets remote users access API endpoints without credentials, exposing configuration data and enabling further compromise, though no confirmed remote code execution is reported. CISA urges upgrading to patch 12.4.3-03670 by 31 December and restricting API access until remediation.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "WakeWill",
@@ -195,13 +214,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-152654"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/"
+      }
+    ],
     "aliases": [
-      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1",
-      "article-5f447cac",
-      "5f447cac",
-      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-51bafa",
-      "sonicwall-sma1000-exploited-auth-bypass-cve-2026-152654"
+      "sonicwall-sma1000-authentication-bypass-cve-2026-1",
+      "article-500e8259",
+      "500e8259",
+      "sonicwall-sma1000-authentication-bypass-cve-2026-1-51bafa",
+      "sonicwall-sma1000-authentication-bypass-cve-2026-152654-acti"
     ]
   },
   {
@@ -9718,24 +9742,6 @@ export const news: NewsBrief[] = [
       "article-40f36ff9",
       "40f36ff9",
       "red-hat-updates-libtalloc-for-enterprise-linux-9-8-2efd21"
-    ]
-  },
-  {
-    "slug": "au10tix-breach-exposes-coinbase-id-data-62699d0a",
-    "title": "AU10TIX Breach Exposes Coinbase ID Data",
-    "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers. The incident compromised personal identification information, including government IDs and biometric data, potentially enabling identity fraud against millions of users. Coinbase and AU10TIX have notified affected customers and are investigating; users should monitor accounts and consider credit monitoring services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
-    "publishedAt": "2026-12-22T13:57:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "au10tix-breach-exposes-coinbase-id-data",
-      "article-62699d0a",
-      "62699d0a",
-      "au10tix-breach-exposes-coinbase-id-data-7ed61b"
     ]
   }
 ];

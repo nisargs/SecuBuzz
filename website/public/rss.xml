@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:44:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:43:47 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Phishers favor free services provided by Google and Cloudflare</title>
+      <link>https://secubuzz.com/news/phishers-favor-free-services-provided-by-google-an-108ead0e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishers-favor-free-services-provided-by-google-an-108ead0e</guid>
+      <description><![CDATA[PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.]]></description>
+      <pubDate>Wed, 30 Dec 2026 06:00:33 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Top Open-Source Cybersecurity Tools December 2026</title>
       <link>https://secubuzz.com/news/top-open-source-cybersecurity-tools-december-2026-705c6740</link>
@@ -89,10 +98,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>SonicWall SMA1000 Exploited Auth Bypass CVE-2026-152654</title>
-      <link>https://secubuzz.com/news/sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma1000-exploited-auth-bypass-cve-2026-1-5f447cac</guid>
-      <description><![CDATA[An unauthenticated REST API bypass (CVE-2026-152654) was exploited on SonicWall SMA1000 12.4.x devices. The flaw permits attackers to access API endpoints without credentials, exposing configuration data and enabling further exploitation; no confirmed remote code execution has been reported. CISA urges users to upgrade to patch 12.4.3-03670 by 31 December; until then, restrict API access and monitor for anomalous activity.]]></description>
+      <title>SonicWall SMA1000 Authentication Bypass CVE-2026-152654 Actively Exploited</title>
+      <link>https://secubuzz.com/news/sonicwall-sma1000-authentication-bypass-cve-2026-1-500e8259</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma1000-authentication-bypass-cve-2026-1-500e8259</guid>
+      <description><![CDATA[Attackers are exploiting CVE-2026-152654, an unauthenticated REST API authentication bypass in SonicWall Secure Mobile Access 1000 Series appliances. The flaw lets remote users access API endpoints without credentials, exposing configuration data and enabling further compromise, though no confirmed remote code execution is reported. CISA urges upgrading to patch 12.4.3-03670 by 31 December and restricting API access until remediation.]]></description>
       <pubDate>Tue, 29 Dec 2026 21:05:00 GMT</pubDate>
       <source url="https://wakewill.blog/sonicwall-sma1000-cve-2026-152654-auth-bypass-kev/">WakeWill</source>
       <category>CVE</category>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 13:02:30 GMT</pubDate>
       <source url="https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/">SecurityWeek</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Investigates Ansible Galaxy Code Execution Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-investigates-ansible-galaxy-code-execution-c6fb1d19</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-investigates-ansible-galaxy-code-execution-c6fb1d19</guid>
-      <description><![CDATA[A zero-day flaw in Red Hat Ansible Galaxy imports let attackers run arbitrary code during collection import. The flaw exploits improper metadata validation, injecting code that logs API, GitHub, and admin credentials to public logs. Red Hat released a patch for affected Ansible Galaxy collections and recommends updating to the latest version or applying the vendor-supplied fix.]]></description>
-      <pubDate>Tue, 29 Dec 2026 13:00:19 GMT</pubDate>
-      <source url="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">SecurityWeek</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
