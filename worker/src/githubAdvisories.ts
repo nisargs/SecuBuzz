@@ -1,5 +1,275 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-162103",
+    "cveID": "CVE-2026-162103",
+    "slug": "cve-2026-162103",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-116",
+    "ransomware": false,
+    "description": "HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example <% or \\x3c% as <%. If the output then goes through a template engine, untrusted text that was correctly escaped runs as template code. You’re only affected if all of the following apply: 1.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162103"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-162104",
+    "cveID": "CVE-2026-162104",
+    "slug": "cve-2026-162104",
+    "vendor": "npm",
+    "product": "html-minifier",
+    "name": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "With minifyJS: true, a string escape such as \\u0026 in an inline event handler is written back as a plain &. The browser then reads the text after it as a character reference. \\u0026#34; becomes &#34;, which is a double quote, and it ends the JavaScript string. Markup that was harmless before minification then runs script.",
+    "requiredAction": "Upgrade html-minifier to version 5.6.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162104"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159085",
+    "cveID": "CVE-2026-159085",
+    "slug": "cve-2026-159085",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: pem.decode() reads a different PEM message than other parsers",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "For some PEM strings with more than one message or body, pem.decode() skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the same PEM string to another parser can use one that was not checked. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159085"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-159083",
+    "cveID": "CVE-2026-159083",
+    "slug": "cve-2026-159083",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Denial of service via many signature checks in certificate chain verification",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "pki.verifyCertificateChain() didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with long directory names could also take that long. Fixed in node-forge 1.5.0.",
+    "requiredAction": "Upgrade node-forge to version 1.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159083"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161285",
+    "cveID": "CVE-2026-161285",
+    "slug": "cve-2026-161285",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "node-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although the parsed data differs from what was authenticated. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161285"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161283",
+    "cveID": "CVE-2026-161283",
+    "slug": "cve-2026-161283",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: TLS client certificate requirement bypass via session resumption",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "A forge.tls server with verifyClient set to true resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w9q8-q27m-pgqx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161283"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161284",
+    "cveID": "CVE-2026-161284",
+    "slug": "cve-2026-161284",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "A forge.tls client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161284"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161286",
+    "cveID": "CVE-2026-161286",
+    "slug": "cve-2026-161286",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "When a forge.tls connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to process() before its tlsDataReady handler returns, a server with an untrusted certificate can ignore the alert, complete the handshake, and exchange application data. Fixed in node-forge 1.4.6.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161286"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161287",
+    "cveID": "CVE-2026-161287",
+    "slug": "cve-2026-161287",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: Denial of service via long host names in X.509 name constraint checks",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "In node-forge 1.4.5, pki.verifyCertificateChain() can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fixed in node-forge 1.4.6. Earlier versions are not affected.",
+    "requiredAction": "Upgrade node-forge to version 1.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-161966",
+    "cveID": "CVE-2026-161966",
+    "slug": "cve-2026-161966",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",
+    "dateAdded": "2026-12-30",
+    "dueDate": "",
+    "cvss": 2.5,
+    "severity": "Low",
+    "cwe": "CWE-59",
+    "ransomware": false,
+    "description": "Since 8.2.0, extract() and extractSync() make each file with an open that has O_EXCL, and call lstat only when that open fails with EEXIST. On Windows this open follows a symbolic link whose target does not exist. The target is created, the content is written there, and the link stays. No warning is given. 8.1.12 removes the link and writes a regular file at the path of the entry.",
+    "requiredAction": "Upgrade tar to version 8.2.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h4px-73qx-fmc4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161966"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-162106",
     "cveID": "CVE-2026-162106",
     "slug": "cve-2026-162106",
@@ -1047,276 +1317,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162097"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162099",
-    "cveID": "CVE-2026-162099",
-    "slug": "cve-2026-162099",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "node-tar aborts only when a GNU long-name/long-link entry follows a PAX header (the direction fixed in commit e14c074). The symmetric order — a GNU L/K entry then a PAX x header for the same entry — is not guarded. node-tar prefers the PAX value (agreeing with GNU tar), but Python tarfile (3.13/3.14) prefers the GNU-long value, producing a clean entry-name and symlink-linkpath differential.",
-    "requiredAction": "Upgrade tar to version 8.0.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-844h-fxvq-x544"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162099"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162100",
-    "cveID": "CVE-2026-162100",
-    "slug": "cve-2026-162100",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "When a ustar header declares typeflag 0 (regular file) but has a name ending in /, node-tar reclassifies it to a Directory and then force-zeros its size, discarding the non-zero native ustar size field. The parser then interprets the bytes the header declared as its body as the NEXT header blocks, surfacing entries that both GNU tar and Python tarfile hide.",
-    "requiredAction": "Upgrade tar to version 8.0.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p4w4-63wp-74wq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162100"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162101",
-    "cveID": "CVE-2026-162101",
-    "slug": "cve-2026-162101",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "When a PAX extended header (x) is larger than maxMetaEntrySize (1 MiB by default), node-tar silently ignores it and continues. If that header carried a size record for the next entry, node-tar uses the ustar size field instead, so it frames the archive differently from GNU tar and Python tarfile.",
-    "requiredAction": "Upgrade tar to version 8.0.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162101"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162102",
-    "cveID": "CVE-2026-162102",
-    "slug": "cve-2026-162102",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "The README says that the parser reads archives in the same way as GNU tar and bsdtar, \"Thus an archive cannot show different entries to this package than to GNU tar or bsdtar\" (README.md, \"What extract() does\"). There is one exception in the code. When the parser refuses a header as TAR_ENTRY_INVALID (\"linkpath forbidden\" or \"linkpath required\"), it moves on by one 512-byte block.",
-    "requiredAction": "Upgrade tar to version 8.0.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162102"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2021-32790",
-    "cveID": "CVE-2021-32790",
-    "slug": "cve-2021-32790",
-    "vendor": "Composer",
-    "product": "woocommerce/woocommerce",
-    "name": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "This vulnerability impacts all WooCommerce sites running 3.3.0 or later of the WooCommerce plugin. Malicious actors (already) having admin access, or API keys to the WooCommerce site can exploit vulnerable endpoints of /wp-json/wc/v3/webhooks, /wp-json/wc/v2/webhooks and other webhook listing API.",
-    "requiredAction": "Upgrade woocommerce/woocommerce to version 3.3.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32790"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-9147",
-    "cveID": "CVE-2026-9147",
-    "slug": "cve-2026-9147",
-    "vendor": "Pip",
-    "product": "uproot",
-    "name": "Uproot: Code Injection via TStreamerInfo Metadata",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as repr() / !r. An attacker who can provide a crafted ROOT file can place Python expression-breaking content into streamer metadata, such as a crafted element name.",
-    "requiredAction": "Upgrade uproot to version 5.7.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6946-mq52-g438"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9147"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-161964",
-    "cveID": "CVE-2026-161964",
-    "slug": "cve-2026-161964",
-    "vendor": "Composer",
-    "product": "librenms/librenms",
-    "name": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 4.4,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "The device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA tag and owner values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any LibreNMS user (including admins) who opens that device's SLAs tab.",
-    "requiredAction": "Upgrade librenms/librenms to version 26.11.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161964"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162048",
-    "cveID": "CVE-2026-162048",
-    "slug": "cve-2026-162048",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "In codecStream, the zlib 'data' handler pushes into the output ReadableStream controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the error path closes the output and destroys the zlib stream, but zlib can still emit one more 'data' event.",
-    "requiredAction": "Upgrade tar to version 8.1.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162048"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162021",
-    "cveID": "CVE-2026-162021",
-    "slug": "cve-2026-162021",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 2,
-    "severity": "Low",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "The parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python tarfile. This package reads the digits and then the type byte after the field. If the type is a digit, such as 0 for a file, the value is 8 times too large, and the header fails with a checksum failure warning.",
-    "requiredAction": "Upgrade tar to version 8.1.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162021"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-162093",
-    "cveID": "CVE-2026-162093",
-    "slug": "cve-2026-162093",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
-    "dateAdded": "2026-12-29",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "node-tar re-encodes tar entry headers without any bound on path length or depth. Header.encode() unconditionally calls splitPrefix(), whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length.",
-    "requiredAction": "Upgrade tar to version 8.1.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162093"
       }
     ],
     "source": "GITHUB"

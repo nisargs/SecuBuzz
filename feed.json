@@ -347,6 +347,38 @@
     "isFallback": true
   },
   {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+    "title": "Windows ReFS Elevation Vulnerability CVE-2026-69617",
+    "headline": "Windows ReFS Elevation Vulnerability CVE-2026-69617",
+    "summary": "Microsoft MSRC acknowledged a Windows ReFS elevation of privilege flaw, CVE-2026-69617. The flaw permits local users to gain higher privileges on ReFS systems, though no exploit is publicly available. Microsoft issued an informational update; no patch is required, but users should watch for future releases in the near term immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "ingestedAt": "2026-12-30T01:43:16.040Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+    "title": "Windows MIDI Service Elevation Vulnerability CVE-2026-69720",
+    "headline": "Windows MIDI Service Elevation Vulnerability CVE-2026-69720",
+    "summary": "Microsoft MSRC acknowledged a Windows MIDI Service elevation of privilege flaw, CVE-2026-69720. The flaw allows local users to gain higher privileges on systems running the MIDI Service, with no public exploit disclosed. Microsoft issued an informational update; no patch is required, but users should monitor for future releases in the near term immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-29T16:00:00.000Z",
+    "ingestedAt": "2026-12-30T01:43:16.041Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+    "additionalSources": []
+  },
+  {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
     "title": "Windows DWM Core Library Exposes Information via CVE-2026-62703",
@@ -8277,38 +8309,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-    "sourceUrl": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-    "title": "Australia Attributes Cyberattacks to Criminal Groups",
-    "headline": "Australia Attributes Cyberattacks to Criminal Groups",
-    "summary": "Australia reported that a wave of cyberattacks, including a disruption at Woolworths, was carried out by criminal groups rather than state actors. The attacks caused Woolworths to suspend online shopping and grocery deliveries, highlighting the operational impact of non-state criminal activity. Australian authorities advise businesses to strengthen security controls and monitor for similar intrusion patterns.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-22T13:33:46.000Z",
-    "ingestedAt": "2026-12-22T13:43:18.641Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121513",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121513",
-    "title": "Red Hat Issues Security Patch for Apache Camel 4.22",
-    "headline": "Red Hat Issues Security Patch for Apache Camel 4.22",
-    "summary": "Red Hat released a security update for its build of Apache Camel 4.22, bundled with Quarkus 3.40, addressing multiple critical issues. The update, identified as RHBQ 3.40.1.SP1, resolves vulnerabilities that could allow remote code execution or privilege escalation in Camel components. Red Hat recommends applying the patch immediately and reviewing Camel configurations to ensure no exposed endpoints remain vulnerable.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T13:26:13.000Z",
-    "ingestedAt": "2026-12-22T23:43:39.054Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121513",
     "additionalSources": []
   }
 ]
