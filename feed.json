@@ -16,6 +16,38 @@
     "additionalSources": []
   },
   {
+    "id": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "title": "GitHub Highlights Top 2026 Agent and Automation Posts",
+    "headline": "GitHub Highlights Top 2026 Agent and Automation Posts",
+    "summary": "GitHub Blog curates its most-read posts of 2026, focusing on coding agents, automation, and Git workflows. The highlighted articles cover agent-based code generation, CI/CD automation, and Git integration techniques that streamline development. Readers can use these insights to adopt agent workflows, automate repetitive tasks, and improve Git-based collaboration across teams.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "publishedAt": "2026-12-30T16:00:00.000Z",
+    "ingestedAt": "2026-12-30T17:43:14.762Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+    "title": "Ubiquiti Advises Patching Multiple Product Vulnerabilities",
+    "headline": "Ubiquiti Advises Patching Multiple Product Vulnerabilities",
+    "summary": "Ubiquiti advisory AV26-1309 lists vulnerabilities in Cloud Gateways, Cloud Keys, Dream Machines, Dream Routers, Dream Wall, Enterprise Firewalls, NAS, NVR, Express 7, and UniFi OS Server. The flaws enable remote code execution or privilege escalation via unvalidated inputs, and have been actively exploited. Ubiquiti recommends applying the latest firmware updates, verifying installations, and monitoring for anomalous activity.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "publishedAt": "2026-12-30T15:57:08.000Z",
+    "ingestedAt": "2026-12-30T17:43:14.761Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
     "title": "Fake IT Support Hackers Exfiltrate 44GB via SynkLoader",
@@ -2316,7 +2348,7 @@
     "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-movable-type-sonicwall-sma-rocket-te",
     "title": "Movable Type CMS Vulnerability CVE-2026-139968 Exploited, Added to CISA KEV",
     "headline": "Movable Type CMS Vulnerability CVE-2026-139968 Exploited, Added to CISA KEV",
-    "summary": "A critical code injection flaw, CVE-2026-139968, in Movable Type CMS was exploited by attackers, allowing arbitrary Perl code execution without authentication. The flaw permits attackers to run shell commands via crafted 'file' input, enabling full system compromise and data exfiltration. Administrators should immediately upgrade to the latest patches (9.3.3, 9.0.13, 8.8.9, or Premium 2.21) and verify system integrity to prevent tampering.",
+    "summary": "A critical code injection flaw, CVE-2026-139968, in Movable Type CMS was actively exploited, allowing attackers to execute arbitrary Perl code without authentication. The vulnerability permits shell command execution via crafted 'file' input, enabling full system compromise, data exfiltration, and persistent tampering. Administrators should immediately apply the latest patches (9.3.3, 9.0.13, 8.8.9, or Premium 2.21), verify system integrity, and monitor for exploitation attempts.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "CyberNews AI",
@@ -2329,6 +2361,10 @@
       {
         "source": "WakeWill",
         "sourceUrl": "https://wakewill.blog/movable-type-cve-2026-139968-perl-code-injection-kev/"
+      },
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
       }
     ],
     "cves": [
@@ -8323,38 +8359,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-    "sourceUrl": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-    "title": "Yazio Breach Exposes 26.5M Users' Personal Data",
-    "headline": "Yazio Breach Exposes 26.5M Users' Personal Data",
-    "summary": "A data breach at Yazio exposed personal information for about 26.5 million users, including names, emails, body measurements, and subscription records. Passwords, full credit card numbers, and bank account numbers were not affected, but the unauthorized access began on November 15, 2026. Yazio discovered the breach, notified users, and is working to secure its systems and prevent future incidents.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-22T16:00:29.000Z",
-    "ingestedAt": "2026-12-22T20:43:22.671Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-    "title": "Chrome CVE-2026-155257: Scroll Authorization Flaw",
-    "headline": "Chrome CVE-2026-155257: Scroll Authorization Flaw",
-    "summary": "Chrome CVE-2026-155257 exposes an incorrect authorization check in the scroll component of Google Chrome. The flaw allows privileged actions to be performed without proper authentication, but no public exploit or CVSS score is disclosed, limiting its immediate risk. Microsoft Edge, built on Chromium, incorporates the same fix; users should update to the latest browser version to mitigate the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "ingestedAt": "2026-12-23T07:43:14.161Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
     "additionalSources": []
   }
 ]

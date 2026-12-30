@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:43:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:45:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Princess Cruises Phishing Uses Real Booking Data</title>
@@ -15,6 +15,24 @@
       <pubDate>Wed, 30 Dec 2026 16:31:42 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>GitHub Highlights Top 2026 Agent and Automation Posts</title>
+      <link>https://secubuzz.com/news/github-highlights-top-2026-agent-and-automation-po-4e4b5d49</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-highlights-top-2026-agent-and-automation-po-4e4b5d49</guid>
+      <description><![CDATA[GitHub Blog curates its most-read posts of 2026, focusing on coding agents, automation, and Git workflows. The highlighted articles cover agent-based code generation, CI/CD automation, and Git integration techniques that streamline development. Readers can use these insights to adopt agent workflows, automate repetitive tasks, and improve Git-based collaboration across teams.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Ubiquiti Advises Patching Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubiquiti-advises-patching-multiple-product-vulnera-bb795a11</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-advises-patching-multiple-product-vulnera-bb795a11</guid>
+      <description><![CDATA[Ubiquiti advisory AV26-1309 lists vulnerabilities in Cloud Gateways, Cloud Keys, Dream Machines, Dream Routers, Dream Wall, Enterprise Firewalls, NAS, NVR, Express 7, and UniFi OS Server. The flaws enable remote code execution or privilege escalation via unvalidated inputs, and have been actively exploited. Ubiquiti recommends applying the latest firmware updates, verifying installations, and monitoring for anomalous activity.]]></description>
+      <pubDate>Wed, 30 Dec 2026 15:57:08 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Fake IT Support Hackers Exfiltrate 44GB via SynkLoader</title>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 01:20:00 GMT</pubDate>
       <source url="https://wakewill.blog/glpi-genericobject-cve-2026-52728-php-injection-kev/">WakeWill</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Nu Html Checker Vulnerability Enabling Command Execution Exploited</title>
-      <link>https://secubuzz.com/news/nu-html-checker-vulnerability-enabling-command-exe-0078a19a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nu-html-checker-vulnerability-enabling-command-exe-0078a19a</guid>
-      <description><![CDATA[An attacker exploited CVE-2026-161211 in Nu Html Checker (vnu), using untrusted XML schemas to execute arbitrary commands on the service. The flaw allows remote code execution without authentication, CVSS 9.8, and has a publicly available proof-of-concept. CISA recommends applying the 26.12.22 update immediately to mitigate; earlier versions remain vulnerable today.]]></description>
-      <pubDate>Wed, 30 Dec 2026 01:10:00 GMT</pubDate>
-      <source url="https://wakewill.blog/nu-html-checker-cve-2026-161211-schema-rce-kev/">WakeWill</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>KrebsOnSecurity Celebrates 17th Anniversary</title>
-      <link>https://secubuzz.com/news/krebsonsecurity-celebrates-17th-anniversary-cbf31513</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/krebsonsecurity-celebrates-17th-anniversary-cbf31513</guid>
-      <description><![CDATA[KrebsOnSecurity.com marks its 17th anniversary, noting a record audience today despite publishing fewer stories. The blog attributes its sustained readership to consistent coverage of core security topics amid industry turbulence. No security incident is reported; the post serves as a milestone reflection for the community, highlighting resilience and continued relevance.]]></description>
-      <pubDate>Tue, 29 Dec 2026 23:17:21 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Krebs on Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
