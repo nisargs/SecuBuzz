@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "title": "Princess Cruises Phishing Uses Real Booking Data",
+    "headline": "Princess Cruises Phishing Uses Real Booking Data",
+    "summary": "Princess Cruises customers face a phishing campaign that uses authentic reservation data and company email addresses to trick recipients into revealing credit card details. The attack exploits social engineering by mimicking legitimate booking communications, potentially compromising payment credentials if users comply. Teams should advise travelers to verify sender domains, enable MFA, and report suspicious messages to the fraud desk.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-30T16:31:42.000Z",
+    "ingestedAt": "2026-12-30T16:43:11.305Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
     "title": "Fake IT Support Hackers Exfiltrate 44GB via SynkLoader",
@@ -8339,22 +8355,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-    "additionalSources": []
-  },
-  {
-    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
-    "title": "Chrome CVE-2026-155256: Animation UI Misrepresentation",
-    "headline": "Chrome CVE-2026-155256: Animation UI Misrepresentation",
-    "summary": "Chrome CVE-2026-155256 reveals a UI misrepresentation flaw in the animation subsystem of Google Chrome. The vulnerability causes visual inconsistencies that could mislead users, but it does not provide a direct attack vector or exploit, and no CVSS score is provided. Microsoft Edge inherits the same fix; updating to the latest Chromium-based release resolves the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "ingestedAt": "2026-12-23T07:43:14.161Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
     "additionalSources": []
   }
 ]
