@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:43:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:44:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Linux ConfusedTCP Flaw Enables Remote Server Crashes</title>

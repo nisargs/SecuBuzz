@@ -1361,22 +1361,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "laravel-livewire-patches-critical-flaw-that-could-639945fa",
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.",
+    "slug": "laravel-livewire-patches-critical-unauthenticated-e6e13ee0",
+    "title": "Laravel Livewire Patches Critical Unauthenticated RCE Vulnerability",
+    "summary": "Livewire maintainers patched a critical remote code execution flaw in the Laravel full-stack framework, tracked as GHSA-cj62-77f8-5j8p. The vulnerability affects Livewire 4.3.2 through 4.4.13 and is exploitable without authentication when attackers can reach a component using built-in pagination. Administrators should upgrade to a patched release immediately to prevent PHP code execution.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
     "publishedAt": "2026-12-29T12:31:15.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/laravel-livewire-vulnerability/"
+      }
+    ],
     "aliases": [
-      "laravel-livewire-patches-critical-flaw-that-could",
-      "article-639945fa",
-      "639945fa",
-      "laravel-livewire-patches-critical-flaw-that-could-4d383b",
-      "laravel-livewire-patches-critical-flaw-that-could-let-unauth"
+      "laravel-livewire-patches-critical-unauthenticated",
+      "article-e6e13ee0",
+      "e6e13ee0",
+      "laravel-livewire-patches-critical-unauthenticated-4d383b",
+      "laravel-livewire-patches-critical-unauthenticated-rce-vulner"
     ]
   },
   {
