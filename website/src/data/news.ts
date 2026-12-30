@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "singapore-hiv-provider-receives-ransom-demand-afte-aa24279a",
+    "title": "Singapore HIV Provider Receives Ransom Demand After Claimed Breach",
+    "summary": "A Singapore nonprofit providing HIV prevention and treatment received a ransom demand from a hacker claiming to have breached its testing registration system. The incident is the latest in a string of cyber incidents affecting the country, with the claimed intrusion targeting sensitive testing registration data. Security teams should verify the claim and assess exposure of the affected system.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "publishedAt": "2026-12-30T18:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "singapore-hiv-provider-receives-ransom-demand-afte",
+      "article-aa24279a",
+      "aa24279a",
+      "singapore-hiv-provider-receives-ransom-demand-afte-b26c94",
+      "singapore-hiv-provider-receives-ransom-demand-after-claimed-"
+    ]
+  },
+  {
     "slug": "princess-cruises-phishing-uses-real-booking-data-109f1cc2",
     "title": "Princess Cruises Phishing Uses Real Booking Data",
     "summary": "Princess Cruises customers face a phishing campaign that uses authentic reservation data and company email addresses to trick recipients into revealing credit card details. The attack exploits social engineering by mimicking legitimate booking communications, potentially compromising payment credentials if users comply. Teams should advise travelers to verify sender domains, enable MFA, and report suspicious messages to the fraud desk.",
@@ -456,23 +475,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473",
-    "title": "Ubiquiti UniFi OS Login Bypass Exposes Devices",
-    "summary": "Ubiquiti UniFi OS has a critical login bypass flaw, CVE-2026-162357, that lets attackers access devices like Dream Machines. The flaw arises from missing authentication checks in the web interface, permitting credential bypass and full admin control. Ubiquiti issued updates for ten UniFi OS vulnerabilities, including the login bypass, and urges installing the latest firmware to mitigate risk.",
+    "slug": "ubiquiti-unifi-os-vulnerabilities-expose-devices-t-455d93bf",
+    "title": "Ubiquiti UniFi OS Vulnerabilities Expose Devices to Login Bypass and Privilege Escalation",
+    "summary": "Ubiquiti's UniFi OS, the management platform for networking devices, was found to contain ten critical vulnerabilities. The flaws, including a login bypass (CVE-2026-162357) and privilege escalation, allow attackers to gain full administrative control and exfiltrate sensitive data. Ubiquiti has released firmware updates for all affected devices and urges administrators to apply the patches immediately to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
     "publishedAt": "2026-12-30T11:03:59.000Z",
     "cves": [
       "CVE-2026-162357"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Arctic Wolf",
+        "sourceUrl": "https://arcticwolf.com/resources/blog/multiple-critical-and-high-severity-vulnerabilities-in-ubiquiti-unifi-os/"
+      }
+    ],
     "aliases": [
-      "ubiquiti-unifi-os-login-bypass-exposes-devices",
-      "article-8e2e4473",
-      "8e2e4473",
-      "ubiquiti-unifi-os-login-bypass-exposes-devices-5ebcfb"
+      "ubiquiti-unifi-os-vulnerabilities-expose-devices-t",
+      "article-455d93bf",
+      "455d93bf",
+      "ubiquiti-unifi-os-vulnerabilities-expose-devices-t-5ebcfb",
+      "ubiquiti-unifi-os-vulnerabilities-expose-devices-to-login-by"
     ]
   },
   {
@@ -5488,11 +5513,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "hidden-backdoor-in-anacron-cve-2026-159651-grants-0ad97710",
-    "title": "Hidden Backdoor in Anacron (CVE-2026-159651) Grants Root on Debian, Ubuntu, Kali",
-    "summary": "Debian, Ubuntu, and Kali's anacron utility (versions 2.3-46 through 2.3-53) contained a hidden backdoor tracked as CVE-2026-159651. The flaw abuses the job-script hash verification routine, letting local attackers execute arbitrary code and gain full root privileges for persistence. Administrators should upgrade to anacron 2.3-54 or later immediately and verify package integrity.",
+    "slug": "cve-2026-159651-anacron-backdoor-grants-root-on-de-edf63528",
+    "title": "CVE-2026-159651: Anacron Backdoor Grants Root on Debian, Ubuntu, Kali",
+    "summary": "CVE-2026-159651, a high-severity backdoor in the anacron job scheduler, allows local attackers on Debian, Ubuntu, and Kali to gain root privileges. The flaw abuses the job-script hash verification routine, enabling arbitrary code execution and persistence on affected systems. Administrators should immediately upgrade to anacron 2.3-54 or later and verify package integrity to mitigate the vulnerability.",
     "category": "CVE",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "Ubuntu Security Notices",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
     "publishedAt": "2026-12-25T10:15:48.000Z",
@@ -5511,14 +5536,18 @@ export const news: NewsBrief[] = [
       {
         "source": "WakeWill",
         "sourceUrl": "https://wakewill.blog/anacron-backdoor-debian-ubuntu-cve-2026-159651/"
+      },
+      {
+        "source": "Arctic Wolf",
+        "sourceUrl": "https://arcticwolf.com/resources/blog/cve-2026-159651/"
       }
     ],
     "aliases": [
-      "hidden-backdoor-in-anacron-cve-2026-159651-grants",
-      "article-0ad97710",
-      "0ad97710",
-      "hidden-backdoor-in-anacron-cve-2026-159651-grants-7e09e8",
-      "hidden-backdoor-in-anacron-cve-2026-159651-grants-root-on-de"
+      "cve-2026-159651-anacron-backdoor-grants-root-on-de",
+      "article-edf63528",
+      "edf63528",
+      "cve-2026-159651-anacron-backdoor-grants-root-on-de-7e09e8",
+      "cve-2026-159651-anacron-backdoor-grants-root-on-debian-ubunt"
     ]
   },
   {
@@ -9744,24 +9773,6 @@ export const news: NewsBrief[] = [
       "article-3af5dec4",
       "3af5dec4",
       "red-hat-nss-security-bug-fix-rhsa-2026-121541-2efd24"
-    ]
-  },
-  {
-    "slug": "uk-pm-urges-faster-ai-cyber-defense-response-45fc1fe2",
-    "title": "UK PM Urges Faster AI Cyber Defense Response",
-    "summary": "Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-    "publishedAt": "2026-12-22T16:20:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-pm-urges-faster-ai-cyber-defense-response",
-      "article-45fc1fe2",
-      "45fc1fe2",
-      "uk-pm-urges-faster-ai-cyber-defense-response-269370"
     ]
   }
 ];

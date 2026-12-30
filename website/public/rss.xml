@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:46:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:45:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Singapore HIV Provider Receives Ransom Demand After Claimed Breach</title>
+      <link>https://secubuzz.com/news/singapore-hiv-provider-receives-ransom-demand-afte-aa24279a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/singapore-hiv-provider-receives-ransom-demand-afte-aa24279a</guid>
+      <description><![CDATA[A Singapore nonprofit providing HIV prevention and treatment received a ransom demand from a hacker claiming to have breached its testing registration system. The incident is the latest in a string of cyber incidents affecting the country, with the claimed intrusion targeting sensitive testing registration data. Security teams should verify the claim and assess exposure of the affected system.]]></description>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
+      <source url="https://therecord.media/singapore-cyberattacks-hiv-ai">The Record</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Princess Cruises Phishing Uses Real Booking Data</title>
       <link>https://secubuzz.com/news/princess-cruises-phishing-uses-real-booking-data-109f1cc2</link>
@@ -215,10 +224,10 @@
       <category>CVE</category>
     </item>
     <item>
-      <title>Ubiquiti UniFi OS Login Bypass Exposes Devices</title>
-      <link>https://secubuzz.com/news/ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473</guid>
-      <description><![CDATA[Ubiquiti UniFi OS has a critical login bypass flaw, CVE-2026-162357, that lets attackers access devices like Dream Machines. The flaw arises from missing authentication checks in the web interface, permitting credential bypass and full admin control. Ubiquiti issued updates for ten UniFi OS vulnerabilities, including the login bypass, and urges installing the latest firmware to mitigate risk.]]></description>
+      <title>Ubiquiti UniFi OS Vulnerabilities Expose Devices to Login Bypass and Privilege Escalation</title>
+      <link>https://secubuzz.com/news/ubiquiti-unifi-os-vulnerabilities-expose-devices-t-455d93bf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-unifi-os-vulnerabilities-expose-devices-t-455d93bf</guid>
+      <description><![CDATA[Ubiquiti's UniFi OS, the management platform for networking devices, was found to contain ten critical vulnerabilities. The flaws, including a login bypass (CVE-2026-162357) and privilege escalation, allow attackers to gain full administrative control and exfiltrate sensitive data. Ubiquiti has released firmware updates for all affected devices and urges administrators to apply the patches immediately to mitigate the risk.]]></description>
       <pubDate>Wed, 30 Dec 2026 11:03:59 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/">Cyber Security News</source>
       <category>CVE</category>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac">Dark Reading</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>CISA Flags Exploited GLPI Plugin RCE Flaw</title>
-      <link>https://secubuzz.com/news/cisa-flags-exploited-glpi-plugin-rce-flaw-45a7680a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-glpi-plugin-rce-flaw-45a7680a</guid>
-      <description><![CDATA[CISA added the GLPI GenericObject plugin flaw CVE-2026-52728 to its Known Exploited Vulnerabilities catalog after exploitation in an unauthenticated remote code execution chain. Attackers can chain the plugin flaw to execute code without authentication, creating severe risk for exposed GLPI deployments. Administrators should upgrade to version 2.14.15 and audit affected systems for signs of compromise.]]></description>
-      <pubDate>Wed, 30 Dec 2026 01:20:00 GMT</pubDate>
-      <source url="https://wakewill.blog/glpi-genericobject-cve-2026-52728-php-injection-kev/">WakeWill</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

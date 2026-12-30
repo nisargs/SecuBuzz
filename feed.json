@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "sourceUrl": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "title": "Singapore HIV Provider Receives Ransom Demand After Claimed Breach",
+    "headline": "Singapore HIV Provider Receives Ransom Demand After Claimed Breach",
+    "summary": "A Singapore nonprofit providing HIV prevention and treatment received a ransom demand from a hacker claiming to have breached its testing registration system. The incident is the latest in a string of cyber incidents affecting the country, with the claimed intrusion targeting sensitive testing registration data. Security teams should verify the claim and assess exposure of the affected system.",
+    "category": "RANSOMWARE",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "publishedAt": "2026-12-30T18:30:00.000Z",
+    "ingestedAt": "2026-12-30T18:44:31.796Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
     "title": "Princess Cruises Phishing Uses Real Booking Data",
@@ -375,18 +391,23 @@
   {
     "id": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
     "sourceUrl": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
-    "title": "Ubiquiti UniFi OS Login Bypass Exposes Devices",
-    "headline": "Ubiquiti UniFi OS Login Bypass Exposes Devices",
-    "summary": "Ubiquiti UniFi OS has a critical login bypass flaw, CVE-2026-162357, that lets attackers access devices like Dream Machines. The flaw arises from missing authentication checks in the web interface, permitting credential bypass and full admin control. Ubiquiti issued updates for ten UniFi OS vulnerabilities, including the login bypass, and urges installing the latest firmware to mitigate risk.",
+    "title": "Ubiquiti UniFi OS Vulnerabilities Expose Devices to Login Bypass and Privilege Escalation",
+    "headline": "Ubiquiti UniFi OS Vulnerabilities Expose Devices to Login Bypass and Privilege Escalation",
+    "summary": "Ubiquiti's UniFi OS, the management platform for networking devices, was found to contain ten critical vulnerabilities. The flaws, including a login bypass (CVE-2026-162357) and privilege escalation, allow attackers to gain full administrative control and exfiltrate sensitive data. Ubiquiti has released firmware updates for all affected devices and urges administrators to apply the patches immediately to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-30T11:03:59.000Z",
     "ingestedAt": "2026-12-30T14:43:24.642Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Arctic Wolf",
+        "sourceUrl": "https://arcticwolf.com/resources/blog/multiple-critical-and-high-severity-vulnerabilities-in-ubiquiti-unifi-os/"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/mistral-ai-breach/",
@@ -4646,11 +4667,11 @@
   {
     "id": "https://ubuntu.com/security/notices/USN-9926-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9926-1",
-    "title": "Hidden Backdoor in Anacron (CVE-2026-159651) Grants Root on Debian, Ubuntu, Kali",
-    "headline": "Hidden Backdoor in Anacron (CVE-2026-159651) Grants Root on Debian, Ubuntu, Kali",
-    "summary": "Debian, Ubuntu, and Kali's anacron utility (versions 2.3-46 through 2.3-53) contained a hidden backdoor tracked as CVE-2026-159651. The flaw abuses the job-script hash verification routine, letting local attackers execute arbitrary code and gain full root privileges for persistence. Administrators should upgrade to anacron 2.3-54 or later immediately and verify package integrity.",
+    "title": "CVE-2026-159651: Anacron Backdoor Grants Root on Debian, Ubuntu, Kali",
+    "headline": "CVE-2026-159651: Anacron Backdoor Grants Root on Debian, Ubuntu, Kali",
+    "summary": "CVE-2026-159651, a high-severity backdoor in the anacron job scheduler, allows local attackers on Debian, Ubuntu, and Kali to gain root privileges. The flaw abuses the job-script hash verification routine, enabling arbitrary code execution and persistence on affected systems. Administrators should immediately upgrade to anacron 2.3-54 or later and verify package integrity to mitigate the vulnerability.",
     "category": "CVE",
-    "severity": "CRITICAL",
+    "severity": "HIGH",
     "source": "Ubuntu Security Notices",
     "publishedAt": "2026-12-25T10:15:48.000Z",
     "ingestedAt": "2026-12-25T12:43:10.286Z",
@@ -4669,6 +4690,10 @@
       {
         "source": "WakeWill",
         "sourceUrl": "https://wakewill.blog/anacron-backdoor-debian-ubuntu-cve-2026-159651/"
+      },
+      {
+        "source": "Arctic Wolf",
+        "sourceUrl": "https://arcticwolf.com/resources/blog/cve-2026-159651/"
       }
     ],
     "cves": [
@@ -8343,22 +8368,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:121541",
-    "additionalSources": []
-  },
-  {
-    "id": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-    "sourceUrl": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-    "title": "UK PM Urges Faster AI Cyber Defense Response",
-    "headline": "UK PM Urges Faster AI Cyber Defense Response",
-    "summary": "Prime Minister Andy Burnham urged the new Cabinet Committee on Artificial Intelligence to accelerate action against emerging AI-driven cyber threats. The remarks highlight the growing risk AI technologies pose to national cyber security, calling for proactive policy and operational measures. No specific technical flaws or patches are cited, but the statement signals a shift toward threat assessment and response frameworks.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Record",
-    "publishedAt": "2026-12-22T16:20:00.000Z",
-    "ingestedAt": "2026-12-22T16:44:09.130Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
     "additionalSources": []
   }
 ]
