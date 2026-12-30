@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apache-software-foundation-breached-via-public-syn-044299ab",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "publishedAt": "2026-12-30T02:38:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-software-foundation-breached-via-public-syn",
+      "article-044299ab",
+      "044299ab",
+      "apache-software-foundation-breached-via-public-syn-70d99c",
+      "apache-software-foundation-breached-via-public-syncope-demo-"
+    ]
+  },
+  {
     "slug": "ai-governance-fails-in-apac-due-to-localization-ga-0178b205",
     "title": "AI Governance Fails in APAC Due to Localization Gaps",
     "summary": "IQSIGHT's Sudhir Tiku explains AI governance shortcomings across Asia-Pacific. The analysis highlights that generic governance models ignore localized data sovereignty, edge AI deployment constraints, and regional regulatory differences, undermining policy effectiveness. Organizations should adopt region-specific governance frameworks, integrate edge AI controls, and enforce data residency requirements to align with local compliance",
@@ -27,6 +46,27 @@ export const news: NewsBrief[] = [
       "0178b205",
       "ai-governance-fails-in-apac-due-to-localization-ga-27da87",
       "ai-governance-fails-in-apac-due-to-localization-gaps"
+    ]
+  },
+  {
+    "slug": "nu-html-checker-vulnerability-enabling-command-exe-0078a19a",
+    "title": "Nu Html Checker Vulnerability Enabling Command Execution Exploited",
+    "summary": "An attacker exploited CVE-2026-161211 in Nu Html Checker (vnu), using untrusted XML schemas to execute arbitrary commands on the service. The flaw allows remote code execution without authentication, CVSS 9.8, and has a publicly available proof-of-concept. CISA recommends applying the 26.12.22 update immediately to mitigate; earlier versions remain vulnerable today.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/nu-html-checker-cve-2026-161211-schema-rce-kev/",
+    "publishedAt": "2026-12-30T01:10:00.000Z",
+    "cves": [
+      "CVE-2026-161211"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nu-html-checker-vulnerability-enabling-command-exe",
+      "article-0078a19a",
+      "0078a19a",
+      "nu-html-checker-vulnerability-enabling-command-exe-5bf273",
+      "nu-html-checker-vulnerability-enabling-command-execution-exp"
     ]
   },
   {
@@ -9694,43 +9734,6 @@ export const news: NewsBrief[] = [
       "5ffdccf7",
       "openai-releases-gpt-6-2-cyber-for-vulnerability-di-7d1253",
       "openai-releases-gpt-6-2-cyber-for-vulnerability-discovery"
-    ]
-  },
-  {
-    "slug": "libcaca-integer-overflows-enable-dos-and-heap-disc-dd963b71",
-    "title": "libcaca Integer Overflows Enable DoS and Heap Disclosure",
-    "summary": "Ubuntu’s libcaca library has integer overflow and out-of-bounds read flaws in its .caca importer, letting attackers trigger crashes or read heap memory via crafted files. The flaws stem from unchecked size calculations during parsing, enabling denial-of-service or sensitive data leakage without authentication. Ubuntu has issued a patch; users should upgrade libcaca to the latest version to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9890-1",
-    "publishedAt": "2026-12-22T13:47:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libcaca-integer-overflows-enable-dos-and-heap-disc",
-      "article-dd963b71",
-      "dd963b71",
-      "libcaca-integer-overflows-enable-dos-and-heap-disc-7e14e8",
-      "libcaca-integer-overflows-enable-dos-and-heap-disclosure"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-libtalloc-update-for-rhel-10-0-6bc6eeab",
-    "title": "Red Hat Issues libtalloc Update for RHEL 10.0",
-    "summary": "Red Hat issued a libtalloc update for RHEL 10.0 Extended Update Support, addressing several vulnerabilities. The flaws, rated Important, have CVSS base scores around 7-8 and could enable local privilege escalation or denial of service. Red Hat has released the patch; administrators should apply it promptly to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121482",
-    "publishedAt": "2026-12-22T13:36:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-libtalloc-update-for-rhel-10-0",
-      "article-6bc6eeab",
-      "6bc6eeab",
-      "red-hat-issues-libtalloc-update-for-rhel-10-0-2efd21"
     ]
   }
 ];
