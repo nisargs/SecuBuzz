@@ -395,6 +395,34 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-eight-known-exploited-vulnerabilities-to-df63592b",
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-13403, CVE-2026-94182, CVE-2026-107101.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-13403",
+      "CVE-2026-94182",
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-149566",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-eight-known-exploited-vulnerabilities-to",
+      "article-df63592b",
+      "df63592b",
+      "cisa-adds-eight-known-exploited-vulnerabilities-to-54609c",
+      "cisa-adds-eight-known-exploited-vulnerabilities-to-catalog"
+    ]
+  },
+  {
     "slug": "rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a",
     "title": "RPG Stealer Masquerades as Chrome Update to Steal Data",
     "summary": "A new macOS information stealer, RPG Stealer, masquerades as a Google Chrome updater to infiltrate Macs. The malware harvests browser passwords, cryptocurrency wallet data, and credentials for AI coding tools, exploiting legitimate update mechanisms to evade detection. Users should verify update sources, install the latest macOS security patches, and employ endpoint protection to detect and block RPG Stealer.",
@@ -9755,24 +9783,6 @@ export const news: NewsBrief[] = [
       "c77d9738",
       "samba-vulnerability-cve-2026-125632-affects-versio-3fdfb9",
       "samba-vulnerability-cve-2026-125632-affects-versions-4-25-4"
-    ]
-  },
-  {
-    "slug": "red-hat-nss-security-bug-fix-rhsa-2026-121541-3af5dec4",
-    "title": "Red Hat NSS Security Bug Fix (RHSA-2026:121541)",
-    "summary": "Red Hat issued RHSA-2026:121541, fixing a flaw in the NSS library that could enable memory corruption or privilege escalation via malformed certificates. The flaw stems from improper validation of certificate fields; no public exploit is known, but local attackers could potentially exploit it. Red Hat advises installing the updated NSS package from the latest RHSA release to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121541",
-    "publishedAt": "2026-12-22T16:26:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nss-security-bug-fix-rhsa-2026-121541",
-      "article-3af5dec4",
-      "3af5dec4",
-      "red-hat-nss-security-bug-fix-rhsa-2026-121541-2efd24"
     ]
   }
 ];

@@ -325,6 +325,32 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "CISA",
+    "publishedAt": "2026-12-30T12:00:00.000Z",
+    "ingestedAt": "2026-12-30T19:44:48.682Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-13403",
+      "CVE-2026-94182",
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-149566",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "sourceUrl": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "title": "RPG Stealer Masquerades as Chrome Update to Steal Data",
@@ -8352,22 +8378,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121541",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121541",
-    "title": "Red Hat NSS Security Bug Fix (RHSA-2026:121541)",
-    "headline": "Red Hat NSS Security Bug Fix (RHSA-2026:121541)",
-    "summary": "Red Hat issued RHSA-2026:121541, fixing a flaw in the NSS library that could enable memory corruption or privilege escalation via malformed certificates. The flaw stems from improper validation of certificate fields; no public exploit is known, but local attackers could potentially exploit it. Red Hat advises installing the updated NSS package from the latest RHSA release to mitigate the vulnerability.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T16:26:41.000Z",
-    "ingestedAt": "2026-12-23T01:44:16.847Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121541",
     "additionalSources": []
   }
 ]
