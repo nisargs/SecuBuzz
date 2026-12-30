@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:14:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:48:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fake Microsoft Updates Install Banking Credential-Stealing Extension</title>
+      <link>https://secubuzz.com/news/fake-microsoft-updates-install-banking-credential-8eee92aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-microsoft-updates-install-banking-credential-8eee92aa</guid>
+      <description><![CDATA[Attackers disguise malicious Windows scripts as Microsoft updates to install a browser extension stealing banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer but monitors entries on selected websites, exposing users even on their bank’s real site. Security teams should warn users to avoid fake update prompts and verify browser extensions.]]></description>
+      <pubDate>Wed, 30 Dec 2026 08:09:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-microsoft-updates/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>P7 iPhone Stealer Hides C2 in Brand Logos</title>
+      <link>https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</guid>
+      <description><![CDATA[An active campaign infected thousands of iPhones across more than 90 countries in late December 2026 with a data stealer dubbed P7. The malware uses stolen images of well-known logos to conceal command-and-control servers and steals passwords, cryptocurrency wallet data, and WeChat messages. Security teams should block the concealed command-and-control servers and inspect infected iPhones for P7.]]></description>
+      <pubDate>Wed, 30 Dec 2026 07:57:59 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ezTaxReturn Breach Affects 2.6 Million People</title>
+      <link>https://secubuzz.com/news/eztaxreturn-breach-affects-2-6-million-people-3e7b6c46</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eztaxreturn-breach-affects-2-6-million-people-3e7b6c46</guid>
+      <description><![CDATA[ezTaxReturn, which provides online services for preparing and filing federal and state tax returns, disclosed a data breach impacting 2.6 million people. The incident affects users of its tax preparation and filing platform. Security teams should review account exposure and monitor for credential misuse tied to the affected tax service.]]></description>
+      <pubDate>Wed, 30 Dec 2026 07:23:20 GMT</pubDate>
+      <source url="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ARTEX AI Tool Enables Persistent Long-Term Attacks</title>
+      <link>https://secubuzz.com/news/artex-ai-tool-enables-persistent-long-term-attacks-96e46a7e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-ai-tool-enables-persistent-long-term-attacks-96e46a7e</guid>
+      <description><![CDATA[ARTEX AI framework lets attackers keep state across model restarts, enabling persistent long-term operations. By persisting session data, it bypasses LLM statelessness, allowing attackers to track progress, record findings, and avoid re-exposing earlier steps, boosting stealth. Defenders should monitor AI-driven activity, enforce session controls, and restrict large-language model usage to limit prolonged exploitation.]]></description>
+      <pubDate>Wed, 30 Dec 2026 07:11:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/artex-ai-hacking-tool/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Pull Request and Code-Fix Tools for 2027</title>
+      <link>https://secubuzz.com/news/ai-pull-request-and-code-fix-tools-for-2027-310dba63</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-pull-request-and-code-fix-tools-for-2027-310dba63</guid>
+      <description><![CDATA[A review highlights ten leading AI pull request and code-fix tools for 2027 as enterprises face tens of thousands of open security findings. Vulnerability scanners improved discovery faster than remediation, while the window between public disclosure and exploitation narrowed to days. Security teams should evaluate AI-assisted remediation tools to reduce accumulated vulnerability backlogs.]]></description>
+      <pubDate>Wed, 30 Dec 2026 06:59:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-pull-request-and-code-fix-tools/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Agents Granting Excessive Power Causes Security Control Failures</title>
       <link>https://secubuzz.com/news/ai-agents-granting-excessive-power-causes-security-a35e0599</link>
@@ -71,6 +116,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>glibc CVE-2026-136270 Enables Root Escalation Without Password</title>
+      <link>https://secubuzz.com/news/glibc-cve-2026-136270-enables-root-escalation-with-2c1428fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/glibc-cve-2026-136270-enables-root-escalation-with-2c1428fb</guid>
+      <description><![CDATA[A local privilege escalation flaw in glibc, CVE-2026-136270, lets users on affected Linux systems gain root without an administrator password. The flaw exploits a race condition in glibc’s memory handling, bypassing the su prompt and elevating privileges to system level. The glibc project released a patch; admins should update to the latest version or backport the fix.]]></description>
+      <pubDate>Wed, 30 Dec 2026 02:33:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/linux-glibc-privilege-escalation/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>AI Governance Fails in APAC Due to Localization Gaps</title>
       <link>https://secubuzz.com/news/ai-governance-fails-in-apac-due-to-localization-ga-0178b205</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-governance-fails-in-apac-due-to-localization-ga-0178b205</guid>
@@ -78,6 +132,15 @@
       <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>CISA Flags Exploited GLPI Plugin RCE Flaw</title>
+      <link>https://secubuzz.com/news/cisa-flags-exploited-glpi-plugin-rce-flaw-45a7680a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-glpi-plugin-rce-flaw-45a7680a</guid>
+      <description><![CDATA[CISA added the GLPI GenericObject plugin flaw CVE-2026-52728 to its Known Exploited Vulnerabilities catalog after exploitation in an unauthenticated remote code execution chain. Attackers can chain the plugin flaw to execute code without authentication, creating severe risk for exposed GLPI deployments. Administrators should upgrade to version 2.14.15 and audit affected systems for signs of compromise.]]></description>
+      <pubDate>Wed, 30 Dec 2026 01:20:00 GMT</pubDate>
+      <source url="https://wakewill.blog/glpi-genericobject-cve-2026-52728-php-injection-kev/">WakeWill</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Nu Html Checker Vulnerability Enabling Command Execution Exploited</title>
@@ -152,10 +215,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>ByteDance AI Agent RCE Exploited in Live Attacks</title>
-      <link>https://secubuzz.com/news/bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819</guid>
-      <description><![CDATA[Hackers exploit a critical RCE flaw in ByteDance's AI agent UI-TARS, allowing unauthenticated command execution. The vulnerability, CVE-2026-81735, permits remote code execution without authentication, enabling attackers to run arbitrary commands and exfiltrate data. ByteDance released an urgent patch; security teams should apply it immediately and disable remote execution features until the fix is deployed.]]></description>
+      <title>ByteDance UI-TARS RCE Flaw Exploited Before NPM Patch Deployment</title>
+      <link>https://secubuzz.com/news/bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-5f43a5f6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-5f43a5f6</guid>
+      <description><![CDATA[Attackers exploited a critical remote code execution flaw in ByteDance's UI-TARS AI agent, tracked as CVE-2026-81735. The unauthenticated vulnerability allowed arbitrary command execution and data exfiltration before a source-code fix reached NPM packages. ByteDance issued an urgent patch; teams must apply the corrected release and disable remote execution features immediately.]]></description>
       <pubDate>Tue, 29 Dec 2026 19:17:32 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">BleepingComputer</source>
       <category>CVE</category>
@@ -392,69 +455,6 @@
       <description><![CDATA[The post covers bcrypt, honeypots, AI agent security, and potential failure scenarios in modern software development. Provos, co-creator of bcrypt, discusses cryptographic coding practices, Google Safe Browsing integration, and the emergence of hackathons as security learning platforms. The article offers actionable insights for developers and security teams to anticipate, design, and mitigate future security risks in evolving threat landscapes.]]></description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>IBM Advises Patch for CPDS Data Access Flaw</title>
-      <link>https://secubuzz.com/news/ibm-advises-patch-for-cpds-data-access-flaw-cb19319d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ibm-advises-patch-for-cpds-data-access-flaw-cb19319d</guid>
-      <description><![CDATA[IBM disclosed a flaw in Cloud Pak for Data System (CPDS) versions 2.0.2.1-IF4 and earlier that could allow unauthorized data access. The vulnerability stems from inadequate input validation in the ingestion module, enabling privilege escalation or data exfiltration by authenticated users. IBM advises applying the latest CPDS patch or upgrading to 2.0.2.2-IF5 and reviewing the advisory for remediation guidance.]]></description>
-      <pubDate>Tue, 29 Dec 2026 15:53:08 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Testing environment for two AI models penetrated by attacker, Google says</title>
-      <link>https://secubuzz.com/news/testing-environment-for-two-ai-models-penetrated-b-9f4bd214</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/testing-environment-for-two-ai-models-penetrated-b-9f4bd214</guid>
-      <description><![CDATA[A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.]]></description>
-      <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
-      <source url="https://therecord.media/google-gemini-cyberattack-ai">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Released for December 29, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-released-for-december-29-2026-89e4f235</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-released-for-december-29-2026-89e4f235</guid>
-      <description><![CDATA[The SANS Internet Storm Center released its daily stormcast podcast for Tuesday, December 29, 2026, summarizing recent cyber events and threat intelligence. The episode covers emerging malware trends, nation-state activity, and defensive best practices, providing analysts with actionable insights. Listeners can stream the podcast via the ISC website or RSS feed.]]></description>
-      <pubDate>Tue, 29 Dec 2026 15:39:31 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33660">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Google Confirms Gemini AI Code Theft</title>
-      <link>https://secubuzz.com/news/google-confirms-gemini-ai-code-theft-c14773df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-confirms-gemini-ai-code-theft-c14773df</guid>
-      <description><![CDATA[Google disclosed a breach where a threat actor accessed a testing environment and exfiltrated source code from two Gemini AI models. The exfiltration exposed model architecture and training data, enabling attackers to replicate Gemini capabilities, though no user data was compromised. Google issued a security advisory, restricted access, and is conducting a forensic investigation to mitigate future exposure.]]></description>
-      <pubDate>Tue, 29 Dec 2026 15:00:16 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Adoption Risks: Insecure MCP Servers, Over-Privileged Agents</title>
-      <link>https://secubuzz.com/news/ai-adoption-risks-insecure-mcp-servers-over-privil-c83d9e65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-adoption-risks-insecure-mcp-servers-over-privil-c83d9e65</guid>
-      <description><![CDATA[Rapid AI deployment expands enterprise attack surfaces, exposing insecure MCP servers and over-privileged agents. Threat actors exploit these weaknesses to weaponize AI systems, increasing risk of data leakage, privilege escalation, and automated attacks. Security teams should harden MCP configurations, enforce least-privilege for AI agents, and monitor for anomalous behavior to mitigate these risks.]]></description>
-      <pubDate>Tue, 29 Dec 2026 14:30:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>UI-TARS CVE-2026-81735 Unpatched in npm Packages</title>
-      <link>https://secubuzz.com/news/ui-tars-cve-2026-81735-unpatched-in-npm-packages-7a0f0253</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ui-tars-cve-2026-81735-unpatched-in-npm-packages-7a0f0253</guid>
-      <description><![CDATA[A CVE-2026-81735 flaw in ByteDance's UI-TARS library remains unpatched in three MCP npm packages, exposing them to active exploitation. The CVSS 10.0 vulnerability permits remote code execution via malicious UI-TARS input, and attackers have already leveraged it in the wild. ByteDance has archived UI-TARS without releasing a fix; security teams should remove the affected packages or await vendor patches.]]></description>
-      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.cybernewsai.com/blog/bytedance-ui-tars-cve-2026-81735-mcp-npm-unpatched">CyberNews AI</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Crisis Prevention: Lessons from Y2K for Post-Quantum</title>
-      <link>https://secubuzz.com/news/crisis-prevention-lessons-from-y2k-for-post-quantu-6267aa01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crisis-prevention-lessons-from-y2k-for-post-quantu-6267aa01</guid>
-      <description><![CDATA[The article argues that Y2K’s success stemmed from proactive measures rather than the absence of failures. It draws parallels to the post-quantum transition, emphasizing the need for early, disciplined action to prevent widespread cryptographic failures. Security practitioners should adopt forward-looking strategies, update key management, and test quantum-resistant protocols before deployment.]]></description>
-      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention">Dark Reading</source>
       <category>General</category>
     </item>
   </channel>

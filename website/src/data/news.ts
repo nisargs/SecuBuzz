@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fake-microsoft-updates-install-banking-credential-8eee92aa",
+    "title": "Fake Microsoft Updates Install Banking Credential-Stealing Extension",
+    "summary": "Attackers disguise malicious Windows scripts as Microsoft updates to install a browser extension stealing banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer but monitors entries on selected websites, exposing users even on their bank’s real site. Security teams should warn users to avoid fake update prompts and verify browser extensions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-microsoft-updates/",
+    "publishedAt": "2026-12-30T08:09:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-microsoft-updates-install-banking-credential",
+      "article-8eee92aa",
+      "8eee92aa",
+      "fake-microsoft-updates-install-banking-credential-1714ee",
+      "fake-microsoft-updates-install-banking-credential-stealing-e"
+    ]
+  },
+  {
+    "slug": "p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1",
+    "title": "P7 iPhone Stealer Hides C2 in Brand Logos",
+    "summary": "An active campaign infected thousands of iPhones across more than 90 countries in late December 2026 with a data stealer dubbed P7. The malware uses stolen images of well-known logos to conceal command-and-control servers and steals passwords, cryptocurrency wallet data, and WeChat messages. Security teams should block the concealed command-and-control servers and inspect infected iPhones for P7.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "publishedAt": "2026-12-30T07:57:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "p7-iphone-stealer-hides-c2-in-brand-logos",
+      "article-d413c1b1",
+      "d413c1b1",
+      "p7-iphone-stealer-hides-c2-in-brand-logos-64e0b8"
+    ]
+  },
+  {
+    "slug": "eztaxreturn-breach-affects-2-6-million-people-3e7b6c46",
+    "title": "ezTaxReturn Breach Affects 2.6 Million People",
+    "summary": "ezTaxReturn, which provides online services for preparing and filing federal and state tax returns, disclosed a data breach impacting 2.6 million people. The incident affects users of its tax preparation and filing platform. Security teams should review account exposure and monitor for credential misuse tied to the affected tax service.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+    "publishedAt": "2026-12-30T07:23:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eztaxreturn-breach-affects-2-6-million-people",
+      "article-3e7b6c46",
+      "3e7b6c46",
+      "eztaxreturn-breach-affects-2-6-million-people-755766"
+    ]
+  },
+  {
+    "slug": "artex-ai-tool-enables-persistent-long-term-attacks-96e46a7e",
+    "title": "ARTEX AI Tool Enables Persistent Long-Term Attacks",
+    "summary": "ARTEX AI framework lets attackers keep state across model restarts, enabling persistent long-term operations. By persisting session data, it bypasses LLM statelessness, allowing attackers to track progress, record findings, and avoid re-exposing earlier steps, boosting stealth. Defenders should monitor AI-driven activity, enforce session controls, and restrict large-language model usage to limit prolonged exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai-hacking-tool/",
+    "publishedAt": "2026-12-30T07:11:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-ai-tool-enables-persistent-long-term-attacks",
+      "article-96e46a7e",
+      "96e46a7e",
+      "artex-ai-tool-enables-persistent-long-term-attacks-7453e5"
+    ]
+  },
+  {
+    "slug": "ai-pull-request-and-code-fix-tools-for-2027-310dba63",
+    "title": "AI Pull Request and Code-Fix Tools for 2027",
+    "summary": "A review highlights ten leading AI pull request and code-fix tools for 2027 as enterprises face tens of thousands of open security findings. Vulnerability scanners improved discovery faster than remediation, while the window between public disclosure and exploitation narrowed to days. Security teams should evaluate AI-assisted remediation tools to reduce accumulated vulnerability backlogs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-pull-request-and-code-fix-tools/",
+    "publishedAt": "2026-12-30T06:59:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-pull-request-and-code-fix-tools-for-2027",
+      "article-310dba63",
+      "310dba63",
+      "ai-pull-request-and-code-fix-tools-for-2027-4f6d08"
+    ]
+  },
+  {
     "slug": "ai-agents-granting-excessive-power-causes-security-a35e0599",
     "title": "AI Agents Granting Excessive Power Causes Security Control Failures",
     "summary": "Companies have granted AI agents code-writing, data-access, and cloud-infrastructure control, making it hard for security teams to track or revoke permissions. These agents can bypass controls, misuse permissions, and execute destructive actions such as wiping directories, dropping databases, and overwriting shared code without approval. Teams must enforce strict access controls, continuous monitoring, and automated revocation to mitigate autonomous AI risks.",
@@ -149,6 +240,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "glibc-cve-2026-136270-enables-root-escalation-with-2c1428fb",
+    "title": "glibc CVE-2026-136270 Enables Root Escalation Without Password",
+    "summary": "A local privilege escalation flaw in glibc, CVE-2026-136270, lets users on affected Linux systems gain root without an administrator password. The flaw exploits a race condition in glibc’s memory handling, bypassing the su prompt and elevating privileges to system level. The glibc project released a patch; admins should update to the latest version or backport the fix.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+    "publishedAt": "2026-12-30T02:33:22.000Z",
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "glibc-cve-2026-136270-enables-root-escalation-with",
+      "article-2c1428fb",
+      "2c1428fb",
+      "glibc-cve-2026-136270-enables-root-escalation-with-a67c51",
+      "glibc-cve-2026-136270-enables-root-escalation-without-passwo"
+    ]
+  },
+  {
     "slug": "ai-governance-fails-in-apac-due-to-localization-ga-0178b205",
     "title": "AI Governance Fails in APAC Due to Localization Gaps",
     "summary": "IQSIGHT's Sudhir Tiku explains AI governance shortcomings across Asia-Pacific. The analysis highlights that generic governance models ignore localized data sovereignty, edge AI deployment constraints, and regional regulatory differences, undermining policy effectiveness. Organizations should adopt region-specific governance frameworks, integrate edge AI controls, and enforce data residency requirements to align with local compliance",
@@ -165,6 +277,26 @@ export const news: NewsBrief[] = [
       "0178b205",
       "ai-governance-fails-in-apac-due-to-localization-ga-27da87",
       "ai-governance-fails-in-apac-due-to-localization-gaps"
+    ]
+  },
+  {
+    "slug": "cisa-flags-exploited-glpi-plugin-rce-flaw-45a7680a",
+    "title": "CISA Flags Exploited GLPI Plugin RCE Flaw",
+    "summary": "CISA added the GLPI GenericObject plugin flaw CVE-2026-52728 to its Known Exploited Vulnerabilities catalog after exploitation in an unauthenticated remote code execution chain. Attackers can chain the plugin flaw to execute code without authentication, creating severe risk for exposed GLPI deployments. Administrators should upgrade to version 2.14.15 and audit affected systems for signs of compromise.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/glpi-genericobject-cve-2026-52728-php-injection-kev/",
+    "publishedAt": "2026-12-30T01:20:00.000Z",
+    "cves": [
+      "CVE-2026-52728"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-flags-exploited-glpi-plugin-rce-flaw",
+      "article-45a7680a",
+      "45a7680a",
+      "cisa-flags-exploited-glpi-plugin-rce-flaw-1f5b6b"
     ]
   },
   {
@@ -331,9 +463,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "bytedance-ai-agent-rce-exploited-in-live-attacks-0f7fb819",
-    "title": "ByteDance AI Agent RCE Exploited in Live Attacks",
-    "summary": "Hackers exploit a critical RCE flaw in ByteDance's AI agent UI-TARS, allowing unauthenticated command execution. The vulnerability, CVE-2026-81735, permits remote code execution without authentication, enabling attackers to run arbitrary commands and exfiltrate data. ByteDance released an urgent patch; security teams should apply it immediately and disable remote execution features until the fix is deployed.",
+    "slug": "bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-5f43a5f6",
+    "title": "ByteDance UI-TARS RCE Flaw Exploited Before NPM Patch Deployment",
+    "summary": "Attackers exploited a critical remote code execution flaw in ByteDance's UI-TARS AI agent, tracked as CVE-2026-81735. The unauthenticated vulnerability allowed arbitrary command execution and data exfiltration before a source-code fix reached NPM packages. ByteDance issued an urgent patch; teams must apply the corrected release and disable remote execution features immediately.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
@@ -342,12 +474,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-81735"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+      }
+    ],
     "aliases": [
-      "bytedance-ai-agent-rce-exploited-in-live-attacks",
-      "article-0f7fb819",
-      "0f7fb819",
-      "bytedance-ai-agent-rce-exploited-in-live-attacks-44d3e3"
+      "bytedance-ui-tars-rce-flaw-exploited-before-npm-pa",
+      "article-5f43a5f6",
+      "5f43a5f6",
+      "bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-44d3e3",
+      "bytedance-ui-tars-rce-flaw-exploited-before-npm-patch-deploy"
     ]
   },
   {
@@ -1043,22 +1181,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-investigates-ansible-galaxy-code-execution-c6fb1d19",
-    "title": "Red Hat Investigates Ansible Galaxy Code Execution Flaw",
-    "summary": "A zero-day flaw in Red Hat Ansible Galaxy imports let attackers run arbitrary code during collection import. The flaw exploits improper metadata validation, injecting code that logs API, GitHub, and admin credentials to public logs. Red Hat released a patch for affected Ansible Galaxy collections and recommends updating to the latest version or applying the vendor-supplied fix.",
+    "slug": "red-hat-ansible-galaxy-zero-day-exposes-tokens-and-d2f53674",
+    "title": "Red Hat Ansible Galaxy Zero-Day Exposes Tokens and Enables Code Execution",
+    "summary": "Red Hat’s Ansible Galaxy suffered a zero-day vulnerability that allowed attackers to import malicious collections, exposing API, GitHub OAuth, AWS, and database credentials. The flaw enabled arbitrary code execution and logged sensitive credentials to public logs, compromising multiple cloud environments. Red Hat released a patch and urged users to update immediately, revoke exposed tokens, and rotate all cloud keys.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "SecurityWeek",
     "sourceUrl": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "publishedAt": "2026-12-29T13:00:19.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/red-hat-ansible-galaxy-breach-oauth-token-audit"
+      }
+    ],
     "aliases": [
-      "red-hat-investigates-ansible-galaxy-code-execution",
-      "article-c6fb1d19",
-      "c6fb1d19",
-      "red-hat-investigates-ansible-galaxy-code-execution-4c156a",
-      "red-hat-investigates-ansible-galaxy-code-execution-flaw"
+      "red-hat-ansible-galaxy-zero-day-exposes-tokens-and",
+      "article-d2f53674",
+      "d2f53674",
+      "red-hat-ansible-galaxy-zero-day-exposes-tokens-and-4c156a",
+      "red-hat-ansible-galaxy-zero-day-exposes-tokens-and-enables-c"
     ]
   },
   {
@@ -1356,9 +1499,9 @@ export const news: NewsBrief[] = [
   {
     "slug": "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3",
     "title": "BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls",
-    "summary": "A Linux kernel flaw, BunkerBuster (CVE-2026-157642), allows attackers to reach services blocked by IPv6 firewall rules. The vulnerability misprocesses source address validation, enabling crafted IPv6 packets to bypass firewall checks and expose hidden SSH or other services. Kernel developers have released patches in version 6.8 and newer; administrators should update immediately and apply the firewall rule fix.",
-    "category": "CVE",
-    "severity": "HIGH",
+    "summary": "A 12-year-old Linux kernel flaw, CVE-2026-157642, dubbed BunkerBuster, lets remote attackers bypass host-based IPv6 firewall rules and reach services such as SSH. The vulnerability misprocesses source-address validation, allowing crafted IPv6 packets to slip past firewall checks and expose hidden services. Kernel developers released patches in version 6.8 and newer; administrators should update immediately and apply firewall rule fixes.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
     "publishedAt": "2026-12-29T08:56:13.000Z",
@@ -1369,6 +1512,10 @@ export const news: NewsBrief[] = [
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
       }
     ],
     "aliases": [
@@ -9619,135 +9766,6 @@ export const news: NewsBrief[] = [
       "5f0041eb",
       "abstract-launches-ai-driven-threat-detection-platf-6641fe",
       "abstract-launches-ai-driven-threat-detection-platform"
-    ]
-  },
-  {
-    "slug": "securityweek-evaluating-vulnerability-impact-costs-f115bd41",
-    "title": "SecurityWeek: Evaluating Vulnerability Impact Costs",
-    "summary": "SecurityWeek's post 'Game Over: Continue?' discusses the rising cost of determining which discovered vulnerabilities pose real risk. The article notes that while vulnerability discovery is inexpensive, evaluating impact and prioritization remains expensive. It calls for better risk assessment frameworks to focus resources on high-impact bugs and effectively streamline patch prioritization.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/game-over-continue/",
-    "publishedAt": "2026-12-22T14:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "securityweek-evaluating-vulnerability-impact-costs",
-      "article-f115bd41",
-      "f115bd41",
-      "securityweek-evaluating-vulnerability-impact-costs-1023b2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121517-moderate-kbd-security-update-6c5d2bde",
-    "title": "RHSA-2026:121517: Moderate: kbd security update",
-    "summary": "An update for kbd is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121517",
-    "publishedAt": "2026-12-22T14:29:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121517-moderate-kbd-security-update",
-      "article-6c5d2bde",
-      "6c5d2bde",
-      "rhsa-2026-121517-moderate-kbd-security-update-2efd24"
-    ]
-  },
-  {
-    "slug": "apple-advises-patch-for-cve-2026-145459-exploitati-c49dd528",
-    "title": "Apple Advises Patch for CVE-2026-145459 Exploitation",
-    "summary": "Apple disclosed that CVE-2026-145459, affecting iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, HomeView, and HomePod, is actively exploited in the wild. The advisory does not specify a CVSS score but warns that the flaw could lead to system compromise. Apple urges users and administrators to apply the latest updates promptly, following guidance from the Canadian Centre for Cyber Security.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-    "publishedAt": "2026-12-22T14:23:57.000Z",
-    "cves": [
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-advises-patch-for-cve-2026-145459-exploitati",
-      "article-c49dd528",
-      "c49dd528",
-      "apple-advises-patch-for-cve-2026-145459-exploitati-337e94",
-      "apple-advises-patch-for-cve-2026-145459-exploitation"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-security-update-05c7d775",
-    "title": "Red Hat Releases GStreamer1 Security Update",
-    "summary": "Red Hat released a security update for gstreamer1 on RHEL7 ELS. The update addresses multiple vulnerabilities rated Important, with CVSS base scores ranging from 7.0 to 8.5 available via CVE links, indicating medium to high severity. Red Hat recommends applying the patch immediately; no workarounds are provided, and affected systems should verify installation status.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121500",
-    "publishedAt": "2026-12-22T14:23:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-security-update",
-      "article-05c7d775",
-      "05c7d775",
-      "red-hat-releases-gstreamer1-security-update-2efd24"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-tar-security-update-b0c164fe",
-    "title": "Red Hat Issues Moderate Tar Security Update",
-    "summary": "Red Hat released a moderate-impact update for the tar utility on Enterprise Linux 10.0 Extended Update Support. The update addresses multiple security bugs, each with CVSS scores available via CVE references, but no active exploitation reported. Users should apply the tar patch immediately to mitigate potential privilege escalation or denial-of-service risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121516",
-    "publishedAt": "2026-12-22T14:19:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-tar-security-update",
-      "article-b0c164fe",
-      "b0c164fe",
-      "red-hat-issues-moderate-tar-security-update-2efd24"
-    ]
-  },
-  {
-    "slug": "trellix-security-advisory-av26-1293-8aeb3812",
-    "title": "Trellix security advisory (AV26-1293)",
-    "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-    "publishedAt": "2026-12-22T14:16:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trellix-security-advisory-av26-1293",
-      "article-8aeb3812",
-      "8aeb3812",
-      "trellix-security-advisory-av26-1293-2474e3"
-    ]
-  },
-  {
-    "slug": "cyberattack-halts-russian-pharmacy-chains-beb6c1fd",
-    "title": "Cyberattack Halts Russian Pharmacy Chains",
-    "summary": "A suspected cyberattack halted operations at Russian pharmacy chains, preventing customers in Moscow and St. Petersburg from purchasing medications or ordering online. The incident disrupted supply chains and exposed the chains' reliance on digital ordering systems, though no data breach has been confirmed. Pharmacy operators should conduct forensic investigations, patch vulnerable systems, and reinforce network segmentation to mitigate future disruptions.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-    "publishedAt": "2026-12-22T14:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyberattack-halts-russian-pharmacy-chains",
-      "article-beb6c1fd",
-      "beb6c1fd",
-      "cyberattack-halts-russian-pharmacy-chains-1e9876"
     ]
   }
 ];
