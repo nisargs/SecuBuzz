@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-governance-fails-in-apac-due-to-localization-ga-0178b205",
+    "title": "AI Governance Fails in APAC Due to Localization Gaps",
+    "summary": "IQSIGHT's Sudhir Tiku explains AI governance shortcomings across Asia-Pacific. The analysis highlights that generic governance models ignore localized data sovereignty, edge AI deployment constraints, and regional regulatory differences, undermining policy effectiveness. Organizations should adopt region-specific governance frameworks, integrate edge AI controls, and enforce data residency requirements to align with local compliance",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "publishedAt": "2026-12-30T02:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-governance-fails-in-apac-due-to-localization-ga",
+      "article-0178b205",
+      "0178b205",
+      "ai-governance-fails-in-apac-due-to-localization-ga-27da87",
+      "ai-governance-fails-in-apac-due-to-localization-gaps"
+    ]
+  },
+  {
     "slug": "krebsonsecurity-celebrates-17th-anniversary-cbf31513",
     "title": "KrebsOnSecurity Celebrates 17th Anniversary",
     "summary": "KrebsOnSecurity.com marks its 17th anniversary, noting a record audience today despite publishing fewer stories. The blog attributes its sustained readership to consistent coverage of core security topics amid industry turbulence. No security incident is reported; the post serves as a milestone reflection for the community, highlighting resilience and continued relevance.",
@@ -9712,25 +9731,6 @@ export const news: NewsBrief[] = [
       "article-6bc6eeab",
       "6bc6eeab",
       "red-hat-issues-libtalloc-update-for-rhel-10-0-2efd21"
-    ]
-  },
-  {
-    "slug": "airia-enhances-ai-control-plane-with-identity-cont-217c9469",
-    "title": "Airia Enhances AI Control Plane with Identity Controls",
-    "summary": "Airia announced an expansion of its AI control plane, adding agent identity and delegation controls. The update binds each model and tool call to a verified agent identity, enabling authority delegation across platforms such as LangChain, Microsoft Copilot Studio, and Claude Code. Organizations should integrate the new controls into their AI workflows to enforce agent permissions and mitigate misuse risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-    "publishedAt": "2026-12-22T13:33:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "airia-enhances-ai-control-plane-with-identity-cont",
-      "article-217c9469",
-      "217c9469",
-      "airia-enhances-ai-control-plane-with-identity-cont-71d6c7",
-      "airia-enhances-ai-control-plane-with-identity-controls"
     ]
   }
 ];

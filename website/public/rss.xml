@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:58:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:43:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Governance Fails in APAC Due to Localization Gaps</title>
+      <link>https://secubuzz.com/news/ai-governance-fails-in-apac-due-to-localization-ga-0178b205</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-governance-fails-in-apac-due-to-localization-ga-0178b205</guid>
+      <description><![CDATA[IQSIGHT's Sudhir Tiku explains AI governance shortcomings across Asia-Pacific. The analysis highlights that generic governance models ignore localized data sovereignty, edge AI deployment constraints, and regional regulatory differences, undermining policy effectiveness. Organizations should adopt region-specific governance frameworks, integrate edge AI controls, and enforce data residency requirements to align with local compliance]]></description>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>KrebsOnSecurity Celebrates 17th Anniversary</title>
       <link>https://secubuzz.com/news/krebsonsecurity-celebrates-17th-anniversary-cbf31513</link>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 12:15:11 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html">The Hacker News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Weak DKIM RSA Keys Persist Across Major Sites</title>
-      <link>https://secubuzz.com/news/weak-dkim-rsa-keys-persist-across-major-sites-6063b514</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/weak-dkim-rsa-keys-persist-across-major-sites-6063b514</guid>
-      <description><![CDATA[A 2012 study uncovered that many high-profile domains used RSA keys as short as 384 bits for DKIM, far below recommended sizes. The flaw persisted in over 4,000 of 12,000 domains and still affects nearly 2,500 sites after fourteen years, risking key-compromise. Organizations should audit DKIM key lengths, upgrade to at least 2048-bit RSA or ECC, and enforce key-rotation policies.]]></description>
-      <pubDate>Tue, 29 Dec 2026 12:04:28 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html">Schneier on Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
