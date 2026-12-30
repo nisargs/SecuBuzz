@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ios-27-iphones-bypass-defender-open-phishing-sites-e9b15e1c",
+    "title": "iOS 27 iPhones Bypass Defender, Open Phishing Sites",
+    "summary": "Microsoft warned that iPhones on iOS 27 can open phishing sites even when Defender for Endpoint blocks them. The flaw stems from Apple’s Connectivity Assist feature, which overrides Defender Web Protection and allows blocked URLs to load. Users should disable Connectivity Assist while keeping Defender Web Protection enabled, and Microsoft has not yet released a permanent fix.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks/",
+    "publishedAt": "2026-12-30T10:23:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-iphones-bypass-defender-open-phishing-sites",
+      "article-e9b15e1c",
+      "e9b15e1c",
+      "ios-27-iphones-bypass-defender-open-phishing-sites-2b59c7"
+    ]
+  },
+  {
     "slug": "linux-confusedtcp-flaw-enables-remote-server-crash-384d8c69",
     "title": "Linux ConfusedTCP Flaw Enables Remote Server Crashes",
     "summary": "A Linux kernel vulnerability, ConfusedTCP, allows a remote attacker to trigger a kernel panic on unpatched servers without authentication. The flaw resides in networking code, causing a DoS that can be exercised via crafted TCP packets. A patch is available in the latest kernel releases; administrators should update to mitigate the crash risk.",
@@ -1594,6 +1612,24 @@ export const news: NewsBrief[] = [
       "3502832e",
       "halo2shell-zero-day-exploited-immediately-after-di-6df3e2",
       "halo2shell-zero-day-exploited-immediately-after-disclosure"
+    ]
+  },
+  {
+    "slug": "data-breach-basics-costs-causes-response-8fdd07a6",
+    "title": "Data Breach Basics: Costs, Causes, Response",
+    "summary": "A data breach exposes sensitive data, disrupts operations, and erodes customer trust. The article explains common breach triggers, quantifies financial losses, and stresses the need for swift detection and containment. It recommends implementing layered detection, incident response plans, and continuous monitoring to protect organizational assets and ensure compliance globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "ESET WeLiveSecurity",
+    "sourceUrl": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
+    "publishedAt": "2026-12-29T10:08:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "data-breach-basics-costs-causes-response",
+      "article-8fdd07a6",
+      "8fdd07a6",
+      "data-breach-basics-costs-causes-response-30e8af"
     ]
   },
   {
@@ -9740,42 +9776,6 @@ export const news: NewsBrief[] = [
       "article-dbc3b604",
       "dbc3b604",
       "usps-reports-cyberattack-detected-on-servers-74c982"
-    ]
-  },
-  {
-    "slug": "red-hat-nss-security-update-rhsa-2026-121539-5e041f45",
-    "title": "Red Hat nss Security Update RHSA-2026:121539",
-    "summary": "Red Hat’s RHSA-2026:121539 delivers security and bug fixes for the NSS cryptographic library, addressing several memory safety concerns. The fixes mitigate potential privilege escalation and denial-of-service attacks that could arise from malformed inputs. Users should update via yum or dnf to apply the latest NSS patches and preserve security posture.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121539",
-    "publishedAt": "2026-12-22T15:25:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nss-security-update-rhsa-2026-121539",
-      "article-5e041f45",
-      "5e041f45",
-      "red-hat-nss-security-update-rhsa-2026-121539-2efd24"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-jboss-data-grid-8-6-on-rhel-9-28154e5d",
-    "title": "Red Hat Updates JBoss Data Grid 8.6 on RHEL 9",
-    "summary": "Red Hat released an important update for JBoss Data Grid 8.6 container images on RHEL 9. The update addresses multiple vulnerabilities with a CVSS base score indicating significant risk; the advisory lists several CVE references. Users should pull the latest container images and redeploy to ensure protection against the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121543",
-    "publishedAt": "2026-12-22T15:18:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-jboss-data-grid-8-6-on-rhel-9",
-      "article-28154e5d",
-      "28154e5d",
-      "red-hat-updates-jboss-data-grid-8-6-on-rhel-9-2efd24"
     ]
   }
 ];
