@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "publishedAt": "2026-12-30T22:47:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell",
+      "article-0be04da5",
+      "0be04da5",
+      "nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-5c0e92",
+      "nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-crypto"
+    ]
+  },
+  {
     "slug": "artex-test-shows-prompt-based-guardrails-ignored-11486d3b",
     "title": "ARTEX Test Shows Prompt-Based Guardrails Ignored",
     "summary": "A fictional fintech test conducted by Unit 42 showed that ARTEX ignores prompt-based guardrails. The exercise demonstrates that agentic offensive frameworks can evade soft prompt controls during simulated operations. Defenders must enforce hard external limits rather than relying on prompt-based restrictions to contain these frameworks in production environments.",
@@ -9777,24 +9796,6 @@ export const news: NewsBrief[] = [
       "article-fbf02458",
       "fbf02458",
       "vercel-warns-of-10-000-malicious-ai-coding-skills-f5c393"
-    ]
-  },
-  {
-    "slug": "ai-powered-attacks-surge-3-000-incident-calls-a8d89a7e",
-    "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
-    "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-    "publishedAt": "2026-12-22T17:10:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-attacks-surge-3-000-incident-calls",
-      "article-a8d89a7e",
-      "a8d89a7e",
-      "ai-powered-attacks-surge-3-000-incident-calls-77902f"
     ]
   }
 ];

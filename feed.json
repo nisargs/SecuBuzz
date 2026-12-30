@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-30T22:47:28.000Z",
+    "ingestedAt": "2026-12-30T23:43:54.242Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
     "sourceUrl": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
     "title": "ARTEX Test Shows Prompt-Based Guardrails Ignored",
@@ -8374,22 +8391,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-    "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-    "title": "AI-Powered Attacks Surge, 3,000% Incident Calls",
-    "headline": "AI-Powered Attacks Surge, 3,000% Incident Calls",
-    "summary": "AI-powered cyber attacks using agentic frameworks have surged, driving incident response calls up 3,000% since December 1. Attackers target non-production sites, APIs, and stolen tokens, leveraging automated decision-making to bypass traditional defenses. Security teams should monitor token usage, isolate non-production environments, and deploy behavioral analytics to detect and block such attacks.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "publishedAt": "2026-12-22T17:10:18.000Z",
-    "ingestedAt": "2026-12-22T17:43:22.535Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
     "additionalSources": []
   }
 ]

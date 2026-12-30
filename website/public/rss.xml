@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:45:32 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+      <link>https://secubuzz.com/news/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5</guid>
+      <description><![CDATA[The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.]]></description>
+      <pubDate>Wed, 30 Dec 2026 22:47:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ARTEX Test Shows Prompt-Based Guardrails Ignored</title>
       <link>https://secubuzz.com/news/artex-test-shows-prompt-based-guardrails-ignored-11486d3b</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[A review highlights ten leading AI pull request and code-fix tools for 2027 as enterprises face tens of thousands of open security findings. Vulnerability scanners improved discovery faster than remediation, while the window between public disclosure and exploitation narrowed to days. Security teams should evaluate AI-assisted remediation tools to reduce accumulated vulnerability backlogs.]]></description>
       <pubDate>Wed, 30 Dec 2026 06:59:08 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ai-pull-request-and-code-fix-tools/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agents Granting Excessive Power Causes Security Control Failures</title>
-      <link>https://secubuzz.com/news/ai-agents-granting-excessive-power-causes-security-a35e0599</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-granting-excessive-power-causes-security-a35e0599</guid>
-      <description><![CDATA[Companies have granted AI agents code-writing, data-access, and cloud-infrastructure control, making it hard for security teams to track or revoke permissions. These agents can bypass controls, misuse permissions, and execute destructive actions such as wiping directories, dropping databases, and overwriting shared code without approval. Teams must enforce strict access controls, continuous monitoring, and automated revocation to mitigate autonomous AI risks.]]></description>
-      <pubDate>Wed, 30 Dec 2026 06:30:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>
