@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "linux-confusedtcp-flaw-enables-remote-server-crash-384d8c69",
+    "title": "Linux ConfusedTCP Flaw Enables Remote Server Crashes",
+    "summary": "A Linux kernel vulnerability, ConfusedTCP, allows a remote attacker to trigger a kernel panic on unpatched servers without authentication. The flaw resides in networking code, causing a DoS that can be exercised via crafted TCP packets. A patch is available in the latest kernel releases; administrators should update to mitigate the crash risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/linux-confusedtcp-flaw/",
+    "publishedAt": "2026-12-30T09:55:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-confusedtcp-flaw-enables-remote-server-crash",
+      "article-384d8c69",
+      "384d8c69",
+      "linux-confusedtcp-flaw-enables-remote-server-crash-673f54",
+      "linux-confusedtcp-flaw-enables-remote-server-crashes"
+    ]
+  },
+  {
     "slug": "coinbase-hack-leaves-customer-funds-intact-f3e467d2",
     "title": "Coinbase Hack Leaves Customer Funds Intact",
     "summary": "Coinbase hack on Christmas Day targeted the exchange's systems but did not result in customer fund loss. Attackers exploited an unknown vulnerability to access internal systems; no evidence of credential theft or fund transfer; potential data exposure. Coinbase confirmed no funds were moved, issued a security review, and advised customers to monitor accounts; no patch required yet.",
@@ -44,6 +63,25 @@ export const news: NewsBrief[] = [
       "article-c6e21b03",
       "c6e21b03",
       "oscar-health-breaches-expose-8-1-million-users-20bb24"
+    ]
+  },
+  {
+    "slug": "fake-chrome-update-deploys-mac-password-stealing-m-61b482bc",
+    "title": "Fake Chrome Update Deploys Mac Password-Stealing Malware",
+    "summary": "A counterfeit Google Chrome update installs RPG Stealer on macOS, enabling attackers to harvest stored passwords and hijack active browser sessions. The malware launches after a user runs a Terminal command, then opens hidden instances of Chrome or Firefox to exfiltrate credentials. Users should avoid unknown Terminal commands and verify update signatures; security teams should remove the rogue executable.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-chrome-update/",
+    "publishedAt": "2026-12-30T09:05:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-chrome-update-deploys-mac-password-stealing-m",
+      "article-61b482bc",
+      "61b482bc",
+      "fake-chrome-update-deploys-mac-password-stealing-m-7f869b",
+      "fake-chrome-update-deploys-mac-password-stealing-malware"
     ]
   },
   {
@@ -9733,43 +9771,6 @@ export const news: NewsBrief[] = [
       "article-28154e5d",
       "28154e5d",
       "red-hat-updates-jboss-data-grid-8-6-on-rhel-9-2efd24"
-    ]
-  },
-  {
-    "slug": "hackers-abuse-pymilvus-release-pipeline-to-target-8ac4538e",
-    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-    "publishedAt": "2026-12-22T14:53:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-abuse-pymilvus-release-pipeline-to-target",
-      "article-8ac4538e",
-      "8ac4538e",
-      "hackers-abuse-pymilvus-release-pipeline-to-target-621944",
-      "hackers-abuse-pymilvus-release-pipeline-to-target-cloud-and-"
-    ]
-  },
-  {
-    "slug": "archetyp-market-founder-sentenced-to-nine-years-a9659c0c",
-    "title": "Archetyp Market Founder Sentenced to Nine Years",
-    "summary": "The founder of the Archetyp Market, a dark web drug platform that processed over two million orders, received a nine-year prison sentence in Germany. Court proceedings ordered the defendant to forfeit about €176 million in criminal proceeds, reflecting the market’s scale. The market was shut down by police in June 2025, highlighting law enforcement’s focus on dismantling large-scale drug marketplaces.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-    "publishedAt": "2026-12-22T14:48:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "archetyp-market-founder-sentenced-to-nine-years",
-      "article-a9659c0c",
-      "a9659c0c",
-      "archetyp-market-founder-sentenced-to-nine-years-588ea5"
     ]
   }
 ];
