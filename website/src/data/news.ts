@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-151871-missing-authorization-in-the-kerne-3a7e9f15",
+    "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+    "summary": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+    "publishedAt": "2026-12-30T19:43:52.000Z",
+    "cves": [
+      "CVE-2026-151871"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-151871-missing-authorization-in-the-kerne",
+      "article-3a7e9f15",
+      "3a7e9f15",
+      "cve-2026-151871-missing-authorization-in-the-kerne-57dfee",
+      "cve-2026-151871-missing-authorization-in-the-kernel-internal"
+    ]
+  },
+  {
     "slug": "singapore-hiv-provider-receives-ransom-demand-afte-aa24279a",
     "title": "Singapore HIV Provider Receives Ransom Demand After Claimed Breach",
     "summary": "A Singapore nonprofit providing HIV prevention and treatment received a ransom demand from a hacker claiming to have breached its testing registration system. The incident is the latest in a string of cyber incidents affecting the country, with the claimed intrusion targeting sensitive testing registration data. Security teams should verify the claim and assess exposure of the affected system.",
@@ -9762,27 +9783,6 @@ export const news: NewsBrief[] = [
       "66b41000",
       "rhsa-2026-121578-important-rust-sequoia-sqv-securi-2efd24",
       "rhsa-2026-121578-important-rust-sequoia-sqv-security-update"
-    ]
-  },
-  {
-    "slug": "samba-vulnerability-cve-2026-125632-affects-versio-c77d9738",
-    "title": "Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4",
-    "summary": "Samba versions prior to 4.25.4, 4.24.11, 4.23.15, and 4.22 contain CVE-2026-125632, a critical flaw affecting the SMB protocol implementation. The vulnerability permits remote attackers to execute arbitrary code via crafted SMB packets, potentially compromising affected servers without authentication. Administrators should update Samba to the latest release and review the advisory’s links for detailed patch instructions.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-    "publishedAt": "2026-12-22T16:30:17.000Z",
-    "cves": [
-      "CVE-2026-125632"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "samba-vulnerability-cve-2026-125632-affects-versio",
-      "article-c77d9738",
-      "c77d9738",
-      "samba-vulnerability-cve-2026-125632-affects-versio-3fdfb9",
-      "samba-vulnerability-cve-2026-125632-affects-versions-4-25-4"
     ]
   }
 ];

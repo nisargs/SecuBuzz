@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+    "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+    "headline": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+    "summary": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "publishedAt": "2026-12-30T19:43:52.000Z",
+    "ingestedAt": "2026-12-30T19:55:07.788Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-151871"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://therecord.media/singapore-cyberattacks-hiv-ai",
     "sourceUrl": "https://therecord.media/singapore-cyberattacks-hiv-ai",
     "title": "Singapore HIV Provider Receives Ransom Demand After Claimed Breach",
@@ -8363,21 +8382,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-    "title": "Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4",
-    "headline": "Samba Vulnerability CVE-2026-125632 Affects Versions ≤4.25.4",
-    "summary": "Samba versions prior to 4.25.4, 4.24.11, 4.23.15, and 4.22 contain CVE-2026-125632, a critical flaw affecting the SMB protocol implementation. The vulnerability permits remote attackers to execute arbitrary code via crafted SMB packets, potentially compromising affected servers without authentication. Administrators should update Samba to the latest release and review the advisory’s links for detailed patch instructions.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-22T16:30:17.000Z",
-    "ingestedAt": "2026-12-22T17:43:13.638Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-    "additionalSources": []
   }
 ]
