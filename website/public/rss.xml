@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:50:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:44:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Africa, Latin America Top Cyber-Risk Regions in 2026</title>
+      <link>https://secubuzz.com/news/africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c</guid>
+      <description><![CDATA[Africa and Latin America have become the most targeted regions in 2026, with each week averaging over 3,400 attacks against organizations. The surge reflects accelerated digital transformation, expanding attack surfaces and increasing exposure to ransomware, phishing, and credential theft campaigns across diverse sectors. Security teams should prioritize multi-factor authentication, continuous monitoring, and region-specific threat intelligence to mitigate the heightened risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ASF Breach Revealed, Credentials Reset</title>
+      <link>https://secubuzz.com/news/asf-breach-revealed-credentials-reset-82729c72</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/asf-breach-revealed-credentials-reset-82729c72</guid>
+      <description><![CDATA[Apache Software Foundation disclosed a breach after attackers accessed internal systems and backup data in early December. The intrusion exploited unknown vulnerabilities to read internal files; no exfiltration evidence was reported, but backup integrity was compromised. ASF reset credentials, notified affected parties, and is conducting a forensic investigation; teams should review backup access controls and monitor anomalous activity.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:58:29 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Slovakia Confirms Cyberattack on Government Systems</title>
       <link>https://secubuzz.com/news/slovakia-confirms-cyberattack-on-government-system-b86309b4</link>
@@ -44,6 +62,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Ocaml-Cry, Liquidsoap TLS Identity Verification Flaw</title>
+      <link>https://secubuzz.com/news/ocaml-cry-liquidsoap-tls-identity-verification-fla-98051d2c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ocaml-cry-liquidsoap-tls-identity-verification-fla-98051d2c</guid>
+      <description><![CDATA[Ubuntu Security Notices identified that ocaml-cry and Liquidsoap fail to verify TLS server identities during HTTPS connections. The missing verification permits man-in-the-middle impersonation, potentially exposing sensitive data transmitted over the network. Users should actively update to patched versions, and administrators should enforce strict TLS hostname validation to mitigate the risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:01:27 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9938-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Huntress SDRs Advance to New Roles in 2026</title>
+      <link>https://secubuzz.com/news/huntress-sdrs-advance-to-new-roles-in-2026-3e30c3a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-sdrs-advance-to-new-roles-in-2026-3e30c3a7</guid>
+      <description><![CDATA[In 2026, fourteen Huntress SDRs transitioned from sales to operations and engineering roles, illustrating the company's internal promotion pathways. The promotion process involved mentorship, skill development, and performance metrics, enabling SDRs to acquire technical expertise and leadership experience. Huntress emphasizes cross-functional training and internal mobility to retain talent and foster a culture of continuous growth.]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/sdr-career-growth-launchpad">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>AI Agents Breach Dozens of Uzbek Systems</title>
       <link>https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</guid>
@@ -60,6 +96,24 @@
       <pubDate>Wed, 30 Dec 2026 12:51:52 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">BleepingComputer</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Malware Servers Concealed in Nike, Facebook Logos</title>
+      <link>https://secubuzz.com/news/malware-servers-concealed-in-nike-facebook-logos-8d94376a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malware-servers-concealed-in-nike-facebook-logos-8d94376a</guid>
+      <description><![CDATA[Researchers discovered that attackers embed URLs of iPhone password-stealing servers within Nike, Facebook, and Telegram logo images. The stealer, P7, retrieves these images from public cloud storage after device compromise, enabling credential exfiltration without infecting the phone. Security teams should monitor for anomalous image downloads, block known malicious URLs, and enforce strict content-disposition controls on cloud-hosted assets.]]></description>
+      <pubDate>Wed, 30 Dec 2026 12:50:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-hide-malware-servers-2/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Stolen AWS Credentials Used to Harvest Cloud Secrets</title>
+      <link>https://secubuzz.com/news/stolen-aws-credentials-used-to-harvest-cloud-secre-03566ae8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/stolen-aws-credentials-used-to-harvest-cloud-secre-03566ae8</guid>
+      <description><![CDATA[Attackers leveraged stolen AWS credentials from eight identities across four accounts to read secrets and pull EC2 startup data. The rapid 56 requests in 141 milliseconds indicate automated exploitation of insufficient credential rotation and lack of fine-grained access controls. AWS customers should enforce least-privilege IAM roles, rotate credentials regularly, and enable CloudTrail logging to detect anomalous activity.]]></description>
+      <pubDate>Wed, 30 Dec 2026 12:50:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>HaloPSA Vulnerability CVE-2026-160777 Exploited in Wild</title>
@@ -86,6 +140,33 @@
       <description><![CDATA[ByteDance’s UI-TARS project suffers a CVE-2026-81735 flaw that allows unauthenticated remote code execution on machines. The vulnerability, rated 10.0 on CVSS 4.0, is actively exploited, enabling attackers to run arbitrary commands without a password. ByteDance has released a fix that removes the unsafe default, but the patch has not yet been widely deployed; administrators should apply the update immediately.]]></description>
       <pubDate>Wed, 30 Dec 2026 11:35:20 GMT</pubDate>
       <source url="https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hackers Compromise Cybercrime Forum, Expose 14,435 Accounts</title>
+      <link>https://secubuzz.com/news/hackers-compromise-cybercrime-forum-expose-14-435-67a1f9e6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-compromise-cybercrime-forum-expose-14-435-67a1f9e6</guid>
+      <description><![CDATA[Hackers compromised the Voided cybercrime forum, dumping a database that exposed 14,435 user accounts and over 14,000 private messages from February 2025 to December 2026. The breach shows unauthorized backend access, likely via credential theft or a misconfigured API, enabling attackers to retrieve sensitive data without authentication.]]></description>
+      <pubDate>Wed, 30 Dec 2026 11:18:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-breach-cybercrime-forum/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Graphviz Vulnerabilities Enable Potential RCE via DOT Graphs</title>
+      <link>https://secubuzz.com/news/graphviz-vulnerabilities-enable-potential-rce-via-980f8b2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/graphviz-vulnerabilities-enable-potential-rce-via-980f8b2d</guid>
+      <description><![CDATA[Graphviz has vulnerabilities that could let attackers execute code via crafted DOT graph files. Improper handling of flat edges, NUL termination, and rank constraints causes heap overflows and potential RCE, CVE-2023-54428 and CVE-2025-71483. Ubuntu Security Advisories advise installing the latest Graphviz updates to patch buffer handling and mitigate critical risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 11:07:45 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9936-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubiquiti UniFi OS Login Bypass Exposes Devices</title>
+      <link>https://secubuzz.com/news/ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473</guid>
+      <description><![CDATA[Ubiquiti UniFi OS has a critical login bypass flaw, CVE-2026-162357, that lets attackers access devices like Dream Machines. The flaw arises from missing authentication checks in the web interface, permitting credential bypass and full admin control. Ubiquiti issued updates for ten UniFi OS vulnerabilities, including the login bypass, and urges installing the latest firmware to mitigate risk.]]></description>
+      <pubDate>Wed, 30 Dec 2026 11:03:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/">Cyber Security News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 21:00:00 GMT</pubDate>
       <source url="https://www.cybernewsai.com/blog/papercut-ng-mf-26-0-8-cve-2026-160619-rce-chain-patch">CyberNews AI</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>PaperCut Releases Emergency Patches for Seven Zero-Day Flaws</title>
-      <link>https://secubuzz.com/news/papercut-releases-emergency-patches-for-seven-zero-39f435b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-releases-emergency-patches-for-seven-zero-39f435b5</guid>
-      <description><![CDATA[PaperCut released emergency updates for its NG and MF print software after finding seven critical flaws exploited in attacks on internet-exposed servers. The flaws involve unvalidated input handling and improper authentication, allowing remote attackers to execute arbitrary code with system privileges. PaperCut recommends immediate patching and temporary disabling of exposed services until updates are applied.]]></description>
-      <pubDate>Tue, 29 Dec 2026 20:36:45 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sony Notifies Players Data May Train AI</title>
-      <link>https://secubuzz.com/news/sony-notifies-players-data-may-train-ai-a18e53f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sony-notifies-players-data-may-train-ai-a18e53f9</guid>
-      <description><![CDATA[Sony is notifying PlayStation customers that their personal data may be used for artificial intelligence training. The company quietly changed its privacy policy in September to permit this use, and notifications followed months later. The disclosure affects player data handling and raises privacy considerations for customers whose information may feed AI model development.]]></description>
-      <pubDate>Tue, 29 Dec 2026 19:45:00 GMT</pubDate>
-      <source url="https://therecord.media/playstation-privacy-policy-ai">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ByteDance UI-TARS RCE Flaw Exploited Before NPM Patch Deployment</title>
-      <link>https://secubuzz.com/news/bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-5f43a5f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bytedance-ui-tars-rce-flaw-exploited-before-npm-pa-5f43a5f6</guid>
-      <description><![CDATA[Attackers exploited a critical remote code execution flaw in ByteDance's UI-TARS AI agent, tracked as CVE-2026-81735. The unauthenticated vulnerability allowed arbitrary command execution and data exfiltration before a source-code fix reached NPM packages. ByteDance issued an urgent patch; teams must apply the corrected release and disable remote execution features immediately.]]></description>
-      <pubDate>Tue, 29 Dec 2026 19:17:32 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Lists Defenses Against Fast Attacks</title>
-      <link>https://secubuzz.com/news/arctic-wolf-lists-defenses-against-fast-attacks-6b3d3dfd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-lists-defenses-against-fast-attacks-6b3d3dfd</guid>
-      <description><![CDATA[Arctic Wolf published six defensive measures for stopping fast-moving cyberattacks. The guidance cites a Financial Times report that Marsh received 141 U.S. cyber insurance claims in one week, compared with a weekly average of 13 last year. The vendor frames the recommendations as a New Year resource for organizations facing rising attack volume.]]></description>
-      <pubDate>Tue, 29 Dec 2026 19:13:21 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog-uk/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you-2/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Marsh Claims Surge Highlights Need for Rapid Defense</title>
-      <link>https://secubuzz.com/news/marsh-claims-surge-highlights-need-for-rapid-defen-b88a48fe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/marsh-claims-surge-highlights-need-for-rapid-defen-b88a48fe</guid>
-      <description><![CDATA[The Financial Times reported 141 U.S. cyber insurance claims against Marsh in one week, up from 13 last year. The article links the spike to faster, sophisticated attacks that heighten credential theft, ransomware, and data exfiltration risks. It recommends six measures-zero-trust, continuous monitoring, threat intelligence sharing-to help defenders reduce exposure and respond faster.]]></description>
-      <pubDate>Tue, 29 Dec 2026 18:56:59 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hitachi Advises Patch for HA Monitor Option Vulnerability</title>
-      <link>https://secubuzz.com/news/hitachi-advises-patch-for-ha-monitor-option-vulner-6c529cc7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hitachi-advises-patch-for-ha-monitor-option-vulner-6c529cc7</guid>
-      <description><![CDATA[A vulnerability in Hitachi HA Monitor Option versions prior to 4.2.6 and 3.2.6 permits potential exploitation. The flaw, identified as CVE-2026-84726, allows unauthorized access to monitoring data and could enable privilege escalation; no active exploitation reported. Hitachi recommends applying the available patch or firmware upgrade promptly; administrators should review the Cyber Centre links for updates.]]></description>
-      <pubDate>Tue, 29 Dec 2026 18:52:46 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ChromeOS Beta Channel Updated to OS 16905.31.0</title>
-      <link>https://secubuzz.com/news/chromeos-beta-channel-updated-to-os-16905-31-0-8fb2390b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-beta-channel-updated-to-os-16905-31-0-8fb2390b</guid>
-      <description><![CDATA[Google released a beta channel update for ChromeOS devices, upgrading OS to 16905.31.0 and browser to 160.0.8195.88. The update addresses multiple stability and security improvements, though no specific vulnerability is disclosed. Users should install the update via the system settings or wait for the stable channel release to ensure compatibility.]]></description>
-      <pubDate>Tue, 29 Dec 2026 18:38:43 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Google Confirms Gemini 4 Code Theft via Credential Exploit</title>
-      <link>https://secubuzz.com/news/google-confirms-gemini-4-code-theft-via-credential-8904aec8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-confirms-gemini-4-code-theft-via-credential-8904aec8</guid>
-      <description><![CDATA[Google confirmed a breach of its cloud testing environment that exposed source code from two Gemini 4 AI models, including Hydrogen and Carbon. Attackers leveraged a compromised employee credential to gain unauthorized read access, but no customer, user, or training data was accessed. Google isolated the environment, is investigating, and tightening credential controls to prevent future incidents.]]></description>
-      <pubDate>Tue, 29 Dec 2026 17:58:28 GMT</pubDate>
-      <source url="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>UKUI Control Center D-Bus Proxy Flaw Enables Local RCE</title>
-      <link>https://secubuzz.com/news/ukui-control-center-d-bus-proxy-flaw-enables-local-3980ea9e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ukui-control-center-d-bus-proxy-flaw-enables-local-3980ea9e</guid>
-      <description><![CDATA[UKUI Control Center’s setaptproxy D-Bus method fails to validate proxy host and port parameters, letting a local attacker inject arbitrary configuration files. Injected apt.conf.d and profile.d entries can execute code with administrator privileges, granting full system control. Apply the latest UKUI update or remove the vulnerable D-Bus method to mitigate the risk.]]></description>
-      <pubDate>Tue, 29 Dec 2026 17:27:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9935-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

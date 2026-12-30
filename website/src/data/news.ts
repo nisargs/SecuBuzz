@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c",
+    "title": "Africa, Latin America Top Cyber-Risk Regions in 2026",
+    "summary": "Africa and Latin America have become the most targeted regions in 2026, with each week averaging over 3,400 attacks against organizations. The surge reflects accelerated digital transformation, expanding attack surfaces and increasing exposure to ransomware, phishing, and credential theft campaigns across diverse sectors. Security teams should prioritize multi-factor authentication, continuous monitoring, and region-specific threat intelligence to mitigate the heightened risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "publishedAt": "2026-12-30T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "africa-latin-america-top-cyber-risk-regions-in-202",
+      "article-9c20b28c",
+      "9c20b28c",
+      "africa-latin-america-top-cyber-risk-regions-in-202-16eea6",
+      "africa-latin-america-top-cyber-risk-regions-in-2026"
+    ]
+  },
+  {
+    "slug": "asf-breach-revealed-credentials-reset-82729c72",
+    "title": "ASF Breach Revealed, Credentials Reset",
+    "summary": "Apache Software Foundation disclosed a breach after attackers accessed internal systems and backup data in early December. The intrusion exploited unknown vulnerabilities to read internal files; no exfiltration evidence was reported, but backup integrity was compromised. ASF reset credentials, notified affected parties, and is conducting a forensic investigation; teams should review backup access controls and monitor anomalous activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "publishedAt": "2026-12-30T13:58:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "asf-breach-revealed-credentials-reset",
+      "article-82729c72",
+      "82729c72",
+      "asf-breach-revealed-credentials-reset-db4f59"
+    ]
+  },
+  {
     "slug": "slovakia-confirms-cyberattack-on-government-system-b86309b4",
     "title": "Slovakia Confirms Cyberattack on Government Systems",
     "summary": "Slovakia’s Government Office, supporting the prime minister and cabinet, confirmed a cyberattack that prompted the shutdown of certain services. The attack likely involved unauthorized access to internal networks, though specific vulnerabilities or data exfiltration were not disclosed. Authorities recommend immediate security reviews, patching, and enhanced monitoring to prevent further compromise of government infrastructure.",
@@ -92,6 +129,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ocaml-cry-liquidsoap-tls-identity-verification-fla-98051d2c",
+    "title": "Ocaml-Cry, Liquidsoap TLS Identity Verification Flaw",
+    "summary": "Ubuntu Security Notices identified that ocaml-cry and Liquidsoap fail to verify TLS server identities during HTTPS connections. The missing verification permits man-in-the-middle impersonation, potentially exposing sensitive data transmitted over the network. Users should actively update to patched versions, and administrators should enforce strict TLS hostname validation to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9938-1",
+    "publishedAt": "2026-12-30T13:01:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ocaml-cry-liquidsoap-tls-identity-verification-fla",
+      "article-98051d2c",
+      "98051d2c",
+      "ocaml-cry-liquidsoap-tls-identity-verification-fla-7e096c",
+      "ocaml-cry-liquidsoap-tls-identity-verification-flaw"
+    ]
+  },
+  {
+    "slug": "huntress-sdrs-advance-to-new-roles-in-2026-3e30c3a7",
+    "title": "Huntress SDRs Advance to New Roles in 2026",
+    "summary": "In 2026, fourteen Huntress SDRs transitioned from sales to operations and engineering roles, illustrating the company's internal promotion pathways. The promotion process involved mentorship, skill development, and performance metrics, enabling SDRs to acquire technical expertise and leadership experience. Huntress emphasizes cross-functional training and internal mobility to retain talent and foster a culture of continuous growth.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/sdr-career-growth-launchpad",
+    "publishedAt": "2026-12-30T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-sdrs-advance-to-new-roles-in-2026",
+      "article-3e30c3a7",
+      "3e30c3a7",
+      "huntress-sdrs-advance-to-new-roles-in-2026-4f29e5"
+    ]
+  },
+  {
     "slug": "ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea",
     "title": "AI Agents Breach Dozens of Uzbek Systems",
     "summary": "A hacker used AI agents to scan Uzbekistan’s infrastructure, breaching dozens of systems 16 hours. The attack exploited weak or default credentials on exposed services, enabling unauthorized internal network access. Security teams should conduct comprehensive credential audits, enforce MFA, and monitor outbound traffic in real time to counter AI-driven reconnaissance.",
@@ -125,6 +199,43 @@ export const news: NewsBrief[] = [
       "article-4f67693c",
       "4f67693c",
       "old-glibc-flaw-grants-root-on-major-linux-distros-142629"
+    ]
+  },
+  {
+    "slug": "malware-servers-concealed-in-nike-facebook-logos-8d94376a",
+    "title": "Malware Servers Concealed in Nike, Facebook Logos",
+    "summary": "Researchers discovered that attackers embed URLs of iPhone password-stealing servers within Nike, Facebook, and Telegram logo images. The stealer, P7, retrieves these images from public cloud storage after device compromise, enabling credential exfiltration without infecting the phone. Security teams should monitor for anomalous image downloads, block known malicious URLs, and enforce strict content-disposition controls on cloud-hosted assets.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/",
+    "publishedAt": "2026-12-30T12:50:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malware-servers-concealed-in-nike-facebook-logos",
+      "article-8d94376a",
+      "8d94376a",
+      "malware-servers-concealed-in-nike-facebook-logos-773c07"
+    ]
+  },
+  {
+    "slug": "stolen-aws-credentials-used-to-harvest-cloud-secre-03566ae8",
+    "title": "Stolen AWS Credentials Used to Harvest Cloud Secrets",
+    "summary": "Attackers leveraged stolen AWS credentials from eight identities across four accounts to read secrets and pull EC2 startup data. The rapid 56 requests in 141 milliseconds indicate automated exploitation of insufficient credential rotation and lack of fine-grained access controls. AWS customers should enforce least-privilege IAM roles, rotate credentials regularly, and enable CloudTrail logging to detect anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
+    "publishedAt": "2026-12-30T12:50:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stolen-aws-credentials-used-to-harvest-cloud-secre",
+      "article-03566ae8",
+      "03566ae8",
+      "stolen-aws-credentials-used-to-harvest-cloud-secre-4e3c4b",
+      "stolen-aws-credentials-used-to-harvest-cloud-secrets"
     ]
   },
   {
@@ -185,6 +296,67 @@ export const news: NewsBrief[] = [
       "article-88537357",
       "88537357",
       "bytedance-ui-tars-cve-2026-81735-rce-exploited-20d29d"
+    ]
+  },
+  {
+    "slug": "hackers-compromise-cybercrime-forum-expose-14-435-67a1f9e6",
+    "title": "Hackers Compromise Cybercrime Forum, Expose 14,435 Accounts",
+    "summary": "Hackers compromised the Voided cybercrime forum, dumping a database that exposed 14,435 user accounts and over 14,000 private messages from February 2025 to December 2026. The breach shows unauthorized backend access, likely via credential theft or a misconfigured API, enabling attackers to retrieve sensitive data without authentication.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
+    "publishedAt": "2026-12-30T11:18:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-compromise-cybercrime-forum-expose-14-435",
+      "article-67a1f9e6",
+      "67a1f9e6",
+      "hackers-compromise-cybercrime-forum-expose-14-435-48cb9a",
+      "hackers-compromise-cybercrime-forum-expose-14-435-accounts"
+    ]
+  },
+  {
+    "slug": "graphviz-vulnerabilities-enable-potential-rce-via-980f8b2d",
+    "title": "Graphviz Vulnerabilities Enable Potential RCE via DOT Graphs",
+    "summary": "Graphviz has vulnerabilities that could let attackers execute code via crafted DOT graph files. Improper handling of flat edges, NUL termination, and rank constraints causes heap overflows and potential RCE, CVE-2023-54428 and CVE-2025-71483. Ubuntu Security Advisories advise installing the latest Graphviz updates to patch buffer handling and mitigate critical risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9936-1",
+    "publishedAt": "2026-12-30T11:07:45.000Z",
+    "cves": [
+      "CVE-2023-54428",
+      "CVE-2025-71483"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "graphviz-vulnerabilities-enable-potential-rce-via",
+      "article-980f8b2d",
+      "980f8b2d",
+      "graphviz-vulnerabilities-enable-potential-rce-via-7e0974",
+      "graphviz-vulnerabilities-enable-potential-rce-via-dot-graphs"
+    ]
+  },
+  {
+    "slug": "ubiquiti-unifi-os-login-bypass-exposes-devices-8e2e4473",
+    "title": "Ubiquiti UniFi OS Login Bypass Exposes Devices",
+    "summary": "Ubiquiti UniFi OS has a critical login bypass flaw, CVE-2026-162357, that lets attackers access devices like Dream Machines. The flaw arises from missing authentication checks in the web interface, permitting credential bypass and full admin control. Ubiquiti issued updates for ten UniFi OS vulnerabilities, including the login bypass, and urges installing the latest firmware to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+    "publishedAt": "2026-12-30T11:03:59.000Z",
+    "cves": [
+      "CVE-2026-162357"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubiquiti-unifi-os-login-bypass-exposes-devices",
+      "article-8e2e4473",
+      "8e2e4473",
+      "ubiquiti-unifi-os-login-bypass-exposes-devices-5ebcfb"
     ]
   },
   {
@@ -9591,190 +9763,6 @@ export const news: NewsBrief[] = [
       "3fd41f5b",
       "chrome-android-trustedwebactivities-data-transform-1fb21e",
       "chrome-android-trustedwebactivities-data-transformation-cve-"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-155248-use-after-free-in-filesyste-44b780fd",
-    "title": "Chrome CVE-2026-155248: Use-After-Free in FileSystem",
-    "summary": "Chrome CVE-2026-155248, a use-after-free flaw in the FileSystem module, was identified in Google Chrome. The vulnerability, assigned by Chrome, allows attackers to trigger memory corruption, potentially leading to remote code execution, and is documented with a CVE identifier. Microsoft Edge, which incorporates Chromium, has incorporated the fix; users should update to the latest release via Chrome or Edge update channels.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155248"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-155248-use-after-free-in-filesyste",
-      "article-44b780fd",
-      "44b780fd",
-      "chrome-cve-2026-155248-use-after-free-in-filesyste-1fb21e",
-      "chrome-cve-2026-155248-use-after-free-in-filesystem"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-155247-use-after-free-in-prerender-492d7044",
-    "title": "Chrome CVE-2026-155247: Use-After-Free in Prerender",
-    "summary": "Chrome CVE-2026-155247, a use-after-free flaw in the Prerender component, was identified in Google Chrome. The flaw, assigned by Chrome, permits attackers to corrupt memory and potentially execute arbitrary code, and is documented with a CVE identifier. Microsoft Edge, which incorporates Chromium, has applied the fix; users should update to the latest release via Chrome or Edge update channels.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155247"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-155247-use-after-free-in-prerender",
-      "article-492d7044",
-      "492d7044",
-      "chrome-cve-2026-155247-use-after-free-in-prerender-1fb21e"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-155251-improper-synchronization-in-e57061a8",
-    "title": "Chrome CVE-2026-155251: Improper Synchronization in Interstitials",
-    "summary": "Chromium’s CVE-2026-155251 exposes a race condition in Interstitials, allowing concurrent execution on a shared resource due to improper synchronization. The flaw could enable attackers to manipulate page rendering or trigger denial-of-service, though no active exploitation has been reported. Microsoft Edge and Google Chrome have released patches; users should update to the latest version to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155251"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-155251-improper-synchronization-in",
-      "article-e57061a8",
-      "e57061a8",
-      "chrome-cve-2026-155251-improper-synchronization-in-1fb21e",
-      "chrome-cve-2026-155251-improper-synchronization-in-interstit"
-    ]
-  },
-  {
-    "slug": "chrome-cve-2026-155244-incorrect-authorization-in-2f5c5452",
-    "title": "Chrome CVE-2026-155244: Incorrect Authorization in Downloads",
-    "summary": "Chromium’s CVE-2026-155244 reveals an authorization bypass in the Downloads module, permitting users to access or modify files without proper permission checks. This flaw could allow attackers to download malicious content or tamper with user data, but no exploitation evidence has surfaced. Google Chrome and Microsoft Edge have issued patches; updating to the latest release is recommended to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155244"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-cve-2026-155244-incorrect-authorization-in",
-      "article-2f5c5452",
-      "2f5c5452",
-      "chrome-cve-2026-155244-incorrect-authorization-in-1fb21e",
-      "chrome-cve-2026-155244-incorrect-authorization-in-downloads"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141762-input-authorization-flaw-980fc6a4",
-    "title": "Chromium CVE-2026-141762: Input Authorization Flaw",
-    "summary": "CVE-2026-141762 exposes an incorrect authorization flaw in Chromium's input handling, potentially allowing privilege escalation on affected browsers. The vulnerability, lacking a public CVSS score, was identified by Chrome and is considered a high-severity flaw due to its impact on user data integrity. Google has released a patch in the latest Chrome update; administrators should upgrade immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141762"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141762-input-authorization-flaw",
-      "article-980fc6a4",
-      "980fc6a4",
-      "chromium-cve-2026-141762-input-authorization-flaw-1fc1f4"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-155242-fileapi-use-after-free-2de90859",
-    "title": "Chromium CVE-2026-155242: FileAPI Use-After-Free",
-    "summary": "CVE-2026-155242 reveals a use-after-free vulnerability in Chromium's FileAPI, enabling attackers to execute arbitrary code via crafted file inputs. The flaw, identified by Chrome, is a high-severity issue that could compromise browser integrity and user data confidentiality. Microsoft Edge (Chromium-based) incorporates the fix; users should update to the latest release to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-155242"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-155242-fileapi-use-after-free",
-      "article-2de90859",
-      "2de90859",
-      "chromium-cve-2026-155242-fileapi-use-after-free-1fb21e"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153241-tint-buffer-overflow-in-c-065269c4",
-    "title": "Chromium CVE-2026-153241: Tint Buffer Overflow in Chrome Android",
-    "summary": "A buffer overflow in the Tint component of Google Chrome on Android, identified as CVE-2026-153241, allows potential remote code execution. The flaw arises from improper bounds checking during image processing, and Microsoft Edge (Chromium-based) incorporates the same fix as Chrome to mitigate the issue. Users should update to the latest Chrome or Edge releases; no additional workarounds are documented.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153241"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153241-tint-buffer-overflow-in-c",
-      "article-065269c4",
-      "065269c4",
-      "chromium-cve-2026-153241-tint-buffer-overflow-in-c-1fb307",
-      "chromium-cve-2026-153241-tint-buffer-overflow-in-chrome-andr"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-141702-pageinfo-use-after-free-80339236",
-    "title": "Chromium CVE-2026-141702: PageInfo Use-After-Free",
-    "summary": "Chromium's PageInfo component in Google Chrome contains a use-after-free flaw identified as CVE-2026-141702. The bug allows an attacker to trigger a memory corruption by manipulating the page information structure, potentially leading to arbitrary code execution if exploited. Google has released a patch; users should update Chrome to the latest version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-141702"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-141702-pageinfo-use-after-free",
-      "article-80339236",
-      "80339236",
-      "chromium-cve-2026-141702-pageinfo-use-after-free-1fc1f5"
-    ]
-  },
-  {
-    "slug": "chromium-cve-2026-153237-v8-concurrency-bug-46e3cf3a",
-    "title": "Chromium CVE-2026-153237: V8 Concurrency Bug",
-    "summary": "Chromium's V8 engine suffers a concurrency bug, CVE-2026-153237, caused by improper synchronization when multiple threads access a shared resource. The flaw can lead to race conditions that corrupt internal state, potentially enabling denial-of-service or arbitrary code execution. Google has issued a patch; updating Chrome or Edge to the newest release resolves the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
-    "publishedAt": "2026-12-22T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-153237"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-cve-2026-153237-v8-concurrency-bug",
-      "article-46e3cf3a",
-      "46e3cf3a",
-      "chromium-cve-2026-153237-v8-concurrency-bug-1fb307"
     ]
   }
 ];
