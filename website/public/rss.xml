@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:43:29 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff</title>
+      <link>https://secubuzz.com/news/nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e</guid>
+      <description><![CDATA[NIST has deprecated the P-256 and Ed25519 algorithms, widely used for digital signatures and key exchange. The deprecation takes effect December 31, 2027, eight years earlier than planned, and new signatures or key establishments using these algorithms will be disallowed. Entities should migrate to alternatives like P-384 or Ed448 and update cryptographic libraries before the cutoff to remain compliant.]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:17:50 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Zoho Employee Accounts Compromised, Customer Data Stolen</title>
+      <link>https://secubuzz.com/news/zoho-employee-accounts-compromised-customer-data-s-eaaf134e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zoho-employee-accounts-compromised-customer-data-s-eaaf134e</guid>
+      <description><![CDATA[Attackers compromised two Zoho employee accounts via social engineering and used one account to copy customer data from Zoho’s internal records system. The breach did not expose credentials, payment card numbers, or bank account details, but it did reveal non-financial customer information. Zoho is investigating; security teams should review access controls, enforce MFA, and monitor for anomalous data exfiltration.]]></description>
+      <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell</title>
       <link>https://secubuzz.com/news/ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-b1dfcb67</link>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 08:19:59 GMT</pubDate>
       <source url="https://cybersecuritynews.com/jio-payments-bank-cyber-incident/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Fake Microsoft Updates Install Banking Credential-Stealing Extension</title>
-      <link>https://secubuzz.com/news/fake-microsoft-updates-install-banking-credential-8eee92aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-microsoft-updates-install-banking-credential-8eee92aa</guid>
-      <description><![CDATA[Attackers disguise malicious Windows scripts as Microsoft updates to install a browser extension stealing banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer but monitors entries on selected websites, exposing users even on their bank’s real site. Security teams should warn users to avoid fake update prompts and verify browser extensions.]]></description>
-      <pubDate>Wed, 30 Dec 2026 08:09:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-microsoft-updates/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CrowdStrike Guidance on Agentic Offensive Frameworks</title>
-      <link>https://secubuzz.com/news/crowdstrike-guidance-on-agentic-offensive-framewor-30bcea99</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crowdstrike-guidance-on-agentic-offensive-framewor-30bcea99</guid>
-      <description><![CDATA[CrowdStrike releases guidance to mitigate agentic offensive frameworks targeting enterprise networks via the Falcon Platform. The advisory addresses advanced adversarial frameworks that automate attack stages, potentially bypassing traditional detection by exploiting misconfigurations and privilege escalation. CrowdStrike recommends deploying the latest Falcon sensor updates, enabling behavioral analytics, and configuring endpoint detection rules to detect anomalous agentic activity.]]></description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
-      <source url="https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/">CrowdStrike</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e",
+    "title": "NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff",
+    "summary": "NIST has deprecated the P-256 and Ed25519 algorithms, widely used for digital signatures and key exchange. The deprecation takes effect December 31, 2027, eight years earlier than planned, and new signatures or key establishments using these algorithms will be disallowed. Entities should migrate to alternatives like P-384 or Ed448 and update cryptographic libraries before the cutoff to remain compliant.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "publishedAt": "2026-12-31T02:17:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff",
+      "article-d235f78e",
+      "d235f78e",
+      "nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-3ae66a"
+    ]
+  },
+  {
+    "slug": "zoho-employee-accounts-compromised-customer-data-s-eaaf134e",
+    "title": "Zoho Employee Accounts Compromised, Customer Data Stolen",
+    "summary": "Attackers compromised two Zoho employee accounts via social engineering and used one account to copy customer data from Zoho’s internal records system. The breach did not expose credentials, payment card numbers, or bank account details, but it did reveal non-financial customer information. Zoho is investigating; security teams should review access controls, enforce MFA, and monitor for anomalous data exfiltration.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "publishedAt": "2026-12-31T01:18:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zoho-employee-accounts-compromised-customer-data-s",
+      "article-eaaf134e",
+      "eaaf134e",
+      "zoho-employee-accounts-compromised-customer-data-s-529af5",
+      "zoho-employee-accounts-compromised-customer-data-stolen"
+    ]
+  },
+  {
     "slug": "ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-b1dfcb67",
     "title": "AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell",
     "summary": "AI-assisted Numa exploited HaloPSA’s anonymous ticket-creation API to create tickets without authentication. The attack, observed on December 3 2026, preceded the public disclosure of the Halo2Shell vulnerability and indicates a Russian-speaking operator used the tool to probe and potentially compromise websites.",
@@ -9784,42 +9821,6 @@ export const news: NewsBrief[] = [
       "article-8949d20d",
       "8949d20d",
       "apple-releases-macos-27-4-beta-1-v2-2889c7"
-    ]
-  },
-  {
-    "slug": "apple-unveils-ios-27-4-beta-1-5a18f89c",
-    "title": "Apple Unveils iOS 27.4 Beta 1",
-    "summary": "Apple released iOS 27.4 beta 1 version 2 (24D5036l) as part of its ongoing beta program. The update contains unspecified changes and improvements, with release notes available for download. Beta testers should install the build to evaluate new functionality and report any issues to Apple.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222f/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-unveils-ios-27-4-beta-1",
-      "article-5a18f89c",
-      "5a18f89c",
-      "apple-unveils-ios-27-4-beta-1-2889c7"
-    ]
-  },
-  {
-    "slug": "apple-releases-ipados-27-4-beta-1-b16ff20a",
-    "title": "Apple Releases iPadOS 27.4 Beta 1",
-    "summary": "Apple released iPadOS 27.4 beta 1 version 2 (24D5036l) as part of its beta testing cycle, preparing for the next upcoming release in the next. The build includes unspecified changes and enhancements, with release notes available for download. Users should install the beta to evaluate new features and report any issues to Apple.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222e/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ipados-27-4-beta-1",
-      "article-b16ff20a",
-      "b16ff20a",
-      "apple-releases-ipados-27-4-beta-1-2889c7"
     ]
   }
 ];
