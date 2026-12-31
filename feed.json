@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-31T08:51:31.000Z",
+    "ingestedAt": "2026-12-31T09:43:36.586Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
     "sourceUrl": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
     "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
@@ -15,6 +32,22 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+    "title": "Top AI-Driven DevOps Tools for 2027",
+    "headline": "Top AI-Driven DevOps Tools for 2027",
+    "summary": "The article ranks ten AI-driven DevOps tools set to lead the market in 2027, emphasizing their automation of build, test, and deployment pipelines. It highlights that human judgment remains the weakest link, raising risk when thousands of changes occur daily in production. Teams should enforce monitoring, automated rollback, and code review to mitigate human error as AI tools mature.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-31T07:21:13.000Z",
+    "ingestedAt": "2026-12-31T09:43:46.866Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+    "additionalSources": []
   },
   {
     "id": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
@@ -397,6 +430,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+    "additionalSources": []
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33662",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33662",
+    "title": "Reflection on Physical Security and AI Grammar",
+    "headline": "Reflection on Physical Security and AI Grammar",
+    "summary": "The post reflects on physical security and human behavior, noting the author's intent to critique AI's role in grammar correction. It describes an attempt to write a long, unbroken sentence to test AI spellcheck and grammar enforcement, ultimately concluding the experiment. No security incident or vulnerability is reported; the piece serves as a personal commentary on human versus AI interaction.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-12-30T15:45:03.000Z",
+    "ingestedAt": "2026-12-31T09:43:46.866Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33662",
     "additionalSources": []
   },
   {
@@ -8357,54 +8406,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:121644",
-    "additionalSources": []
-  },
-  {
-    "id": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-    "sourceUrl": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-    "title": "FTC sues Roblox over child-predator chat failures",
-    "headline": "FTC sues Roblox over child-predator chat failures",
-    "summary": "The FTC sued Roblox, alleging the platform failed to protect children from predators via its in-game chat. The complaint claims unsupervised chat interactions could expose minors to sexual predators, violating child-protection laws. Roblox must enhance moderation, enforce stricter age verification, and adopt comprehensive robust industry safeguards to meet FTC requirements.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Record",
-    "publishedAt": "2026-12-22T18:14:00.000Z",
-    "ingestedAt": "2026-12-22T19:38:16.090Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121642",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121642",
-    "title": "Red Hat Issues dbus Update for RHEL 8.8 SAP",
-    "headline": "Red Hat Issues dbus Update for RHEL 8.8 SAP",
-    "summary": "Red Hat released a dbus update for RHEL 8.8 SAP and Telecom, addressing a critical flaw that could enable unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T18:06:38.000Z",
-    "ingestedAt": "2026-12-23T02:32:06.236Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121642",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121626",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121626",
-    "title": "Red Hat Releases dbus Security Update for RHEL 10.2",
-    "headline": "Red Hat Releases dbus Security Update for RHEL 10.2",
-    "summary": "Red Hat released a dbus security update for Red Hat Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available via the referenced CVE links. Users should apply the patch immediately and verify that dbus is running the latest version to mitigate potential exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T18:03:28.000Z",
-    "ingestedAt": "2026-12-23T03:43:32.221Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121626",
     "additionalSources": []
   }
 ]

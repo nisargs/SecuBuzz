@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
+      <link>https://secubuzz.com/news/anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90</guid>
+      <description><![CDATA[Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:51:31 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions</title>
       <link>https://secubuzz.com/news/new-tarantula-stealer-malware-targets-30-browsers-58f04350</link>
@@ -14,6 +23,15 @@
       <description><![CDATA[Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.]]></description>
       <pubDate>Thu, 31 Dec 2026 07:57:01 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-tarantula-stealer-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top AI-Driven DevOps Tools for 2027</title>
+      <link>https://secubuzz.com/news/top-ai-driven-devops-tools-for-2027-39a728bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-ai-driven-devops-tools-for-2027-39a728bd</guid>
+      <description><![CDATA[The article ranks ten AI-driven DevOps tools set to lead the market in 2027, emphasizing their automation of build, test, and deployment pipelines. It highlights that human judgment remains the weakest link, raising risk when thousands of changes occur daily in production. Teams should enforce monitoring, automated rollback, and code review to mitigate human error as AI tools mature.]]></description>
+      <pubDate>Thu, 31 Dec 2026 07:21:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/10-leading-ai-devops-tools/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -224,6 +242,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Reflection on Physical Security and AI Grammar</title>
+      <link>https://secubuzz.com/news/reflection-on-physical-security-and-ai-grammar-f0252839</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/reflection-on-physical-security-and-ai-grammar-f0252839</guid>
+      <description><![CDATA[The post reflects on physical security and human behavior, noting the author's intent to critique AI's role in grammar correction. It describes an attempt to write a long, unbroken sentence to test AI spellcheck and grammar enforcement, ultimately concluding the experiment. No security incident or vulnerability is reported; the piece serves as a personal commentary on human versus AI interaction.]]></description>
+      <pubDate>Wed, 30 Dec 2026 15:45:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33662">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Fake IT Support Hackers Exfiltrate 44GB via SynkLoader</title>
       <link>https://secubuzz.com/news/fake-it-support-hackers-exfiltrate-44gb-via-synklo-832f4950</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fake-it-support-hackers-exfiltrate-44gb-via-synklo-832f4950</guid>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 10:29:57 GMT</pubDate>
       <source url="https://cybersecuritynews.com/mistral-ai-breach/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Cacti Zero-Day Enables Remote Admin Account Creation</title>
-      <link>https://secubuzz.com/news/cacti-zero-day-enables-remote-admin-account-creati-805d0799</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cacti-zero-day-enables-remote-admin-account-creati-805d0799</guid>
-      <description><![CDATA[A critical zero-day in Cacti versions 1.2.0 through 1.2.31 permits remote attackers to create permanent administrator accounts without existing credentials. The flaw bypasses authentication logic in Cacti when deployed behind NGINX and PHP-FPM, allowing unauthenticated code execution. Cacti recommends upgrading to 1.2.32 or later and applying the vendor’s patch to block unauthorized admin access.]]></description>
-      <pubDate>Wed, 30 Dec 2026 10:27:22 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cacti-zero-day-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>iOS 27 iPhones Bypass Defender, Open Phishing Sites</title>
-      <link>https://secubuzz.com/news/ios-27-iphones-bypass-defender-open-phishing-sites-e9b15e1c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-iphones-bypass-defender-open-phishing-sites-e9b15e1c</guid>
-      <description><![CDATA[Microsoft warned that iPhones on iOS 27 can open phishing sites even when Defender for Endpoint blocks them. The flaw stems from Apple’s Connectivity Assist feature, which overrides Defender Web Protection and allows blocked URLs to load. Users should disable Connectivity Assist while keeping Defender Web Protection enabled, and Microsoft has not yet released a permanent fix.]]></description>
-      <pubDate>Wed, 30 Dec 2026 10:23:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ios-27-defender-phishing-blocks/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PaperCut Zero-Day Flaws Compromise Internet-Exposed Print Servers</title>
-      <link>https://secubuzz.com/news/papercut-zero-day-flaws-compromise-internet-expose-3299af75</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-zero-day-flaws-compromise-internet-expose-3299af75</guid>
-      <description><![CDATA[PaperCut NG and MF print servers exposed to the internet were compromised by zero-day flaws that enabled remote code execution. The vulnerabilities allow attackers to run arbitrary commands on the server, creating a persistent foothold without authentication. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, and urges administrators to apply the updates immediately to mitigate the risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 10:09:22 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/papercut-zero-day-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

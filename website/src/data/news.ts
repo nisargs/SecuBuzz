@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "publishedAt": "2026-12-31T08:51:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-also-faced-cyberattack-similar-to-one-th",
+      "article-4f127e90",
+      "4f127e90",
+      "anthropic-also-faced-cyberattack-similar-to-one-th-34ebf6",
+      "anthropic-also-faced-cyberattack-similar-to-one-that-led-to-"
+    ]
+  },
+  {
     "slug": "new-tarantula-stealer-malware-targets-30-browsers-58f04350",
     "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
     "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.",
@@ -27,6 +46,24 @@ export const news: NewsBrief[] = [
       "58f04350",
       "new-tarantula-stealer-malware-targets-30-browsers-31d38d",
       "new-tarantula-stealer-malware-targets-30-browsers-to-steal-p"
+    ]
+  },
+  {
+    "slug": "top-ai-driven-devops-tools-for-2027-39a728bd",
+    "title": "Top AI-Driven DevOps Tools for 2027",
+    "summary": "The article ranks ten AI-driven DevOps tools set to lead the market in 2027, emphasizing their automation of build, test, and deployment pipelines. It highlights that human judgment remains the weakest link, raising risk when thousands of changes occur daily in production. Teams should enforce monitoring, automated rollback, and code review to mitigate human error as AI tools mature.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+    "publishedAt": "2026-12-31T07:21:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ai-driven-devops-tools-for-2027",
+      "article-39a728bd",
+      "39a728bd",
+      "top-ai-driven-devops-tools-for-2027-511211"
     ]
   },
   {
@@ -469,6 +506,24 @@ export const news: NewsBrief[] = [
       "bb795a11",
       "ubiquiti-advises-patching-multiple-product-vulnera-3f0238",
       "ubiquiti-advises-patching-multiple-product-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "reflection-on-physical-security-and-ai-grammar-f0252839",
+    "title": "Reflection on Physical Security and AI Grammar",
+    "summary": "The post reflects on physical security and human behavior, noting the author's intent to critique AI's role in grammar correction. It describes an attempt to write a long, unbroken sentence to test AI spellcheck and grammar enforcement, ultimately concluding the experiment. No security incident or vulnerability is reported; the piece serves as a personal commentary on human versus AI interaction.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33662",
+    "publishedAt": "2026-12-30T15:45:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "reflection-on-physical-security-and-ai-grammar",
+      "article-f0252839",
+      "f0252839",
+      "reflection-on-physical-security-and-ai-grammar-57dd85"
     ]
   },
   {
@@ -9781,61 +9836,6 @@ export const news: NewsBrief[] = [
       "article-d61795cd",
       "d61795cd",
       "red-hat-issues-dbus-security-update-for-rhel-8-4-2efd28"
-    ]
-  },
-  {
-    "slug": "ftc-sues-roblox-over-child-predator-chat-failures-4882c7d4",
-    "title": "FTC sues Roblox over child-predator chat failures",
-    "summary": "The FTC sued Roblox, alleging the platform failed to protect children from predators via its in-game chat. The complaint claims unsupervised chat interactions could expose minors to sexual predators, violating child-protection laws. Roblox must enhance moderation, enforce stricter age verification, and adopt comprehensive robust industry safeguards to meet FTC requirements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-    "publishedAt": "2026-12-22T18:14:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ftc-sues-roblox-over-child-predator-chat-failures",
-      "article-4882c7d4",
-      "4882c7d4",
-      "ftc-sues-roblox-over-child-predator-chat-failures-6ac4a6"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-dbus-update-for-rhel-8-8-sap-cbeea6bf",
-    "title": "Red Hat Issues dbus Update for RHEL 8.8 SAP",
-    "summary": "Red Hat released a dbus update for RHEL 8.8 SAP and Telecom, addressing a critical flaw that could enable unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121642",
-    "publishedAt": "2026-12-22T18:06:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-dbus-update-for-rhel-8-8-sap",
-      "article-cbeea6bf",
-      "cbeea6bf",
-      "red-hat-issues-dbus-update-for-rhel-8-8-sap-2efd28"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-dbus-security-update-for-rhel-10-f09c1663",
-    "title": "Red Hat Releases dbus Security Update for RHEL 10.2",
-    "summary": "Red Hat released a dbus security update for Red Hat Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities. The update carries an Important security impact rating, with CVSS base scores available via the referenced CVE links. Users should apply the patch immediately and verify that dbus is running the latest version to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121626",
-    "publishedAt": "2026-12-22T18:03:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-dbus-security-update-for-rhel-10",
-      "article-f09c1663",
-      "f09c1663",
-      "red-hat-releases-dbus-security-update-for-rhel-10-2efd28",
-      "red-hat-releases-dbus-security-update-for-rhel-10-2"
     ]
   }
 ];
