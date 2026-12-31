@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chicane-open-source-proxy-deceives-ai-attackers-513ed7f9",
+    "title": "Chicane: Open-Source Proxy Deceives AI Attackers",
+    "summary": "Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "publishedAt": "2026-12-31T06:00:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chicane-open-source-proxy-deceives-ai-attackers",
+      "article-513ed7f9",
+      "513ed7f9",
+      "chicane-open-source-proxy-deceives-ai-attackers-23eb8c"
+    ]
+  },
+  {
     "slug": "attackers-exploit-identity-security-blind-spots-7735dde1",
     "title": "Attackers Exploit Identity Security Blind Spots",
     "summary": "Fraudulent job candidates, over-privileged AI agents, and long-unnoticed stolen credentials expose identity-security blind spots in corporate systems. These gaps let attackers bypass authentication, elevate privileges, and persist undetected for months, raising data exfiltration risk. Teams must enforce least-privilege, continuous identity monitoring, and AI-aware access controls to detect and remediate anomalies.",
@@ -9812,24 +9830,6 @@ export const news: NewsBrief[] = [
       "article-f5961fa6",
       "f5961fa6",
       "apple-releases-watchos-27-4-beta-1-security-update-2889c7"
-    ]
-  },
-  {
-    "slug": "apple-releases-tvos-27-4-beta-1-v2-91dd5ab1",
-    "title": "Apple Releases tvOS 27.4 Beta 1 v2",
-    "summary": "Apple released tvOS 27.4 beta 1 v2, adding new features, refining user interface elements, and addressing reported stability issues. The update includes performance improvements, enhanced media handling, minor security patches, and updated documentation for beta developers. Developers should download the beta, test compatibility with existing apps, and report any issues through the Apple Developer portal to expedite fixes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222c/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-tvos-27-4-beta-1-v2",
-      "article-91dd5ab1",
-      "91dd5ab1",
-      "apple-releases-tvos-27-4-beta-1-v2-2889c7"
     ]
   }
 ];

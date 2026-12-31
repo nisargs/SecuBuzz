@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "title": "Chicane: Open-Source Proxy Deceives AI Attackers",
+    "headline": "Chicane: Open-Source Proxy Deceives AI Attackers",
+    "summary": "Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-31T06:00:49.000Z",
+    "ingestedAt": "2026-12-31T07:17:14.540Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
     "title": "Attackers Exploit Identity Security Blind Spots",
@@ -8384,22 +8400,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://developer.apple.com/news/releases/release-20261222a/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://developer.apple.com/news/releases/release-20261222c/",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222c/",
-    "title": "Apple Releases tvOS 27.4 Beta 1 v2",
-    "headline": "Apple Releases tvOS 27.4 Beta 1 v2",
-    "summary": "Apple released tvOS 27.4 beta 1 v2, adding new features, refining user interface elements, and addressing reported stability issues. The update includes performance improvements, enhanced media handling, minor security patches, and updated documentation for beta developers. Developers should download the beta, test compatibility with existing apps, and report any issues through the Apple Developer portal to expedite fixes.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "ingestedAt": "2026-12-23T18:44:09.039Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://developer.apple.com/news/releases/release-20261222c/",
     "additionalSources": []
   }
 ]

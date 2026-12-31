@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:42:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:17:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chicane: Open-Source Proxy Deceives AI Attackers</title>
+      <link>https://secubuzz.com/news/chicane-open-source-proxy-deceives-ai-attackers-513ed7f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chicane-open-source-proxy-deceives-ai-attackers-513ed7f9</guid>
+      <description><![CDATA[Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.]]></description>
+      <pubDate>Thu, 31 Dec 2026 06:00:49 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Attackers Exploit Identity Security Blind Spots</title>
       <link>https://secubuzz.com/news/attackers-exploit-identity-security-blind-spots-7735dde1</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Coinbase hack on Christmas Day targeted the exchange's systems but did not result in customer fund loss. Attackers exploited an unknown vulnerability to access internal systems; no evidence of credential theft or fund transfer; potential data exposure. Coinbase confirmed no funds were moved, issued a security review, and advised customers to monitor accounts; no patch required yet.]]></description>
       <pubDate>Wed, 30 Dec 2026 09:16:32 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Oscar Health Breaches Expose 8.1 Million Users</title>
-      <link>https://secubuzz.com/news/oscar-health-breaches-expose-8-1-million-users-c6e21b03</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oscar-health-breaches-expose-8-1-million-users-c6e21b03</guid>
-      <description><![CDATA[Oscar Health suffered three data breaches exposing contact info, Social Security numbers, and health insurance details of 8.1 million people. Unauthorized access to internal systems enabled attackers to harvest personally identifiable information; no financial theft was reported. Oscar Health notified affected customers, issued a public notice, and is strengthening security controls and monitoring.]]></description>
-      <pubDate>Wed, 30 Dec 2026 09:06:43 GMT</pubDate>
-      <source url="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">SecurityWeek</source>
       <category>Breach</category>
     </item>
   </channel>
