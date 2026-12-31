@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-tarantula-stealer-malware-targets-30-browsers-58f04350",
+    "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
+    "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
+    "publishedAt": "2026-12-31T07:57:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-tarantula-stealer-malware-targets-30-browsers",
+      "article-58f04350",
+      "58f04350",
+      "new-tarantula-stealer-malware-targets-30-browsers-31d38d",
+      "new-tarantula-stealer-malware-targets-30-browsers-to-steal-p"
+    ]
+  },
+  {
+    "slug": "amatera-stealer-launches-hidden-chrome-browser-pos-bfd120a8",
+    "title": "Amatera Stealer Launches Hidden Chrome Browser Post-Theft",
+    "summary": "Amatera Stealer, delivered via ClearFake, exfiltrated 2.45 MB of data from a Windows 10 workstation in 57 seconds, then deployed four payloads. About 90 minutes later, one implant launched a hidden Chrome browser after a remote server stopped, enabling stealthy persistence. Security teams should isolate affected systems, remove all implants, and monitor for hidden browsers; no vendor patch exists.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+    "publishedAt": "2026-12-31T06:41:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "amatera-stealer-launches-hidden-chrome-browser-pos",
+      "article-bfd120a8",
+      "bfd120a8",
+      "amatera-stealer-launches-hidden-chrome-browser-pos-22adaf",
+      "amatera-stealer-launches-hidden-chrome-browser-post-theft"
+    ]
+  },
+  {
     "slug": "chicane-open-source-proxy-deceives-ai-attackers-513ed7f9",
     "title": "Chicane: Open-Source Proxy Deceives AI Attackers",
     "summary": "Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.",
@@ -5336,11 +5374,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "vim-vulnerability-cve-2026-160591-enables-command-2eeb283c",
-    "title": "Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File",
-    "summary": "Vim software suffered a critical flaw (CVE-2026-160591) that allows attackers to execute arbitrary OS commands by opening a crafted text file. The vulnerability bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later to mitigate the risk.",
+    "slug": "vim-vulnerability-cve-2026-160591-allows-arbitrary-9425fb5d",
+    "title": "Vim Vulnerability CVE-2026-160591 Allows Arbitrary Command Execution via Crafted Text File",
+    "summary": "Vim 9.2.1608 and earlier are vulnerable to CVE-2026-160591, allowing attackers to execute arbitrary OS commands by opening a crafted text file. The flaw bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later and disable modeline support to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "publishedAt": "2026-12-28T03:04:29.000Z",
@@ -5351,14 +5389,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/vim-command-execution-flaw/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
       }
     ],
     "aliases": [
-      "vim-vulnerability-cve-2026-160591-enables-command",
-      "article-2eeb283c",
-      "2eeb283c",
-      "vim-vulnerability-cve-2026-160591-enables-command-54bf5d",
-      "vim-vulnerability-cve-2026-160591-enables-command-execution-"
+      "vim-vulnerability-cve-2026-160591-allows-arbitrary",
+      "article-9425fb5d",
+      "9425fb5d",
+      "vim-vulnerability-cve-2026-160591-allows-arbitrary-54bf5d",
+      "vim-vulnerability-cve-2026-160591-allows-arbitrary-command-e"
     ]
   },
   {
@@ -9794,42 +9836,6 @@ export const news: NewsBrief[] = [
       "f09c1663",
       "red-hat-releases-dbus-security-update-for-rhel-10-2efd28",
       "red-hat-releases-dbus-security-update-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kafka-3-2-2-security-update-5c68bd98",
-    "title": "Red Hat Releases Kafka 3.2.2 Security Update",
-    "summary": "Red Hat released Streams for Apache Kafka 3.2.2, fixing multiple security issues in the product. The update is rated Important, with CVSS base scores linked to each CVE in the advisory, indicating moderate to high severity. Apply the update promptly via the Red Hat Customer Portal to mitigate the identified vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121681",
-    "publishedAt": "2026-12-22T18:01:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kafka-3-2-2-security-update",
-      "article-5c68bd98",
-      "5c68bd98",
-      "red-hat-releases-kafka-3-2-2-security-update-2efd28"
-    ]
-  },
-  {
-    "slug": "apple-releases-watchos-27-4-beta-1-security-update-f5961fa6",
-    "title": "Apple Releases watchOS 27.4 Beta 1 Security Update",
-    "summary": "Apple issued a watchOS 27.4 beta 1 v2 update addressing multiple security issues in Apple Watch firmware. The update patches unspecified vulnerabilities that could allow privilege escalation or unauthorized data access; no CVE is listed, but the fix mitigates potential exploitation vectors.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222a/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-watchos-27-4-beta-1-security-update",
-      "article-f5961fa6",
-      "f5961fa6",
-      "apple-releases-watchos-27-4-beta-1-security-update-2889c7"
     ]
   }
 ];

@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
+    "sourceUrl": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
+    "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
+    "headline": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
+    "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-31T07:57:01.000Z",
+    "ingestedAt": "2026-12-31T08:43:40.887Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+    "sourceUrl": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+    "title": "Amatera Stealer Launches Hidden Chrome Browser Post-Theft",
+    "headline": "Amatera Stealer Launches Hidden Chrome Browser Post-Theft",
+    "summary": "Amatera Stealer, delivered via ClearFake, exfiltrated 2.45 MB of data from a Windows 10 workstation in 57 seconds, then deployed four payloads. About 90 minutes later, one implant launched a hidden Chrome browser after a remote server stopped, enabling stealthy persistence. Security teams should isolate affected systems, remove all implants, and monitor for hidden browsers; no vendor patch exists.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-31T06:41:45.000Z",
+    "ingestedAt": "2026-12-31T08:43:50.768Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
     "title": "Chicane: Open-Source Proxy Deceives AI Attackers",
@@ -4516,11 +4549,11 @@
   {
     "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "sourceUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "title": "Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File",
-    "headline": "Vim Vulnerability CVE-2026-160591 Enables Command Execution via Malicious Text File",
-    "summary": "Vim software suffered a critical flaw (CVE-2026-160591) that allows attackers to execute arbitrary OS commands by opening a crafted text file. The vulnerability bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later to mitigate the risk.",
+    "title": "Vim Vulnerability CVE-2026-160591 Allows Arbitrary Command Execution via Crafted Text File",
+    "headline": "Vim Vulnerability CVE-2026-160591 Allows Arbitrary Command Execution via Crafted Text File",
+    "summary": "Vim 9.2.1608 and earlier are vulnerable to CVE-2026-160591, allowing attackers to execute arbitrary OS commands by opening a crafted text file. The flaw bypasses modeline checks, enabling malicious code to run with the victim’s privileges and potentially exfiltrate data. Users must update to Vim 9.2.1608 or later and disable modeline support to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "The Hacker News",
     "publishedAt": "2026-12-28T03:04:29.000Z",
     "ingestedAt": "2026-12-28T03:43:12.640Z",
@@ -4531,6 +4564,10 @@
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/vim-command-execution-flaw/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
       }
     ],
     "cves": [
@@ -8368,38 +8405,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:121626",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121681",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121681",
-    "title": "Red Hat Releases Kafka 3.2.2 Security Update",
-    "headline": "Red Hat Releases Kafka 3.2.2 Security Update",
-    "summary": "Red Hat released Streams for Apache Kafka 3.2.2, fixing multiple security issues in the product. The update is rated Important, with CVSS base scores linked to each CVE in the advisory, indicating moderate to high severity. Apply the update promptly via the Red Hat Customer Portal to mitigate the identified vulnerabilities.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T18:01:26.000Z",
-    "ingestedAt": "2026-12-23T03:43:35.752Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121681",
-    "additionalSources": []
-  },
-  {
-    "id": "https://developer.apple.com/news/releases/release-20261222a/",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222a/",
-    "title": "Apple Releases watchOS 27.4 Beta 1 Security Update",
-    "headline": "Apple Releases watchOS 27.4 Beta 1 Security Update",
-    "summary": "Apple issued a watchOS 27.4 beta 1 v2 update addressing multiple security issues in Apple Watch firmware. The update patches unspecified vulnerabilities that could allow privilege escalation or unauthorized data access; no CVE is listed, but the fix mitigates potential exploitation vectors.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Apple Security Updates",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "ingestedAt": "2026-12-23T23:10:36.135Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://developer.apple.com/news/releases/release-20261222a/",
     "additionalSources": []
   }
 ]

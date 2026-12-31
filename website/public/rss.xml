@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:17:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:44:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions</title>
+      <link>https://secubuzz.com/news/new-tarantula-stealer-malware-targets-30-browsers-58f04350</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-tarantula-stealer-malware-targets-30-browsers-58f04350</guid>
+      <description><![CDATA[Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.]]></description>
+      <pubDate>Thu, 31 Dec 2026 07:57:01 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-tarantula-stealer-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Amatera Stealer Launches Hidden Chrome Browser Post-Theft</title>
+      <link>https://secubuzz.com/news/amatera-stealer-launches-hidden-chrome-browser-pos-bfd120a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/amatera-stealer-launches-hidden-chrome-browser-pos-bfd120a8</guid>
+      <description><![CDATA[Amatera Stealer, delivered via ClearFake, exfiltrated 2.45 MB of data from a Windows 10 workstation in 57 seconds, then deployed four payloads. About 90 minutes later, one implant launched a hidden Chrome browser after a remote server stopped, enabling stealthy persistence. Security teams should isolate affected systems, remove all implants, and monitor for hidden browsers; no vendor patch exists.]]></description>
+      <pubDate>Thu, 31 Dec 2026 06:41:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/clearfake-amatera-stealer/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Chicane: Open-Source Proxy Deceives AI Attackers</title>
       <link>https://secubuzz.com/news/chicane-open-source-proxy-deceives-ai-attackers-513ed7f9</link>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 10:09:22 GMT</pubDate>
       <source url="https://cybersecuritynews.com/papercut-zero-day-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux ConfusedTCP Flaw Enables Remote Server Crashes</title>
-      <link>https://secubuzz.com/news/linux-confusedtcp-flaw-enables-remote-server-crash-384d8c69</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-confusedtcp-flaw-enables-remote-server-crash-384d8c69</guid>
-      <description><![CDATA[A Linux kernel vulnerability, ConfusedTCP, allows a remote attacker to trigger a kernel panic on unpatched servers without authentication. The flaw resides in networking code, causing a DoS that can be exercised via crafted TCP packets. A patch is available in the latest kernel releases; administrators should update to mitigate the crash risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 09:55:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/linux-confusedtcp-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Coinbase Hack Leaves Customer Funds Intact</title>
-      <link>https://secubuzz.com/news/coinbase-hack-leaves-customer-funds-intact-f3e467d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/coinbase-hack-leaves-customer-funds-intact-f3e467d2</guid>
-      <description><![CDATA[Coinbase hack on Christmas Day targeted the exchange's systems but did not result in customer fund loss. Attackers exploited an unknown vulnerability to access internal systems; no evidence of credential theft or fund transfer; potential data exposure. Coinbase confirmed no funds were moved, issued a security review, and advised customers to monitor accounts; no patch required yet.]]></description>
-      <pubDate>Wed, 30 Dec 2026 09:16:32 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
