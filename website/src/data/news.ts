@@ -32,6 +32,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "whatsapp-for-mac-records-198-data-fields-without-r-c26b274f",
+    "title": "WhatsApp for Mac Records 198 Data Fields Without Reading",
+    "summary": "Researchers found WhatsApp for Mac 27.1.19 logs 198 chat activity fields, enabling profile building without decrypting messages. The flaw arises from extensive metadata logging, exposing user interaction patterns while end-to-end encryption remains intact, allowing inference of relationship dynamics. No patch is available; users should monitor updates and consider disabling contact sync to limit data exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+    "publishedAt": "2026-12-31T10:06:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-for-mac-records-198-data-fields-without-r",
+      "article-c26b274f",
+      "c26b274f",
+      "whatsapp-for-mac-records-198-data-fields-without-r-57476a",
+      "whatsapp-for-mac-records-198-data-fields-without-reading"
+    ]
+  },
+  {
     "slug": "anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0",
     "title": "Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft",
     "summary": "Anthropic detected and blocked unsuccessful breach attempts linked to the recent Google Gemini source code theft incident. Attackers targeted Anthropic's systems concurrently with Google's breach but failed to compromise any data or infrastructure. Anthropic is now reviewing its security posture and closely coordinating shared threat intelligence with Google to prevent future intrusions.",
@@ -9839,25 +9858,6 @@ export const news: NewsBrief[] = [
       "article-0ed138b0",
       "0ed138b0",
       "teen-operates-ai-built-darkweb-drug-marketplace-61c2ed"
-    ]
-  },
-  {
-    "slug": "kernel-rt-update-addresses-privilege-escalation-fl-8270b7ae",
-    "title": "Kernel-rt Update Addresses Privilege Escalation Flaws",
-    "summary": "Red Hat released a kernel-rt update for RHEL 9.2 SAP Solutions, fixing privilege escalation and denial-of-service flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the kernel-rt patch immediately via standard update channels, covering all affected modules.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121704",
-    "publishedAt": "2026-12-22T18:46:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kernel-rt-update-addresses-privilege-escalation-fl",
-      "article-8270b7ae",
-      "8270b7ae",
-      "kernel-rt-update-addresses-privilege-escalation-fl-2efd2b",
-      "kernel-rt-update-addresses-privilege-escalation-flaws"
     ]
   }
 ];

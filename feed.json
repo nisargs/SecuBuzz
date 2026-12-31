@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+    "sourceUrl": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+    "title": "WhatsApp for Mac Records 198 Data Fields Without Reading",
+    "headline": "WhatsApp for Mac Records 198 Data Fields Without Reading",
+    "summary": "Researchers found WhatsApp for Mac 27.1.19 logs 198 chat activity fields, enabling profile building without decrypting messages. The flaw arises from extensive metadata logging, exposing user interaction patterns while end-to-end encryption remains intact, allowing inference of relationship dynamics. No patch is available; users should monitor updates and consider disabling contact sync to limit data exposure.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-31T10:06:36.000Z",
+    "ingestedAt": "2026-12-31T11:45:35.288Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
     "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
     "title": "Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft",
@@ -8404,22 +8420,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121704",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121704",
-    "title": "Kernel-rt Update Addresses Privilege Escalation Flaws",
-    "headline": "Kernel-rt Update Addresses Privilege Escalation Flaws",
-    "summary": "Red Hat released a kernel-rt update for RHEL 9.2 SAP Solutions, fixing privilege escalation and denial-of-service flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the kernel-rt patch immediately via standard update channels, covering all affected modules.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T18:46:31.000Z",
-    "ingestedAt": "2026-12-22T19:37:28.471Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121704",
     "additionalSources": []
   }
 ]
