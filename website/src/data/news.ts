@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "brunello-cucinelli-faces-data-theft-and-ransom-dem-48d79f5f",
+    "title": "Brunello Cucinelli Faces Data Theft and Ransom Demand",
+    "summary": "Brunello Cucinelli reported a data theft and ransom demand received on December 30, possibly linked to a prior breach of four Italian luxury brands. The incident exposed customer and corporate data, though the full scope is under investigation; attackers used ransomware tactics to pressure payment. Brunello Cucinelli is conducting forensics and advising customers to monitor accounts and change passwords.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "publishedAt": "2026-12-31T14:37:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "brunello-cucinelli-faces-data-theft-and-ransom-dem",
+      "article-48d79f5f",
+      "48d79f5f",
+      "brunello-cucinelli-faces-data-theft-and-ransom-dem-71c381",
+      "brunello-cucinelli-faces-data-theft-and-ransom-demand"
+    ]
+  },
+  {
     "slug": "france-shuts-state-sites-after-unprecedented-cyber-41f6b0ab",
     "title": "France Shuts State Sites After Unprecedented Cyber Intrusion",
     "summary": "French government shut its tax portal and halted driver-license applications after a cyber intrusion targeting state websites. The attack exploited an undisclosed vulnerability in the web application, allowing unauthorized access and service disruption, affecting millions of citizens and exposing sensitive tax data. Authorities are conducting forensic investigations, applying emergency patches, and restoring services once security controls are verified.",
@@ -159,6 +178,24 @@ export const news: NewsBrief[] = [
       "d32eff00",
       "github-rushes-to-fix-flaw-that-could-compromise-ci-4933fa",
       "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl"
+    ]
+  },
+  {
+    "slug": "google-ads-drive-iphone-malware-theft-3e7ad571",
+    "title": "Google Ads Drive iPhone Malware Theft",
+    "summary": "Hackers used Google Display Ads to redirect iPhone users to a fake streaming site that could deploy password-stealing malware. The malware, P7, targets stored credentials, crypto wallets, and private messages, exploiting a flaw that permits execution without user-initiated downloads on vulnerable iOS devices. Apple has released a patch for the affected iOS version; users should update and avoid suspicious ads.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/",
+    "publishedAt": "2026-12-31T11:44:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-ads-drive-iphone-malware-theft",
+      "article-3e7ad571",
+      "3e7ad571",
+      "google-ads-drive-iphone-malware-theft-7e817c"
     ]
   },
   {
@@ -9850,43 +9887,6 @@ export const news: NewsBrief[] = [
       "a7c8bcc2",
       "french-nationals-indicted-for-shinyhunters-and-bre-1848eb",
       "french-nationals-indicted-for-shinyhunters-and-breachforums"
-    ]
-  },
-  {
-    "slug": "identity-security-2027-predictions-718a92a4",
-    "title": "Identity Security 2027 Predictions",
-    "summary": "The article outlines four identity security predictions for 2027, including increased agentic AI adoption, mid-market IGA expansion, SOC-identity team collaboration, and platform consolidation. It highlights the need for robust governance and integration of AI-driven identity controls to mitigate emerging threats. The author recommends adopting scalable identity solutions and continuous monitoring to prepare for the evolving threat landscape.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-    "publishedAt": "2026-12-22T21:30:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "identity-security-2027-predictions",
-      "article-718a92a4",
-      "718a92a4",
-      "identity-security-2027-predictions-5c671d"
-    ]
-  },
-  {
-    "slug": "hackers-breach-dicker-data-microsoft-csp-environme-37df9e5f",
-    "title": "Hackers Breach Dicker Data Microsoft CSP Environments",
-    "summary": "Hackers breached Dicker Data’s Microsoft Cloud Solution Provider management environments, accessing several tenant accounts. The breach stemmed from misconfigured CSP access controls, enabling attackers to enumerate tenant data without a public exploit or CVE. Dicker Data notified affected tenants and is investigating; Microsoft advises tightening CSP authentication and applying the latest security patches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "publishedAt": "2026-12-22T21:25:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-breach-dicker-data-microsoft-csp-environme",
-      "article-37df9e5f",
-      "37df9e5f",
-      "hackers-breach-dicker-data-microsoft-csp-environme-476dad",
-      "hackers-breach-dicker-data-microsoft-csp-environments"
     ]
   }
 ];
