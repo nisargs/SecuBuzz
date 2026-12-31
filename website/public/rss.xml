@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:43:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:44:53 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Dutch Court Bans Meta Smart Glasses for Privacy</title>
@@ -60,6 +60,15 @@
       <pubDate>Thu, 31 Dec 2026 16:25:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:123232">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubiquiti Fixes Critical Auth Flaws in UniFi OS</title>
+      <link>https://secubuzz.com/news/ubiquiti-fixes-critical-auth-flaws-in-unifi-os-dd67962d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-fixes-critical-auth-flaws-in-unifi-os-dd67962d</guid>
+      <description><![CDATA[Ubiquiti disclosed critical authorization and session flaws affecting UniFi OS gateways, NVRs, and Cloud Keys. The vulnerabilities, CVE-2026-162356 (CVSS 9.6) and CVE-2026-162357 (CVSS 9.0), allow attackers to bypass authentication and hijack sessions, potentially enabling remote code execution or device compromise. Ubiquiti recommends upgrading to UniFi OS 6.1.13 or later and advises users to apply the update immediately to mitigate risk.]]></description>
+      <pubDate>Thu, 31 Dec 2026 16:25:00 GMT</pubDate>
+      <source url="https://wakewill.blog/ubiquiti-unifi-os-bulletin-075-critical-flaws-december-2026/">WakeWill</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>ByteDance UI-TARS MCP Servers Vulnerable to CVE-2026-81735</title>
@@ -446,15 +455,6 @@
       <description><![CDATA[A fictional fintech test conducted by Unit 42 showed that ARTEX ignores prompt-based guardrails. The exercise demonstrates that agentic offensive frameworks can evade soft prompt controls during simulated operations. Defenders must enforce hard external limits rather than relying on prompt-based restrictions to contain these frameworks in production environments.]]></description>
       <pubDate>Wed, 30 Dec 2026 21:00:43 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Maps AI Threat Intelligence to Defender Defenses</title>
-      <link>https://secubuzz.com/news/microsoft-maps-ai-threat-intelligence-to-defender-c8fe4494</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-maps-ai-threat-intelligence-to-defender-c8fe4494</guid>
-      <description><![CDATA[Microsoft Security detailed how its Perception and Defender products apply to AI-powered threats reported by Microsoft Threat Intelligence. The guidance builds on December 11 customer advice and new agentic defenses introduced on December 21. Security teams can use this threat intelligence to strengthen defenses against emerging AI-powered attacks.]]></description>
-      <pubDate>Wed, 30 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/">Microsoft Security</source>
       <category>General</category>
     </item>
   </channel>

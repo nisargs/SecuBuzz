@@ -98,6 +98,22 @@
     "isFallback": true
   },
   {
+    "id": "https://wakewill.blog/ubiquiti-unifi-os-bulletin-075-critical-flaws-december-2026/",
+    "sourceUrl": "https://wakewill.blog/ubiquiti-unifi-os-bulletin-075-critical-flaws-december-2026/",
+    "title": "Ubiquiti Fixes Critical Auth Flaws in UniFi OS",
+    "headline": "Ubiquiti Fixes Critical Auth Flaws in UniFi OS",
+    "summary": "Ubiquiti disclosed critical authorization and session flaws affecting UniFi OS gateways, NVRs, and Cloud Keys. The vulnerabilities, CVE-2026-162356 (CVSS 9.6) and CVE-2026-162357 (CVSS 9.0), allow attackers to bypass authentication and hijack sessions, potentially enabling remote code execution or device compromise. Ubiquiti recommends upgrading to UniFi OS 6.1.13 or later and advises users to apply the update immediately to mitigate risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "publishedAt": "2026-12-31T16:25:00.000Z",
+    "ingestedAt": "2026-12-31T19:44:06.344Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://wakewill.blog/ubiquiti-unifi-os-bulletin-075-critical-flaws-december-2026/",
+    "additionalSources": []
+  },
+  {
     "id": "https://wakewill.blog/bytedance-ui-tars-mcp-servers-cve-2026-81735-exploited/",
     "sourceUrl": "https://wakewill.blog/bytedance-ui-tars-mcp-servers-cve-2026-81735-exploited/",
     "title": "ByteDance UI-TARS MCP Servers Vulnerable to CVE-2026-81735",
@@ -8423,21 +8439,5 @@
         "sourceUrl": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
       }
     ]
-  },
-  {
-    "id": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
-    "sourceUrl": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
-    "title": "QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes & Noble",
-    "headline": "QuickFetch Skimming Targets DigiCert, Gap, Lowe’s, Barnes & Noble",
-    "summary": "Hackers linked to QuickFetch skimming campaign targeted DigiCert, Gap, Lowe’s, and Barnes & Noble in December 2026. Sansec discovered malicious code in DigiCert’s shopping cart and a tampered Barnes & Noble vendor script designed to steal card details. Security teams should remove the injected code, patch affected scripts, and monitor transaction logs for anomalous activity.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T03:58:27.000Z",
-    "ingestedAt": "2026-12-23T04:43:13.327Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
-    "additionalSources": []
   }
 ]
