@@ -1532,24 +1532,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "halopsa-vulnerability-cve-2026-160777-exploited-in-54313415",
-    "title": "HaloPSA Vulnerability CVE-2026-160777 Exploited in Wild",
-    "summary": "A vulnerability in HaloPSA versions prior to 2.250.115 and 2.264.9, identified as CVE-2026-160777, is actively exploited in the wild. The flaw permits remote code execution through unvalidated input handling, enabling attackers to execute arbitrary commands without authentication. Halo recommends applying the latest patch releases and monitoring the service status page for updates to mitigate the threat.",
+    "slug": "cisa-adds-halopsa-cve-2026-160777-to-known-exploit-532e3a19",
+    "title": "CISA Adds HaloPSA CVE-2026-160777 to Known Exploited Vulnerabilities Catalog",
+    "summary": "CISA has added HaloPSA CVE-2026-160777, an authentication bypass vulnerability, to its Known Exploited Vulnerabilities catalog after confirming active exploitation against HaloPSA users. The flaw allows attackers to execute arbitrary commands via unvalidated input, enabling remote code execution without authentication. Affected customers should apply the latest patch releases and monitor HaloPSA’s service status page for updates.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
     "publishedAt": "2026-12-30T12:44:27.000Z",
     "cves": [
       "CVE-2026-160777"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CISA",
+        "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+      }
+    ],
     "aliases": [
-      "halopsa-vulnerability-cve-2026-160777-exploited-in",
-      "article-54313415",
-      "54313415",
-      "halopsa-vulnerability-cve-2026-160777-exploited-in-4d56e8",
-      "halopsa-vulnerability-cve-2026-160777-exploited-in-wild"
+      "cisa-adds-halopsa-cve-2026-160777-to-known-exploit",
+      "article-532e3a19",
+      "532e3a19",
+      "cisa-adds-halopsa-cve-2026-160777-to-known-exploit-4d56e8",
+      "cisa-adds-halopsa-cve-2026-160777-to-known-exploited-vulnera"
     ]
   },
   {
