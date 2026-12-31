@@ -18,18 +18,23 @@
   {
     "id": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
     "sourceUrl": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-    "title": "Zoho Employee Accounts Compromised, Customer Data Stolen",
-    "headline": "Zoho Employee Accounts Compromised, Customer Data Stolen",
-    "summary": "Attackers compromised two Zoho employee accounts via social engineering and used one account to copy customer data from Zoho’s internal records system. The breach did not expose credentials, payment card numbers, or bank account details, but it did reveal non-financial customer information. Zoho is investigating; security teams should review access controls, enforce MFA, and monitor for anomalous data exfiltration.",
+    "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
+    "headline": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
+    "summary": "Zoho suffered a breach when attackers compromised two employee accounts and used one to access the internal customer records system. The intrusion leveraged stolen credentials to read-only extract non-financial customer data, exposing no passwords, payment card numbers, or bank details. Zoho notified affected customers, urged MFA enforcement, and applied the latest security patches while investigating the incident.",
     "category": "BREACH",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "publishedAt": "2026-12-31T01:18:44.000Z",
     "ingestedAt": "2026-12-31T02:43:05.103Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/zoho-data-breach/"
+      }
+    ]
   },
   {
     "id": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",

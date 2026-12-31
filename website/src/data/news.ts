@@ -29,22 +29,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "zoho-employee-accounts-compromised-customer-data-s-eaaf134e",
-    "title": "Zoho Employee Accounts Compromised, Customer Data Stolen",
-    "summary": "Attackers compromised two Zoho employee accounts via social engineering and used one account to copy customer data from Zoho’s internal records system. The breach did not expose credentials, payment card numbers, or bank account details, but it did reveal non-financial customer information. Zoho is investigating; security teams should review access controls, enforce MFA, and monitor for anomalous data exfiltration.",
+    "slug": "zoho-breach-two-employee-accounts-compromised-cust-b8e3586d",
+    "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
+    "summary": "Zoho suffered a breach when attackers compromised two employee accounts and used one to access the internal customer records system. The intrusion leveraged stolen credentials to read-only extract non-financial customer data, exposing no passwords, payment card numbers, or bank details. Zoho notified affected customers, urged MFA enforcement, and applied the latest security patches while investigating the incident.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
     "publishedAt": "2026-12-31T01:18:44.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/zoho-data-breach/"
+      }
+    ],
     "aliases": [
-      "zoho-employee-accounts-compromised-customer-data-s",
-      "article-eaaf134e",
-      "eaaf134e",
-      "zoho-employee-accounts-compromised-customer-data-s-529af5",
-      "zoho-employee-accounts-compromised-customer-data-stolen"
+      "zoho-breach-two-employee-accounts-compromised-cust",
+      "article-b8e3586d",
+      "b8e3586d",
+      "zoho-breach-two-employee-accounts-compromised-cust-529af5",
+      "zoho-breach-two-employee-accounts-compromised-customer-data-"
     ]
   },
   {

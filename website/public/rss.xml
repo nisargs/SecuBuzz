@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:43:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:43:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff</title>
@@ -17,10 +17,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Zoho Employee Accounts Compromised, Customer Data Stolen</title>
-      <link>https://secubuzz.com/news/zoho-employee-accounts-compromised-customer-data-s-eaaf134e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zoho-employee-accounts-compromised-customer-data-s-eaaf134e</guid>
-      <description><![CDATA[Attackers compromised two Zoho employee accounts via social engineering and used one account to copy customer data from Zoho’s internal records system. The breach did not expose credentials, payment card numbers, or bank account details, but it did reveal non-financial customer information. Zoho is investigating; security teams should review access controls, enforce MFA, and monitor for anomalous data exfiltration.]]></description>
+      <title>Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen</title>
+      <link>https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</guid>
+      <description><![CDATA[Zoho suffered a breach when attackers compromised two employee accounts and used one to access the internal customer records system. The intrusion leveraged stolen credentials to read-only extract non-financial customer data, exposing no passwords, payment card numbers, or bank details. Zoho notified affected customers, urged MFA enforcement, and applied the latest security patches while investigating the incident.]]></description>
       <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
       <category>Breach</category>
