@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:55:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:44:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Virginia Declares Emergency Over AI-Driven Cyberattacks</title>
@@ -17,6 +17,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Microsoft Introduces MAI Cyber 2 Flash for Pen Testing</title>
+      <link>https://secubuzz.com/news/microsoft-introduces-mai-cyber-2-flash-for-pen-tes-cb134c4c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-introduces-mai-cyber-2-flash-for-pen-tes-cb134c4c</guid>
+      <description><![CDATA[Microsoft unveiled MAI Cyber 2 Flash, an AI-driven tool integrated into MDASH to assist defenders in vulnerability identification and penetration testing. The solution aims to reduce attack costs by automating vulnerability discovery, expanding test coverage, and optimizing model usage for cost efficiency. Defenders should evaluate MAI Cyber 2 Flash within MDASH environments to enhance testing capabilities and lower operational expenses.]]></description>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/">Microsoft Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi</title>
       <link>https://secubuzz.com/news/linux-kernel-flaws-expose-privileged-attacks-on-ra-b334c4e0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-flaws-expose-privileged-attacks-on-ra-b334c4e0</guid>
@@ -24,6 +33,15 @@
       <pubDate>Thu, 31 Dec 2026 19:22:25 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9944-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>France Shuts Passport, ID, Tax Sites After Data Breach</title>
+      <link>https://secubuzz.com/news/france-shuts-passport-id-tax-sites-after-data-brea-b733c188</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/france-shuts-passport-id-tax-sites-after-data-brea-b733c188</guid>
+      <description><![CDATA[France disabled its passport, national ID card, and driver’s license portals after confirming a data breach at France Titres. Separately, the tax authority shut down its main website as a precaution amid a surge in cyberattacks, though no breach was reported. Authorities recommend users avoid accessing the sites until the government confirms restoration and implements additional security measures.]]></description>
+      <pubDate>Thu, 31 Dec 2026 17:33:02 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Dutch Court Bans Meta Smart Glasses for Privacy</title>
@@ -438,24 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 01:14:13 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PaperCut NG/MF: CISA Flags Four Exploited Flaws, Including Two Rated 9.8</title>
-      <link>https://secubuzz.com/news/papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-792d7e51</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-792d7e51</guid>
-      <description><![CDATA[CISA added four exploited PaperCut NG/MF flaws to KEV on 30 Dec 2026, two scored 9.8 by NVD. Upgrade to 25.0.15 or 26.0.8; first deadline 2 January. The vulnerability is tracked as CVE-2026-107101.]]></description>
-      <pubDate>Thu, 31 Dec 2026 01:10:00 GMT</pubDate>
-      <source url="https://wakewill.blog/papercut-ng-mf-four-exploited-flaws-cisa-kev-december-2026/">WakeWill</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
-      <link>https://secubuzz.com/news/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5</guid>
-      <description><![CDATA[The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.]]></description>
-      <pubDate>Wed, 30 Dec 2026 22:47:28 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

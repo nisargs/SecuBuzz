@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-introduces-mai-cyber-2-flash-for-pen-tes-cb134c4c",
+    "title": "Microsoft Introduces MAI Cyber 2 Flash for Pen Testing",
+    "summary": "Microsoft unveiled MAI Cyber 2 Flash, an AI-driven tool integrated into MDASH to assist defenders in vulnerability identification and penetration testing. The solution aims to reduce attack costs by automating vulnerability discovery, expanding test coverage, and optimizing model usage for cost efficiency. Defenders should evaluate MAI Cyber 2 Flash within MDASH environments to enhance testing capabilities and lower operational expenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "publishedAt": "2026-12-31T20:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-introduces-mai-cyber-2-flash-for-pen-tes",
+      "article-cb134c4c",
+      "cb134c4c",
+      "microsoft-introduces-mai-cyber-2-flash-for-pen-tes-6f6b87",
+      "microsoft-introduces-mai-cyber-2-flash-for-pen-testing"
+    ]
+  },
+  {
     "slug": "linux-kernel-flaws-expose-privileged-attacks-on-ra-b334c4e0",
     "title": "Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi",
     "summary": "Duoming Zhou uncovered multiple Linux kernel flaws on Raspberry Pi, affecting Chelsio Ethernet, ACPI, IBM s390 DASD, and dm-crypt drivers. These defects, CVE-2023-4133, CVE-2026-161621, CVE-2026-161627, enable privileged local attackers to trigger use-after-free, denial-of-service, or kernel memory leaks. Ubuntu released kernel patches; administrators should update to the latest kernel or backport fixes to eliminate the risks.",
@@ -50,6 +69,25 @@ export const news: NewsBrief[] = [
       "b334c4e0",
       "linux-kernel-flaws-expose-privileged-attacks-on-ra-7e0907",
       "linux-kernel-flaws-expose-privileged-attacks-on-raspberry-pi"
+    ]
+  },
+  {
+    "slug": "france-shuts-passport-id-tax-sites-after-data-brea-b733c188",
+    "title": "France Shuts Passport, ID, Tax Sites After Data Breach",
+    "summary": "France disabled its passport, national ID card, and driver’s license portals after confirming a data breach at France Titres. Separately, the tax authority shut down its main website as a precaution amid a surge in cyberattacks, though no breach was reported. Authorities recommend users avoid accessing the sites until the government confirms restoration and implements additional security measures.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+    "publishedAt": "2026-12-31T17:33:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "france-shuts-passport-id-tax-sites-after-data-brea",
+      "article-b733c188",
+      "b733c188",
+      "france-shuts-passport-id-tax-sites-after-data-brea-282e8b",
+      "france-shuts-passport-id-tax-sites-after-data-breach"
     ]
   },
   {
@@ -1471,22 +1509,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef",
-    "title": "Ubuntu updates kernel real-time subsystems to fix flaws",
-    "summary": "Ubuntu released a kernel update addressing real-time subsystem vulnerabilities that could enable privilege escalation on affected systems. The flaws span architecture layers, block drivers, file system infrastructure, and cryptographic APIs, potentially allowing root privileges. Ubuntu recommends applying the latest kernel patch, which corrects the defects, and advises users to update promptly to mitigate risk.",
+    "slug": "ubuntu-kernel-update-patches-privilege-escalation-4b8ea703",
+    "title": "Ubuntu Kernel Update Patches Privilege Escalation Flaws Across Architectures",
+    "summary": "Ubuntu released a kernel security update addressing vulnerabilities affecting ARM64, x86, MIPS, and Raspberry Pi systems. The flaws span real-time subsystems, block drivers, file systems, RxRPC, cryptographic APIs, and device drivers, potentially enabling privilege escalation or system compromise. No public exploit is known; administrators should apply the latest kernel patch promptly to mitigate risk.",
     "category": "Vulnerability",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Ubuntu Security Notices",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9897-2",
     "publishedAt": "2026-12-30T13:06:27.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Ubuntu Security Notices",
+        "sourceUrl": "https://ubuntu.com/security/notices/USN-9940-2"
+      }
+    ],
     "aliases": [
-      "ubuntu-updates-kernel-real-time-subsystems-to-fix",
-      "article-7daf52ef",
-      "7daf52ef",
-      "ubuntu-updates-kernel-real-time-subsystems-to-fix-7e14ce",
-      "ubuntu-updates-kernel-real-time-subsystems-to-fix-flaws"
+      "ubuntu-kernel-update-patches-privilege-escalation",
+      "article-4b8ea703",
+      "4b8ea703",
+      "ubuntu-kernel-update-patches-privilege-escalation-7e14ce",
+      "ubuntu-kernel-update-patches-privilege-escalation-flaws-acro"
     ]
   },
   {
@@ -9863,43 +9906,6 @@ export const news: NewsBrief[] = [
       "25163b24",
       "ai-agent-misbehavior-blame-shared-between-vendors-1ab05b",
       "ai-agent-misbehavior-blame-shared-between-vendors-and-staff"
-    ]
-  },
-  {
-    "slug": "dicker-data-mfa-bypass-creates-admin-accounts-c9bf5156",
-    "title": "Dicker Data MFA Bypass Creates Admin Accounts",
-    "summary": "Dicker Data’s Microsoft CSP systems were breached on Dec 19-20, 2026 when attackers used stolen credentials and Temporary Access Passes to bypass MFA. They exploited partner permissions to create admin accounts, grant rights, and reset passwords, giving attackers full platform control. Teams should enforce stricter MFA, revoke unused Temporary Access Passes, and monitor for anomalous account creation to mitigate exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
-    "publishedAt": "2026-12-23T05:22:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dicker-data-mfa-bypass-creates-admin-accounts",
-      "article-c9bf5156",
-      "c9bf5156",
-      "dicker-data-mfa-bypass-creates-admin-accounts-3cf487"
-    ]
-  },
-  {
-    "slug": "apricorn-survey-60-of-u-s-firms-face-backup-failur-562303ad",
-    "title": "Apricorn Survey: 60% of U.S. Firms Face Backup Failures",
-    "summary": "A recent Apricorn survey found that 60% of U.S. organizations experienced incomplete data recovery after backup restoration. The findings suggest that backup integrity verification and versioned storage are often neglected, increasing data loss risk. Security teams should routinely test full restores, enforce immutable backup policies, and monitor restoration success to mitigate recovery gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-    "publishedAt": "2026-12-23T05:00:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apricorn-survey-60-of-u-s-firms-face-backup-failur",
-      "article-562303ad",
-      "562303ad",
-      "apricorn-survey-60-of-u-s-firms-face-backup-failur-65ee2b",
-      "apricorn-survey-60-of-u-s-firms-face-backup-failures"
     ]
   }
 ];

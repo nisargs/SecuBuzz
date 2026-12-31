@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "title": "Microsoft Introduces MAI Cyber 2 Flash for Pen Testing",
+    "headline": "Microsoft Introduces MAI Cyber 2 Flash for Pen Testing",
+    "summary": "Microsoft unveiled MAI Cyber 2 Flash, an AI-driven tool integrated into MDASH to assist defenders in vulnerability identification and penetration testing. The solution aims to reduce attack costs by automating vulnerability discovery, expanding test coverage, and optimizing model usage for cost efficiency. Defenders should evaluate MAI Cyber 2 Flash within MDASH environments to enhance testing capabilities and lower operational expenses.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "publishedAt": "2026-12-31T20:00:00.000Z",
+    "ingestedAt": "2026-12-31T22:43:09.888Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "additionalSources": []
+  },
+  {
     "id": "https://ubuntu.com/security/notices/USN-9944-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9944-1",
     "title": "Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi",
@@ -29,6 +45,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9944-1",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+    "sourceUrl": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+    "title": "France Shuts Passport, ID, Tax Sites After Data Breach",
+    "headline": "France Shuts Passport, ID, Tax Sites After Data Breach",
+    "summary": "France disabled its passport, national ID card, and driver’s license portals after confirming a data breach at France Titres. Separately, the tax authority shut down its main website as a precaution amid a surge in cyberattacks, though no breach was reported. Authorities recommend users avoid accessing the sites until the government confirms restoration and implements additional security measures.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-31T17:33:02.000Z",
+    "ingestedAt": "2026-12-31T22:43:09.888Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
     "additionalSources": []
   },
   {
@@ -1258,18 +1290,23 @@
   {
     "id": "https://ubuntu.com/security/notices/USN-9897-2",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9897-2",
-    "title": "Ubuntu updates kernel real-time subsystems to fix flaws",
-    "headline": "Ubuntu updates kernel real-time subsystems to fix flaws",
-    "summary": "Ubuntu released a kernel update addressing real-time subsystem vulnerabilities that could enable privilege escalation on affected systems. The flaws span architecture layers, block drivers, file system infrastructure, and cryptographic APIs, potentially allowing root privileges. Ubuntu recommends applying the latest kernel patch, which corrects the defects, and advises users to update promptly to mitigate risk.",
+    "title": "Ubuntu Kernel Update Patches Privilege Escalation Flaws Across Architectures",
+    "headline": "Ubuntu Kernel Update Patches Privilege Escalation Flaws Across Architectures",
+    "summary": "Ubuntu released a kernel security update addressing vulnerabilities affecting ARM64, x86, MIPS, and Raspberry Pi systems. The flaws span real-time subsystems, block drivers, file systems, RxRPC, cryptographic APIs, and device drivers, potentially enabling privilege escalation or system compromise. No public exploit is known; administrators should apply the latest kernel patch promptly to mitigate risk.",
     "category": "VULNERABILITY",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Ubuntu Security Notices",
     "publishedAt": "2026-12-30T13:06:27.000Z",
     "ingestedAt": "2026-12-30T13:43:10.472Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9897-2",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Ubuntu Security Notices",
+        "sourceUrl": "https://ubuntu.com/security/notices/USN-9940-2"
+      }
+    ]
   },
   {
     "id": "https://ubuntu.com/security/notices/USN-9938-1",
@@ -8406,38 +8443,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
-    "title": "Dicker Data MFA Bypass Creates Admin Accounts",
-    "headline": "Dicker Data MFA Bypass Creates Admin Accounts",
-    "summary": "Dicker Data’s Microsoft CSP systems were breached on Dec 19-20, 2026 when attackers used stolen credentials and Temporary Access Passes to bypass MFA. They exploited partner permissions to create admin accounts, grant rights, and reset passwords, giving attackers full platform control. Teams should enforce stricter MFA, revoke unused Temporary Access Passes, and monitor for anomalous account creation to mitigate exploitation.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T05:22:54.000Z",
-    "ingestedAt": "2026-12-23T05:43:25.815Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-    "title": "Apricorn Survey: 60% of U.S. Firms Face Backup Failures",
-    "headline": "Apricorn Survey: 60% of U.S. Firms Face Backup Failures",
-    "summary": "A recent Apricorn survey found that 60% of U.S. organizations experienced incomplete data recovery after backup restoration. The findings suggest that backup integrity verification and versioned storage are often neglected, increasing data loss risk. Security teams should routinely test full restores, enforce immutable backup policies, and monitor restoration success to mitigate recovery gaps.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-23T05:00:01.000Z",
-    "ingestedAt": "2026-12-23T06:31:24.377Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
     "additionalSources": []
   }
 ]
