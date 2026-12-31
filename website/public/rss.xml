@@ -5,16 +5,61 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:45:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:48:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
-      <link>https://secubuzz.com/news/anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90</guid>
-      <description><![CDATA[Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.]]></description>
+      <title>VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months</title>
+      <link>https://secubuzz.com/news/vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0</guid>
+      <description><![CDATA[CVE-2026-149566, a high-severity authenticated command injection in VMware vCenter’s sendmail workflow, was exploited within two months. The flaw permits attackers with valid credentials to execute arbitrary commands, potentially compromising the vCenter server and its hosted virtual machines. VMware has issued a patch; administrators should apply the update promptly and verify that sendmail is disabled or secured.]]></description>
+      <pubDate>Thu, 31 Dec 2026 10:30:44 GMT</pubDate>
+      <source url="https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft</title>
+      <link>https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</guid>
+      <description><![CDATA[Anthropic detected and blocked unsuccessful breach attempts linked to the recent Google Gemini source code theft incident. Attackers targeted Anthropic's systems concurrently with Google's breach but failed to compromise any data or infrastructure. Anthropic is now reviewing its security posture and closely coordinating shared threat intelligence with Google to prevent future intrusions.]]></description>
       <pubDate>Thu, 31 Dec 2026 08:51:31 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html">The Hacker News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>CISA Adds 8 Actively Exploited Flaws to KEV</title>
+      <link>https://secubuzz.com/news/cisa-adds-8-actively-exploited-flaws-to-kev-6b12b152</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-8-actively-exploited-flaws-to-kev-6b12b152</guid>
+      <description><![CDATA[CISA added eight actively exploited vulnerabilities affecting Trellix HX Console, VMware vCenter, and PaperCut NG/MF to its KEV catalog. One listed flaw, CVE-2026-107101, carries a CVSS score of 9.2 and is believed to enable remote code execution; other flaws lack CVE IDs but are reported as actively exploited.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:48:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>US Flags DSA, DH, Pairing Crypto for AI Threats</title>
+      <link>https://secubuzz.com/news/us-flags-dsa-dh-pairing-crypto-for-ai-threats-a15fce53</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-flags-dsa-dh-pairing-crypto-for-ai-threats-a15fce53</guid>
+      <description><![CDATA[U.S. agencies have flagged DSA, legacy Diffie-Hellman groups, and pairing-based schemes as vulnerable to AI-driven attacks. The advisory also flags P-256 and Ed25519 as next targets, urging stakeholders to review and potentially replace these widely deployed elliptic-curve primitives. Guidance urges updating cryptographic libraries and coordinating with industry to mitigate emerging threats.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:33:19 GMT</pubDate>
+      <source url="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9943-1: libbluray vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9943-1-libbluray-vulnerability-9d3c81f8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9943-1-libbluray-vulnerability-9d3c81f8</guid>
+      <description><![CDATA[It was discovered that libbluray incorrectly handled certain malformed Blu-ray Disc clip information files. If a user were tricked into opening specially crafted Blu-ray media, an attacker could possibly use this issue to cause an application using libbluray to crash, resulting in a denial of service.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:21:22 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9943-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9942-1: SoX vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9942-1-sox-vulnerabilities-9c1207cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9942-1-sox-vulnerabilities-9c1207cc</guid>
+      <description><![CDATA[If a user or automated system were tricked into processing a specially crafted WAV file, an attacker could possibly use this issue to cause a denial of service or possibly execute arbitrary code. (CVE-2026-111157) It was discovered that SoX did not properly manage memory when decoding certain VOC files.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:02:24 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9942-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions</title>
@@ -24,6 +69,15 @@
       <pubDate>Thu, 31 Dec 2026 07:57:01 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-tarantula-stealer-malware/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu libtirpc Exposes Two DoS Flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-libtirpc-exposes-two-dos-flaws-4295fd9f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libtirpc-exposes-two-dos-flaws-4295fd9f</guid>
+      <description><![CDATA[Ubuntu’s libtirpc library has two denial-of-service flaws that let attackers exhaust client resources via malformed portmapper responses or oversized RPC requests. CVE-2026-85977 lets a remote portmapper server trigger a DoS; CVE-2026-85231 requires an authenticated user to send oversized packets, both exploiting improper limits and memory allocation. Ubuntu has issued patches; administrators should apply the latest libtirpc update to avoid disruption.]]></description>
+      <pubDate>Thu, 31 Dec 2026 07:47:28 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9941-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Top AI-Driven DevOps Tools for 2027</title>
@@ -83,7 +137,7 @@
       <title>Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen</title>
       <link>https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</guid>
-      <description><![CDATA[Zoho suffered a breach when attackers compromised two employee accounts and used one to access the internal customer records system. The intrusion leveraged stolen credentials to read-only extract non-financial customer data, exposing no passwords, payment card numbers, or bank details. Zoho notified affected customers, urged MFA enforcement, and applied the latest security patches while investigating the incident.]]></description>
+      <description><![CDATA[Zoho suffered a breach when attackers compromised two employee accounts and used them to access the internal customer records system. The attackers leveraged stolen credentials via social engineering to read and download non-financial customer data without triggering alerts. Zoho has notified affected customers, enforced multi-factor authentication, applied the latest security patches, and is investigating the incident.]]></description>
       <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
       <category>Breach</category>
@@ -96,6 +150,15 @@
       <pubDate>Thu, 31 Dec 2026 01:14:13 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>PaperCut NG/MF: CISA Flags Four Exploited Flaws, Including Two Rated 9.8</title>
+      <link>https://secubuzz.com/news/papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-792d7e51</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-792d7e51</guid>
+      <description><![CDATA[CISA added four exploited PaperCut NG/MF flaws to KEV on 30 Dec 2026, two scored 9.8 by NVD. Upgrade to 25.0.15 or 26.0.8; first deadline 2 January. The vulnerability is tracked as CVE-2026-107101.]]></description>
+      <pubDate>Thu, 31 Dec 2026 01:10:00 GMT</pubDate>
+      <source url="https://wakewill.blog/papercut-ng-mf-four-exploited-flaws-cisa-kev-december-2026/">WakeWill</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
@@ -393,69 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 12:44:27 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>CISA Adds Eight Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://secubuzz.com/news/cisa-adds-eight-known-exploited-vulnerabilities-to-df63592b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-eight-known-exploited-vulnerabilities-to-df63592b</guid>
-      <description><![CDATA[BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-13403, CVE-2026-94182, CVE-2026-107101.]]></description>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RPG Stealer Masquerades as Chrome Update to Steal Data</title>
-      <link>https://secubuzz.com/news/rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rpg-stealer-masquerades-as-chrome-update-to-steal-090fb87a</guid>
-      <description><![CDATA[A new macOS information stealer, RPG Stealer, masquerades as a Google Chrome updater to infiltrate Macs. The malware harvests browser passwords, cryptocurrency wallet data, and credentials for AI coding tools, exploiting legitimate update mechanisms to evade detection. Users should verify update sources, install the latest macOS security patches, and employ endpoint protection to detect and block RPG Stealer.]]></description>
-      <pubDate>Wed, 30 Dec 2026 11:42:48 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ByteDance UI-TARS CVE-2026-81735 RCE Exploited</title>
-      <link>https://secubuzz.com/news/bytedance-ui-tars-cve-2026-81735-rce-exploited-88537357</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bytedance-ui-tars-cve-2026-81735-rce-exploited-88537357</guid>
-      <description><![CDATA[ByteDance’s UI-TARS project suffers a CVE-2026-81735 flaw that allows unauthenticated remote code execution on machines. The vulnerability, rated 10.0 on CVSS 4.0, is actively exploited, enabling attackers to run arbitrary commands without a password. ByteDance has released a fix that removes the unsafe default, but the patch has not yet been widely deployed; administrators should apply the update immediately.]]></description>
-      <pubDate>Wed, 30 Dec 2026 11:35:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hackers Compromise Cybercrime Forum, Expose 14,435 Accounts</title>
-      <link>https://secubuzz.com/news/hackers-compromise-cybercrime-forum-expose-14-435-67a1f9e6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-compromise-cybercrime-forum-expose-14-435-67a1f9e6</guid>
-      <description><![CDATA[Hackers compromised the Voided cybercrime forum, dumping a database that exposed 14,435 user accounts and over 14,000 private messages from February 2025 to December 2026. The breach shows unauthorized backend access, likely via credential theft or a misconfigured API, enabling attackers to retrieve sensitive data without authentication.]]></description>
-      <pubDate>Wed, 30 Dec 2026 11:18:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-breach-cybercrime-forum/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Graphviz Vulnerabilities Enable Potential RCE via DOT Graphs</title>
-      <link>https://secubuzz.com/news/graphviz-vulnerabilities-enable-potential-rce-via-980f8b2d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/graphviz-vulnerabilities-enable-potential-rce-via-980f8b2d</guid>
-      <description><![CDATA[Graphviz has vulnerabilities that could let attackers execute code via crafted DOT graph files. Improper handling of flat edges, NUL termination, and rank constraints causes heap overflows and potential RCE, CVE-2023-54428 and CVE-2025-71483. Ubuntu Security Advisories advise installing the latest Graphviz updates to patch buffer handling and mitigate critical risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 11:07:45 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9936-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubiquiti UniFi OS Vulnerabilities Expose Devices to Login Bypass and Privilege Escalation</title>
-      <link>https://secubuzz.com/news/ubiquiti-unifi-os-vulnerabilities-expose-devices-t-455d93bf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-unifi-os-vulnerabilities-expose-devices-t-455d93bf</guid>
-      <description><![CDATA[Ubiquiti's UniFi OS, the management platform for networking devices, was found to contain ten critical vulnerabilities. The flaws, including a login bypass (CVE-2026-162357) and privilege escalation, allow attackers to gain full administrative control and exfiltrate sensitive data. Ubiquiti has released firmware updates for all affected devices and urges administrators to apply the patches immediately to mitigate the risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 11:03:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mistral AI Workspace Breach Exposes Source Code and Keys</title>
-      <link>https://secubuzz.com/news/mistral-ai-workspace-breach-exposes-source-code-an-2f53f8fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mistral-ai-workspace-breach-exposes-source-code-an-2f53f8fb</guid>
-      <description><![CDATA[In November 2026, an intruder accessed limited Mistral AI Vibe workspaces, exposing source code, files, and API keys. The attack leveraged stolen credentials, enabling code reading, but Mistral AI contained the breach within hours and revoked the credentials. Teams should enforce strict access controls, monitor activity, and rotate credentials promptly to mitigate similar risks.]]></description>
-      <pubDate>Wed, 30 Dec 2026 10:29:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mistral-ai-breach/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

@@ -11,22 +11,125 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "anthropic-also-faced-cyberattack-similar-to-one-th-4f127e90",
-    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.",
+    "slug": "vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0",
+    "title": "VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months",
+    "summary": "CVE-2026-149566, a high-severity authenticated command injection in VMware vCenter’s sendmail workflow, was exploited within two months. The flaw permits attackers with valid credentials to execute arbitrary commands, potentially compromising the vCenter server and its hosted virtual machines. VMware has issued a patch; administrators should apply the update promptly and verify that sendmail is disabled or secured.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "publishedAt": "2026-12-31T10:30:44.000Z",
+    "cves": [
+      "CVE-2026-149566"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vmware-vcenter-flaw-cve-2026-149566-exploited-with",
+      "article-465962d0",
+      "465962d0",
+      "vmware-vcenter-flaw-cve-2026-149566-exploited-with-2984a0",
+      "vmware-vcenter-flaw-cve-2026-149566-exploited-within-two-mon"
+    ]
+  },
+  {
+    "slug": "anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0",
+    "title": "Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft",
+    "summary": "Anthropic detected and blocked unsuccessful breach attempts linked to the recent Google Gemini source code theft incident. Attackers targeted Anthropic's systems concurrently with Google's breach but failed to compromise any data or infrastructure. Anthropic is now reviewing its security posture and closely coordinating shared threat intelligence with Google to prevent future intrusions.",
     "category": "Breach",
-    "severity": "MEDIUM",
+    "severity": "LOW",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
     "publishedAt": "2026-12-31T08:51:31.000Z",
     "cves": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/anthropic-hacking-attempts/"
+      }
+    ],
+    "aliases": [
+      "anthropic-blocks-breach-attempts-tied-to-google-ge",
+      "article-5e8839c0",
+      "5e8839c0",
+      "anthropic-blocks-breach-attempts-tied-to-google-ge-34ebf6",
+      "anthropic-blocks-breach-attempts-tied-to-google-gemini-code-"
+    ]
+  },
+  {
+    "slug": "cisa-adds-8-actively-exploited-flaws-to-kev-6b12b152",
+    "title": "CISA Adds 8 Actively Exploited Flaws to KEV",
+    "summary": "CISA added eight actively exploited vulnerabilities affecting Trellix HX Console, VMware vCenter, and PaperCut NG/MF to its KEV catalog. One listed flaw, CVE-2026-107101, carries a CVSS score of 9.2 and is believed to enable remote code execution; other flaws lack CVE IDs but are reported as actively exploited.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "publishedAt": "2026-12-31T08:48:35.000Z",
+    "cves": [
+      "CVE-2026-107101"
+    ],
     "additionalSources": [],
     "aliases": [
-      "anthropic-also-faced-cyberattack-similar-to-one-th",
-      "article-4f127e90",
-      "4f127e90",
-      "anthropic-also-faced-cyberattack-similar-to-one-th-34ebf6",
-      "anthropic-also-faced-cyberattack-similar-to-one-that-led-to-"
+      "cisa-adds-8-actively-exploited-flaws-to-kev",
+      "article-6b12b152",
+      "6b12b152",
+      "cisa-adds-8-actively-exploited-flaws-to-kev-53525c"
+    ]
+  },
+  {
+    "slug": "us-flags-dsa-dh-pairing-crypto-for-ai-threats-a15fce53",
+    "title": "US Flags DSA, DH, Pairing Crypto for AI Threats",
+    "summary": "U.S. agencies have flagged DSA, legacy Diffie-Hellman groups, and pairing-based schemes as vulnerable to AI-driven attacks. The advisory also flags P-256 and Ed25519 as next targets, urging stakeholders to review and potentially replace these widely deployed elliptic-curve primitives. Guidance urges updating cryptographic libraries and coordinating with industry to mitigate emerging threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "publishedAt": "2026-12-31T08:33:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-flags-dsa-dh-pairing-crypto-for-ai-threats",
+      "article-a15fce53",
+      "a15fce53",
+      "us-flags-dsa-dh-pairing-crypto-for-ai-threats-205f90"
+    ]
+  },
+  {
+    "slug": "usn-9943-1-libbluray-vulnerability-9d3c81f8",
+    "title": "USN-9943-1: libbluray vulnerability",
+    "summary": "It was discovered that libbluray incorrectly handled certain malformed Blu-ray Disc clip information files. If a user were tricked into opening specially crafted Blu-ray media, an attacker could possibly use this issue to cause an application using libbluray to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9943-1",
+    "publishedAt": "2026-12-31T08:21:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9943-1-libbluray-vulnerability",
+      "article-9d3c81f8",
+      "9d3c81f8",
+      "usn-9943-1-libbluray-vulnerability-7e090b"
+    ]
+  },
+  {
+    "slug": "usn-9942-1-sox-vulnerabilities-9c1207cc",
+    "title": "USN-9942-1: SoX vulnerabilities",
+    "summary": "If a user or automated system were tricked into processing a specially crafted WAV file, an attacker could possibly use this issue to cause a denial of service or possibly execute arbitrary code. (CVE-2026-111157) It was discovered that SoX did not properly manage memory when decoding certain VOC files.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9942-1",
+    "publishedAt": "2026-12-31T08:02:24.000Z",
+    "cves": [
+      "CVE-2026-111157",
+      "CVE-2026-129264"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9942-1-sox-vulnerabilities",
+      "article-9c1207cc",
+      "9c1207cc",
+      "usn-9942-1-sox-vulnerabilities-7e090f"
     ]
   },
   {
@@ -46,6 +149,27 @@ export const news: NewsBrief[] = [
       "58f04350",
       "new-tarantula-stealer-malware-targets-30-browsers-31d38d",
       "new-tarantula-stealer-malware-targets-30-browsers-to-steal-p"
+    ]
+  },
+  {
+    "slug": "ubuntu-libtirpc-exposes-two-dos-flaws-4295fd9f",
+    "title": "Ubuntu libtirpc Exposes Two DoS Flaws",
+    "summary": "Ubuntu’s libtirpc library has two denial-of-service flaws that let attackers exhaust client resources via malformed portmapper responses or oversized RPC requests. CVE-2026-85977 lets a remote portmapper server trigger a DoS; CVE-2026-85231 requires an authenticated user to send oversized packets, both exploiting improper limits and memory allocation. Ubuntu has issued patches; administrators should apply the latest libtirpc update to avoid disruption.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9941-1",
+    "publishedAt": "2026-12-31T07:47:28.000Z",
+    "cves": [
+      "CVE-2026-85977",
+      "CVE-2026-85231"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-libtirpc-exposes-two-dos-flaws",
+      "article-4295fd9f",
+      "4295fd9f",
+      "ubuntu-libtirpc-exposes-two-dos-flaws-7e0912"
     ]
   },
   {
@@ -160,7 +284,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "zoho-breach-two-employee-accounts-compromised-cust-b8e3586d",
     "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
-    "summary": "Zoho suffered a breach when attackers compromised two employee accounts and used one to access the internal customer records system. The intrusion leveraged stolen credentials to read-only extract non-financial customer data, exposing no passwords, payment card numbers, or bank details. Zoho notified affected customers, urged MFA enforcement, and applied the latest security patches while investigating the incident.",
+    "summary": "Zoho suffered a breach when attackers compromised two employee accounts and used them to access the internal customer records system. The attackers leveraged stolen credentials via social engineering to read and download non-financial customer data without triggering alerts. Zoho has notified affected customers, enforced multi-factor authentication, applied the latest security patches, and is investigating the incident.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -171,6 +295,10 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/zoho-data-breach/"
+      },
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
       }
     ],
     "aliases": [
@@ -197,6 +325,27 @@ export const news: NewsBrief[] = [
       "article-b1dfcb67",
       "b1dfcb67",
       "ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-7af42e"
+    ]
+  },
+  {
+    "slug": "papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-792d7e51",
+    "title": "PaperCut NG/MF: CISA Flags Four Exploited Flaws, Including Two Rated 9.8",
+    "summary": "CISA added four exploited PaperCut NG/MF flaws to KEV on 30 Dec 2026, two scored 9.8 by NVD. Upgrade to 25.0.15 or 26.0.8; first deadline 2 January. The vulnerability is tracked as CVE-2026-107101.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/papercut-ng-mf-four-exploited-flaws-cisa-kev-december-2026/",
+    "publishedAt": "2026-12-31T01:10:00.000Z",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "papercut-ng-mf-cisa-flags-four-exploited-flaws-inc",
+      "article-792d7e51",
+      "792d7e51",
+      "papercut-ng-mf-cisa-flags-four-exploited-flaws-inc-51d782",
+      "papercut-ng-mf-cisa-flags-four-exploited-flaws-including-two"
     ]
   },
   {
@@ -9709,133 +9858,6 @@ export const news: NewsBrief[] = [
       "8270b7ae",
       "kernel-rt-update-addresses-privilege-escalation-fl-2efd2b",
       "kernel-rt-update-addresses-privilege-escalation-flaws"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-rt-security-update-8dd53948",
-    "title": "Red Hat Releases Kernel-RT Security Update",
-    "summary": "Red Hat issued a kernel-rt security update for Enterprise Linux 9.2 SAP Solutions. The update has an Important impact rating, with CVSS scores linked to each CVE, indicating moderate to high severity but no active exploitation. Apply the kernel-rt patch immediately and verify kernel integrity to mitigate privilege escalation or denial-of-service risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121663",
-    "publishedAt": "2026-12-22T18:44:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-rt-security-update",
-      "article-8dd53948",
-      "8dd53948",
-      "red-hat-releases-kernel-rt-security-update-2efd28"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-dbus-security-update-for-rhel-9-2-d89cea72",
-    "title": "Red Hat Issues dbus Security Update for RHEL 9.2",
-    "summary": "Red Hat released a dbus security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple interprocess communication vulnerabilities. The advisory lists CVE identifiers and CVSS base scores, but no active exploitation has been reported. Apply the update promptly to prevent potential information disclosure or privilege escalation from the affected dbus components.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121646",
-    "publishedAt": "2026-12-22T18:44:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-dbus-security-update-for-rhel-9-2",
-      "article-d89cea72",
-      "d89cea72",
-      "red-hat-issues-dbus-security-update-for-rhel-9-2-2efd28"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121647-important-dbus-security-update-c8e7dfbe",
-    "title": "RHSA-2026:121647: Important: dbus security update",
-    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121647",
-    "publishedAt": "2026-12-22T18:40:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121647-important-dbus-security-update",
-      "article-c8e7dfbe",
-      "c8e7dfbe",
-      "rhsa-2026-121647-important-dbus-security-update-2efd28"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-121643-important-dbus-security-update-61a1ecb6",
-    "title": "RHSA-2026:121643: Important: dbus security update",
-    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121643",
-    "publishedAt": "2026-12-22T18:34:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-121643-important-dbus-security-update",
-      "article-61a1ecb6",
-      "61a1ecb6",
-      "rhsa-2026-121643-important-dbus-security-update-2efd28"
-    ]
-  },
-  {
-    "slug": "how-we-built-udp-flood-protection-for-cloudflare-r-955ef993",
-    "title": "How we built UDP flood protection for Cloudflare Realtime",
-    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-    "publishedAt": "2026-12-22T18:28:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "how-we-built-udp-flood-protection-for-cloudflare-r",
-      "article-955ef993",
-      "955ef993",
-      "how-we-built-udp-flood-protection-for-cloudflare-r-4a3174",
-      "how-we-built-udp-flood-protection-for-cloudflare-realtime"
-    ]
-  },
-  {
-    "slug": "deep-insights-from-annual-threat-reports-de50b043",
-    "title": "Deep Insights from Annual Threat Reports",
-    "summary": "Annual threat reports contain deeper insights beyond headline figures, revealing nuanced relationships among statistics that can inform SOC operations. The article outlines three analytical approaches to uncover emerging risks, assess detection coverage, and prioritize security investments. These methods help security teams move beyond surface metrics, enabling data-driven decision making and more effective threat response.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
-    "publishedAt": "2026-12-22T18:26:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deep-insights-from-annual-threat-reports",
-      "article-de50b043",
-      "de50b043",
-      "deep-insights-from-annual-threat-reports-450377"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-dbus-security-update-for-rhel-8-4-d61795cd",
-    "title": "Red Hat Issues dbus Security Update for RHEL 8.4",
-    "summary": "Red Hat released a dbus security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, fixing interprocess communication flaws. The advisory lists CVE identifiers and CVSS base scores, but no active exploitation has been reported. Apply the update promptly to prevent potential information disclosure or privilege escalation from affected dbus components.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121644",
-    "publishedAt": "2026-12-22T18:16:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-dbus-security-update-for-rhel-8-4",
-      "article-d61795cd",
-      "d61795cd",
-      "red-hat-issues-dbus-security-update-for-rhel-8-4-2efd28"
     ]
   }
 ];
