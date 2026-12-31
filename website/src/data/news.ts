@@ -11,6 +11,159 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "dutch-court-bans-meta-smart-glasses-for-privacy-384be83e",
+    "title": "Dutch Court Bans Meta Smart Glasses for Privacy",
+    "summary": "A Dutch court prohibited the sale and use of Meta’s smart glasses in the Netherlands due to privacy concerns. The decision cites the glasses’ continuous camera and microphone capabilities, which could enable covert surveillance of individuals without consent. Meta must comply with the ban, remove the product from Dutch markets, and address regulatory requirements before re-entry.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+    "publishedAt": "2026-12-31T17:03:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dutch-court-bans-meta-smart-glasses-for-privacy",
+      "article-384be83e",
+      "384be83e",
+      "dutch-court-bans-meta-smart-glasses-for-privacy-1af7b4"
+    ]
+  },
+  {
+    "slug": "red-hat-ansible-platform-2-4-receives-security-upd-480caf32",
+    "title": "Red Hat Ansible Platform 2.4 Receives Security Update",
+    "summary": "Red Hat released a security update for Ansible Automation Platform 2.4, addressing multiple vulnerabilities identified in the product. The update is rated as Important by Red Hat Product Security, and each CVE’s CVSS base score is listed in the references. Administrators should apply the update promptly to mitigate the identified security risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:123229",
+    "publishedAt": "2026-12-31T16:31:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-ansible-platform-2-4-receives-security-upd",
+      "article-480caf32",
+      "480caf32",
+      "red-hat-ansible-platform-2-4-receives-security-upd-2efe01",
+      "red-hat-ansible-platform-2-4-receives-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-security-update-for-ansible-automat-d4f93a42",
+    "title": "Red Hat Issues Security Update for Ansible Automation 2.5",
+    "summary": "Red Hat released a security update for Ansible Automation Platform 2.5 to patch multiple setup-related vulnerabilities. The update addresses issues rated Important, with CVSS scores up to 9.0, including authentication bypass and privilege escalation. Apply the patch via the Red Hat Customer Portal or subscription manager and confirm all Ansible modules run the latest version.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:123230",
+    "publishedAt": "2026-12-31T16:31:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-security-update-for-ansible-automat",
+      "article-d4f93a42",
+      "d4f93a42",
+      "red-hat-issues-security-update-for-ansible-automat-2efe01",
+      "red-hat-issues-security-update-for-ansible-automation-2-5"
+    ]
+  },
+  {
+    "slug": "google-confirms-code-theft-from-gemini-testing-env-93f2add9",
+    "title": "Google Confirms Code Theft from Gemini Testing Environment",
+    "summary": "An attacker used an employee credential flaw to copy Gemini 4 Hydrogen and Carbon code from Google's testing environment on 24-25 December. The incident exploited credential reuse, granting unauthorized read access to proprietary AI model source code, with no evidence of further data exfiltration. Google revoked the compromised credentials, tightened access controls, and is auditing its internal testing environments.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/google-gemini-4-code-copied-testing-environment-intrusion/",
+    "publishedAt": "2026-12-31T16:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-confirms-code-theft-from-gemini-testing-env",
+      "article-93f2add9",
+      "93f2add9",
+      "google-confirms-code-theft-from-gemini-testing-env-1d9234",
+      "google-confirms-code-theft-from-gemini-testing-environment"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-123231-important-red-hat-ansible-automat-a9a1c731",
+    "title": "RHSA-2026:123231: Important: Red Hat Ansible Automation Platform 2.6 Setup Security Update",
+    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.6 Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:123231",
+    "publishedAt": "2026-12-31T16:29:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-123231-important-red-hat-ansible-automat",
+      "article-a9a1c731",
+      "a9a1c731",
+      "rhsa-2026-123231-important-red-hat-ansible-automat-2efe01",
+      "rhsa-2026-123231-important-red-hat-ansible-automation-platfo"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-123232-important-red-hat-ansible-automat-c4b27901",
+    "title": "RHSA-2026:123232: Important: Red Hat Ansible Automation Platform 2.7 Containerized Setup Security Update",
+    "summary": "An update is now available for Red Hat Ansible Automation Platform 2.7 Containerized Setup Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:123232",
+    "publishedAt": "2026-12-31T16:25:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-123232-important-red-hat-ansible-automat",
+      "article-c4b27901",
+      "c4b27901",
+      "rhsa-2026-123232-important-red-hat-ansible-automat-2efe01",
+      "rhsa-2026-123232-important-red-hat-ansible-automation-platfo"
+    ]
+  },
+  {
+    "slug": "bytedance-ui-tars-mcp-servers-vulnerable-to-cve-20-2410cb71",
+    "title": "ByteDance UI-TARS MCP Servers Vulnerable to CVE-2026-81735",
+    "summary": "ByteDance’s UI-TARS MCP servers expose a CVE-2026-81735 flaw that allows unauthenticated network users to execute arbitrary commands. The vulnerability opens all network interfaces without login, has a CVSS score of 10.0, and is actively exploited per VulnCheck. Red teams should immediately patch or restrict network access to the UI-TARS MCP servers to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/bytedance-ui-tars-mcp-servers-cve-2026-81735-exploited/",
+    "publishedAt": "2026-12-31T16:20:00.000Z",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "bytedance-ui-tars-mcp-servers-vulnerable-to-cve-20",
+      "article-2410cb71",
+      "2410cb71",
+      "bytedance-ui-tars-mcp-servers-vulnerable-to-cve-20-5e3d79",
+      "bytedance-ui-tars-mcp-servers-vulnerable-to-cve-2026-81735"
+    ]
+  },
+  {
+    "slug": "anthropic-reports-failed-attacks-during-google-ai-0edf65fd",
+    "title": "Anthropic Reports Failed Attacks During Google AI Breach",
+    "summary": "Anthropic confirmed it was targeted by attackers during the same period that Google breached Gemini AI models. The attacks failed to exfiltrate Anthropic’s data, but the event coincided with code theft from Gemini Hydrogen and Carbon. Anthropic is reviewing its security posture and coordinating with Google to assess shared vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "publishedAt": "2026-12-31T16:14:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-reports-failed-attacks-during-google-ai",
+      "article-0edf65fd",
+      "0edf65fd",
+      "anthropic-reports-failed-attacks-during-google-ai-27f65c",
+      "anthropic-reports-failed-attacks-during-google-ai-breach"
+    ]
+  },
+  {
     "slug": "vail-resorts-breach-exposes-8-9-million-guest-emai-5509a1f1",
     "title": "Vail Resorts Breach Exposes 8.9 Million Guest Emails",
     "summary": "Vail Resorts suffered a breach exposing nearly 8.9 million guest email addresses after the Inception extortion gang released stolen data. The leak involved credentials stored in Vail’s customer database, allowing attackers to harvest personal information and launch phishing campaigns. Vail notified affected users, urged account monitoring, and security teams should enforce MFA and review data retention policies.",
@@ -312,6 +465,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "anthropic-foils-attacks-starlink-hack-linux-backdo-c04abb5e",
+    "title": "Anthropic Foils Attacks, Starlink Hack, Linux Backdoor",
+    "summary": "Anthropic reportedly thwarted several cyberattacks, while a $100 k hack targeted Starlink and a Linux backdoor was discovered. Additional reports highlighted the Pentagon’s new cyber strategy, a ZeroTier breach via a suspected zero-day, and Google’s cryptanalysis safeguards. These developments underscore the evolving threat landscape and the importance of continuous monitoring and defense readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "publishedAt": "2026-12-31T10:47:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-foils-attacks-starlink-hack-linux-backdo",
+      "article-c04abb5e",
+      "c04abb5e",
+      "anthropic-foils-attacks-starlink-hack-linux-backdo-24c05e",
+      "anthropic-foils-attacks-starlink-hack-linux-backdoor"
+    ]
+  },
+  {
     "slug": "xchanging-breach-exposes-customer-data-of-30-itali-ac0065cf",
     "title": "Xchanging Breach Exposes Customer Data of 30 Italian Firms",
     "summary": "A cyberattack on Xchanging Italy exposed customer data from approximately 30 financial firms, including banks, brokers, and asset managers. The breach, occurring in late September and early October 2026, compromised personal and financial information, potentially enabling credential theft and fraud. Affected firms notified customers and are conducting investigations; security teams should enforce multi-factor authentication and monitor for suspicious activity.",
@@ -418,9 +590,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-8-actively-exploited-flaws-to-kev-6b12b152",
-    "title": "CISA Adds 8 Actively Exploited Flaws to KEV",
-    "summary": "CISA added eight actively exploited vulnerabilities affecting Trellix HX Console, VMware vCenter, and PaperCut NG/MF to its KEV catalog. One listed flaw, CVE-2026-107101, carries a CVSS score of 9.2 and is believed to enable remote code execution; other flaws lack CVE IDs but are reported as actively exploited.",
+    "slug": "cisa-adds-eight-actively-exploited-vulnerabilities-684de409",
+    "title": "CISA Adds Eight Actively Exploited Vulnerabilities to KEV Catalog",
+    "summary": "CISA has added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting PaperCut, Trellix HX Console, and VMware vCenter. The flaws include CVE-2026-107101, a remote-code-execution vulnerability with a CVSS score of 9.2, and seven other CVEs lacking public identifiers. Security teams must apply vendor patches or workarounds before the January 2, 2027 remediation deadline to mitigate exploitation risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -429,12 +601,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-107101"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-8-actively-exploited-flaws-to-kev",
-      "article-6b12b152",
-      "6b12b152",
-      "cisa-adds-8-actively-exploited-flaws-to-kev-53525c"
+      "cisa-adds-eight-actively-exploited-vulnerabilities",
+      "article-684de409",
+      "684de409",
+      "cisa-adds-eight-actively-exploited-vulnerabilities-53525c",
+      "cisa-adds-eight-actively-exploited-vulnerabilities-to-kev-ca"
     ]
   },
   {
@@ -9710,182 +9888,6 @@ export const news: NewsBrief[] = [
       "d1cef5eb",
       "quickfetch-skimming-targets-digicert-gap-lowe-s-ba-1ea9e3",
       "quickfetch-skimming-targets-digicert-gap-lowe-s-barnes-noble"
-    ]
-  },
-  {
-    "slug": "storm-3429-exploits-ivanti-credentials-for-microso-2ebbaf1c",
-    "title": "Storm-3429 Exploits Ivanti Credentials for Microsoft Graph Access",
-    "summary": "Storm-3429 leveraged valid Ivanti integration secrets to authenticate into Microsoft Entra tenants and enumerate mailbox contents via Microsoft Graph. The technique abuses cross-application credential reuse, allowing attackers to bypass tenant-level controls and read mailboxes without additional privileges. Security teams should revoke compromised Ivanti app secrets, enforce least-privilege scopes, and monitor Graph API activity for anomalous mailbox queries.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-    "publishedAt": "2026-12-23T03:35:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "storm-3429-exploits-ivanti-credentials-for-microso",
-      "article-2ebbaf1c",
-      "2ebbaf1c",
-      "storm-3429-exploits-ivanti-credentials-for-microso-5186af",
-      "storm-3429-exploits-ivanti-credentials-for-microsoft-graph-a"
-    ]
-  },
-  {
-    "slug": "critical-node-js-json-parse-vulnerability-cve-2026-b68b4ece",
-    "title": "Critical Node.js JSON.parse Vulnerability (CVE-2026-143945) Enables Remote Code Execution",
-    "summary": "A critical Node.js JSON.parse flaw (CVE-2026-143945) allows unauthenticated attackers to crash applications and execute code remotely. The vulnerability stems from insufficient input validation during JSON parsing, creating a buffer overflow that can be exploited for remote code execution. Microsoft recommends applying the latest Node.js patch, enforcing input size limits, and monitoring for abnormal crashes to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "publishedAt": "2026-12-23T02:43:08.000Z",
-    "cves": [
-      "CVE-2026-143945"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/"
-      }
-    ],
-    "aliases": [
-      "critical-node-js-json-parse-vulnerability-cve-2026",
-      "article-b68b4ece",
-      "b68b4ece",
-      "critical-node-js-json-parse-vulnerability-cve-2026-f01ae0",
-      "critical-node-js-json-parse-vulnerability-cve-2026-143945-en"
-    ]
-  },
-  {
-    "slug": "w3c-breached-via-critical-html-validator-vulnerabi-42b4dbca",
-    "title": "W3C Breached via Critical HTML Validator Vulnerability",
-    "summary": "An attacker exploited a critical flaw in W3C’s public HTML validator, breaching internal infrastructure and stealing password hashes. The vulnerability enabled unauthenticated remote code execution via crafted HTML, allowing access to sensitive records for about 32 hours. W3C detected the breach, revoked compromised credentials, reset all passwords, and patched the validator to block further attacks.",
-    "category": "Breach",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/w3c-html-validator-breach/",
-    "publishedAt": "2026-12-23T02:25:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "w3c-breached-via-critical-html-validator-vulnerabi",
-      "article-42b4dbca",
-      "42b4dbca",
-      "w3c-breached-via-critical-html-validator-vulnerabi-8b77d8",
-      "w3c-breached-via-critical-html-validator-vulnerability"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-december-23-2026-overview-24cd5656",
-    "title": "ISC Stormcast: December 23, 2026 Overview",
-    "summary": "The ISC Stormcast podcast for December 23, 2026 provides a weekly overview of emerging cyber threats, trends, and incident response insights. The episode covers recent ransomware activity, supply chain attacks, and defensive best practices. Listeners can access the full recording and supporting materials via the ISC website for download today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33652",
-    "publishedAt": "2026-12-23T02:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-december-23-2026-overview",
-      "article-24cd5656",
-      "24cd5656",
-      "isc-stormcast-december-23-2026-overview-57dd85"
-    ]
-  },
-  {
-    "slug": "nodejs-26-update-addresses-security-flaws-on-rhel9-a3a2dc6e",
-    "title": "Nodejs:26 Update Addresses Security Flaws on RHEL9",
-    "summary": "A security update for the nodejs:26 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update mitigates unspecified bugs that could allow attackers to execute arbitrary code, with CVSS scores available via linked CVE references, and is classified as Important by Red Hat Product Security. Red Hat recommends applying the nodejs:26 update immediately; no additional workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121963",
-    "publishedAt": "2026-12-23T01:39:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nodejs-26-update-addresses-security-flaws-on-rhel9",
-      "article-a3a2dc6e",
-      "a3a2dc6e",
-      "nodejs-26-update-addresses-security-flaws-on-rhel9-2efd33"
-    ]
-  },
-  {
-    "slug": "nodejs-24-update-fixes-security-issues-on-rhel9-fff2d724",
-    "title": "Nodejs:24 Update Fixes Security Issues on RHEL9",
-    "summary": "Red Hat released a security update for the nodejs:24 module on Enterprise Linux 9 to address multiple vulnerabilities. The patch resolves bugs that could enable remote code execution, with CVSS scores linked to CVE references, and is rated Important by Red Hat Product Security. Deploy the nodejs:24 update promptly; no further mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121970",
-    "publishedAt": "2026-12-23T01:39:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nodejs-24-update-fixes-security-issues-on-rhel9",
-      "article-fff2d724",
-      "fff2d724",
-      "nodejs-24-update-fixes-security-issues-on-rhel9-2efd33"
-    ]
-  },
-  {
-    "slug": "cisa-adds-servicenow-and-apple-mobilebackup-cves-t-c8b7999a",
-    "title": "CISA Adds ServiceNow and Apple MobileBackup CVEs to KEV",
-    "summary": "CISA added two exploited vulnerabilities, ServiceNow CVE-2026-138442 and Apple MobileBackup CVE-2026-145459, to the KEV list. Both flaws enable unauthenticated remote code execution via insecure AI modules and backup data handling, respectively, and have public proof-of-concept exploits. CISA recommends applying the vendor patches, following the provided PoC audit, and monitoring for anomalous activity to mitigate the risks.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CyberNews AI",
-    "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-servicenow-cve-2026-138442-apple-cve-2026-145459",
-    "publishedAt": "2026-12-23T01:25:00.000Z",
-    "cves": [
-      "CVE-2026-138442",
-      "CVE-2026-145459"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-servicenow-and-apple-mobilebackup-cves-t",
-      "article-c8b7999a",
-      "c8b7999a",
-      "cisa-adds-servicenow-and-apple-mobilebackup-cves-t-764663",
-      "cisa-adds-servicenow-and-apple-mobilebackup-cves-to-kev"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-node-js-24-security-update-105b0605",
-    "title": "Red Hat Releases Node.js 24 Security Update",
-    "summary": "An update for the nodejs:24 module on Red Hat Enterprise Linux 8 addresses a security flaw identified by Red Hat Product Security. The vulnerability involves an unspecified memory corruption that could allow local privilege escalation, as indicated by the Important impact rating. Red Hat has released a patch; administrators should apply the nodejs:24 update immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121966",
-    "publishedAt": "2026-12-23T00:06:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-node-js-24-security-update",
-      "article-105b0605",
-      "105b0605",
-      "red-hat-releases-node-js-24-security-update-2efd33"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-node-js-22-security-update-f5f36a28",
-    "title": "Red Hat Issues Node.js 22 Security Update",
-    "summary": "Red Hat released a security update for nodejs:22 on Enterprise Linux 8, fixing JavaScript engine vulnerabilities. The update carries an Important impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity but no active exploitation reported. Apply the nodejs:22 patch promptly and verify runtime integrity to prevent privilege escalation or denial-of-service attacks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121965",
-    "publishedAt": "2026-12-22T23:28:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-node-js-22-security-update",
-      "article-f5f36a28",
-      "f5f36a28",
-      "red-hat-issues-node-js-22-security-update-2efd33"
     ]
   }
 ];
