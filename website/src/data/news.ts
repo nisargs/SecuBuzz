@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "spanish-soccer-federation-platform-hit-by-cyberatt-399f7f7f",
+    "title": "Spanish Soccer Federation Platform Hit by Cyberattack",
+    "summary": "A cyberattack targeted the Spanish federation’s platform for player registration and license issuance before the winter transfer window. The attack disrupted services but did not reveal data exfiltration or credential theft, indicating a denial-of-service vector. The federation has not issued a patch yet and urges users to monitor restoration and verify platform integrity before registrations.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/spain-football-rfef-cyberattack",
+    "publishedAt": "2026-12-31T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "spanish-soccer-federation-platform-hit-by-cyberatt",
+      "article-399f7f7f",
+      "399f7f7f",
+      "spanish-soccer-federation-platform-hit-by-cyberatt-463b65",
+      "spanish-soccer-federation-platform-hit-by-cyberattack"
+    ]
+  },
+  {
     "slug": "hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261",
     "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
     "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage.",
@@ -30,6 +49,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hacker-claims-access-to-20-corporate-networks-puts-a051754b",
+    "title": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
+    "summary": "A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listings appeared on BreachForums and Telegram, but neither the number of active sessions nor the scope of the claimed network access has been independently verified.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/corporate-networks/",
+    "publishedAt": "2026-12-31T12:05:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hacker-claims-access-to-20-corporate-networks-puts",
+      "article-a051754b",
+      "a051754b",
+      "hacker-claims-access-to-20-corporate-networks-puts-6f297d",
+      "hacker-claims-access-to-20-corporate-networks-puts-996-c2-se"
+    ]
+  },
+  {
     "slug": "github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00",
     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
     "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.",
@@ -46,6 +84,63 @@ export const news: NewsBrief[] = [
       "d32eff00",
       "github-rushes-to-fix-flaw-that-could-compromise-ci-4933fa",
       "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl"
+    ]
+  },
+  {
+    "slug": "european-banks-disable-online-services-amid-ai-att-e3911a75",
+    "title": "European Banks Disable Online Services Amid AI Attack Surge",
+    "summary": "Eighteen banks in six European countries shut online services over two weeks after breaches or precautionary measures amid AI attack fears. The move signals concern that AI-driven tactics could overwhelm banking systems, risking widespread service outages. Banks have not issued patches but advise customers to use alternate channels and watch official updates for restoration.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "publishedAt": "2026-12-31T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "european-banks-disable-online-services-amid-ai-att",
+      "article-e3911a75",
+      "e3911a75",
+      "european-banks-disable-online-services-amid-ai-att-5914a0",
+      "european-banks-disable-online-services-amid-ai-attack-surge"
+    ]
+  },
+  {
+    "slug": "hacktivists-target-water-and-power-systems-ahead-o-786315a6",
+    "title": "Hacktivists Target Water and Power Systems Ahead of 2027",
+    "summary": "State-linked hacktivists, including pro-Russian and Iranian-affiliated groups, have claimed intrusions into water utilities and power facilities in 2026. These actors publicized claims of industrial control system access, raising concerns about potential sabotage of critical infrastructure and physical equipment. Security teams should harden SCADA networks, implement strict access controls, and monitor for anomalous activity to mitigate the emerging threat.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/state-linked-hacktivists/",
+    "publishedAt": "2026-12-31T10:49:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hacktivists-target-water-and-power-systems-ahead-o",
+      "article-786315a6",
+      "786315a6",
+      "hacktivists-target-water-and-power-systems-ahead-o-4f6e3e",
+      "hacktivists-target-water-and-power-systems-ahead-of-2027"
+    ]
+  },
+  {
+    "slug": "xchanging-breach-exposes-customer-data-of-30-itali-ac0065cf",
+    "title": "Xchanging Breach Exposes Customer Data of 30 Italian Firms",
+    "summary": "A cyberattack on Xchanging Italy exposed customer data from approximately 30 financial firms, including banks, brokers, and asset managers. The breach, occurring in late September and early October 2026, compromised personal and financial information, potentially enabling credential theft and fraud. Affected firms notified customers and are conducting investigations; security teams should enforce multi-factor authentication and monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/xchanging-cyberattack/",
+    "publishedAt": "2026-12-31T10:36:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xchanging-breach-exposes-customer-data-of-30-itali",
+      "article-ac0065cf",
+      "ac0065cf",
+      "xchanging-breach-exposes-customer-data-of-30-itali-3bcd5b",
+      "xchanging-breach-exposes-customer-data-of-30-italian-firms"
     ]
   },
   {
@@ -130,6 +225,24 @@ export const news: NewsBrief[] = [
       "article-6b12b152",
       "6b12b152",
       "cisa-adds-8-actively-exploited-flaws-to-kev-53525c"
+    ]
+  },
+  {
+    "slug": "google-adds-quantum-resistant-tls-to-android-12-e334898a",
+    "title": "Google Adds Quantum-Resistant TLS to Android 12+",
+    "summary": "Google has upgraded Android's network stack to support quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "publishedAt": "2026-12-31T08:34:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-adds-quantum-resistant-tls-to-android-12",
+      "article-e334898a",
+      "e334898a",
+      "google-adds-quantum-resistant-tls-to-android-12-6e8cb2"
     ]
   },
   {
@@ -9769,97 +9882,6 @@ export const news: NewsBrief[] = [
       "article-cff0e528",
       "cff0e528",
       "red-hat-issues-important-d-bus-security-update-2efd28"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-gstreamer1-update-6191adb8",
-    "title": "Red Hat Issues Important Gstreamer1 Update",
-    "summary": "Red Hat released an important security update for gstreamer1 on RHEL 10.2 EUS. The update fixes multiple gstreamer1 vulnerabilities rated Important, though no CVE IDs are disclosed, and addresses potential remote code execution. Apply the gstreamer1 update promptly and confirm the latest package is installed to prevent exploitation and mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121895",
-    "publishedAt": "2026-12-22T19:59:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-gstreamer1-update",
-      "article-6191adb8",
-      "6191adb8",
-      "red-hat-issues-important-gstreamer1-update-2efd30"
-    ]
-  },
-  {
-    "slug": "webmin-vulnerability-affects-versions-2-680-917b231e",
-    "title": "Webmin Vulnerability Affects Versions ≤2.680",
-    "summary": "A vulnerability in Webmin versions up to 2.680 and Usermin up to 2.580 allows attackers to exploit the software via the web interface. The flaw arises from unspecified input handling errors, potentially enabling remote code execution. Webmin 2.680 and Usermin 2.580 releases address the issue; administrators should apply the updates promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
-    "publishedAt": "2026-12-22T19:38:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "webmin-vulnerability-affects-versions-2-680",
-      "article-917b231e",
-      "917b231e",
-      "webmin-vulnerability-affects-versions-2-680-3660a6"
-    ]
-  },
-  {
-    "slug": "dbus-update-fixes-local-privilege-escalation-067cec27",
-    "title": "Dbus Update Fixes Local Privilege Escalation",
-    "summary": "Red Hat released a dbus update for RHEL 7 Extended Lifecycle Support, fixing local privilege escalation flaws. The advisory lists CVSS scores for each flaw; no CVE ID is named, but impact is rated Important (CVSS 7.0-8.9). Red Hat recommends applying the dbus patch immediately via standard update channels to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121668",
-    "publishedAt": "2026-12-22T19:34:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dbus-update-fixes-local-privilege-escalation",
-      "article-067cec27",
-      "067cec27",
-      "dbus-update-fixes-local-privilege-escalation-2efd28"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-dbus-update-for-rhel-9-8-eus-aaddde76",
-    "title": "Red Hat Issues dbus Update for RHEL 9.8 EUS",
-    "summary": "Red Hat released a dbus update for RHEL 9.8 EUS, fixing a critical flaw that could allow unauthorized system access. The vulnerability, rated Important by Product Security, lacks a public CVE but impacts dbus authentication handling. Apply the patch via standard update channels promptly to mitigate exploitation risk and ensure services restart.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121645",
-    "publishedAt": "2026-12-22T19:25:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-dbus-update-for-rhel-9-8-eus",
-      "article-aaddde76",
-      "aaddde76",
-      "red-hat-issues-dbus-update-for-rhel-9-8-eus-2efd28"
-    ]
-  },
-  {
-    "slug": "google-messages-zero-click-rce-chain-exposes-devic-e6abc939",
-    "title": "Google Messages Zero-Click RCE Chain Exposes Devices",
-    "summary": "A researcher chained a path traversal flaw with multiple issues in Google Messages to enable remote code execution on affected devices. The flaw lets an attacker supply a crafted message that triggers path traversal, loading malicious code without user interaction, potentially compromising device integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-    "publishedAt": "2026-12-22T19:22:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-messages-zero-click-rce-chain-exposes-devic",
-      "article-e6abc939",
-      "e6abc939",
-      "google-messages-zero-click-rce-chain-exposes-devic-4f0af4",
-      "google-messages-zero-click-rce-chain-exposes-devices"
     ]
   }
 ];

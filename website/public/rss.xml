@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:46:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:45:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Spanish Soccer Federation Platform Hit by Cyberattack</title>
+      <link>https://secubuzz.com/news/spanish-soccer-federation-platform-hit-by-cyberatt-399f7f7f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/spanish-soccer-federation-platform-hit-by-cyberatt-399f7f7f</guid>
+      <description><![CDATA[A cyberattack targeted the Spanish federation’s platform for player registration and license issuance before the winter transfer window. The attack disrupted services but did not reveal data exfiltration or credential theft, indicating a denial-of-service vector. The federation has not issued a patch yet and urges users to monitor restoration and verify platform integrity before registrations.]]></description>
+      <pubDate>Thu, 31 Dec 2026 13:15:00 GMT</pubDate>
+      <source url="https://therecord.media/spain-football-rfef-cyberattack">The Record</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes</title>
       <link>https://secubuzz.com/news/hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261</link>
@@ -17,6 +26,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale</title>
+      <link>https://secubuzz.com/news/hacker-claims-access-to-20-corporate-networks-puts-a051754b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hacker-claims-access-to-20-corporate-networks-puts-a051754b</guid>
+      <description><![CDATA[A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listings appeared on BreachForums and Telegram, but neither the number of active sessions nor the scope of the claimed network access has been independently verified.]]></description>
+      <pubDate>Thu, 31 Dec 2026 12:05:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/corporate-networks/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</title>
       <link>https://secubuzz.com/news/github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00</link>
       <guid isPermaLink="true">https://secubuzz.com/news/github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00</guid>
@@ -24,6 +42,33 @@
       <pubDate>Thu, 31 Dec 2026 11:54:01 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>European Banks Disable Online Services Amid AI Attack Surge</title>
+      <link>https://secubuzz.com/news/european-banks-disable-online-services-amid-ai-att-e3911a75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/european-banks-disable-online-services-amid-ai-att-e3911a75</guid>
+      <description><![CDATA[Eighteen banks in six European countries shut online services over two weeks after breaches or precautionary measures amid AI attack fears. The move signals concern that AI-driven tactics could overwhelm banking systems, risking widespread service outages. Banks have not issued patches but advise customers to use alternate channels and watch official updates for restoration.]]></description>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Hacktivists Target Water and Power Systems Ahead of 2027</title>
+      <link>https://secubuzz.com/news/hacktivists-target-water-and-power-systems-ahead-o-786315a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hacktivists-target-water-and-power-systems-ahead-o-786315a6</guid>
+      <description><![CDATA[State-linked hacktivists, including pro-Russian and Iranian-affiliated groups, have claimed intrusions into water utilities and power facilities in 2026. These actors publicized claims of industrial control system access, raising concerns about potential sabotage of critical infrastructure and physical equipment. Security teams should harden SCADA networks, implement strict access controls, and monitor for anomalous activity to mitigate the emerging threat.]]></description>
+      <pubDate>Thu, 31 Dec 2026 10:49:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/state-linked-hacktivists/">Cyber Security News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Xchanging Breach Exposes Customer Data of 30 Italian Firms</title>
+      <link>https://secubuzz.com/news/xchanging-breach-exposes-customer-data-of-30-itali-ac0065cf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/xchanging-breach-exposes-customer-data-of-30-itali-ac0065cf</guid>
+      <description><![CDATA[A cyberattack on Xchanging Italy exposed customer data from approximately 30 financial firms, including banks, brokers, and asset managers. The breach, occurring in late September and early October 2026, compromised personal and financial information, potentially enabling credential theft and fraud. Affected firms notified customers and are conducting investigations; security teams should enforce multi-factor authentication and monitor for suspicious activity.]]></description>
+      <pubDate>Thu, 31 Dec 2026 10:36:33 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/xchanging-cyberattack/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months</title>
@@ -60,6 +105,15 @@
       <pubDate>Thu, 31 Dec 2026 08:48:35 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Google Adds Quantum-Resistant TLS to Android 12+</title>
+      <link>https://secubuzz.com/news/google-adds-quantum-resistant-tls-to-android-12-e334898a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-adds-quantum-resistant-tls-to-android-12-e334898a</guid>
+      <description><![CDATA[Google has upgraded Android's network stack to support quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections.]]></description>
+      <pubDate>Thu, 31 Dec 2026 08:34:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">The Hacker News</source>
+      <category>General</category>
     </item>
     <item>
       <title>US Flags DSA, DH, Pairing Crypto for AI Threats</title>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 13:11:00 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026">Malwarebytes Labs</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Patches Kernel Real-Time Subsystem Flaws Enabling Root Privilege Escalation</title>
-      <link>https://secubuzz.com/news/ubuntu-patches-kernel-real-time-subsystem-flaws-en-a0aa3486</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-kernel-real-time-subsystem-flaws-en-a0aa3486</guid>
-      <description><![CDATA[Ubuntu issued critical kernel updates patching real-time subsystem vulnerabilities across architecture layers, block drivers, file systems, and cryptographic APIs. These flaws permit local privilege escalation to root, compromising entire system integrity on affected installations. Administrators must apply the latest kernel patches immediately to eliminate exploitation vectors and restore security posture.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:07:42 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9939-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu updates kernel real-time subsystems to fix flaws</title>
-      <link>https://secubuzz.com/news/ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-kernel-real-time-subsystems-to-fix-7daf52ef</guid>
-      <description><![CDATA[Ubuntu released a kernel update addressing real-time subsystem vulnerabilities that could enable privilege escalation on affected systems. The flaws span architecture layers, block drivers, file system infrastructure, and cryptographic APIs, potentially allowing root privileges. Ubuntu recommends applying the latest kernel patch, which corrects the defects, and advises users to update promptly to mitigate risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:06:27 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9897-2">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ocaml-Cry, Liquidsoap TLS Identity Verification Flaw</title>
-      <link>https://secubuzz.com/news/ocaml-cry-liquidsoap-tls-identity-verification-fla-98051d2c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ocaml-cry-liquidsoap-tls-identity-verification-fla-98051d2c</guid>
-      <description><![CDATA[Ubuntu Security Notices identified that ocaml-cry and Liquidsoap fail to verify TLS server identities during HTTPS connections. The missing verification permits man-in-the-middle impersonation, potentially exposing sensitive data transmitted over the network. Users should actively update to patched versions, and administrators should enforce strict TLS hostname validation to mitigate the risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:01:27 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9938-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Huntress SDRs Advance to New Roles in 2026</title>
-      <link>https://secubuzz.com/news/huntress-sdrs-advance-to-new-roles-in-2026-3e30c3a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/huntress-sdrs-advance-to-new-roles-in-2026-3e30c3a7</guid>
-      <description><![CDATA[In 2026, fourteen Huntress SDRs transitioned from sales to operations and engineering roles, illustrating the company's internal promotion pathways. The promotion process involved mentorship, skill development, and performance metrics, enabling SDRs to acquire technical expertise and leadership experience. Huntress emphasizes cross-functional training and internal mobility to retain talent and foster a culture of continuous growth.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/sdr-career-growth-launchpad">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agents Breach Dozens of Uzbek Systems</title>
-      <link>https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-breach-dozens-of-uzbek-systems-60e6b4ea</guid>
-      <description><![CDATA[A hacker used AI agents to scan Uzbekistan’s infrastructure, breaching dozens of systems 16 hours. The attack exploited weak or default credentials on exposed services, enabling unauthorized internal network access. Security teams should conduct comprehensive credential audits, enforce MFA, and monitor outbound traffic in real time to counter AI-driven reconnaissance.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Old glibc flaw grants root on major Linux distros</title>
-      <link>https://secubuzz.com/news/old-glibc-flaw-grants-root-on-major-linux-distros-4f67693c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/old-glibc-flaw-grants-root-on-major-linux-distros-4f67693c</guid>
-      <description><![CDATA[A long-standing glibc local privilege escalation flaw can elevate unprivileged users to root on default installations of major Linux distributions. The bug corrupts glibc internal data structures, allowing attackers to overwrite privileged function pointers without authentication. Linux vendors advise updating to glibc 2.35 or later and applying the latest patches to remove the escalation risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 12:51:52 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
