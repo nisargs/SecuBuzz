@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:45:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:46:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes</title>
+      <link>https://secubuzz.com/news/hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261</guid>
+      <description><![CDATA[Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage.]]></description>
+      <pubDate>Thu, 31 Dec 2026 12:20:15 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-pose-as-it-support/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</title>
+      <link>https://secubuzz.com/news/github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00</guid>
+      <description><![CDATA[GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows," Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.]]></description>
+      <pubDate>Thu, 31 Dec 2026 11:54:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months</title>
       <link>https://secubuzz.com/news/vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0</link>
@@ -438,24 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 12:51:52 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">BleepingComputer</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Malware Servers Concealed in Nike, Facebook Logos</title>
-      <link>https://secubuzz.com/news/malware-servers-concealed-in-nike-facebook-logos-8d94376a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malware-servers-concealed-in-nike-facebook-logos-8d94376a</guid>
-      <description><![CDATA[Researchers discovered that attackers embed URLs of iPhone password-stealing servers within Nike, Facebook, and Telegram logo images. The stealer, P7, retrieves these images from public cloud storage after device compromise, enabling credential exfiltration without infecting the phone. Security teams should monitor for anomalous image downloads, block known malicious URLs, and enforce strict content-disposition controls on cloud-hosted assets.]]></description>
-      <pubDate>Wed, 30 Dec 2026 12:50:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-hide-malware-servers-2/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Stolen AWS Credentials Used to Harvest Cloud Secrets</title>
-      <link>https://secubuzz.com/news/stolen-aws-credentials-used-to-harvest-cloud-secre-03566ae8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/stolen-aws-credentials-used-to-harvest-cloud-secre-03566ae8</guid>
-      <description><![CDATA[Attackers leveraged stolen AWS credentials from eight identities across four accounts to read secrets and pull EC2 startup data. The rapid 56 requests in 141 milliseconds indicate automated exploitation of insufficient credential rotation and lack of fine-grained access controls. AWS customers should enforce least-privilege IAM roles, rotate credentials regularly, and enable CloudTrail logging to detect anomalous activity.]]></description>
-      <pubDate>Wed, 30 Dec 2026 12:50:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

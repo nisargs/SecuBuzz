@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261",
+    "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
+    "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
+    "publishedAt": "2026-12-31T12:20:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-pose-as-it-support-to-steal-43-8gb-of-comp",
+      "article-36ea6261",
+      "36ea6261",
+      "hackers-pose-as-it-support-to-steal-43-8gb-of-comp-54fd75",
+      "hackers-pose-as-it-support-to-steal-43-8gb-of-company-data-i"
+    ]
+  },
+  {
+    "slug": "github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "publishedAt": "2026-12-31T11:54:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-rushes-to-fix-flaw-that-could-compromise-ci",
+      "article-d32eff00",
+      "d32eff00",
+      "github-rushes-to-fix-flaw-that-could-compromise-ci-4933fa",
+      "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl"
+    ]
+  },
+  {
     "slug": "vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0",
     "title": "VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months",
     "summary": "CVE-2026-149566, a high-severity authenticated command injection in VMware vCenter’s sendmail workflow, was exploited within two months. The flaw permits attackers with valid credentials to execute arbitrary commands, potentially compromising the vCenter server and its hosted virtual machines. VMware has issued a patch; administrators should apply the update promptly and verify that sendmail is disabled or secured.",
@@ -9822,42 +9860,6 @@ export const news: NewsBrief[] = [
       "e6abc939",
       "google-messages-zero-click-rce-chain-exposes-devic-4f0af4",
       "google-messages-zero-click-rce-chain-exposes-devices"
-    ]
-  },
-  {
-    "slug": "guitar-center-exposes-4-3m-payment-cards-3528b3b6",
-    "title": "Guitar Center Exposes 4.3M Payment Cards",
-    "summary": "An e-commerce system breach at Guitar Center on November 27 exposed payment card data for approximately 4.3 million customers. The compromised records included card numbers, expiration dates, and cardholder names, though most cards had already expired. Guitar Center notified affected states and advised customers to monitor accounts and consider new card issuance.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-    "publishedAt": "2026-12-22T18:51:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "guitar-center-exposes-4-3m-payment-cards",
-      "article-3528b3b6",
-      "3528b3b6",
-      "guitar-center-exposes-4-3m-payment-cards-171e68"
-    ]
-  },
-  {
-    "slug": "teen-operates-ai-built-darkweb-drug-marketplace-0ed138b0",
-    "title": "Teen Operates AI-Built Darkweb Drug Marketplace",
-    "summary": "German police investigate a teenager suspected of running the Prime Market darkweb platform, which sells drugs and was built using AI agents. The platform uses automated AI agents to streamline listings and payments, potentially bypassing moderation and expanding illicit trade. Authorities are gathering evidence, monitoring traffic, and coordinating with law enforcement to shut down the site and prosecute the operator.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "publishedAt": "2026-12-22T18:50:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "teen-operates-ai-built-darkweb-drug-marketplace",
-      "article-0ed138b0",
-      "0ed138b0",
-      "teen-operates-ai-built-darkweb-drug-marketplace-61c2ed"
     ]
   }
 ];
