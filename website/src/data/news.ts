@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "virginia-declares-emergency-over-ai-driven-cyberat-a6ebc2fd",
+    "title": "Virginia Declares Emergency Over AI-Driven Cyberattacks",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating AI-driven cyberattacks targeting state agencies. The attacks, reportedly leveraging automated threat tools, have intensified over recent weeks, prompting heightened security measures across multiple departments. State officials urge agencies to reinforce defenses, conduct rapid incident response drills, and coordinate with federal partners to mitigate ongoing risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "publishedAt": "2026-12-31T20:56:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "virginia-declares-emergency-over-ai-driven-cyberat",
+      "article-a6ebc2fd",
+      "a6ebc2fd",
+      "virginia-declares-emergency-over-ai-driven-cyberat-3e547d",
+      "virginia-declares-emergency-over-ai-driven-cyberattacks"
+    ]
+  },
+  {
     "slug": "dutch-court-bans-meta-smart-glasses-for-privacy-384be83e",
     "title": "Dutch Court Bans Meta Smart Glasses for Privacy",
     "summary": "A Dutch court prohibited the sale and use of Meta’s smart glasses in the Netherlands due to privacy concerns. The decision cites the glasses’ continuous camera and microphone capabilities, which could enable covert surveillance of individuals without consent. Meta must comply with the ban, remove the product from Dutch markets, and address regulatory requirements before re-entry.",
@@ -411,22 +430,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "github-rushes-to-fix-flaw-that-could-compromise-ci-d32eff00",
-    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.",
+    "slug": "github-fixes-flaw-that-could-hijack-actions-workfl-de429746",
+    "title": "GitHub Fixes Flaw That Could Hijack Actions Workflows",
+    "summary": "GitHub disclosed a flaw that could let attackers hijack certain GitHub Actions workflows, the automated CI/CD jobs used by developers. The issue stems from insufficient validation of workflow permissions, permitting malicious code injection and unauthorized command execution. GitHub temporarily reduced service availability, deployed a patch, and restored normal operation; users should verify workflow settings and apply the update.",
     "category": "Vulnerability",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "publishedAt": "2026-12-31T11:54:01.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/github-actions-security-flaw/"
+      }
+    ],
     "aliases": [
-      "github-rushes-to-fix-flaw-that-could-compromise-ci",
-      "article-d32eff00",
-      "d32eff00",
-      "github-rushes-to-fix-flaw-that-could-compromise-ci-4933fa",
-      "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl"
+      "github-fixes-flaw-that-could-hijack-actions-workfl",
+      "article-de429746",
+      "de429746",
+      "github-fixes-flaw-that-could-hijack-actions-workfl-4933fa",
+      "github-fixes-flaw-that-could-hijack-actions-workflows"
     ]
   },
   {
@@ -9871,30 +9895,6 @@ export const news: NewsBrief[] = [
       "article-fb189631",
       "fb189631",
       "artex-exploits-your-access-debt-494c2d"
-    ]
-  },
-  {
-    "slug": "anthropic-s-oss-scanner-identifies-85-077-potentia-1c4d9450",
-    "title": "Anthropic’s OSS Scanner Identifies 85,077 Potential Vulnerabilities Across 594 Projects",
-    "summary": "Anthropic’s AI-powered OSS scanner identified 85,077 potential vulnerabilities across 594 open-source projects, prompting maintainers to address 21,337 findings. The scan highlights the prevalence of unverified security gaps, underscoring the need for automated analysis to surface and remediate code weaknesses. Maintainers are urged to review scanner findings, apply patches promptly, and configure continuous scanning to sustain secure codebases.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
-    "publishedAt": "2026-12-23T04:22:08.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-      }
-    ],
-    "aliases": [
-      "anthropic-s-oss-scanner-identifies-85-077-potentia",
-      "article-1c4d9450",
-      "1c4d9450",
-      "anthropic-s-oss-scanner-identifies-85-077-potentia-279a10",
-      "anthropic-s-oss-scanner-identifies-85-077-potential-vulnerab"
     ]
   }
 ];

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "title": "Virginia Declares Emergency Over AI-Driven Cyberattacks",
+    "headline": "Virginia Declares Emergency Over AI-Driven Cyberattacks",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating AI-driven cyberattacks targeting state agencies. The attacks, reportedly leveraging automated threat tools, have intensified over recent weeks, prompting heightened security measures across multiple departments. State officials urge agencies to reinforce defenses, conduct rapid incident response drills, and coordinate with federal partners to mitigate ongoing risks.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-31T20:56:54.000Z",
+    "ingestedAt": "2026-12-31T21:44:32.176Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
     "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
     "title": "Dutch Court Bans Meta Smart Glasses for Privacy",
@@ -343,18 +359,23 @@
   {
     "id": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "sourceUrl": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "headline": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.",
+    "title": "GitHub Fixes Flaw That Could Hijack Actions Workflows",
+    "headline": "GitHub Fixes Flaw That Could Hijack Actions Workflows",
+    "summary": "GitHub disclosed a flaw that could let attackers hijack certain GitHub Actions workflows, the automated CI/CD jobs used by developers. The issue stems from insufficient validation of workflow permissions, permitting malicious code injection and unauthorized command execution. GitHub temporarily reduced service availability, deployed a patch, and restored normal operation; users should verify workflow settings and apply the update.",
     "category": "VULNERABILITY",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "publishedAt": "2026-12-31T11:54:01.000Z",
     "ingestedAt": "2026-12-31T12:44:52.247Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/github-actions-security-flaw/"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -8418,26 +8439,5 @@
     "isFutureSkew": false,
     "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
-    "sourceUrl": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
-    "title": "Anthropic’s OSS Scanner Identifies 85,077 Potential Vulnerabilities Across 594 Projects",
-    "headline": "Anthropic’s OSS Scanner Identifies 85,077 Potential Vulnerabilities Across 594 Projects",
-    "summary": "Anthropic’s AI-powered OSS scanner identified 85,077 potential vulnerabilities across 594 open-source projects, prompting maintainers to address 21,337 findings. The scan highlights the prevalence of unverified security gaps, underscoring the need for automated analysis to surface and remediate code weaknesses. Maintainers are urged to review scanner findings, apply patches promptly, and configure continuous scanning to sustain secure codebases.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T04:22:08.000Z",
-    "ingestedAt": "2026-12-23T05:43:25.815Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-      }
-    ]
   }
 ]
