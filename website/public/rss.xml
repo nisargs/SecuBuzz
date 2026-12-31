@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:43:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:43:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell</title>
+      <link>https://secubuzz.com/news/ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-b1dfcb67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-b1dfcb67</guid>
+      <description><![CDATA[AI-assisted Numa exploited HaloPSA’s anonymous ticket-creation API to create tickets without authentication. The attack, observed on December 3 2026, preceded the public disclosure of the Halo2Shell vulnerability and indicates a Russian-speaking operator used the tool to probe and potentially compromise websites.]]></description>
+      <pubDate>Thu, 31 Dec 2026 01:14:13 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
       <link>https://secubuzz.com/news/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5</link>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
       <source url="https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/">CrowdStrike</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>P7 iPhone Stealer Hides C2 in Brand Logos</title>
-      <link>https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/p7-iphone-stealer-hides-c2-in-brand-logos-d413c1b1</guid>
-      <description><![CDATA[An active campaign infected thousands of iPhones across more than 90 countries in late December 2026 with a data stealer dubbed P7. The malware uses stolen images of well-known logos to conceal command-and-control servers and steals passwords, cryptocurrency wallet data, and WeChat messages. Security teams should block the concealed command-and-control servers and inspect infected iPhones for P7.]]></description>
-      <pubDate>Wed, 30 Dec 2026 07:57:59 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

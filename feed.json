@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "title": "AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell",
+    "headline": "AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell",
+    "summary": "AI-assisted Numa exploited HaloPSA’s anonymous ticket-creation API to create tickets without authentication. The attack, observed on December 3 2026, preceded the public disclosure of the Halo2Shell vulnerability and indicates a Russian-speaking operator used the tool to probe and potentially compromise websites.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-31T01:14:13.000Z",
+    "ingestedAt": "2026-12-31T01:43:09.244Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -8375,22 +8391,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://developer.apple.com/news/releases/release-20261222e/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:121604",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121604",
-    "title": "Shadow-Utils Privilege Escalation Fix",
-    "headline": "Shadow-Utils Privilege Escalation Fix",
-    "summary": "Red Hat released an important security update for shadow-utils on RHEL 8, addressing privilege escalation flaws. The advisory references multiple CVEs with CVSS scores, but no specific identifiers are listed; the flaws involve improper handling of user-supplied data during authentication. Users should apply the latest shadow-utils update via yum or dnf to mitigate the risk; no workarounds are currently recommended.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-22T17:45:55.000Z",
-    "ingestedAt": "2026-12-23T03:44:10.445Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:121604",
     "additionalSources": []
   }
 ]

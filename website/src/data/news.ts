@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-b1dfcb67",
+    "title": "AI Tool Exploits HaloPSA Ticket API Pre-Halo2Shell",
+    "summary": "AI-assisted Numa exploited HaloPSA’s anonymous ticket-creation API to create tickets without authentication. The attack, observed on December 3 2026, preceded the public disclosure of the Halo2Shell vulnerability and indicates a Russian-speaking operator used the tool to probe and potentially compromise websites.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "publishedAt": "2026-12-31T01:14:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-tool-exploits-halopsa-ticket-api-pre-halo2shell",
+      "article-b1dfcb67",
+      "b1dfcb67",
+      "ai-tool-exploits-halopsa-ticket-api-pre-halo2shell-7af42e"
+    ]
+  },
+  {
     "slug": "nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hell-0be04da5",
     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
     "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
@@ -9802,24 +9820,6 @@ export const news: NewsBrief[] = [
       "article-b16ff20a",
       "b16ff20a",
       "apple-releases-ipados-27-4-beta-1-2889c7"
-    ]
-  },
-  {
-    "slug": "shadow-utils-privilege-escalation-fix-dd1bbc99",
-    "title": "Shadow-Utils Privilege Escalation Fix",
-    "summary": "Red Hat released an important security update for shadow-utils on RHEL 8, addressing privilege escalation flaws. The advisory references multiple CVEs with CVSS scores, but no specific identifiers are listed; the flaws involve improper handling of user-supplied data during authentication. Users should apply the latest shadow-utils update via yum or dnf to mitigate the risk; no workarounds are currently recommended.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121604",
-    "publishedAt": "2026-12-22T17:45:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shadow-utils-privilege-escalation-fix",
-      "article-dd1bbc99",
-      "dd1bbc99",
-      "shadow-utils-privilege-escalation-fix-2efd27"
     ]
   }
 ];
