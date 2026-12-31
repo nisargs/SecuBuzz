@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vail-resorts-breach-exposes-8-9-million-guest-emai-5509a1f1",
+    "title": "Vail Resorts Breach Exposes 8.9 Million Guest Emails",
+    "summary": "Vail Resorts suffered a breach exposing nearly 8.9 million guest email addresses after the Inception extortion gang released stolen data. The leak involved credentials stored in Vail’s customer database, allowing attackers to harvest personal information and launch phishing campaigns. Vail notified affected users, urged account monitoring, and security teams should enforce MFA and review data retention policies.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "publishedAt": "2026-12-31T15:49:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vail-resorts-breach-exposes-8-9-million-guest-emai",
+      "article-5509a1f1",
+      "5509a1f1",
+      "vail-resorts-breach-exposes-8-9-million-guest-emai-6a0e93",
+      "vail-resorts-breach-exposes-8-9-million-guest-emails"
+    ]
+  },
+  {
+    "slug": "zerotier-discloses-breach-linked-to-suspected-zero-d703a2ba",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "publishedAt": "2026-12-31T15:17:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zerotier-discloses-breach-linked-to-suspected-zero",
+      "article-d703a2ba",
+      "d703a2ba",
+      "zerotier-discloses-breach-linked-to-suspected-zero-2bcadf",
+      "zerotier-discloses-breach-linked-to-suspected-zero-day-urges"
+    ]
+  },
+  {
+    "slug": "on-chain-c2-campaigns-unmasked-via-smart-contracts-a0466fdc",
+    "title": "On-Chain C2 Campaigns Unmasked via Smart Contracts",
+    "summary": "Unit 42’s analysis reveals how attackers embed command-and-control logic in Ethereum smart contracts, enabling on-chain C2 for malware. The study demonstrates decompiling EtherHiding contracts, mapping operator wallets, and tracking live payloads across networks, exposing the full attack chain. Security teams should monitor blockchain activity, employ smart-contract analysis tools, and block known malicious wallet addresses to mitigate this emerging threat.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "publishedAt": "2026-12-31T15:00:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "on-chain-c2-campaigns-unmasked-via-smart-contracts",
+      "article-a0466fdc",
+      "a0466fdc",
+      "on-chain-c2-campaigns-unmasked-via-smart-contracts-637da0"
+    ]
+  },
+  {
     "slug": "brunello-cucinelli-faces-data-theft-and-ransom-dem-48d79f5f",
     "title": "Brunello Cucinelli Faces Data Theft and Ransom Demand",
     "summary": "Brunello Cucinelli reported a data theft and ransom demand received on December 30, possibly linked to a prior breach of four Italian luxury brands. The incident exposed customer and corporate data, though the full scope is under investigation; attackers used ransomware tactics to pressure payment. Brunello Cucinelli is conducting forensics and advising customers to monitor accounts and change passwords.",
@@ -27,6 +83,25 @@ export const news: NewsBrief[] = [
       "48d79f5f",
       "brunello-cucinelli-faces-data-theft-and-ransom-dem-71c381",
       "brunello-cucinelli-faces-data-theft-and-ransom-demand"
+    ]
+  },
+  {
+    "slug": "quote-to-cash-systems-expose-agentic-ai-security-g-f1c0e6f7",
+    "title": "Quote-to-Cash Systems Expose Agentic AI Security Gaps",
+    "summary": "Quote-to-Cash systems expose agentic AI models to security gaps due to legacy integration and insufficient isolation. The lack of dedicated AI security controls can lead to data leakage and model manipulation. Organizations should adopt AI-centric security frameworks, enforce access controls, and monitor model behavior to mitigate risks in production today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "publishedAt": "2026-12-31T14:30:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quote-to-cash-systems-expose-agentic-ai-security-g",
+      "article-f1c0e6f7",
+      "f1c0e6f7",
+      "quote-to-cash-systems-expose-agentic-ai-security-g-19576b",
+      "quote-to-cash-systems-expose-agentic-ai-security-gaps"
     ]
   },
   {
@@ -256,9 +331,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0",
-    "title": "VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months",
-    "summary": "CVE-2026-149566, a high-severity authenticated command injection in VMware vCenter’s sendmail workflow, was exploited within two months. The flaw permits attackers with valid credentials to execute arbitrary commands, potentially compromising the vCenter server and its hosted virtual machines. VMware has issued a patch; administrators should apply the update promptly and verify that sendmail is disabled or secured.",
+    "slug": "cisa-flags-exploited-vmware-vcenter-cve-2026-14956-ea9a6a0d",
+    "title": "CISA Flags Exploited VMware vCenter CVE-2026-149566 Command Injection",
+    "summary": "CISA has flagged VMware vCenter CVE-2026-149566, an admin-level command injection in the sendmail workflow, as exploited in the wild. Authenticated attackers can execute arbitrary commands on the vCenter server, potentially compromising the entire virtual infrastructure. VMware released patches 9.1.2.0100 and 8.0 U3n; administrators must update immediately and disable sendmail where possible.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "SecurityWeek",
@@ -267,13 +342,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-149566"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/vmware-vcenter-sendmail-command-injection-cve-2026-149566-kev/"
+      }
+    ],
     "aliases": [
-      "vmware-vcenter-flaw-cve-2026-149566-exploited-with",
-      "article-465962d0",
-      "465962d0",
-      "vmware-vcenter-flaw-cve-2026-149566-exploited-with-2984a0",
-      "vmware-vcenter-flaw-cve-2026-149566-exploited-within-two-mon"
+      "cisa-flags-exploited-vmware-vcenter-cve-2026-14956",
+      "article-ea9a6a0d",
+      "ea9a6a0d",
+      "cisa-flags-exploited-vmware-vcenter-cve-2026-14956-2984a0",
+      "cisa-flags-exploited-vmware-vcenter-cve-2026-149566-command-"
     ]
   },
   {
@@ -590,7 +670,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "zoho-breach-two-employee-accounts-compromised-cust-b8e3586d",
     "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
-    "summary": "Zoho suffered a breach when attackers compromised two employee accounts and used them to access the internal customer records system. The attackers leveraged stolen credentials via social engineering to read and download non-financial customer data without triggering alerts. Zoho has notified affected customers, enforced multi-factor authentication, applied the latest security patches, and is investigating the incident.",
+    "summary": "Zoho experienced a breach when attackers compromised two employee accounts via social engineering, gaining access to the company's internal customer records system. The attackers leveraged stolen credentials to read and download non-financial customer data, potentially exposing sensitive information without triggering alerts. Zoho notified affected customers, reset compromised credentials, enforced multi-factor authentication, applied security patches, and is investigating the incident.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -605,6 +685,10 @@ export const news: NewsBrief[] = [
       {
         "source": "SecurityWeek",
         "sourceUrl": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
       }
     ],
     "aliases": [
@@ -9802,91 +9886,6 @@ export const news: NewsBrief[] = [
       "article-f5f36a28",
       "f5f36a28",
       "red-hat-issues-node-js-22-security-update-2efd33"
-    ]
-  },
-  {
-    "slug": "dnssec-flaw-in-bind-knot-and-powerdns-enables-forg-b3215630",
-    "title": "DNSSEC Flaw in BIND, Knot, and PowerDNS Enables Forged Authenticated DNS Responses",
-    "summary": "A DNSSEC flaw in BIND, Knot Resolver, and PowerDNS Recursor lets attackers forge authenticated responses for nonexistent domain names, undermining DNS integrity. The flaw arises from improper handling of signed parent zone records, bypassing zone signature checks and enabling malicious DNS traffic undetected. Vendor patches have been released; security teams should apply updates immediately and monitor DNS logs for anomalies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-    "publishedAt": "2026-12-22T23:00:48.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-      }
-    ],
-    "aliases": [
-      "dnssec-flaw-in-bind-knot-and-powerdns-enables-forg",
-      "article-b3215630",
-      "b3215630",
-      "dnssec-flaw-in-bind-knot-and-powerdns-enables-forg-3882e7",
-      "dnssec-flaw-in-bind-knot-and-powerdns-enables-forged-authent"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-node-js-26-security-update-298f6447",
-    "title": "Red Hat Issues Node.js 26 Security Update",
-    "summary": "The nodejs:26 module on Red Hat Enterprise Linux 8 receives a security update that fixes a critical bug and adds enhancements. The flaw, rated Important by Red Hat Product Security, could enable unauthorized code execution through a buffer overflow in the module's runtime. Red Hat has issued a patch; users should install nodejs:26 promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121964",
-    "publishedAt": "2026-12-22T22:55:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-node-js-26-security-update",
-      "article-298f6447",
-      "298f6447",
-      "red-hat-issues-node-js-26-security-update-2efd33"
-    ]
-  },
-  {
-    "slug": "sompo-japan-insurance-exposes-27-6-million-custome-73c84804",
-    "title": "Sompo Japan Insurance Exposes 27.6 Million Customer Records via Compromised Survey Platform",
-    "summary": "Sompo Japan Insurance suffered a data breach exposing approximately 27.6 million customer records through the compromised i-entry survey platform operated by Scala Communications. The breach allowed unauthorized access to personal data and sensitive survey responses, potentially compromising identity and financial information. Sompo and Scala are conducting forensic investigations, notifying affected individuals, and tightening access controls to prevent future incidents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "publishedAt": "2026-12-22T22:32:06.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
-      }
-    ],
-    "aliases": [
-      "sompo-japan-insurance-exposes-27-6-million-custome",
-      "article-73c84804",
-      "73c84804",
-      "sompo-japan-insurance-exposes-27-6-million-custome-54da14",
-      "sompo-japan-insurance-exposes-27-6-million-customer-records-"
-    ]
-  },
-  {
-    "slug": "french-nationals-indicted-for-shinyhunters-and-bre-a7c8bcc2",
-    "title": "French Nationals Indicted for ShinyHunters and BreachForums",
-    "summary": "Two French nationals have been indicted for leading ShinyHunters' extortion operations and operating the BreachForums cybercrime marketplace. The indictment alleges they orchestrated ransomware campaigns and facilitated credential theft, but no breach data has been disclosed. Law enforcement will prosecute the defendants; security teams should monitor for related threat activity and update threat intelligence feeds.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-    "publishedAt": "2026-12-22T22:27:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "french-nationals-indicted-for-shinyhunters-and-bre",
-      "article-a7c8bcc2",
-      "a7c8bcc2",
-      "french-nationals-indicted-for-shinyhunters-and-bre-1848eb",
-      "french-nationals-indicted-for-shinyhunters-and-breachforums"
     ]
   }
 ];

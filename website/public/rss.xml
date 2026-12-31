@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:27:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:45:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vail Resorts Breach Exposes 8.9 Million Guest Emails</title>
+      <link>https://secubuzz.com/news/vail-resorts-breach-exposes-8-9-million-guest-emai-5509a1f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vail-resorts-breach-exposes-8-9-million-guest-emai-5509a1f1</guid>
+      <description><![CDATA[Vail Resorts suffered a breach exposing nearly 8.9 million guest email addresses after the Inception extortion gang released stolen data. The leak involved credentials stored in Vail’s customer database, allowing attackers to harvest personal information and launch phishing campaigns. Vail notified affected users, urged account monitoring, and security teams should enforce MFA and review data retention policies.]]></description>
+      <pubDate>Thu, 31 Dec 2026 15:49:47 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</title>
+      <link>https://secubuzz.com/news/zerotier-discloses-breach-linked-to-suspected-zero-d703a2ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zerotier-discloses-breach-linked-to-suspected-zero-d703a2ba</guid>
+      <description><![CDATA[ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.]]></description>
+      <pubDate>Thu, 31 Dec 2026 15:17:26 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>On-Chain C2 Campaigns Unmasked via Smart Contracts</title>
+      <link>https://secubuzz.com/news/on-chain-c2-campaigns-unmasked-via-smart-contracts-a0466fdc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/on-chain-c2-campaigns-unmasked-via-smart-contracts-a0466fdc</guid>
+      <description><![CDATA[Unit 42’s analysis reveals how attackers embed command-and-control logic in Ethereum smart contracts, enabling on-chain C2 for malware. The study demonstrates decompiling EtherHiding contracts, mapping operator wallets, and tracking live payloads across networks, exposing the full attack chain. Security teams should monitor blockchain activity, employ smart-contract analysis tools, and block known malicious wallet addresses to mitigate this emerging threat.]]></description>
+      <pubDate>Thu, 31 Dec 2026 15:00:31 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/">Unit 42</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Brunello Cucinelli Faces Data Theft and Ransom Demand</title>
       <link>https://secubuzz.com/news/brunello-cucinelli-faces-data-theft-and-ransom-dem-48d79f5f</link>
@@ -15,6 +42,15 @@
       <pubDate>Thu, 31 Dec 2026 14:37:00 GMT</pubDate>
       <source url="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Quote-to-Cash Systems Expose Agentic AI Security Gaps</title>
+      <link>https://secubuzz.com/news/quote-to-cash-systems-expose-agentic-ai-security-g-f1c0e6f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quote-to-cash-systems-expose-agentic-ai-security-g-f1c0e6f7</guid>
+      <description><![CDATA[Quote-to-Cash systems expose agentic AI models to security gaps due to legacy integration and insufficient isolation. The lack of dedicated AI security controls can lead to data leakage and model manipulation. Organizations should adopt AI-centric security frameworks, enforce access controls, and monitor model behavior to mitigate risks in production today.]]></description>
+      <pubDate>Thu, 31 Dec 2026 14:30:54 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security">Dark Reading</source>
+      <category>General</category>
     </item>
     <item>
       <title>France Shuts State Sites After Unprecedented Cyber Intrusion</title>
@@ -125,10 +161,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>VMware vCenter Flaw CVE-2026-149566 Exploited Within Two Months</title>
-      <link>https://secubuzz.com/news/vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vmware-vcenter-flaw-cve-2026-149566-exploited-with-465962d0</guid>
-      <description><![CDATA[CVE-2026-149566, a high-severity authenticated command injection in VMware vCenter’s sendmail workflow, was exploited within two months. The flaw permits attackers with valid credentials to execute arbitrary commands, potentially compromising the vCenter server and its hosted virtual machines. VMware has issued a patch; administrators should apply the update promptly and verify that sendmail is disabled or secured.]]></description>
+      <title>CISA Flags Exploited VMware vCenter CVE-2026-149566 Command Injection</title>
+      <link>https://secubuzz.com/news/cisa-flags-exploited-vmware-vcenter-cve-2026-14956-ea9a6a0d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-vmware-vcenter-cve-2026-14956-ea9a6a0d</guid>
+      <description><![CDATA[CISA has flagged VMware vCenter CVE-2026-149566, an admin-level command injection in the sendmail workflow, as exploited in the wild. Authenticated attackers can execute arbitrary commands on the vCenter server, potentially compromising the entire virtual infrastructure. VMware released patches 9.1.2.0100 and 8.0 U3n; administrators must update immediately and disable sendmail where possible.]]></description>
       <pubDate>Thu, 31 Dec 2026 10:30:44 GMT</pubDate>
       <source url="https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/">SecurityWeek</source>
       <category>CVE</category>
@@ -281,7 +317,7 @@
       <title>Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen</title>
       <link>https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</guid>
-      <description><![CDATA[Zoho suffered a breach when attackers compromised two employee accounts and used them to access the internal customer records system. The attackers leveraged stolen credentials via social engineering to read and download non-financial customer data without triggering alerts. Zoho has notified affected customers, enforced multi-factor authentication, applied the latest security patches, and is investigating the incident.]]></description>
+      <description><![CDATA[Zoho experienced a breach when attackers compromised two employee accounts via social engineering, gaining access to the company's internal customer records system. The attackers leveraged stolen credentials to read and download non-financial customer data, potentially exposing sensitive information without triggering alerts. Zoho notified affected customers, reset compromised credentials, enforced multi-factor authentication, applied security patches, and is investigating the incident.]]></description>
       <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
       <category>Breach</category>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-145337 Enables RDP Client Spoofing</title>
-      <link>https://secubuzz.com/news/cve-2026-145337-enables-rdp-client-spoofing-b26ce681</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-145337-enables-rdp-client-spoofing-b26ce681</guid>
-      <description><![CDATA[CVE-2026-145337 enables attackers to spoof Remote Desktop Client identities on Windows systems through a client-side flaw. The flaw stems from improper validation of certificate chains during RDP session initiation, permitting forged client certificates; no active exploitation reported and CVSS is moderate. Microsoft released a patch in the latest update; administrators should apply it or enforce strict certificate validation.]]></description>
-      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Highlights Top 2026 Agent and Automation Posts</title>
-      <link>https://secubuzz.com/news/github-highlights-top-2026-agent-and-automation-po-4e4b5d49</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-highlights-top-2026-agent-and-automation-po-4e4b5d49</guid>
-      <description><![CDATA[GitHub Blog curates its most-read posts of 2026, focusing on coding agents, automation, and Git workflows. The highlighted articles cover agent-based code generation, CI/CD automation, and Git integration techniques that streamline development. Readers can use these insights to adopt agent workflows, automate repetitive tasks, and improve Git-based collaboration across teams.]]></description>
-      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubiquiti Advises Patching Multiple Product Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubiquiti-advises-patching-multiple-product-vulnera-bb795a11</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubiquiti-advises-patching-multiple-product-vulnera-bb795a11</guid>
-      <description><![CDATA[Ubiquiti advisory AV26-1309 lists vulnerabilities in Cloud Gateways, Cloud Keys, Dream Machines, Dream Routers, Dream Wall, Enterprise Firewalls, NAS, NVR, Express 7, and UniFi OS Server. The flaws enable remote code execution or privilege escalation via unvalidated inputs, and have been actively exploited. Ubiquiti recommends applying the latest firmware updates, verifying installations, and monitoring for anomalous activity.]]></description>
-      <pubDate>Wed, 30 Dec 2026 15:57:08 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Reflection on Physical Security and AI Grammar</title>
-      <link>https://secubuzz.com/news/reflection-on-physical-security-and-ai-grammar-f0252839</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/reflection-on-physical-security-and-ai-grammar-f0252839</guid>
-      <description><![CDATA[The post reflects on physical security and human behavior, noting the author's intent to critique AI's role in grammar correction. It describes an attempt to write a long, unbroken sentence to test AI spellcheck and grammar enforcement, ultimately concluding the experiment. No security incident or vulnerability is reported; the piece serves as a personal commentary on human versus AI interaction.]]></description>
-      <pubDate>Wed, 30 Dec 2026 15:45:03 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33662">SANS Internet Storm Center</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
