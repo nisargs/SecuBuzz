@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "france-shuts-state-sites-after-unprecedented-cyber-41f6b0ab",
+    "title": "France Shuts State Sites After Unprecedented Cyber Intrusion",
+    "summary": "French government shut its tax portal and halted driver-license applications after a cyber intrusion targeting state websites. The attack exploited an undisclosed vulnerability in the web application, allowing unauthorized access and service disruption, affecting millions of citizens and exposing sensitive tax data. Authorities are conducting forensic investigations, applying emergency patches, and restoring services once security controls are verified.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/france-cyberattacks-website-offline",
+    "publishedAt": "2026-12-31T14:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "france-shuts-state-sites-after-unprecedented-cyber",
+      "article-41f6b0ab",
+      "41f6b0ab",
+      "france-shuts-state-sites-after-unprecedented-cyber-203332",
+      "france-shuts-state-sites-after-unprecedented-cyber-intrusion"
+    ]
+  },
+  {
+    "slug": "cybersecurity-highlights-ai-patching-gains-in-2026-8cf411d2",
+    "title": "Cybersecurity Highlights AI Patching Gains in 2026",
+    "summary": "Industry leaders noted AI-driven patching improvements, community collaboration, and increased public security dialogue as positive trends in 2026. The report cites accelerated patch deployment rates, cross-sector information sharing, and broader public engagement as key drivers of resilience. Stakeholders are encouraged to adopt AI-assisted patch management, strengthen collaboration frameworks, and sustain public-sector security conversations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+    "publishedAt": "2026-12-31T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cybersecurity-highlights-ai-patching-gains-in-2026",
+      "article-8cf411d2",
+      "8cf411d2",
+      "cybersecurity-highlights-ai-patching-gains-in-2026-1c0021"
+    ]
+  },
+  {
     "slug": "spanish-soccer-federation-platform-hit-by-cyberatt-399f7f7f",
     "title": "Spanish Soccer Federation Platform Hit by Cyberattack",
     "summary": "A cyberattack targeted the Spanish federation’s platform for player registration and license issuance before the winter transfer window. The attack disrupted services but did not reveal data exfiltration or credential theft, indicating a denial-of-service vector. The federation has not issued a patch yet and urges users to monitor restoration and verify platform integrity before registrations.",
@@ -30,6 +67,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "sans-director-announces-resignation-effective-dec-fefcdd8a",
+    "title": "SANS Director Announces Resignation Effective Dec 31",
+    "summary": "The SANS Internet Storm Center Director announced his resignation effective December 31, citing personal reasons. He will step down as Dean of Research for SANS.edu and will hand over responsibilities to the organization’s leadership team. The Center plans to continue its threat intelligence operations and community outreach under new management.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33664",
+    "publishedAt": "2026-12-31T12:39:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sans-director-announces-resignation-effective-dec",
+      "article-fefcdd8a",
+      "fefcdd8a",
+      "sans-director-announces-resignation-effective-dec-57dd85",
+      "sans-director-announces-resignation-effective-dec-31"
+    ]
+  },
+  {
     "slug": "hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261",
     "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
     "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage.",
@@ -46,6 +102,25 @@ export const news: NewsBrief[] = [
       "36ea6261",
       "hackers-pose-as-it-support-to-steal-43-8gb-of-comp-54fd75",
       "hackers-pose-as-it-support-to-steal-43-8gb-of-company-data-i"
+    ]
+  },
+  {
+    "slug": "crypto-com-exposes-customer-data-after-scylladb-br-a0c99209",
+    "title": "Crypto.com Exposes Customer Data After ScyllaDB Breach",
+    "summary": "Crypto.com warned that transaction data of some Exchange customers may have been exposed after a security incident at ScyllaDB. The breach stemmed from a compromise of ScyllaDB’s infrastructure, potentially leaking sensitive transaction records while Crypto.com confirmed funds remained secure. Crypto.com notified affected users, is investigating the incident, and is working with ScyllaDB to mitigate exposure and strengthen database security.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
+    "publishedAt": "2026-12-31T12:11:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crypto-com-exposes-customer-data-after-scylladb-br",
+      "article-a0c99209",
+      "a0c99209",
+      "crypto-com-exposes-customer-data-after-scylladb-br-6a3e30",
+      "crypto-com-exposes-customer-data-after-scylladb-breach"
     ]
   },
   {
@@ -184,6 +259,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "future-encryption-2027-outlook-3388d165",
+    "title": "Future Encryption: 2027 Outlook",
+    "summary": "The article discusses how AI discoveries and quantum computing advancements are accelerating encryption upgrades expected by 2027. These developments threaten current cryptographic schemes, potentially rendering many public-key algorithms vulnerable as quantum processors approach practical scale. Security teams should plan migration to quantum-resistant algorithms, adopt hybrid key exchanges, and monitor emerging standards to maintain data confidentiality.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
+    "publishedAt": "2026-12-31T09:50:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "future-encryption-2027-outlook",
+      "article-3388d165",
+      "3388d165",
+      "future-encryption-2027-outlook-75990a"
+    ]
+  },
+  {
     "slug": "anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0",
     "title": "Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft",
     "summary": "Anthropic detected and blocked unsuccessful breach attempts linked to the recent Google Gemini source code theft incident. Attackers targeted Anthropic's systems concurrently with Google's breach but failed to compromise any data or infrastructure. Anthropic is now reviewing its security posture and closely coordinating shared threat intelligence with Google to prevent future intrusions.",
@@ -228,21 +321,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "google-adds-quantum-resistant-tls-to-android-12-e334898a",
-    "title": "Google Adds Quantum-Resistant TLS to Android 12+",
-    "summary": "Google has upgraded Android's network stack to support quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections.",
-    "category": "General",
-    "severity": "LOW",
+    "slug": "google-deploys-quantum-resistant-tls-for-android-1-87333cda",
+    "title": "Google Deploys Quantum-Resistant TLS for Android 12+",
+    "summary": "Google announced a system update to enable quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections. It will roll out via a Google Play system update in January 2027, requiring no user action but urging developers to adopt quantum-resistant libraries.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
     "publishedAt": "2026-12-31T08:34:19.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/android-post-quantum-secure/"
+      }
+    ],
     "aliases": [
-      "google-adds-quantum-resistant-tls-to-android-12",
-      "article-e334898a",
-      "e334898a",
-      "google-adds-quantum-resistant-tls-to-android-12-6e8cb2"
+      "google-deploys-quantum-resistant-tls-for-android-1",
+      "article-87333cda",
+      "87333cda",
+      "google-deploys-quantum-resistant-tls-for-android-1-6e8cb2",
+      "google-deploys-quantum-resistant-tls-for-android-12"
     ]
   },
   {
@@ -9788,100 +9887,6 @@ export const news: NewsBrief[] = [
       "37df9e5f",
       "hackers-breach-dicker-data-microsoft-csp-environme-476dad",
       "hackers-breach-dicker-data-microsoft-csp-environments"
-    ]
-  },
-  {
-    "slug": "windows-server-2028-adds-krbdsvc-kerberos-service-3ced5d94",
-    "title": "Windows Server 2028 Adds krbdsvc Kerberos Service",
-    "summary": "Windows Server 2028 introduces krbdsvc, a new Kerberos service account that enables global Kerberos SPN support. An analyst enabled the feature, forged a ticket, and demonstrated potential misuse vectors and monitoring indicators. Administrators should review krbdsvc configuration, monitor ticket issuance, and apply least-privilege controls to mitigate abuse, and enforce strict SPN assignment policies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
-    "publishedAt": "2026-12-22T21:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-server-2028-adds-krbdsvc-kerberos-service",
-      "article-3ced5d94",
-      "3ced5d94",
-      "windows-server-2028-adds-krbdsvc-kerberos-service-58d5c8"
-    ]
-  },
-  {
-    "slug": "cloudflare-launches-autonomous-waf-to-detect-patte-8fb19e2f",
-    "title": "Cloudflare Launches Autonomous WAF to Detect Pattern Attacks",
-    "summary": "Cloudflare introduced Autonomous WAF, a feature that monitors traffic patterns to detect attack campaigns. The system uses AI agents to probe applications with seemingly harmless requests, then analyzes traffic over minutes to spot anomalies. Available in closed beta, it will become an optional component of Cloudflare WAF, offering rule recommendations to block identified threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/autonomous-waf/",
-    "publishedAt": "2026-12-22T20:50:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-launches-autonomous-waf-to-detect-patte",
-      "article-8fb19e2f",
-      "8fb19e2f",
-      "cloudflare-launches-autonomous-waf-to-detect-patte-423c8f",
-      "cloudflare-launches-autonomous-waf-to-detect-pattern-attacks"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-gstreamer-security-update-21978037",
-    "title": "Red Hat Issues Important GStreamer Security Update",
-    "summary": "Red Hat released an important security update for GStreamer on Red Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities in GStreamer, each with a CVSS base score indicating significant risk, but no active exploitation has been reported. Users should apply the available patch immediately to mitigate potential exploitation of the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121816",
-    "publishedAt": "2026-12-22T20:25:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-gstreamer-security-update",
-      "article-21978037",
-      "21978037",
-      "red-hat-issues-important-gstreamer-security-update-2efd2f"
-    ]
-  },
-  {
-    "slug": "djl-model-loading-cve-enables-arbitrary-code-execu-df146213",
-    "title": "DJL Model Loading CVE Enables Arbitrary Code Execution",
-    "summary": "CVE-2026-158040 permits attackers to run arbitrary code when DJL loads a model package with precompiled classes or JAR files. The flaw exists in DJL 0.7.0-0.38.0’s model loader, enabling unauthenticated code execution that can compromise the host process. AWS advises upgrading to DJL 0.39.0 or later, or applying the vendor’s patch to block exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
-    "publishedAt": "2026-12-22T20:08:42.000Z",
-    "cves": [
-      "CVE-2026-158040"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "djl-model-loading-cve-enables-arbitrary-code-execu",
-      "article-df146213",
-      "df146213",
-      "djl-model-loading-cve-enables-arbitrary-code-execu-562b15",
-      "djl-model-loading-cve-enables-arbitrary-code-execution"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-d-bus-security-update-cff0e528",
-    "title": "Red Hat Issues Important D-Bus Security Update",
-    "summary": "Red Hat released an important security update for dbus on Red Enterprise Linux 9.6 Extended Update Support. The update fixes multiple vulnerabilities in dbus, each with a CVSS base score indicating significant risk, though no active exploitation has been observed. Users should apply the patch immediately to mitigate potential exploitation of the identified dbus flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:121649",
-    "publishedAt": "2026-12-22T20:03:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-d-bus-security-update",
-      "article-cff0e528",
-      "cff0e528",
-      "red-hat-issues-important-d-bus-security-update-2efd28"
     ]
   }
 ];

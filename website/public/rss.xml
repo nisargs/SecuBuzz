@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:45:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:44:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>France Shuts State Sites After Unprecedented Cyber Intrusion</title>
+      <link>https://secubuzz.com/news/france-shuts-state-sites-after-unprecedented-cyber-41f6b0ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/france-shuts-state-sites-after-unprecedented-cyber-41f6b0ab</guid>
+      <description><![CDATA[French government shut its tax portal and halted driver-license applications after a cyber intrusion targeting state websites. The attack exploited an undisclosed vulnerability in the web application, allowing unauthorized access and service disruption, affecting millions of citizens and exposing sensitive tax data. Authorities are conducting forensic investigations, applying emergency patches, and restoring services once security controls are verified.]]></description>
+      <pubDate>Thu, 31 Dec 2026 14:15:00 GMT</pubDate>
+      <source url="https://therecord.media/france-cyberattacks-website-offline">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cybersecurity Highlights AI Patching Gains in 2026</title>
+      <link>https://secubuzz.com/news/cybersecurity-highlights-ai-patching-gains-in-2026-8cf411d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-highlights-ai-patching-gains-in-2026-8cf411d2</guid>
+      <description><![CDATA[Industry leaders noted AI-driven patching improvements, community collaboration, and increased public security dialogue as positive trends in 2026. The report cites accelerated patch deployment rates, cross-sector information sharing, and broader public engagement as key drivers of resilience. Stakeholders are encouraged to adopt AI-assisted patch management, strengthen collaboration frameworks, and sustain public-sector security conversations.]]></description>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Spanish Soccer Federation Platform Hit by Cyberattack</title>
       <link>https://secubuzz.com/news/spanish-soccer-federation-platform-hit-by-cyberatt-399f7f7f</link>
@@ -17,6 +35,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>SANS Director Announces Resignation Effective Dec 31</title>
+      <link>https://secubuzz.com/news/sans-director-announces-resignation-effective-dec-fefcdd8a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sans-director-announces-resignation-effective-dec-fefcdd8a</guid>
+      <description><![CDATA[The SANS Internet Storm Center Director announced his resignation effective December 31, citing personal reasons. He will step down as Dean of Research for SANS.edu and will hand over responsibilities to the organization’s leadership team. The Center plans to continue its threat intelligence operations and community outreach under new management.]]></description>
+      <pubDate>Thu, 31 Dec 2026 12:39:55 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33664">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes</title>
       <link>https://secubuzz.com/news/hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-pose-as-it-support-to-steal-43-8gb-of-comp-36ea6261</guid>
@@ -24,6 +51,15 @@
       <pubDate>Thu, 31 Dec 2026 12:20:15 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-pose-as-it-support/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Crypto.com Exposes Customer Data After ScyllaDB Breach</title>
+      <link>https://secubuzz.com/news/crypto-com-exposes-customer-data-after-scylladb-br-a0c99209</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crypto-com-exposes-customer-data-after-scylladb-br-a0c99209</guid>
+      <description><![CDATA[Crypto.com warned that transaction data of some Exchange customers may have been exposed after a security incident at ScyllaDB. The breach stemmed from a compromise of ScyllaDB’s infrastructure, potentially leaking sensitive transaction records while Crypto.com confirmed funds remained secure. Crypto.com notified affected users, is investigating the incident, and is working with ScyllaDB to mitigate exposure and strengthen database security.]]></description>
+      <pubDate>Thu, 31 Dec 2026 12:11:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/crypto-com-scylladb-hack/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale</title>
@@ -89,6 +125,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Future Encryption: 2027 Outlook</title>
+      <link>https://secubuzz.com/news/future-encryption-2027-outlook-3388d165</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/future-encryption-2027-outlook-3388d165</guid>
+      <description><![CDATA[The article discusses how AI discoveries and quantum computing advancements are accelerating encryption upgrades expected by 2027. These developments threaten current cryptographic schemes, potentially rendering many public-key algorithms vulnerable as quantum processors approach practical scale. Security teams should plan migration to quantum-resistant algorithms, adopt hybrid key exchanges, and monitor emerging standards to maintain data confidentiality.]]></description>
+      <pubDate>Thu, 31 Dec 2026 09:50:20 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft</title>
       <link>https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</guid>
@@ -107,13 +152,13 @@
       <category>CVE</category>
     </item>
     <item>
-      <title>Google Adds Quantum-Resistant TLS to Android 12+</title>
-      <link>https://secubuzz.com/news/google-adds-quantum-resistant-tls-to-android-12-e334898a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-adds-quantum-resistant-tls-to-android-12-e334898a</guid>
-      <description><![CDATA[Google has upgraded Android's network stack to support quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections.]]></description>
+      <title>Google Deploys Quantum-Resistant TLS for Android 12+</title>
+      <link>https://secubuzz.com/news/google-deploys-quantum-resistant-tls-for-android-1-87333cda</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-deploys-quantum-resistant-tls-for-android-1-87333cda</guid>
+      <description><![CDATA[Google announced a system update to enable quantum-resistant TLS on Android 12 and newer devices. The update introduces hybrid key exchange X25519MLKEM768, pairing classical X25519 with NIST's ML-KEM-768, to mitigate quantum attacks on TLS 1.3 connections. It will roll out via a Google Play system update in January 2027, requiring no user action but urging developers to adopt quantum-resistant libraries.]]></description>
       <pubDate>Thu, 31 Dec 2026 08:34:19 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">The Hacker News</source>
-      <category>General</category>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>US Flags DSA, DH, Pairing Crypto for AI Threats</title>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 15:18:58 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">The Hacker News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>UniFi Auth Bypass CVE-2026-162355 Patches Released</title>
-      <link>https://secubuzz.com/news/unifi-auth-bypass-cve-2026-162355-patches-released-6ecff4ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unifi-auth-bypass-cve-2026-162355-patches-released-6ecff4ae</guid>
-      <description><![CDATA[Ubiquiti UniFi OS released updates addressing ten critical flaws, including the authentication bypass CVE-2026-162355. The CVSS 9.6 flaw permits attackers with network access to bypass authentication and exfiltrate sensitive data across routers, gateways, and firewalls. Apply the vendor patch immediately; verify authentication enforcement, monitor for anomalous traffic, and audit logs.]]></description>
-      <pubDate>Wed, 30 Dec 2026 15:07:26 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/ubiquiti-patches-critical.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Africa, Latin America Top Cyber-Risk Regions in 2026</title>
-      <link>https://secubuzz.com/news/africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/africa-latin-america-top-cyber-risk-regions-in-202-9c20b28c</guid>
-      <description><![CDATA[Africa and Latin America have become the most targeted regions in 2026, with each week averaging over 3,400 attacks against organizations. The surge reflects accelerated digital transformation, expanding attack surfaces and increasing exposure to ransomware, phishing, and credential theft campaigns across diverse sectors. Security teams should prioritize multi-factor authentication, continuous monitoring, and region-specific threat intelligence to mitigate the heightened risk.]]></description>
-      <pubDate>Wed, 30 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ASF Breach Revealed, Credentials Reset</title>
-      <link>https://secubuzz.com/news/asf-breach-revealed-credentials-reset-82729c72</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/asf-breach-revealed-credentials-reset-82729c72</guid>
-      <description><![CDATA[Apache Software Foundation disclosed a breach after attackers accessed internal systems and backup data in early December. The intrusion exploited unknown vulnerabilities to read internal files; no exfiltration evidence was reported, but backup integrity was compromised. ASF reset credentials, notified affected parties, and is conducting a forensic investigation; teams should review backup access controls and monitor anomalous activity.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:58:29 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Slovakia Confirms Cyberattack on Government Systems</title>
-      <link>https://secubuzz.com/news/slovakia-confirms-cyberattack-on-government-system-b86309b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/slovakia-confirms-cyberattack-on-government-system-b86309b4</guid>
-      <description><![CDATA[Slovakia’s Government Office, supporting the prime minister and cabinet, confirmed a cyberattack that prompted the shutdown of certain services. The attack likely involved unauthorized access to internal networks, though specific vulnerabilities or data exfiltration were not disclosed. Authorities recommend immediate security reviews, patching, and enhanced monitoring to prevent further compromise of government infrastructure.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/slovakia-cyberattack-government-office">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>2026 Cybersecurity Lessons: Trust, Tactics, and Threats</title>
-      <link>https://secubuzz.com/news/2026-cybersecurity-lessons-trust-tactics-and-threa-f19df49b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-cybersecurity-lessons-trust-tactics-and-threa-f19df49b</guid>
-      <description><![CDATA[The article outlines five cybersecurity lessons learned during 2026, a year marked by significant trust challenges in technology. These lessons highlight shifts in attacker tactics, the erosion of trust in emerging platforms, and the rapid evolution of threat landscapes across industries. Security teams should review trust models, strengthen defensive controls, and update incident response plans to mitigate similar future disruptions.]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:11:00 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026">Malwarebytes Labs</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
