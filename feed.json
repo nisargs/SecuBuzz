@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://ubuntu.com/security/notices/USN-9944-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9944-1",
+    "title": "Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi",
+    "headline": "Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi",
+    "summary": "Duoming Zhou uncovered multiple Linux kernel flaws on Raspberry Pi, affecting Chelsio Ethernet, ACPI, IBM s390 DASD, and dm-crypt drivers. These defects, CVE-2023-4133, CVE-2026-161621, CVE-2026-161627, enable privileged local attackers to trigger use-after-free, denial-of-service, or kernel memory leaks. Ubuntu released kernel patches; administrators should update to the latest kernel or backport fixes to eliminate the risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-31T19:22:25.000Z",
+    "ingestedAt": "2026-12-31T21:55:30.286Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9944-1",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
     "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
     "title": "Dutch Court Bans Meta Smart Glasses for Privacy",
@@ -8422,22 +8438,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-    "title": "ARTEX Exploits Your Access Debt",
-    "headline": "ARTEX Exploits Your Access Debt",
-    "summary": "ARTEX has called in your access debt, indicating the threat actor is leveraging previously granted credentials to initiate exploitation. The incident does not disclose a specific vulnerability or CVE, but suggests an active exploitation of privileged access. Security teams should review access controls, enforce least privilege, and monitor for anomalous activity to mitigate potential compromise.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "publishedAt": "2026-12-23T05:00:00.000Z",
-    "ingestedAt": "2026-12-24T06:41:26.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
     "additionalSources": []
   }
 ]

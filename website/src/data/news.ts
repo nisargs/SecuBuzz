@@ -30,6 +30,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "linux-kernel-flaws-expose-privileged-attacks-on-ra-b334c4e0",
+    "title": "Linux Kernel Flaws Expose Privileged Attacks on Raspberry Pi",
+    "summary": "Duoming Zhou uncovered multiple Linux kernel flaws on Raspberry Pi, affecting Chelsio Ethernet, ACPI, IBM s390 DASD, and dm-crypt drivers. These defects, CVE-2023-4133, CVE-2026-161621, CVE-2026-161627, enable privileged local attackers to trigger use-after-free, denial-of-service, or kernel memory leaks. Ubuntu released kernel patches; administrators should update to the latest kernel or backport fixes to eliminate the risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9944-1",
+    "publishedAt": "2026-12-31T19:22:25.000Z",
+    "cves": [
+      "CVE-2023-4133",
+      "CVE-2026-161621",
+      "CVE-2026-161627"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-flaws-expose-privileged-attacks-on-ra",
+      "article-b334c4e0",
+      "b334c4e0",
+      "linux-kernel-flaws-expose-privileged-attacks-on-ra-7e0907",
+      "linux-kernel-flaws-expose-privileged-attacks-on-raspberry-pi"
+    ]
+  },
+  {
     "slug": "dutch-court-bans-meta-smart-glasses-for-privacy-384be83e",
     "title": "Dutch Court Bans Meta Smart Glasses for Privacy",
     "summary": "A Dutch court prohibited the sale and use of Meta’s smart glasses in the Netherlands due to privacy concerns. The decision cites the glasses’ continuous camera and microphone capabilities, which could enable covert surveillance of individuals without consent. Meta must comply with the ban, remove the product from Dutch markets, and address regulatory requirements before re-entry.",
@@ -9877,24 +9900,6 @@ export const news: NewsBrief[] = [
       "562303ad",
       "apricorn-survey-60-of-u-s-firms-face-backup-failur-65ee2b",
       "apricorn-survey-60-of-u-s-firms-face-backup-failures"
-    ]
-  },
-  {
-    "slug": "artex-exploits-your-access-debt-fb189631",
-    "title": "ARTEX Exploits Your Access Debt",
-    "summary": "ARTEX has called in your access debt, indicating the threat actor is leveraging previously granted credentials to initiate exploitation. The incident does not disclose a specific vulnerability or CVE, but suggests an active exploitation of privileged access. Security teams should review access controls, enforce least privilege, and monitor for anomalous activity to mitigate potential compromise.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-    "publishedAt": "2026-12-23T05:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-exploits-your-access-debt",
-      "article-fb189631",
-      "fb189631",
-      "artex-exploits-your-access-debt-494c2d"
     ]
   }
 ];
