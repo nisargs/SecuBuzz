@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "attackers-exploit-identity-security-blind-spots-7735dde1",
+    "title": "Attackers Exploit Identity Security Blind Spots",
+    "summary": "Fraudulent job candidates, over-privileged AI agents, and long-unnoticed stolen credentials expose identity-security blind spots in corporate systems. These gaps let attackers bypass authentication, elevate privileges, and persist undetected for months, raising data exfiltration risk. Teams must enforce least-privilege, continuous identity monitoring, and AI-aware access controls to detect and remediate anomalies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+    "publishedAt": "2026-12-31T05:30:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-exploit-identity-security-blind-spots",
+      "article-7735dde1",
+      "7735dde1",
+      "attackers-exploit-identity-security-blind-spots-71bd79"
+    ]
+  },
+  {
+    "slug": "rogue-ai-lacks-incident-response-plans-f1d2ce09",
+    "title": "Rogue AI Lacks Incident Response Plans",
+    "summary": "A survey of 2,450 IT leaders shows most can detect rogue AI, yet only 38% have formal incident-response plans. Without structured procedures, organizations risk extended AI misbehavior, leading to data loss, compliance breaches, and reputational harm. Teams should create AI-incident playbooks, integrate monitoring alerts, and run tabletop drills to enable swift containment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+    "publishedAt": "2026-12-31T05:00:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rogue-ai-lacks-incident-response-plans",
+      "article-f1d2ce09",
+      "f1d2ce09",
+      "rogue-ai-lacks-incident-response-plans-78ff05"
+    ]
+  },
+  {
     "slug": "nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e",
     "title": "NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff",
     "summary": "NIST has deprecated the P-256 and Ed25519 algorithms, widely used for digital signatures and key exchange. The deprecation takes effect December 31, 2027, eight years earlier than planned, and new signatures or key establishments using these algorithms will be disallowed. Entities should migrate to alternatives like P-384 or Ed448 and update cryptographic libraries before the cutoff to remain compliant.",
@@ -9790,42 +9826,6 @@ export const news: NewsBrief[] = [
       "article-91dd5ab1",
       "91dd5ab1",
       "apple-releases-tvos-27-4-beta-1-v2-2889c7"
-    ]
-  },
-  {
-    "slug": "apple-releases-visionos-27-4-beta-1-v2-1d0be6aa",
-    "title": "Apple Releases visionOS 27.4 Beta 1 v2",
-    "summary": "Apple released visionOS 27.4 beta 1 v2, introducing updated AR features, refined gesture controls, and interface refinements. The beta includes performance optimizations, bug fixes, minor security updates, and updated documentation for AR developers. Developers should download the beta, test AR experiences, and report issues via the Apple Developer portal to accelerate improvements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222b/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-visionos-27-4-beta-1-v2",
-      "article-1d0be6aa",
-      "1d0be6aa",
-      "apple-releases-visionos-27-4-beta-1-v2-2889c7"
-    ]
-  },
-  {
-    "slug": "apple-releases-macos-27-4-beta-1-v2-8949d20d",
-    "title": "Apple Releases macOS 27.4 Beta 1 v2",
-    "summary": "Apple released macOS 27.4 beta 1 v2 (26D5036l), offering new features and performance improvements. The beta includes updates to system libraries, security modules, and user interface components, but no critical vulnerabilities are reported. Users should install the beta through the official Apple Developer portal and monitor release notes for subsequent latest patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222d/",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-macos-27-4-beta-1-v2",
-      "article-8949d20d",
-      "8949d20d",
-      "apple-releases-macos-27-4-beta-1-v2-2889c7"
     ]
   }
 ];

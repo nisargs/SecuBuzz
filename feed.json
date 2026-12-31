@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+    "title": "Attackers Exploit Identity Security Blind Spots",
+    "headline": "Attackers Exploit Identity Security Blind Spots",
+    "summary": "Fraudulent job candidates, over-privileged AI agents, and long-unnoticed stolen credentials expose identity-security blind spots in corporate systems. These gaps let attackers bypass authentication, elevate privileges, and persist undetected for months, raising data exfiltration risk. Teams must enforce least-privilege, continuous identity monitoring, and AI-aware access controls to detect and remediate anomalies.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-31T05:30:46.000Z",
+    "ingestedAt": "2026-12-31T05:43:13.237Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+    "title": "Rogue AI Lacks Incident Response Plans",
+    "headline": "Rogue AI Lacks Incident Response Plans",
+    "summary": "A survey of 2,450 IT leaders shows most can detect rogue AI, yet only 38% have formal incident-response plans. Without structured procedures, organizations risk extended AI misbehavior, leading to data loss, compliance breaches, and reputational harm. Teams should create AI-incident playbooks, integrate monitoring alerts, and run tabletop drills to enable swift containment.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-31T05:00:21.000Z",
+    "ingestedAt": "2026-12-31T05:43:13.237Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
     "sourceUrl": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
     "title": "NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff",
@@ -8364,38 +8396,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://developer.apple.com/news/releases/release-20261222c/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://developer.apple.com/news/releases/release-20261222b/",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222b/",
-    "title": "Apple Releases visionOS 27.4 Beta 1 v2",
-    "headline": "Apple Releases visionOS 27.4 Beta 1 v2",
-    "summary": "Apple released visionOS 27.4 beta 1 v2, introducing updated AR features, refined gesture controls, and interface refinements. The beta includes performance optimizations, bug fixes, minor security updates, and updated documentation for AR developers. Developers should download the beta, test AR experiences, and report issues via the Apple Developer portal to accelerate improvements.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "ingestedAt": "2026-12-23T18:44:09.039Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://developer.apple.com/news/releases/release-20261222b/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://developer.apple.com/news/releases/release-20261222d/",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261222d/",
-    "title": "Apple Releases macOS 27.4 Beta 1 v2",
-    "headline": "Apple Releases macOS 27.4 Beta 1 v2",
-    "summary": "Apple released macOS 27.4 beta 1 v2 (26D5036l), offering new features and performance improvements. The beta includes updates to system libraries, security modules, and user interface components, but no critical vulnerabilities are reported. Users should install the beta through the official Apple Developer portal and monitor release notes for subsequent latest patches.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "ingestedAt": "2026-12-22T23:43:24.324Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://developer.apple.com/news/releases/release-20261222d/",
     "additionalSources": []
   }
 ]

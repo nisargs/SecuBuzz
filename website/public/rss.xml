@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:43:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:43:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Attackers Exploit Identity Security Blind Spots</title>
+      <link>https://secubuzz.com/news/attackers-exploit-identity-security-blind-spots-7735dde1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/attackers-exploit-identity-security-blind-spots-7735dde1</guid>
+      <description><![CDATA[Fraudulent job candidates, over-privileged AI agents, and long-unnoticed stolen credentials expose identity-security blind spots in corporate systems. These gaps let attackers bypass authentication, elevate privileges, and persist undetected for months, raising data exfiltration risk. Teams must enforce least-privilege, continuous identity monitoring, and AI-aware access controls to detect and remediate anomalies.]]></description>
+      <pubDate>Thu, 31 Dec 2026 05:30:46 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Rogue AI Lacks Incident Response Plans</title>
+      <link>https://secubuzz.com/news/rogue-ai-lacks-incident-response-plans-f1d2ce09</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rogue-ai-lacks-incident-response-plans-f1d2ce09</guid>
+      <description><![CDATA[A survey of 2,450 IT leaders shows most can detect rogue AI, yet only 38% have formal incident-response plans. Without structured procedures, organizations risk extended AI misbehavior, leading to data loss, compliance breaches, and reputational harm. Teams should create AI-incident playbooks, integrate monitoring alerts, and run tabletop drills to enable swift containment.]]></description>
+      <pubDate>Thu, 31 Dec 2026 05:00:21 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff</title>
       <link>https://secubuzz.com/news/nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[Oscar Health suffered three data breaches exposing contact info, Social Security numbers, and health insurance details of 8.1 million people. Unauthorized access to internal systems enabled attackers to harvest personally identifiable information; no financial theft was reported. Oscar Health notified affected customers, issued a public notice, and is strengthening security controls and monitoring.]]></description>
       <pubDate>Wed, 30 Dec 2026 09:06:43 GMT</pubDate>
       <source url="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Fake Chrome Update Deploys Mac Password-Stealing Malware</title>
-      <link>https://secubuzz.com/news/fake-chrome-update-deploys-mac-password-stealing-m-61b482bc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-chrome-update-deploys-mac-password-stealing-m-61b482bc</guid>
-      <description><![CDATA[A counterfeit Google Chrome update installs RPG Stealer on macOS, enabling attackers to harvest stored passwords and hijack active browser sessions. The malware launches after a user runs a Terminal command, then opens hidden instances of Chrome or Firefox to exfiltrate credentials. Users should avoid unknown Terminal commands and verify update signatures; security teams should remove the rogue executable.]]></description>
-      <pubDate>Wed, 30 Dec 2026 09:05:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-chrome-update/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Jio Payments Bank Reports ₹3.63 Crore Stolen</title>
-      <link>https://secubuzz.com/news/jio-payments-bank-reports-3-63-crore-stolen-210ae7e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jio-payments-bank-reports-3-63-crore-stolen-210ae7e0</guid>
-      <description><![CDATA[Jio Payments Bank confirmed a cyber incident that led to 111 unauthorized transfers totaling ₹3.63 crore within 17 minutes. The breach originated from a compromised vendor system used by the bank's subsidiary, exposing internal data and enabling financial theft.]]></description>
-      <pubDate>Wed, 30 Dec 2026 08:19:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/jio-payments-bank-cyber-incident/">Cyber Security News</source>
       <category>Breach</category>
     </item>
   </channel>
