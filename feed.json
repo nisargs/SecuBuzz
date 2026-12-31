@@ -2202,10 +2202,10 @@
   {
     "id": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
     "sourceUrl": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
-    "title": "BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls",
-    "headline": "BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls",
-    "summary": "A 12-year-old Linux kernel flaw, CVE-2026-157642, dubbed BunkerBuster, lets remote attackers bypass host-based IPv6 firewall rules and reach services such as SSH. The vulnerability misprocesses source-address validation, allowing crafted IPv6 packets to slip past firewall checks and expose hidden services. Kernel developers released patches in version 6.8 and newer; administrators should update immediately and apply firewall rule fixes.",
-    "category": "VULNERABILITY",
+    "title": "BunkerBuster Kernel Flaw (CVE-2026-157642) Enables Firewall-Bypassed SSH Access",
+    "headline": "BunkerBuster Kernel Flaw (CVE-2026-157642) Enables Firewall-Bypassed SSH Access",
+    "summary": "A Linux kernel flaw, BunkerBuster (CVE-2026-157642), lets attackers bypass host-based IPv6 firewall rules to reach services such as SSH. The vulnerability misprocesses source-address validation, enabling unauthenticated remote code execution without user interaction. Kernel developers released patches in version 6.8 and newer; administrators should update immediately to mitigate the risk and prevent exploitation.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-29T08:56:13.000Z",
@@ -2221,6 +2221,10 @@
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/"
       }
     ],
     "cves": [

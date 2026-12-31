@@ -2604,10 +2604,10 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-194509b3",
-    "title": "BunkerBuster Linux Kernel Flaw (CVE-2026-157642) Lets Attackers Bypass IPv6 Firewalls",
-    "summary": "A 12-year-old Linux kernel flaw, CVE-2026-157642, dubbed BunkerBuster, lets remote attackers bypass host-based IPv6 firewall rules and reach services such as SSH. The vulnerability misprocesses source-address validation, allowing crafted IPv6 packets to slip past firewall checks and expose hidden services. Kernel developers released patches in version 6.8 and newer; administrators should update immediately and apply firewall rule fixes.",
-    "category": "Vulnerability",
+    "slug": "bunkerbuster-kernel-flaw-cve-2026-157642-enables-f-ef9e7d5c",
+    "title": "BunkerBuster Kernel Flaw (CVE-2026-157642) Enables Firewall-Bypassed SSH Access",
+    "summary": "A Linux kernel flaw, BunkerBuster (CVE-2026-157642), lets attackers bypass host-based IPv6 firewall rules to reach services such as SSH. The vulnerability misprocesses source-address validation, enabling unauthenticated remote code execution without user interaction. Kernel developers released patches in version 6.8 and newer; administrators should update immediately to mitigate the risk and prevent exploitation.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
@@ -2623,14 +2623,18 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/"
       }
     ],
     "aliases": [
-      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let",
-      "article-194509b3",
-      "194509b3",
-      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-let-713387",
-      "bunkerbuster-linux-kernel-flaw-cve-2026-157642-lets-attacker"
+      "bunkerbuster-kernel-flaw-cve-2026-157642-enables-f",
+      "article-ef9e7d5c",
+      "ef9e7d5c",
+      "bunkerbuster-kernel-flaw-cve-2026-157642-enables-f-713387",
+      "bunkerbuster-kernel-flaw-cve-2026-157642-enables-firewall-by"
     ]
   },
   {
