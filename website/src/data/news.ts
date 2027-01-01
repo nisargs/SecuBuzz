@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "projectdiscovery-exposes-ci-cd-secrets-via-public-d5fddfb6",
+    "title": "ProjectDiscovery Exposes CI/CD Secrets via Public GitHub Leak",
+    "summary": "ProjectDiscovery’s red-team test exposed build credentials and signed Nuclei probes after a personal access token modified two GitHub Actions workflows. The flaw stemmed from missing token revocation and workflow-level controls, allowing malicious code injection; no exploitation beyond the leak. ProjectDiscovery revoked the token, tightened workflow permissions, and issued an advisory; teams should audit GitHub Actions and enforce least-privilege tokens.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+    "publishedAt": "2027-01-01T09:49:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "projectdiscovery-exposes-ci-cd-secrets-via-public",
+      "article-d5fddfb6",
+      "d5fddfb6",
+      "projectdiscovery-exposes-ci-cd-secrets-via-public-4a9390",
+      "projectdiscovery-exposes-ci-cd-secrets-via-public-github-lea"
+    ]
+  },
+  {
     "slug": "google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204",
     "title": "Google's Unreleased AI Finds Unfixed Linux Kernel Deadlock",
     "summary": "Google's unreleased Gemini 4 Neon 2 AI identified an unfixed deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The flaw surfaced in a commit deliberately selected as a control because it had no known follow-up fix, and the team validated the finding per its Sashiko design document.",
@@ -9912,25 +9931,6 @@ export const news: NewsBrief[] = [
       "article-5bcd0333",
       "5bcd0333",
       "top-10-healthcare-wafs-ranked-for-2027-14c7bd"
-    ]
-  },
-  {
-    "slug": "demon-cookies-phishing-kit-bypasses-mfa-for-micros-4e51912d",
-    "title": "Demon Cookies Phishing Kit Bypasses MFA for Microsoft 365",
-    "summary": "Demon Cookies phishing emails masqueraded as Adobe Sign, attaching a PDF and Outlook invite that led users to a fake sign-in page. The subject “e-Sign Delivered” and dual attachments routed to the same malicious site, enabling credential theft while bypassing MFA. Microsoft advises verifying sign-in URLs, enforcing MFA, and reporting suspicious emails; admins should deploy filtering and training to mitigate.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365/",
-    "publishedAt": "2026-12-23T07:17:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "demon-cookies-phishing-kit-bypasses-mfa-for-micros",
-      "article-4e51912d",
-      "4e51912d",
-      "demon-cookies-phishing-kit-bypasses-mfa-for-micros-660bab",
-      "demon-cookies-phishing-kit-bypasses-mfa-for-microsoft-365"
     ]
   }
 ];

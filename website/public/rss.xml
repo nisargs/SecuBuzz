@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:44:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:19:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Anthropic Shared Claude Titles with Sift for 2.5 Years</title>
@@ -15,6 +15,15 @@
       <pubDate>Fri, 01 Jan 2027 10:32:44 GMT</pubDate>
       <source url="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ProjectDiscovery Exposes CI/CD Secrets via Public GitHub Leak</title>
+      <link>https://secubuzz.com/news/projectdiscovery-exposes-ci-cd-secrets-via-public-d5fddfb6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/projectdiscovery-exposes-ci-cd-secrets-via-public-d5fddfb6</guid>
+      <description><![CDATA[ProjectDiscovery’s red-team test exposed build credentials and signed Nuclei probes after a personal access token modified two GitHub Actions workflows. The flaw stemmed from missing token revocation and workflow-level controls, allowing malicious code injection; no exploitation beyond the leak. ProjectDiscovery revoked the token, tightened workflow permissions, and issued an advisory; teams should audit GitHub Actions and enforce least-privilege tokens.]]></description>
+      <pubDate>Fri, 01 Jan 2027 09:49:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Google&apos;s Unreleased AI Finds Unfixed Linux Kernel Deadlock</title>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 07:21:13 GMT</pubDate>
       <source url="https://cybersecuritynews.com/10-leading-ai-devops-tools/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Amatera Stealer Launches Hidden Chrome Browser Post-Theft</title>
-      <link>https://secubuzz.com/news/amatera-stealer-launches-hidden-chrome-browser-pos-bfd120a8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/amatera-stealer-launches-hidden-chrome-browser-pos-bfd120a8</guid>
-      <description><![CDATA[Amatera Stealer, delivered via ClearFake, exfiltrated 2.45 MB of data from a Windows 10 workstation in 57 seconds, then deployed four payloads. About 90 minutes later, one implant launched a hidden Chrome browser after a remote server stopped, enabling stealthy persistence. Security teams should isolate affected systems, remove all implants, and monitor for hidden browsers; no vendor patch exists.]]></description>
-      <pubDate>Thu, 31 Dec 2026 06:41:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/clearfake-amatera-stealer/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
