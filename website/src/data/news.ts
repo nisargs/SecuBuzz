@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175",
+    "title": "Anthropic Shared Claude Titles with Sift for 2.5 Years",
+    "summary": "Anthropic revealed its Claude Desktop app unintentionally sent chat, project, and artifact titles to fraud-prevention vendor Sift over 2.5 years. Removing a fingerprinting module created an unintended data-exfiltration path that exposed user metadata to a third-party service. Anthropic has stopped the transfer and is patching its privacy controls; users should confirm the latest Claude Desktop release contains the fix.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "publishedAt": "2027-01-01T10:32:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-shared-claude-titles-with-sift-for-2-5-y",
+      "article-8512e175",
+      "8512e175",
+      "anthropic-shared-claude-titles-with-sift-for-2-5-y-21c8be",
+      "anthropic-shared-claude-titles-with-sift-for-2-5-years"
+    ]
+  },
+  {
     "slug": "google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204",
     "title": "Google's Unreleased AI Finds Unfixed Linux Kernel Deadlock",
     "summary": "Google's unreleased Gemini 4 Neon 2 AI identified an unfixed deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The flaw surfaced in a commit deliberately selected as a control because it had no known follow-up fix, and the team validated the finding per its Sashiko design document.",
@@ -9912,24 +9931,6 @@ export const news: NewsBrief[] = [
       "4e51912d",
       "demon-cookies-phishing-kit-bypasses-mfa-for-micros-660bab",
       "demon-cookies-phishing-kit-bypasses-mfa-for-microsoft-365"
-    ]
-  },
-  {
-    "slug": "handling-confidential-data-pasted-into-chatbots-d54e5210",
-    "title": "Handling Confidential Data Pasted into Chatbots",
-    "summary": "An interview with IO CEO Chris Newton-Smith outlines steps for investigating employees who paste confidential data into unapproved AI chatbots. The discussion stresses starting with internal records to trace data exposure, noting vendors provide limited visibility, and recommends specific questions and terminology to avoid. Security teams should limit unapproved AI tool use and monitor data flows to prevent accidental disclosure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-    "publishedAt": "2026-12-23T07:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "handling-confidential-data-pasted-into-chatbots",
-      "article-d54e5210",
-      "d54e5210",
-      "handling-confidential-data-pasted-into-chatbots-aa111e"
     ]
   }
 ];

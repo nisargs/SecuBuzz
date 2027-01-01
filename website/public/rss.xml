@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:43:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:44:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Shared Claude Titles with Sift for 2.5 Years</title>
+      <link>https://secubuzz.com/news/anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175</guid>
+      <description><![CDATA[Anthropic revealed its Claude Desktop app unintentionally sent chat, project, and artifact titles to fraud-prevention vendor Sift over 2.5 years. Removing a fingerprinting module created an unintended data-exfiltration path that exposed user metadata to a third-party service. Anthropic has stopped the transfer and is patching its privacy controls; users should confirm the latest Claude Desktop release contains the fix.]]></description>
+      <pubDate>Fri, 01 Jan 2027 10:32:44 GMT</pubDate>
+      <source url="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Google&apos;s Unreleased AI Finds Unfixed Linux Kernel Deadlock</title>
       <link>https://secubuzz.com/news/google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 06:41:45 GMT</pubDate>
       <source url="https://cybersecuritynews.com/clearfake-amatera-stealer/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Chicane: Open-Source Proxy Deceives AI Attackers</title>
-      <link>https://secubuzz.com/news/chicane-open-source-proxy-deceives-ai-attackers-513ed7f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chicane-open-source-proxy-deceives-ai-attackers-513ed7f9</guid>
-      <description><![CDATA[Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.]]></description>
-      <pubDate>Thu, 31 Dec 2026 06:00:49 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

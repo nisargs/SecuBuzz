@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "sourceUrl": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "title": "Anthropic Shared Claude Titles with Sift for 2.5 Years",
+    "headline": "Anthropic Shared Claude Titles with Sift for 2.5 Years",
+    "summary": "Anthropic revealed its Claude Desktop app unintentionally sent chat, project, and artifact titles to fraud-prevention vendor Sift over 2.5 years. Removing a fingerprinting module created an unintended data-exfiltration path that exposed user metadata to a third-party service. Anthropic has stopped the transfer and is patching its privacy controls; users should confirm the latest Claude Desktop release contains the fix.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2027-01-01T10:32:44.000Z",
+    "ingestedAt": "2027-01-01T10:43:02.963Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/gemini-4-neon-2/",
     "sourceUrl": "https://cybersecuritynews.com/gemini-4-neon-2/",
     "title": "Google's Unreleased AI Finds Unfixed Linux Kernel Deadlock",
@@ -8449,22 +8465,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/microsoft-365/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-    "title": "Handling Confidential Data Pasted into Chatbots",
-    "headline": "Handling Confidential Data Pasted into Chatbots",
-    "summary": "An interview with IO CEO Chris Newton-Smith outlines steps for investigating employees who paste confidential data into unapproved AI chatbots. The discussion stresses starting with internal records to trace data exposure, noting vendors provide limited visibility, and recommends specific questions and terminology to avoid. Security teams should limit unapproved AI tool use and monitor data flows to prevent accidental disclosure.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-23T07:00:10.000Z",
-    "ingestedAt": "2026-12-23T07:43:18.575Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
     "additionalSources": []
   }
 ]
