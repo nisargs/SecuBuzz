@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:43:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>SonicWall SMA1000 Flaw Exploited, State Declares Emergency</title>
@@ -24,6 +24,15 @@
       <pubDate>Fri, 01 Jan 2027 13:31:39 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Impersonated Software Vendor Site Distributes Malware</title>
+      <link>https://secubuzz.com/news/impersonated-software-vendor-site-distributes-malw-10b53a09</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/impersonated-software-vendor-site-distributes-malw-10b53a09</guid>
+      <description><![CDATA[An impersonated site mimicking a legitimate software vendor was used to deliver malware. The attack leverages social engineering by presenting a familiar brand to trick users into downloading malicious payloads in the current threat landscape. Security teams should verify domain authenticity, block the malicious URL, and educate users about phishing risks.]]></description>
+      <pubDate>Fri, 01 Jan 2027 13:20:57 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33666">SANS Internet Storm Center</source>
+      <category>General</category>
     </item>
     <item>
       <title>30-Minute New Year Security Reset Steps</title>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 08:34:19 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>US Flags DSA, DH, Pairing Crypto for AI Threats</title>
-      <link>https://secubuzz.com/news/us-flags-dsa-dh-pairing-crypto-for-ai-threats-a15fce53</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-flags-dsa-dh-pairing-crypto-for-ai-threats-a15fce53</guid>
-      <description><![CDATA[U.S. agencies have flagged DSA, legacy Diffie-Hellman groups, and pairing-based schemes as vulnerable to AI-driven attacks. The advisory also flags P-256 and Ed25519 as next targets, urging stakeholders to review and potentially replace these widely deployed elliptic-curve primitives. Guidance urges updating cryptographic libraries and coordinating with industry to mitigate emerging threats.]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:33:19 GMT</pubDate>
-      <source url="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -32,6 +32,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://isc.sans.edu/diary/rss/33666",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33666",
+    "title": "Impersonated Software Vendor Site Distributes Malware",
+    "headline": "Impersonated Software Vendor Site Distributes Malware",
+    "summary": "An impersonated site mimicking a legitimate software vendor was used to deliver malware. The attack leverages social engineering by presenting a familiar brand to trick users into downloading malicious payloads in the current threat landscape. Security teams should verify domain authenticity, block the malicious URL, and educate users about phishing risks.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2027-01-01T13:20:57.000Z",
+    "ingestedAt": "2027-01-01T15:43:07.547Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33666",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
     "sourceUrl": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
     "title": "30-Minute New Year Security Reset Steps",
@@ -8454,22 +8470,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:122069",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/waf-solutions-in-india/",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-in-india/",
-    "title": "Top WAFs for Indian Businesses 2027",
-    "headline": "Top WAFs for Indian Businesses 2027",
-    "summary": "The article ranks web application firewalls for Indian enterprises in 2027, noting rapid digitization, fintech growth, and expanding government services. It highlights regulatory pressure from CERT-In reporting and the DPDP Act, stressing data-residency compliance and cost-effective security for SMBs. The piece advises evaluating vendors on performance, local support, and pricing to align WAF choices with regulatory and operational needs.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T07:48:35.000Z",
-    "ingestedAt": "2026-12-23T10:20:40.033Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/waf-solutions-in-india/",
     "additionalSources": []
   }
 ]

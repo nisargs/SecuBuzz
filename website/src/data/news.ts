@@ -48,6 +48,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "impersonated-software-vendor-site-distributes-malw-10b53a09",
+    "title": "Impersonated Software Vendor Site Distributes Malware",
+    "summary": "An impersonated site mimicking a legitimate software vendor was used to deliver malware. The attack leverages social engineering by presenting a familiar brand to trick users into downloading malicious payloads in the current threat landscape. Security teams should verify domain authenticity, block the malicious URL, and educate users about phishing risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33666",
+    "publishedAt": "2027-01-01T13:20:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "impersonated-software-vendor-site-distributes-malw",
+      "article-10b53a09",
+      "10b53a09",
+      "impersonated-software-vendor-site-distributes-malw-57dd85",
+      "impersonated-software-vendor-site-distributes-malware"
+    ]
+  },
+  {
     "slug": "30-minute-new-year-security-reset-steps-b9acd74b",
     "title": "30-Minute New Year Security Reset Steps",
     "summary": "Malwarebytes Labs presents a 30-minute security reset, outlining seven steps to boost online safety at the new year’s start. The steps cover password hygiene, two-factor authentication, software updates, privacy settings, and device cleanup to mitigate phishing, credential theft, and malware. Implementing these actions promptly and monitoring for anomalies helps maintain a resilient security posture.",
@@ -9920,24 +9939,6 @@ export const news: NewsBrief[] = [
       "article-f40ff1db",
       "f40ff1db",
       "red-hat-releases-kernel-update-for-nvidia-rhel-10-2efd86"
-    ]
-  },
-  {
-    "slug": "top-wafs-for-indian-businesses-2027-1ec6f85e",
-    "title": "Top WAFs for Indian Businesses 2027",
-    "summary": "The article ranks web application firewalls for Indian enterprises in 2027, noting rapid digitization, fintech growth, and expanding government services. It highlights regulatory pressure from CERT-In reporting and the DPDP Act, stressing data-residency compliance and cost-effective security for SMBs. The piece advises evaluating vendors on performance, local support, and pricing to align WAF choices with regulatory and operational needs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-in-india/",
-    "publishedAt": "2026-12-23T07:48:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-wafs-for-indian-businesses-2027",
-      "article-1ec6f85e",
-      "1ec6f85e",
-      "top-wafs-for-indian-businesses-2027-254d6c"
     ]
   }
 ];
