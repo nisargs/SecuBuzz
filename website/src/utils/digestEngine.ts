@@ -449,9 +449,9 @@ export function buildWeeklyDigest(
 
   let introParagraph = '';
   if (cisaKevs.length >= 8) {
-    introParagraph = `Week ${targetPeriod.weekNumber} was an exceptionally busy threat cycle, marked by ${cisaKevs.length} CISA KEV zero-day directives and active exploitation campaigns targeting ${vendorStr} infrastructure.`;
+    introParagraph = `Week ${targetPeriod.weekNumber} was an exceptionally busy threat cycle, marked by ${cisaKevs.length} CISA KEV directives and active exploitation campaigns targeting ${vendorStr} infrastructure.`;
   } else if (cisaKevs.length >= 3) {
-    introParagraph = `Week ${targetPeriod.weekNumber} saw heightened threat activity, driven by ${cisaKevs.length} new federal zero-day mandates affecting ${vendorStr} and multiple high-severity disclosures.`;
+    introParagraph = `Week ${targetPeriod.weekNumber} saw heightened threat activity, driven by ${cisaKevs.length} new CISA KEV mandates affecting ${vendorStr} and multiple high-severity disclosures.`;
   } else if (cisaKevs.length >= 1) {
     introParagraph = `Week ${targetPeriod.weekNumber} featured targeted zero-day activity, with CISA adding ${cisaKevs.length} new flaw${cisaKevs.length > 1 ? 's' : ''} to the KEV catalog alongside routine defensive patch cycles.`;
   } else if (allCriticalBriefs.length >= 3) {

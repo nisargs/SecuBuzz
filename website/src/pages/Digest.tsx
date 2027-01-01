@@ -25,6 +25,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
   const { cveItems, newsItems } = narrative;
   const [copied, setCopied] = useState(false);
   const [linkCopied, setLinkCopied] = useState(false);
+  const [showAllKevs, setShowAllKevs] = useState(false);
 
   const handleCopy = () => {
     const md = formatDigestMarkdown(digest);
@@ -111,6 +112,66 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
       <p className="text-[15px] font-medium leading-relaxed text-ink mb-6">
         {narrative.introParagraph}
       </p>
+
+      {/* Deterministic Weekly Triage */}
+      <div className="mb-6 rounded-lg border border-line border-l-2 border-l-red-500 bg-bg/60 p-4">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-mono font-semibold tracking-wide text-ink">
+            Review CVEs - Exploited in the wild
+          </span>
+          {cisaKevs.length > 0 && (
+            <div className="flex items-center gap-2">
+              <span className="font-mono text-[11px] text-subtle">
+                Showing {showAllKevs ? cisaKevs.length : Math.min(6, cisaKevs.length)} of {cisaKevs.length} CISA KEVs
+              </span>
+              {cisaKevs.length > 6 && (
+                <button
+                  type="button"
+                  onClick={() => setShowAllKevs((v) => !v)}
+                  className="rounded border border-line bg-surface px-2 py-0.5 font-mono text-[11px] text-accent hover:border-accent/50"
+                >
+                  {showAllKevs ? 'Show less' : `Show all ${cisaKevs.length}`}
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+        {cisaKevs.length === 0 ? (
+          <p className="text-xs text-muted">
+            No CVEs this week were identified to be exploited in the wild.
+          </p>
+        ) : (
+          <>
+            <div className="grid gap-2 sm:grid-cols-2">
+              {cisaKevs.slice(0, showAllKevs ? cisaKevs.length : 6).map((kev) => (
+                <div
+                  key={kev.cve}
+                  className="flex items-center justify-between gap-2 rounded border border-line/70 bg-surface/60 px-2.5 py-1.5 text-xs"
+                >
+                  <div className="flex min-w-0 items-center gap-1.5 truncate">
+                    <span className="inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-red-500" />
+                    <Link to={`/advisories/${kev.cve.toLowerCase()}`} className="shrink-0 font-mono font-semibold text-accent hover:underline">
+                      {kev.cve}
+                    </Link>
+                    <span className="truncate text-muted">({kev.vendor || kev.product || 'Vendor'})</span>
+                  </div>
+                  {kev.dueDate && (
+                    <span className="shrink-0 font-mono text-[11px] text-subtle">Due {kev.dueDate}</span>
+                  )}
+                </div>
+              ))}
+            </div>
+            <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-line/60 pt-3 text-xs">
+              <span className="mr-1 font-semibold text-ink">Affected Vendors:</span>
+              {Array.from(new Set(cisaKevs.map((k) => k.vendor || k.product).filter(Boolean))).map((v) => (
+                <span key={v} className="rounded border border-line bg-surface px-2 py-0.5 font-mono text-[11px] text-accent">
+                  {v}
+                </span>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
 
       {/* Section 1: Critical Zero-Days & Patch Deadlines */}
       <div className="border-t border-line/50 pt-6 pb-6">

@@ -6,7 +6,6 @@ import { CookieConsentBanner } from './CookieConsentBanner';
 import { ErrorBoundary } from './ErrorBoundary';
 import { SmartAppBanner } from './SmartAppBanner';
 import { BottomFeedbackCard } from './BottomFeedbackCard';
-import { FloatingAppToast } from './FloatingAppToast';
 import { MerchToast } from './MerchToast';
 import { RssToast } from './RssToast';
 
@@ -43,6 +42,5 @@ export function Layout() {
         <MerchToast />
         <BottomFeedbackCard />
       </aside>
-      <FloatingAppToast />
     </div>);
 }
