@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:43:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:43:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>iOS 27 Safari Flaw Targeted by d0wnp0ur Kit</title>
+      <link>https://secubuzz.com/news/ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-91f84794</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-91f84794</guid>
+      <description><![CDATA[Hackers used the d0wnp0ur exploit kit on live sites to target an iOS 27 Safari flaw that can steal iPhone login cookies. The flaw, triggered by malicious JavaScript, requires user interaction and has not yet been confirmed as exploited. Apple has not yet patched; teams should block exploit kit domains and monitor Safari traffic for anomalous cookie requests.]]></description>
+      <pubDate>Fri, 01 Jan 2027 03:53:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Zapier Breach Exposes Customer Records via Looker Access</title>
+      <link>https://secubuzz.com/news/zapier-breach-exposes-customer-records-via-looker-b80bb880</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zapier-breach-exposes-customer-records-via-looker-b80bb880</guid>
+      <description><![CDATA[Zapier confirmed a data breach where an unauthorized third party accessed the company's Looker analytics tool using a staff account. Between March 30 and July 27, 2026, the attacker leveraged the account’s permissions to query customer records and automation configurations, potentially exposing sensitive workflow data.]]></description>
+      <pubDate>Fri, 01 Jan 2027 03:29:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/zapier-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>FBI Breach, OpenSSH Fixes, AI Ransomware Highlight Week</title>
       <link>https://secubuzz.com/news/fbi-breach-openssh-fixes-ai-ransomware-highlight-w-8d74e1a5</link>
@@ -438,24 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 05:00:21 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>NSA Deprecates P-256, Ed25519 Ahead of 2027 Cutoff</title>
-      <link>https://secubuzz.com/news/nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nsa-deprecates-p-256-ed25519-ahead-of-2027-cutoff-d235f78e</guid>
-      <description><![CDATA[NIST has deprecated the P-256 and Ed25519 algorithms, widely used for digital signatures and key exchange. The deprecation takes effect December 31, 2027, eight years earlier than planned, and new signatures or key establishments using these algorithms will be disallowed. Entities should migrate to alternatives like P-384 or Ed448 and update cryptographic libraries before the cutoff to remain compliant.]]></description>
-      <pubDate>Thu, 31 Dec 2026 02:17:50 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen</title>
-      <link>https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zoho-breach-two-employee-accounts-compromised-cust-b8e3586d</guid>
-      <description><![CDATA[Zoho experienced a breach when attackers compromised two employee accounts via social engineering, gaining access to the company's internal customer records system. The attackers leveraged stolen credentials to read and download non-financial customer data, potentially exposing sensitive information without triggering alerts. Zoho notified affected customers, reset compromised credentials, enforced multi-factor authentication, applied security patches, and is investigating the incident.]]></description>
-      <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

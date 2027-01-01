@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-91f84794",
+    "title": "iOS 27 Safari Flaw Targeted by d0wnp0ur Kit",
+    "summary": "Hackers used the d0wnp0ur exploit kit on live sites to target an iOS 27 Safari flaw that can steal iPhone login cookies. The flaw, triggered by malicious JavaScript, requires user interaction and has not yet been confirmed as exploited. Apple has not yet patched; teams should block exploit kit domains and monitor Safari traffic for anomalous cookie requests.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+    "publishedAt": "2027-01-01T03:53:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-safari-flaw-targeted-by-d0wnp0ur-kit",
+      "article-91f84794",
+      "91f84794",
+      "ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-142825"
+    ]
+  },
+  {
+    "slug": "zapier-breach-exposes-customer-records-via-looker-b80bb880",
+    "title": "Zapier Breach Exposes Customer Records via Looker Access",
+    "summary": "Zapier confirmed a data breach where an unauthorized third party accessed the company's Looker analytics tool using a staff account. Between March 30 and July 27, 2026, the attacker leveraged the account’s permissions to query customer records and automation configurations, potentially exposing sensitive workflow data.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/zapier-data-breach/",
+    "publishedAt": "2027-01-01T03:29:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zapier-breach-exposes-customer-records-via-looker",
+      "article-b80bb880",
+      "b80bb880",
+      "zapier-breach-exposes-customer-records-via-looker-795348",
+      "zapier-breach-exposes-customer-records-via-looker-access"
+    ]
+  },
+  {
     "slug": "fbi-breach-openssh-fixes-ai-ransomware-highlight-w-8d74e1a5",
     "title": "FBI Breach, OpenSSH Fixes, AI Ransomware Highlight Week",
     "summary": "FBI data breach exposed agency data; OpenSSH updates fixed remote code execution flaws, and AI-driven ransomware exploited automated techniques. The fixes stopped attackers from executing code via crafted SSH packets, and ransomware used machine-learning to target hosts and encrypt files. Vendors released patches for OpenSSH 9.0 and 9.1; teams should apply them immediately, enforce strict authentication, and monitor for encryption.",
@@ -9874,42 +9911,6 @@ export const news: NewsBrief[] = [
       "cfd154b0",
       "ghosts-open-source-user-simulation-for-cyber-range-72705e",
       "ghosts-open-source-user-simulation-for-cyber-ranges"
-    ]
-  },
-  {
-    "slug": "ai-agents-exploit-open-source-vulnerabilities-98bf8bab",
-    "title": "AI Agents Exploit Open Source Vulnerabilities",
-    "summary": "A benchmark of 157 tasks demonstrates that frontier AI agents can exploit open-source vulnerabilities to perform routine operations. The study shows that agent persistence amplifies exploitation opportunities and alters the risk profile of vulnerable dependencies, often without disclosure. Security teams should assess AI-driven threat models, monitor dependency updates, and implement runtime protection to mitigate autonomous exploitation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities",
-    "publishedAt": "2026-12-23T06:26:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-exploit-open-source-vulnerabilities",
-      "article-98bf8bab",
-      "98bf8bab",
-      "ai-agents-exploit-open-source-vulnerabilities-2b52df"
-    ]
-  },
-  {
-    "slug": "90-day-plan-to-secure-enterprise-ai-systems-eea5493a",
-    "title": "90-Day Plan to Secure Enterprise AI Systems",
-    "summary": "Ben Pietrabella of AI-Z Group outlines a 90-day plan to secure enterprise AI, covering chat assistants, coding assistants, and AI agents. The plan targets shadow AI, data leakage, prompt injection, and AI agents, stressing risks from unregulated public tools and weak data-retention. Teams should restrict public tools, enforce data-retention policies, and monitor AI activity to reduce exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-    "publishedAt": "2026-12-23T06:00:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "90-day-plan-to-secure-enterprise-ai-systems",
-      "article-eea5493a",
-      "eea5493a",
-      "90-day-plan-to-secure-enterprise-ai-systems-43e23d"
     ]
   }
 ];
