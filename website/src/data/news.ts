@@ -696,9 +696,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-eight-actively-exploited-vulnerabilities-684de409",
-    "title": "CISA Adds Eight Actively Exploited Vulnerabilities to KEV Catalog",
-    "summary": "CISA has added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting PaperCut, Trellix HX Console, and VMware vCenter. The flaws include CVE-2026-107101, a remote-code-execution vulnerability with a CVSS score of 9.2, and seven other CVEs lacking public identifiers. Security teams must apply vendor patches or workarounds before the January 2, 2027 remediation deadline to mitigate exploitation risk.",
+    "slug": "cisa-adds-eight-exploited-vulnerabilities-to-kev-c-57ae157c",
+    "title": "CISA Adds Eight Exploited Vulnerabilities to KEV Catalog, Targeting Trellix, VMware, PaperCut",
+    "summary": "CISA added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, targeting Trellix HX, VMware vCenter, and PaperCut NG/MF. The flaws, including CVE-2026-107101, enable unauthenticated remote code execution via malformed configuration files, granting attackers full system control. Security teams must apply vendor patches or workarounds before the January 2, 2027 remediation deadline to mitigate exploitation risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -711,14 +711,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+      },
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/cisa-kev-alert-trellix-hx-papercut-vmware-vcenter-8-exploits"
       }
     ],
     "aliases": [
-      "cisa-adds-eight-actively-exploited-vulnerabilities",
-      "article-684de409",
-      "684de409",
-      "cisa-adds-eight-actively-exploited-vulnerabilities-53525c",
-      "cisa-adds-eight-actively-exploited-vulnerabilities-to-kev-ca"
+      "cisa-adds-eight-exploited-vulnerabilities-to-kev-c",
+      "article-57ae157c",
+      "57ae157c",
+      "cisa-adds-eight-exploited-vulnerabilities-to-kev-c-53525c",
+      "cisa-adds-eight-exploited-vulnerabilities-to-kev-catalog-tar"
     ]
   },
   {

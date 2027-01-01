@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:43:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:43:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Virginia Declares Emergency Over AI-Driven Cyberattacks</title>
@@ -323,10 +323,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>CISA Adds Eight Actively Exploited Vulnerabilities to KEV Catalog</title>
-      <link>https://secubuzz.com/news/cisa-adds-eight-actively-exploited-vulnerabilities-684de409</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-eight-actively-exploited-vulnerabilities-684de409</guid>
-      <description><![CDATA[CISA has added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting PaperCut, Trellix HX Console, and VMware vCenter. The flaws include CVE-2026-107101, a remote-code-execution vulnerability with a CVSS score of 9.2, and seven other CVEs lacking public identifiers. Security teams must apply vendor patches or workarounds before the January 2, 2027 remediation deadline to mitigate exploitation risk.]]></description>
+      <title>CISA Adds Eight Exploited Vulnerabilities to KEV Catalog, Targeting Trellix, VMware, PaperCut</title>
+      <link>https://secubuzz.com/news/cisa-adds-eight-exploited-vulnerabilities-to-kev-c-57ae157c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-eight-exploited-vulnerabilities-to-kev-c-57ae157c</guid>
+      <description><![CDATA[CISA added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, targeting Trellix HX, VMware vCenter, and PaperCut NG/MF. The flaws, including CVE-2026-107101, enable unauthenticated remote code execution via malformed configuration files, granting attackers full system control. Security teams must apply vendor patches or workarounds before the January 2, 2027 remediation deadline to mitigate exploitation risk.]]></description>
       <pubDate>Thu, 31 Dec 2026 08:48:35 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">The Hacker News</source>
       <category>CVE</category>
