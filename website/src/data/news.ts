@@ -1751,9 +1751,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-halopsa-cve-2026-160777-to-known-exploit-532e3a19",
-    "title": "CISA Adds HaloPSA CVE-2026-160777 to Known Exploited Vulnerabilities Catalog",
-    "summary": "CISA has added the HaloPSA platform vulnerability CVE-2026-160777 to its Known Exploited Vulnerabilities catalog, highlighting ongoing exploitation against HaloPSA users. The flaw permits unauthenticated attackers to execute arbitrary commands via unvalidated input, enabling remote code execution. Affected customers should apply the latest patch releases immediately and monitor HaloPSA’s service status page for updates.",
+    "slug": "halopsa-cve-2026-160777-unauthenticated-ticket-api-e5fe01fa",
+    "title": "HaloPSA CVE-2026-160777: Unauthenticated Ticket API Bypass Enables Remote Code Execution",
+    "summary": "HaloPSA's Ticket API was compromised by an unauthenticated bypass, exposing the platform to attackers. The flaw, CVE-2026-160777, permits arbitrary SQL execution and remote code execution, threatening data integrity and confidentiality. Affected customers should apply the latest patch immediately and monitor HaloPSA’s service status for updates today to mitigate exploitation risks.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -1770,14 +1770,18 @@ export const news: NewsBrief[] = [
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/halopsa-cve-2026-160777-auth-bypass-kev/"
       }
     ],
     "aliases": [
-      "cisa-adds-halopsa-cve-2026-160777-to-known-exploit",
-      "article-532e3a19",
-      "532e3a19",
-      "cisa-adds-halopsa-cve-2026-160777-to-known-exploit-4d56e8",
-      "cisa-adds-halopsa-cve-2026-160777-to-known-exploited-vulnera"
+      "halopsa-cve-2026-160777-unauthenticated-ticket-api",
+      "article-e5fe01fa",
+      "e5fe01fa",
+      "halopsa-cve-2026-160777-unauthenticated-ticket-api-4d56e8",
+      "halopsa-cve-2026-160777-unauthenticated-ticket-api-bypass-en"
     ]
   },
   {
