@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
+    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
+    "title": "SonicWall SMA1000 Flaw Exploited, State Declares Emergency",
+    "headline": "SonicWall SMA1000 Flaw Exploited, State Declares Emergency",
+    "summary": "Attackers exploited a critical flaw in SonicWall SMA1000 firewalls, enabling remote code execution via malformed configuration packets. The high-severity vulnerability allowed unauthenticated attackers to gain full administrative control, potentially compromising network traffic. SonicWall issued an out-of-band patch on January 2; security teams should apply it immediately, monitor logs for anomalies, while INTERPOL seized $142M and Wyoming declared a cyber emergency.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "SentinelOne",
+    "publishedAt": "2027-01-01T14:00:02.000Z",
+    "ingestedAt": "2027-01-01T14:43:07.648Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
     "title": "iOS Exploit Kit Targets Session Cookies",
@@ -8454,22 +8470,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/waf-solutions-in-india/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/waf-pricing-comparison/",
-    "sourceUrl": "https://cybersecuritynews.com/waf-pricing-comparison/",
-    "title": "WAF Pricing Models Compared for 2027",
-    "headline": "WAF Pricing Models Compared for 2027",
-    "summary": "The article ranks 10 WAF solutions for 2027, comparing pricing models like per-request, per-application, bandwidth, and rule count. It highlights hidden costs like overage charges during traffic spikes, tuning services, and tier upgrades for higher performance. The piece advises teams to factor total cost of ownership and operational overhead when selecting a WAF to avoid surprises.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T07:44:39.000Z",
-    "ingestedAt": "2026-12-23T08:43:35.633Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/waf-pricing-comparison/",
     "additionalSources": []
   }
 ]

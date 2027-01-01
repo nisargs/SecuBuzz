@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:44:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:44:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SonicWall SMA1000 Flaw Exploited, State Declares Emergency</title>
+      <link>https://secubuzz.com/news/sonicwall-sma1000-flaw-exploited-state-declares-em-42a80ec9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sonicwall-sma1000-flaw-exploited-state-declares-em-42a80ec9</guid>
+      <description><![CDATA[Attackers exploited a critical flaw in SonicWall SMA1000 firewalls, enabling remote code execution via malformed configuration packets. The high-severity vulnerability allowed unauthenticated attackers to gain full administrative control, potentially compromising network traffic. SonicWall issued an out-of-band patch on January 2; security teams should apply it immediately, monitor logs for anomalies, while INTERPOL seized $142M and Wyoming declared a cyber emergency.]]></description>
+      <pubDate>Fri, 01 Jan 2027 14:00:02 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/">SentinelOne</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>iOS Exploit Kit Targets Session Cookies</title>
       <link>https://secubuzz.com/news/ios-exploit-kit-targets-session-cookies-8b99aac7</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 08:33:19 GMT</pubDate>
       <source url="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">SecurityWeek</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>USN-9943-1: libbluray vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9943-1-libbluray-vulnerability-9d3c81f8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9943-1-libbluray-vulnerability-9d3c81f8</guid>
-      <description><![CDATA[It was discovered that libbluray incorrectly handled certain malformed Blu-ray Disc clip information files. If a user were tricked into opening specially crafted Blu-ray media, an attacker could possibly use this issue to cause an application using libbluray to crash, resulting in a denial of service.]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:21:22 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9943-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
