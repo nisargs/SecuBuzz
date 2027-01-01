@@ -18,9 +18,9 @@
   {
     "id": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
     "sourceUrl": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
-    "title": "Foxit Breach Exposes Customer Entra ID Credentials",
-    "headline": "Foxit Breach Exposes Customer Entra ID Credentials",
-    "summary": "Hackers breached Foxit's Admin Console and used stolen credentials to sign in to customer Microsoft Entra ID applications. In a December 31 incident notice, Foxit confirmed attackers accessed client secrets used for directory synchronization and SAML single sign-on credentials, enabling unauthorized Entra application sign-ins.",
+    "title": "Foxit Admin Console Breach Exposes Customer Entra ID Credentials",
+    "headline": "Foxit Admin Console Breach Exposes Customer Entra ID Credentials",
+    "summary": "Foxit’s Admin Console was compromised, allowing attackers to access customer integration settings and Microsoft Entra ID credentials. The flaw was a cross-tenant authorization vulnerability that enabled unauthorized sign-ins to FoxIT PDF SSO apps, exposing sensitive configuration data. Foxit released a patch, urged users to revoke secrets, and advised Entra customers to update credentials to mitigate the risk.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "Cyber Security News",
@@ -29,7 +29,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
@@ -52,7 +57,7 @@
     "sourceUrl": "https://cybersecuritynews.com/zapier-data-breach/",
     "title": "Zapier Breach Exposes Customer Records via Looker Access",
     "headline": "Zapier Breach Exposes Customer Records via Looker Access",
-    "summary": "Zapier confirmed a data breach where an unauthorized third party accessed the company's Looker analytics tool using a staff account. Between March 30 and July 27, 2026, the attacker leveraged the account’s permissions to query customer records and automation configurations, potentially exposing sensitive workflow data.",
+    "summary": "Zapier suffered a breach when an unauthorized third-party accessed its Looker analytics platform via a staff account, compromising customer records and automation configurations. The attacker leveraged elevated permissions to query sensitive customer data and potentially expose API keys, tokens, and workflow details from March 30 to July 27 2026. Zapier notified affected customers, revoked compromised credentials, and is conducting a forensic investigation to strengthen security.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "Cyber Security News",
@@ -61,7 +66,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/zapier-data-breach/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+      }
+    ]
   },
   {
     "id": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",

@@ -30,21 +30,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "foxit-breach-exposes-customer-entra-id-credentials-652a382a",
-    "title": "Foxit Breach Exposes Customer Entra ID Credentials",
-    "summary": "Hackers breached Foxit's Admin Console and used stolen credentials to sign in to customer Microsoft Entra ID applications. In a December 31 incident notice, Foxit confirmed attackers accessed client secrets used for directory synchronization and SAML single sign-on credentials, enabling unauthorized Entra application sign-ins.",
+    "slug": "foxit-admin-console-breach-exposes-customer-entra-28e1c9b1",
+    "title": "Foxit Admin Console Breach Exposes Customer Entra ID Credentials",
+    "summary": "Foxit’s Admin Console was compromised, allowing attackers to access customer integration settings and Microsoft Entra ID credentials. The flaw was a cross-tenant authorization vulnerability that enabled unauthorized sign-ins to FoxIT PDF SSO apps, exposing sensitive configuration data. Foxit released a patch, urged users to revoke secrets, and advised Entra customers to update credentials to mitigate the risk.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
     "publishedAt": "2027-01-01T05:26:30.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      }
+    ],
     "aliases": [
-      "foxit-breach-exposes-customer-entra-id-credentials",
-      "article-652a382a",
-      "652a382a",
-      "foxit-breach-exposes-customer-entra-id-credentials-44a7c8"
+      "foxit-admin-console-breach-exposes-customer-entra",
+      "article-28e1c9b1",
+      "28e1c9b1",
+      "foxit-admin-console-breach-exposes-customer-entra-44a7c8",
+      "foxit-admin-console-breach-exposes-customer-entra-id-credent"
     ]
   },
   {
@@ -68,14 +74,19 @@ export const news: NewsBrief[] = [
   {
     "slug": "zapier-breach-exposes-customer-records-via-looker-b80bb880",
     "title": "Zapier Breach Exposes Customer Records via Looker Access",
-    "summary": "Zapier confirmed a data breach where an unauthorized third party accessed the company's Looker analytics tool using a staff account. Between March 30 and July 27, 2026, the attacker leveraged the account’s permissions to query customer records and automation configurations, potentially exposing sensitive workflow data.",
+    "summary": "Zapier suffered a breach when an unauthorized third-party accessed its Looker analytics platform via a staff account, compromising customer records and automation configurations. The attacker leveraged elevated permissions to query sensitive customer data and potentially expose API keys, tokens, and workflow details from March 30 to July 27 2026. Zapier notified affected customers, revoked compromised credentials, and is conducting a forensic investigation to strengthen security.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/zapier-data-breach/",
     "publishedAt": "2027-01-01T03:29:05.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+      }
+    ],
     "aliases": [
       "zapier-breach-exposes-customer-records-via-looker",
       "article-b80bb880",
