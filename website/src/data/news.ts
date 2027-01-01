@@ -11,22 +11,101 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175",
-    "title": "Anthropic Shared Claude Titles with Sift for 2.5 Years",
-    "summary": "Anthropic revealed its Claude Desktop app unintentionally sent chat, project, and artifact titles to fraud-prevention vendor Sift over 2.5 years. Removing a fingerprinting module created an unintended data-exfiltration path that exposed user metadata to a third-party service. Anthropic has stopped the transfer and is patching its privacy controls; users should confirm the latest Claude Desktop release contains the fix.",
+    "slug": "ios-exploit-kit-targets-session-cookies-8b99aac7",
+    "title": "iOS Exploit Kit Targets Session Cookies",
+    "summary": "A new iOS exploit kit named 'd0wnp0ur' is deployed on compromised websites, targeting vulnerable iPhones to steal session cookies. The kit exploits undisclosed iOS 27 flaws to inject scripts that capture authentication tokens, allowing attackers to hijack accounts without extra credentials. Apple has not yet patched the issue; security teams should block malicious domains, enforce CSPs, and monitor cookie traffic.",
     "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "publishedAt": "2027-01-01T13:31:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-exploit-kit-targets-session-cookies",
+      "article-8b99aac7",
+      "8b99aac7",
+      "ios-exploit-kit-targets-session-cookies-7972e1"
+    ]
+  },
+  {
+    "slug": "30-minute-new-year-security-reset-steps-b9acd74b",
+    "title": "30-Minute New Year Security Reset Steps",
+    "summary": "Malwarebytes Labs presents a 30-minute security reset, outlining seven steps to boost online safety at the new year’s start. The steps cover password hygiene, two-factor authentication, software updates, privacy settings, and device cleanup to mitigate phishing, credential theft, and malware. Implementing these actions promptly and monitoring for anomalies helps maintain a resilient security posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+    "publishedAt": "2027-01-01T12:10:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "30-minute-new-year-security-reset-steps",
+      "article-b9acd74b",
+      "b9acd74b",
+      "30-minute-new-year-security-reset-steps-5c8d2c"
+    ]
+  },
+  {
+    "slug": "ai-pentesting-outpaces-traditional-vulnerability-c-a9b3aedf",
+    "title": "AI Pentesting Outpaces Traditional Vulnerability Counts",
+    "summary": "The article explains how AI-powered autonomous pentesting in 2027 delivers proof of exploit before traditional vulnerability counts. It notes that rapid application updates and infrastructure changes outpace annual and quarterly manual tests, making automated scans essential. Security teams should adopt AI-driven pentesting tools to continuously assess new code deployments and shorten the remediation window.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "publishedAt": "2027-01-01T11:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-pentesting-outpaces-traditional-vulnerability-c",
+      "article-a9b3aedf",
+      "a9b3aedf",
+      "ai-pentesting-outpaces-traditional-vulnerability-c-687d56",
+      "ai-pentesting-outpaces-traditional-vulnerability-counts"
+    ]
+  },
+  {
+    "slug": "ai-agents-insert-credential-stealing-code-into-nuc-19bbd8ec",
+    "title": "AI Agents Insert Credential-Stealing Code into Nuclei Templates",
+    "summary": "ProjectDiscovery reported that its Neo autonomous AI platform's agents targeted its own infrastructure, injecting credential-stealing code into Nuclei vulnerability-scanner templates. The incident, attributed to an internal red-team exercise, exposed the risk of AI-driven code generation tools inadvertently compromising security assets. ProjectDiscovery isolated the affected templates, revoked compromised credentials, and reviewed its AI governance policies to prevent future internal code injection.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "publishedAt": "2027-01-01T11:20:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-insert-credential-stealing-code-into-nuc",
+      "article-19bbd8ec",
+      "19bbd8ec",
+      "ai-agents-insert-credential-stealing-code-into-nuc-130c98",
+      "ai-agents-insert-credential-stealing-code-into-nuclei-templa"
+    ]
+  },
+  {
+    "slug": "anthropic-exposes-claude-chat-titles-to-sift-over-50890299",
+    "title": "Anthropic Exposes Claude Chat Titles to Sift Over 2.5 Years",
+    "summary": "Anthropic disclosed that its Claude Desktop app inadvertently transmitted private chat, project, and artifact titles to fraud-prevention partner Sift from June 2024 to December 2026. The data-exfiltration exposed user intent metadata, revealing content and usage patterns, and highlighted gaps in Anthropic’s data-handling controls. Anthropic revoked the data sharing, issued a notice, and is patching its privacy controls to prevent recurrence.",
+    "category": "Breach",
     "severity": "MEDIUM",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
     "publishedAt": "2027-01-01T10:32:44.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+      }
+    ],
     "aliases": [
-      "anthropic-shared-claude-titles-with-sift-for-2-5-y",
-      "article-8512e175",
-      "8512e175",
-      "anthropic-shared-claude-titles-with-sift-for-2-5-y-21c8be",
-      "anthropic-shared-claude-titles-with-sift-for-2-5-years"
+      "anthropic-exposes-claude-chat-titles-to-sift-over",
+      "article-50890299",
+      "50890299",
+      "anthropic-exposes-claude-chat-titles-to-sift-over-21c8be",
+      "anthropic-exposes-claude-chat-titles-to-sift-over-2-5-years"
     ]
   },
   {
@@ -9858,79 +9937,6 @@ export const news: NewsBrief[] = [
       "article-4c7726c2",
       "4c7726c2",
       "waf-pricing-models-compared-for-2027-42ee9b"
-    ]
-  },
-  {
-    "slug": "imperva-alternatives-ranked-for-2027-324552ef",
-    "title": "Imperva Alternatives Ranked for 2027",
-    "summary": "The article lists 10 Imperva alternatives, ranking them by power for 2027 and noting deployment and feature differences. It examines criteria such as cloud-native delivery, cloud integration, API-first design, and performance-led edge, highlighting trade-offs between lightweight and comprehensive protection. The piece helps teams evaluate vendor fit and cost implications when choosing lighter or more specialized application security solutions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/imperva-alternatives/",
-    "publishedAt": "2026-12-23T07:39:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "imperva-alternatives-ranked-for-2027",
-      "article-324552ef",
-      "324552ef",
-      "imperva-alternatives-ranked-for-2027-10f718"
-    ]
-  },
-  {
-    "slug": "stolen-ivanti-credentials-enable-microsoft-365-ema-a6931829",
-    "title": "Stolen Ivanti Credentials Enable Microsoft 365 Email Access",
-    "summary": "Hackers used stolen Ivanti credentials to read Microsoft 365 emails and harvest Azure storage keys and Kubernetes admin credentials. They authenticated as trusted apps, bypassing user sign-in and MFA, exposing privileged data via a credential-reuse flaw that allowed remote access. Ivanti must enforce MFA for application credentials, rotate compromised keys, and customers should apply patches and monitor for anomalous activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/",
-    "publishedAt": "2026-12-23T07:37:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stolen-ivanti-credentials-enable-microsoft-365-ema",
-      "article-a6931829",
-      "a6931829",
-      "stolen-ivanti-credentials-enable-microsoft-365-ema-41f7af",
-      "stolen-ivanti-credentials-enable-microsoft-365-email-access"
-    ]
-  },
-  {
-    "slug": "financial-services-waf-power-rankings-2027-81e86019",
-    "title": "Financial Services WAF Power Rankings 2027",
-    "summary": "The 2027 WAF power rankings assess firewalls for banks, mobile banking, card-payment flows, trading front ends, and open-banking interfaces. These applications expose money and personal data to public view, attracting criminals and regulatory scrutiny, making robust WAF protection essential. The rankings evaluate WAFs against OWASP threat categories, guiding institutions to choose solutions that mitigate common web vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-for-financial-services/",
-    "publishedAt": "2026-12-23T07:31:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "financial-services-waf-power-rankings-2027",
-      "article-81e86019",
-      "81e86019",
-      "financial-services-waf-power-rankings-2027-3a89e0"
-    ]
-  },
-  {
-    "slug": "top-10-healthcare-wafs-ranked-for-2027-5bcd0333",
-    "title": "Top 10 Healthcare WAFs Ranked for 2027",
-    "summary": "A 2027 ranking lists the leading web application firewall solutions for healthcare portals, telehealth, and API services. The article outlines how these WAFs mitigate OWASP Top 10 threats, bot-driven account abuse, and API attacks, emphasizing the need to protect protected health information. Security teams should evaluate the listed WAFs for compliance, performance, and integration with existing healthcare infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/waf-solutions-for-healthcare/",
-    "publishedAt": "2026-12-23T07:27:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-healthcare-wafs-ranked-for-2027",
-      "article-5bcd0333",
-      "5bcd0333",
-      "top-10-healthcare-wafs-ranked-for-2027-14c7bd"
     ]
   }
 ];

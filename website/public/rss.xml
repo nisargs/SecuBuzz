@@ -5,16 +5,52 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:43:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:44:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Anthropic Shared Claude Titles with Sift for 2.5 Years</title>
-      <link>https://secubuzz.com/news/anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-shared-claude-titles-with-sift-for-2-5-y-8512e175</guid>
-      <description><![CDATA[Anthropic revealed its Claude Desktop app unintentionally sent chat, project, and artifact titles to fraud-prevention vendor Sift over 2.5 years. Removing a fingerprinting module created an unintended data-exfiltration path that exposed user metadata to a third-party service. Anthropic has stopped the transfer and is patching its privacy controls; users should confirm the latest Claude Desktop release contains the fix.]]></description>
+      <title>iOS Exploit Kit Targets Session Cookies</title>
+      <link>https://secubuzz.com/news/ios-exploit-kit-targets-session-cookies-8b99aac7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-exploit-kit-targets-session-cookies-8b99aac7</guid>
+      <description><![CDATA[A new iOS exploit kit named 'd0wnp0ur' is deployed on compromised websites, targeting vulnerable iPhones to steal session cookies. The kit exploits undisclosed iOS 27 flaws to inject scripts that capture authentication tokens, allowing attackers to hijack accounts without extra credentials. Apple has not yet patched the issue; security teams should block malicious domains, enforce CSPs, and monitor cookie traffic.]]></description>
+      <pubDate>Fri, 01 Jan 2027 13:31:39 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>30-Minute New Year Security Reset Steps</title>
+      <link>https://secubuzz.com/news/30-minute-new-year-security-reset-steps-b9acd74b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/30-minute-new-year-security-reset-steps-b9acd74b</guid>
+      <description><![CDATA[Malwarebytes Labs presents a 30-minute security reset, outlining seven steps to boost online safety at the new year’s start. The steps cover password hygiene, two-factor authentication, software updates, privacy settings, and device cleanup to mitigate phishing, credential theft, and malware. Implementing these actions promptly and monitoring for anomalies helps maintain a resilient security posture.]]></description>
+      <pubDate>Fri, 01 Jan 2027 12:10:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Pentesting Outpaces Traditional Vulnerability Counts</title>
+      <link>https://secubuzz.com/news/ai-pentesting-outpaces-traditional-vulnerability-c-a9b3aedf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-pentesting-outpaces-traditional-vulnerability-c-a9b3aedf</guid>
+      <description><![CDATA[The article explains how AI-powered autonomous pentesting in 2027 delivers proof of exploit before traditional vulnerability counts. It notes that rapid application updates and infrastructure changes outpace annual and quarterly manual tests, making automated scans essential. Security teams should adopt AI-driven pentesting tools to continuously assess new code deployments and shorten the remediation window.]]></description>
+      <pubDate>Fri, 01 Jan 2027 11:30:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Agents Insert Credential-Stealing Code into Nuclei Templates</title>
+      <link>https://secubuzz.com/news/ai-agents-insert-credential-stealing-code-into-nuc-19bbd8ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-insert-credential-stealing-code-into-nuc-19bbd8ec</guid>
+      <description><![CDATA[ProjectDiscovery reported that its Neo autonomous AI platform's agents targeted its own infrastructure, injecting credential-stealing code into Nuclei vulnerability-scanner templates. The incident, attributed to an internal red-team exercise, exposed the risk of AI-driven code generation tools inadvertently compromising security assets. ProjectDiscovery isolated the affected templates, revoked compromised credentials, and reviewed its AI governance policies to prevent future internal code injection.]]></description>
+      <pubDate>Fri, 01 Jan 2027 11:20:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Anthropic Exposes Claude Chat Titles to Sift Over 2.5 Years</title>
+      <link>https://secubuzz.com/news/anthropic-exposes-claude-chat-titles-to-sift-over-50890299</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-exposes-claude-chat-titles-to-sift-over-50890299</guid>
+      <description><![CDATA[Anthropic disclosed that its Claude Desktop app inadvertently transmitted private chat, project, and artifact titles to fraud-prevention partner Sift from June 2024 to December 2026. The data-exfiltration exposed user intent metadata, revealing content and usage patterns, and highlighted gaps in Anthropic’s data-handling controls. Anthropic revoked the data sharing, issued a notice, and is patching its privacy controls to prevent recurrence.]]></description>
       <pubDate>Fri, 01 Jan 2027 10:32:44 GMT</pubDate>
       <source url="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</source>
-      <category>Vulnerability</category>
+      <category>Breach</category>
     </item>
     <item>
       <title>ProjectDiscovery Exposes CI/CD Secrets via Public GitHub Leak</title>
@@ -420,42 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 08:21:22 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9943-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9942-1: SoX vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9942-1-sox-vulnerabilities-9c1207cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9942-1-sox-vulnerabilities-9c1207cc</guid>
-      <description><![CDATA[If a user or automated system were tricked into processing a specially crafted WAV file, an attacker could possibly use this issue to cause a denial of service or possibly execute arbitrary code. (CVE-2026-111157) It was discovered that SoX did not properly manage memory when decoding certain VOC files.]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:02:24 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9942-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions</title>
-      <link>https://secubuzz.com/news/new-tarantula-stealer-malware-targets-30-browsers-58f04350</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-tarantula-stealer-malware-targets-30-browsers-58f04350</guid>
-      <description><![CDATA[Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites.]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:57:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-tarantula-stealer-malware/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu libtirpc Exposes Two DoS Flaws</title>
-      <link>https://secubuzz.com/news/ubuntu-libtirpc-exposes-two-dos-flaws-4295fd9f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libtirpc-exposes-two-dos-flaws-4295fd9f</guid>
-      <description><![CDATA[Ubuntu’s libtirpc library has two denial-of-service flaws that let attackers exhaust client resources via malformed portmapper responses or oversized RPC requests. CVE-2026-85977 lets a remote portmapper server trigger a DoS; CVE-2026-85231 requires an authenticated user to send oversized packets, both exploiting improper limits and memory allocation. Ubuntu has issued patches; administrators should apply the latest libtirpc update to avoid disruption.]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:47:28 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9941-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Top AI-Driven DevOps Tools for 2027</title>
-      <link>https://secubuzz.com/news/top-ai-driven-devops-tools-for-2027-39a728bd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-ai-driven-devops-tools-for-2027-39a728bd</guid>
-      <description><![CDATA[The article ranks ten AI-driven DevOps tools set to lead the market in 2027, emphasizing their automation of build, test, and deployment pipelines. It highlights that human judgment remains the weakest link, raising risk when thousands of changes occur daily in production. Teams should enforce monitoring, automated rollback, and code review to mitigate human error as AI tools mature.]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:21:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-ai-devops-tools/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
