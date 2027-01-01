@@ -22,7 +22,7 @@ const wasPreviouslyCollapsed = (): boolean => {
 
 export function RssToast() {
   const [hasCollapsedOnce, setHasCollapsedOnce] = useState(wasPreviouslyCollapsed);
-  const [isExpanded, setIsExpanded] = useState(!hasCollapsedOnce);
+  const [isExpanded, setIsExpanded] = useState(false);
   const [feed, setFeed] = useState<FeedKey>('digest');
   const [tab, setTab] = useState<'slack' | 'teams'>('slack');
   const [copied, setCopied] = useState(false);
