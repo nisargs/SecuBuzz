@@ -1216,10 +1216,10 @@ export const news: NewsBrief[] = [
   },
   {
     "slug": "zoho-breach-two-employee-accounts-compromised-cust-b8e3586d",
-    "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen",
-    "summary": "Zoho experienced a breach when attackers compromised two employee accounts via social engineering, gaining access to the company's internal customer records system. The attackers leveraged stolen credentials to read and download non-financial customer data, potentially exposing sensitive information without triggering alerts. Zoho notified affected customers, reset compromised credentials, enforced multi-factor authentication, applied security patches, and is investigating the incident.",
+    "title": "Zoho Breach: Two Employee Accounts Compromised, Customer Data Stolen via Social Engineering",
+    "summary": "Zoho suffered a breach when attackers used social engineering to compromise two employee accounts, gaining access to internal customer records. The attackers extracted non-financial customer data, including contact details, invoices, and support tickets, without triggering alerts or exploiting a software flaw. Zoho responded by resetting credentials, enforcing multi-factor authentication, notifying affected customers, and applying security patches to prevent future incidents.",
     "category": "Breach",
-    "severity": "HIGH",
+    "severity": "MEDIUM",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
     "publishedAt": "2026-12-31T01:18:44.000Z",
@@ -1236,6 +1236,10 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/zoho-security-incident-customer-records-social-engineering/"
       }
     ],
     "aliases": [
