@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "zerotier-rebuilds-controllers-requires-network-rec-a6496a55",
+    "title": "ZeroTier Rebuilds Controllers, Requires Network Recreation",
+    "summary": "ZeroTier rebuilt hosted controllers with new keys after a December 21 incident, instructing migration of devices to networks created after December 24. The incident exposed unauthorized access to controller configurations, enabling attackers to intercept or alter traffic when devices stayed on compromised networks. ZeroTier recommends applying the latest firmware and recreating affected networks to secure key management and mitigate risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
+    "publishedAt": "2027-01-01T21:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zerotier-rebuilds-controllers-requires-network-rec",
+      "article-a6496a55",
+      "a6496a55",
+      "zerotier-rebuilds-controllers-requires-network-rec-410fe8",
+      "zerotier-rebuilds-controllers-requires-network-recreation"
+    ]
+  },
+  {
     "slug": "sonicwall-sma1000-flaw-exploited-state-declares-em-42a80ec9",
     "title": "SonicWall SMA1000 Flaw Exploited, State Declares Emergency",
     "summary": "Attackers exploited a critical flaw in SonicWall SMA1000 firewalls, enabling remote code execution via malformed configuration packets. The high-severity vulnerability allowed unauthenticated attackers to gain full administrative control, potentially compromising network traffic. SonicWall issued an out-of-band patch on January 2; security teams should apply it immediately, monitor logs for anomalies, while INTERPOL seized $142M and Wyoming declared a cyber emergency.",
@@ -2319,22 +2338,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "apache-breach-via-public-demo-exposes-backups-cred-a4e2f9ad",
-    "title": "Apache Breach via Public Demo Exposes Backups, Credentials",
-    "summary": "Apache discovered unauthorized access to internal infrastructure via a publicly exposed Syncope demo, reaching systems, backups, and credentials. The flaw was insufficient authentication on the demo, letting attackers download backup archives with plaintext credentials, enabling lateral movement. Apache issued a notice, recommends disabling the public demo, applying the latest Syncope patch, and reviewing affected backups for residual access.",
-    "category": "Breach",
-    "severity": "HIGH",
+    "slug": "apache-syncope-demo-exposes-internal-systems-backu-bf7e0f17",
+    "title": "Apache Syncope Demo Exposes Internal Systems, Backups, and Credentials",
+    "summary": "A public Apache Syncope demo exposed internal ASF systems, backups, and plaintext credentials to attackers. The flaw, CVE-2026-149407, allowed unauthenticated remote code execution via the ConnId CMD bundle, enabling full system compromise and data exfiltration. Apache recommends upgrading to Syncope 4.1.5 or 4.2.0, removing the ConnId CMD bundle, disabling the public demo, and reviewing backups for residual access.",
+    "category": "CVE",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/apache-software-foundation-breach/",
     "publishedAt": "2026-12-30T07:14:59.000Z",
-    "cves": [],
-    "additionalSources": [],
+    "cves": [
+      "CVE-2026-149407"
+    ],
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/apache-syncope-demo-breach-cve-2026-149407/"
+      }
+    ],
     "aliases": [
-      "apache-breach-via-public-demo-exposes-backups-cred",
-      "article-a4e2f9ad",
-      "a4e2f9ad",
-      "apache-breach-via-public-demo-exposes-backups-cred-297860",
-      "apache-breach-via-public-demo-exposes-backups-credentials"
+      "apache-syncope-demo-exposes-internal-systems-backu",
+      "article-bf7e0f17",
+      "bf7e0f17",
+      "apache-syncope-demo-exposes-internal-systems-backu-297860",
+      "apache-syncope-demo-exposes-internal-systems-backups-and-cre"
     ]
   },
   {
@@ -9925,24 +9951,6 @@ export const news: NewsBrief[] = [
       "64abe3e2",
       "trellix-hx-appliances-hit-by-zero-day-remote-code-1c96f1",
       "trellix-hx-appliances-hit-by-zero-day-remote-code-execution-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-nvidia-rhel-10-f40ff1db",
-    "title": "Red Hat Releases Kernel Update for NVIDIA RHEL 10",
-    "summary": "Red Hat released a kernel update for NVIDIA on RHEL 10, fixing a critical kernel flaw. The advisory cites several CVEs with CVSS scores, but no active exploitation has been reported, and the patch is rated Important. Teams should apply the kernel patch promptly to mitigate the vulnerability and preserve system stability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122069",
-    "publishedAt": "2026-12-23T07:59:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-nvidia-rhel-10",
-      "article-f40ff1db",
-      "f40ff1db",
-      "red-hat-releases-kernel-update-for-nvidia-rhel-10-2efd86"
     ]
   }
 ];

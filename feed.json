@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
+    "sourceUrl": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
+    "title": "ZeroTier Rebuilds Controllers, Requires Network Recreation",
+    "headline": "ZeroTier Rebuilds Controllers, Requires Network Recreation",
+    "summary": "ZeroTier rebuilt hosted controllers with new keys after a December 21 incident, instructing migration of devices to networks created after December 24. The incident exposed unauthorized access to controller configurations, enabling attackers to intercept or alter traffic when devices stayed on compromised networks. ZeroTier recommends applying the latest firmware and recreating affected networks to secure key management and mitigate risk.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "WakeWill",
+    "publishedAt": "2027-01-01T21:20:00.000Z",
+    "ingestedAt": "2027-01-01T23:43:04.680Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
     "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
     "title": "SonicWall SMA1000 Flaw Exploited, State Declares Emergency",
@@ -1989,18 +2005,26 @@
   {
     "id": "https://cybersecuritynews.com/apache-software-foundation-breach/",
     "sourceUrl": "https://cybersecuritynews.com/apache-software-foundation-breach/",
-    "title": "Apache Breach via Public Demo Exposes Backups, Credentials",
-    "headline": "Apache Breach via Public Demo Exposes Backups, Credentials",
-    "summary": "Apache discovered unauthorized access to internal infrastructure via a publicly exposed Syncope demo, reaching systems, backups, and credentials. The flaw was insufficient authentication on the demo, letting attackers download backup archives with plaintext credentials, enabling lateral movement. Apache issued a notice, recommends disabling the public demo, applying the latest Syncope patch, and reviewing affected backups for residual access.",
-    "category": "BREACH",
-    "severity": "HIGH",
+    "title": "Apache Syncope Demo Exposes Internal Systems, Backups, and Credentials",
+    "headline": "Apache Syncope Demo Exposes Internal Systems, Backups, and Credentials",
+    "summary": "A public Apache Syncope demo exposed internal ASF systems, backups, and plaintext credentials to attackers. The flaw, CVE-2026-149407, allowed unauthenticated remote code execution via the ConnId CMD bundle, enabling full system compromise and data exfiltration. Apache recommends upgrading to Syncope 4.1.5 or 4.2.0, removing the ConnId CMD bundle, disabling the public demo, and reviewing backups for residual access.",
+    "category": "CVE",
+    "severity": "CRITICAL",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-30T07:14:59.000Z",
     "ingestedAt": "2026-12-30T09:29:04.297Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/apache-syncope-demo-breach-cve-2026-149407/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-149407"
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/artex-ai-hacking-tool/",
@@ -8459,21 +8483,5 @@
         "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
       }
     ]
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:122069",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:122069",
-    "title": "Red Hat Releases Kernel Update for NVIDIA RHEL 10",
-    "headline": "Red Hat Releases Kernel Update for NVIDIA RHEL 10",
-    "summary": "Red Hat released a kernel update for NVIDIA on RHEL 10, fixing a critical kernel flaw. The advisory cites several CVEs with CVSS scores, but no active exploitation has been reported, and the patch is rated Important. Teams should apply the kernel patch promptly to mitigate the vulnerability and preserve system stability.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-23T07:59:59.000Z",
-    "ingestedAt": "2026-12-23T08:43:15.914Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:122069",
-    "additionalSources": []
   }
 ]
