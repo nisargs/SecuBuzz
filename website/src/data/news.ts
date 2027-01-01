@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204",
+    "title": "Google's Unreleased AI Finds Unfixed Linux Kernel Deadlock",
+    "summary": "Google's unreleased Gemini 4 Neon 2 AI identified an unfixed deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The flaw surfaced in a commit deliberately selected as a control because it had no known follow-up fix, and the team validated the finding per its Sashiko design document.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gemini-4-neon-2/",
+    "publishedAt": "2027-01-01T05:51:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-s-unreleased-ai-finds-unfixed-linux-kernel",
+      "article-812c1204",
+      "812c1204",
+      "google-s-unreleased-ai-finds-unfixed-linux-kernel-57727e",
+      "google-s-unreleased-ai-finds-unfixed-linux-kernel-deadlock"
+    ]
+  },
+  {
+    "slug": "foxit-breach-exposes-customer-entra-id-credentials-652a382a",
+    "title": "Foxit Breach Exposes Customer Entra ID Credentials",
+    "summary": "Hackers breached Foxit's Admin Console and used stolen credentials to sign in to customer Microsoft Entra ID applications. In a December 31 incident notice, Foxit confirmed attackers accessed client secrets used for directory synchronization and SAML single sign-on credentials, enabling unauthorized Entra application sign-ins.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+    "publishedAt": "2027-01-01T05:26:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "foxit-breach-exposes-customer-entra-id-credentials",
+      "article-652a382a",
+      "652a382a",
+      "foxit-breach-exposes-customer-entra-id-credentials-44a7c8"
+    ]
+  },
+  {
     "slug": "ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-91f84794",
     "title": "iOS 27 Safari Flaw Targeted by d0wnp0ur Kit",
     "summary": "Hackers used the d0wnp0ur exploit kit on live sites to target an iOS 27 Safari flaw that can steal iPhone login cookies. The flaw, triggered by malicious JavaScript, requires user interaction and has not yet been confirmed as exploited. Apple has not yet patched; teams should block exploit kit domains and monitor Safari traffic for anomalous cookie requests.",
@@ -1705,7 +1742,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "cisa-adds-halopsa-cve-2026-160777-to-known-exploit-532e3a19",
     "title": "CISA Adds HaloPSA CVE-2026-160777 to Known Exploited Vulnerabilities Catalog",
-    "summary": "CISA has added HaloPSA CVE-2026-160777, an authentication bypass vulnerability, to its Known Exploited Vulnerabilities catalog after confirming active exploitation against HaloPSA users. The flaw allows attackers to execute arbitrary commands via unvalidated input, enabling remote code execution without authentication. Affected customers should apply the latest patch releases and monitor HaloPSA’s service status page for updates.",
+    "summary": "CISA has added the HaloPSA platform vulnerability CVE-2026-160777 to its Known Exploited Vulnerabilities catalog, highlighting ongoing exploitation against HaloPSA users. The flaw permits unauthenticated attackers to execute arbitrary commands via unvalidated input, enabling remote code execution. Affected customers should apply the latest patch releases immediately and monitor HaloPSA’s service status page for updates.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -1718,6 +1755,10 @@ export const news: NewsBrief[] = [
       {
         "source": "CISA",
         "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
       }
     ],
     "aliases": [
@@ -9874,43 +9915,6 @@ export const news: NewsBrief[] = [
       "article-d54e5210",
       "d54e5210",
       "handling-confidential-data-pasted-into-chatbots-aa111e"
-    ]
-  },
-  {
-    "slug": "trellix-hx-flaws-linked-to-zero-day-exploits-d5f832c3",
-    "title": "Trellix HX Flaws Linked to Zero-Day Exploits",
-    "summary": "Three Trellix HX appliance vulnerabilities were patched, but the extent of exploitation remains uncertain. The flaws, classified as critical, were linked to zero-day attacks, indicating potential remote code execution or privilege escalation, though no confirmed in-the-wild exploitation was reported. Trellix released patches for all affected HX appliances; security teams should verify installation and monitor for anomalous activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "publishedAt": "2026-12-23T06:47:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trellix-hx-flaws-linked-to-zero-day-exploits",
-      "article-d5f832c3",
-      "d5f832c3",
-      "trellix-hx-flaws-linked-to-zero-day-exploits-6f1a2b"
-    ]
-  },
-  {
-    "slug": "ghosts-open-source-user-simulation-for-cyber-range-cfd154b0",
-    "title": "GHOSTS: Open-Source User Simulation for Cyber Ranges",
-    "summary": "Carnegie Mellon’s Software Engineering Institute released GHOSTS, a free, open-source framework that populates a cyber range with simulated users. The fake users perform typical office tasks, browse the web, and connect to remote machines, creating realistic human activity for training. Security teams can use GHOSTS to enhance cyber range realism, test detection, and study attacker-defender interactions without real staff.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-    "publishedAt": "2026-12-23T06:30:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghosts-open-source-user-simulation-for-cyber-range",
-      "article-cfd154b0",
-      "cfd154b0",
-      "ghosts-open-source-user-simulation-for-cyber-range-72705e",
-      "ghosts-open-source-user-simulation-for-cyber-ranges"
     ]
   }
 ];

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:42:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:44:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google&apos;s Unreleased AI Finds Unfixed Linux Kernel Deadlock</title>
+      <link>https://secubuzz.com/news/google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-s-unreleased-ai-finds-unfixed-linux-kernel-812c1204</guid>
+      <description><![CDATA[Google's unreleased Gemini 4 Neon 2 AI identified an unfixed deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The flaw surfaced in a commit deliberately selected as a control because it had no known follow-up fix, and the team validated the finding per its Sashiko design document.]]></description>
+      <pubDate>Fri, 01 Jan 2027 05:51:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gemini-4-neon-2/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Foxit Breach Exposes Customer Entra ID Credentials</title>
+      <link>https://secubuzz.com/news/foxit-breach-exposes-customer-entra-id-credentials-652a382a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/foxit-breach-exposes-customer-entra-id-credentials-652a382a</guid>
+      <description><![CDATA[Hackers breached Foxit's Admin Console and used stolen credentials to sign in to customer Microsoft Entra ID applications. In a December 31 incident notice, Foxit confirmed attackers accessed client secrets used for directory synchronization and SAML single sign-on credentials, enabling unauthorized Entra application sign-ins.]]></description>
+      <pubDate>Fri, 01 Jan 2027 05:26:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>iOS 27 Safari Flaw Targeted by d0wnp0ur Kit</title>
       <link>https://secubuzz.com/news/ios-27-safari-flaw-targeted-by-d0wnp0ur-kit-91f84794</link>
@@ -437,24 +455,6 @@
       <description><![CDATA[Manifold Security released Chicane, an open-source reverse proxy that deceives AI-driven attack agents. It supplies fake credentials, decoy APIs, and false 200 OK responses while returning 403 errors, forcing attackers to change headers or tools and redirect to other endpoints. Deploying Chicane adds a low-cost deception layer that enables continuous monitoring of AI attack patterns without exposing production systems.]]></description>
       <pubDate>Thu, 31 Dec 2026 06:00:49 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Attackers Exploit Identity Security Blind Spots</title>
-      <link>https://secubuzz.com/news/attackers-exploit-identity-security-blind-spots-7735dde1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/attackers-exploit-identity-security-blind-spots-7735dde1</guid>
-      <description><![CDATA[Fraudulent job candidates, over-privileged AI agents, and long-unnoticed stolen credentials expose identity-security blind spots in corporate systems. These gaps let attackers bypass authentication, elevate privileges, and persist undetected for months, raising data exfiltration risk. Teams must enforce least-privilege, continuous identity monitoring, and AI-aware access controls to detect and remediate anomalies.]]></description>
-      <pubDate>Thu, 31 Dec 2026 05:30:46 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Rogue AI Lacks Incident Response Plans</title>
-      <link>https://secubuzz.com/news/rogue-ai-lacks-incident-response-plans-f1d2ce09</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rogue-ai-lacks-incident-response-plans-f1d2ce09</guid>
-      <description><![CDATA[A survey of 2,450 IT leaders shows most can detect rogue AI, yet only 38% have formal incident-response plans. Without structured procedures, organizations risk extended AI misbehavior, leading to data loss, compliance breaches, and reputational harm. Teams should create AI-incident playbooks, integrate monitoring alerts, and run tabletop drills to enable swift containment.]]></description>
-      <pubDate>Thu, 31 Dec 2026 05:00:21 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>
