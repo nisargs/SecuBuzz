@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "sourceUrl": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "title": "FBI Breach, OpenSSH Fixes, AI Ransomware Highlight Week",
+    "headline": "FBI Breach, OpenSSH Fixes, AI Ransomware Highlight Week",
+    "summary": "FBI data breach exposed agency data; OpenSSH updates fixed remote code execution flaws, and AI-driven ransomware exploited automated techniques. The fixes stopped attackers from executing code via crafted SSH packets, and ransomware used machine-learning to target hosts and encrypt files. Vendors released patches for OpenSSH 9.0 and 9.1; teams should apply them immediately, enforce strict authentication, and monitor for encryption.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2027-01-01T02:03:26.000Z",
+    "ingestedAt": "2027-01-01T02:43:08.410Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
     "title": "Virginia Declares Emergency Over AI-Driven Cyberattacks",
@@ -8431,22 +8447,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-    "title": "AI Agent Misbehavior Blame Shared Between Vendors and Staff",
-    "headline": "AI Agent Misbehavior Blame Shared Between Vendors and Staff",
-    "summary": "More than half of organizations using AI agents reported confirmed or suspected security incidents involving those agents in the past year. A Gravitee survey of 900 UK and US leaders found only about a quarter formally assigned responsibility to one individual. These results show blame is shared between vendors and staff, underscoring the need for governance and incident response protocols.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-23T05:30:12.000Z",
-    "ingestedAt": "2026-12-23T05:43:35.668Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
     "additionalSources": []
   }
 ]

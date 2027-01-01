@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fbi-breach-openssh-fixes-ai-ransomware-highlight-w-8d74e1a5",
+    "title": "FBI Breach, OpenSSH Fixes, AI Ransomware Highlight Week",
+    "summary": "FBI data breach exposed agency data; OpenSSH updates fixed remote code execution flaws, and AI-driven ransomware exploited automated techniques. The fixes stopped attackers from executing code via crafted SSH packets, and ransomware used machine-learning to target hosts and encrypt files. Vendors released patches for OpenSSH 9.0 and 9.1; teams should apply them immediately, enforce strict authentication, and monitor for encryption.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "publishedAt": "2027-01-01T02:03:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-breach-openssh-fixes-ai-ransomware-highlight-w",
+      "article-8d74e1a5",
+      "8d74e1a5",
+      "fbi-breach-openssh-fixes-ai-ransomware-highlight-w-7a6f26",
+      "fbi-breach-openssh-fixes-ai-ransomware-highlight-week"
+    ]
+  },
+  {
     "slug": "virginia-declares-emergency-over-ai-driven-cyberat-a6ebc2fd",
     "title": "Virginia Declares Emergency Over AI-Driven Cyberattacks",
     "summary": "Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating AI-driven cyberattacks targeting state agencies. The attacks, reportedly leveraging automated threat tools, have intensified over recent weeks, prompting heightened security measures across multiple departments. State officials urge agencies to reinforce defenses, conduct rapid incident response drills, and coordinate with federal partners to mitigate ongoing risks.",
@@ -9891,25 +9910,6 @@ export const news: NewsBrief[] = [
       "article-eea5493a",
       "eea5493a",
       "90-day-plan-to-secure-enterprise-ai-systems-43e23d"
-    ]
-  },
-  {
-    "slug": "ai-agent-misbehavior-blame-shared-between-vendors-25163b24",
-    "title": "AI Agent Misbehavior Blame Shared Between Vendors and Staff",
-    "summary": "More than half of organizations using AI agents reported confirmed or suspected security incidents involving those agents in the past year. A Gravitee survey of 900 UK and US leaders found only about a quarter formally assigned responsibility to one individual. These results show blame is shared between vendors and staff, underscoring the need for governance and incident response protocols.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-    "publishedAt": "2026-12-23T05:30:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-misbehavior-blame-shared-between-vendors",
-      "article-25163b24",
-      "25163b24",
-      "ai-agent-misbehavior-blame-shared-between-vendors-1ab05b",
-      "ai-agent-misbehavior-blame-shared-between-vendors-and-staff"
     ]
   }
 ];
