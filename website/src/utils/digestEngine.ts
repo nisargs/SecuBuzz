@@ -134,8 +134,13 @@ function formatRangeLabel(start: Date, end: Date, weekNumber: number, year: numb
   const eMonth = MONTH_NAMES[end.getUTCMonth()];
   const eDay = end.getUTCDate();
 
+  const sYear = start.getUTCFullYear();
+  const eYear = end.getUTCFullYear();
+
   let dateSpan = '';
-  if (sMonth === eMonth) {
+  if (sYear !== eYear) {
+    dateSpan = `${sMonth} ${sDay}, ${sYear} – ${eMonth} ${eDay}, ${eYear}`;
+  } else if (sMonth === eMonth) {
     dateSpan = `${sMonth} ${sDay} – ${eDay}, ${year}`;
   } else {
     dateSpan = `${sMonth} ${sDay} – ${eMonth} ${eDay}, ${year}`;
@@ -638,7 +643,7 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
 
   const lines: string[] = [
     `# SecuBuzz Threat Intelligence Digest · ${period.label}`,
-    `Covering cybersecurity intelligence from ${period.shortLabel.replace(/.*\((.*)\)/, '$1')}, ${period.year}`,
+    `Covering cybersecurity intelligence from ${period.label.replace(/^Week \d+ · /, '')}`,
     `Live Digest: https://secubuzz.com/digest`,
     '',
     narrative.introParagraph,

@@ -63,7 +63,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
             {period.label}
           </h2>
           <p className="mt-1 text-xs text-subtle font-mono">
-            Covering cybersecurity intelligence from {period.shortLabel.replace(/.*\((.*)\)/, '$1')}, {period.year}
+            Covering cybersecurity intelligence from {period.label.replace(/^Week \d+ · /, '')}
           </p>
         </div>
 
