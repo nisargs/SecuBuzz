@@ -77,8 +77,8 @@ function isValidExpoPushToken(token: unknown): boolean {
 function isAuthorized(request: Request, env: Env): boolean {
   const allowed = [env.PUSH_ADMIN_SECRET, env.ADMIN_KEY].filter(Boolean) as string[];
   if (allowed.length === 0) {
-    // If no secret configured in worker env, allow internal operations during development
-    return true;
+    // Fail closed if no admin secrets are configured
+    return false;
   }
   const authHeader = request.headers.get('Authorization') || '';
   const customKey = request.headers.get('x-admin-key') || '';
@@ -89,6 +89,28 @@ function isAuthorized(request: Request, env: Env): boolean {
   if (allowed.some(s => s === queryKey)) return true;
   if (allowed.some(s => authHeader === `Bearer ${s}`)) return true;
   return false;
+}
+
+const postRateMap = new Map<string, { count: number; resetAt: number }>();
+const POST_RATE_LIMIT = 60;
+const POST_RATE_WINDOW_MS = 60_000;
+
+function isPostRateLimited(request: Request): boolean {
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  const now = Date.now();
+  if (postRateMap.size > 5000) {
+    for (const [k, v] of postRateMap) {
+      if (v.resetAt <= now) postRateMap.delete(k);
+    }
+    if (postRateMap.size > 5000) postRateMap.clear();
+  }
+  const entry = postRateMap.get(ip);
+  if (!entry || entry.resetAt <= now) {
+    postRateMap.set(ip, { count: 1, resetAt: now + POST_RATE_WINDOW_MS });
+    return false;
+  }
+  entry.count += 1;
+  return entry.count > POST_RATE_LIMIT;
 }
 
 function getVisitorInfo(request: Request): { visitorId: string; isRepeat: number; isNewCookie: boolean } {
@@ -1255,6 +1277,13 @@ export default {
         if (!isAllowedOrigin && !isAuthorized(request, env)) {
           return errorResponse('Cross-origin POST rejected', 403);
         }
+      }
+      // Rate limit unauthenticated public POSTs (60 req/min per IP) to protect D1 write quota
+      if (!isAuthorized(request, env) && isPostRateLimited(request)) {
+        return new Response(JSON.stringify({ error: 'Too many requests' }), {
+          status: 429,
+          headers: { ...CORS_HEADERS, 'Content-Type': 'application/json', 'Retry-After': '60' },
+        });
       }
     }
 
