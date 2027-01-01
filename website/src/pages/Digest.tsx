@@ -121,7 +121,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
         {cveItems.length >= 2 ? (
           <>
             <p className="text-[15px] leading-relaxed text-muted mb-4">
-              It was an active week on the federal zero-day front, with CISA adding {cisaKevs.length} actively exploited flaws to the Known Exploited Vulnerabilities catalog. The most urgent threats centered on unauthenticated remote code execution and perimeter bypasses, notably{' '}
+              It was an active week for CISA KEV, with CISA adding {cisaKevs.length} actively exploited flaws to the Known Exploited Vulnerabilities catalog. Notable additions include{' '}
               <Link
                 to={`/advisories/${cveItems[0].slug}`}
                 className="font-mono font-bold text-accent hover:underline"
@@ -161,7 +161,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
                 to address {/^(?:a|an|the)\b/i.test(cveItems[2].vulnType) || /s$/i.test(cveItems[2].vulnType) ? cveItems[2].vulnType : `${/^[aeiou]/i.test(cveItems[2].vulnType) ? 'an' : 'a'} ${cveItems[2].vulnType}`}.
                 {cveItems.length > 3 && (
                   <>
-                    {' '}Other newly listed targets under active surveillance include{' '}
+                    {' '}Other newly listed KEV targets include{' '}
                     {cveItems.slice(3).map((item, idx, arr) => (
                       <React.Fragment key={item.cve}>
                         <Link
@@ -186,7 +186,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
                 <strong className="text-ink font-semibold">
                   {(() => {
                     const count = narrative.remainingKevGroups.reduce((sum, g) => sum + g.items.length, 0);
-                    return `${count} additional zero-day flaw${count === 1 ? '' : 's'}`;
+                    return `${count} additional actively exploited flaw${count === 1 ? '' : 's'}`;
                   })()}
                 </strong>{' '}
                 added to the KEV catalog this week across{' '}
@@ -213,7 +213,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
           </>
         ) : cveItems.length === 1 ? (
           <p className="text-[15px] leading-relaxed text-muted mb-4">
-            On the federal zero-day front, CISA added{' '}
+            In CISA KEV this week, CISA added{' '}
             <Link
               to={`/advisories/${cveItems[0].slug}`}
               className="font-mono font-bold text-accent hover:underline"
@@ -224,7 +224,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
           </p>
         ) : (
           <p className="text-[15px] leading-relaxed text-muted mb-4">
-            On the federal zero-day front, CISA did not add any new vulnerabilities to the Known Exploited Vulnerabilities catalog during this 7-day window. Continue monitoring your software stack and applying scheduled vendor security updates.
+            CISA did not add any new vulnerabilities to the Known Exploited Vulnerabilities catalog during this 7-day window. Continue monitoring your software stack and applying scheduled vendor security updates.
           </p>
         )}
       </div>
@@ -384,7 +384,7 @@ export function Digest() {
     <>
       <Seo
         title="Weekly Digest · Executive Cybersecurity Summaries"
-        description="Executive weekly threat intelligence summaries covering critical zero-day CVEs, CISA KEV deadlines, and major data breach dispatches from SecuBuzz."
+        description="Executive weekly threat intelligence summaries covering actively exploited CVEs (CISA KEV), patch deadlines, and major data breach dispatches from SecuBuzz."
         canonicalPath="/digest"
         type="website"
       />
@@ -396,7 +396,7 @@ export function Digest() {
             Weekly Digest
           </h1>
           <p className="mt-2.5 text-base text-muted max-w-2xl leading-relaxed">
-            Executive weekly threat intelligence summaries covering critical zero-day CVEs, CISA KEV deadlines, and major data breach dispatches.
+            Executive weekly threat intelligence summaries covering actively exploited CVEs (CISA KEV), patch deadlines, and major data breach dispatches.
           </p>
         </header>
 
