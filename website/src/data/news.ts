@@ -11,6 +11,26 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca",
+    "title": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
+    "summary": "Exploit chain d0wnp0ur targets iOS 27 users by injecting malicious code into hacked sites that load in Apple’s Safari, enabling infection without user interaction. It exploits CVE-2026-132519 in iOS 27’s web engine and builds on sl0pra1n to achieve code execution. Apple has not yet issued a patch; monitor updates, disable Safari or use content blockers to mitigate.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "publishedAt": "2027-01-02T01:52:58.000Z",
+    "cves": [
+      "CVE-2026-132519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "d0wnp0ur-exploit-kit-targets-ios-27-via-safari",
+      "article-9bdcc6ca",
+      "9bdcc6ca",
+      "d0wnp0ur-exploit-kit-targets-ios-27-via-safari-64a73a"
+    ]
+  },
+  {
     "slug": "zerotier-rebuilds-controllers-requires-network-rec-a6496a55",
     "title": "ZeroTier Rebuilds Controllers, Requires Network Recreation",
     "summary": "ZeroTier rebuilt hosted controllers with new keys after a December 21 incident, instructing migration of devices to networks created after December 24. The incident exposed unauthorized access to controller configurations, enabling attackers to intercept or alter traffic when devices stayed on compromised networks. ZeroTier recommends applying the latest firmware and recreating affected networks to secure key management and mitigate risk.",
@@ -9927,30 +9947,6 @@ export const news: NewsBrief[] = [
       "f93ab5a0",
       "ivanti-breach-enables-attackers-to-sign-into-micro-2f93de",
       "ivanti-breach-enables-attackers-to-sign-into-microsoft"
-    ]
-  },
-  {
-    "slug": "trellix-hx-appliances-hit-by-zero-day-remote-code-64abe3e2",
-    "title": "Trellix HX Appliances Hit by Zero-Day Remote Code Execution Exploit",
-    "summary": "Trellix HX security appliances were targeted by attackers exploiting a zero-day remote-code-execution flaw, allowing unauthenticated takeover of internet-facing devices. The vulnerability, rated CVSS 10.0, enabled full control over protected data and was actively leveraged by several customers before a patch. Trellix issued an emergency patch on December 5, 2026; security teams must apply it immediately and verify appliance integrity.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
-    "publishedAt": "2026-12-23T08:06:30.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-      }
-    ],
-    "aliases": [
-      "trellix-hx-appliances-hit-by-zero-day-remote-code",
-      "article-64abe3e2",
-      "64abe3e2",
-      "trellix-hx-appliances-hit-by-zero-day-remote-code-1c96f1",
-      "trellix-hx-appliances-hit-by-zero-day-remote-code-execution-"
     ]
   }
 ];

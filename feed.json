@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "title": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
+    "headline": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
+    "summary": "Exploit chain d0wnp0ur targets iOS 27 users by injecting malicious code into hacked sites that load in Apple’s Safari, enabling infection without user interaction. It exploits CVE-2026-132519 in iOS 27’s web engine and builds on sl0pra1n to achieve code execution. Apple has not yet issued a patch; monitor updates, disable Safari or use content blockers to mitigate.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2027-01-02T01:52:58.000Z",
+    "ingestedAt": "2027-01-02T02:43:04.925Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
     "sourceUrl": "https://wakewill.blog/zerotier-incident-recreate-hosted-networks/",
     "title": "ZeroTier Rebuilds Controllers, Requires Network Recreation",
@@ -8462,26 +8478,5 @@
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
-    "sourceUrl": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
-    "title": "Trellix HX Appliances Hit by Zero-Day Remote Code Execution Exploit",
-    "headline": "Trellix HX Appliances Hit by Zero-Day Remote Code Execution Exploit",
-    "summary": "Trellix HX security appliances were targeted by attackers exploiting a zero-day remote-code-execution flaw, allowing unauthenticated takeover of internet-facing devices. The vulnerability, rated CVSS 10.0, enabled full control over protected data and was actively leveraged by several customers before a patch. Trellix issued an emergency patch on December 5, 2026; security teams must apply it immediately and verify appliance integrity.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T08:06:30.000Z",
-    "ingestedAt": "2026-12-23T08:43:15.914Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-      }
-    ]
   }
 ]
