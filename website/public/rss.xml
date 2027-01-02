@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:43:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:43:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Michelin Isolates IT After Cyber Incident</title>
+      <link>https://secubuzz.com/news/michelin-isolates-it-after-cyber-incident-3d3650eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/michelin-isolates-it-after-cyber-incident-3d3650eb</guid>
+      <description><![CDATA[Michelin reported a cybersecurity incident affecting part of its IT systems, prompting isolation of affected components. The breach involved unauthorized internal network access, though no specific vulnerability exploitation was disclosed, risking service disruption across manufacturing and supply chain operations. Michelin’s response included system isolation, forensic investigation, and stakeholder notification, with plans to restore services after security controls are verified.]]></description>
+      <pubDate>Sat, 02 Jan 2027 03:29:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/michelin-cybersecurity-incident/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>d0wnp0ur Exploit Kit Targets iOS 27 via Safari</title>
       <link>https://secubuzz.com/news/d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 09:50:20 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data">Malwarebytes Labs</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic Blocks Breach Attempts Tied to Google Gemini Code Theft</title>
-      <link>https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-blocks-breach-attempts-tied-to-google-ge-5e8839c0</guid>
-      <description><![CDATA[Anthropic detected and blocked unsuccessful breach attempts linked to the recent Google Gemini source code theft incident. Attackers targeted Anthropic's systems concurrently with Google's breach but failed to compromise any data or infrastructure. Anthropic is now reviewing its security posture and closely coordinating shared threat intelligence with Google to prevent future intrusions.]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:51:31 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

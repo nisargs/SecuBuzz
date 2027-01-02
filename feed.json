@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+    "sourceUrl": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+    "title": "Michelin Isolates IT After Cyber Incident",
+    "headline": "Michelin Isolates IT After Cyber Incident",
+    "summary": "Michelin reported a cybersecurity incident affecting part of its IT systems, prompting isolation of affected components. The breach involved unauthorized internal network access, though no specific vulnerability exploitation was disclosed, risking service disruption across manufacturing and supply chain operations. Michelin’s response included system isolation, forensic investigation, and stakeholder notification, with plans to restore services after security controls are verified.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2027-01-02T03:29:43.000Z",
+    "ingestedAt": "2027-01-02T05:43:02.296Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "title": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
@@ -8461,22 +8477,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-    "title": "Ivanti Breach Enables Attackers to Sign Into Microsoft",
-    "headline": "Ivanti Breach Enables Attackers to Sign Into Microsoft",
-    "summary": "After the Ivanti breach, attackers used stolen credentials to create application secrets and sign into customers' Microsoft tenants. The compromised secrets enabled persistent Microsoft access, showing that credential replacement alone does not eliminate threat; attackers leveraged stolen Ivanti credentials to bypass authentication. Microsoft recommends revoking compromised secrets and monitoring sign-in logs; Ivanti advises enforcing multi-factor authentication.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-23T08:06:55.000Z",
-    "ingestedAt": "2026-12-23T09:43:21.121Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
     "additionalSources": []
   }
 ]

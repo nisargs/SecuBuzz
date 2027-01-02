@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "michelin-isolates-it-after-cyber-incident-3d3650eb",
+    "title": "Michelin Isolates IT After Cyber Incident",
+    "summary": "Michelin reported a cybersecurity incident affecting part of its IT systems, prompting isolation of affected components. The breach involved unauthorized internal network access, though no specific vulnerability exploitation was disclosed, risking service disruption across manufacturing and supply chain operations. Michelin’s response included system isolation, forensic investigation, and stakeholder notification, with plans to restore services after security controls are verified.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+    "publishedAt": "2027-01-02T03:29:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "michelin-isolates-it-after-cyber-incident",
+      "article-3d3650eb",
+      "3d3650eb",
+      "michelin-isolates-it-after-cyber-incident-297538"
+    ]
+  },
+  {
     "slug": "d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca",
     "title": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
     "summary": "Exploit chain d0wnp0ur targets iOS 27 users by injecting malicious code into hacked sites that load in Apple’s Safari, enabling infection without user interaction. It exploits CVE-2026-132519 in iOS 27’s web engine and builds on sl0pra1n to achieve code execution. Apple has not yet issued a patch; monitor updates, disable Safari or use content blockers to mitigate.",
@@ -9928,25 +9946,6 @@ export const news: NewsBrief[] = [
       "c3508f55",
       "defending-against-agentic-attacks-without-stack-re-540353",
       "defending-against-agentic-attacks-without-stack-replacement"
-    ]
-  },
-  {
-    "slug": "ivanti-breach-enables-attackers-to-sign-into-micro-f93ab5a0",
-    "title": "Ivanti Breach Enables Attackers to Sign Into Microsoft",
-    "summary": "After the Ivanti breach, attackers used stolen credentials to create application secrets and sign into customers' Microsoft tenants. The compromised secrets enabled persistent Microsoft access, showing that credential replacement alone does not eliminate threat; attackers leveraged stolen Ivanti credentials to bypass authentication. Microsoft recommends revoking compromised secrets and monitoring sign-in logs; Ivanti advises enforcing multi-factor authentication.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-    "publishedAt": "2026-12-23T08:06:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-breach-enables-attackers-to-sign-into-micro",
-      "article-f93ab5a0",
-      "f93ab5a0",
-      "ivanti-breach-enables-attackers-to-sign-into-micro-2f93de",
-      "ivanti-breach-enables-attackers-to-sign-into-microsoft"
     ]
   }
 ];
