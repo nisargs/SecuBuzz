@@ -27,7 +27,7 @@ const CORS_HEADERS = {
 };
 
 // Single source of truth for the /support redirect destination (kept in one config spot)
-export const SUPPORT_TARGET_URL = 'https://buy.stripe.com/dRm4gB7cc5kY6JXbTicIE00';
+export const SUPPORT_TARGET_URL = 'https://buy.stripe.com/8x29AV8ggaFifgtf5ucIE01';
 
 // Single source of truth for founder / LinkedIn profile redirect destination with UTM attribution
 export const LINKEDIN_TARGET_URL =
