@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "2026-s-top-cybersecurity-stories-summarized-b69a1406",
+    "title": "2026's Top Cybersecurity Stories Summarized",
+    "summary": "2026 saw a shift toward autonomous AI-driven cyberattacks, widespread supply-chain breaches, and a surge in discovered vulnerabilities. The year’s 15 highlighted incidents illustrate how attackers leveraged machine learning for rapid exploitation, while vendors struggled to keep pace with patching. Security teams should prioritize AI-aware monitoring, supply-chain integrity checks, and accelerated vulnerability management to mitigate evolving threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "publishedAt": "2027-01-02T15:11:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-s-top-cybersecurity-stories-summarized",
+      "article-b69a1406",
+      "b69a1406",
+      "2026-s-top-cybersecurity-stories-summarized-79148f"
+    ]
+  },
+  {
     "slug": "alby-reports-bitcoin-theft-from-cloud-wallets-8250e036",
     "title": "Alby Reports Bitcoin Theft From Cloud Wallets",
     "summary": "Alby confirmed attackers drained Bitcoin from its cloud wallet service, affecting multiple customer accounts. The breach exploited weaknesses in Alby Hub’s self-custodial infrastructure, enabling unauthorized transfers to external addresses. Alby shut down affected wallets, advised self-hosted Hub operators to unlink accounts, and is investigating the incident, urging users to monitor balances.",
@@ -9937,25 +9955,6 @@ export const news: NewsBrief[] = [
       "65c72293",
       "ai-powered-artex-becomes-credential-theft-assembly-641152",
       "ai-powered-artex-becomes-credential-theft-assembly-line"
-    ]
-  },
-  {
-    "slug": "defendant-pleads-guilty-to-laundering-3-million-cr-6b2b4c7c",
-    "title": "Defendant Pleads Guilty to Laundering $3 Million Crypto",
-    "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge DeFi heist, one of the largest cryptocurrency thefts. The defendant admitted transferring the illicit funds through multiple exchanges and mixers to obscure their origin. Law enforcement has seized assets and is pursuing further restitution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-    "publishedAt": "2026-12-23T08:30:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "defendant-pleads-guilty-to-laundering-3-million-cr",
-      "article-6b2b4c7c",
-      "6b2b4c7c",
-      "defendant-pleads-guilty-to-laundering-3-million-cr-6a5af0",
-      "defendant-pleads-guilty-to-laundering-3-million-crypto"
     ]
   }
 ];

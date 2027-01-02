@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 14:43:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:27:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026&apos;s Top Cybersecurity Stories Summarized</title>
+      <link>https://secubuzz.com/news/2026-s-top-cybersecurity-stories-summarized-b69a1406</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-s-top-cybersecurity-stories-summarized-b69a1406</guid>
+      <description><![CDATA[2026 saw a shift toward autonomous AI-driven cyberattacks, widespread supply-chain breaches, and a surge in discovered vulnerabilities. The year’s 15 highlighted incidents illustrate how attackers leveraged machine learning for rapid exploitation, while vendors struggled to keep pace with patching. Security teams should prioritize AI-aware monitoring, supply-chain integrity checks, and accelerated vulnerability management to mitigate evolving threats.]]></description>
+      <pubDate>Sat, 02 Jan 2027 15:11:21 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Alby Reports Bitcoin Theft From Cloud Wallets</title>
       <link>https://secubuzz.com/news/alby-reports-bitcoin-theft-from-cloud-wallets-8250e036</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
       <source url="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Hacktivists Target Water and Power Systems Ahead of 2027</title>
-      <link>https://secubuzz.com/news/hacktivists-target-water-and-power-systems-ahead-o-786315a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hacktivists-target-water-and-power-systems-ahead-o-786315a6</guid>
-      <description><![CDATA[State-linked hacktivists, including pro-Russian and Iranian-affiliated groups, have claimed intrusions into water utilities and power facilities in 2026. These actors publicized claims of industrial control system access, raising concerns about potential sabotage of critical infrastructure and physical equipment. Security teams should harden SCADA networks, implement strict access controls, and monitor for anomalous activity to mitigate the emerging threat.]]></description>
-      <pubDate>Thu, 31 Dec 2026 10:49:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/state-linked-hacktivists/">Cyber Security News</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>
