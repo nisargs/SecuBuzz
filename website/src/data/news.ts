@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "alby-reports-bitcoin-theft-from-cloud-wallets-8250e036",
+    "title": "Alby Reports Bitcoin Theft From Cloud Wallets",
+    "summary": "Alby confirmed attackers drained Bitcoin from its cloud wallet service, affecting multiple customer accounts. The breach exploited weaknesses in Alby Hub’s self-custodial infrastructure, enabling unauthorized transfers to external addresses. Alby shut down affected wallets, advised self-hosted Hub operators to unlink accounts, and is investigating the incident, urging users to monitor balances.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "publishedAt": "2027-01-02T12:30:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "alby-reports-bitcoin-theft-from-cloud-wallets",
+      "article-8250e036",
+      "8250e036",
+      "alby-reports-bitcoin-theft-from-cloud-wallets-10e082"
+    ]
+  },
+  {
+    "slug": "attackers-steal-23-900-whatsapp-business-tokens-2f7b666a",
+    "title": "Attackers Steal 23,900 WhatsApp Business Tokens",
+    "summary": "Attackers harvested more than 23,900 WhatsApp Business API tokens, enabling impersonation of banks, retailers, and government agencies. Stolen credentials allow messages to be sent from legitimate business numbers, bypassing verification and risking customer fraud. Revoking compromised tokens, enforcing MFA for API access, and monitoring outbound messaging are recommended mitigations immediately.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "publishedAt": "2027-01-02T12:25:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-steal-23-900-whatsapp-business-tokens",
+      "article-2f7b666a",
+      "2f7b666a",
+      "attackers-steal-23-900-whatsapp-business-tokens-2d0783"
+    ]
+  },
+  {
+    "slug": "almalinux-bug-tracker-breached-via-mantisbt-zero-d-c89b88c8",
+    "title": "AlmaLinux Bug Tracker Breached via MantisBT Zero-Day",
+    "summary": "Hackers breached AlmaLinux’s bug tracker by exploiting a flaw in MantisBT. The suspected zero-day granted unauthorized access, forcing a reset of every user’s password and exposing credentials for all accounts that had logged in. AlmaLinux reset all passwords and requires users to set new credentials; no MantisBT patch exists yet, so administrators should monitor activity and apply future updates.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "publishedAt": "2027-01-02T12:00:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "almalinux-bug-tracker-breached-via-mantisbt-zero-d",
+      "article-c89b88c8",
+      "c89b88c8",
+      "almalinux-bug-tracker-breached-via-mantisbt-zero-d-675070",
+      "almalinux-bug-tracker-breached-via-mantisbt-zero-day"
+    ]
+  },
+  {
     "slug": "microsoft-adds-low-cost-ai-to-mdash-scanner-970904f1",
     "title": "Microsoft Adds Low-Cost AI to MDASH Scanner",
     "summary": "Microsoft added MAI Cyber 2 Flash AI to its MDASH scanner, giving preview customers a lower-cost code vulnerability detection option. The model detected 85.14% of vulnerabilities in tests, slightly below GPT-6 Cyber's 90.70%, indicating a cost-coverage trade-off; no exploitation reported. Customers can access the model via MDASH and Microsoft advises integrating it into workflows while tracking performance against higher-tier models.",
@@ -9901,61 +9956,6 @@ export const news: NewsBrief[] = [
       "6b2b4c7c",
       "defendant-pleads-guilty-to-laundering-3-million-cr-6a5af0",
       "defendant-pleads-guilty-to-laundering-3-million-crypto"
-    ]
-  },
-  {
-    "slug": "wireshark-adds-process-metadata-capture-feature-d54552c8",
-    "title": "Wireshark Adds Process Metadata Capture Feature",
-    "summary": "Wireshark has introduced a new process metadata capture feature that records process identifiers, names, and command lines during packet capture sessions. The enhancement enables analysts to correlate network traffic with originating processes, improving troubleshooting and forensic investigations. Users should upgrade to Wireshark 4.0 or later to access the feature and consult the release notes for configuration guidance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33650",
-    "publishedAt": "2026-12-23T08:24:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wireshark-adds-process-metadata-capture-feature",
-      "article-d54552c8",
-      "d54552c8",
-      "wireshark-adds-process-metadata-capture-feature-57dd85"
-    ]
-  },
-  {
-    "slug": "cloudflare-alerts-ai-attacks-on-non-production-sit-9bc7d2c7",
-    "title": "Cloudflare Alerts AI Attacks on Non-Production Sites",
-    "summary": "Cloudflare warns attackers use AI to target staging, development, test, and QA sites lacking production protections. These environments often hold production code, active credentials, or customer data, making them attractive for credential theft or code injection. Teams should extend monitoring, patching, and access controls to non-production sites and deploy AI-based threat detection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
-    "publishedAt": "2026-12-23T08:23:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-alerts-ai-attacks-on-non-production-sit",
-      "article-9bc7d2c7",
-      "9bc7d2c7",
-      "cloudflare-alerts-ai-attacks-on-non-production-sit-271af0",
-      "cloudflare-alerts-ai-attacks-on-non-production-sites"
-    ]
-  },
-  {
-    "slug": "whatsapp-deploys-hybrid-post-quantum-encryption-9bbd1de9",
-    "title": "WhatsApp Deploys Hybrid Post-Quantum Encryption",
-    "summary": "WhatsApp is rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, pairing current E2E encryption with quantum-resistant algorithms. The upgrade mitigates the risk that future quantum computers could decrypt recorded chats, preserving long-term confidentiality. Users should update to the latest WhatsApp version to receive the new protection and ensure compatibility with existing contacts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-    "publishedAt": "2026-12-23T08:21:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-deploys-hybrid-post-quantum-encryption",
-      "article-9bbd1de9",
-      "9bbd1de9",
-      "whatsapp-deploys-hybrid-post-quantum-encryption-ea368f"
     ]
   }
 ];
