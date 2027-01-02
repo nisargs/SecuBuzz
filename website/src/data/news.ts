@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-adds-low-cost-ai-to-mdash-scanner-970904f1",
+    "title": "Microsoft Adds Low-Cost AI to MDASH Scanner",
+    "summary": "Microsoft added MAI Cyber 2 Flash AI to its MDASH scanner, giving preview customers a lower-cost code vulnerability detection option. The model detected 85.14% of vulnerabilities in tests, slightly below GPT-6 Cyber's 90.70%, indicating a cost-coverage trade-off; no exploitation reported. Customers can access the model via MDASH and Microsoft advises integrating it into workflows while tracking performance against higher-tier models.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+    "publishedAt": "2027-01-02T08:57:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-adds-low-cost-ai-to-mdash-scanner",
+      "article-970904f1",
+      "970904f1",
+      "microsoft-adds-low-cost-ai-to-mdash-scanner-75967e"
+    ]
+  },
+  {
     "slug": "michelin-isolates-it-after-cyber-incident-3d3650eb",
     "title": "Michelin Isolates IT After Cyber Incident",
     "summary": "Michelin reported a cybersecurity incident affecting part of its IT systems, prompting isolation of affected components. The breach involved unauthorized internal network access, though no specific vulnerability exploitation was disclosed, risking service disruption across manufacturing and supply chain operations. Michelin’s response included system isolation, forensic investigation, and stakeholder notification, with plans to restore services after security controls are verified.",
@@ -9934,25 +9952,6 @@ export const news: NewsBrief[] = [
       "article-9b144664",
       "9b144664",
       "meta-muse-ai-reads-others-emails-on-whatsapp-2ac64b"
-    ]
-  },
-  {
-    "slug": "defending-against-agentic-attacks-without-stack-re-c3508f55",
-    "title": "Defending Against Agentic Attacks Without Stack Replacement",
-    "summary": "AI-driven attacks are evolving into agentic threats that autonomously adapt and move through the attack lifecycle faster than traditional security operations. These attackers can reason, adjust strategies, and exploit weaknesses without human-speed decisions, straining detection systems and incident response. Teams should deploy adaptive defenses, continuous monitoring, and automated response to counter agentic behavior without replacing their existing security stack.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-    "publishedAt": "2026-12-23T08:08:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "defending-against-agentic-attacks-without-stack-re",
-      "article-c3508f55",
-      "c3508f55",
-      "defending-against-agentic-attacks-without-stack-re-540353",
-      "defending-against-agentic-attacks-without-stack-replacement"
     ]
   }
 ];

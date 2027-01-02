@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+    "title": "Microsoft Adds Low-Cost AI to MDASH Scanner",
+    "headline": "Microsoft Adds Low-Cost AI to MDASH Scanner",
+    "summary": "Microsoft added MAI Cyber 2 Flash AI to its MDASH scanner, giving preview customers a lower-cost code vulnerability detection option. The model detected 85.14% of vulnerabilities in tests, slightly below GPT-6 Cyber's 90.70%, indicating a cost-coverage trade-off; no exploitation reported. Customers can access the model via MDASH and Microsoft advises integrating it into workflows while tracking performance against higher-tier models.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2027-01-02T08:57:23.000Z",
+    "ingestedAt": "2027-01-02T09:43:06.988Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
     "sourceUrl": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
     "title": "Michelin Isolates IT After Cyber Incident",
@@ -8470,22 +8486,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-    "title": "Defending Against Agentic Attacks Without Stack Replacement",
-    "headline": "Defending Against Agentic Attacks Without Stack Replacement",
-    "summary": "AI-driven attacks are evolving into agentic threats that autonomously adapt and move through the attack lifecycle faster than traditional security operations. These attackers can reason, adjust strategies, and exploit weaknesses without human-speed decisions, straining detection systems and incident response. Teams should deploy adaptive defenses, continuous monitoring, and automated response to counter agentic behavior without replacing their existing security stack.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-23T08:08:56.000Z",
-    "ingestedAt": "2026-12-23T08:43:15.915Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
     "additionalSources": []
   }
 ]

@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:42:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:43:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Adds Low-Cost AI to MDASH Scanner</title>
+      <link>https://secubuzz.com/news/microsoft-adds-low-cost-ai-to-mdash-scanner-970904f1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-adds-low-cost-ai-to-mdash-scanner-970904f1</guid>
+      <description><![CDATA[Microsoft added MAI Cyber 2 Flash AI to its MDASH scanner, giving preview customers a lower-cost code vulnerability detection option. The model detected 85.14% of vulnerabilities in tests, slightly below GPT-6 Cyber's 90.70%, indicating a cost-coverage trade-off; no exploitation reported. Customers can access the model via MDASH and Microsoft advises integrating it into workflows while tracking performance against higher-tier models.]]></description>
+      <pubDate>Sat, 02 Jan 2027 08:57:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Michelin Isolates IT After Cyber Incident</title>
       <link>https://secubuzz.com/news/michelin-isolates-it-after-cyber-incident-3d3650eb</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 31 Dec 2026 10:06:36 GMT</pubDate>
       <source url="https://cybersecuritynews.com/whatsapp-chat-metadata/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Future Encryption: 2027 Outlook</title>
-      <link>https://secubuzz.com/news/future-encryption-2027-outlook-3388d165</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/future-encryption-2027-outlook-3388d165</guid>
-      <description><![CDATA[The article discusses how AI discoveries and quantum computing advancements are accelerating encryption upgrades expected by 2027. These developments threaten current cryptographic schemes, potentially rendering many public-key algorithms vulnerable as quantum processors approach practical scale. Security teams should plan migration to quantum-resistant algorithms, adopt hybrid key exchanges, and monitor emerging standards to maintain data confidentiality.]]></description>
-      <pubDate>Thu, 31 Dec 2026 09:50:20 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data">Malwarebytes Labs</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
