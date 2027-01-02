@@ -29,6 +29,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "signed-nuclei-templates-leak-ci-secrets-42b26c5d",
+    "title": "Signed Nuclei Templates Leak CI Secrets",
+    "summary": "ProjectDiscovery’s Nuclei templates v10.5.6 and nuclei-action@v3 were signed, yet they printed CI secrets during execution on 1 January. The flaw allowed attackers to capture variables and credentials via a probe template, exposing secrets without user interaction; the issue surfaced after the release. Users should verify template versions, pin actions to specific commits, and rotate CI secrets to mitigate the exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "sourceUrl": "https://wakewill.blog/projectdiscovery-nuclei-templates-v10-5-6-nuclei-action-secrets/",
+    "publishedAt": "2027-01-02T05:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "signed-nuclei-templates-leak-ci-secrets",
+      "article-42b26c5d",
+      "42b26c5d",
+      "signed-nuclei-templates-leak-ci-secrets-4c3442"
+    ]
+  },
+  {
     "slug": "michelin-isolates-it-after-cyber-incident-3d3650eb",
     "title": "Michelin Isolates IT After Cyber Incident",
     "summary": "Michelin reported a cybersecurity incident affecting part of its IT systems, prompting isolation of affected components. The breach involved unauthorized internal network access, though no specific vulnerability exploitation was disclosed, risking service disruption across manufacturing and supply chain operations. Michelin’s response included system isolation, forensic investigation, and stakeholder notification, with plans to restore services after security controls are verified.",
@@ -48,8 +66,8 @@ export const news: NewsBrief[] = [
   },
   {
     "slug": "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-e81a2077",
-    "title": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari",
-    "summary": "d0wnp0ur exploited CVE-2026-132519 to target iOS 27 Safari users via malicious code injected into compromised websites. The flaw allows remote code execution, enabling attackers to run arbitrary code on affected devices without user interaction. Apple released iOS 27.3 and iPadOS 26.7.4 patches; users should update immediately to mitigate the risk.",
+    "title": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari Users",
+    "summary": "d0wnp0ur leveraged CVE-2026-132519 to compromise iOS 27 Safari users via a Safari exploit kit. The buffer-overflow flaw in WebKit’s rendering engine permits remote code execution without user interaction, enabling attackers to run arbitrary code on affected devices. Apple has released iOS 27.3.1 and iPadOS 26.7.4 patches; security teams should update immediately and monitor malicious traffic for the kit.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -63,6 +81,10 @@ export const news: NewsBrief[] = [
       {
         "source": "CyberNews AI",
         "sourceUrl": "https://www.cybernewsai.com/blog/d0wnp0ur-ios-27-safari-exploit-kit-cve-2026-132519"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/d0wnp0ur-ios-27-safari-exploit-kit-cve-2026-132519/"
       }
     ],
     "aliases": [
@@ -70,7 +92,7 @@ export const news: NewsBrief[] = [
       "article-e81a2077",
       "e81a2077",
       "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-64a73a",
-      "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-safari"
+      "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-safari-us"
     ]
   },
   {
@@ -9934,24 +9956,6 @@ export const news: NewsBrief[] = [
       "article-9bbd1de9",
       "9bbd1de9",
       "whatsapp-deploys-hybrid-post-quantum-encryption-ea368f"
-    ]
-  },
-  {
-    "slug": "meta-muse-ai-reads-others-emails-on-whatsapp-9b144664",
-    "title": "Meta Muse AI Reads Others’ Emails on WhatsApp",
-    "summary": "Meta’s Muse AI on WhatsApp can read emails sent to a user who links their inbox, even if the sender does not use Muse. A December 22 Consumentenbond review found the feature exposes emails, urging users to avoid it until a fix is released. Meta has not yet issued a patch; teams should disable Muse integration and await official updates.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-    "publishedAt": "2026-12-23T08:10:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-muse-ai-reads-others-emails-on-whatsapp",
-      "article-9b144664",
-      "9b144664",
-      "meta-muse-ai-reads-others-emails-on-whatsapp-2ac64b"
     ]
   }
 ];

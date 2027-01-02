@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://wakewill.blog/projectdiscovery-nuclei-templates-v10-5-6-nuclei-action-secrets/",
+    "sourceUrl": "https://wakewill.blog/projectdiscovery-nuclei-templates-v10-5-6-nuclei-action-secrets/",
+    "title": "Signed Nuclei Templates Leak CI Secrets",
+    "headline": "Signed Nuclei Templates Leak CI Secrets",
+    "summary": "ProjectDiscovery’s Nuclei templates v10.5.6 and nuclei-action@v3 were signed, yet they printed CI secrets during execution on 1 January. The flaw allowed attackers to capture variables and credentials via a probe template, exposing secrets without user interaction; the issue surfaced after the release. Users should verify template versions, pin actions to specific commits, and rotate CI secrets to mitigate the exposure.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "WakeWill",
+    "publishedAt": "2027-01-02T05:20:00.000Z",
+    "ingestedAt": "2027-01-02T12:43:06.873Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://wakewill.blog/projectdiscovery-nuclei-templates-v10-5-6-nuclei-action-secrets/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
     "sourceUrl": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
     "title": "Michelin Isolates IT After Cyber Incident",
@@ -34,9 +50,9 @@
   {
     "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-    "title": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari",
-    "headline": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari",
-    "summary": "d0wnp0ur exploited CVE-2026-132519 to target iOS 27 Safari users via malicious code injected into compromised websites. The flaw allows remote code execution, enabling attackers to run arbitrary code on affected devices without user interaction. Apple released iOS 27.3 and iPadOS 26.7.4 patches; users should update immediately to mitigate the risk.",
+    "title": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari Users",
+    "headline": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari Users",
+    "summary": "d0wnp0ur leveraged CVE-2026-132519 to compromise iOS 27 Safari users via a Safari exploit kit. The buffer-overflow flaw in WebKit’s rendering engine permits remote code execution without user interaction, enabling attackers to run arbitrary code on affected devices. Apple has released iOS 27.3.1 and iPadOS 26.7.4 patches; security teams should update immediately and monitor malicious traffic for the kit.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -49,6 +65,10 @@
       {
         "source": "CyberNews AI",
         "sourceUrl": "https://www.cybernewsai.com/blog/d0wnp0ur-ios-27-safari-exploit-kit-cve-2026-132519"
+      },
+      {
+        "source": "WakeWill",
+        "sourceUrl": "https://wakewill.blog/d0wnp0ur-ios-27-safari-exploit-kit-cve-2026-132519/"
       }
     ],
     "cves": [
@@ -8470,22 +8490,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-    "sourceUrl": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-    "title": "Meta Muse AI Reads Others’ Emails on WhatsApp",
-    "headline": "Meta Muse AI Reads Others’ Emails on WhatsApp",
-    "summary": "Meta’s Muse AI on WhatsApp can read emails sent to a user who links their inbox, even if the sender does not use Muse. A December 22 Consumentenbond review found the feature exposes emails, urging users to avoid it until a fix is released. Meta has not yet issued a patch; teams should disable Muse integration and await official updates.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T08:10:58.000Z",
-    "ingestedAt": "2026-12-23T09:43:29.896Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
     "additionalSources": []
   }
 ]
