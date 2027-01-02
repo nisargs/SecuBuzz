@@ -29,23 +29,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca",
-    "title": "d0wnp0ur Exploit Kit Targets iOS 27 via Safari",
-    "summary": "Exploit chain d0wnp0ur targets iOS 27 users by injecting malicious code into hacked sites that load in Apple’s Safari, enabling infection without user interaction. It exploits CVE-2026-132519 in iOS 27’s web engine and builds on sl0pra1n to achieve code execution. Apple has not yet issued a patch; monitor updates, disable Safari or use content blockers to mitigate.",
+    "slug": "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-e81a2077",
+    "title": "d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari",
+    "summary": "d0wnp0ur exploited CVE-2026-132519 to target iOS 27 Safari users via malicious code injected into compromised websites. The flaw allows remote code execution, enabling attackers to run arbitrary code on affected devices without user interaction. Apple released iOS 27.3 and iPadOS 26.7.4 patches; users should update immediately to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "publishedAt": "2027-01-02T01:52:58.000Z",
     "cves": [
-      "CVE-2026-132519"
+      "CVE-2026-132519",
+      "CVE-2026-113897"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "CyberNews AI",
+        "sourceUrl": "https://www.cybernewsai.com/blog/d0wnp0ur-ios-27-safari-exploit-kit-cve-2026-132519"
+      }
+    ],
     "aliases": [
-      "d0wnp0ur-exploit-kit-targets-ios-27-via-safari",
-      "article-9bdcc6ca",
-      "9bdcc6ca",
-      "d0wnp0ur-exploit-kit-targets-ios-27-via-safari-64a73a"
+      "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27",
+      "article-e81a2077",
+      "e81a2077",
+      "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-64a73a",
+      "d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-safari"
     ]
   },
   {

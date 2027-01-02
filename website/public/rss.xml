@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:43:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:43:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Michelin Isolates IT After Cyber Incident</title>
@@ -17,10 +17,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>d0wnp0ur Exploit Kit Targets iOS 27 via Safari</title>
-      <link>https://secubuzz.com/news/d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/d0wnp0ur-exploit-kit-targets-ios-27-via-safari-9bdcc6ca</guid>
-      <description><![CDATA[Exploit chain d0wnp0ur targets iOS 27 users by injecting malicious code into hacked sites that load in Apple’s Safari, enabling infection without user interaction. It exploits CVE-2026-132519 in iOS 27’s web engine and builds on sl0pra1n to achieve code execution. Apple has not yet issued a patch; monitor updates, disable Safari or use content blockers to mitigate.]]></description>
+      <title>d0wnp0ur Exploits CVE-2026-132519 to Target iOS 27 Safari</title>
+      <link>https://secubuzz.com/news/d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-e81a2077</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/d0wnp0ur-exploits-cve-2026-132519-to-target-ios-27-e81a2077</guid>
+      <description><![CDATA[d0wnp0ur exploited CVE-2026-132519 to target iOS 27 Safari users via malicious code injected into compromised websites. The flaw allows remote code execution, enabling attackers to run arbitrary code on affected devices without user interaction. Apple released iOS 27.3 and iPadOS 26.7.4 patches; users should update immediately to mitigate the risk.]]></description>
       <pubDate>Sat, 02 Jan 2027 01:52:58 GMT</pubDate>
       <source url="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html">The Hacker News</source>
       <category>CVE</category>
