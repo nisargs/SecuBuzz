@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "title": "Roblox Alerts to Malicious Games Enabling Windows RCE",
+    "headline": "Roblox Alerts to Malicious Games Enabling Windows RCE",
+    "summary": "Roblox warned that attackers embedded remote code execution flaws in malicious games, allowing code execution on players’ Windows PCs. The vulnerability permits arbitrary code execution, enabling credential theft and malware installation, and is actively exploited via game downloads. Roblox recommends users avoid suspicious games, update to the latest client, and run antivirus scans; a patch is pending.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2027-01-02T16:04:44.000Z",
+    "ingestedAt": "2027-01-02T16:43:20.627Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://socket.dev/blog/dagster-supply-chain-attack",
+    "sourceUrl": "https://socket.dev/blog/dagster-supply-chain-attack",
+    "title": "Dagster Packages Hijacked by Credential-Stealing Malware",
+    "headline": "Dagster Packages Hijacked by Credential-Stealing Malware",
+    "summary": "16 PyPI packages used by Dagster were compromised, embedding credential-stealing malware that activates on Python startup. The malicious code harvests credentials and can exfiltrate data, affecting 12.8 million weekly downloads and posing a widespread supply-chain risk. Users should uninstall affected packages, replace them with verified versions, and monitor for credential leaks; maintainers have released clean releases.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "publishedAt": "2027-01-02T16:01:00.000Z",
+    "ingestedAt": "2027-01-02T16:43:20.627Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://socket.dev/blog/dagster-supply-chain-attack",
+    "additionalSources": []
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "sourceUrl": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "title": "Foxit Breach Exposes Identity Provider Credentials",
+    "headline": "Foxit Breach Exposes Identity Provider Credentials",
+    "summary": "Foxit disclosed a breach that may have exposed identity-provider credentials for up to 5,000 organizations, affecting sign-on data for about 11,000 customers. The incident involved unauthorized activity across Foxit eSign, Foxit Account, and internal systems, potentially compromising login credentials and administrative access. Foxit recommends users change passwords immediately, review account activity, and apply available security updates; an investigation is ongoing.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2027-01-02T15:34:53.000Z",
+    "ingestedAt": "2027-01-02T16:43:20.628Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
     "title": "2026's Top Cybersecurity Stories Summarized",
@@ -8437,59 +8485,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "sourceUrl": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "title": "Voya Financial Breach Exposes Thousands of Advisor Credentials and Personal Data",
-    "headline": "Voya Financial Breach Exposes Thousands of Advisor Credentials and Personal Data",
-    "summary": "Voya Financial suffered a breach that compromised the portals of thousands of financial advisors, exposing their credentials and sensitive personal data. Attackers accessed internal systems, exfiltrated data including Social Security numbers, likely using phishing or credential-stuffing to gain entry. Voya patched portal systems, notified affected advisors, and is conducting a forensic investigation while cooperating with regulators to mitigate identity-theft risks.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-23T09:15:10.000Z",
-    "ingestedAt": "2026-12-23T09:43:21.121Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-      }
-    ]
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-    "title": "DeepMind Adds AI Oversight for Agent Actions",
-    "headline": "DeepMind Adds AI Oversight for Agent Actions",
-    "summary": "Google DeepMind released an AI oversight agent that reviews autonomous agent actions before execution, targeting Gemini and Antigravity’s Auto mode. The agent blends predefined security policies, environmental checks, and AI reasoning to block prompt injection attacks and unauthorized operations. The rollout is underway; security teams should monitor integration guidance and assess the agent’s policy framework for their AI deployments.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-23T09:06:57.000Z",
-    "ingestedAt": "2026-12-23T09:43:29.896Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/artex-credential-theft/",
-    "sourceUrl": "https://cybersecuritynews.com/artex-credential-theft/",
-    "title": "AI-Powered ARTEX Becomes Credential Theft Assembly Line",
-    "headline": "AI-Powered ARTEX Becomes Credential Theft Assembly Line",
-    "summary": "Operators employed the AI-powered ARTEX framework to automate credential harvesting, treating collection as a production line. The system monitored task counts, hourly findings, and credential volume, while dynamically scaling worker capacity across virtual environments, enabling efficient large-scale credential accumulation. Security teams should monitor for ARTEX activity, block its command-and-control endpoints, and enforce strict credential hygiene and multi-factor authentication.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-23T08:49:57.000Z",
-    "ingestedAt": "2026-12-23T10:20:33.107Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/artex-credential-theft/",
     "additionalSources": []
   }
 ]

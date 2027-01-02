@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:27:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:44:03 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Roblox Alerts to Malicious Games Enabling Windows RCE</title>
+      <link>https://secubuzz.com/news/roblox-alerts-to-malicious-games-enabling-windows-2a5ebc4a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/roblox-alerts-to-malicious-games-enabling-windows-2a5ebc4a</guid>
+      <description><![CDATA[Roblox warned that attackers embedded remote code execution flaws in malicious games, allowing code execution on players’ Windows PCs. The vulnerability permits arbitrary code execution, enabling credential theft and malware installation, and is actively exploited via game downloads. Roblox recommends users avoid suspicious games, update to the latest client, and run antivirus scans; a patch is pending.]]></description>
+      <pubDate>Sat, 02 Jan 2027 16:04:44 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Dagster Packages Hijacked by Credential-Stealing Malware</title>
+      <link>https://secubuzz.com/news/dagster-packages-hijacked-by-credential-stealing-m-35963155</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dagster-packages-hijacked-by-credential-stealing-m-35963155</guid>
+      <description><![CDATA[16 PyPI packages used by Dagster were compromised, embedding credential-stealing malware that activates on Python startup. The malicious code harvests credentials and can exfiltrate data, affecting 12.8 million weekly downloads and posing a widespread supply-chain risk. Users should uninstall affected packages, replace them with verified versions, and monitor for credential leaks; maintainers have released clean releases.]]></description>
+      <pubDate>Sat, 02 Jan 2027 16:01:00 GMT</pubDate>
+      <source url="https://socket.dev/blog/dagster-supply-chain-attack">Socket.dev</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Foxit Breach Exposes Identity Provider Credentials</title>
+      <link>https://secubuzz.com/news/foxit-breach-exposes-identity-provider-credentials-a50bad6e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/foxit-breach-exposes-identity-provider-credentials-a50bad6e</guid>
+      <description><![CDATA[Foxit disclosed a breach that may have exposed identity-provider credentials for up to 5,000 organizations, affecting sign-on data for about 11,000 customers. The incident involved unauthorized activity across Foxit eSign, Foxit Account, and internal systems, potentially compromising login credentials and administrative access. Foxit recommends users change passwords immediately, review account activity, and apply available security updates; an investigation is ongoing.]]></description>
+      <pubDate>Sat, 02 Jan 2027 15:34:53 GMT</pubDate>
+      <source url="https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>2026&apos;s Top Cybersecurity Stories Summarized</title>
       <link>https://secubuzz.com/news/2026-s-top-cybersecurity-stories-summarized-b69a1406</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listings appeared on BreachForums and Telegram, but neither the number of active sessions nor the scope of the claimed network access has been independently verified.]]></description>
       <pubDate>Thu, 31 Dec 2026 12:05:54 GMT</pubDate>
       <source url="https://cybersecuritynews.com/corporate-networks/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>GitHub Fixes Flaw That Could Hijack Actions Workflows</title>
-      <link>https://secubuzz.com/news/github-fixes-flaw-that-could-hijack-actions-workfl-de429746</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-fixes-flaw-that-could-hijack-actions-workfl-de429746</guid>
-      <description><![CDATA[GitHub disclosed a flaw that could let attackers hijack certain GitHub Actions workflows, the automated CI/CD jobs used by developers. The issue stems from insufficient validation of workflow permissions, permitting malicious code injection and unauthorized command execution. GitHub temporarily reduced service availability, deployed a patch, and restored normal operation; users should verify workflow settings and apply the update.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:54:01 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Ads Drive iPhone Malware Theft</title>
-      <link>https://secubuzz.com/news/google-ads-drive-iphone-malware-theft-3e7ad571</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-ads-drive-iphone-malware-theft-3e7ad571</guid>
-      <description><![CDATA[Hackers used Google Display Ads to redirect iPhone users to a fake streaming site that could deploy password-stealing malware. The malware, P7, targets stored credentials, crypto wallets, and private messages, exploiting a flaw that permits execution without user-initiated downloads on vulnerable iOS devices. Apple has released a patch for the affected iOS version; users should update and avoid suspicious ads.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:44:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>European Banks Disable Online Services Amid AI Attack Surge</title>
-      <link>https://secubuzz.com/news/european-banks-disable-online-services-amid-ai-att-e3911a75</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/european-banks-disable-online-services-amid-ai-att-e3911a75</guid>
-      <description><![CDATA[Eighteen banks in six European countries shut online services over two weeks after breaches or precautionary measures amid AI attack fears. The move signals concern that AI-driven tactics could overwhelm banking systems, risking widespread service outages. Banks have not issued patches but advise customers to use alternate channels and watch official updates for restoration.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</source>
       <category>Breach</category>
     </item>
   </channel>
